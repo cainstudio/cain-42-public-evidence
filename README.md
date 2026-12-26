@@ -42,7 +42,7 @@ A search over five generations, 10 new programs each, on synthetic bandit tasks.
 
 - **Shown for this one search:** it found programs better than the start.
 - **Not shown:** steady improvement. Generation 5 replaced a better program by a worse one, because the rule accepted any gain on nine tasks.
-- **No sign of a better inventor:** the mean quality of new programs stayed flat (0.578, 0.595, 0.574, 0.586, 0.588), and the best one of all (0.695) came in generation 1 and was passed over.
+- **No sign of a better inventor:** the mean quality of new programs stayed flat (0.578, 0.595, 0.573, 0.586, 0.588), and the best one of all (0.695) came in generation 1 and was passed over.
 
 A comparison of a frozen, an adaptive, a recursive and a random search is prepared and has not run.
 

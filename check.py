@@ -84,7 +84,7 @@ quality = {r["program"]: float(r["quality_on_1200_new_tasks"]) for r in R}
 for what, got, published in (
         ("adopted programs, in order", line_, ["start"] + [r["program"] for r in R if r["decision"] == "adopted"]),
         ("their quality on new tasks", [round(quality[p], 3) for p in line_], [.497, .579, .660, .616]),
-        ("mean quality of each generation's programs", [round(mean([quality[r["program"]] for r in R if r["generation"] == g]), 3) for g in "12345"], [.578, .595, .574, .586, .588]),
+        ("mean quality of each generation's programs", [round(mean([quality[r["program"]] for r in R if r["generation"] == g]), 3) for g in "12345"], [.578, .595, .573, .586, .588]),
         ("best program: generation and quality", max((round(quality[r["program"]], 3), r["generation"]) for r in R), (.695, "1"))):
     bad += got != published
     print("OK  " if got == published else "FAIL", what, got)
