@@ -72,5 +72,22 @@ A = [r for r in table("first_engine.csv") if r["family"] != "LINK"]
 for other, p in {"empty": (.0119, .0028, .0210), "shuffled": (-.0002, -.0082, .0078)}.items():
     line(f"learned minus {other} knowledge", [float(r["learned"]) - float(r[other]) for r in A], p)
 
+print("Five-generation pilot, one seed")
+R = table("five_generation_pilot.csv")
+champion, line_ = R[0], ["start"]
+for g in "12345":          # the rule that was used: the best selection score of the generation wins if it is higher at all
+    best = max((r for r in R if r["generation"] == g), key=lambda r: float(r["selection_score"]))
+    if float(best["selection_score"]) > float(champion["selection_score"]):
+        champion = best
+        line_.append(best["program"])
+quality = {r["program"]: float(r["quality_on_1200_new_tasks"]) for r in R}
+for what, got, published in (
+        ("adopted programs, in order", line_, ["start"] + [r["program"] for r in R if r["decision"] == "adopted"]),
+        ("their quality on new tasks", [round(quality[p], 3) for p in line_], [.497, .579, .660, .616]),
+        ("mean quality of each generation's programs", [round(mean([quality[r["program"]] for r in R if r["generation"] == g]), 3) for g in "12345"], [.578, .595, .574, .586, .588]),
+        ("best program: generation and quality", max((round(quality[r["program"]], 3), r["generation"]) for r in R), (.695, "1"))):
+    bad += got != published
+    print("OK  " if got == published else "FAIL", what, got)
+
 print("All published numbers follow from the tables." if not bad else f"{bad} numbers do NOT follow from the tables.")
 sys.exit(bool(bad))

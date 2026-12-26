@@ -33,6 +33,19 @@ Differences in solution quality, where 1 is the best possible, with 95% interval
 - **Unclear:** whether the first engine's stored knowledge matters. Here shuffled knowledge did as well (-0.0002 [-0.0082, +0.0078]); a smaller audit run found a difference on the same families.
 - These campaigns were exploratory, with 5 and 16 lineages. The intervals are not corrected for the number of comparisons.
 
+## Five-generation pilot (26 December 2026): exploratory, one seed, mixed
+A search over five generations, 10 new programs each, on synthetic bandit tasks. Quality on 1,200 new tasks, measured afterwards:
+
+| Start | Generation 1 | Generations 2 and 3 | Generation 4 | Generation 5 |
+|---|---|---|---|---|
+| 0.497 | 0.579 | no change | **0.660** | 0.616 |
+
+- **Shown for this one search:** it found programs better than the start.
+- **Not shown:** steady improvement. Generation 5 replaced a better program by a worse one, because the rule accepted any gain on nine tasks.
+- **No sign of a better inventor:** the mean quality of new programs stayed flat (0.578, 0.595, 0.574, 0.586, 0.588), and the best one of all (0.695) came in generation 1 and was passed over.
+
+A comparison of a frozen, an adaptive, a recursive and a random search is prepared and has not run.
+
 ## External AI audit, Scan 13 (25 December 2026)
 The auditor is Grokbot, an external AI auditor working at CAIN's request. It had access to the code. Its fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication.
 
@@ -70,8 +83,9 @@ This covers only the commits audited then, not this repository.
 | `data/learned_search.csv` | 225 task variants, score of every method |
 | `data/recursion.csv` | 1,440 task variants in 16 lineages, score of every arm's last generation |
 | `data/first_engine.csv` | 180 task pairs, first engine |
+| `data/five_generation_pilot.csv` | start and all 50 programs of the pilot: scores and decisions |
 
-The scores come from a repeat run in December 2026 that gave the same values as the first run.
+The scores of the first three tables come from a repeat run in December 2026 that gave the same values as the first run.
 
 ## Use
 Copyright FIRME AI Corporation. All rights reserved. You may download these files and run the check to verify the results.
