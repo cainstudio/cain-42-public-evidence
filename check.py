@@ -72,5 +72,58 @@ A = [r for r in table("first_engine.csv") if r["family"] != "LINK"]
 for other, p in {"empty": (.0119, .0028, .0210), "shuffled": (-.0002, -.0082, .0078)}.items():
     line(f"learned minus {other} knowledge", [float(r["learned"]) - float(r[other]) for r in A], p)
 
+print("Five-generation pilot, one seed")
+R = table("five_generation_pilot.csv")
+champion, line_ = R[0], ["start"]
+for g in "12345":          # the rule that was used: the best selection score of the generation wins if it is higher at all
+    best = max((r for r in R if r["generation"] == g), key=lambda r: float(r["selection_score"]))
+    if float(best["selection_score"]) > float(champion["selection_score"]):
+        champion = best
+        line_.append(best["program"])
+quality = {r["program"]: float(r["quality_on_1200_new_tasks"]) for r in R}
+for what, got, published in (
+        ("adopted programs, in order", line_, ["start"] + [r["program"] for r in R if r["decision"] == "adopted"]),
+        ("their quality on new tasks", [round(quality[p], 3) for p in line_], [.497, .579, .660, .616]),
+        ("mean quality of each generation's programs", [round(mean([quality[r["program"]] for r in R if r["generation"] == g]), 3) for g in "12345"], [.578, .595, .573, .586, .588]),
+        ("best program: generation and quality", max((round(quality[r["program"]], 3), r["generation"]) for r in R), (.695, "1"))):
+    bad += got != published
+    print("OK  " if got == published else "FAIL", what, got)
+
+print("Comparison of four searches, five seeds")
+R = table("five_seed_comparison.csv")
+def of(f, a, s=None, g=None):
+    return [r for r in R if (r["family"], r["arm"]) == (f, a) and s in (None, r["seed"]) and g in (None, r["generation"])]
+SEED, ARM = ("101", "103", "107", "109", "113"), ("frozen", "adaptive", "recursive", "random")
+def share(f, a, s):
+    return sum(int(r["useful_programs"]) for r in of(f, a, s)) / sum(int(r["new_programs"]) for r in of(f, a, s))
+def signs(d):              # exact two-sided test: all 32 ways to flip the signs of the five differences
+    m = [abs(sum(x if k >> i & 1 else -x for i, x in enumerate(d))) for k in range(32)]
+    return sum(x >= abs(sum(d)) - 1e-9 for x in m) / 32
+def gain(f, a, last, start):
+    return round(mean([float(r[last]) - float(r[start]) for r in of(f, a, g="5")]), 3)
+changes = worse = 0
+for a in ARM:
+    for s in SEED:
+        before = float(of("bandit", a, s)[0]["start_heldout"])
+        for r in of("bandit", a, s):
+            now = float(r["champion_heldout"])
+            if r["champion_changed"] == "yes":
+                changes += 1
+                worse += now < before - 1e-6
+            before = now
+def difference(f):
+    d = [share(f, "recursive", s) - share(f, "frozen", s) for s in SEED]
+    return round(mean(d), 3), signs(d)
+for what, got, published in (
+        ("useful programs, bandit", [round(mean([share("bandit", a, s) for s in SEED]), 3) for a in ARM], [.28, .205, .23, .215]),
+        ("useful programs, scheduling", [round(mean([share("scheduling", a, s) for s in SEED]), 3) for a in ARM], [.995, .99, 1, 1]),
+        ("recursive minus frozen and p, bandit", difference("bandit"), (-.05, .25)),
+        ("recursive minus frozen and p, scheduling", difference("scheduling"), (.005, 1)),
+        ("last champion minus start, held-out, bandit", [gain("bandit", a, "champion_heldout", "start_heldout") for a in ARM], [-.048, -.033, -.05, -.052]),
+        ("last champion minus start, sealed, bandit", [gain("bandit", a, "last_champion_sealed", "start_sealed") for a in ARM], [.028, .006, .061, .059]),
+        ("champion changes, bandit: all and worse on held-out tasks", (changes, worse), (27, 14))):
+    bad += got != published
+    print("OK  " if got == published else "FAIL", what, got)
+
 print("All published numbers follow from the tables." if not bad else f"{bad} numbers do NOT follow from the tables.")
 sys.exit(bool(bad))

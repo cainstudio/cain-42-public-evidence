@@ -33,6 +33,47 @@ Differences in solution quality, where 1 is the best possible, with 95% interval
 - **Unclear:** whether the first engine's stored knowledge matters. Here shuffled knowledge did as well (-0.0002 [-0.0082, +0.0078]); a smaller audit run found a difference on the same families.
 - These campaigns were exploratory, with 5 and 16 lineages. The intervals are not corrected for the number of comparisons.
 
+## Five-generation pilot (26 December 2026): exploratory, one seed, mixed
+A search over five generations, 10 new programs each, on synthetic bandit tasks. Quality on 1,200 new tasks, measured afterwards:
+
+| Start | Generation 1 | Generations 2 and 3 | Generation 4 | Generation 5 |
+|---|---|---|---|---|
+| 0.497 | 0.579 | no change | **0.660** | 0.616 |
+
+- **Shown for this one search:** it found programs better than the start.
+- **Not shown:** steady improvement. Generation 5 replaced a better program by a worse one, because the rule accepted any gain on nine tasks.
+- **No sign of a better inventor:** the mean quality of new programs stayed flat (0.578, 0.595, 0.573, 0.586, 0.588), and the best one of all (0.695) came in generation 1 and was passed over.
+
+## Four searches compared (26 December 2026): recursion did not win
+Does a search that also changes its own way of inventing find useful programs more often? Five seeds, two task families, five generations of eight programs. "Useful": at least 0.05 better than the start on held-out tasks.
+
+| Share of useful programs | Frozen | Adaptive | Recursive | Random |
+|---|---|---|---|---|
+| Bandit | **28.0%** | 20.5% | 23.0% | 21.5% |
+| Scheduling | 99.5% | 99.0% | 100% | 100% |
+
+- **Second-order improvement: not shown.** Recursive minus frozen: -5.0 points on bandit (p = 0.25), +0.5 points on scheduling (p = 1.0). The rule fixed in advance calls the bandit result negative. With p = 0.25 that is no proof of harm.
+- **First order, bandit: mixed.** In every arm the last champion was worse than the start on held-out tasks (by 0.033 to 0.052) and better on sealed tasks (by 0.006 to 0.061). 14 of 27 champion changes made the held-out score worse.
+- **First order, scheduling: better than a weak start,** by random search as much as by the others. Almost every program passes, so this family cannot separate the searches.
+- **Limits:** with five seeds, p cannot fall below 0.0625. The recursive search did not test a changed process before using it. Frozen and recursive began with different processes. The list of deviations that the plan asks for was not written, and no approval signed by the owner was on record.
+
+
+## The fix: a stricter rule for replacing the champion (26 December 2026)
+In the pilot, a worse program became champion because any gain on nine reused tasks counted. The new rule is in [adoption-rule/](adoption-rule):
+
+- 36 new tasks for every decision; the champion and the new program take the same exam.
+- The gain must be at least 0.01 and clearly above its uncertainty. "Cannot tell" keeps the champion.
+- Final test tasks are made only after the last decision. Every decision is recorded in a chain that shows later changes.
+
+| Pilot search repeated 4,000 times on other tasks | Runs in which a worse program became champion |
+|---|---|
+| Rule of the pilot | 54.3% |
+| Rule used in the comparison above, with the settings of an earlier test run | 25.9% |
+| New rule | **3.0%** |
+
+The price: more real gains are left undecided. These three numbers come from the private engine, use the programs of one pilot, and cannot be checked here. The rule itself can: `python3 -m pytest adoption-rule`.
+The fix makes adoption safer. It does not show that the search improves itself, and the comparison above has not been repeated with it.
+
 ## External AI audit, Scan 13 (25 December 2026)
 The auditor is Grokbot, an external AI auditor working at CAIN's request. It had access to the code. Its fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication.
 
@@ -70,8 +111,10 @@ This covers only the commits audited then, not this repository.
 | `data/learned_search.csv` | 225 task variants, score of every method |
 | `data/recursion.csv` | 1,440 task variants in 16 lineages, score of every arm's last generation |
 | `data/first_engine.csv` | 180 task pairs, first engine |
+| `data/five_seed_comparison.csv` | 40 searches, every generation: useful programs, champion changes, scores |
+| `data/five_generation_pilot.csv` | start and all 50 programs of the pilot: scores and decisions |
 
-The scores come from a repeat run in December 2026 that gave the same values as the first run.
+The scores of the first three tables come from a repeat run in December 2026 that gave the same values as the first run.
 
 ## Use
 Copyright FIRME AI Corporation. All rights reserved. You may download these files and run the check to verify the results.
