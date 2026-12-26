@@ -44,7 +44,19 @@ A search over five generations, 10 new programs each, on synthetic bandit tasks.
 - **Not shown:** steady improvement. Generation 5 replaced a better program by a worse one, because the rule accepted any gain on nine tasks.
 - **No sign of a better inventor:** the mean quality of new programs stayed flat (0.578, 0.595, 0.573, 0.586, 0.588), and the best one of all (0.695) came in generation 1 and was passed over.
 
-A comparison of a frozen, an adaptive, a recursive and a random search is prepared and has not run.
+## Four searches compared (26 December 2026): recursion did not win
+Does a search that also changes its own way of inventing find useful programs more often? Five seeds, two task families, five generations of eight programs. "Useful": at least 0.05 better than the start on held-out tasks.
+
+| Share of useful programs | Frozen | Adaptive | Recursive | Random |
+|---|---|---|---|---|
+| Bandit | **28.0%** | 20.5% | 23.0% | 21.5% |
+| Scheduling | 99.5% | 99.0% | 100% | 100% |
+
+- **Second-order improvement: not shown.** Recursive minus frozen: -5.0 points on bandit (p = 0.25), +0.5 points on scheduling (p = 1.0). The rule fixed in advance calls the bandit result negative. With p = 0.25 that is no proof of harm.
+- **First order, bandit: mixed.** In every arm the last champion was worse than the start on held-out tasks (by 0.033 to 0.052) and better on sealed tasks (by 0.006 to 0.061). 14 of 27 champion changes made the held-out score worse.
+- **First order, scheduling: better than a weak start,** by random search as much as by the others. Almost every program passes, so this family cannot separate the searches.
+- **Limits:** with five seeds, p cannot fall below 0.0625. The recursive search did not test a changed process before using it. Frozen and recursive began with different processes. The list of deviations that the plan asks for was not written, and no approval signed by the owner was on record.
+
 
 ## External AI audit, Scan 13 (25 December 2026)
 The auditor is Grokbot, an external AI auditor working at CAIN's request. It had access to the code. Its fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication.
@@ -83,6 +95,7 @@ This covers only the commits audited then, not this repository.
 | `data/learned_search.csv` | 225 task variants, score of every method |
 | `data/recursion.csv` | 1,440 task variants in 16 lineages, score of every arm's last generation |
 | `data/first_engine.csv` | 180 task pairs, first engine |
+| `data/five_seed_comparison.csv` | 40 searches, every generation: useful programs, champion changes, scores |
 | `data/five_generation_pilot.csv` | start and all 50 programs of the pilot: scores and decisions |
 
 The scores of the first three tables come from a repeat run in December 2026 that gave the same values as the first run.
