@@ -58,6 +58,22 @@ Does a search that also changes its own way of inventing find useful programs mo
 - **Limits:** with five seeds, p cannot fall below 0.0625. The recursive search did not test a changed process before using it. Frozen and recursive began with different processes. The list of deviations that the plan asks for was not written, and no approval signed by the owner was on record.
 
 
+## The fix: a stricter rule for replacing the champion (26 December 2026)
+In the pilot, a worse program became champion because any gain on nine reused tasks counted. The new rule is in [adoption-rule/](adoption-rule):
+
+- 36 new tasks for every decision; the champion and the new program take the same exam.
+- The gain must be at least 0.01 and clearly above its uncertainty. "Cannot tell" keeps the champion.
+- Final test tasks are made only after the last decision. Every decision is recorded in a chain that shows later changes.
+
+| Pilot search repeated 4,000 times on other tasks | Runs in which a worse program became champion |
+|---|---|
+| Rule of the pilot | 54.3% |
+| Rule used in the comparison above, with the settings of an earlier test run | 25.9% |
+| New rule | **3.0%** |
+
+The price: more real gains are left undecided. These three numbers come from the private engine, use the programs of one pilot, and cannot be checked here. The rule itself can: `python3 -m pytest adoption-rule`.
+The fix makes adoption safer. It does not show that the search improves itself, and the comparison above has not been repeated with it.
+
 ## External AI audit, Scan 13 (25 December 2026)
 The auditor is Grokbot, an external AI auditor working at CAIN's request. It had access to the code. Its fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication.
 
