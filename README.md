@@ -1,6 +1,6 @@
 # CAIN-42 RSI-X: public evidence
 
-CAIN-42 is an experimental research platform for governed recursive self-improvement, by FIRME AI Corporation.
+CAIN-42 is an experimental research platform for governed recursive self-improvement, by FIRME AI Corporation. It invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks; self-improvement of the process has not been shown.
 This repository holds results that anyone can check. The engine source code is private and is not here.
 
 **Status:** recursive self-improvement: EXPERIMENTAL. AGI: NOT ESTABLISHED. Independent scientific replications: 0.
