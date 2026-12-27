@@ -30,6 +30,7 @@ Differences in solution quality, where 1 is the best possible, with 95% interval
 
 - **Shown on these tasks:** with equal compute, the learned search is better than the original.
 - **Not shown:** that the improver gets better at improving. Doubling the compute helps more than learning.
+- First engine: stored knowledge helped on the two kinds of tasks it had learned from (+0.0119 [+0.0028, +0.0210], 120 pairs). On a third kind it had never seen, it did worse (-0.0141 [-0.0257, -0.0025], 60 pairs). Until now, the check program left out these 60 pairs without saying so.
 - **Unclear:** whether the first engine's stored knowledge matters. Here shuffled knowledge did as well (-0.0002 [-0.0082, +0.0078]); a smaller audit run found a difference on the same families.
 - These campaigns were exploratory, with 5 and 16 lineages. The intervals are not corrected for the number of comparisons.
 
