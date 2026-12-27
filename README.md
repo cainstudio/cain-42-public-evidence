@@ -44,7 +44,13 @@ A search over five generations, 10 new programs each, on synthetic bandit tasks.
 - **Not shown:** steady improvement. Generation 5 replaced a better program by a worse one, because the rule accepted any gain on nine tasks.
 - **No sign of a better inventor:** the mean quality of new programs stayed flat (0.578, 0.595, 0.573, 0.586, 0.588), and the best one of all (0.695) came in generation 1 and was passed over.
 
-## Four searches compared (26 December 2026): recursion did not win
+## Four searches compared (26 December 2026): the test could not answer the question
+> **Correction, 27 December 2026.** Both kinds of task were unsuitable, so this comparison neither supports nor refutes a search that improves itself.
+> - **Bandit:** the invented programs never decided anything. They used up all their tries by testing the options one by one, and on the tasks of all five seeds 40 different programs behaved exactly alike. The differences below are noise.
+> - **Scheduling:** jobs ran one after another, so the resource limit had no effect. A random legal plan scores 0.712 and the best of 1,500 scores 0.723. The start was weak only because it broke the order rules.
+>
+> The bandit defect is repaired in the engine. The text and table below are unchanged.
+
 Does a search that also changes its own way of inventing find useful programs more often? Five seeds, two task families, five generations of eight programs. "Useful": at least 0.05 better than the start on held-out tasks.
 
 | Share of useful programs | Frozen | Adaptive | Recursive | Random |
