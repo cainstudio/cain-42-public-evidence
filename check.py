@@ -67,10 +67,14 @@ for r in table("recursion.csv"):
 for other, p in {"fixed": (.0018, -.0008, .0044), "random": (.0056, .0025, .0087), "original x2 compute": (-.0029, -.0047, -.0011), "original x4 compute": (-.0151, -.0172, -.0130)}.items():
     line(f"recursive minus {other}", [mean([float(r["recursive"]) - float(r[other]) for r in g]) for g in groups.values()], p)
 
-print("First engine, 120 pairs")
+print("First engine, 120 pairs of the two kinds of tasks it had learned from (PACK, JOBS)")
 A = [r for r in table("first_engine.csv") if r["family"] != "LINK"]
 for other, p in {"empty": (.0119, .0028, .0210), "shuffled": (-.0002, -.0082, .0078)}.items():
     line(f"learned minus {other} knowledge", [float(r["learned"]) - float(r[other]) for r in A], p)
+
+print("First engine, 60 pairs of the kind of task it had never seen (LINK)")
+B = [r for r in table("first_engine.csv") if r["family"] == "LINK"]
+line("learned minus empty knowledge", [float(r["learned"]) - float(r["empty"]) for r in B], (-.0141, -.0257, -.0025))
 
 print("Five-generation pilot, one seed")
 R = table("five_generation_pilot.csv")
