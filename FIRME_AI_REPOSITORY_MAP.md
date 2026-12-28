@@ -25,7 +25,7 @@
 | Repository | What it says about itself | Last change |
 | --- | --- | --- |
 | [.github](https://github.com/cainstudio/.github) | CAIN-42 organization profile | 2026-12-27 |
-| [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) | CAIN-42 live interactive research portal. Reproducibility and evidence integrity certified by Grokbot, an external AI auditor, on Christmas Eve, December 24, 2026. Evidence feed, charts and sandbox. AGI: not established. RSI: experimental. | 2026-12-28 |
+| [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) | CAIN-42 live interactive research portal. Latest external AI audit: Scan 15, 28 December 2026, QUALIFIED. Evidence feed, charts and sandbox. AGI: not established. RSI: experimental. | 2026-12-28 |
 | [cain-42-honesty-and-claims](https://github.com/cainstudio/cain-42-honesty-and-claims) | The public claim matrix, the overclaim corrections, and the wording policy. A trust product should publish the sentences it is not allowed to say. | 2026-12-04 |
 | [cain-42-master-evidence](https://github.com/cainstudio/cain-42-master-evidence) | CAIN-42 verified master evidence index. Central hub: cain42-agi-rsi-evidence-2026-12-14/AGI_RSI_EVIDENCE_HUB.md. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · Externally verified in part: Amanda (paid offline review, 100 repos), Darla Brown (KSR-81R reproduction). | 2026-12-16 |
 | [cain-42-public-evidence](https://github.com/cainstudio/cain-42-public-evidence) | RSI (recursive self-improvement) evidence by CAIN Studio: public score tables, check program, signed audit certificates and a count of RSI evidence on GitHub. CAIN-42 RSI-X, experimental. No engine code. | 2026-12-28 |
@@ -668,7 +668,7 @@
 | [cain42-rsi-lineage](https://github.com/cainstudio/cain42-rsi-lineage) | CAIN-42 RSI cain42-rsi-lineage | 2026-12-06 |
 | [cain42-rsi-lineage1-2026-12-14](https://github.com/cainstudio/cain42-rsi-lineage1-2026-12-14) | CAIN-42 RSI-LINEAGE-1 original evidence: studies 1a (B) and 1b (C_COMPUTE); Internal study. | 2026-12-16 |
 | [cain42-rsi-lineage1-stage2b-2026-12-14](https://github.com/cainstudio/cain42-rsi-lineage1-stage2b-2026-12-14) | CAIN-42 RSI-LINEAGE-1 Stage 2b: amended Stage 2a, 2 lineages x G0-G2 within 100M ops/generation. Dev-selected policy scores 1.0 dev but 0.125 protected vs 0.625 baseline => NOT_SUPPORTED (dev/protected shift). Internal study. | 2026-12-16 |
-| [cain42-rsi-portal](https://github.com/cainstudio/cain42-rsi-portal) | Live interactive CAIN-42 AGI/RSI evidence portal: certified invention, failure-directed discovery, meta-improvement nulls, transfer, compounding — every number from the sealed record | 2026-12-27 |
+| [cain42-rsi-portal](https://github.com/cainstudio/cain42-rsi-portal) | Live interactive CAIN-42 AGI/RSI evidence portal: invention, failure-directed discovery, meta-improvement nulls, transfer, compounding — every number from the sealed record | 2026-12-27 |
 | [cain42-rsi-post-lineage3-forensics-2026-12-15](https://github.com/cainstudio/cain42-rsi-post-lineage3-forensics-2026-12-15) | CAIN-42 post-LINEAGE-3 forensic failure analysis and next-study design (for review; no new experiment) | 2026-12-16 |
 | [cain42-rsi-repair-ceiling](https://github.com/cainstudio/cain42-rsi-repair-ceiling) | Why more search stopped helping: KSR-84/85/86 repair ceiling, with the expressibility probe | 2026-12-06 |
 | [cain42-rsi-reproduction](https://github.com/cainstudio/cain42-rsi-reproduction) | CAIN-42 RSI cain42-rsi-reproduction | 2026-12-06 |
