@@ -11,7 +11,7 @@
   {
    "finding": "NaN and infinity accepted in budgets",
    "state": "PARTIAL",
-   "known": "repaired in the budget library, own tests pass; not every place that uses it was tested",
+   "known": "repaired in the budget library; the same mistake was found and fixed in Quorum Audit on 28 December (own tests); not every other place was tested",
    "id": "F02"
   },
   {
@@ -29,7 +29,7 @@
   {
    "finding": "Cut-off history not noticed",
    "state": "PARTIAL",
-   "known": "noticed when the last entry is kept elsewhere; otherwise a shortened history still looks whole",
+   "known": "noticed when the last entry is kept elsewhere; otherwise a shortened history still looks whole. The same gap in Governed Memory: F12",
    "id": "F05"
   },
   {
@@ -61,6 +61,30 @@
    "state": "NOT RUN",
    "known": "no record of a run found",
    "id": "F10"
+  },
+  {
+   "finding": "Quorum Audit: one person approving twice counted as two; NaN allowed",
+   "state": "PARTIAL",
+   "known": "fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-quorum-audit/pull/1); found by us; names are still believed as given",
+   "id": "F11"
+  },
+  {
+   "finding": "Governed Memory: removed, reordered or changed entries not noticed",
+   "state": "PARTIAL",
+   "known": "fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-governed-memory/pull/1); found by us; nothing is signed",
+   "id": "F12"
+  },
+  {
+   "finding": "PROOFLOOP: another command after the fix accepted as proof",
+   "state": "PARTIAL",
+   "known": "fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-proofloop/pull/1); found by us; bundles are not signed",
+   "id": "F13"
+  },
+  {
+   "finding": "FALSEWORK misses common fake tests",
+   "state": "OPEN",
+   "known": "missed 8 of 12 fake tests tried on 28 December; the README names them ([pull request 1](https://github.com/cainstudio/cain42-falsework/pull/1))",
+   "id": "F14"
   }
  ]
 }
