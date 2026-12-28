@@ -135,6 +135,8 @@ Overall verdict: **QUALIFIED**. Grokbot, an external AI auditor working at CAIN'
 - **One defect found:** the verifier of study KSR-87 passes 11 of 12 checks and fails one, because one seed file is not in the sealed list. Only 5 of 16 planned seeds are present.
 - **Certification:** library security and the overall release are NOT CERTIFIED. Reproducibility could not be confirmed again for the private releases.
 
+**Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0.
+
 The fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication. CAIN checked the signatures of the verdict and the evidence manifest on 28 December 2026: both are valid for the key in the report (SHA-256 of the key file `27afd2b35aa2e9e3358cba51635c9ff57f1cfc26ee99c7f528a9daca9d553ae4`). CAIN has not received the archive with the logs, and the audit files are not included here.
 
 ## External AI audit, Scan 13 (25 December 2026)
