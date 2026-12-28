@@ -3,6 +3,8 @@
 **FIRME AI Corporation. CAIN-42: governed AI research and experimental recursive self-improvement system.**
 *Building the governance infrastructure for recursive self-improvement.*
 
+**Our goal: to lead recursive self-improvement in 2027, and to prove it in the open. Equal compute, fresh tasks, every failure published.** This is a goal, not a result; the status below says what is shown so far.
+
 CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks; self-improvement of the process has not been shown.
 This repository holds results that anyone can check, failures included. The engine source code is private and is not here.
 
