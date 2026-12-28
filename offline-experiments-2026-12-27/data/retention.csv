@@ -1,0 +1,2881 @@
+line,arm,kind,quality
+8000,original,base,0.887993
+8000,original,tight,0.785024
+8000,original,chains,0.946289
+8000,original,loose,0.95307
+8000,original,late,0.876021
+8000,original,late loose,0.958016
+8000,original,late tight,0.720705
+8000,original,late chains,0.95668
+8000,old,base,0.888707
+8000,old,tight,0.786626
+8000,old,chains,0.948617
+8000,old,loose,0.963308
+8000,old,late,0.883143
+8000,old,late loose,0.963007
+8000,old,late tight,0.724971
+8000,old,late chains,0.957341
+8000,"old, old",base,0.893101
+8000,"old, old",tight,0.785068
+8000,"old, old",chains,0.949118
+8000,"old, old",loose,0.962838
+8000,"old, old",late,0.883779
+8000,"old, old",late loose,0.962578
+8000,"old, old",late tight,0.729471
+8000,"old, old",late chains,0.957113
+8000,"old, new",base,0.898532
+8000,"old, new",tight,0.787193
+8000,"old, new",chains,0.948522
+8000,"old, new",loose,0.966036
+8000,"old, new",late,0.879743
+8000,"old, new",late loose,0.964799
+8000,"old, new",late tight,0.728402
+8000,"old, new",late chains,0.955978
+8000,"old, both",base,0.890653
+8000,"old, both",tight,0.786359
+8000,"old, both",chains,0.949572
+8000,"old, both",loose,0.965517
+8000,"old, both",late,0.878075
+8000,"old, both",late loose,0.962165
+8000,"old, both",late tight,0.724283
+8000,"old, both",late chains,0.957817
+8000,new,base,0.893978
+8000,new,tight,0.784556
+8000,new,chains,0.948517
+8000,new,loose,0.967452
+8000,new,late,0.884015
+8000,new,late loose,0.964494
+8000,new,late tight,0.72809
+8000,new,late chains,0.957108
+8001,original,base,0.886551
+8001,original,tight,0.78881
+8001,original,chains,0.940888
+8001,original,loose,0.955925
+8001,original,late,0.88603
+8001,original,late loose,0.960202
+8001,original,late tight,0.722103
+8001,original,late chains,0.964828
+8001,old,base,0.885958
+8001,old,tight,0.787125
+8001,old,chains,0.945218
+8001,old,loose,0.958375
+8001,old,late,0.887485
+8001,old,late loose,0.964136
+8001,old,late tight,0.725862
+8001,old,late chains,0.965812
+8001,"old, old",base,0.888309
+8001,"old, old",tight,0.788009
+8001,"old, old",chains,0.94583
+8001,"old, old",loose,0.961633
+8001,"old, old",late,0.885522
+8001,"old, old",late loose,0.963489
+8001,"old, old",late tight,0.721501
+8001,"old, old",late chains,0.964309
+8001,"old, new",base,0.889062
+8001,"old, new",tight,0.787684
+8001,"old, new",chains,0.944846
+8001,"old, new",loose,0.960873
+8001,"old, new",late,0.888751
+8001,"old, new",late loose,0.962871
+8001,"old, new",late tight,0.726675
+8001,"old, new",late chains,0.966037
+8001,"old, both",base,0.891515
+8001,"old, both",tight,0.787981
+8001,"old, both",chains,0.94472
+8001,"old, both",loose,0.967764
+8001,"old, both",late,0.887596
+8001,"old, both",late loose,0.96332
+8001,"old, both",late tight,0.723694
+8001,"old, both",late chains,0.966252
+8001,new,base,0.886452
+8001,new,tight,0.788302
+8001,new,chains,0.944409
+8001,new,loose,0.960662
+8001,new,late,0.892171
+8001,new,late loose,0.961923
+8001,new,late tight,0.726844
+8001,new,late chains,0.965099
+8002,original,base,0.887862
+8002,original,tight,0.784807
+8002,original,chains,0.94664
+8002,original,loose,0.953991
+8002,original,late,0.878896
+8002,original,late loose,0.947403
+8002,original,late tight,0.719851
+8002,original,late chains,0.964603
+8002,old,base,0.887496
+8002,old,tight,0.785112
+8002,old,chains,0.946903
+8002,old,loose,0.960825
+8002,old,late,0.879032
+8002,old,late loose,0.951028
+8002,old,late tight,0.72406
+8002,old,late chains,0.964013
+8002,"old, old",base,0.885847
+8002,"old, old",tight,0.785384
+8002,"old, old",chains,0.945661
+8002,"old, old",loose,0.959939
+8002,"old, old",late,0.878288
+8002,"old, old",late loose,0.950835
+8002,"old, old",late tight,0.725039
+8002,"old, old",late chains,0.963388
+8002,"old, new",base,0.887184
+8002,"old, new",tight,0.788661
+8002,"old, new",chains,0.946212
+8002,"old, new",loose,0.960024
+8002,"old, new",late,0.875359
+8002,"old, new",late loose,0.949769
+8002,"old, new",late tight,0.726287
+8002,"old, new",late chains,0.963864
+8002,"old, both",base,0.887943
+8002,"old, both",tight,0.788066
+8002,"old, both",chains,0.946363
+8002,"old, both",loose,0.96102
+8002,"old, both",late,0.877368
+8002,"old, both",late loose,0.951219
+8002,"old, both",late tight,0.722156
+8002,"old, both",late chains,0.96427
+8002,new,base,0.886946
+8002,new,tight,0.78718
+8002,new,chains,0.943948
+8002,new,loose,0.958808
+8002,new,late,0.88039
+8002,new,late loose,0.950022
+8002,new,late tight,0.720266
+8002,new,late chains,0.96437
+8003,original,base,0.8871
+8003,original,tight,0.787621
+8003,original,chains,0.940386
+8003,original,loose,0.956804
+8003,original,late,0.901089
+8003,original,late loose,0.959056
+8003,original,late tight,0.722234
+8003,original,late chains,0.956355
+8003,old,base,0.887023
+8003,old,tight,0.789658
+8003,old,chains,0.94079
+8003,old,loose,0.963382
+8003,old,late,0.908372
+8003,old,late loose,0.958679
+8003,old,late tight,0.722945
+8003,old,late chains,0.957459
+8003,"old, old",base,0.886359
+8003,"old, old",tight,0.789804
+8003,"old, old",chains,0.94095
+8003,"old, old",loose,0.963952
+8003,"old, old",late,0.908754
+8003,"old, old",late loose,0.95986
+8003,"old, old",late tight,0.724949
+8003,"old, old",late chains,0.957274
+8003,"old, new",base,0.88324
+8003,"old, new",tight,0.788646
+8003,"old, new",chains,0.940341
+8003,"old, new",loose,0.964152
+8003,"old, new",late,0.910356
+8003,"old, new",late loose,0.960904
+8003,"old, new",late tight,0.721277
+8003,"old, new",late chains,0.956251
+8003,"old, both",base,0.886753
+8003,"old, both",tight,0.790331
+8003,"old, both",chains,0.941047
+8003,"old, both",loose,0.959761
+8003,"old, both",late,0.906375
+8003,"old, both",late loose,0.962122
+8003,"old, both",late tight,0.723768
+8003,"old, both",late chains,0.957275
+8003,new,base,0.881997
+8003,new,tight,0.789027
+8003,new,chains,0.942069
+8003,new,loose,0.963733
+8003,new,late,0.911497
+8003,new,late loose,0.960824
+8003,new,late tight,0.724528
+8003,new,late chains,0.956569
+8004,original,base,0.889981
+8004,original,tight,0.786193
+8004,original,chains,0.935257
+8004,original,loose,0.96041
+8004,original,late,0.872988
+8004,original,late loose,0.960916
+8004,original,late tight,0.717338
+8004,original,late chains,0.964984
+8004,old,base,0.892065
+8004,old,tight,0.787924
+8004,old,chains,0.935512
+8004,old,loose,0.959037
+8004,old,late,0.877457
+8004,old,late loose,0.963698
+8004,old,late tight,0.723746
+8004,old,late chains,0.965542
+8004,"old, old",base,0.893448
+8004,"old, old",tight,0.785661
+8004,"old, old",chains,0.936812
+8004,"old, old",loose,0.957869
+8004,"old, old",late,0.876634
+8004,"old, old",late loose,0.961223
+8004,"old, old",late tight,0.725346
+8004,"old, old",late chains,0.96564
+8004,"old, new",base,0.89483
+8004,"old, new",tight,0.788214
+8004,"old, new",chains,0.939391
+8004,"old, new",loose,0.955087
+8004,"old, new",late,0.879224
+8004,"old, new",late loose,0.963178
+8004,"old, new",late tight,0.720059
+8004,"old, new",late chains,0.965789
+8004,"old, both",base,0.896903
+8004,"old, both",tight,0.788481
+8004,"old, both",chains,0.937915
+8004,"old, both",loose,0.961046
+8004,"old, both",late,0.880577
+8004,"old, both",late loose,0.96031
+8004,"old, both",late tight,0.723152
+8004,"old, both",late chains,0.964968
+8004,new,base,0.896304
+8004,new,tight,0.788042
+8004,new,chains,0.937898
+8004,new,loose,0.963452
+8004,new,late,0.880612
+8004,new,late loose,0.962218
+8004,new,late tight,0.723603
+8004,new,late chains,0.966213
+8005,original,base,0.878025
+8005,original,tight,0.78616
+8005,original,chains,0.937987
+8005,original,loose,0.957756
+8005,original,late,0.872335
+8005,original,late loose,0.963425
+8005,original,late tight,0.72163
+8005,original,late chains,0.971314
+8005,old,base,0.884229
+8005,old,tight,0.787377
+8005,old,chains,0.940068
+8005,old,loose,0.96144
+8005,old,late,0.880549
+8005,old,late loose,0.965435
+8005,old,late tight,0.725823
+8005,old,late chains,0.969824
+8005,"old, old",base,0.886086
+8005,"old, old",tight,0.786068
+8005,"old, old",chains,0.938618
+8005,"old, old",loose,0.968913
+8005,"old, old",late,0.881739
+8005,"old, old",late loose,0.964352
+8005,"old, old",late tight,0.72074
+8005,"old, old",late chains,0.97139
+8005,"old, new",base,0.889114
+8005,"old, new",tight,0.788265
+8005,"old, new",chains,0.93975
+8005,"old, new",loose,0.9661
+8005,"old, new",late,0.880278
+8005,"old, new",late loose,0.96354
+8005,"old, new",late tight,0.724267
+8005,"old, new",late chains,0.971149
+8005,"old, both",base,0.88603
+8005,"old, both",tight,0.788522
+8005,"old, both",chains,0.940456
+8005,"old, both",loose,0.964069
+8005,"old, both",late,0.882011
+8005,"old, both",late loose,0.96519
+8005,"old, both",late tight,0.72629
+8005,"old, both",late chains,0.971462
+8005,new,base,0.885799
+8005,new,tight,0.78812
+8005,new,chains,0.939335
+8005,new,loose,0.960969
+8005,new,late,0.876645
+8005,new,late loose,0.962886
+8005,new,late tight,0.725859
+8005,new,late chains,0.971296
+8006,original,base,0.888599
+8006,original,tight,0.784837
+8006,original,chains,0.930982
+8006,original,loose,0.948991
+8006,original,late,0.878469
+8006,original,late loose,0.95245
+8006,original,late tight,0.711947
+8006,original,late chains,0.971162
+8006,old,base,0.886315
+8006,old,tight,0.785761
+8006,old,chains,0.934365
+8006,old,loose,0.958275
+8006,old,late,0.881772
+8006,old,late loose,0.949617
+8006,old,late tight,0.717933
+8006,old,late chains,0.970758
+8006,"old, old",base,0.889042
+8006,"old, old",tight,0.788259
+8006,"old, old",chains,0.934756
+8006,"old, old",loose,0.95802
+8006,"old, old",late,0.87888
+8006,"old, old",late loose,0.951598
+8006,"old, old",late tight,0.715279
+8006,"old, old",late chains,0.971267
+8006,"old, new",base,0.888761
+8006,"old, new",tight,0.785843
+8006,"old, new",chains,0.933307
+8006,"old, new",loose,0.954839
+8006,"old, new",late,0.88425
+8006,"old, new",late loose,0.953993
+8006,"old, new",late tight,0.716048
+8006,"old, new",late chains,0.970873
+8006,"old, both",base,0.889523
+8006,"old, both",tight,0.784937
+8006,"old, both",chains,0.934535
+8006,"old, both",loose,0.959822
+8006,"old, both",late,0.883239
+8006,"old, both",late loose,0.95414
+8006,"old, both",late tight,0.716382
+8006,"old, both",late chains,0.970989
+8006,new,base,0.889934
+8006,new,tight,0.78605
+8006,new,chains,0.934212
+8006,new,loose,0.955065
+8006,new,late,0.884147
+8006,new,late loose,0.953627
+8006,new,late tight,0.718023
+8006,new,late chains,0.97018
+8007,original,base,0.888019
+8007,original,tight,0.778347
+8007,original,chains,0.938028
+8007,original,loose,0.958845
+8007,original,late,0.893792
+8007,original,late loose,0.958134
+8007,original,late tight,0.730349
+8007,original,late chains,0.963776
+8007,old,base,0.890995
+8007,old,tight,0.780838
+8007,old,chains,0.938957
+8007,old,loose,0.958308
+8007,old,late,0.889621
+8007,old,late loose,0.957422
+8007,old,late tight,0.733261
+8007,old,late chains,0.963359
+8007,"old, old",base,0.890104
+8007,"old, old",tight,0.78066
+8007,"old, old",chains,0.937651
+8007,"old, old",loose,0.958364
+8007,"old, old",late,0.893428
+8007,"old, old",late loose,0.957266
+8007,"old, old",late tight,0.732111
+8007,"old, old",late chains,0.962109
+8007,"old, new",base,0.888557
+8007,"old, new",tight,0.779707
+8007,"old, new",chains,0.939273
+8007,"old, new",loose,0.963824
+8007,"old, new",late,0.895404
+8007,"old, new",late loose,0.959576
+8007,"old, new",late tight,0.733202
+8007,"old, new",late chains,0.96282
+8007,"old, both",base,0.890592
+8007,"old, both",tight,0.779282
+8007,"old, both",chains,0.938357
+8007,"old, both",loose,0.965922
+8007,"old, both",late,0.895334
+8007,"old, both",late loose,0.960893
+8007,"old, both",late tight,0.7319
+8007,"old, both",late chains,0.963201
+8007,new,base,0.884533
+8007,new,tight,0.778963
+8007,new,chains,0.938073
+8007,new,loose,0.967249
+8007,new,late,0.891444
+8007,new,late loose,0.959116
+8007,new,late tight,0.730302
+8007,new,late chains,0.962525
+8008,original,base,0.8921
+8008,original,tight,0.784957
+8008,original,chains,0.944287
+8008,original,loose,0.958333
+8008,original,late,0.895918
+8008,original,late loose,0.956912
+8008,original,late tight,0.724887
+8008,original,late chains,0.965792
+8008,old,base,0.892599
+8008,old,tight,0.787535
+8008,old,chains,0.946655
+8008,old,loose,0.964243
+8008,old,late,0.888543
+8008,old,late loose,0.957729
+8008,old,late tight,0.727008
+8008,old,late chains,0.966021
+8008,"old, old",base,0.892165
+8008,"old, old",tight,0.786931
+8008,"old, old",chains,0.945846
+8008,"old, old",loose,0.963733
+8008,"old, old",late,0.896149
+8008,"old, old",late loose,0.957477
+8008,"old, old",late tight,0.730094
+8008,"old, old",late chains,0.96529
+8008,"old, new",base,0.890408
+8008,"old, new",tight,0.787799
+8008,"old, new",chains,0.946801
+8008,"old, new",loose,0.963024
+8008,"old, new",late,0.894037
+8008,"old, new",late loose,0.959058
+8008,"old, new",late tight,0.726158
+8008,"old, new",late chains,0.96609
+8008,"old, both",base,0.898179
+8008,"old, both",tight,0.786435
+8008,"old, both",chains,0.94617
+8008,"old, both",loose,0.966596
+8008,"old, both",late,0.897286
+8008,"old, both",late loose,0.958573
+8008,"old, both",late tight,0.729121
+8008,"old, both",late chains,0.965735
+8008,new,base,0.890897
+8008,new,tight,0.788447
+8008,new,chains,0.941283
+8008,new,loose,0.963281
+8008,new,late,0.894735
+8008,new,late loose,0.956898
+8008,new,late tight,0.727598
+8008,new,late chains,0.964416
+8009,original,base,0.883302
+8009,original,tight,0.78221
+8009,original,chains,0.946
+8009,original,loose,0.953853
+8009,original,late,0.883983
+8009,original,late loose,0.957672
+8009,original,late tight,0.720925
+8009,original,late chains,0.963306
+8009,old,base,0.886586
+8009,old,tight,0.781366
+8009,old,chains,0.943446
+8009,old,loose,0.956656
+8009,old,late,0.887467
+8009,old,late loose,0.959176
+8009,old,late tight,0.722203
+8009,old,late chains,0.962635
+8009,"old, old",base,0.88936
+8009,"old, old",tight,0.781085
+8009,"old, old",chains,0.94602
+8009,"old, old",loose,0.961225
+8009,"old, old",late,0.887267
+8009,"old, old",late loose,0.961146
+8009,"old, old",late tight,0.72503
+8009,"old, old",late chains,0.962284
+8009,"old, new",base,0.890366
+8009,"old, new",tight,0.782548
+8009,"old, new",chains,0.946717
+8009,"old, new",loose,0.962801
+8009,"old, new",late,0.888815
+8009,"old, new",late loose,0.961487
+8009,"old, new",late tight,0.724205
+8009,"old, new",late chains,0.96225
+8009,"old, both",base,0.88815
+8009,"old, both",tight,0.782139
+8009,"old, both",chains,0.946145
+8009,"old, both",loose,0.958803
+8009,"old, both",late,0.88523
+8009,"old, both",late loose,0.960004
+8009,"old, both",late tight,0.719604
+8009,"old, both",late chains,0.962255
+8009,new,base,0.88675
+8009,new,tight,0.782605
+8009,new,chains,0.944967
+8009,new,loose,0.959521
+8009,new,late,0.884809
+8009,new,late loose,0.959299
+8009,new,late tight,0.724191
+8009,new,late chains,0.963394
+8010,original,base,0.885103
+8010,original,tight,0.786285
+8010,original,chains,0.934728
+8010,original,loose,0.958035
+8010,original,late,0.867247
+8010,original,late loose,0.960393
+8010,original,late tight,0.72712
+8010,original,late chains,0.961583
+8010,old,base,0.88294
+8010,old,tight,0.785329
+8010,old,chains,0.936713
+8010,old,loose,0.96021
+8010,old,late,0.871314
+8010,old,late loose,0.961463
+8010,old,late tight,0.723959
+8010,old,late chains,0.962313
+8010,"old, old",base,0.889585
+8010,"old, old",tight,0.788888
+8010,"old, old",chains,0.934984
+8010,"old, old",loose,0.958794
+8010,"old, old",late,0.873396
+8010,"old, old",late loose,0.963038
+8010,"old, old",late tight,0.725158
+8010,"old, old",late chains,0.961063
+8010,"old, new",base,0.88804
+8010,"old, new",tight,0.790003
+8010,"old, new",chains,0.935908
+8010,"old, new",loose,0.963994
+8010,"old, new",late,0.872451
+8010,"old, new",late loose,0.962081
+8010,"old, new",late tight,0.724074
+8010,"old, new",late chains,0.96001
+8010,"old, both",base,0.88773
+8010,"old, both",tight,0.789738
+8010,"old, both",chains,0.93543
+8010,"old, both",loose,0.961563
+8010,"old, both",late,0.873021
+8010,"old, both",late loose,0.962474
+8010,"old, both",late tight,0.727501
+8010,"old, both",late chains,0.962901
+8010,new,base,0.889776
+8010,new,tight,0.787695
+8010,new,chains,0.936326
+8010,new,loose,0.961461
+8010,new,late,0.872455
+8010,new,late loose,0.962459
+8010,new,late tight,0.725685
+8010,new,late chains,0.960412
+8011,original,base,0.885559
+8011,original,tight,0.78455
+8011,original,chains,0.943465
+8011,original,loose,0.959637
+8011,original,late,0.871884
+8011,original,late loose,0.956194
+8011,original,late tight,0.721699
+8011,original,late chains,0.955745
+8011,old,base,0.886625
+8011,old,tight,0.787614
+8011,old,chains,0.946054
+8011,old,loose,0.964031
+8011,old,late,0.879228
+8011,old,late loose,0.960156
+8011,old,late tight,0.723648
+8011,old,late chains,0.957169
+8011,"old, old",base,0.887832
+8011,"old, old",tight,0.787696
+8011,"old, old",chains,0.945047
+8011,"old, old",loose,0.959426
+8011,"old, old",late,0.879916
+8011,"old, old",late loose,0.959395
+8011,"old, old",late tight,0.723702
+8011,"old, old",late chains,0.957328
+8011,"old, new",base,0.882073
+8011,"old, new",tight,0.786491
+8011,"old, new",chains,0.943372
+8011,"old, new",loose,0.958966
+8011,"old, new",late,0.88153
+8011,"old, new",late loose,0.960358
+8011,"old, new",late tight,0.723883
+8011,"old, new",late chains,0.957737
+8011,"old, both",base,0.877636
+8011,"old, both",tight,0.787016
+8011,"old, both",chains,0.943295
+8011,"old, both",loose,0.962884
+8011,"old, both",late,0.878998
+8011,"old, both",late loose,0.960116
+8011,"old, both",late tight,0.721682
+8011,"old, both",late chains,0.957411
+8011,new,base,0.885702
+8011,new,tight,0.786161
+8011,new,chains,0.943727
+8011,new,loose,0.956196
+8011,new,late,0.878931
+8011,new,late loose,0.956627
+8011,new,late tight,0.723318
+8011,new,late chains,0.956617
+8012,original,base,0.884842
+8012,original,tight,0.787445
+8012,original,chains,0.943895
+8012,original,loose,0.953085
+8012,original,late,0.891906
+8012,original,late loose,0.952259
+8012,original,late tight,0.725108
+8012,original,late chains,0.973013
+8012,old,base,0.884424
+8012,old,tight,0.789434
+8012,old,chains,0.944391
+8012,old,loose,0.96299
+8012,old,late,0.890907
+8012,old,late loose,0.955661
+8012,old,late tight,0.728754
+8012,old,late chains,0.973126
+8012,"old, old",base,0.884621
+8012,"old, old",tight,0.787803
+8012,"old, old",chains,0.946571
+8012,"old, old",loose,0.96177
+8012,"old, old",late,0.892296
+8012,"old, old",late loose,0.957353
+8012,"old, old",late tight,0.730291
+8012,"old, old",late chains,0.972983
+8012,"old, new",base,0.887344
+8012,"old, new",tight,0.790034
+8012,"old, new",chains,0.946861
+8012,"old, new",loose,0.962206
+8012,"old, new",late,0.886922
+8012,"old, new",late loose,0.949677
+8012,"old, new",late tight,0.73139
+8012,"old, new",late chains,0.972405
+8012,"old, both",base,0.891181
+8012,"old, both",tight,0.789597
+8012,"old, both",chains,0.945174
+8012,"old, both",loose,0.961889
+8012,"old, both",late,0.89237
+8012,"old, both",late loose,0.956101
+8012,"old, both",late tight,0.729181
+8012,"old, both",late chains,0.972077
+8012,new,base,0.888188
+8012,new,tight,0.788204
+8012,new,chains,0.94416
+8012,new,loose,0.955979
+8012,new,late,0.887608
+8012,new,late loose,0.956848
+8012,new,late tight,0.729605
+8012,new,late chains,0.972705
+8013,original,base,0.884697
+8013,original,tight,0.784449
+8013,original,chains,0.94214
+8013,original,loose,0.958656
+8013,original,late,0.886935
+8013,original,late loose,0.946677
+8013,original,late tight,0.727186
+8013,original,late chains,0.960909
+8013,old,base,0.885427
+8013,old,tight,0.785429
+8013,old,chains,0.943303
+8013,old,loose,0.959918
+8013,old,late,0.887636
+8013,old,late loose,0.950981
+8013,old,late tight,0.730414
+8013,old,late chains,0.961818
+8013,"old, old",base,0.891409
+8013,"old, old",tight,0.785875
+8013,"old, old",chains,0.944068
+8013,"old, old",loose,0.962257
+8013,"old, old",late,0.891592
+8013,"old, old",late loose,0.951546
+8013,"old, old",late tight,0.728955
+8013,"old, old",late chains,0.961745
+8013,"old, new",base,0.889047
+8013,"old, new",tight,0.784494
+8013,"old, new",chains,0.943437
+8013,"old, new",loose,0.960013
+8013,"old, new",late,0.890769
+8013,"old, new",late loose,0.951117
+8013,"old, new",late tight,0.730854
+8013,"old, new",late chains,0.961823
+8013,"old, both",base,0.892778
+8013,"old, both",tight,0.785955
+8013,"old, both",chains,0.943056
+8013,"old, both",loose,0.956746
+8013,"old, both",late,0.887169
+8013,"old, both",late loose,0.952172
+8013,"old, both",late tight,0.732053
+8013,"old, both",late chains,0.961854
+8013,new,base,0.890541
+8013,new,tight,0.78423
+8013,new,chains,0.941862
+8013,new,loose,0.962193
+8013,new,late,0.893211
+8013,new,late loose,0.954649
+8013,new,late tight,0.732002
+8013,new,late chains,0.962131
+8014,original,base,0.892245
+8014,original,tight,0.785402
+8014,original,chains,0.937313
+8014,original,loose,0.966332
+8014,original,late,0.892465
+8014,original,late loose,0.955255
+8014,original,late tight,0.725395
+8014,original,late chains,0.963377
+8014,old,base,0.8925
+8014,old,tight,0.788274
+8014,old,chains,0.941508
+8014,old,loose,0.96589
+8014,old,late,0.895436
+8014,old,late loose,0.956401
+8014,old,late tight,0.724836
+8014,old,late chains,0.965965
+8014,"old, old",base,0.892779
+8014,"old, old",tight,0.787016
+8014,"old, old",chains,0.93998
+8014,"old, old",loose,0.96373
+8014,"old, old",late,0.897962
+8014,"old, old",late loose,0.956684
+8014,"old, old",late tight,0.72607
+8014,"old, old",late chains,0.966014
+8014,"old, new",base,0.888792
+8014,"old, new",tight,0.786524
+8014,"old, new",chains,0.93899
+8014,"old, new",loose,0.961237
+8014,"old, new",late,0.897892
+8014,"old, new",late loose,0.955095
+8014,"old, new",late tight,0.726576
+8014,"old, new",late chains,0.965468
+8014,"old, both",base,0.889466
+8014,"old, both",tight,0.786225
+8014,"old, both",chains,0.93917
+8014,"old, both",loose,0.964657
+8014,"old, both",late,0.898692
+8014,"old, both",late loose,0.956436
+8014,"old, both",late tight,0.725674
+8014,"old, both",late chains,0.966407
+8014,new,base,0.889922
+8014,new,tight,0.78642
+8014,new,chains,0.938031
+8014,new,loose,0.965361
+8014,new,late,0.89772
+8014,new,late loose,0.955127
+8014,new,late tight,0.723994
+8014,new,late chains,0.965258
+8015,original,base,0.891436
+8015,original,tight,0.786159
+8015,original,chains,0.946754
+8015,original,loose,0.967535
+8015,original,late,0.893086
+8015,original,late loose,0.951924
+8015,original,late tight,0.729329
+8015,original,late chains,0.965593
+8015,old,base,0.893358
+8015,old,tight,0.786566
+8015,old,chains,0.947958
+8015,old,loose,0.968377
+8015,old,late,0.895156
+8015,old,late loose,0.9516
+8015,old,late tight,0.729684
+8015,old,late chains,0.964874
+8015,"old, old",base,0.89632
+8015,"old, old",tight,0.782333
+8015,"old, old",chains,0.946681
+8015,"old, old",loose,0.962041
+8015,"old, old",late,0.896094
+8015,"old, old",late loose,0.953172
+8015,"old, old",late tight,0.727
+8015,"old, old",late chains,0.966033
+8015,"old, new",base,0.895802
+8015,"old, new",tight,0.786037
+8015,"old, new",chains,0.94735
+8015,"old, new",loose,0.962194
+8015,"old, new",late,0.897785
+8015,"old, new",late loose,0.950484
+8015,"old, new",late tight,0.730579
+8015,"old, new",late chains,0.966374
+8015,"old, both",base,0.895177
+8015,"old, both",tight,0.786489
+8015,"old, both",chains,0.946847
+8015,"old, both",loose,0.964593
+8015,"old, both",late,0.895068
+8015,"old, both",late loose,0.950412
+8015,"old, both",late tight,0.729757
+8015,"old, both",late chains,0.965954
+8015,new,base,0.894072
+8015,new,tight,0.785457
+8015,new,chains,0.947963
+8015,new,loose,0.962838
+8015,new,late,0.893443
+8015,new,late loose,0.951719
+8015,new,late tight,0.729327
+8015,new,late chains,0.966491
+8016,original,base,0.890802
+8016,original,tight,0.782467
+8016,original,chains,0.93354
+8016,original,loose,0.964903
+8016,original,late,0.896375
+8016,original,late loose,0.954656
+8016,original,late tight,0.720915
+8016,original,late chains,0.970729
+8016,old,base,0.900943
+8016,old,tight,0.782318
+8016,old,chains,0.934703
+8016,old,loose,0.962602
+8016,old,late,0.897862
+8016,old,late loose,0.956857
+8016,old,late tight,0.720869
+8016,old,late chains,0.970577
+8016,"old, old",base,0.899765
+8016,"old, old",tight,0.784904
+8016,"old, old",chains,0.938032
+8016,"old, old",loose,0.958944
+8016,"old, old",late,0.899954
+8016,"old, old",late loose,0.956797
+8016,"old, old",late tight,0.72099
+8016,"old, old",late chains,0.971597
+8016,"old, new",base,0.898181
+8016,"old, new",tight,0.785428
+8016,"old, new",chains,0.937357
+8016,"old, new",loose,0.963203
+8016,"old, new",late,0.896994
+8016,"old, new",late loose,0.957071
+8016,"old, new",late tight,0.722366
+8016,"old, new",late chains,0.970228
+8016,"old, both",base,0.897142
+8016,"old, both",tight,0.78283
+8016,"old, both",chains,0.938075
+8016,"old, both",loose,0.963808
+8016,"old, both",late,0.892994
+8016,"old, both",late loose,0.954216
+8016,"old, both",late tight,0.722715
+8016,"old, both",late chains,0.971361
+8016,new,base,0.898561
+8016,new,tight,0.784173
+8016,new,chains,0.937676
+8016,new,loose,0.961469
+8016,new,late,0.89479
+8016,new,late loose,0.957916
+8016,new,late tight,0.717756
+8016,new,late chains,0.970073
+8017,original,base,0.884561
+8017,original,tight,0.780158
+8017,original,chains,0.932125
+8017,original,loose,0.964799
+8017,original,late,0.881255
+8017,original,late loose,0.953338
+8017,original,late tight,0.724267
+8017,original,late chains,0.965406
+8017,old,base,0.889033
+8017,old,tight,0.783113
+8017,old,chains,0.93379
+8017,old,loose,0.967989
+8017,old,late,0.88127
+8017,old,late loose,0.955004
+8017,old,late tight,0.723424
+8017,old,late chains,0.966776
+8017,"old, old",base,0.891877
+8017,"old, old",tight,0.781951
+8017,"old, old",chains,0.937004
+8017,"old, old",loose,0.962189
+8017,"old, old",late,0.88717
+8017,"old, old",late loose,0.953542
+8017,"old, old",late tight,0.725226
+8017,"old, old",late chains,0.966361
+8017,"old, new",base,0.889183
+8017,"old, new",tight,0.781604
+8017,"old, new",chains,0.937209
+8017,"old, new",loose,0.966623
+8017,"old, new",late,0.884304
+8017,"old, new",late loose,0.95407
+8017,"old, new",late tight,0.725694
+8017,"old, new",late chains,0.965465
+8017,"old, both",base,0.888211
+8017,"old, both",tight,0.785344
+8017,"old, both",chains,0.93497
+8017,"old, both",loose,0.966312
+8017,"old, both",late,0.88283
+8017,"old, both",late loose,0.953399
+8017,"old, both",late tight,0.722266
+8017,"old, both",late chains,0.967107
+8017,new,base,0.893091
+8017,new,tight,0.784851
+8017,new,chains,0.93629
+8017,new,loose,0.963838
+8017,new,late,0.884319
+8017,new,late loose,0.952847
+8017,new,late tight,0.725033
+8017,new,late chains,0.966102
+8018,original,base,0.887646
+8018,original,tight,0.787977
+8018,original,chains,0.938271
+8018,original,loose,0.952287
+8018,original,late,0.88706
+8018,original,late loose,0.946145
+8018,original,late tight,0.721905
+8018,original,late chains,0.958433
+8018,old,base,0.886925
+8018,old,tight,0.784913
+8018,old,chains,0.94049
+8018,old,loose,0.964631
+8018,old,late,0.890011
+8018,old,late loose,0.948116
+8018,old,late tight,0.723561
+8018,old,late chains,0.959024
+8018,"old, old",base,0.889585
+8018,"old, old",tight,0.787198
+8018,"old, old",chains,0.940443
+8018,"old, old",loose,0.960757
+8018,"old, old",late,0.889704
+8018,"old, old",late loose,0.947271
+8018,"old, old",late tight,0.727471
+8018,"old, old",late chains,0.959088
+8018,"old, new",base,0.889275
+8018,"old, new",tight,0.78694
+8018,"old, new",chains,0.938737
+8018,"old, new",loose,0.965015
+8018,"old, new",late,0.890419
+8018,"old, new",late loose,0.9479
+8018,"old, new",late tight,0.72718
+8018,"old, new",late chains,0.959804
+8018,"old, both",base,0.882205
+8018,"old, both",tight,0.787969
+8018,"old, both",chains,0.940455
+8018,"old, both",loose,0.958341
+8018,"old, both",late,0.882014
+8018,"old, both",late loose,0.945751
+8018,"old, both",late tight,0.727398
+8018,"old, both",late chains,0.959018
+8018,new,base,0.890776
+8018,new,tight,0.787536
+8018,new,chains,0.93964
+8018,new,loose,0.963561
+8018,new,late,0.891116
+8018,new,late loose,0.948496
+8018,new,late tight,0.729242
+8018,new,late chains,0.959357
+8019,original,base,0.887891
+8019,original,tight,0.784611
+8019,original,chains,0.940117
+8019,original,loose,0.959463
+8019,original,late,0.88511
+8019,original,late loose,0.963625
+8019,original,late tight,0.726723
+8019,original,late chains,0.96256
+8019,old,base,0.883236
+8019,old,tight,0.784015
+8019,old,chains,0.94163
+8019,old,loose,0.966779
+8019,old,late,0.889762
+8019,old,late loose,0.964191
+8019,old,late tight,0.726744
+8019,old,late chains,0.963455
+8019,"old, old",base,0.885518
+8019,"old, old",tight,0.78498
+8019,"old, old",chains,0.94044
+8019,"old, old",loose,0.966017
+8019,"old, old",late,0.887183
+8019,"old, old",late loose,0.963377
+8019,"old, old",late tight,0.72706
+8019,"old, old",late chains,0.963821
+8019,"old, new",base,0.884821
+8019,"old, new",tight,0.78619
+8019,"old, new",chains,0.940202
+8019,"old, new",loose,0.964662
+8019,"old, new",late,0.890034
+8019,"old, new",late loose,0.961988
+8019,"old, new",late tight,0.730499
+8019,"old, new",late chains,0.963629
+8019,"old, both",base,0.884749
+8019,"old, both",tight,0.784091
+8019,"old, both",chains,0.939793
+8019,"old, both",loose,0.961945
+8019,"old, both",late,0.890119
+8019,"old, both",late loose,0.963533
+8019,"old, both",late tight,0.729719
+8019,"old, both",late chains,0.963641
+8019,new,base,0.887494
+8019,new,tight,0.78404
+8019,new,chains,0.940636
+8019,new,loose,0.965159
+8019,new,late,0.889065
+8019,new,late loose,0.961381
+8019,new,late tight,0.72816
+8019,new,late chains,0.96398
+8020,original,base,0.894535
+8020,original,tight,0.786291
+8020,original,chains,0.940406
+8020,original,loose,0.955895
+8020,original,late,0.893997
+8020,original,late loose,0.957399
+8020,original,late tight,0.721029
+8020,original,late chains,0.969488
+8020,old,base,0.890043
+8020,old,tight,0.788188
+8020,old,chains,0.940001
+8020,old,loose,0.963931
+8020,old,late,0.896073
+8020,old,late loose,0.962362
+8020,old,late tight,0.726084
+8020,old,late chains,0.970405
+8020,"old, old",base,0.891821
+8020,"old, old",tight,0.788615
+8020,"old, old",chains,0.940694
+8020,"old, old",loose,0.962236
+8020,"old, old",late,0.895864
+8020,"old, old",late loose,0.962088
+8020,"old, old",late tight,0.724112
+8020,"old, old",late chains,0.970302
+8020,"old, new",base,0.89356
+8020,"old, new",tight,0.788973
+8020,"old, new",chains,0.94071
+8020,"old, new",loose,0.958163
+8020,"old, new",late,0.898035
+8020,"old, new",late loose,0.961386
+8020,"old, new",late tight,0.724227
+8020,"old, new",late chains,0.969646
+8020,"old, both",base,0.89334
+8020,"old, both",tight,0.78913
+8020,"old, both",chains,0.940607
+8020,"old, both",loose,0.963128
+8020,"old, both",late,0.89488
+8020,"old, both",late loose,0.960896
+8020,"old, both",late tight,0.724768
+8020,"old, both",late chains,0.970025
+8020,new,base,0.891327
+8020,new,tight,0.789271
+8020,new,chains,0.941378
+8020,new,loose,0.966846
+8020,new,late,0.897582
+8020,new,late loose,0.961671
+8020,new,late tight,0.723927
+8020,new,late chains,0.969529
+8021,original,base,0.887656
+8021,original,tight,0.778976
+8021,original,chains,0.931598
+8021,original,loose,0.959675
+8021,original,late,0.901464
+8021,original,late loose,0.957848
+8021,original,late tight,0.726638
+8021,original,late chains,0.967383
+8021,old,base,0.892967
+8021,old,tight,0.780356
+8021,old,chains,0.931
+8021,old,loose,0.964445
+8021,old,late,0.899653
+8021,old,late loose,0.960379
+8021,old,late tight,0.729584
+8021,old,late chains,0.968021
+8021,"old, old",base,0.892689
+8021,"old, old",tight,0.780123
+8021,"old, old",chains,0.930423
+8021,"old, old",loose,0.961428
+8021,"old, old",late,0.899976
+8021,"old, old",late loose,0.960416
+8021,"old, old",late tight,0.729483
+8021,"old, old",late chains,0.96726
+8021,"old, new",base,0.895847
+8021,"old, new",tight,0.782617
+8021,"old, new",chains,0.930229
+8021,"old, new",loose,0.964018
+8021,"old, new",late,0.89986
+8021,"old, new",late loose,0.961573
+8021,"old, new",late tight,0.729451
+8021,"old, new",late chains,0.967586
+8021,"old, both",base,0.895621
+8021,"old, both",tight,0.782132
+8021,"old, both",chains,0.931289
+8021,"old, both",loose,0.962445
+8021,"old, both",late,0.900198
+8021,"old, both",late loose,0.960227
+8021,"old, both",late tight,0.73329
+8021,"old, both",late chains,0.966103
+8021,new,base,0.900105
+8021,new,tight,0.781492
+8021,new,chains,0.930449
+8021,new,loose,0.960495
+8021,new,late,0.901803
+8021,new,late loose,0.960462
+8021,new,late tight,0.728744
+8021,new,late chains,0.967065
+8022,original,base,0.878229
+8022,original,tight,0.788123
+8022,original,chains,0.952305
+8022,original,loose,0.960328
+8022,original,late,0.878892
+8022,original,late loose,0.959705
+8022,original,late tight,0.718212
+8022,original,late chains,0.9637
+8022,old,base,0.88552
+8022,old,tight,0.788595
+8022,old,chains,0.953592
+8022,old,loose,0.963052
+8022,old,late,0.884867
+8022,old,late loose,0.963618
+8022,old,late tight,0.723763
+8022,old,late chains,0.963514
+8022,"old, old",base,0.88657
+8022,"old, old",tight,0.784948
+8022,"old, old",chains,0.953363
+8022,"old, old",loose,0.96452
+8022,"old, old",late,0.886835
+8022,"old, old",late loose,0.963668
+8022,"old, old",late tight,0.721091
+8022,"old, old",late chains,0.964041
+8022,"old, new",base,0.885869
+8022,"old, new",tight,0.787915
+8022,"old, new",chains,0.952547
+8022,"old, new",loose,0.963104
+8022,"old, new",late,0.887032
+8022,"old, new",late loose,0.963939
+8022,"old, new",late tight,0.720372
+8022,"old, new",late chains,0.964304
+8022,"old, both",base,0.88675
+8022,"old, both",tight,0.789068
+8022,"old, both",chains,0.952582
+8022,"old, both",loose,0.965709
+8022,"old, both",late,0.887375
+8022,"old, both",late loose,0.963923
+8022,"old, both",late tight,0.722233
+8022,"old, both",late chains,0.963809
+8022,new,base,0.88395
+8022,new,tight,0.789146
+8022,new,chains,0.952276
+8022,new,loose,0.960746
+8022,new,late,0.883201
+8022,new,late loose,0.962016
+8022,new,late tight,0.721422
+8022,new,late chains,0.96422
+8023,original,base,0.884448
+8023,original,tight,0.785489
+8023,original,chains,0.941071
+8023,original,loose,0.961445
+8023,original,late,0.880981
+8023,original,late loose,0.956592
+8023,original,late tight,0.714329
+8023,original,late chains,0.963082
+8023,old,base,0.882354
+8023,old,tight,0.785995
+8023,old,chains,0.943533
+8023,old,loose,0.962718
+8023,old,late,0.889061
+8023,old,late loose,0.956374
+8023,old,late tight,0.717465
+8023,old,late chains,0.965342
+8023,"old, old",base,0.890739
+8023,"old, old",tight,0.785984
+8023,"old, old",chains,0.942753
+8023,"old, old",loose,0.961961
+8023,"old, old",late,0.891172
+8023,"old, old",late loose,0.955161
+8023,"old, old",late tight,0.716789
+8023,"old, old",late chains,0.964144
+8023,"old, new",base,0.889532
+8023,"old, new",tight,0.784993
+8023,"old, new",chains,0.943717
+8023,"old, new",loose,0.965599
+8023,"old, new",late,0.885626
+8023,"old, new",late loose,0.958851
+8023,"old, new",late tight,0.719086
+8023,"old, new",late chains,0.963509
+8023,"old, both",base,0.888323
+8023,"old, both",tight,0.785489
+8023,"old, both",chains,0.942471
+8023,"old, both",loose,0.957994
+8023,"old, both",late,0.887211
+8023,"old, both",late loose,0.958153
+8023,"old, both",late tight,0.717989
+8023,"old, both",late chains,0.963453
+8023,new,base,0.890337
+8023,new,tight,0.785118
+8023,new,chains,0.942066
+8023,new,loose,0.965689
+8023,new,late,0.890758
+8023,new,late loose,0.958998
+8023,new,late tight,0.719458
+8023,new,late chains,0.964153
+8024,original,base,0.891411
+8024,original,tight,0.7871
+8024,original,chains,0.937231
+8024,original,loose,0.959212
+8024,original,late,0.881158
+8024,original,late loose,0.962884
+8024,original,late tight,0.725452
+8024,original,late chains,0.967158
+8024,old,base,0.893649
+8024,old,tight,0.788162
+8024,old,chains,0.941799
+8024,old,loose,0.967607
+8024,old,late,0.887368
+8024,old,late loose,0.962305
+8024,old,late tight,0.72691
+8024,old,late chains,0.966892
+8024,"old, old",base,0.889695
+8024,"old, old",tight,0.787894
+8024,"old, old",chains,0.940144
+8024,"old, old",loose,0.962687
+8024,"old, old",late,0.890454
+8024,"old, old",late loose,0.963471
+8024,"old, old",late tight,0.726909
+8024,"old, old",late chains,0.967566
+8024,"old, new",base,0.884857
+8024,"old, new",tight,0.78764
+8024,"old, new",chains,0.94098
+8024,"old, new",loose,0.965202
+8024,"old, new",late,0.889845
+8024,"old, new",late loose,0.961409
+8024,"old, new",late tight,0.72874
+8024,"old, new",late chains,0.96712
+8024,"old, both",base,0.887839
+8024,"old, both",tight,0.786749
+8024,"old, both",chains,0.938845
+8024,"old, both",loose,0.961556
+8024,"old, both",late,0.887747
+8024,"old, both",late loose,0.963871
+8024,"old, both",late tight,0.72803
+8024,"old, both",late chains,0.967651
+8024,new,base,0.88718
+8024,new,tight,0.784695
+8024,new,chains,0.940231
+8024,new,loose,0.961011
+8024,new,late,0.889386
+8024,new,late loose,0.963445
+8024,new,late tight,0.723471
+8024,new,late chains,0.967882
+8025,original,base,0.890954
+8025,original,tight,0.785377
+8025,original,chains,0.942423
+8025,original,loose,0.956188
+8025,original,late,0.889704
+8025,original,late loose,0.953701
+8025,original,late tight,0.721501
+8025,original,late chains,0.966319
+8025,old,base,0.890031
+8025,old,tight,0.78648
+8025,old,chains,0.943117
+8025,old,loose,0.960775
+8025,old,late,0.895485
+8025,old,late loose,0.954646
+8025,old,late tight,0.724451
+8025,old,late chains,0.966567
+8025,"old, old",base,0.890028
+8025,"old, old",tight,0.785678
+8025,"old, old",chains,0.943185
+8025,"old, old",loose,0.964723
+8025,"old, old",late,0.894212
+8025,"old, old",late loose,0.95482
+8025,"old, old",late tight,0.723535
+8025,"old, old",late chains,0.96684
+8025,"old, new",base,0.884872
+8025,"old, new",tight,0.786188
+8025,"old, new",chains,0.942539
+8025,"old, new",loose,0.962844
+8025,"old, new",late,0.890466
+8025,"old, new",late loose,0.955167
+8025,"old, new",late tight,0.72178
+8025,"old, new",late chains,0.966433
+8025,"old, both",base,0.889779
+8025,"old, both",tight,0.786103
+8025,"old, both",chains,0.943098
+8025,"old, both",loose,0.960437
+8025,"old, both",late,0.894134
+8025,"old, both",late loose,0.954598
+8025,"old, both",late tight,0.723046
+8025,"old, both",late chains,0.967151
+8025,new,base,0.883314
+8025,new,tight,0.786883
+8025,new,chains,0.941882
+8025,new,loose,0.959569
+8025,new,late,0.892404
+8025,new,late loose,0.954557
+8025,new,late tight,0.721181
+8025,new,late chains,0.965647
+8026,original,base,0.891278
+8026,original,tight,0.780814
+8026,original,chains,0.935305
+8026,original,loose,0.965888
+8026,original,late,0.87525
+8026,original,late loose,0.958416
+8026,original,late tight,0.730397
+8026,original,late chains,0.958872
+8026,old,base,0.893403
+8026,old,tight,0.777866
+8026,old,chains,0.935402
+8026,old,loose,0.960285
+8026,old,late,0.875405
+8026,old,late loose,0.957226
+8026,old,late tight,0.73074
+8026,old,late chains,0.961059
+8026,"old, old",base,0.892895
+8026,"old, old",tight,0.780715
+8026,"old, old",chains,0.93691
+8026,"old, old",loose,0.968074
+8026,"old, old",late,0.879011
+8026,"old, old",late loose,0.959516
+8026,"old, old",late tight,0.732832
+8026,"old, old",late chains,0.959576
+8026,"old, new",base,0.894312
+8026,"old, new",tight,0.781766
+8026,"old, new",chains,0.936803
+8026,"old, new",loose,0.965945
+8026,"old, new",late,0.881027
+8026,"old, new",late loose,0.96211
+8026,"old, new",late tight,0.732595
+8026,"old, new",late chains,0.959095
+8026,"old, both",base,0.892104
+8026,"old, both",tight,0.780643
+8026,"old, both",chains,0.936713
+8026,"old, both",loose,0.963643
+8026,"old, both",late,0.881711
+8026,"old, both",late loose,0.961626
+8026,"old, both",late tight,0.733074
+8026,"old, both",late chains,0.95997
+8026,new,base,0.891248
+8026,new,tight,0.780969
+8026,new,chains,0.935972
+8026,new,loose,0.967997
+8026,new,late,0.877314
+8026,new,late loose,0.958735
+8026,new,late tight,0.731872
+8026,new,late chains,0.959889
+8027,original,base,0.876722
+8027,original,tight,0.782913
+8027,original,chains,0.953847
+8027,original,loose,0.953971
+8027,original,late,0.863624
+8027,original,late loose,0.955705
+8027,original,late tight,0.716874
+8027,original,late chains,0.965429
+8027,old,base,0.887427
+8027,old,tight,0.784522
+8027,old,chains,0.952769
+8027,old,loose,0.965363
+8027,old,late,0.867287
+8027,old,late loose,0.95835
+8027,old,late tight,0.720062
+8027,old,late chains,0.965258
+8027,"old, old",base,0.882966
+8027,"old, old",tight,0.784918
+8027,"old, old",chains,0.954983
+8027,"old, old",loose,0.966694
+8027,"old, old",late,0.870576
+8027,"old, old",late loose,0.959988
+8027,"old, old",late tight,0.722536
+8027,"old, old",late chains,0.965958
+8027,"old, new",base,0.883073
+8027,"old, new",tight,0.784929
+8027,"old, new",chains,0.953403
+8027,"old, new",loose,0.961793
+8027,"old, new",late,0.867109
+8027,"old, new",late loose,0.959328
+8027,"old, new",late tight,0.721138
+8027,"old, new",late chains,0.965056
+8027,"old, both",base,0.881096
+8027,"old, both",tight,0.785874
+8027,"old, both",chains,0.955016
+8027,"old, both",loose,0.965294
+8027,"old, both",late,0.870892
+8027,"old, both",late loose,0.960001
+8027,"old, both",late tight,0.721734
+8027,"old, both",late chains,0.966066
+8027,new,base,0.884067
+8027,new,tight,0.784988
+8027,new,chains,0.95436
+8027,new,loose,0.961844
+8027,new,late,0.869883
+8027,new,late loose,0.959673
+8027,new,late tight,0.719162
+8027,new,late chains,0.963742
+8028,original,base,0.881395
+8028,original,tight,0.787503
+8028,original,chains,0.938776
+8028,original,loose,0.960612
+8028,original,late,0.856152
+8028,original,late loose,0.950942
+8028,original,late tight,0.731189
+8028,original,late chains,0.957065
+8028,old,base,0.894577
+8028,old,tight,0.786803
+8028,old,chains,0.938418
+8028,old,loose,0.959956
+8028,old,late,0.866185
+8028,old,late loose,0.952729
+8028,old,late tight,0.729522
+8028,old,late chains,0.959392
+8028,"old, old",base,0.886798
+8028,"old, old",tight,0.784746
+8028,"old, old",chains,0.939573
+8028,"old, old",loose,0.961411
+8028,"old, old",late,0.863404
+8028,"old, old",late loose,0.952339
+8028,"old, old",late tight,0.73352
+8028,"old, old",late chains,0.960146
+8028,"old, new",base,0.889497
+8028,"old, new",tight,0.785098
+8028,"old, new",chains,0.94035
+8028,"old, new",loose,0.960248
+8028,"old, new",late,0.862822
+8028,"old, new",late loose,0.954594
+8028,"old, new",late tight,0.733488
+8028,"old, new",late chains,0.959663
+8028,"old, both",base,0.894948
+8028,"old, both",tight,0.784973
+8028,"old, both",chains,0.938889
+8028,"old, both",loose,0.963346
+8028,"old, both",late,0.866226
+8028,"old, both",late loose,0.952239
+8028,"old, both",late tight,0.732074
+8028,"old, both",late chains,0.957463
+8028,new,base,0.892637
+8028,new,tight,0.787028
+8028,new,chains,0.941023
+8028,new,loose,0.964709
+8028,new,late,0.864114
+8028,new,late loose,0.953377
+8028,new,late tight,0.730553
+8028,new,late chains,0.959467
+8029,original,base,0.891905
+8029,original,tight,0.780305
+8029,original,chains,0.933897
+8029,original,loose,0.9618
+8029,original,late,0.89516
+8029,original,late loose,0.947216
+8029,original,late tight,0.722742
+8029,original,late chains,0.965737
+8029,old,base,0.893266
+8029,old,tight,0.781926
+8029,old,chains,0.934944
+8029,old,loose,0.9663
+8029,old,late,0.89756
+8029,old,late loose,0.947989
+8029,old,late tight,0.727681
+8029,old,late chains,0.965254
+8029,"old, old",base,0.891111
+8029,"old, old",tight,0.781999
+8029,"old, old",chains,0.936249
+8029,"old, old",loose,0.963409
+8029,"old, old",late,0.897608
+8029,"old, old",late loose,0.951407
+8029,"old, old",late tight,0.725217
+8029,"old, old",late chains,0.966705
+8029,"old, new",base,0.893125
+8029,"old, new",tight,0.78171
+8029,"old, new",chains,0.936067
+8029,"old, new",loose,0.960839
+8029,"old, new",late,0.895821
+8029,"old, new",late loose,0.953575
+8029,"old, new",late tight,0.728035
+8029,"old, new",late chains,0.966597
+8029,"old, both",base,0.8917
+8029,"old, both",tight,0.781159
+8029,"old, both",chains,0.934801
+8029,"old, both",loose,0.967006
+8029,"old, both",late,0.895704
+8029,"old, both",late loose,0.952213
+8029,"old, both",late tight,0.728343
+8029,"old, both",late chains,0.966106
+8029,new,base,0.897632
+8029,new,tight,0.782169
+8029,new,chains,0.934849
+8029,new,loose,0.96376
+8029,new,late,0.898965
+8029,new,late loose,0.951307
+8029,new,late tight,0.727504
+8029,new,late chains,0.965616
+8030,original,base,0.896735
+8030,original,tight,0.786745
+8030,original,chains,0.940881
+8030,original,loose,0.963242
+8030,original,late,0.878725
+8030,original,late loose,0.959115
+8030,original,late tight,0.725741
+8030,original,late chains,0.964328
+8030,old,base,0.897549
+8030,old,tight,0.787419
+8030,old,chains,0.943248
+8030,old,loose,0.962237
+8030,old,late,0.878948
+8030,old,late loose,0.957884
+8030,old,late tight,0.725947
+8030,old,late chains,0.963968
+8030,"old, old",base,0.900727
+8030,"old, old",tight,0.790644
+8030,"old, old",chains,0.941691
+8030,"old, old",loose,0.959678
+8030,"old, old",late,0.876022
+8030,"old, old",late loose,0.962146
+8030,"old, old",late tight,0.726605
+8030,"old, old",late chains,0.964362
+8030,"old, new",base,0.894104
+8030,"old, new",tight,0.788935
+8030,"old, new",chains,0.944636
+8030,"old, new",loose,0.965526
+8030,"old, new",late,0.878489
+8030,"old, new",late loose,0.962372
+8030,"old, new",late tight,0.727521
+8030,"old, new",late chains,0.964649
+8030,"old, both",base,0.900448
+8030,"old, both",tight,0.790242
+8030,"old, both",chains,0.942232
+8030,"old, both",loose,0.964615
+8030,"old, both",late,0.876829
+8030,"old, both",late loose,0.961436
+8030,"old, both",late tight,0.725567
+8030,"old, both",late chains,0.964199
+8030,new,base,0.902038
+8030,new,tight,0.788978
+8030,new,chains,0.941497
+8030,new,loose,0.957802
+8030,new,late,0.876733
+8030,new,late loose,0.959841
+8030,new,late tight,0.727864
+8030,new,late chains,0.965358
+8031,original,base,0.892194
+8031,original,tight,0.783873
+8031,original,chains,0.939418
+8031,original,loose,0.95953
+8031,original,late,0.871954
+8031,original,late loose,0.970812
+8031,original,late tight,0.717139
+8031,original,late chains,0.952047
+8031,old,base,0.898418
+8031,old,tight,0.783581
+8031,old,chains,0.942274
+8031,old,loose,0.967697
+8031,old,late,0.87597
+8031,old,late loose,0.970009
+8031,old,late tight,0.720211
+8031,old,late chains,0.954495
+8031,"old, old",base,0.898625
+8031,"old, old",tight,0.785526
+8031,"old, old",chains,0.941325
+8031,"old, old",loose,0.963771
+8031,"old, old",late,0.872995
+8031,"old, old",late loose,0.97184
+8031,"old, old",late tight,0.718204
+8031,"old, old",late chains,0.953776
+8031,"old, new",base,0.892609
+8031,"old, new",tight,0.784516
+8031,"old, new",chains,0.941196
+8031,"old, new",loose,0.966804
+8031,"old, new",late,0.876438
+8031,"old, new",late loose,0.971442
+8031,"old, new",late tight,0.720533
+8031,"old, new",late chains,0.954559
+8031,"old, both",base,0.896973
+8031,"old, both",tight,0.786209
+8031,"old, both",chains,0.941603
+8031,"old, both",loose,0.968096
+8031,"old, both",late,0.877412
+8031,"old, both",late loose,0.97061
+8031,"old, both",late tight,0.720455
+8031,"old, both",late chains,0.953665
+8031,new,base,0.896656
+8031,new,tight,0.786134
+8031,new,chains,0.939447
+8031,new,loose,0.966565
+8031,new,late,0.875995
+8031,new,late loose,0.971094
+8031,new,late tight,0.720825
+8031,new,late chains,0.954316
+8032,original,base,0.88945
+8032,original,tight,0.777388
+8032,original,chains,0.940531
+8032,original,loose,0.958872
+8032,original,late,0.863906
+8032,original,late loose,0.954548
+8032,original,late tight,0.716578
+8032,original,late chains,0.965426
+8032,old,base,0.889377
+8032,old,tight,0.77903
+8032,old,chains,0.941738
+8032,old,loose,0.961021
+8032,old,late,0.870324
+8032,old,late loose,0.956726
+8032,old,late tight,0.718585
+8032,old,late chains,0.966089
+8032,"old, old",base,0.886086
+8032,"old, old",tight,0.778975
+8032,"old, old",chains,0.940925
+8032,"old, old",loose,0.958892
+8032,"old, old",late,0.875124
+8032,"old, old",late loose,0.957461
+8032,"old, old",late tight,0.720567
+8032,"old, old",late chains,0.965824
+8032,"old, new",base,0.889956
+8032,"old, new",tight,0.778799
+8032,"old, new",chains,0.94127
+8032,"old, new",loose,0.962907
+8032,"old, new",late,0.867986
+8032,"old, new",late loose,0.95839
+8032,"old, new",late tight,0.722025
+8032,"old, new",late chains,0.966051
+8032,"old, both",base,0.893785
+8032,"old, both",tight,0.780477
+8032,"old, both",chains,0.94071
+8032,"old, both",loose,0.962595
+8032,"old, both",late,0.874261
+8032,"old, both",late loose,0.959098
+8032,"old, both",late tight,0.720982
+8032,"old, both",late chains,0.965594
+8032,new,base,0.886926
+8032,new,tight,0.779269
+8032,new,chains,0.942286
+8032,new,loose,0.965319
+8032,new,late,0.871075
+8032,new,late loose,0.955748
+8032,new,late tight,0.720772
+8032,new,late chains,0.966935
+8033,original,base,0.885833
+8033,original,tight,0.78182
+8033,original,chains,0.94346
+8033,original,loose,0.956422
+8033,original,late,0.869836
+8033,original,late loose,0.964048
+8033,original,late tight,0.721442
+8033,original,late chains,0.958013
+8033,old,base,0.892651
+8033,old,tight,0.782752
+8033,old,chains,0.945448
+8033,old,loose,0.958281
+8033,old,late,0.872246
+8033,old,late loose,0.964818
+8033,old,late tight,0.727018
+8033,old,late chains,0.956945
+8033,"old, old",base,0.888098
+8033,"old, old",tight,0.780295
+8033,"old, old",chains,0.945523
+8033,"old, old",loose,0.96113
+8033,"old, old",late,0.872341
+8033,"old, old",late loose,0.965737
+8033,"old, old",late tight,0.72516
+8033,"old, old",late chains,0.958579
+8033,"old, new",base,0.892102
+8033,"old, new",tight,0.782067
+8033,"old, new",chains,0.946378
+8033,"old, new",loose,0.953478
+8033,"old, new",late,0.876809
+8033,"old, new",late loose,0.966232
+8033,"old, new",late tight,0.726209
+8033,"old, new",late chains,0.958582
+8033,"old, both",base,0.889831
+8033,"old, both",tight,0.782692
+8033,"old, both",chains,0.947417
+8033,"old, both",loose,0.955525
+8033,"old, both",late,0.875086
+8033,"old, both",late loose,0.96549
+8033,"old, both",late tight,0.726949
+8033,"old, both",late chains,0.957446
+8033,new,base,0.892188
+8033,new,tight,0.782528
+8033,new,chains,0.94635
+8033,new,loose,0.961576
+8033,new,late,0.873899
+8033,new,late loose,0.965958
+8033,new,late tight,0.726686
+8033,new,late chains,0.958078
+8034,original,base,0.880775
+8034,original,tight,0.789482
+8034,original,chains,0.936465
+8034,original,loose,0.95699
+8034,original,late,0.882913
+8034,original,late loose,0.961153
+8034,original,late tight,0.720461
+8034,original,late chains,0.970078
+8034,old,base,0.884105
+8034,old,tight,0.791012
+8034,old,chains,0.935161
+8034,old,loose,0.966043
+8034,old,late,0.888143
+8034,old,late loose,0.960519
+8034,old,late tight,0.725439
+8034,old,late chains,0.969073
+8034,"old, old",base,0.886655
+8034,"old, old",tight,0.792404
+8034,"old, old",chains,0.935351
+8034,"old, old",loose,0.963395
+8034,"old, old",late,0.888603
+8034,"old, old",late loose,0.961957
+8034,"old, old",late tight,0.724806
+8034,"old, old",late chains,0.968875
+8034,"old, new",base,0.882178
+8034,"old, new",tight,0.791801
+8034,"old, new",chains,0.936282
+8034,"old, new",loose,0.965488
+8034,"old, new",late,0.882662
+8034,"old, new",late loose,0.960756
+8034,"old, new",late tight,0.723487
+8034,"old, new",late chains,0.969017
+8034,"old, both",base,0.88473
+8034,"old, both",tight,0.79084
+8034,"old, both",chains,0.935397
+8034,"old, both",loose,0.963777
+8034,"old, both",late,0.885151
+8034,"old, both",late loose,0.959725
+8034,"old, both",late tight,0.725165
+8034,"old, both",late chains,0.968873
+8034,new,base,0.879657
+8034,new,tight,0.789731
+8034,new,chains,0.936155
+8034,new,loose,0.961764
+8034,new,late,0.887662
+8034,new,late loose,0.961459
+8034,new,late tight,0.723843
+8034,new,late chains,0.969892
+8035,original,base,0.882606
+8035,original,tight,0.784783
+8035,original,chains,0.934286
+8035,original,loose,0.955406
+8035,original,late,0.884329
+8035,original,late loose,0.957381
+8035,original,late tight,0.722727
+8035,original,late chains,0.963762
+8035,old,base,0.889173
+8035,old,tight,0.786468
+8035,old,chains,0.933524
+8035,old,loose,0.96106
+8035,old,late,0.89199
+8035,old,late loose,0.961023
+8035,old,late tight,0.726058
+8035,old,late chains,0.964375
+8035,"old, old",base,0.89313
+8035,"old, old",tight,0.78799
+8035,"old, old",chains,0.936171
+8035,"old, old",loose,0.956921
+8035,"old, old",late,0.885526
+8035,"old, old",late loose,0.961618
+8035,"old, old",late tight,0.724701
+8035,"old, old",late chains,0.964796
+8035,"old, new",base,0.891895
+8035,"old, new",tight,0.787586
+8035,"old, new",chains,0.93348
+8035,"old, new",loose,0.963138
+8035,"old, new",late,0.885577
+8035,"old, new",late loose,0.959588
+8035,"old, new",late tight,0.723273
+8035,"old, new",late chains,0.963631
+8035,"old, both",base,0.889518
+8035,"old, both",tight,0.788766
+8035,"old, both",chains,0.936159
+8035,"old, both",loose,0.958746
+8035,"old, both",late,0.892037
+8035,"old, both",late loose,0.960788
+8035,"old, both",late tight,0.724885
+8035,"old, both",late chains,0.965204
+8035,new,base,0.885438
+8035,new,tight,0.78766
+8035,new,chains,0.936016
+8035,new,loose,0.962237
+8035,new,late,0.888936
+8035,new,late loose,0.959338
+8035,new,late tight,0.726667
+8035,new,late chains,0.964847
+8036,original,base,0.880194
+8036,original,tight,0.783952
+8036,original,chains,0.939093
+8036,original,loose,0.960141
+8036,original,late,0.877266
+8036,original,late loose,0.960789
+8036,original,late tight,0.720996
+8036,original,late chains,0.957396
+8036,old,base,0.885626
+8036,old,tight,0.786003
+8036,old,chains,0.939981
+8036,old,loose,0.962313
+8036,old,late,0.881587
+8036,old,late loose,0.958405
+8036,old,late tight,0.72124
+8036,old,late chains,0.95792
+8036,"old, old",base,0.882593
+8036,"old, old",tight,0.786529
+8036,"old, old",chains,0.938182
+8036,"old, old",loose,0.9597
+8036,"old, old",late,0.879188
+8036,"old, old",late loose,0.958874
+8036,"old, old",late tight,0.719231
+8036,"old, old",late chains,0.957797
+8036,"old, new",base,0.884821
+8036,"old, new",tight,0.785708
+8036,"old, new",chains,0.938012
+8036,"old, new",loose,0.96504
+8036,"old, new",late,0.88398
+8036,"old, new",late loose,0.960155
+8036,"old, new",late tight,0.720209
+8036,"old, new",late chains,0.958682
+8036,"old, both",base,0.886524
+8036,"old, both",tight,0.784488
+8036,"old, both",chains,0.938183
+8036,"old, both",loose,0.957795
+8036,"old, both",late,0.884547
+8036,"old, both",late loose,0.959998
+8036,"old, both",late tight,0.7179
+8036,"old, both",late chains,0.956083
+8036,new,base,0.885815
+8036,new,tight,0.782281
+8036,new,chains,0.940738
+8036,new,loose,0.960494
+8036,new,late,0.882759
+8036,new,late loose,0.959107
+8036,new,late tight,0.720056
+8036,new,late chains,0.957348
+8037,original,base,0.891065
+8037,original,tight,0.782389
+8037,original,chains,0.936441
+8037,original,loose,0.956951
+8037,original,late,0.883801
+8037,original,late loose,0.962645
+8037,original,late tight,0.72474
+8037,original,late chains,0.962117
+8037,old,base,0.897809
+8037,old,tight,0.783733
+8037,old,chains,0.938315
+8037,old,loose,0.962777
+8037,old,late,0.887278
+8037,old,late loose,0.96327
+8037,old,late tight,0.725441
+8037,old,late chains,0.962165
+8037,"old, old",base,0.888629
+8037,"old, old",tight,0.784923
+8037,"old, old",chains,0.939062
+8037,"old, old",loose,0.966742
+8037,"old, old",late,0.887491
+8037,"old, old",late loose,0.963717
+8037,"old, old",late tight,0.726767
+8037,"old, old",late chains,0.962722
+8037,"old, new",base,0.895602
+8037,"old, new",tight,0.784397
+8037,"old, new",chains,0.939716
+8037,"old, new",loose,0.966611
+8037,"old, new",late,0.88194
+8037,"old, new",late loose,0.961262
+8037,"old, new",late tight,0.726317
+8037,"old, new",late chains,0.963639
+8037,"old, both",base,0.892907
+8037,"old, both",tight,0.78431
+8037,"old, both",chains,0.939342
+8037,"old, both",loose,0.966636
+8037,"old, both",late,0.882301
+8037,"old, both",late loose,0.964006
+8037,"old, both",late tight,0.727064
+8037,"old, both",late chains,0.962237
+8037,new,base,0.899997
+8037,new,tight,0.786163
+8037,new,chains,0.937722
+8037,new,loose,0.966039
+8037,new,late,0.885305
+8037,new,late loose,0.963222
+8037,new,late tight,0.726426
+8037,new,late chains,0.96299
+8038,original,base,0.876707
+8038,original,tight,0.787707
+8038,original,chains,0.936008
+8038,original,loose,0.964307
+8038,original,late,0.878784
+8038,original,late loose,0.95229
+8038,original,late tight,0.734614
+8038,original,late chains,0.962298
+8038,old,base,0.88663
+8038,old,tight,0.789415
+8038,old,chains,0.936311
+8038,old,loose,0.967198
+8038,old,late,0.884567
+8038,old,late loose,0.95673
+8038,old,late tight,0.736004
+8038,old,late chains,0.964398
+8038,"old, old",base,0.886699
+8038,"old, old",tight,0.789624
+8038,"old, old",chains,0.936995
+8038,"old, old",loose,0.963267
+8038,"old, old",late,0.880993
+8038,"old, old",late loose,0.957395
+8038,"old, old",late tight,0.736849
+8038,"old, old",late chains,0.964395
+8038,"old, new",base,0.885593
+8038,"old, new",tight,0.787629
+8038,"old, new",chains,0.93505
+8038,"old, new",loose,0.963561
+8038,"old, new",late,0.884794
+8038,"old, new",late loose,0.954091
+8038,"old, new",late tight,0.736594
+8038,"old, new",late chains,0.965437
+8038,"old, both",base,0.886075
+8038,"old, both",tight,0.787041
+8038,"old, both",chains,0.93578
+8038,"old, both",loose,0.963255
+8038,"old, both",late,0.883197
+8038,"old, both",late loose,0.955373
+8038,"old, both",late tight,0.734726
+8038,"old, both",late chains,0.965338
+8038,new,base,0.88675
+8038,new,tight,0.787241
+8038,new,chains,0.937715
+8038,new,loose,0.969856
+8038,new,late,0.881902
+8038,new,late loose,0.955019
+8038,new,late tight,0.735055
+8038,new,late chains,0.965031
+8039,original,base,0.895155
+8039,original,tight,0.781114
+8039,original,chains,0.945908
+8039,original,loose,0.955885
+8039,original,late,0.881733
+8039,original,late loose,0.953979
+8039,original,late tight,0.719194
+8039,original,late chains,0.971081
+8039,old,base,0.893645
+8039,old,tight,0.782004
+8039,old,chains,0.945896
+8039,old,loose,0.965635
+8039,old,late,0.881918
+8039,old,late loose,0.958035
+8039,old,late tight,0.724948
+8039,old,late chains,0.969613
+8039,"old, old",base,0.894515
+8039,"old, old",tight,0.781429
+8039,"old, old",chains,0.947672
+8039,"old, old",loose,0.961042
+8039,"old, old",late,0.887791
+8039,"old, old",late loose,0.956917
+8039,"old, old",late tight,0.722321
+8039,"old, old",late chains,0.970011
+8039,"old, new",base,0.896344
+8039,"old, new",tight,0.782121
+8039,"old, new",chains,0.947327
+8039,"old, new",loose,0.963344
+8039,"old, new",late,0.885835
+8039,"old, new",late loose,0.957735
+8039,"old, new",late tight,0.725329
+8039,"old, new",late chains,0.971127
+8039,"old, both",base,0.890897
+8039,"old, both",tight,0.781697
+8039,"old, both",chains,0.947841
+8039,"old, both",loose,0.963986
+8039,"old, both",late,0.887621
+8039,"old, both",late loose,0.956253
+8039,"old, both",late tight,0.722691
+8039,"old, both",late chains,0.97082
+8039,new,base,0.895817
+8039,new,tight,0.780352
+8039,new,chains,0.947137
+8039,new,loose,0.957402
+8039,new,late,0.883435
+8039,new,late loose,0.95848
+8039,new,late tight,0.723048
+8039,new,late chains,0.970621
+8040,original,base,0.897748
+8040,original,tight,0.783063
+8040,original,chains,0.946853
+8040,original,loose,0.963004
+8040,original,late,0.870299
+8040,original,late loose,0.963366
+8040,original,late tight,0.71719
+8040,original,late chains,0.962021
+8040,old,base,0.893583
+8040,old,tight,0.782044
+8040,old,chains,0.947354
+8040,old,loose,0.963663
+8040,old,late,0.879212
+8040,old,late loose,0.962626
+8040,old,late tight,0.721489
+8040,old,late chains,0.96356
+8040,"old, old",base,0.894256
+8040,"old, old",tight,0.782705
+8040,"old, old",chains,0.947978
+8040,"old, old",loose,0.965383
+8040,"old, old",late,0.878845
+8040,"old, old",late loose,0.961712
+8040,"old, old",late tight,0.721988
+8040,"old, old",late chains,0.963727
+8040,"old, new",base,0.900179
+8040,"old, new",tight,0.783308
+8040,"old, new",chains,0.948655
+8040,"old, new",loose,0.964634
+8040,"old, new",late,0.878943
+8040,"old, new",late loose,0.964733
+8040,"old, new",late tight,0.720921
+8040,"old, new",late chains,0.963731
+8040,"old, both",base,0.898027
+8040,"old, both",tight,0.783796
+8040,"old, both",chains,0.948536
+8040,"old, both",loose,0.960878
+8040,"old, both",late,0.879157
+8040,"old, both",late loose,0.965036
+8040,"old, both",late tight,0.721516
+8040,"old, both",late chains,0.96406
+8040,new,base,0.894081
+8040,new,tight,0.784177
+8040,new,chains,0.948533
+8040,new,loose,0.962647
+8040,new,late,0.876982
+8040,new,late loose,0.96354
+8040,new,late tight,0.71588
+8040,new,late chains,0.964
+8041,original,base,0.880527
+8041,original,tight,0.784276
+8041,original,chains,0.946616
+8041,original,loose,0.956233
+8041,original,late,0.880489
+8041,original,late loose,0.957641
+8041,original,late tight,0.724465
+8041,original,late chains,0.965383
+8041,old,base,0.884661
+8041,old,tight,0.785401
+8041,old,chains,0.947336
+8041,old,loose,0.964309
+8041,old,late,0.876399
+8041,old,late loose,0.95824
+8041,old,late tight,0.726877
+8041,old,late chains,0.9661
+8041,"old, old",base,0.883306
+8041,"old, old",tight,0.785672
+8041,"old, old",chains,0.947767
+8041,"old, old",loose,0.960757
+8041,"old, old",late,0.8768
+8041,"old, old",late loose,0.958553
+8041,"old, old",late tight,0.726006
+8041,"old, old",late chains,0.965861
+8041,"old, new",base,0.8809
+8041,"old, new",tight,0.785485
+8041,"old, new",chains,0.948676
+8041,"old, new",loose,0.964749
+8041,"old, new",late,0.877979
+8041,"old, new",late loose,0.957068
+8041,"old, new",late tight,0.728785
+8041,"old, new",late chains,0.96715
+8041,"old, both",base,0.881373
+8041,"old, both",tight,0.785576
+8041,"old, both",chains,0.947804
+8041,"old, both",loose,0.965076
+8041,"old, both",late,0.877467
+8041,"old, both",late loose,0.958269
+8041,"old, both",late tight,0.726096
+8041,"old, both",late chains,0.966886
+8041,new,base,0.884962
+8041,new,tight,0.785938
+8041,new,chains,0.946514
+8041,new,loose,0.966722
+8041,new,late,0.874599
+8041,new,late loose,0.957763
+8041,new,late tight,0.725938
+8041,new,late chains,0.966882
+8042,original,base,0.889537
+8042,original,tight,0.785788
+8042,original,chains,0.930902
+8042,original,loose,0.966235
+8042,original,late,0.881729
+8042,original,late loose,0.959884
+8042,original,late tight,0.729821
+8042,original,late chains,0.959093
+8042,old,base,0.890034
+8042,old,tight,0.786036
+8042,old,chains,0.929406
+8042,old,loose,0.966374
+8042,old,late,0.880115
+8042,old,late loose,0.961555
+8042,old,late tight,0.731917
+8042,old,late chains,0.959402
+8042,"old, old",base,0.8953
+8042,"old, old",tight,0.787508
+8042,"old, old",chains,0.930677
+8042,"old, old",loose,0.962092
+8042,"old, old",late,0.880511
+8042,"old, old",late loose,0.96341
+8042,"old, old",late tight,0.730535
+8042,"old, old",late chains,0.959253
+8042,"old, new",base,0.892762
+8042,"old, new",tight,0.786616
+8042,"old, new",chains,0.93274
+8042,"old, new",loose,0.963093
+8042,"old, new",late,0.875643
+8042,"old, new",late loose,0.963532
+8042,"old, new",late tight,0.728556
+8042,"old, new",late chains,0.959917
+8042,"old, both",base,0.892473
+8042,"old, both",tight,0.786847
+8042,"old, both",chains,0.930027
+8042,"old, both",loose,0.962266
+8042,"old, both",late,0.883704
+8042,"old, both",late loose,0.963466
+8042,"old, both",late tight,0.730247
+8042,"old, both",late chains,0.959495
+8042,new,base,0.892444
+8042,new,tight,0.787665
+8042,new,chains,0.930701
+8042,new,loose,0.966044
+8042,new,late,0.882904
+8042,new,late loose,0.9639
+8042,new,late tight,0.73068
+8042,new,late chains,0.960569
+8043,original,base,0.883406
+8043,original,tight,0.787767
+8043,original,chains,0.933599
+8043,original,loose,0.954525
+8043,original,late,0.884808
+8043,original,late loose,0.950313
+8043,original,late tight,0.725702
+8043,original,late chains,0.966721
+8043,old,base,0.889513
+8043,old,tight,0.790733
+8043,old,chains,0.93381
+8043,old,loose,0.962325
+8043,old,late,0.8852
+8043,old,late loose,0.951018
+8043,old,late tight,0.726726
+8043,old,late chains,0.966179
+8043,"old, old",base,0.88448
+8043,"old, old",tight,0.789246
+8043,"old, old",chains,0.934438
+8043,"old, old",loose,0.964836
+8043,"old, old",late,0.886402
+8043,"old, old",late loose,0.950363
+8043,"old, old",late tight,0.722357
+8043,"old, old",late chains,0.965617
+8043,"old, new",base,0.88842
+8043,"old, new",tight,0.786947
+8043,"old, new",chains,0.936328
+8043,"old, new",loose,0.958581
+8043,"old, new",late,0.888387
+8043,"old, new",late loose,0.952268
+8043,"old, new",late tight,0.726706
+8043,"old, new",late chains,0.967021
+8043,"old, both",base,0.885047
+8043,"old, both",tight,0.789386
+8043,"old, both",chains,0.934896
+8043,"old, both",loose,0.960403
+8043,"old, both",late,0.886376
+8043,"old, both",late loose,0.950026
+8043,"old, both",late tight,0.728298
+8043,"old, both",late chains,0.966054
+8043,new,base,0.885669
+8043,new,tight,0.786699
+8043,new,chains,0.935188
+8043,new,loose,0.957399
+8043,new,late,0.889756
+8043,new,late loose,0.950027
+8043,new,late tight,0.728505
+8043,new,late chains,0.966027
+8044,original,base,0.887701
+8044,original,tight,0.785688
+8044,original,chains,0.942792
+8044,original,loose,0.959637
+8044,original,late,0.870799
+8044,original,late loose,0.949707
+8044,original,late tight,0.734648
+8044,original,late chains,0.962579
+8044,old,base,0.891383
+8044,old,tight,0.786563
+8044,old,chains,0.941906
+8044,old,loose,0.963537
+8044,old,late,0.879938
+8044,old,late loose,0.952226
+8044,old,late tight,0.734703
+8044,old,late chains,0.963537
+8044,"old, old",base,0.891139
+8044,"old, old",tight,0.78636
+8044,"old, old",chains,0.945222
+8044,"old, old",loose,0.967021
+8044,"old, old",late,0.875387
+8044,"old, old",late loose,0.952837
+8044,"old, old",late tight,0.735647
+8044,"old, old",late chains,0.962707
+8044,"old, new",base,0.892368
+8044,"old, new",tight,0.787247
+8044,"old, new",chains,0.94481
+8044,"old, new",loose,0.962013
+8044,"old, new",late,0.878552
+8044,"old, new",late loose,0.952463
+8044,"old, new",late tight,0.734977
+8044,"old, new",late chains,0.961752
+8044,"old, both",base,0.89033
+8044,"old, both",tight,0.78691
+8044,"old, both",chains,0.94448
+8044,"old, both",loose,0.962119
+8044,"old, both",late,0.879092
+8044,"old, both",late loose,0.953961
+8044,"old, both",late tight,0.735701
+8044,"old, both",late chains,0.962836
+8044,new,base,0.885933
+8044,new,tight,0.787008
+8044,new,chains,0.941957
+8044,new,loose,0.968173
+8044,new,late,0.876575
+8044,new,late loose,0.954661
+8044,new,late tight,0.733491
+8044,new,late chains,0.960282
+8045,original,base,0.88693
+8045,original,tight,0.780207
+8045,original,chains,0.93144
+8045,original,loose,0.953138
+8045,original,late,0.878426
+8045,original,late loose,0.95936
+8045,original,late tight,0.725943
+8045,original,late chains,0.964026
+8045,old,base,0.896553
+8045,old,tight,0.784787
+8045,old,chains,0.932096
+8045,old,loose,0.964196
+8045,old,late,0.884833
+8045,old,late loose,0.957588
+8045,old,late tight,0.728649
+8045,old,late chains,0.964889
+8045,"old, old",base,0.894018
+8045,"old, old",tight,0.782456
+8045,"old, old",chains,0.933103
+8045,"old, old",loose,0.959588
+8045,"old, old",late,0.884219
+8045,"old, old",late loose,0.958137
+8045,"old, old",late tight,0.72796
+8045,"old, old",late chains,0.96377
+8045,"old, new",base,0.88985
+8045,"old, new",tight,0.781661
+8045,"old, new",chains,0.931294
+8045,"old, new",loose,0.959604
+8045,"old, new",late,0.884548
+8045,"old, new",late loose,0.960655
+8045,"old, new",late tight,0.728476
+8045,"old, new",late chains,0.963545
+8045,"old, both",base,0.893959
+8045,"old, both",tight,0.782157
+8045,"old, both",chains,0.932682
+8045,"old, both",loose,0.956207
+8045,"old, both",late,0.88502
+8045,"old, both",late loose,0.958697
+8045,"old, both",late tight,0.726896
+8045,"old, both",late chains,0.964488
+8045,new,base,0.893506
+8045,new,tight,0.783192
+8045,new,chains,0.932793
+8045,new,loose,0.957265
+8045,new,late,0.884237
+8045,new,late loose,0.959157
+8045,new,late tight,0.724623
+8045,new,late chains,0.964583
+8046,original,base,0.884828
+8046,original,tight,0.789476
+8046,original,chains,0.93919
+8046,original,loose,0.961302
+8046,original,late,0.881057
+8046,original,late loose,0.953517
+8046,original,late tight,0.725078
+8046,original,late chains,0.965408
+8046,old,base,0.891166
+8046,old,tight,0.790815
+8046,old,chains,0.938711
+8046,old,loose,0.966072
+8046,old,late,0.886478
+8046,old,late loose,0.958946
+8046,old,late tight,0.731524
+8046,old,late chains,0.965839
+8046,"old, old",base,0.890491
+8046,"old, old",tight,0.790655
+8046,"old, old",chains,0.940842
+8046,"old, old",loose,0.967354
+8046,"old, old",late,0.888178
+8046,"old, old",late loose,0.95829
+8046,"old, old",late tight,0.729518
+8046,"old, old",late chains,0.967293
+8046,"old, new",base,0.892228
+8046,"old, new",tight,0.789447
+8046,"old, new",chains,0.940038
+8046,"old, new",loose,0.961293
+8046,"old, new",late,0.886273
+8046,"old, new",late loose,0.958701
+8046,"old, new",late tight,0.732031
+8046,"old, new",late chains,0.96679
+8046,"old, both",base,0.892506
+8046,"old, both",tight,0.790086
+8046,"old, both",chains,0.939629
+8046,"old, both",loose,0.967655
+8046,"old, both",late,0.886478
+8046,"old, both",late loose,0.958173
+8046,"old, both",late tight,0.732201
+8046,"old, both",late chains,0.967091
+8046,new,base,0.89227
+8046,new,tight,0.790921
+8046,new,chains,0.942204
+8046,new,loose,0.961501
+8046,new,late,0.88617
+8046,new,late loose,0.957228
+8046,new,late tight,0.729436
+8046,new,late chains,0.967367
+8047,original,base,0.898211
+8047,original,tight,0.783919
+8047,original,chains,0.937062
+8047,original,loose,0.959781
+8047,original,late,0.894922
+8047,original,late loose,0.957072
+8047,original,late tight,0.726037
+8047,original,late chains,0.954775
+8047,old,base,0.897873
+8047,old,tight,0.787017
+8047,old,chains,0.938771
+8047,old,loose,0.958483
+8047,old,late,0.897726
+8047,old,late loose,0.961321
+8047,old,late tight,0.72795
+8047,old,late chains,0.955847
+8047,"old, old",base,0.901726
+8047,"old, old",tight,0.787738
+8047,"old, old",chains,0.93999
+8047,"old, old",loose,0.959624
+8047,"old, old",late,0.895077
+8047,"old, old",late loose,0.96395
+8047,"old, old",late tight,0.728215
+8047,"old, old",late chains,0.956051
+8047,"old, new",base,0.900468
+8047,"old, new",tight,0.785255
+8047,"old, new",chains,0.939673
+8047,"old, new",loose,0.961029
+8047,"old, new",late,0.897079
+8047,"old, new",late loose,0.962649
+8047,"old, new",late tight,0.72645
+8047,"old, new",late chains,0.957129
+8047,"old, both",base,0.895548
+8047,"old, both",tight,0.78723
+8047,"old, both",chains,0.938173
+8047,"old, both",loose,0.954276
+8047,"old, both",late,0.894005
+8047,"old, both",late loose,0.963588
+8047,"old, both",late tight,0.727713
+8047,"old, both",late chains,0.957878
+8047,new,base,0.898255
+8047,new,tight,0.787508
+8047,new,chains,0.938744
+8047,new,loose,0.956445
+8047,new,late,0.895038
+8047,new,late loose,0.961716
+8047,new,late tight,0.727945
+8047,new,late chains,0.956246
+8048,original,base,0.892159
+8048,original,tight,0.781435
+8048,original,chains,0.945245
+8048,original,loose,0.961782
+8048,original,late,0.890308
+8048,original,late loose,0.958112
+8048,original,late tight,0.719426
+8048,original,late chains,0.969592
+8048,old,base,0.894121
+8048,old,tight,0.781699
+8048,old,chains,0.945576
+8048,old,loose,0.960643
+8048,old,late,0.895543
+8048,old,late loose,0.957581
+8048,old,late tight,0.717123
+8048,old,late chains,0.970206
+8048,"old, old",base,0.8975
+8048,"old, old",tight,0.783767
+8048,"old, old",chains,0.948067
+8048,"old, old",loose,0.962483
+8048,"old, old",late,0.896753
+8048,"old, old",late loose,0.960724
+8048,"old, old",late tight,0.722196
+8048,"old, old",late chains,0.969642
+8048,"old, new",base,0.894712
+8048,"old, new",tight,0.783639
+8048,"old, new",chains,0.945633
+8048,"old, new",loose,0.964998
+8048,"old, new",late,0.893668
+8048,"old, new",late loose,0.961233
+8048,"old, new",late tight,0.721193
+8048,"old, new",late chains,0.969347
+8048,"old, both",base,0.89543
+8048,"old, both",tight,0.783587
+8048,"old, both",chains,0.9475
+8048,"old, both",loose,0.966499
+8048,"old, both",late,0.895571
+8048,"old, both",late loose,0.961338
+8048,"old, both",late tight,0.72187
+8048,"old, both",late chains,0.969566
+8048,new,base,0.888975
+8048,new,tight,0.782901
+8048,new,chains,0.945671
+8048,new,loose,0.952593
+8048,new,late,0.892458
+8048,new,late loose,0.960514
+8048,new,late tight,0.719794
+8048,new,late chains,0.969044
+8049,original,base,0.897673
+8049,original,tight,0.782099
+8049,original,chains,0.944421
+8049,original,loose,0.952278
+8049,original,late,0.885555
+8049,original,late loose,0.955728
+8049,original,late tight,0.724312
+8049,original,late chains,0.967324
+8049,old,base,0.898696
+8049,old,tight,0.783095
+8049,old,chains,0.946641
+8049,old,loose,0.95638
+8049,old,late,0.892872
+8049,old,late loose,0.957546
+8049,old,late tight,0.728239
+8049,old,late chains,0.966723
+8049,"old, old",base,0.896934
+8049,"old, old",tight,0.783187
+8049,"old, old",chains,0.94631
+8049,"old, old",loose,0.947832
+8049,"old, old",late,0.895366
+8049,"old, old",late loose,0.95356
+8049,"old, old",late tight,0.72546
+8049,"old, old",late chains,0.966296
+8049,"old, new",base,0.896539
+8049,"old, new",tight,0.783115
+8049,"old, new",chains,0.948033
+8049,"old, new",loose,0.959972
+8049,"old, new",late,0.889252
+8049,"old, new",late loose,0.954891
+8049,"old, new",late tight,0.727356
+8049,"old, new",late chains,0.967302
+8049,"old, both",base,0.8972
+8049,"old, both",tight,0.781919
+8049,"old, both",chains,0.946035
+8049,"old, both",loose,0.961574
+8049,"old, both",late,0.894975
+8049,"old, both",late loose,0.955989
+8049,"old, both",late tight,0.728545
+8049,"old, both",late chains,0.966433
+8049,new,base,0.898121
+8049,new,tight,0.783451
+8049,new,chains,0.946138
+8049,new,loose,0.956481
+8049,new,late,0.892811
+8049,new,late loose,0.955497
+8049,new,late tight,0.724952
+8049,new,late chains,0.96759
+8050,original,base,0.895894
+8050,original,tight,0.778432
+8050,original,chains,0.931835
+8050,original,loose,0.95042
+8050,original,late,0.881601
+8050,original,late loose,0.955082
+8050,original,late tight,0.724933
+8050,original,late chains,0.965065
+8050,old,base,0.897144
+8050,old,tight,0.780281
+8050,old,chains,0.93542
+8050,old,loose,0.962481
+8050,old,late,0.88674
+8050,old,late loose,0.956523
+8050,old,late tight,0.72908
+8050,old,late chains,0.965344
+8050,"old, old",base,0.899655
+8050,"old, old",tight,0.780646
+8050,"old, old",chains,0.935581
+8050,"old, old",loose,0.961014
+8050,"old, old",late,0.882679
+8050,"old, old",late loose,0.955583
+8050,"old, old",late tight,0.725616
+8050,"old, old",late chains,0.965924
+8050,"old, new",base,0.897999
+8050,"old, new",tight,0.779458
+8050,"old, new",chains,0.934725
+8050,"old, new",loose,0.964189
+8050,"old, new",late,0.889017
+8050,"old, new",late loose,0.956125
+8050,"old, new",late tight,0.728332
+8050,"old, new",late chains,0.966075
+8050,"old, both",base,0.90005
+8050,"old, both",tight,0.780934
+8050,"old, both",chains,0.934367
+8050,"old, both",loose,0.961601
+8050,"old, both",late,0.887867
+8050,"old, both",late loose,0.956062
+8050,"old, both",late tight,0.727572
+8050,"old, both",late chains,0.965069
+8050,new,base,0.90139
+8050,new,tight,0.780013
+8050,new,chains,0.936077
+8050,new,loose,0.95569
+8050,new,late,0.889373
+8050,new,late loose,0.956384
+8050,new,late tight,0.725415
+8050,new,late chains,0.966453
+8051,original,base,0.889756
+8051,original,tight,0.782808
+8051,original,chains,0.951229
+8051,original,loose,0.950723
+8051,original,late,0.891745
+8051,original,late loose,0.958332
+8051,original,late tight,0.724835
+8051,original,late chains,0.972628
+8051,old,base,0.894607
+8051,old,tight,0.786242
+8051,old,chains,0.948605
+8051,old,loose,0.964441
+8051,old,late,0.892206
+8051,old,late loose,0.96057
+8051,old,late tight,0.728509
+8051,old,late chains,0.972843
+8051,"old, old",base,0.894693
+8051,"old, old",tight,0.787532
+8051,"old, old",chains,0.950274
+8051,"old, old",loose,0.958292
+8051,"old, old",late,0.89189
+8051,"old, old",late loose,0.959088
+8051,"old, old",late tight,0.728785
+8051,"old, old",late chains,0.970292
+8051,"old, new",base,0.889913
+8051,"old, new",tight,0.787298
+8051,"old, new",chains,0.95129
+8051,"old, new",loose,0.962996
+8051,"old, new",late,0.892346
+8051,"old, new",late loose,0.958917
+8051,"old, new",late tight,0.726673
+8051,"old, new",late chains,0.971622
+8051,"old, both",base,0.89033
+8051,"old, both",tight,0.787026
+8051,"old, both",chains,0.950308
+8051,"old, both",loose,0.961161
+8051,"old, both",late,0.888815
+8051,"old, both",late loose,0.961617
+8051,"old, both",late tight,0.727383
+8051,"old, both",late chains,0.972704
+8051,new,base,0.893959
+8051,new,tight,0.782847
+8051,new,chains,0.949574
+8051,new,loose,0.962901
+8051,new,late,0.891831
+8051,new,late loose,0.959585
+8051,new,late tight,0.72794
+8051,new,late chains,0.97293
+8052,original,base,0.891364
+8052,original,tight,0.786263
+8052,original,chains,0.946819
+8052,original,loose,0.959066
+8052,original,late,0.884217
+8052,original,late loose,0.960495
+8052,original,late tight,0.723329
+8052,original,late chains,0.95862
+8052,old,base,0.895382
+8052,old,tight,0.789746
+8052,old,chains,0.948086
+8052,old,loose,0.965072
+8052,old,late,0.879914
+8052,old,late loose,0.960406
+8052,old,late tight,0.723925
+8052,old,late chains,0.959258
+8052,"old, old",base,0.896682
+8052,"old, old",tight,0.78663
+8052,"old, old",chains,0.946973
+8052,"old, old",loose,0.964408
+8052,"old, old",late,0.880259
+8052,"old, old",late loose,0.95833
+8052,"old, old",late tight,0.72396
+8052,"old, old",late chains,0.957291
+8052,"old, new",base,0.896028
+8052,"old, new",tight,0.785555
+8052,"old, new",chains,0.949206
+8052,"old, new",loose,0.958676
+8052,"old, new",late,0.885314
+8052,"old, new",late loose,0.960379
+8052,"old, new",late tight,0.722386
+8052,"old, new",late chains,0.958853
+8052,"old, both",base,0.896312
+8052,"old, both",tight,0.788279
+8052,"old, both",chains,0.948384
+8052,"old, both",loose,0.965691
+8052,"old, both",late,0.882683
+8052,"old, both",late loose,0.960341
+8052,"old, both",late tight,0.724478
+8052,"old, both",late chains,0.957808
+8052,new,base,0.896449
+8052,new,tight,0.788613
+8052,new,chains,0.94893
+8052,new,loose,0.964806
+8052,new,late,0.884843
+8052,new,late loose,0.961567
+8052,new,late tight,0.724051
+8052,new,late chains,0.959122
+8053,original,base,0.889387
+8053,original,tight,0.783837
+8053,original,chains,0.946912
+8053,original,loose,0.963491
+8053,original,late,0.87862
+8053,original,late loose,0.956908
+8053,original,late tight,0.715168
+8053,original,late chains,0.964322
+8053,old,base,0.895933
+8053,old,tight,0.785041
+8053,old,chains,0.946866
+8053,old,loose,0.965373
+8053,old,late,0.886486
+8053,old,late loose,0.959607
+8053,old,late tight,0.718018
+8053,old,late chains,0.964138
+8053,"old, old",base,0.889509
+8053,"old, old",tight,0.785477
+8053,"old, old",chains,0.947483
+8053,"old, old",loose,0.968797
+8053,"old, old",late,0.885634
+8053,"old, old",late loose,0.959105
+8053,"old, old",late tight,0.716058
+8053,"old, old",late chains,0.964511
+8053,"old, new",base,0.890817
+8053,"old, new",tight,0.785184
+8053,"old, new",chains,0.944995
+8053,"old, new",loose,0.968577
+8053,"old, new",late,0.882703
+8053,"old, new",late loose,0.958953
+8053,"old, new",late tight,0.718167
+8053,"old, new",late chains,0.963266
+8053,"old, both",base,0.895587
+8053,"old, both",tight,0.783723
+8053,"old, both",chains,0.946565
+8053,"old, both",loose,0.969273
+8053,"old, both",late,0.886265
+8053,"old, both",late loose,0.958628
+8053,"old, both",late tight,0.721084
+8053,"old, both",late chains,0.964075
+8053,new,base,0.895549
+8053,new,tight,0.785386
+8053,new,chains,0.946958
+8053,new,loose,0.971458
+8053,new,late,0.886404
+8053,new,late loose,0.958646
+8053,new,late tight,0.719384
+8053,new,late chains,0.964416
+8054,original,base,0.876462
+8054,original,tight,0.784154
+8054,original,chains,0.933403
+8054,original,loose,0.964341
+8054,original,late,0.885835
+8054,original,late loose,0.953909
+8054,original,late tight,0.725077
+8054,original,late chains,0.972317
+8054,old,base,0.887261
+8054,old,tight,0.786203
+8054,old,chains,0.937387
+8054,old,loose,0.968171
+8054,old,late,0.891825
+8054,old,late loose,0.956382
+8054,old,late tight,0.732127
+8054,old,late chains,0.972799
+8054,"old, old",base,0.88826
+8054,"old, old",tight,0.786356
+8054,"old, old",chains,0.936801
+8054,"old, old",loose,0.969072
+8054,"old, old",late,0.889382
+8054,"old, old",late loose,0.955483
+8054,"old, old",late tight,0.731733
+8054,"old, old",late chains,0.972624
+8054,"old, new",base,0.886866
+8054,"old, new",tight,0.786214
+8054,"old, new",chains,0.936476
+8054,"old, new",loose,0.966498
+8054,"old, new",late,0.888631
+8054,"old, new",late loose,0.956573
+8054,"old, new",late tight,0.73036
+8054,"old, new",late chains,0.973046
+8054,"old, both",base,0.886825
+8054,"old, both",tight,0.786579
+8054,"old, both",chains,0.93742
+8054,"old, both",loose,0.960729
+8054,"old, both",late,0.889945
+8054,"old, both",late loose,0.957597
+8054,"old, both",late tight,0.728627
+8054,"old, both",late chains,0.972858
+8054,new,base,0.890254
+8054,new,tight,0.78745
+8054,new,chains,0.935775
+8054,new,loose,0.966762
+8054,new,late,0.884452
+8054,new,late loose,0.95324
+8054,new,late tight,0.73065
+8054,new,late chains,0.972853
+8055,original,base,0.894371
+8055,original,tight,0.779718
+8055,original,chains,0.943648
+8055,original,loose,0.958894
+8055,original,late,0.873518
+8055,original,late loose,0.957266
+8055,original,late tight,0.726254
+8055,original,late chains,0.959038
+8055,old,base,0.897302
+8055,old,tight,0.782881
+8055,old,chains,0.946994
+8055,old,loose,0.959866
+8055,old,late,0.878063
+8055,old,late loose,0.959804
+8055,old,late tight,0.723988
+8055,old,late chains,0.960334
+8055,"old, old",base,0.897771
+8055,"old, old",tight,0.781668
+8055,"old, old",chains,0.944578
+8055,"old, old",loose,0.962847
+8055,"old, old",late,0.876554
+8055,"old, old",late loose,0.960803
+8055,"old, old",late tight,0.724122
+8055,"old, old",late chains,0.958684
+8055,"old, new",base,0.896108
+8055,"old, new",tight,0.782109
+8055,"old, new",chains,0.945928
+8055,"old, new",loose,0.967889
+8055,"old, new",late,0.880053
+8055,"old, new",late loose,0.957416
+8055,"old, new",late tight,0.72745
+8055,"old, new",late chains,0.958605
+8055,"old, both",base,0.895112
+8055,"old, both",tight,0.782909
+8055,"old, both",chains,0.944551
+8055,"old, both",loose,0.965387
+8055,"old, both",late,0.877801
+8055,"old, both",late loose,0.960454
+8055,"old, both",late tight,0.727348
+8055,"old, both",late chains,0.957941
+8055,new,base,0.897453
+8055,new,tight,0.781028
+8055,new,chains,0.945238
+8055,new,loose,0.959824
+8055,new,late,0.872251
+8055,new,late loose,0.959051
+8055,new,late tight,0.723175
+8055,new,late chains,0.960249
+8056,original,base,0.894343
+8056,original,tight,0.784993
+8056,original,chains,0.934213
+8056,original,loose,0.954028
+8056,original,late,0.883794
+8056,original,late loose,0.962345
+8056,original,late tight,0.729027
+8056,original,late chains,0.957313
+8056,old,base,0.900785
+8056,old,tight,0.786559
+8056,old,chains,0.935133
+8056,old,loose,0.95949
+8056,old,late,0.888065
+8056,old,late loose,0.961814
+8056,old,late tight,0.728671
+8056,old,late chains,0.95739
+8056,"old, old",base,0.895557
+8056,"old, old",tight,0.787333
+8056,"old, old",chains,0.937133
+8056,"old, old",loose,0.963941
+8056,"old, old",late,0.888051
+8056,"old, old",late loose,0.963421
+8056,"old, old",late tight,0.728768
+8056,"old, old",late chains,0.95799
+8056,"old, new",base,0.894295
+8056,"old, new",tight,0.785694
+8056,"old, new",chains,0.937253
+8056,"old, new",loose,0.961491
+8056,"old, new",late,0.883871
+8056,"old, new",late loose,0.963907
+8056,"old, new",late tight,0.730458
+8056,"old, new",late chains,0.957561
+8056,"old, both",base,0.896684
+8056,"old, both",tight,0.786104
+8056,"old, both",chains,0.937897
+8056,"old, both",loose,0.967572
+8056,"old, both",late,0.888333
+8056,"old, both",late loose,0.964265
+8056,"old, both",late tight,0.72941
+8056,"old, both",late chains,0.957561
+8056,new,base,0.894705
+8056,new,tight,0.78741
+8056,new,chains,0.937654
+8056,new,loose,0.956932
+8056,new,late,0.888163
+8056,new,late loose,0.963751
+8056,new,late tight,0.728341
+8056,new,late chains,0.957827
+8057,original,base,0.881683
+8057,original,tight,0.785234
+8057,original,chains,0.93734
+8057,original,loose,0.95566
+8057,original,late,0.893919
+8057,original,late loose,0.956073
+8057,original,late tight,0.726722
+8057,original,late chains,0.970435
+8057,old,base,0.889241
+8057,old,tight,0.789848
+8057,old,chains,0.940042
+8057,old,loose,0.963053
+8057,old,late,0.895813
+8057,old,late loose,0.958639
+8057,old,late tight,0.730513
+8057,old,late chains,0.969935
+8057,"old, old",base,0.888909
+8057,"old, old",tight,0.788916
+8057,"old, old",chains,0.939751
+8057,"old, old",loose,0.958943
+8057,"old, old",late,0.896689
+8057,"old, old",late loose,0.958895
+8057,"old, old",late tight,0.728001
+8057,"old, old",late chains,0.970155
+8057,"old, new",base,0.889779
+8057,"old, new",tight,0.78764
+8057,"old, new",chains,0.941191
+8057,"old, new",loose,0.959769
+8057,"old, new",late,0.896433
+8057,"old, new",late loose,0.955873
+8057,"old, new",late tight,0.722151
+8057,"old, new",late chains,0.969935
+8057,"old, both",base,0.887989
+8057,"old, both",tight,0.788316
+8057,"old, both",chains,0.939264
+8057,"old, both",loose,0.962621
+8057,"old, both",late,0.894085
+8057,"old, both",late loose,0.955957
+8057,"old, both",late tight,0.723269
+8057,"old, both",late chains,0.969869
+8057,new,base,0.888296
+8057,new,tight,0.786935
+8057,new,chains,0.940889
+8057,new,loose,0.963173
+8057,new,late,0.897051
+8057,new,late loose,0.95851
+8057,new,late tight,0.72804
+8057,new,late chains,0.969881
+8058,original,base,0.883508
+8058,original,tight,0.782314
+8058,original,chains,0.939825
+8058,original,loose,0.956322
+8058,original,late,0.873722
+8058,original,late loose,0.957875
+8058,original,late tight,0.730922
+8058,original,late chains,0.967402
+8058,old,base,0.886933
+8058,old,tight,0.784135
+8058,old,chains,0.941731
+8058,old,loose,0.965742
+8058,old,late,0.874359
+8058,old,late loose,0.961475
+8058,old,late tight,0.732617
+8058,old,late chains,0.966944
+8058,"old, old",base,0.888147
+8058,"old, old",tight,0.784403
+8058,"old, old",chains,0.940111
+8058,"old, old",loose,0.96484
+8058,"old, old",late,0.876885
+8058,"old, old",late loose,0.961529
+8058,"old, old",late tight,0.735132
+8058,"old, old",late chains,0.967805
+8058,"old, new",base,0.884003
+8058,"old, new",tight,0.784204
+8058,"old, new",chains,0.94264
+8058,"old, new",loose,0.964335
+8058,"old, new",late,0.878249
+8058,"old, new",late loose,0.96241
+8058,"old, new",late tight,0.731648
+8058,"old, new",late chains,0.965642
+8058,"old, both",base,0.888397
+8058,"old, both",tight,0.783536
+8058,"old, both",chains,0.938231
+8058,"old, both",loose,0.964673
+8058,"old, both",late,0.876883
+8058,"old, both",late loose,0.961853
+8058,"old, both",late tight,0.736112
+8058,"old, both",late chains,0.968017
+8058,new,base,0.885224
+8058,new,tight,0.783668
+8058,new,chains,0.938678
+8058,new,loose,0.960907
+8058,new,late,0.878039
+8058,new,late loose,0.961889
+8058,new,late tight,0.735275
+8058,new,late chains,0.965741
+8059,original,base,0.886577
+8059,original,tight,0.78541
+8059,original,chains,0.944636
+8059,original,loose,0.955641
+8059,original,late,0.869982
+8059,original,late loose,0.957462
+8059,original,late tight,0.722384
+8059,original,late chains,0.965905
+8059,old,base,0.884877
+8059,old,tight,0.78588
+8059,old,chains,0.945029
+8059,old,loose,0.953273
+8059,old,late,0.880739
+8059,old,late loose,0.960316
+8059,old,late tight,0.725725
+8059,old,late chains,0.966785
+8059,"old, old",base,0.894422
+8059,"old, old",tight,0.787626
+8059,"old, old",chains,0.94511
+8059,"old, old",loose,0.959125
+8059,"old, old",late,0.879845
+8059,"old, old",late loose,0.95856
+8059,"old, old",late tight,0.720028
+8059,"old, old",late chains,0.965695
+8059,"old, new",base,0.893485
+8059,"old, new",tight,0.787387
+8059,"old, new",chains,0.943482
+8059,"old, new",loose,0.963515
+8059,"old, new",late,0.880211
+8059,"old, new",late loose,0.96001
+8059,"old, new",late tight,0.726049
+8059,"old, new",late chains,0.966417
+8059,"old, both",base,0.888668
+8059,"old, both",tight,0.788216
+8059,"old, both",chains,0.946257
+8059,"old, both",loose,0.959012
+8059,"old, both",late,0.877675
+8059,"old, both",late loose,0.961001
+8059,"old, both",late tight,0.722329
+8059,"old, both",late chains,0.965935
+8059,new,base,0.889497
+8059,new,tight,0.787201
+8059,new,chains,0.945628
+8059,new,loose,0.960577
+8059,new,late,0.878313
+8059,new,late loose,0.959867
+8059,new,late tight,0.725319
+8059,new,late chains,0.966232

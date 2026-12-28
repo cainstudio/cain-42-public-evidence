@@ -1,0 +1,3601 @@
+line,arm,kind,quality
+5000,learned nothing,long,0.892108
+5000,learned nothing,many,0.914042
+5000,learned nothing,late,0.8752
+5000,learned nothing,bulky,0.853833
+5000,learned part 1,long,0.893808
+5000,learned part 1,many,0.910953
+5000,learned part 1,late,0.874114
+5000,learned part 1,bulky,0.857118
+5000,learned part 2,long,0.894368
+5000,learned part 2,many,0.921137
+5000,learned part 2,late,0.880361
+5000,learned part 2,bulky,0.85608
+5000,learned part 3,long,0.890763
+5000,learned part 3,many,0.917208
+5000,learned part 3,late,0.878489
+5000,learned part 3,bulky,0.852308
+5000,learned part 1 + part 2,long,0.897167
+5000,learned part 1 + part 2,many,0.916801
+5000,learned part 1 + part 2,late,0.876136
+5000,learned part 1 + part 2,bulky,0.855012
+5000,learned part 1 + part 3,long,0.894782
+5000,learned part 1 + part 3,many,0.918302
+5000,learned part 1 + part 3,late,0.879467
+5000,learned part 1 + part 3,bulky,0.855178
+5000,learned part 2 + part 3,long,0.897297
+5000,learned part 2 + part 3,many,0.91805
+5000,learned part 2 + part 3,late,0.874522
+5000,learned part 2 + part 3,bulky,0.856476
+5000,learned part 1 + part 2 + part 3,long,0.897253
+5000,learned part 1 + part 2 + part 3,many,0.921385
+5000,learned part 1 + part 2 + part 3,late,0.880169
+5000,learned part 1 + part 2 + part 3,bulky,0.855372
+5000,learned all,long,0.897202
+5000,learned all,many,0.91472
+5000,learned all,late,0.879922
+5000,learned all,bulky,0.859542
+5000,learned part 2 + part 3 + rest,long,0.899714
+5000,learned part 2 + part 3 + rest,many,0.917041
+5000,learned part 2 + part 3 + rest,late,0.876583
+5000,learned part 2 + part 3 + rest,bulky,0.855273
+5000,one setting by hand,long,0.894048
+5000,one setting by hand,many,0.91915
+5000,one setting by hand,late,0.877587
+5000,one setting by hand,bulky,0.857349
+5000,control setting by hand,long,0.895293
+5000,control setting by hand,many,0.922066
+5000,control setting by hand,late,0.869885
+5000,control setting by hand,bulky,0.85867
+5000,that setting at its floor,long,0.895544
+5000,that setting at its floor,many,0.910655
+5000,that setting at its floor,late,0.877633
+5000,that setting at its floor,bulky,0.855934
+5000,three settings by hand,long,0.895025
+5000,three settings by hand,many,0.919553
+5000,three settings by hand,late,0.878467
+5000,three settings by hand,bulky,0.85517
+5000,"original, older version",long,0.888828
+5000,"original, older version",many,0.912497
+5000,"original, older version",late,0.874636
+5000,"original, older version",bulky,0.853676
+5001,learned nothing,long,0.895103
+5001,learned nothing,many,0.904619
+5001,learned nothing,late,0.871075
+5001,learned nothing,bulky,0.843408
+5001,learned part 1,long,0.893693
+5001,learned part 1,many,0.90743
+5001,learned part 1,late,0.878407
+5001,learned part 1,bulky,0.850205
+5001,learned part 2,long,0.896937
+5001,learned part 2,many,0.910623
+5001,learned part 2,late,0.874374
+5001,learned part 2,bulky,0.847994
+5001,learned part 3,long,0.896089
+5001,learned part 3,many,0.908243
+5001,learned part 3,late,0.876605
+5001,learned part 3,bulky,0.851697
+5001,learned part 1 + part 2,long,0.894757
+5001,learned part 1 + part 2,many,0.914943
+5001,learned part 1 + part 2,late,0.870365
+5001,learned part 1 + part 2,bulky,0.848634
+5001,learned part 1 + part 3,long,0.893693
+5001,learned part 1 + part 3,many,0.911541
+5001,learned part 1 + part 3,late,0.876675
+5001,learned part 1 + part 3,bulky,0.848346
+5001,learned part 2 + part 3,long,0.892089
+5001,learned part 2 + part 3,many,0.910623
+5001,learned part 2 + part 3,late,0.8753
+5001,learned part 2 + part 3,bulky,0.849048
+5001,learned part 1 + part 2 + part 3,long,0.890186
+5001,learned part 1 + part 2 + part 3,many,0.914832
+5001,learned part 1 + part 2 + part 3,late,0.875378
+5001,learned part 1 + part 2 + part 3,bulky,0.850884
+5001,learned all,long,0.891354
+5001,learned all,many,0.915341
+5001,learned all,late,0.874577
+5001,learned all,bulky,0.851506
+5001,learned part 2 + part 3 + rest,long,0.892462
+5001,learned part 2 + part 3 + rest,many,0.916122
+5001,learned part 2 + part 3 + rest,late,0.876602
+5001,learned part 2 + part 3 + rest,bulky,0.850214
+5001,one setting by hand,long,0.893955
+5001,one setting by hand,many,0.90743
+5001,one setting by hand,late,0.870201
+5001,one setting by hand,bulky,0.846264
+5001,control setting by hand,long,0.887679
+5001,control setting by hand,many,0.913178
+5001,control setting by hand,late,0.869252
+5001,control setting by hand,bulky,0.845728
+5001,that setting at its floor,long,0.890399
+5001,that setting at its floor,many,0.917781
+5001,that setting at its floor,late,0.870798
+5001,that setting at its floor,bulky,0.848435
+5001,three settings by hand,long,0.896484
+5001,three settings by hand,many,0.91798
+5001,three settings by hand,late,0.875276
+5001,three settings by hand,bulky,0.850907
+5001,"original, older version",long,0.891383
+5001,"original, older version",many,0.907828
+5001,"original, older version",late,0.869324
+5001,"original, older version",bulky,0.844773
+5002,learned nothing,long,0.890833
+5002,learned nothing,many,0.914173
+5002,learned nothing,late,0.880527
+5002,learned nothing,bulky,0.852044
+5002,learned part 1,long,0.892937
+5002,learned part 1,many,0.914937
+5002,learned part 1,late,0.881618
+5002,learned part 1,bulky,0.850143
+5002,learned part 2,long,0.897247
+5002,learned part 2,many,0.920378
+5002,learned part 2,late,0.885101
+5002,learned part 2,bulky,0.853423
+5002,learned part 3,long,0.893688
+5002,learned part 3,many,0.916321
+5002,learned part 3,late,0.886367
+5002,learned part 3,bulky,0.854539
+5002,learned part 1 + part 2,long,0.894017
+5002,learned part 1 + part 2,many,0.915432
+5002,learned part 1 + part 2,late,0.88842
+5002,learned part 1 + part 2,bulky,0.853928
+5002,learned part 1 + part 3,long,0.893396
+5002,learned part 1 + part 3,many,0.915429
+5002,learned part 1 + part 3,late,0.88972
+5002,learned part 1 + part 3,bulky,0.852724
+5002,learned part 2 + part 3,long,0.888433
+5002,learned part 2 + part 3,many,0.921028
+5002,learned part 2 + part 3,late,0.886868
+5002,learned part 2 + part 3,bulky,0.855356
+5002,learned part 1 + part 2 + part 3,long,0.895328
+5002,learned part 1 + part 2 + part 3,many,0.91729
+5002,learned part 1 + part 2 + part 3,late,0.88844
+5002,learned part 1 + part 2 + part 3,bulky,0.85337
+5002,learned all,long,0.895105
+5002,learned all,many,0.914226
+5002,learned all,late,0.881554
+5002,learned all,bulky,0.855435
+5002,learned part 2 + part 3 + rest,long,0.898275
+5002,learned part 2 + part 3 + rest,many,0.9144
+5002,learned part 2 + part 3 + rest,late,0.886092
+5002,learned part 2 + part 3 + rest,bulky,0.855054
+5002,one setting by hand,long,0.888437
+5002,one setting by hand,many,0.911029
+5002,one setting by hand,late,0.886268
+5002,one setting by hand,bulky,0.854413
+5002,control setting by hand,long,0.891808
+5002,control setting by hand,many,0.910522
+5002,control setting by hand,late,0.883951
+5002,control setting by hand,bulky,0.851457
+5002,that setting at its floor,long,0.894854
+5002,that setting at its floor,many,0.905872
+5002,that setting at its floor,late,0.882382
+5002,that setting at its floor,bulky,0.853404
+5002,three settings by hand,long,0.890831
+5002,three settings by hand,many,0.91899
+5002,three settings by hand,late,0.888618
+5002,three settings by hand,bulky,0.854263
+5002,"original, older version",long,0.888385
+5002,"original, older version",many,0.91888
+5002,"original, older version",late,0.880809
+5002,"original, older version",bulky,0.855723
+5003,learned nothing,long,0.901477
+5003,learned nothing,many,0.919565
+5003,learned nothing,late,0.866716
+5003,learned nothing,bulky,0.851013
+5003,learned part 1,long,0.899924
+5003,learned part 1,many,0.917653
+5003,learned part 1,late,0.871981
+5003,learned part 1,bulky,0.851013
+5003,learned part 2,long,0.899201
+5003,learned part 2,many,0.920968
+5003,learned part 2,late,0.87044
+5003,learned part 2,bulky,0.848653
+5003,learned part 3,long,0.898742
+5003,learned part 3,many,0.920714
+5003,learned part 3,late,0.87016
+5003,learned part 3,bulky,0.847733
+5003,learned part 1 + part 2,long,0.898793
+5003,learned part 1 + part 2,many,0.9209
+5003,learned part 1 + part 2,late,0.875712
+5003,learned part 1 + part 2,bulky,0.846445
+5003,learned part 1 + part 3,long,0.902667
+5003,learned part 1 + part 3,many,0.916385
+5003,learned part 1 + part 3,late,0.872147
+5003,learned part 1 + part 3,bulky,0.850089
+5003,learned part 2 + part 3,long,0.899719
+5003,learned part 2 + part 3,many,0.923165
+5003,learned part 2 + part 3,late,0.870055
+5003,learned part 2 + part 3,bulky,0.847931
+5003,learned part 1 + part 2 + part 3,long,0.89863
+5003,learned part 1 + part 2 + part 3,many,0.92377
+5003,learned part 1 + part 2 + part 3,late,0.872626
+5003,learned part 1 + part 2 + part 3,bulky,0.845388
+5003,learned all,long,0.903691
+5003,learned all,many,0.922544
+5003,learned all,late,0.87337
+5003,learned all,bulky,0.852357
+5003,learned part 2 + part 3 + rest,long,0.900885
+5003,learned part 2 + part 3 + rest,many,0.921084
+5003,learned part 2 + part 3 + rest,late,0.873466
+5003,learned part 2 + part 3 + rest,bulky,0.848737
+5003,one setting by hand,long,0.901278
+5003,one setting by hand,many,0.925355
+5003,one setting by hand,late,0.869
+5003,one setting by hand,bulky,0.84768
+5003,control setting by hand,long,0.900724
+5003,control setting by hand,many,0.91905
+5003,control setting by hand,late,0.865327
+5003,control setting by hand,bulky,0.847387
+5003,that setting at its floor,long,0.896197
+5003,that setting at its floor,many,0.919565
+5003,that setting at its floor,late,0.866716
+5003,that setting at its floor,bulky,0.849198
+5003,three settings by hand,long,0.89958
+5003,three settings by hand,many,0.924612
+5003,three settings by hand,late,0.869376
+5003,three settings by hand,bulky,0.849781
+5003,"original, older version",long,0.90114
+5003,"original, older version",many,0.920821
+5003,"original, older version",late,0.87113
+5003,"original, older version",bulky,0.845826
+5004,learned nothing,long,0.904885
+5004,learned nothing,many,0.909768
+5004,learned nothing,late,0.884389
+5004,learned nothing,bulky,0.846837
+5004,learned part 1,long,0.898301
+5004,learned part 1,many,0.907675
+5004,learned part 1,late,0.881383
+5004,learned part 1,bulky,0.845669
+5004,learned part 2,long,0.905423
+5004,learned part 2,many,0.913896
+5004,learned part 2,late,0.88389
+5004,learned part 2,bulky,0.848427
+5004,learned part 3,long,0.906913
+5004,learned part 3,many,0.914736
+5004,learned part 3,late,0.88146
+5004,learned part 3,bulky,0.849632
+5004,learned part 1 + part 2,long,0.906387
+5004,learned part 1 + part 2,many,0.911731
+5004,learned part 1 + part 2,late,0.882854
+5004,learned part 1 + part 2,bulky,0.845324
+5004,learned part 1 + part 3,long,0.905685
+5004,learned part 1 + part 3,many,0.912581
+5004,learned part 1 + part 3,late,0.882766
+5004,learned part 1 + part 3,bulky,0.844896
+5004,learned part 2 + part 3,long,0.906387
+5004,learned part 2 + part 3,many,0.920006
+5004,learned part 2 + part 3,late,0.884018
+5004,learned part 2 + part 3,bulky,0.844028
+5004,learned part 1 + part 2 + part 3,long,0.906847
+5004,learned part 1 + part 2 + part 3,many,0.918753
+5004,learned part 1 + part 2 + part 3,late,0.881056
+5004,learned part 1 + part 2 + part 3,bulky,0.846705
+5004,learned all,long,0.904569
+5004,learned all,many,0.911143
+5004,learned all,late,0.884742
+5004,learned all,bulky,0.847242
+5004,learned part 2 + part 3 + rest,long,0.906847
+5004,learned part 2 + part 3 + rest,many,0.91655
+5004,learned part 2 + part 3 + rest,late,0.884942
+5004,learned part 2 + part 3 + rest,bulky,0.848175
+5004,one setting by hand,long,0.89985
+5004,one setting by hand,many,0.908785
+5004,one setting by hand,late,0.884622
+5004,one setting by hand,bulky,0.845588
+5004,control setting by hand,long,0.904388
+5004,control setting by hand,many,0.91026
+5004,control setting by hand,late,0.880508
+5004,control setting by hand,bulky,0.846774
+5004,that setting at its floor,long,0.900785
+5004,that setting at its floor,many,0.911036
+5004,that setting at its floor,late,0.879129
+5004,that setting at its floor,bulky,0.847267
+5004,three settings by hand,long,0.903575
+5004,three settings by hand,many,0.914248
+5004,three settings by hand,late,0.8835
+5004,three settings by hand,bulky,0.845577
+5004,"original, older version",long,0.900102
+5004,"original, older version",many,0.913922
+5004,"original, older version",late,0.877902
+5004,"original, older version",bulky,0.84557
+5005,learned nothing,long,0.898471
+5005,learned nothing,many,0.917451
+5005,learned nothing,late,0.890598
+5005,learned nothing,bulky,0.851357
+5005,learned part 1,long,0.895944
+5005,learned part 1,many,0.921311
+5005,learned part 1,late,0.891532
+5005,learned part 1,bulky,0.850592
+5005,learned part 2,long,0.896441
+5005,learned part 2,many,0.918202
+5005,learned part 2,late,0.89017
+5005,learned part 2,bulky,0.855591
+5005,learned part 3,long,0.898471
+5005,learned part 3,many,0.915581
+5005,learned part 3,late,0.888239
+5005,learned part 3,bulky,0.852693
+5005,learned part 1 + part 2,long,0.896626
+5005,learned part 1 + part 2,many,0.924081
+5005,learned part 1 + part 2,late,0.891487
+5005,learned part 1 + part 2,bulky,0.856466
+5005,learned part 1 + part 3,long,0.895944
+5005,learned part 1 + part 3,many,0.921358
+5005,learned part 1 + part 3,late,0.888023
+5005,learned part 1 + part 3,bulky,0.852799
+5005,learned part 2 + part 3,long,0.901239
+5005,learned part 2 + part 3,many,0.917617
+5005,learned part 2 + part 3,late,0.890989
+5005,learned part 2 + part 3,bulky,0.854137
+5005,learned part 1 + part 2 + part 3,long,0.898576
+5005,learned part 1 + part 2 + part 3,many,0.918058
+5005,learned part 1 + part 2 + part 3,late,0.893516
+5005,learned part 1 + part 2 + part 3,bulky,0.855851
+5005,learned all,long,0.901544
+5005,learned all,many,0.920068
+5005,learned all,late,0.89248
+5005,learned all,bulky,0.856725
+5005,learned part 2 + part 3 + rest,long,0.900005
+5005,learned part 2 + part 3 + rest,many,0.918266
+5005,learned part 2 + part 3 + rest,late,0.892813
+5005,learned part 2 + part 3 + rest,bulky,0.85483
+5005,one setting by hand,long,0.890448
+5005,one setting by hand,many,0.919872
+5005,one setting by hand,late,0.887589
+5005,one setting by hand,bulky,0.850592
+5005,control setting by hand,long,0.89271
+5005,control setting by hand,many,0.913679
+5005,control setting by hand,late,0.886191
+5005,control setting by hand,bulky,0.853319
+5005,that setting at its floor,long,0.897566
+5005,that setting at its floor,many,0.912201
+5005,that setting at its floor,late,0.891722
+5005,that setting at its floor,bulky,0.847031
+5005,three settings by hand,long,0.902314
+5005,three settings by hand,many,0.92079
+5005,three settings by hand,late,0.891487
+5005,three settings by hand,bulky,0.851583
+5005,"original, older version",long,0.898037
+5005,"original, older version",many,0.919653
+5005,"original, older version",late,0.889803
+5005,"original, older version",bulky,0.85151
+5006,learned nothing,long,0.884766
+5006,learned nothing,many,0.910776
+5006,learned nothing,late,0.87284
+5006,learned nothing,bulky,0.849525
+5006,learned part 1,long,0.884772
+5006,learned part 1,many,0.916148
+5006,learned part 1,late,0.875014
+5006,learned part 1,bulky,0.847137
+5006,learned part 2,long,0.890964
+5006,learned part 2,many,0.915456
+5006,learned part 2,late,0.878745
+5006,learned part 2,bulky,0.848575
+5006,learned part 3,long,0.886864
+5006,learned part 3,many,0.902457
+5006,learned part 3,late,0.872074
+5006,learned part 3,bulky,0.850738
+5006,learned part 1 + part 2,long,0.890295
+5006,learned part 1 + part 2,many,0.908458
+5006,learned part 1 + part 2,late,0.879437
+5006,learned part 1 + part 2,bulky,0.850678
+5006,learned part 1 + part 3,long,0.886678
+5006,learned part 1 + part 3,many,0.916929
+5006,learned part 1 + part 3,late,0.875613
+5006,learned part 1 + part 3,bulky,0.848323
+5006,learned part 2 + part 3,long,0.888989
+5006,learned part 2 + part 3,many,0.907398
+5006,learned part 2 + part 3,late,0.878248
+5006,learned part 2 + part 3,bulky,0.851224
+5006,learned part 1 + part 2 + part 3,long,0.888989
+5006,learned part 1 + part 2 + part 3,many,0.908767
+5006,learned part 1 + part 2 + part 3,late,0.879414
+5006,learned part 1 + part 2 + part 3,bulky,0.853344
+5006,learned all,long,0.893666
+5006,learned all,many,0.914458
+5006,learned all,late,0.879582
+5006,learned all,bulky,0.850682
+5006,learned part 2 + part 3 + rest,long,0.890305
+5006,learned part 2 + part 3 + rest,many,0.911913
+5006,learned part 2 + part 3 + rest,late,0.874896
+5006,learned part 2 + part 3 + rest,bulky,0.848905
+5006,one setting by hand,long,0.887951
+5006,one setting by hand,many,0.910672
+5006,one setting by hand,late,0.878638
+5006,one setting by hand,bulky,0.851481
+5006,control setting by hand,long,0.88612
+5006,control setting by hand,many,0.907457
+5006,control setting by hand,late,0.873218
+5006,control setting by hand,bulky,0.850716
+5006,that setting at its floor,long,0.89096
+5006,that setting at its floor,many,0.906401
+5006,that setting at its floor,late,0.880856
+5006,that setting at its floor,bulky,0.848665
+5006,three settings by hand,long,0.888939
+5006,three settings by hand,many,0.907285
+5006,three settings by hand,late,0.879437
+5006,three settings by hand,bulky,0.850962
+5006,"original, older version",long,0.887153
+5006,"original, older version",many,0.901931
+5006,"original, older version",late,0.878798
+5006,"original, older version",bulky,0.849257
+5007,learned nothing,long,0.888253
+5007,learned nothing,many,0.903233
+5007,learned nothing,late,0.880851
+5007,learned nothing,bulky,0.845625
+5007,learned part 1,long,0.888174
+5007,learned part 1,many,0.910844
+5007,learned part 1,late,0.88283
+5007,learned part 1,bulky,0.845255
+5007,learned part 2,long,0.888481
+5007,learned part 2,many,0.906682
+5007,learned part 2,late,0.873934
+5007,learned part 2,bulky,0.849376
+5007,learned part 3,long,0.892169
+5007,learned part 3,many,0.913303
+5007,learned part 3,late,0.886664
+5007,learned part 3,bulky,0.846287
+5007,learned part 1 + part 2,long,0.892369
+5007,learned part 1 + part 2,many,0.909433
+5007,learned part 1 + part 2,late,0.885437
+5007,learned part 1 + part 2,bulky,0.850079
+5007,learned part 1 + part 3,long,0.888166
+5007,learned part 1 + part 3,many,0.911528
+5007,learned part 1 + part 3,late,0.883964
+5007,learned part 1 + part 3,bulky,0.846985
+5007,learned part 2 + part 3,long,0.884787
+5007,learned part 2 + part 3,many,0.91427
+5007,learned part 2 + part 3,late,0.886528
+5007,learned part 2 + part 3,bulky,0.847845
+5007,learned part 1 + part 2 + part 3,long,0.892369
+5007,learned part 1 + part 2 + part 3,many,0.915245
+5007,learned part 1 + part 2 + part 3,late,0.886483
+5007,learned part 1 + part 2 + part 3,bulky,0.851235
+5007,learned all,long,0.894484
+5007,learned all,many,0.913536
+5007,learned all,late,0.885949
+5007,learned all,bulky,0.850702
+5007,learned part 2 + part 3 + rest,long,0.894683
+5007,learned part 2 + part 3 + rest,many,0.913808
+5007,learned part 2 + part 3 + rest,late,0.884793
+5007,learned part 2 + part 3 + rest,bulky,0.848992
+5007,one setting by hand,long,0.886337
+5007,one setting by hand,many,0.912536
+5007,one setting by hand,late,0.874916
+5007,one setting by hand,bulky,0.846797
+5007,control setting by hand,long,0.889403
+5007,control setting by hand,many,0.904629
+5007,control setting by hand,late,0.877035
+5007,control setting by hand,bulky,0.843196
+5007,that setting at its floor,long,0.889541
+5007,that setting at its floor,many,0.90555
+5007,that setting at its floor,late,0.883155
+5007,that setting at its floor,bulky,0.847575
+5007,three settings by hand,long,0.891885
+5007,three settings by hand,many,0.908121
+5007,three settings by hand,late,0.887938
+5007,three settings by hand,bulky,0.846967
+5007,"original, older version",long,0.889873
+5007,"original, older version",many,0.907475
+5007,"original, older version",late,0.881838
+5007,"original, older version",bulky,0.847023
+5008,learned nothing,long,0.900373
+5008,learned nothing,many,0.91526
+5008,learned nothing,late,0.879936
+5008,learned nothing,bulky,0.854668
+5008,learned part 1,long,0.900373
+5008,learned part 1,many,0.914258
+5008,learned part 1,late,0.882226
+5008,learned part 1,bulky,0.856936
+5008,learned part 2,long,0.901099
+5008,learned part 2,many,0.914136
+5008,learned part 2,late,0.884662
+5008,learned part 2,bulky,0.859389
+5008,learned part 3,long,0.896662
+5008,learned part 3,many,0.914258
+5008,learned part 3,late,0.880233
+5008,learned part 3,bulky,0.857328
+5008,learned part 1 + part 2,long,0.903918
+5008,learned part 1 + part 2,many,0.915277
+5008,learned part 1 + part 2,late,0.887044
+5008,learned part 1 + part 2,bulky,0.855775
+5008,learned part 1 + part 3,long,0.902627
+5008,learned part 1 + part 3,many,0.912941
+5008,learned part 1 + part 3,late,0.877988
+5008,learned part 1 + part 3,bulky,0.857328
+5008,learned part 2 + part 3,long,0.902627
+5008,learned part 2 + part 3,many,0.914173
+5008,learned part 2 + part 3,late,0.884345
+5008,learned part 2 + part 3,bulky,0.862531
+5008,learned part 1 + part 2 + part 3,long,0.898894
+5008,learned part 1 + part 2 + part 3,many,0.913155
+5008,learned part 1 + part 2 + part 3,late,0.886974
+5008,learned part 1 + part 2 + part 3,bulky,0.862206
+5008,learned all,long,0.898783
+5008,learned all,many,0.917023
+5008,learned all,late,0.886317
+5008,learned all,bulky,0.862086
+5008,learned part 2 + part 3 + rest,long,0.900057
+5008,learned part 2 + part 3 + rest,many,0.915448
+5008,learned part 2 + part 3 + rest,late,0.882015
+5008,learned part 2 + part 3 + rest,bulky,0.859302
+5008,one setting by hand,long,0.899541
+5008,one setting by hand,many,0.910261
+5008,one setting by hand,late,0.881803
+5008,one setting by hand,bulky,0.858127
+5008,control setting by hand,long,0.896027
+5008,control setting by hand,many,0.912501
+5008,control setting by hand,late,0.883888
+5008,control setting by hand,bulky,0.86036
+5008,that setting at its floor,long,0.893457
+5008,that setting at its floor,many,0.907045
+5008,that setting at its floor,late,0.88165
+5008,that setting at its floor,bulky,0.856202
+5008,three settings by hand,long,0.900951
+5008,three settings by hand,many,0.916965
+5008,three settings by hand,late,0.88112
+5008,three settings by hand,bulky,0.862636
+5008,"original, older version",long,0.900963
+5008,"original, older version",many,0.914403
+5008,"original, older version",late,0.882421
+5008,"original, older version",bulky,0.858313
+5009,learned nothing,long,0.883052
+5009,learned nothing,many,0.90919
+5009,learned nothing,late,0.882402
+5009,learned nothing,bulky,0.851194
+5009,learned part 1,long,0.889808
+5009,learned part 1,many,0.906995
+5009,learned part 1,late,0.884474
+5009,learned part 1,bulky,0.849249
+5009,learned part 2,long,0.886497
+5009,learned part 2,many,0.916586
+5009,learned part 2,late,0.873879
+5009,learned part 2,bulky,0.846794
+5009,learned part 3,long,0.887868
+5009,learned part 3,many,0.915577
+5009,learned part 3,late,0.879813
+5009,learned part 3,bulky,0.848403
+5009,learned part 1 + part 2,long,0.89141
+5009,learned part 1 + part 2,many,0.920279
+5009,learned part 1 + part 2,late,0.884088
+5009,learned part 1 + part 2,bulky,0.851774
+5009,learned part 1 + part 3,long,0.889424
+5009,learned part 1 + part 3,many,0.912349
+5009,learned part 1 + part 3,late,0.871975
+5009,learned part 1 + part 3,bulky,0.851682
+5009,learned part 2 + part 3,long,0.887738
+5009,learned part 2 + part 3,many,0.915574
+5009,learned part 2 + part 3,late,0.876059
+5009,learned part 2 + part 3,bulky,0.851519
+5009,learned part 1 + part 2 + part 3,long,0.890904
+5009,learned part 1 + part 2 + part 3,many,0.914372
+5009,learned part 1 + part 2 + part 3,late,0.883929
+5009,learned part 1 + part 2 + part 3,bulky,0.849208
+5009,learned all,long,0.892888
+5009,learned all,many,0.911225
+5009,learned all,late,0.878645
+5009,learned all,bulky,0.851659
+5009,learned part 2 + part 3 + rest,long,0.883969
+5009,learned part 2 + part 3 + rest,many,0.918608
+5009,learned part 2 + part 3 + rest,late,0.881954
+5009,learned part 2 + part 3 + rest,bulky,0.852108
+5009,one setting by hand,long,0.888998
+5009,one setting by hand,many,0.908485
+5009,one setting by hand,late,0.881021
+5009,one setting by hand,bulky,0.851047
+5009,control setting by hand,long,0.883052
+5009,control setting by hand,many,0.912411
+5009,control setting by hand,late,0.877591
+5009,control setting by hand,bulky,0.849598
+5009,that setting at its floor,long,0.883642
+5009,that setting at its floor,many,0.904347
+5009,that setting at its floor,late,0.882462
+5009,that setting at its floor,bulky,0.846906
+5009,three settings by hand,long,0.893265
+5009,three settings by hand,many,0.916654
+5009,three settings by hand,late,0.883044
+5009,three settings by hand,bulky,0.849604
+5009,"original, older version",long,0.892284
+5009,"original, older version",many,0.912219
+5009,"original, older version",late,0.883096
+5009,"original, older version",bulky,0.850135
+5010,learned nothing,long,0.886689
+5010,learned nothing,many,0.905866
+5010,learned nothing,late,0.878847
+5010,learned nothing,bulky,0.856083
+5010,learned part 1,long,0.892455
+5010,learned part 1,many,0.912959
+5010,learned part 1,late,0.878002
+5010,learned part 1,bulky,0.85775
+5010,learned part 2,long,0.894219
+5010,learned part 2,many,0.905746
+5010,learned part 2,late,0.880334
+5010,learned part 2,bulky,0.854664
+5010,learned part 3,long,0.88892
+5010,learned part 3,many,0.904759
+5010,learned part 3,late,0.882162
+5010,learned part 3,bulky,0.857568
+5010,learned part 1 + part 2,long,0.890731
+5010,learned part 1 + part 2,many,0.912959
+5010,learned part 1 + part 2,late,0.880728
+5010,learned part 1 + part 2,bulky,0.856937
+5010,learned part 1 + part 3,long,0.892308
+5010,learned part 1 + part 3,many,0.909478
+5010,learned part 1 + part 3,late,0.876052
+5010,learned part 1 + part 3,bulky,0.853937
+5010,learned part 2 + part 3,long,0.88892
+5010,learned part 2 + part 3,many,0.911951
+5010,learned part 2 + part 3,late,0.88221
+5010,learned part 2 + part 3,bulky,0.860613
+5010,learned part 1 + part 2 + part 3,long,0.893302
+5010,learned part 1 + part 2 + part 3,many,0.909375
+5010,learned part 1 + part 2 + part 3,late,0.883223
+5010,learned part 1 + part 2 + part 3,bulky,0.857887
+5010,learned all,long,0.890024
+5010,learned all,many,0.909271
+5010,learned all,late,0.883092
+5010,learned all,bulky,0.861615
+5010,learned part 2 + part 3 + rest,long,0.887253
+5010,learned part 2 + part 3 + rest,many,0.910358
+5010,learned part 2 + part 3 + rest,late,0.880519
+5010,learned part 2 + part 3 + rest,bulky,0.85788
+5010,one setting by hand,long,0.887532
+5010,one setting by hand,many,0.909106
+5010,one setting by hand,late,0.880294
+5010,one setting by hand,bulky,0.858864
+5010,control setting by hand,long,0.884812
+5010,control setting by hand,many,0.903108
+5010,control setting by hand,late,0.877613
+5010,control setting by hand,bulky,0.85353
+5010,that setting at its floor,long,0.886109
+5010,that setting at its floor,many,0.904978
+5010,that setting at its floor,late,0.875664
+5010,that setting at its floor,bulky,0.858064
+5010,three settings by hand,long,0.894219
+5010,three settings by hand,many,0.912722
+5010,three settings by hand,late,0.882689
+5010,three settings by hand,bulky,0.860895
+5010,"original, older version",long,0.88963
+5010,"original, older version",many,0.901834
+5010,"original, older version",late,0.878136
+5010,"original, older version",bulky,0.858359
+5011,learned nothing,long,0.891464
+5011,learned nothing,many,0.91385
+5011,learned nothing,late,0.890259
+5011,learned nothing,bulky,0.846992
+5011,learned part 1,long,0.894472
+5011,learned part 1,many,0.9163
+5011,learned part 1,late,0.886135
+5011,learned part 1,bulky,0.843889
+5011,learned part 2,long,0.895769
+5011,learned part 2,many,0.921942
+5011,learned part 2,late,0.888381
+5011,learned part 2,bulky,0.844939
+5011,learned part 3,long,0.895878
+5011,learned part 3,many,0.911857
+5011,learned part 3,late,0.885752
+5011,learned part 3,bulky,0.847123
+5011,learned part 1 + part 2,long,0.89881
+5011,learned part 1 + part 2,many,0.920071
+5011,learned part 1 + part 2,late,0.887628
+5011,learned part 1 + part 2,bulky,0.846484
+5011,learned part 1 + part 3,long,0.891199
+5011,learned part 1 + part 3,many,0.914669
+5011,learned part 1 + part 3,late,0.886046
+5011,learned part 1 + part 3,bulky,0.845031
+5011,learned part 2 + part 3,long,0.895769
+5011,learned part 2 + part 3,many,0.920515
+5011,learned part 2 + part 3,late,0.88729
+5011,learned part 2 + part 3,bulky,0.844928
+5011,learned part 1 + part 2 + part 3,long,0.89395
+5011,learned part 1 + part 2 + part 3,many,0.926538
+5011,learned part 1 + part 2 + part 3,late,0.881749
+5011,learned part 1 + part 2 + part 3,bulky,0.848509
+5011,learned all,long,0.896657
+5011,learned all,many,0.919591
+5011,learned all,late,0.890616
+5011,learned all,bulky,0.847792
+5011,learned part 2 + part 3 + rest,long,0.892175
+5011,learned part 2 + part 3 + rest,many,0.918094
+5011,learned part 2 + part 3 + rest,late,0.888641
+5011,learned part 2 + part 3 + rest,bulky,0.848852
+5011,one setting by hand,long,0.891452
+5011,one setting by hand,many,0.915931
+5011,one setting by hand,late,0.884433
+5011,one setting by hand,bulky,0.842041
+5011,control setting by hand,long,0.891799
+5011,control setting by hand,many,0.911374
+5011,control setting by hand,late,0.889376
+5011,control setting by hand,bulky,0.845548
+5011,that setting at its floor,long,0.892196
+5011,that setting at its floor,many,0.926629
+5011,that setting at its floor,late,0.886164
+5011,that setting at its floor,bulky,0.844962
+5011,three settings by hand,long,0.895811
+5011,three settings by hand,many,0.918909
+5011,three settings by hand,late,0.88961
+5011,three settings by hand,bulky,0.849283
+5011,"original, older version",long,0.897864
+5011,"original, older version",many,0.91234
+5011,"original, older version",late,0.885999
+5011,"original, older version",bulky,0.844122
+5012,learned nothing,long,0.893378
+5012,learned nothing,many,0.916485
+5012,learned nothing,late,0.881394
+5012,learned nothing,bulky,0.848194
+5012,learned part 1,long,0.895206
+5012,learned part 1,many,0.919961
+5012,learned part 1,late,0.880994
+5012,learned part 1,bulky,0.85102
+5012,learned part 2,long,0.89882
+5012,learned part 2,many,0.916049
+5012,learned part 2,late,0.88537
+5012,learned part 2,bulky,0.847401
+5012,learned part 3,long,0.896958
+5012,learned part 3,many,0.913599
+5012,learned part 3,late,0.882547
+5012,learned part 3,bulky,0.847596
+5012,learned part 1 + part 2,long,0.897347
+5012,learned part 1 + part 2,many,0.914441
+5012,learned part 1 + part 2,late,0.88614
+5012,learned part 1 + part 2,bulky,0.850223
+5012,learned part 1 + part 3,long,0.895204
+5012,learned part 1 + part 3,many,0.921285
+5012,learned part 1 + part 3,late,0.880007
+5012,learned part 1 + part 3,bulky,0.846805
+5012,learned part 2 + part 3,long,0.895089
+5012,learned part 2 + part 3,many,0.920639
+5012,learned part 2 + part 3,late,0.881383
+5012,learned part 2 + part 3,bulky,0.84727
+5012,learned part 1 + part 2 + part 3,long,0.900297
+5012,learned part 1 + part 2 + part 3,many,0.920494
+5012,learned part 1 + part 2 + part 3,late,0.882822
+5012,learned part 1 + part 2 + part 3,bulky,0.848273
+5012,learned all,long,0.897459
+5012,learned all,many,0.918913
+5012,learned all,late,0.882188
+5012,learned all,bulky,0.852814
+5012,learned part 2 + part 3 + rest,long,0.897062
+5012,learned part 2 + part 3 + rest,many,0.914974
+5012,learned part 2 + part 3 + rest,late,0.885681
+5012,learned part 2 + part 3 + rest,bulky,0.849147
+5012,one setting by hand,long,0.895206
+5012,one setting by hand,many,0.916485
+5012,one setting by hand,late,0.882746
+5012,one setting by hand,bulky,0.847515
+5012,control setting by hand,long,0.891651
+5012,control setting by hand,many,0.916485
+5012,control setting by hand,late,0.887819
+5012,control setting by hand,bulky,0.847808
+5012,that setting at its floor,long,0.89195
+5012,that setting at its floor,many,0.916485
+5012,that setting at its floor,late,0.883103
+5012,that setting at its floor,bulky,0.849142
+5012,three settings by hand,long,0.897988
+5012,three settings by hand,many,0.919961
+5012,three settings by hand,late,0.886365
+5012,three settings by hand,bulky,0.852544
+5012,"original, older version",long,0.88988
+5012,"original, older version",many,0.912768
+5012,"original, older version",late,0.883751
+5012,"original, older version",bulky,0.845277
+5013,learned nothing,long,0.896374
+5013,learned nothing,many,0.917924
+5013,learned nothing,late,0.882737
+5013,learned nothing,bulky,0.852957
+5013,learned part 1,long,0.895136
+5013,learned part 1,many,0.919589
+5013,learned part 1,late,0.881543
+5013,learned part 1,bulky,0.849749
+5013,learned part 2,long,0.897979
+5013,learned part 2,many,0.918515
+5013,learned part 2,late,0.881117
+5013,learned part 2,bulky,0.85019
+5013,learned part 3,long,0.890178
+5013,learned part 3,many,0.917924
+5013,learned part 3,late,0.882218
+5013,learned part 3,bulky,0.853887
+5013,learned part 1 + part 2,long,0.893928
+5013,learned part 1 + part 2,many,0.921748
+5013,learned part 1 + part 2,late,0.885954
+5013,learned part 1 + part 2,bulky,0.851932
+5013,learned part 1 + part 3,long,0.896462
+5013,learned part 1 + part 3,many,0.918696
+5013,learned part 1 + part 3,late,0.887712
+5013,learned part 1 + part 3,bulky,0.844095
+5013,learned part 2 + part 3,long,0.891303
+5013,learned part 2 + part 3,many,0.924085
+5013,learned part 2 + part 3,late,0.885747
+5013,learned part 2 + part 3,bulky,0.849608
+5013,learned part 1 + part 2 + part 3,long,0.895446
+5013,learned part 1 + part 2 + part 3,many,0.924751
+5013,learned part 1 + part 2 + part 3,late,0.888159
+5013,learned part 1 + part 2 + part 3,bulky,0.850066
+5013,learned all,long,0.894899
+5013,learned all,many,0.925409
+5013,learned all,late,0.889393
+5013,learned all,bulky,0.85
+5013,learned part 2 + part 3 + rest,long,0.894275
+5013,learned part 2 + part 3 + rest,many,0.919542
+5013,learned part 2 + part 3 + rest,late,0.888948
+5013,learned part 2 + part 3 + rest,bulky,0.851685
+5013,one setting by hand,long,0.891625
+5013,one setting by hand,many,0.919589
+5013,one setting by hand,late,0.880109
+5013,one setting by hand,bulky,0.849219
+5013,control setting by hand,long,0.893849
+5013,control setting by hand,many,0.911288
+5013,control setting by hand,late,0.881981
+5013,control setting by hand,bulky,0.846554
+5013,that setting at its floor,long,0.889127
+5013,that setting at its floor,many,0.91254
+5013,that setting at its floor,late,0.880259
+5013,that setting at its floor,bulky,0.847675
+5013,three settings by hand,long,0.896599
+5013,three settings by hand,many,0.920755
+5013,three settings by hand,late,0.886165
+5013,three settings by hand,bulky,0.850979
+5013,"original, older version",long,0.895616
+5013,"original, older version",many,0.911985
+5013,"original, older version",late,0.884497
+5013,"original, older version",bulky,0.85081
+5014,learned nothing,long,0.896264
+5014,learned nothing,many,0.906463
+5014,learned nothing,late,0.876273
+5014,learned nothing,bulky,0.849965
+5014,learned part 1,long,0.890956
+5014,learned part 1,many,0.911869
+5014,learned part 1,late,0.877738
+5014,learned part 1,bulky,0.853727
+5014,learned part 2,long,0.8983
+5014,learned part 2,many,0.919047
+5014,learned part 2,late,0.881465
+5014,learned part 2,bulky,0.853335
+5014,learned part 3,long,0.898846
+5014,learned part 3,many,0.918456
+5014,learned part 3,late,0.87611
+5014,learned part 3,bulky,0.851978
+5014,learned part 1 + part 2,long,0.895979
+5014,learned part 1 + part 2,many,0.917115
+5014,learned part 1 + part 2,late,0.881418
+5014,learned part 1 + part 2,bulky,0.853232
+5014,learned part 1 + part 3,long,0.895413
+5014,learned part 1 + part 3,many,0.910575
+5014,learned part 1 + part 3,late,0.878752
+5014,learned part 1 + part 3,bulky,0.850514
+5014,learned part 2 + part 3,long,0.898846
+5014,learned part 2 + part 3,many,0.914104
+5014,learned part 2 + part 3,late,0.879672
+5014,learned part 2 + part 3,bulky,0.849697
+5014,learned part 1 + part 2 + part 3,long,0.900442
+5014,learned part 1 + part 2 + part 3,many,0.917772
+5014,learned part 1 + part 2 + part 3,late,0.883932
+5014,learned part 1 + part 2 + part 3,bulky,0.853947
+5014,learned all,long,0.899162
+5014,learned all,many,0.915337
+5014,learned all,late,0.882398
+5014,learned all,bulky,0.853644
+5014,learned part 2 + part 3 + rest,long,0.899162
+5014,learned part 2 + part 3 + rest,many,0.919595
+5014,learned part 2 + part 3 + rest,late,0.880994
+5014,learned part 2 + part 3 + rest,bulky,0.854188
+5014,one setting by hand,long,0.896264
+5014,one setting by hand,many,0.910206
+5014,one setting by hand,late,0.882224
+5014,one setting by hand,bulky,0.845585
+5014,control setting by hand,long,0.892477
+5014,control setting by hand,many,0.908922
+5014,control setting by hand,late,0.882224
+5014,control setting by hand,bulky,0.849763
+5014,that setting at its floor,long,0.891293
+5014,that setting at its floor,many,0.90849
+5014,that setting at its floor,late,0.88017
+5014,that setting at its floor,bulky,0.851638
+5014,three settings by hand,long,0.898524
+5014,three settings by hand,many,0.917593
+5014,three settings by hand,late,0.880974
+5014,three settings by hand,bulky,0.853251
+5014,"original, older version",long,0.898242
+5014,"original, older version",many,0.908793
+5014,"original, older version",late,0.880614
+5014,"original, older version",bulky,0.852923
+5015,learned nothing,long,0.895744
+5015,learned nothing,many,0.918314
+5015,learned nothing,late,0.872356
+5015,learned nothing,bulky,0.861885
+5015,learned part 1,long,0.89626
+5015,learned part 1,many,0.913774
+5015,learned part 1,late,0.8766
+5015,learned part 1,bulky,0.858963
+5015,learned part 2,long,0.903772
+5015,learned part 2,many,0.91424
+5015,learned part 2,late,0.872913
+5015,learned part 2,bulky,0.862755
+5015,learned part 3,long,0.895744
+5015,learned part 3,many,0.913299
+5015,learned part 3,late,0.877551
+5015,learned part 3,bulky,0.859734
+5015,learned part 1 + part 2,long,0.901359
+5015,learned part 1 + part 2,many,0.914048
+5015,learned part 1 + part 2,late,0.882197
+5015,learned part 1 + part 2,bulky,0.861667
+5015,learned part 1 + part 3,long,0.902461
+5015,learned part 1 + part 3,many,0.913431
+5015,learned part 1 + part 3,late,0.875406
+5015,learned part 1 + part 3,bulky,0.861355
+5015,learned part 2 + part 3,long,0.903388
+5015,learned part 2 + part 3,many,0.91793
+5015,learned part 2 + part 3,late,0.877799
+5015,learned part 2 + part 3,bulky,0.859442
+5015,learned part 1 + part 2 + part 3,long,0.903388
+5015,learned part 1 + part 2 + part 3,many,0.916138
+5015,learned part 1 + part 2 + part 3,late,0.883466
+5015,learned part 1 + part 2 + part 3,bulky,0.858748
+5015,learned all,long,0.900634
+5015,learned all,many,0.91793
+5015,learned all,late,0.880348
+5015,learned all,bulky,0.86309
+5015,learned part 2 + part 3 + rest,long,0.902424
+5015,learned part 2 + part 3 + rest,many,0.916762
+5015,learned part 2 + part 3 + rest,late,0.877551
+5015,learned part 2 + part 3 + rest,bulky,0.863709
+5015,one setting by hand,long,0.897098
+5015,one setting by hand,many,0.90835
+5015,one setting by hand,late,0.874609
+5015,one setting by hand,bulky,0.860508
+5015,control setting by hand,long,0.894879
+5015,control setting by hand,many,0.910303
+5015,control setting by hand,late,0.875266
+5015,control setting by hand,bulky,0.859512
+5015,that setting at its floor,long,0.894805
+5015,that setting at its floor,many,0.917189
+5015,that setting at its floor,late,0.874272
+5015,that setting at its floor,bulky,0.859497
+5015,three settings by hand,long,0.897829
+5015,three settings by hand,many,0.914147
+5015,three settings by hand,late,0.882043
+5015,three settings by hand,bulky,0.859803
+5015,"original, older version",long,0.894811
+5015,"original, older version",many,0.915755
+5015,"original, older version",late,0.878849
+5015,"original, older version",bulky,0.863685
+5016,learned nothing,long,0.892411
+5016,learned nothing,many,0.914167
+5016,learned nothing,late,0.866664
+5016,learned nothing,bulky,0.841659
+5016,learned part 1,long,0.895912
+5016,learned part 1,many,0.912904
+5016,learned part 1,late,0.868488
+5016,learned part 1,bulky,0.8477
+5016,learned part 2,long,0.901192
+5016,learned part 2,many,0.916956
+5016,learned part 2,late,0.872116
+5016,learned part 2,bulky,0.848512
+5016,learned part 3,long,0.894736
+5016,learned part 3,many,0.913727
+5016,learned part 3,late,0.874618
+5016,learned part 3,bulky,0.844864
+5016,learned part 1 + part 2,long,0.897748
+5016,learned part 1 + part 2,many,0.916946
+5016,learned part 1 + part 2,late,0.874193
+5016,learned part 1 + part 2,bulky,0.849956
+5016,learned part 1 + part 3,long,0.895926
+5016,learned part 1 + part 3,many,0.911156
+5016,learned part 1 + part 3,late,0.869268
+5016,learned part 1 + part 3,bulky,0.84918
+5016,learned part 2 + part 3,long,0.901071
+5016,learned part 2 + part 3,many,0.917302
+5016,learned part 2 + part 3,late,0.87273
+5016,learned part 2 + part 3,bulky,0.846604
+5016,learned part 1 + part 2 + part 3,long,0.899742
+5016,learned part 1 + part 2 + part 3,many,0.918993
+5016,learned part 1 + part 2 + part 3,late,0.875199
+5016,learned part 1 + part 2 + part 3,bulky,0.849981
+5016,learned all,long,0.897887
+5016,learned all,many,0.919275
+5016,learned all,late,0.874069
+5016,learned all,bulky,0.844756
+5016,learned part 2 + part 3 + rest,long,0.89961
+5016,learned part 2 + part 3 + rest,many,0.915159
+5016,learned part 2 + part 3 + rest,late,0.873074
+5016,learned part 2 + part 3 + rest,bulky,0.848452
+5016,one setting by hand,long,0.895761
+5016,one setting by hand,many,0.919236
+5016,one setting by hand,late,0.867416
+5016,one setting by hand,bulky,0.843228
+5016,control setting by hand,long,0.898492
+5016,control setting by hand,many,0.914725
+5016,control setting by hand,late,0.868531
+5016,control setting by hand,bulky,0.845894
+5016,that setting at its floor,long,0.895348
+5016,that setting at its floor,many,0.910115
+5016,that setting at its floor,late,0.871806
+5016,that setting at its floor,bulky,0.845207
+5016,three settings by hand,long,0.899845
+5016,three settings by hand,many,0.920467
+5016,three settings by hand,late,0.870651
+5016,three settings by hand,bulky,0.844543
+5016,"original, older version",long,0.895499
+5016,"original, older version",many,0.916927
+5016,"original, older version",late,0.871252
+5016,"original, older version",bulky,0.841594
+5017,learned nothing,long,0.88951
+5017,learned nothing,many,0.90734
+5017,learned nothing,late,0.875546
+5017,learned nothing,bulky,0.858783
+5017,learned part 1,long,0.889463
+5017,learned part 1,many,0.920507
+5017,learned part 1,late,0.874235
+5017,learned part 1,bulky,0.856245
+5017,learned part 2,long,0.886704
+5017,learned part 2,many,0.913921
+5017,learned part 2,late,0.879211
+5017,learned part 2,bulky,0.858717
+5017,learned part 3,long,0.888129
+5017,learned part 3,many,0.904699
+5017,learned part 3,late,0.879623
+5017,learned part 3,bulky,0.85749
+5017,learned part 1 + part 2,long,0.890165
+5017,learned part 1 + part 2,many,0.919281
+5017,learned part 1 + part 2,late,0.883358
+5017,learned part 1 + part 2,bulky,0.859327
+5017,learned part 1 + part 3,long,0.893418
+5017,learned part 1 + part 3,many,0.915469
+5017,learned part 1 + part 3,late,0.878456
+5017,learned part 1 + part 3,bulky,0.861128
+5017,learned part 2 + part 3,long,0.88962
+5017,learned part 2 + part 3,many,0.916935
+5017,learned part 2 + part 3,late,0.883619
+5017,learned part 2 + part 3,bulky,0.858397
+5017,learned part 1 + part 2 + part 3,long,0.893105
+5017,learned part 1 + part 2 + part 3,many,0.914049
+5017,learned part 1 + part 2 + part 3,late,0.883221
+5017,learned part 1 + part 2 + part 3,bulky,0.859133
+5017,learned all,long,0.888491
+5017,learned all,many,0.919311
+5017,learned all,late,0.880439
+5017,learned all,bulky,0.861865
+5017,learned part 2 + part 3 + rest,long,0.892089
+5017,learned part 2 + part 3 + rest,many,0.915968
+5017,learned part 2 + part 3 + rest,late,0.883128
+5017,learned part 2 + part 3 + rest,bulky,0.859618
+5017,one setting by hand,long,0.884331
+5017,one setting by hand,many,0.913797
+5017,one setting by hand,late,0.876747
+5017,one setting by hand,bulky,0.854766
+5017,control setting by hand,long,0.88951
+5017,control setting by hand,many,0.912302
+5017,control setting by hand,late,0.882183
+5017,control setting by hand,bulky,0.854648
+5017,that setting at its floor,long,0.883632
+5017,that setting at its floor,many,0.913353
+5017,that setting at its floor,late,0.875436
+5017,that setting at its floor,bulky,0.855559
+5017,three settings by hand,long,0.892099
+5017,three settings by hand,many,0.918619
+5017,three settings by hand,late,0.881027
+5017,three settings by hand,bulky,0.85955
+5017,"original, older version",long,0.885287
+5017,"original, older version",many,0.905146
+5017,"original, older version",late,0.877358
+5017,"original, older version",bulky,0.855825
+5018,learned nothing,long,0.89082
+5018,learned nothing,many,0.916296
+5018,learned nothing,late,0.873327
+5018,learned nothing,bulky,0.84491
+5018,learned part 1,long,0.892062
+5018,learned part 1,many,0.914333
+5018,learned part 1,late,0.880006
+5018,learned part 1,bulky,0.846539
+5018,learned part 2,long,0.888725
+5018,learned part 2,many,0.915779
+5018,learned part 2,late,0.883441
+5018,learned part 2,bulky,0.845762
+5018,learned part 3,long,0.887414
+5018,learned part 3,many,0.908171
+5018,learned part 3,late,0.88044
+5018,learned part 3,bulky,0.847853
+5018,learned part 1 + part 2,long,0.887998
+5018,learned part 1 + part 2,many,0.913305
+5018,learned part 1 + part 2,late,0.887324
+5018,learned part 1 + part 2,bulky,0.848476
+5018,learned part 1 + part 3,long,0.887981
+5018,learned part 1 + part 3,many,0.918348
+5018,learned part 1 + part 3,late,0.884795
+5018,learned part 1 + part 3,bulky,0.846472
+5018,learned part 2 + part 3,long,0.892336
+5018,learned part 2 + part 3,many,0.916722
+5018,learned part 2 + part 3,late,0.882365
+5018,learned part 2 + part 3,bulky,0.846121
+5018,learned part 1 + part 2 + part 3,long,0.888708
+5018,learned part 1 + part 2 + part 3,many,0.917457
+5018,learned part 1 + part 2 + part 3,late,0.886392
+5018,learned part 1 + part 2 + part 3,bulky,0.847932
+5018,learned all,long,0.887683
+5018,learned all,many,0.918355
+5018,learned all,late,0.885321
+5018,learned all,bulky,0.848016
+5018,learned part 2 + part 3 + rest,long,0.891931
+5018,learned part 2 + part 3 + rest,many,0.917817
+5018,learned part 2 + part 3 + rest,late,0.886953
+5018,learned part 2 + part 3 + rest,bulky,0.84682
+5018,one setting by hand,long,0.88804
+5018,one setting by hand,many,0.912419
+5018,one setting by hand,late,0.881207
+5018,one setting by hand,bulky,0.84697
+5018,control setting by hand,long,0.884516
+5018,control setting by hand,many,0.910662
+5018,control setting by hand,late,0.881584
+5018,control setting by hand,bulky,0.848567
+5018,that setting at its floor,long,0.88234
+5018,that setting at its floor,many,0.908527
+5018,that setting at its floor,late,0.88047
+5018,that setting at its floor,bulky,0.849085
+5018,three settings by hand,long,0.891458
+5018,three settings by hand,many,0.918584
+5018,three settings by hand,late,0.886723
+5018,three settings by hand,bulky,0.84632
+5018,"original, older version",long,0.883089
+5018,"original, older version",many,0.906726
+5018,"original, older version",late,0.880272
+5018,"original, older version",bulky,0.845922
+5019,learned nothing,long,0.894975
+5019,learned nothing,many,0.914038
+5019,learned nothing,late,0.879498
+5019,learned nothing,bulky,0.84701
+5019,learned part 1,long,0.895237
+5019,learned part 1,many,0.915858
+5019,learned part 1,late,0.876464
+5019,learned part 1,bulky,0.849336
+5019,learned part 2,long,0.891278
+5019,learned part 2,many,0.918879
+5019,learned part 2,late,0.880233
+5019,learned part 2,bulky,0.849359
+5019,learned part 3,long,0.897676
+5019,learned part 3,many,0.912995
+5019,learned part 3,late,0.873727
+5019,learned part 3,bulky,0.846591
+5019,learned part 1 + part 2,long,0.895632
+5019,learned part 1 + part 2,many,0.920091
+5019,learned part 1 + part 2,late,0.88226
+5019,learned part 1 + part 2,bulky,0.85048
+5019,learned part 1 + part 3,long,0.893325
+5019,learned part 1 + part 3,many,0.913044
+5019,learned part 1 + part 3,late,0.877358
+5019,learned part 1 + part 3,bulky,0.852782
+5019,learned part 2 + part 3,long,0.897171
+5019,learned part 2 + part 3,many,0.918879
+5019,learned part 2 + part 3,late,0.874511
+5019,learned part 2 + part 3,bulky,0.850033
+5019,learned part 1 + part 2 + part 3,long,0.898524
+5019,learned part 1 + part 2 + part 3,many,0.919666
+5019,learned part 1 + part 2 + part 3,late,0.87864
+5019,learned part 1 + part 2 + part 3,bulky,0.851454
+5019,learned all,long,0.895808
+5019,learned all,many,0.915696
+5019,learned all,late,0.880411
+5019,learned all,bulky,0.85124
+5019,learned part 2 + part 3 + rest,long,0.897024
+5019,learned part 2 + part 3 + rest,many,0.916586
+5019,learned part 2 + part 3 + rest,late,0.878849
+5019,learned part 2 + part 3 + rest,bulky,0.849344
+5019,one setting by hand,long,0.895498
+5019,one setting by hand,many,0.910952
+5019,one setting by hand,late,0.875866
+5019,one setting by hand,bulky,0.850796
+5019,control setting by hand,long,0.888727
+5019,control setting by hand,many,0.921319
+5019,control setting by hand,late,0.878309
+5019,control setting by hand,bulky,0.850151
+5019,that setting at its floor,long,0.890909
+5019,that setting at its floor,many,0.908266
+5019,that setting at its floor,late,0.871616
+5019,that setting at its floor,bulky,0.846027
+5019,three settings by hand,long,0.896125
+5019,three settings by hand,many,0.917365
+5019,three settings by hand,late,0.875918
+5019,three settings by hand,bulky,0.848256
+5019,"original, older version",long,0.889518
+5019,"original, older version",many,0.911049
+5019,"original, older version",late,0.876866
+5019,"original, older version",bulky,0.847716
+5020,learned nothing,long,0.893878
+5020,learned nothing,many,0.909846
+5020,learned nothing,late,0.880932
+5020,learned nothing,bulky,0.855423
+5020,learned part 1,long,0.88877
+5020,learned part 1,many,0.912336
+5020,learned part 1,late,0.870198
+5020,learned part 1,bulky,0.853308
+5020,learned part 2,long,0.898347
+5020,learned part 2,many,0.914343
+5020,learned part 2,late,0.872554
+5020,learned part 2,bulky,0.855909
+5020,learned part 3,long,0.896767
+5020,learned part 3,many,0.912323
+5020,learned part 3,late,0.869088
+5020,learned part 3,bulky,0.857354
+5020,learned part 1 + part 2,long,0.897578
+5020,learned part 1 + part 2,many,0.918998
+5020,learned part 1 + part 2,late,0.876043
+5020,learned part 1 + part 2,bulky,0.859195
+5020,learned part 1 + part 3,long,0.897614
+5020,learned part 1 + part 3,many,0.913174
+5020,learned part 1 + part 3,late,0.875619
+5020,learned part 1 + part 3,bulky,0.855977
+5020,learned part 2 + part 3,long,0.897565
+5020,learned part 2 + part 3,many,0.912477
+5020,learned part 2 + part 3,late,0.874674
+5020,learned part 2 + part 3,bulky,0.85711
+5020,learned part 1 + part 2 + part 3,long,0.892751
+5020,learned part 1 + part 2 + part 3,many,0.910625
+5020,learned part 1 + part 2 + part 3,late,0.873699
+5020,learned part 1 + part 2 + part 3,bulky,0.853127
+5020,learned all,long,0.897303
+5020,learned all,many,0.916322
+5020,learned all,late,0.877767
+5020,learned all,bulky,0.858571
+5020,learned part 2 + part 3 + rest,long,0.89251
+5020,learned part 2 + part 3 + rest,many,0.919153
+5020,learned part 2 + part 3 + rest,late,0.871384
+5020,learned part 2 + part 3 + rest,bulky,0.857766
+5020,one setting by hand,long,0.898713
+5020,one setting by hand,many,0.912811
+5020,one setting by hand,late,0.873535
+5020,one setting by hand,bulky,0.855055
+5020,control setting by hand,long,0.896544
+5020,control setting by hand,many,0.913184
+5020,control setting by hand,late,0.870263
+5020,control setting by hand,bulky,0.856091
+5020,that setting at its floor,long,0.893392
+5020,that setting at its floor,many,0.913001
+5020,that setting at its floor,late,0.870024
+5020,that setting at its floor,bulky,0.8534
+5020,three settings by hand,long,0.893515
+5020,three settings by hand,many,0.91687
+5020,three settings by hand,late,0.875329
+5020,three settings by hand,bulky,0.856861
+5020,"original, older version",long,0.896234
+5020,"original, older version",many,0.910701
+5020,"original, older version",late,0.871444
+5020,"original, older version",bulky,0.858324
+5021,learned nothing,long,0.891907
+5021,learned nothing,many,0.905611
+5021,learned nothing,late,0.885222
+5021,learned nothing,bulky,0.84978
+5021,learned part 1,long,0.890457
+5021,learned part 1,many,0.904655
+5021,learned part 1,late,0.889621
+5021,learned part 1,bulky,0.850226
+5021,learned part 2,long,0.890726
+5021,learned part 2,many,0.907192
+5021,learned part 2,late,0.892185
+5021,learned part 2,bulky,0.849635
+5021,learned part 3,long,0.89518
+5021,learned part 3,many,0.904819
+5021,learned part 3,late,0.889567
+5021,learned part 3,bulky,0.853972
+5021,learned part 1 + part 2,long,0.895218
+5021,learned part 1 + part 2,many,0.912953
+5021,learned part 1 + part 2,late,0.885413
+5021,learned part 1 + part 2,bulky,0.848808
+5021,learned part 1 + part 3,long,0.889923
+5021,learned part 1 + part 3,many,0.909391
+5021,learned part 1 + part 3,late,0.891736
+5021,learned part 1 + part 3,bulky,0.853809
+5021,learned part 2 + part 3,long,0.898371
+5021,learned part 2 + part 3,many,0.907613
+5021,learned part 2 + part 3,late,0.891529
+5021,learned part 2 + part 3,bulky,0.854252
+5021,learned part 1 + part 2 + part 3,long,0.895651
+5021,learned part 1 + part 2 + part 3,many,0.912953
+5021,learned part 1 + part 2 + part 3,late,0.893479
+5021,learned part 1 + part 2 + part 3,bulky,0.855674
+5021,learned all,long,0.897514
+5021,learned all,many,0.914853
+5021,learned all,late,0.893079
+5021,learned all,bulky,0.855674
+5021,learned part 2 + part 3 + rest,long,0.898435
+5021,learned part 2 + part 3 + rest,many,0.90986
+5021,learned part 2 + part 3 + rest,late,0.893098
+5021,learned part 2 + part 3 + rest,bulky,0.851229
+5021,one setting by hand,long,0.896281
+5021,one setting by hand,many,0.908376
+5021,one setting by hand,late,0.889906
+5021,one setting by hand,bulky,0.852985
+5021,control setting by hand,long,0.890177
+5021,control setting by hand,many,0.900766
+5021,control setting by hand,late,0.895247
+5021,control setting by hand,bulky,0.853712
+5021,that setting at its floor,long,0.890261
+5021,that setting at its floor,many,0.912168
+5021,that setting at its floor,late,0.893536
+5021,that setting at its floor,bulky,0.851087
+5021,three settings by hand,long,0.891801
+5021,three settings by hand,many,0.911433
+5021,three settings by hand,late,0.893858
+5021,three settings by hand,bulky,0.856343
+5021,"original, older version",long,0.892376
+5021,"original, older version",many,0.900525
+5021,"original, older version",late,0.885642
+5021,"original, older version",bulky,0.851657
+5022,learned nothing,long,0.900276
+5022,learned nothing,many,0.916903
+5022,learned nothing,late,0.876503
+5022,learned nothing,bulky,0.848981
+5022,learned part 1,long,0.903636
+5022,learned part 1,many,0.913404
+5022,learned part 1,late,0.882195
+5022,learned part 1,bulky,0.849882
+5022,learned part 2,long,0.903582
+5022,learned part 2,many,0.915421
+5022,learned part 2,late,0.886529
+5022,learned part 2,bulky,0.852077
+5022,learned part 3,long,0.896203
+5022,learned part 3,many,0.915636
+5022,learned part 3,late,0.886975
+5022,learned part 3,bulky,0.849095
+5022,learned part 1 + part 2,long,0.894862
+5022,learned part 1 + part 2,many,0.914288
+5022,learned part 1 + part 2,late,0.887112
+5022,learned part 1 + part 2,bulky,0.852301
+5022,learned part 1 + part 3,long,0.89808
+5022,learned part 1 + part 3,many,0.910186
+5022,learned part 1 + part 3,late,0.885292
+5022,learned part 1 + part 3,bulky,0.852911
+5022,learned part 2 + part 3,long,0.899536
+5022,learned part 2 + part 3,many,0.918011
+5022,learned part 2 + part 3,late,0.883578
+5022,learned part 2 + part 3,bulky,0.851699
+5022,learned part 1 + part 2 + part 3,long,0.901669
+5022,learned part 1 + part 2 + part 3,many,0.908789
+5022,learned part 1 + part 2 + part 3,late,0.879832
+5022,learned part 1 + part 2 + part 3,bulky,0.851646
+5022,learned all,long,0.900301
+5022,learned all,many,0.909745
+5022,learned all,late,0.881734
+5022,learned all,bulky,0.848939
+5022,learned part 2 + part 3 + rest,long,0.898513
+5022,learned part 2 + part 3 + rest,many,0.910407
+5022,learned part 2 + part 3 + rest,late,0.878688
+5022,learned part 2 + part 3 + rest,bulky,0.848173
+5022,one setting by hand,long,0.903636
+5022,one setting by hand,many,0.909599
+5022,one setting by hand,late,0.890571
+5022,one setting by hand,bulky,0.851468
+5022,control setting by hand,long,0.903582
+5022,control setting by hand,many,0.90702
+5022,control setting by hand,late,0.88195
+5022,control setting by hand,bulky,0.84862
+5022,that setting at its floor,long,0.900209
+5022,that setting at its floor,many,0.906827
+5022,that setting at its floor,late,0.881419
+5022,that setting at its floor,bulky,0.85148
+5022,three settings by hand,long,0.899295
+5022,three settings by hand,many,0.916171
+5022,three settings by hand,late,0.887927
+5022,three settings by hand,bulky,0.854242
+5022,"original, older version",long,0.898348
+5022,"original, older version",many,0.921627
+5022,"original, older version",late,0.878775
+5022,"original, older version",bulky,0.852316
+5023,learned nothing,long,0.897948
+5023,learned nothing,many,0.90969
+5023,learned nothing,late,0.872073
+5023,learned nothing,bulky,0.849747
+5023,learned part 1,long,0.896528
+5023,learned part 1,many,0.907081
+5023,learned part 1,late,0.882449
+5023,learned part 1,bulky,0.84931
+5023,learned part 2,long,0.898578
+5023,learned part 2,many,0.908275
+5023,learned part 2,late,0.878924
+5023,learned part 2,bulky,0.849141
+5023,learned part 3,long,0.898868
+5023,learned part 3,many,0.911243
+5023,learned part 3,late,0.87408
+5023,learned part 3,bulky,0.848351
+5023,learned part 1 + part 2,long,0.901732
+5023,learned part 1 + part 2,many,0.914038
+5023,learned part 1 + part 2,late,0.880297
+5023,learned part 1 + part 2,bulky,0.847988
+5023,learned part 1 + part 3,long,0.904816
+5023,learned part 1 + part 3,many,0.914273
+5023,learned part 1 + part 3,late,0.875223
+5023,learned part 1 + part 3,bulky,0.847962
+5023,learned part 2 + part 3,long,0.898563
+5023,learned part 2 + part 3,many,0.916943
+5023,learned part 2 + part 3,late,0.878144
+5023,learned part 2 + part 3,bulky,0.851647
+5023,learned part 1 + part 2 + part 3,long,0.895756
+5023,learned part 1 + part 2 + part 3,many,0.912758
+5023,learned part 1 + part 2 + part 3,late,0.879898
+5023,learned part 1 + part 2 + part 3,bulky,0.853694
+5023,learned all,long,0.896175
+5023,learned all,many,0.921767
+5023,learned all,late,0.884082
+5023,learned all,bulky,0.851224
+5023,learned part 2 + part 3 + rest,long,0.893523
+5023,learned part 2 + part 3 + rest,many,0.910711
+5023,learned part 2 + part 3 + rest,late,0.873949
+5023,learned part 2 + part 3 + rest,bulky,0.846731
+5023,one setting by hand,long,0.896792
+5023,one setting by hand,many,0.91081
+5023,one setting by hand,late,0.873489
+5023,one setting by hand,bulky,0.852556
+5023,control setting by hand,long,0.896147
+5023,control setting by hand,many,0.90904
+5023,control setting by hand,late,0.881104
+5023,control setting by hand,bulky,0.848593
+5023,that setting at its floor,long,0.891011
+5023,that setting at its floor,many,0.914658
+5023,that setting at its floor,late,0.875734
+5023,that setting at its floor,bulky,0.852062
+5023,three settings by hand,long,0.897388
+5023,three settings by hand,many,0.915641
+5023,three settings by hand,late,0.882018
+5023,three settings by hand,bulky,0.852828
+5023,"original, older version",long,0.900783
+5023,"original, older version",many,0.906642
+5023,"original, older version",late,0.8759
+5023,"original, older version",bulky,0.847181
+5024,learned nothing,long,0.892219
+5024,learned nothing,many,0.908517
+5024,learned nothing,late,0.885013
+5024,learned nothing,bulky,0.852901
+5024,learned part 1,long,0.892918
+5024,learned part 1,many,0.909905
+5024,learned part 1,late,0.894101
+5024,learned part 1,bulky,0.852943
+5024,learned part 2,long,0.891351
+5024,learned part 2,many,0.913379
+5024,learned part 2,late,0.886628
+5024,learned part 2,bulky,0.853016
+5024,learned part 3,long,0.896169
+5024,learned part 3,many,0.91231
+5024,learned part 3,late,0.885245
+5024,learned part 3,bulky,0.852014
+5024,learned part 1 + part 2,long,0.895175
+5024,learned part 1 + part 2,many,0.908893
+5024,learned part 1 + part 2,late,0.88822
+5024,learned part 1 + part 2,bulky,0.849005
+5024,learned part 1 + part 3,long,0.893304
+5024,learned part 1 + part 3,many,0.912982
+5024,learned part 1 + part 3,late,0.892861
+5024,learned part 1 + part 3,bulky,0.850745
+5024,learned part 2 + part 3,long,0.898566
+5024,learned part 2 + part 3,many,0.907934
+5024,learned part 2 + part 3,late,0.889597
+5024,learned part 2 + part 3,bulky,0.849793
+5024,learned part 1 + part 2 + part 3,long,0.893304
+5024,learned part 1 + part 2 + part 3,many,0.913947
+5024,learned part 1 + part 2 + part 3,late,0.889926
+5024,learned part 1 + part 2 + part 3,bulky,0.850284
+5024,learned all,long,0.898679
+5024,learned all,many,0.91766
+5024,learned all,late,0.888479
+5024,learned all,bulky,0.853002
+5024,learned part 2 + part 3 + rest,long,0.899073
+5024,learned part 2 + part 3 + rest,many,0.905421
+5024,learned part 2 + part 3 + rest,late,0.891495
+5024,learned part 2 + part 3 + rest,bulky,0.85019
+5024,one setting by hand,long,0.895449
+5024,one setting by hand,many,0.915874
+5024,one setting by hand,late,0.886764
+5024,one setting by hand,bulky,0.852891
+5024,control setting by hand,long,0.895692
+5024,control setting by hand,many,0.910239
+5024,control setting by hand,late,0.88929
+5024,control setting by hand,bulky,0.850173
+5024,that setting at its floor,long,0.883892
+5024,that setting at its floor,many,0.903783
+5024,that setting at its floor,late,0.885293
+5024,that setting at its floor,bulky,0.848267
+5024,three settings by hand,long,0.895449
+5024,three settings by hand,many,0.919061
+5024,three settings by hand,late,0.890829
+5024,three settings by hand,bulky,0.853819
+5024,"original, older version",long,0.893146
+5024,"original, older version",many,0.912621
+5024,"original, older version",late,0.890329
+5024,"original, older version",bulky,0.851551
+5025,learned nothing,long,0.894214
+5025,learned nothing,many,0.920159
+5025,learned nothing,late,0.879433
+5025,learned nothing,bulky,0.849578
+5025,learned part 1,long,0.895666
+5025,learned part 1,many,0.913856
+5025,learned part 1,late,0.87853
+5025,learned part 1,bulky,0.848279
+5025,learned part 2,long,0.893425
+5025,learned part 2,many,0.913413
+5025,learned part 2,late,0.881043
+5025,learned part 2,bulky,0.846731
+5025,learned part 3,long,0.89366
+5025,learned part 3,many,0.919914
+5025,learned part 3,late,0.872689
+5025,learned part 3,bulky,0.849331
+5025,learned part 1 + part 2,long,0.899731
+5025,learned part 1 + part 2,many,0.922681
+5025,learned part 1 + part 2,late,0.876308
+5025,learned part 1 + part 2,bulky,0.850532
+5025,learned part 1 + part 3,long,0.899069
+5025,learned part 1 + part 3,many,0.913589
+5025,learned part 1 + part 3,late,0.877361
+5025,learned part 1 + part 3,bulky,0.851058
+5025,learned part 2 + part 3,long,0.897773
+5025,learned part 2 + part 3,many,0.915356
+5025,learned part 2 + part 3,late,0.879841
+5025,learned part 2 + part 3,bulky,0.851685
+5025,learned part 1 + part 2 + part 3,long,0.902455
+5025,learned part 1 + part 2 + part 3,many,0.923972
+5025,learned part 1 + part 2 + part 3,late,0.881981
+5025,learned part 1 + part 2 + part 3,bulky,0.852529
+5025,learned all,long,0.900722
+5025,learned all,many,0.923972
+5025,learned all,late,0.881275
+5025,learned all,bulky,0.85059
+5025,learned part 2 + part 3 + rest,long,0.896899
+5025,learned part 2 + part 3 + rest,many,0.917618
+5025,learned part 2 + part 3 + rest,late,0.884019
+5025,learned part 2 + part 3 + rest,bulky,0.85026
+5025,one setting by hand,long,0.902605
+5025,one setting by hand,many,0.90572
+5025,one setting by hand,late,0.87853
+5025,one setting by hand,bulky,0.846526
+5025,control setting by hand,long,0.895842
+5025,control setting by hand,many,0.914447
+5025,control setting by hand,late,0.876822
+5025,control setting by hand,bulky,0.849331
+5025,that setting at its floor,long,0.894008
+5025,that setting at its floor,many,0.910176
+5025,that setting at its floor,late,0.876934
+5025,that setting at its floor,bulky,0.847531
+5025,three settings by hand,long,0.897992
+5025,three settings by hand,many,0.92015
+5025,three settings by hand,late,0.882368
+5025,three settings by hand,bulky,0.851258
+5025,"original, older version",long,0.892378
+5025,"original, older version",many,0.914545
+5025,"original, older version",late,0.88096
+5025,"original, older version",bulky,0.851348
+5026,learned nothing,long,0.897333
+5026,learned nothing,many,0.917676
+5026,learned nothing,late,0.863027
+5026,learned nothing,bulky,0.854678
+5026,learned part 1,long,0.896788
+5026,learned part 1,many,0.910595
+5026,learned part 1,late,0.869156
+5026,learned part 1,bulky,0.857205
+5026,learned part 2,long,0.89428
+5026,learned part 2,many,0.919919
+5026,learned part 2,late,0.872425
+5026,learned part 2,bulky,0.856657
+5026,learned part 3,long,0.894548
+5026,learned part 3,many,0.91472
+5026,learned part 3,late,0.860343
+5026,learned part 3,bulky,0.854995
+5026,learned part 1 + part 2,long,0.89869
+5026,learned part 1 + part 2,many,0.914507
+5026,learned part 1 + part 2,late,0.870352
+5026,learned part 1 + part 2,bulky,0.860026
+5026,learned part 1 + part 3,long,0.899474
+5026,learned part 1 + part 3,many,0.90997
+5026,learned part 1 + part 3,late,0.868288
+5026,learned part 1 + part 3,bulky,0.85857
+5026,learned part 2 + part 3,long,0.895648
+5026,learned part 2 + part 3,many,0.918981
+5026,learned part 2 + part 3,late,0.862128
+5026,learned part 2 + part 3,bulky,0.858
+5026,learned part 1 + part 2 + part 3,long,0.898617
+5026,learned part 1 + part 2 + part 3,many,0.911851
+5026,learned part 1 + part 2 + part 3,late,0.865697
+5026,learned part 1 + part 2 + part 3,bulky,0.859075
+5026,learned all,long,0.897999
+5026,learned all,many,0.918131
+5026,learned all,late,0.871054
+5026,learned all,bulky,0.856318
+5026,learned part 2 + part 3 + rest,long,0.90026
+5026,learned part 2 + part 3 + rest,many,0.920743
+5026,learned part 2 + part 3 + rest,late,0.871044
+5026,learned part 2 + part 3 + rest,bulky,0.857599
+5026,one setting by hand,long,0.897662
+5026,one setting by hand,many,0.916452
+5026,one setting by hand,late,0.864666
+5026,one setting by hand,bulky,0.854749
+5026,control setting by hand,long,0.893802
+5026,control setting by hand,many,0.917676
+5026,control setting by hand,late,0.868254
+5026,control setting by hand,bulky,0.85857
+5026,that setting at its floor,long,0.89171
+5026,that setting at its floor,many,0.909623
+5026,that setting at its floor,late,0.863849
+5026,that setting at its floor,bulky,0.856197
+5026,three settings by hand,long,0.899453
+5026,three settings by hand,many,0.91421
+5026,three settings by hand,late,0.870001
+5026,three settings by hand,bulky,0.858861
+5026,"original, older version",long,0.897098
+5026,"original, older version",many,0.90619
+5026,"original, older version",late,0.864062
+5026,"original, older version",bulky,0.85897
+5027,learned nothing,long,0.892776
+5027,learned nothing,many,0.909602
+5027,learned nothing,late,0.866907
+5027,learned nothing,bulky,0.852236
+5027,learned part 1,long,0.891495
+5027,learned part 1,many,0.913229
+5027,learned part 1,late,0.868673
+5027,learned part 1,bulky,0.854885
+5027,learned part 2,long,0.893597
+5027,learned part 2,many,0.919495
+5027,learned part 2,late,0.871509
+5027,learned part 2,bulky,0.855532
+5027,learned part 3,long,0.899264
+5027,learned part 3,many,0.911354
+5027,learned part 3,late,0.868629
+5027,learned part 3,bulky,0.851734
+5027,learned part 1 + part 2,long,0.894196
+5027,learned part 1 + part 2,many,0.912683
+5027,learned part 1 + part 2,late,0.871661
+5027,learned part 1 + part 2,bulky,0.854964
+5027,learned part 1 + part 3,long,0.893876
+5027,learned part 1 + part 3,many,0.916278
+5027,learned part 1 + part 3,late,0.868762
+5027,learned part 1 + part 3,bulky,0.854663
+5027,learned part 2 + part 3,long,0.896396
+5027,learned part 2 + part 3,many,0.913873
+5027,learned part 2 + part 3,late,0.873224
+5027,learned part 2 + part 3,bulky,0.854727
+5027,learned part 1 + part 2 + part 3,long,0.893329
+5027,learned part 1 + part 2 + part 3,many,0.91671
+5027,learned part 1 + part 2 + part 3,late,0.873044
+5027,learned part 1 + part 2 + part 3,bulky,0.854634
+5027,learned all,long,0.898053
+5027,learned all,many,0.916567
+5027,learned all,late,0.872316
+5027,learned all,bulky,0.855421
+5027,learned part 2 + part 3 + rest,long,0.89851
+5027,learned part 2 + part 3 + rest,many,0.911888
+5027,learned part 2 + part 3 + rest,late,0.866554
+5027,learned part 2 + part 3 + rest,bulky,0.854971
+5027,one setting by hand,long,0.892971
+5027,one setting by hand,many,0.920935
+5027,one setting by hand,late,0.87186
+5027,one setting by hand,bulky,0.851663
+5027,control setting by hand,long,0.893656
+5027,control setting by hand,many,0.915376
+5027,control setting by hand,late,0.86135
+5027,control setting by hand,bulky,0.851038
+5027,that setting at its floor,long,0.888942
+5027,that setting at its floor,many,0.90936
+5027,that setting at its floor,late,0.869465
+5027,that setting at its floor,bulky,0.852376
+5027,three settings by hand,long,0.896833
+5027,three settings by hand,many,0.918126
+5027,three settings by hand,late,0.874753
+5027,three settings by hand,bulky,0.852423
+5027,"original, older version",long,0.891507
+5027,"original, older version",many,0.913441
+5027,"original, older version",late,0.872076
+5027,"original, older version",bulky,0.853256
+5028,learned nothing,long,0.888002
+5028,learned nothing,many,0.905182
+5028,learned nothing,late,0.881623
+5028,learned nothing,bulky,0.857495
+5028,learned part 1,long,0.893217
+5028,learned part 1,many,0.906264
+5028,learned part 1,late,0.865962
+5028,learned part 1,bulky,0.859134
+5028,learned part 2,long,0.885507
+5028,learned part 2,many,0.907602
+5028,learned part 2,late,0.873941
+5028,learned part 2,bulky,0.859868
+5028,learned part 3,long,0.891961
+5028,learned part 3,many,0.905759
+5028,learned part 3,late,0.872918
+5028,learned part 3,bulky,0.856517
+5028,learned part 1 + part 2,long,0.885027
+5028,learned part 1 + part 2,many,0.903848
+5028,learned part 1 + part 2,late,0.872597
+5028,learned part 1 + part 2,bulky,0.859981
+5028,learned part 1 + part 3,long,0.887666
+5028,learned part 1 + part 3,many,0.909995
+5028,learned part 1 + part 3,late,0.880754
+5028,learned part 1 + part 3,bulky,0.856044
+5028,learned part 2 + part 3,long,0.891866
+5028,learned part 2 + part 3,many,0.907505
+5028,learned part 2 + part 3,late,0.877125
+5028,learned part 2 + part 3,bulky,0.85849
+5028,learned part 1 + part 2 + part 3,long,0.89333
+5028,learned part 1 + part 2 + part 3,many,0.912599
+5028,learned part 1 + part 2 + part 3,late,0.874474
+5028,learned part 1 + part 2 + part 3,bulky,0.859676
+5028,learned all,long,0.889372
+5028,learned all,many,0.91414
+5028,learned all,late,0.875885
+5028,learned all,bulky,0.854119
+5028,learned part 2 + part 3 + rest,long,0.89436
+5028,learned part 2 + part 3 + rest,many,0.91414
+5028,learned part 2 + part 3 + rest,late,0.873906
+5028,learned part 2 + part 3 + rest,bulky,0.857303
+5028,one setting by hand,long,0.88885
+5028,one setting by hand,many,0.906499
+5028,one setting by hand,late,0.879982
+5028,one setting by hand,bulky,0.857246
+5028,control setting by hand,long,0.884552
+5028,control setting by hand,many,0.906398
+5028,control setting by hand,late,0.879982
+5028,control setting by hand,bulky,0.856064
+5028,that setting at its floor,long,0.882868
+5028,that setting at its floor,many,0.905231
+5028,that setting at its floor,late,0.872471
+5028,that setting at its floor,bulky,0.850141
+5028,three settings by hand,long,0.890967
+5028,three settings by hand,many,0.912401
+5028,three settings by hand,late,0.880719
+5028,three settings by hand,bulky,0.857705
+5028,"original, older version",long,0.891857
+5028,"original, older version",many,0.908048
+5028,"original, older version",late,0.876882
+5028,"original, older version",bulky,0.857937
+5029,learned nothing,long,0.899192
+5029,learned nothing,many,0.909033
+5029,learned nothing,late,0.87919
+5029,learned nothing,bulky,0.851402
+5029,learned part 1,long,0.902327
+5029,learned part 1,many,0.904951
+5029,learned part 1,late,0.887214
+5029,learned part 1,bulky,0.847848
+5029,learned part 2,long,0.899624
+5029,learned part 2,many,0.912361
+5029,learned part 2,late,0.881613
+5029,learned part 2,bulky,0.852369
+5029,learned part 3,long,0.89491
+5029,learned part 3,many,0.907454
+5029,learned part 3,late,0.87976
+5029,learned part 3,bulky,0.846916
+5029,learned part 1 + part 2,long,0.905178
+5029,learned part 1 + part 2,many,0.915545
+5029,learned part 1 + part 2,late,0.882095
+5029,learned part 1 + part 2,bulky,0.851349
+5029,learned part 1 + part 3,long,0.902088
+5029,learned part 1 + part 3,many,0.913846
+5029,learned part 1 + part 3,late,0.87976
+5029,learned part 1 + part 3,bulky,0.850456
+5029,learned part 2 + part 3,long,0.904046
+5029,learned part 2 + part 3,many,0.909914
+5029,learned part 2 + part 3,late,0.883298
+5029,learned part 2 + part 3,bulky,0.850899
+5029,learned part 1 + part 2 + part 3,long,0.907134
+5029,learned part 1 + part 2 + part 3,many,0.914977
+5029,learned part 1 + part 2 + part 3,late,0.882234
+5029,learned part 1 + part 2 + part 3,bulky,0.849694
+5029,learned all,long,0.905649
+5029,learned all,many,0.916739
+5029,learned all,late,0.88415
+5029,learned all,bulky,0.847819
+5029,learned part 2 + part 3 + rest,long,0.906225
+5029,learned part 2 + part 3 + rest,many,0.914248
+5029,learned part 2 + part 3 + rest,late,0.883249
+5029,learned part 2 + part 3 + rest,bulky,0.852818
+5029,one setting by hand,long,0.896178
+5029,one setting by hand,many,0.907198
+5029,one setting by hand,late,0.878373
+5029,one setting by hand,bulky,0.848464
+5029,control setting by hand,long,0.905342
+5029,control setting by hand,many,0.90672
+5029,control setting by hand,late,0.879827
+5029,control setting by hand,bulky,0.84628
+5029,that setting at its floor,long,0.898703
+5029,that setting at its floor,many,0.903244
+5029,that setting at its floor,late,0.880943
+5029,that setting at its floor,bulky,0.849711
+5029,three settings by hand,long,0.901244
+5029,three settings by hand,many,0.914963
+5029,three settings by hand,late,0.878833
+5029,three settings by hand,bulky,0.853766
+5029,"original, older version",long,0.898282
+5029,"original, older version",many,0.910005
+5029,"original, older version",late,0.882244
+5029,"original, older version",bulky,0.850091
+5030,learned nothing,long,0.883223
+5030,learned nothing,many,0.91206
+5030,learned nothing,late,0.891182
+5030,learned nothing,bulky,0.858516
+5030,learned part 1,long,0.887979
+5030,learned part 1,many,0.912036
+5030,learned part 1,late,0.89629
+5030,learned part 1,bulky,0.859617
+5030,learned part 2,long,0.890486
+5030,learned part 2,many,0.910529
+5030,learned part 2,late,0.895225
+5030,learned part 2,bulky,0.859469
+5030,learned part 3,long,0.891246
+5030,learned part 3,many,0.914996
+5030,learned part 3,late,0.895383
+5030,learned part 3,bulky,0.856918
+5030,learned part 1 + part 2,long,0.889789
+5030,learned part 1 + part 2,many,0.915493
+5030,learned part 1 + part 2,late,0.89683
+5030,learned part 1 + part 2,bulky,0.861141
+5030,learned part 1 + part 3,long,0.891697
+5030,learned part 1 + part 3,many,0.914346
+5030,learned part 1 + part 3,late,0.891165
+5030,learned part 1 + part 3,bulky,0.855531
+5030,learned part 2 + part 3,long,0.891681
+5030,learned part 2 + part 3,many,0.913883
+5030,learned part 2 + part 3,late,0.894814
+5030,learned part 2 + part 3,bulky,0.856848
+5030,learned part 1 + part 2 + part 3,long,0.889789
+5030,learned part 1 + part 2 + part 3,many,0.915163
+5030,learned part 1 + part 2 + part 3,late,0.895058
+5030,learned part 1 + part 2 + part 3,bulky,0.859022
+5030,learned all,long,0.887886
+5030,learned all,many,0.914023
+5030,learned all,late,0.893467
+5030,learned all,bulky,0.858673
+5030,learned part 2 + part 3 + rest,long,0.891681
+5030,learned part 2 + part 3 + rest,many,0.914803
+5030,learned part 2 + part 3 + rest,late,0.894885
+5030,learned part 2 + part 3 + rest,bulky,0.857084
+5030,one setting by hand,long,0.886614
+5030,one setting by hand,many,0.917339
+5030,one setting by hand,late,0.886413
+5030,one setting by hand,bulky,0.859617
+5030,control setting by hand,long,0.887979
+5030,control setting by hand,many,0.910638
+5030,control setting by hand,late,0.892475
+5030,control setting by hand,bulky,0.857037
+5030,that setting at its floor,long,0.880919
+5030,that setting at its floor,many,0.910253
+5030,that setting at its floor,late,0.894182
+5030,that setting at its floor,bulky,0.857064
+5030,three settings by hand,long,0.889789
+5030,three settings by hand,many,0.916
+5030,three settings by hand,late,0.895064
+5030,three settings by hand,bulky,0.856778
+5030,"original, older version",long,0.888338
+5030,"original, older version",many,0.905439
+5030,"original, older version",late,0.891615
+5030,"original, older version",bulky,0.859933
+5031,learned nothing,long,0.884538
+5031,learned nothing,many,0.907088
+5031,learned nothing,late,0.885665
+5031,learned nothing,bulky,0.851537
+5031,learned part 1,long,0.881414
+5031,learned part 1,many,0.9114
+5031,learned part 1,late,0.88447
+5031,learned part 1,bulky,0.847097
+5031,learned part 2,long,0.88641
+5031,learned part 2,many,0.909385
+5031,learned part 2,late,0.884981
+5031,learned part 2,bulky,0.850118
+5031,learned part 3,long,0.885447
+5031,learned part 3,many,0.904769
+5031,learned part 3,late,0.880896
+5031,learned part 3,bulky,0.847701
+5031,learned part 1 + part 2,long,0.885503
+5031,learned part 1 + part 2,many,0.911382
+5031,learned part 1 + part 2,late,0.888591
+5031,learned part 1 + part 2,bulky,0.850209
+5031,learned part 1 + part 3,long,0.879714
+5031,learned part 1 + part 3,many,0.914784
+5031,learned part 1 + part 3,late,0.887349
+5031,learned part 1 + part 3,bulky,0.852317
+5031,learned part 2 + part 3,long,0.888009
+5031,learned part 2 + part 3,many,0.917452
+5031,learned part 2 + part 3,late,0.889469
+5031,learned part 2 + part 3,bulky,0.850329
+5031,learned part 1 + part 2 + part 3,long,0.886228
+5031,learned part 1 + part 2 + part 3,many,0.914441
+5031,learned part 1 + part 2 + part 3,late,0.890302
+5031,learned part 1 + part 2 + part 3,bulky,0.849923
+5031,learned all,long,0.888735
+5031,learned all,many,0.918565
+5031,learned all,late,0.890629
+5031,learned all,bulky,0.852344
+5031,learned part 2 + part 3 + rest,long,0.886706
+5031,learned part 2 + part 3 + rest,many,0.914861
+5031,learned part 2 + part 3 + rest,late,0.888741
+5031,learned part 2 + part 3 + rest,bulky,0.850919
+5031,one setting by hand,long,0.888487
+5031,one setting by hand,many,0.909634
+5031,one setting by hand,late,0.883008
+5031,one setting by hand,bulky,0.847232
+5031,control setting by hand,long,0.88357
+5031,control setting by hand,many,0.910992
+5031,control setting by hand,late,0.882607
+5031,control setting by hand,bulky,0.846138
+5031,that setting at its floor,long,0.879166
+5031,that setting at its floor,many,0.906105
+5031,that setting at its floor,late,0.87991
+5031,that setting at its floor,bulky,0.845619
+5031,three settings by hand,long,0.888036
+5031,three settings by hand,many,0.911943
+5031,three settings by hand,late,0.88805
+5031,three settings by hand,bulky,0.850387
+5031,"original, older version",long,0.878622
+5031,"original, older version",many,0.909582
+5031,"original, older version",late,0.88876
+5031,"original, older version",bulky,0.851158
+5032,learned nothing,long,0.893349
+5032,learned nothing,many,0.90585
+5032,learned nothing,late,0.874572
+5032,learned nothing,bulky,0.851823
+5032,learned part 1,long,0.893725
+5032,learned part 1,many,0.911582
+5032,learned part 1,late,0.870483
+5032,learned part 1,bulky,0.849887
+5032,learned part 2,long,0.896132
+5032,learned part 2,many,0.908454
+5032,learned part 2,late,0.873828
+5032,learned part 2,bulky,0.852572
+5032,learned part 3,long,0.896132
+5032,learned part 3,many,0.915728
+5032,learned part 3,late,0.876349
+5032,learned part 3,bulky,0.85086
+5032,learned part 1 + part 2,long,0.900571
+5032,learned part 1 + part 2,many,0.908675
+5032,learned part 1 + part 2,late,0.87637
+5032,learned part 1 + part 2,bulky,0.848887
+5032,learned part 1 + part 3,long,0.893067
+5032,learned part 1 + part 3,many,0.915712
+5032,learned part 1 + part 3,late,0.874661
+5032,learned part 1 + part 3,bulky,0.849356
+5032,learned part 2 + part 3,long,0.895951
+5032,learned part 2 + part 3,many,0.913266
+5032,learned part 2 + part 3,late,0.875436
+5032,learned part 2 + part 3,bulky,0.850015
+5032,learned part 1 + part 2 + part 3,long,0.900082
+5032,learned part 1 + part 2 + part 3,many,0.912736
+5032,learned part 1 + part 2 + part 3,late,0.871514
+5032,learned part 1 + part 2 + part 3,bulky,0.84984
+5032,learned all,long,0.900028
+5032,learned all,many,0.908035
+5032,learned all,late,0.877612
+5032,learned all,bulky,0.852154
+5032,learned part 2 + part 3 + rest,long,0.895523
+5032,learned part 2 + part 3 + rest,many,0.912224
+5032,learned part 2 + part 3 + rest,late,0.873565
+5032,learned part 2 + part 3 + rest,bulky,0.850458
+5032,one setting by hand,long,0.896069
+5032,one setting by hand,many,0.910441
+5032,one setting by hand,late,0.875312
+5032,one setting by hand,bulky,0.848248
+5032,control setting by hand,long,0.894536
+5032,control setting by hand,many,0.912955
+5032,control setting by hand,late,0.878894
+5032,control setting by hand,bulky,0.850232
+5032,that setting at its floor,long,0.888773
+5032,that setting at its floor,many,0.908512
+5032,that setting at its floor,late,0.866623
+5032,that setting at its floor,bulky,0.849516
+5032,three settings by hand,long,0.896941
+5032,three settings by hand,many,0.909754
+5032,three settings by hand,late,0.875697
+5032,three settings by hand,bulky,0.852654
+5032,"original, older version",long,0.898459
+5032,"original, older version",many,0.910345
+5032,"original, older version",late,0.872888
+5032,"original, older version",bulky,0.85094
+5033,learned nothing,long,0.886236
+5033,learned nothing,many,0.907307
+5033,learned nothing,late,0.876105
+5033,learned nothing,bulky,0.846203
+5033,learned part 1,long,0.887384
+5033,learned part 1,many,0.91452
+5033,learned part 1,late,0.876841
+5033,learned part 1,bulky,0.846241
+5033,learned part 2,long,0.886143
+5033,learned part 2,many,0.910344
+5033,learned part 2,late,0.871342
+5033,learned part 2,bulky,0.847447
+5033,learned part 3,long,0.885549
+5033,learned part 3,many,0.911537
+5033,learned part 3,late,0.873221
+5033,learned part 3,bulky,0.84576
+5033,learned part 1 + part 2,long,0.889235
+5033,learned part 1 + part 2,many,0.920826
+5033,learned part 1 + part 2,late,0.87442
+5033,learned part 1 + part 2,bulky,0.844949
+5033,learned part 1 + part 3,long,0.889489
+5033,learned part 1 + part 3,many,0.916626
+5033,learned part 1 + part 3,late,0.87385
+5033,learned part 1 + part 3,bulky,0.84832
+5033,learned part 2 + part 3,long,0.892472
+5033,learned part 2 + part 3,many,0.911797
+5033,learned part 2 + part 3,late,0.872998
+5033,learned part 2 + part 3,bulky,0.849665
+5033,learned part 1 + part 2 + part 3,long,0.890313
+5033,learned part 1 + part 2 + part 3,many,0.920245
+5033,learned part 1 + part 2 + part 3,late,0.875432
+5033,learned part 1 + part 2 + part 3,bulky,0.846167
+5033,learned all,long,0.888925
+5033,learned all,many,0.916106
+5033,learned all,late,0.877713
+5033,learned all,bulky,0.849153
+5033,learned part 2 + part 3 + rest,long,0.892989
+5033,learned part 2 + part 3 + rest,many,0.910423
+5033,learned part 2 + part 3 + rest,late,0.869746
+5033,learned part 2 + part 3 + rest,bulky,0.849153
+5033,one setting by hand,long,0.887836
+5033,one setting by hand,many,0.912393
+5033,one setting by hand,late,0.872062
+5033,one setting by hand,bulky,0.848084
+5033,control setting by hand,long,0.892653
+5033,control setting by hand,many,0.907979
+5033,control setting by hand,late,0.870454
+5033,control setting by hand,bulky,0.846037
+5033,that setting at its floor,long,0.887384
+5033,that setting at its floor,many,0.9098
+5033,that setting at its floor,late,0.871635
+5033,that setting at its floor,bulky,0.849255
+5033,three settings by hand,long,0.890266
+5033,three settings by hand,many,0.915308
+5033,three settings by hand,late,0.876955
+5033,three settings by hand,bulky,0.84814
+5033,"original, older version",long,0.880732
+5033,"original, older version",many,0.90855
+5033,"original, older version",late,0.872289
+5033,"original, older version",bulky,0.847503
+5034,learned nothing,long,0.880513
+5034,learned nothing,many,0.913212
+5034,learned nothing,late,0.867019
+5034,learned nothing,bulky,0.844163
+5034,learned part 1,long,0.886584
+5034,learned part 1,many,0.911078
+5034,learned part 1,late,0.868719
+5034,learned part 1,bulky,0.845541
+5034,learned part 2,long,0.886579
+5034,learned part 2,many,0.912701
+5034,learned part 2,late,0.869134
+5034,learned part 2,bulky,0.846112
+5034,learned part 3,long,0.881152
+5034,learned part 3,many,0.906624
+5034,learned part 3,late,0.872619
+5034,learned part 3,bulky,0.847404
+5034,learned part 1 + part 2,long,0.890535
+5034,learned part 1 + part 2,many,0.918575
+5034,learned part 1 + part 2,late,0.871057
+5034,learned part 1 + part 2,bulky,0.848061
+5034,learned part 1 + part 3,long,0.886401
+5034,learned part 1 + part 3,many,0.915051
+5034,learned part 1 + part 3,late,0.871869
+5034,learned part 1 + part 3,bulky,0.846519
+5034,learned part 2 + part 3,long,0.883419
+5034,learned part 2 + part 3,many,0.919868
+5034,learned part 2 + part 3,late,0.876644
+5034,learned part 2 + part 3,bulky,0.846112
+5034,learned part 1 + part 2 + part 3,long,0.890149
+5034,learned part 1 + part 2 + part 3,many,0.918575
+5034,learned part 1 + part 2 + part 3,late,0.870138
+5034,learned part 1 + part 2 + part 3,bulky,0.845927
+5034,learned all,long,0.887864
+5034,learned all,many,0.918664
+5034,learned all,late,0.87617
+5034,learned all,bulky,0.844654
+5034,learned part 2 + part 3 + rest,long,0.887287
+5034,learned part 2 + part 3 + rest,many,0.91373
+5034,learned part 2 + part 3 + rest,late,0.876784
+5034,learned part 2 + part 3 + rest,bulky,0.844752
+5034,one setting by hand,long,0.886584
+5034,one setting by hand,many,0.909782
+5034,one setting by hand,late,0.874342
+5034,one setting by hand,bulky,0.845231
+5034,control setting by hand,long,0.886584
+5034,control setting by hand,many,0.916724
+5034,control setting by hand,late,0.869749
+5034,control setting by hand,bulky,0.845029
+5034,that setting at its floor,long,0.882906
+5034,that setting at its floor,many,0.916724
+5034,that setting at its floor,late,0.866264
+5034,that setting at its floor,bulky,0.840868
+5034,three settings by hand,long,0.887794
+5034,three settings by hand,many,0.914683
+5034,three settings by hand,late,0.873298
+5034,three settings by hand,bulky,0.848252
+5034,"original, older version",long,0.88634
+5034,"original, older version",many,0.912644
+5034,"original, older version",late,0.870259
+5034,"original, older version",bulky,0.845284
+5035,learned nothing,long,0.888558
+5035,learned nothing,many,0.91225
+5035,learned nothing,late,0.868178
+5035,learned nothing,bulky,0.840811
+5035,learned part 1,long,0.894408
+5035,learned part 1,many,0.921523
+5035,learned part 1,late,0.865053
+5035,learned part 1,bulky,0.843329
+5035,learned part 2,long,0.894618
+5035,learned part 2,many,0.914562
+5035,learned part 2,late,0.873279
+5035,learned part 2,bulky,0.842876
+5035,learned part 3,long,0.890719
+5035,learned part 3,many,0.915423
+5035,learned part 3,late,0.867412
+5035,learned part 3,bulky,0.842853
+5035,learned part 1 + part 2,long,0.896717
+5035,learned part 1 + part 2,many,0.911341
+5035,learned part 1 + part 2,late,0.872786
+5035,learned part 1 + part 2,bulky,0.845508
+5035,learned part 1 + part 3,long,0.897211
+5035,learned part 1 + part 3,many,0.921523
+5035,learned part 1 + part 3,late,0.869143
+5035,learned part 1 + part 3,bulky,0.84456
+5035,learned part 2 + part 3,long,0.897782
+5035,learned part 2 + part 3,many,0.915598
+5035,learned part 2 + part 3,late,0.871052
+5035,learned part 2 + part 3,bulky,0.845508
+5035,learned part 1 + part 2 + part 3,long,0.896768
+5035,learned part 1 + part 2 + part 3,many,0.914446
+5035,learned part 1 + part 2 + part 3,late,0.8772
+5035,learned part 1 + part 2 + part 3,bulky,0.847277
+5035,learned all,long,0.899826
+5035,learned all,many,0.917983
+5035,learned all,late,0.868742
+5035,learned all,bulky,0.845801
+5035,learned part 2 + part 3 + rest,long,0.89711
+5035,learned part 2 + part 3 + rest,many,0.914974
+5035,learned part 2 + part 3 + rest,late,0.871477
+5035,learned part 2 + part 3 + rest,bulky,0.844538
+5035,one setting by hand,long,0.897438
+5035,one setting by hand,many,0.909863
+5035,one setting by hand,late,0.874227
+5035,one setting by hand,bulky,0.846654
+5035,control setting by hand,long,0.896342
+5035,control setting by hand,many,0.911406
+5035,control setting by hand,late,0.867806
+5035,control setting by hand,bulky,0.844077
+5035,that setting at its floor,long,0.893881
+5035,that setting at its floor,many,0.90884
+5035,that setting at its floor,late,0.866212
+5035,that setting at its floor,bulky,0.843848
+5035,three settings by hand,long,0.89502
+5035,three settings by hand,many,0.915016
+5035,three settings by hand,late,0.874409
+5035,three settings by hand,bulky,0.844254
+5035,"original, older version",long,0.891348
+5035,"original, older version",many,0.913016
+5035,"original, older version",late,0.870284
+5035,"original, older version",bulky,0.841448
+5036,learned nothing,long,0.89574
+5036,learned nothing,many,0.914247
+5036,learned nothing,late,0.885245
+5036,learned nothing,bulky,0.854128
+5036,learned part 1,long,0.901703
+5036,learned part 1,many,0.908976
+5036,learned part 1,late,0.889538
+5036,learned part 1,bulky,0.859554
+5036,learned part 2,long,0.90106
+5036,learned part 2,many,0.914345
+5036,learned part 2,late,0.889052
+5036,learned part 2,bulky,0.858312
+5036,learned part 3,long,0.900219
+5036,learned part 3,many,0.911463
+5036,learned part 3,late,0.886353
+5036,learned part 3,bulky,0.859124
+5036,learned part 1 + part 2,long,0.902336
+5036,learned part 1 + part 2,many,0.920281
+5036,learned part 1 + part 2,late,0.888346
+5036,learned part 1 + part 2,bulky,0.859891
+5036,learned part 1 + part 3,long,0.901504
+5036,learned part 1 + part 3,many,0.910466
+5036,learned part 1 + part 3,late,0.889342
+5036,learned part 1 + part 3,bulky,0.861477
+5036,learned part 2 + part 3,long,0.904008
+5036,learned part 2 + part 3,many,0.914281
+5036,learned part 2 + part 3,late,0.889969
+5036,learned part 2 + part 3,bulky,0.861755
+5036,learned part 1 + part 2 + part 3,long,0.90319
+5036,learned part 1 + part 2 + part 3,many,0.914281
+5036,learned part 1 + part 2 + part 3,late,0.887736
+5036,learned part 1 + part 2 + part 3,bulky,0.858115
+5036,learned all,long,0.902703
+5036,learned all,many,0.917395
+5036,learned all,late,0.888535
+5036,learned all,bulky,0.85846
+5036,learned part 2 + part 3 + rest,long,0.899681
+5036,learned part 2 + part 3 + rest,many,0.915714
+5036,learned part 2 + part 3 + rest,late,0.890155
+5036,learned part 2 + part 3 + rest,bulky,0.859587
+5036,one setting by hand,long,0.905988
+5036,one setting by hand,many,0.922201
+5036,one setting by hand,late,0.879683
+5036,one setting by hand,bulky,0.857973
+5036,control setting by hand,long,0.896834
+5036,control setting by hand,many,0.914247
+5036,control setting by hand,late,0.887783
+5036,control setting by hand,bulky,0.859023
+5036,that setting at its floor,long,0.896896
+5036,that setting at its floor,many,0.907754
+5036,that setting at its floor,late,0.88167
+5036,that setting at its floor,bulky,0.858804
+5036,three settings by hand,long,0.893597
+5036,three settings by hand,many,0.913589
+5036,three settings by hand,late,0.884929
+5036,three settings by hand,bulky,0.860268
+5036,"original, older version",long,0.895671
+5036,"original, older version",many,0.913197
+5036,"original, older version",late,0.886988
+5036,"original, older version",bulky,0.855309
+5037,learned nothing,long,0.892151
+5037,learned nothing,many,0.914724
+5037,learned nothing,late,0.877922
+5037,learned nothing,bulky,0.847113
+5037,learned part 1,long,0.893314
+5037,learned part 1,many,0.91309
+5037,learned part 1,late,0.880413
+5037,learned part 1,bulky,0.849716
+5037,learned part 2,long,0.899254
+5037,learned part 2,many,0.919682
+5037,learned part 2,late,0.878116
+5037,learned part 2,bulky,0.850407
+5037,learned part 3,long,0.892477
+5037,learned part 3,many,0.916985
+5037,learned part 3,late,0.87992
+5037,learned part 3,bulky,0.84519
+5037,learned part 1 + part 2,long,0.901765
+5037,learned part 1 + part 2,many,0.920804
+5037,learned part 1 + part 2,late,0.880562
+5037,learned part 1 + part 2,bulky,0.849333
+5037,learned part 1 + part 3,long,0.891654
+5037,learned part 1 + part 3,many,0.921274
+5037,learned part 1 + part 3,late,0.877416
+5037,learned part 1 + part 3,bulky,0.848904
+5037,learned part 2 + part 3,long,0.895618
+5037,learned part 2 + part 3,many,0.912138
+5037,learned part 2 + part 3,late,0.88085
+5037,learned part 2 + part 3,bulky,0.846821
+5037,learned part 1 + part 2 + part 3,long,0.898586
+5037,learned part 1 + part 2 + part 3,many,0.921338
+5037,learned part 1 + part 2 + part 3,late,0.880562
+5037,learned part 1 + part 2 + part 3,bulky,0.851044
+5037,learned all,long,0.898403
+5037,learned all,many,0.915608
+5037,learned all,late,0.883347
+5037,learned all,bulky,0.848046
+5037,learned part 2 + part 3 + rest,long,0.898369
+5037,learned part 2 + part 3 + rest,many,0.915027
+5037,learned part 2 + part 3 + rest,late,0.88066
+5037,learned part 2 + part 3 + rest,bulky,0.849622
+5037,one setting by hand,long,0.897937
+5037,one setting by hand,many,0.914412
+5037,one setting by hand,late,0.880751
+5037,one setting by hand,bulky,0.846855
+5037,control setting by hand,long,0.898765
+5037,control setting by hand,many,0.914782
+5037,control setting by hand,late,0.879824
+5037,control setting by hand,bulky,0.84466
+5037,that setting at its floor,long,0.895239
+5037,that setting at its floor,many,0.915269
+5037,that setting at its floor,late,0.873079
+5037,that setting at its floor,bulky,0.847399
+5037,three settings by hand,long,0.896875
+5037,three settings by hand,many,0.921271
+5037,three settings by hand,late,0.88279
+5037,three settings by hand,bulky,0.844882
+5037,"original, older version",long,0.889559
+5037,"original, older version",many,0.911199
+5037,"original, older version",late,0.880355
+5037,"original, older version",bulky,0.849598
+5038,learned nothing,long,0.889159
+5038,learned nothing,many,0.905295
+5038,learned nothing,late,0.869412
+5038,learned nothing,bulky,0.850739
+5038,learned part 1,long,0.892291
+5038,learned part 1,many,0.911241
+5038,learned part 1,late,0.869818
+5038,learned part 1,bulky,0.853133
+5038,learned part 2,long,0.891525
+5038,learned part 2,many,0.916655
+5038,learned part 2,late,0.874082
+5038,learned part 2,bulky,0.852237
+5038,learned part 3,long,0.892962
+5038,learned part 3,many,0.911143
+5038,learned part 3,late,0.869275
+5038,learned part 3,bulky,0.854631
+5038,learned part 1 + part 2,long,0.899657
+5038,learned part 1 + part 2,many,0.916911
+5038,learned part 1 + part 2,late,0.872957
+5038,learned part 1 + part 2,bulky,0.851273
+5038,learned part 1 + part 3,long,0.897691
+5038,learned part 1 + part 3,many,0.920259
+5038,learned part 1 + part 3,late,0.872608
+5038,learned part 1 + part 3,bulky,0.85082
+5038,learned part 2 + part 3,long,0.892748
+5038,learned part 2 + part 3,many,0.9151
+5038,learned part 2 + part 3,late,0.875174
+5038,learned part 2 + part 3,bulky,0.851973
+5038,learned part 1 + part 2 + part 3,long,0.89397
+5038,learned part 1 + part 2 + part 3,many,0.919734
+5038,learned part 1 + part 2 + part 3,late,0.875095
+5038,learned part 1 + part 2 + part 3,bulky,0.8545
+5038,learned all,long,0.894838
+5038,learned all,many,0.917543
+5038,learned all,late,0.873868
+5038,learned all,bulky,0.85576
+5038,learned part 2 + part 3 + rest,long,0.89538
+5038,learned part 2 + part 3 + rest,many,0.916307
+5038,learned part 2 + part 3 + rest,late,0.873704
+5038,learned part 2 + part 3 + rest,bulky,0.853884
+5038,one setting by hand,long,0.893783
+5038,one setting by hand,many,0.918952
+5038,one setting by hand,late,0.874363
+5038,one setting by hand,bulky,0.849757
+5038,control setting by hand,long,0.891246
+5038,control setting by hand,many,0.913516
+5038,control setting by hand,late,0.868792
+5038,control setting by hand,bulky,0.852036
+5038,that setting at its floor,long,0.88702
+5038,that setting at its floor,many,0.908179
+5038,that setting at its floor,late,0.869669
+5038,that setting at its floor,bulky,0.851365
+5038,three settings by hand,long,0.895534
+5038,three settings by hand,many,0.916698
+5038,three settings by hand,late,0.871933
+5038,three settings by hand,bulky,0.850101
+5038,"original, older version",long,0.888458
+5038,"original, older version",many,0.912778
+5038,"original, older version",late,0.872054
+5038,"original, older version",bulky,0.851435
+5039,learned nothing,long,0.891879
+5039,learned nothing,many,0.912814
+5039,learned nothing,late,0.87768
+5039,learned nothing,bulky,0.855407
+5039,learned part 1,long,0.897405
+5039,learned part 1,many,0.914437
+5039,learned part 1,late,0.883943
+5039,learned part 1,bulky,0.856422
+5039,learned part 2,long,0.900091
+5039,learned part 2,many,0.916368
+5039,learned part 2,late,0.885649
+5039,learned part 2,bulky,0.859178
+5039,learned part 3,long,0.896824
+5039,learned part 3,many,0.919075
+5039,learned part 3,late,0.880415
+5039,learned part 3,bulky,0.85619
+5039,learned part 1 + part 2,long,0.90132
+5039,learned part 1 + part 2,many,0.915713
+5039,learned part 1 + part 2,late,0.886702
+5039,learned part 1 + part 2,bulky,0.86012
+5039,learned part 1 + part 3,long,0.900697
+5039,learned part 1 + part 3,many,0.919075
+5039,learned part 1 + part 3,late,0.879596
+5039,learned part 1 + part 3,bulky,0.858006
+5039,learned part 2 + part 3,long,0.898872
+5039,learned part 2 + part 3,many,0.920313
+5039,learned part 2 + part 3,late,0.884675
+5039,learned part 2 + part 3,bulky,0.860091
+5039,learned part 1 + part 2 + part 3,long,0.897747
+5039,learned part 1 + part 2 + part 3,many,0.92073
+5039,learned part 1 + part 2 + part 3,late,0.883011
+5039,learned part 1 + part 2 + part 3,bulky,0.858867
+5039,learned all,long,0.899973
+5039,learned all,many,0.922156
+5039,learned all,late,0.882547
+5039,learned all,bulky,0.855868
+5039,learned part 2 + part 3 + rest,long,0.897876
+5039,learned part 2 + part 3 + rest,many,0.911574
+5039,learned part 2 + part 3 + rest,late,0.885025
+5039,learned part 2 + part 3 + rest,bulky,0.855892
+5039,one setting by hand,long,0.897049
+5039,one setting by hand,many,0.908642
+5039,one setting by hand,late,0.883943
+5039,one setting by hand,bulky,0.852503
+5039,control setting by hand,long,0.895979
+5039,control setting by hand,many,0.909441
+5039,control setting by hand,late,0.88044
+5039,control setting by hand,bulky,0.858978
+5039,that setting at its floor,long,0.898003
+5039,that setting at its floor,many,0.912814
+5039,that setting at its floor,late,0.874605
+5039,that setting at its floor,bulky,0.851784
+5039,three settings by hand,long,0.899849
+5039,three settings by hand,many,0.91582
+5039,three settings by hand,late,0.882997
+5039,three settings by hand,bulky,0.859023
+5039,"original, older version",long,0.894722
+5039,"original, older version",many,0.912788
+5039,"original, older version",late,0.87938
+5039,"original, older version",bulky,0.855735
+5040,learned nothing,long,0.88472
+5040,learned nothing,many,0.913344
+5040,learned nothing,late,0.881219
+5040,learned nothing,bulky,0.846342
+5040,learned part 1,long,0.892439
+5040,learned part 1,many,0.917173
+5040,learned part 1,late,0.880476
+5040,learned part 1,bulky,0.842097
+5040,learned part 2,long,0.888666
+5040,learned part 2,many,0.912051
+5040,learned part 2,late,0.882529
+5040,learned part 2,bulky,0.845177
+5040,learned part 3,long,0.889005
+5040,learned part 3,many,0.917282
+5040,learned part 3,late,0.877343
+5040,learned part 3,bulky,0.84729
+5040,learned part 1 + part 2,long,0.890784
+5040,learned part 1 + part 2,many,0.922299
+5040,learned part 1 + part 2,late,0.885419
+5040,learned part 1 + part 2,bulky,0.847384
+5040,learned part 1 + part 3,long,0.886358
+5040,learned part 1 + part 3,many,0.917566
+5040,learned part 1 + part 3,late,0.882986
+5040,learned part 1 + part 3,bulky,0.847341
+5040,learned part 2 + part 3,long,0.894604
+5040,learned part 2 + part 3,many,0.922076
+5040,learned part 2 + part 3,late,0.879752
+5040,learned part 2 + part 3,bulky,0.847038
+5040,learned part 1 + part 2 + part 3,long,0.89093
+5040,learned part 1 + part 2 + part 3,many,0.918589
+5040,learned part 1 + part 2 + part 3,late,0.889641
+5040,learned part 1 + part 2 + part 3,bulky,0.844501
+5040,learned all,long,0.893335
+5040,learned all,many,0.917919
+5040,learned all,late,0.886691
+5040,learned all,bulky,0.846893
+5040,learned part 2 + part 3 + rest,long,0.891214
+5040,learned part 2 + part 3 + rest,many,0.918648
+5040,learned part 2 + part 3 + rest,late,0.885886
+5040,learned part 2 + part 3 + rest,bulky,0.844385
+5040,one setting by hand,long,0.894817
+5040,one setting by hand,many,0.911333
+5040,one setting by hand,late,0.879159
+5040,one setting by hand,bulky,0.847563
+5040,control setting by hand,long,0.891672
+5040,control setting by hand,many,0.911333
+5040,control setting by hand,late,0.880671
+5040,control setting by hand,bulky,0.846124
+5040,that setting at its floor,long,0.885723
+5040,that setting at its floor,many,0.920085
+5040,that setting at its floor,late,0.871523
+5040,that setting at its floor,bulky,0.841755
+5040,three settings by hand,long,0.887779
+5040,three settings by hand,many,0.917332
+5040,three settings by hand,late,0.885419
+5040,three settings by hand,bulky,0.845943
+5040,"original, older version",long,0.891358
+5040,"original, older version",many,0.917684
+5040,"original, older version",late,0.886076
+5040,"original, older version",bulky,0.843355
+5041,learned nothing,long,0.896097
+5041,learned nothing,many,0.91851
+5041,learned nothing,late,0.893243
+5041,learned nothing,bulky,0.852261
+5041,learned part 1,long,0.897461
+5041,learned part 1,many,0.915882
+5041,learned part 1,late,0.900016
+5041,learned part 1,bulky,0.847915
+5041,learned part 2,long,0.894344
+5041,learned part 2,many,0.917695
+5041,learned part 2,late,0.897341
+5041,learned part 2,bulky,0.852164
+5041,learned part 3,long,0.891944
+5041,learned part 3,many,0.911924
+5041,learned part 3,late,0.890989
+5041,learned part 3,bulky,0.852721
+5041,learned part 1 + part 2,long,0.899583
+5041,learned part 1 + part 2,many,0.915364
+5041,learned part 1 + part 2,late,0.90003
+5041,learned part 1 + part 2,bulky,0.856549
+5041,learned part 1 + part 3,long,0.89644
+5041,learned part 1 + part 3,many,0.919317
+5041,learned part 1 + part 3,late,0.891511
+5041,learned part 1 + part 3,bulky,0.856194
+5041,learned part 2 + part 3,long,0.900109
+5041,learned part 2 + part 3,many,0.919317
+5041,learned part 2 + part 3,late,0.900826
+5041,learned part 2 + part 3,bulky,0.854706
+5041,learned part 1 + part 2 + part 3,long,0.90032
+5041,learned part 1 + part 2 + part 3,many,0.917977
+5041,learned part 1 + part 2 + part 3,late,0.898888
+5041,learned part 1 + part 2 + part 3,bulky,0.856836
+5041,learned all,long,0.898751
+5041,learned all,many,0.916705
+5041,learned all,late,0.895257
+5041,learned all,bulky,0.857198
+5041,learned part 2 + part 3 + rest,long,0.894933
+5041,learned part 2 + part 3 + rest,many,0.916838
+5041,learned part 2 + part 3 + rest,late,0.900826
+5041,learned part 2 + part 3 + rest,bulky,0.854723
+5041,one setting by hand,long,0.892108
+5041,one setting by hand,many,0.915109
+5041,one setting by hand,late,0.893554
+5041,one setting by hand,bulky,0.854443
+5041,control setting by hand,long,0.88842
+5041,control setting by hand,many,0.9109
+5041,control setting by hand,late,0.888736
+5041,control setting by hand,bulky,0.846955
+5041,that setting at its floor,long,0.890191
+5041,that setting at its floor,many,0.910959
+5041,that setting at its floor,late,0.889107
+5041,that setting at its floor,bulky,0.854979
+5041,three settings by hand,long,0.898847
+5041,three settings by hand,many,0.915339
+5041,three settings by hand,late,0.896397
+5041,three settings by hand,bulky,0.853189
+5041,"original, older version",long,0.89681
+5041,"original, older version",many,0.914908
+5041,"original, older version",late,0.892794
+5041,"original, older version",bulky,0.851773
+5042,learned nothing,long,0.89626
+5042,learned nothing,many,0.917306
+5042,learned nothing,late,0.900143
+5042,learned nothing,bulky,0.851187
+5042,learned part 1,long,0.903786
+5042,learned part 1,many,0.918809
+5042,learned part 1,late,0.901305
+5042,learned part 1,bulky,0.849461
+5042,learned part 2,long,0.899705
+5042,learned part 2,many,0.913185
+5042,learned part 2,late,0.895677
+5042,learned part 2,bulky,0.851618
+5042,learned part 3,long,0.897101
+5042,learned part 3,many,0.913177
+5042,learned part 3,late,0.893683
+5042,learned part 3,bulky,0.848528
+5042,learned part 1 + part 2,long,0.901098
+5042,learned part 1 + part 2,many,0.914301
+5042,learned part 1 + part 2,late,0.903314
+5042,learned part 1 + part 2,bulky,0.849819
+5042,learned part 1 + part 3,long,0.898375
+5042,learned part 1 + part 3,many,0.910586
+5042,learned part 1 + part 3,late,0.904489
+5042,learned part 1 + part 3,bulky,0.850582
+5042,learned part 2 + part 3,long,0.902856
+5042,learned part 2 + part 3,many,0.913185
+5042,learned part 2 + part 3,late,0.9014
+5042,learned part 2 + part 3,bulky,0.851618
+5042,learned part 1 + part 2 + part 3,long,0.902744
+5042,learned part 1 + part 2 + part 3,many,0.916775
+5042,learned part 1 + part 2 + part 3,late,0.902968
+5042,learned part 1 + part 2 + part 3,bulky,0.850472
+5042,learned all,long,0.901892
+5042,learned all,many,0.918654
+5042,learned all,late,0.898217
+5042,learned all,bulky,0.852156
+5042,learned part 2 + part 3 + rest,long,0.903542
+5042,learned part 2 + part 3 + rest,many,0.914169
+5042,learned part 2 + part 3 + rest,late,0.90384
+5042,learned part 2 + part 3 + rest,bulky,0.854157
+5042,one setting by hand,long,0.902699
+5042,one setting by hand,many,0.916849
+5042,one setting by hand,late,0.895291
+5042,one setting by hand,bulky,0.849347
+5042,control setting by hand,long,0.901216
+5042,control setting by hand,many,0.917413
+5042,control setting by hand,late,0.903651
+5042,control setting by hand,bulky,0.850986
+5042,that setting at its floor,long,0.897156
+5042,that setting at its floor,many,0.90411
+5042,that setting at its floor,late,0.898477
+5042,that setting at its floor,bulky,0.850175
+5042,three settings by hand,long,0.903877
+5042,three settings by hand,many,0.911091
+5042,three settings by hand,late,0.896013
+5042,three settings by hand,bulky,0.852794
+5042,"original, older version",long,0.89835
+5042,"original, older version",many,0.912647
+5042,"original, older version",late,0.903903
+5042,"original, older version",bulky,0.850089
+5043,learned nothing,long,0.886366
+5043,learned nothing,many,0.912987
+5043,learned nothing,late,0.876382
+5043,learned nothing,bulky,0.850558
+5043,learned part 1,long,0.889762
+5043,learned part 1,many,0.907595
+5043,learned part 1,late,0.877149
+5043,learned part 1,bulky,0.847027
+5043,learned part 2,long,0.887295
+5043,learned part 2,many,0.917995
+5043,learned part 2,late,0.874604
+5043,learned part 2,bulky,0.853317
+5043,learned part 3,long,0.891166
+5043,learned part 3,many,0.91321
+5043,learned part 3,late,0.876208
+5043,learned part 3,bulky,0.85066
+5043,learned part 1 + part 2,long,0.891957
+5043,learned part 1 + part 2,many,0.914831
+5043,learned part 1 + part 2,late,0.880406
+5043,learned part 1 + part 2,bulky,0.853317
+5043,learned part 1 + part 3,long,0.891166
+5043,learned part 1 + part 3,many,0.91601
+5043,learned part 1 + part 3,late,0.878622
+5043,learned part 1 + part 3,bulky,0.851475
+5043,learned part 2 + part 3,long,0.892583
+5043,learned part 2 + part 3,many,0.912773
+5043,learned part 2 + part 3,late,0.876518
+5043,learned part 2 + part 3,bulky,0.851738
+5043,learned part 1 + part 2 + part 3,long,0.886935
+5043,learned part 1 + part 2 + part 3,many,0.915539
+5043,learned part 1 + part 2 + part 3,late,0.879865
+5043,learned part 1 + part 2 + part 3,bulky,0.850573
+5043,learned all,long,0.88781
+5043,learned all,many,0.914456
+5043,learned all,late,0.879087
+5043,learned all,bulky,0.851076
+5043,learned part 2 + part 3 + rest,long,0.887011
+5043,learned part 2 + part 3 + rest,many,0.913854
+5043,learned part 2 + part 3 + rest,late,0.879087
+5043,learned part 2 + part 3 + rest,bulky,0.855481
+5043,one setting by hand,long,0.890385
+5043,one setting by hand,many,0.90612
+5043,one setting by hand,late,0.877344
+5043,one setting by hand,bulky,0.850539
+5043,control setting by hand,long,0.890241
+5043,control setting by hand,many,0.912295
+5043,control setting by hand,late,0.87405
+5043,control setting by hand,bulky,0.847417
+5043,that setting at its floor,long,0.886351
+5043,that setting at its floor,many,0.908388
+5043,that setting at its floor,late,0.872244
+5043,that setting at its floor,bulky,0.848232
+5043,three settings by hand,long,0.889751
+5043,three settings by hand,many,0.917511
+5043,three settings by hand,late,0.879724
+5043,three settings by hand,bulky,0.855117
+5043,"original, older version",long,0.885656
+5043,"original, older version",many,0.914542
+5043,"original, older version",late,0.867671
+5043,"original, older version",bulky,0.853228
+5044,learned nothing,long,0.890906
+5044,learned nothing,many,0.907161
+5044,learned nothing,late,0.877242
+5044,learned nothing,bulky,0.857892
+5044,learned part 1,long,0.886386
+5044,learned part 1,many,0.909483
+5044,learned part 1,late,0.8754
+5044,learned part 1,bulky,0.85914
+5044,learned part 2,long,0.89274
+5044,learned part 2,many,0.91318
+5044,learned part 2,late,0.877242
+5044,learned part 2,bulky,0.855939
+5044,learned part 3,long,0.88954
+5044,learned part 3,many,0.916013
+5044,learned part 3,late,0.879457
+5044,learned part 3,bulky,0.858432
+5044,learned part 1 + part 2,long,0.889771
+5044,learned part 1 + part 2,many,0.916117
+5044,learned part 1 + part 2,late,0.875864
+5044,learned part 1 + part 2,bulky,0.861472
+5044,learned part 1 + part 3,long,0.893732
+5044,learned part 1 + part 3,many,0.919935
+5044,learned part 1 + part 3,late,0.879342
+5044,learned part 1 + part 3,bulky,0.857791
+5044,learned part 2 + part 3,long,0.892278
+5044,learned part 2 + part 3,many,0.913748
+5044,learned part 2 + part 3,late,0.879622
+5044,learned part 2 + part 3,bulky,0.859819
+5044,learned part 1 + part 2 + part 3,long,0.892064
+5044,learned part 1 + part 2 + part 3,many,0.917466
+5044,learned part 1 + part 2 + part 3,late,0.884433
+5044,learned part 1 + part 2 + part 3,bulky,0.86037
+5044,learned all,long,0.891566
+5044,learned all,many,0.921519
+5044,learned all,late,0.883085
+5044,learned all,bulky,0.860045
+5044,learned part 2 + part 3 + rest,long,0.892275
+5044,learned part 2 + part 3 + rest,many,0.91385
+5044,learned part 2 + part 3 + rest,late,0.881544
+5044,learned part 2 + part 3 + rest,bulky,0.863542
+5044,one setting by hand,long,0.887739
+5044,one setting by hand,many,0.914542
+5044,one setting by hand,late,0.875507
+5044,one setting by hand,bulky,0.85828
+5044,control setting by hand,long,0.885806
+5044,control setting by hand,many,0.907159
+5044,control setting by hand,late,0.876908
+5044,control setting by hand,bulky,0.855714
+5044,that setting at its floor,long,0.888838
+5044,that setting at its floor,many,0.912949
+5044,that setting at its floor,late,0.885433
+5044,that setting at its floor,bulky,0.855274
+5044,three settings by hand,long,0.896231
+5044,three settings by hand,many,0.920574
+5044,three settings by hand,late,0.88203
+5044,three settings by hand,bulky,0.861093
+5044,"original, older version",long,0.89154
+5044,"original, older version",many,0.90868
+5044,"original, older version",late,0.874198
+5044,"original, older version",bulky,0.855871
+5045,learned nothing,long,0.89756
+5045,learned nothing,many,0.915843
+5045,learned nothing,late,0.880829
+5045,learned nothing,bulky,0.852155
+5045,learned part 1,long,0.894356
+5045,learned part 1,many,0.914618
+5045,learned part 1,late,0.878632
+5045,learned part 1,bulky,0.852724
+5045,learned part 2,long,0.903202
+5045,learned part 2,many,0.913983
+5045,learned part 2,late,0.882541
+5045,learned part 2,bulky,0.851604
+5045,learned part 3,long,0.901812
+5045,learned part 3,many,0.909211
+5045,learned part 3,late,0.877834
+5045,learned part 3,bulky,0.85182
+5045,learned part 1 + part 2,long,0.904192
+5045,learned part 1 + part 2,many,0.917735
+5045,learned part 1 + part 2,late,0.882726
+5045,learned part 1 + part 2,bulky,0.852362
+5045,learned part 1 + part 3,long,0.901482
+5045,learned part 1 + part 3,many,0.914279
+5045,learned part 1 + part 3,late,0.879231
+5045,learned part 1 + part 3,bulky,0.852853
+5045,learned part 2 + part 3,long,0.903151
+5045,learned part 2 + part 3,many,0.913983
+5045,learned part 2 + part 3,late,0.881725
+5045,learned part 2 + part 3,bulky,0.853997
+5045,learned part 1 + part 2 + part 3,long,0.898119
+5045,learned part 1 + part 2 + part 3,many,0.920204
+5045,learned part 1 + part 2 + part 3,late,0.883063
+5045,learned part 1 + part 2 + part 3,bulky,0.853909
+5045,learned all,long,0.899135
+5045,learned all,many,0.917758
+5045,learned all,late,0.883119
+5045,learned all,bulky,0.854354
+5045,learned part 2 + part 3 + rest,long,0.900212
+5045,learned part 2 + part 3 + rest,many,0.917728
+5045,learned part 2 + part 3 + rest,late,0.88526
+5045,learned part 2 + part 3 + rest,bulky,0.852977
+5045,one setting by hand,long,0.895361
+5045,one setting by hand,many,0.911429
+5045,one setting by hand,late,0.878912
+5045,one setting by hand,bulky,0.850565
+5045,control setting by hand,long,0.897169
+5045,control setting by hand,many,0.908577
+5045,control setting by hand,late,0.881606
+5045,control setting by hand,bulky,0.855449
+5045,that setting at its floor,long,0.892017
+5045,that setting at its floor,many,0.909286
+5045,that setting at its floor,late,0.879889
+5045,that setting at its floor,bulky,0.852285
+5045,three settings by hand,long,0.902397
+5045,three settings by hand,many,0.911016
+5045,three settings by hand,late,0.879153
+5045,three settings by hand,bulky,0.849952
+5045,"original, older version",long,0.89461
+5045,"original, older version",many,0.912932
+5045,"original, older version",late,0.883477
+5045,"original, older version",bulky,0.850364
+5046,learned nothing,long,0.902257
+5046,learned nothing,many,0.914582
+5046,learned nothing,late,0.882452
+5046,learned nothing,bulky,0.856366
+5046,learned part 1,long,0.89893
+5046,learned part 1,many,0.915947
+5046,learned part 1,late,0.879538
+5046,learned part 1,bulky,0.85592
+5046,learned part 2,long,0.90283
+5046,learned part 2,many,0.915416
+5046,learned part 2,late,0.880998
+5046,learned part 2,bulky,0.856379
+5046,learned part 3,long,0.899102
+5046,learned part 3,many,0.914824
+5046,learned part 3,late,0.881333
+5046,learned part 3,bulky,0.855247
+5046,learned part 1 + part 2,long,0.902454
+5046,learned part 1 + part 2,many,0.916676
+5046,learned part 1 + part 2,late,0.884912
+5046,learned part 1 + part 2,bulky,0.856521
+5046,learned part 1 + part 3,long,0.903859
+5046,learned part 1 + part 3,many,0.909412
+5046,learned part 1 + part 3,late,0.884569
+5046,learned part 1 + part 3,bulky,0.85402
+5046,learned part 2 + part 3,long,0.900831
+5046,learned part 2 + part 3,many,0.916742
+5046,learned part 2 + part 3,late,0.884242
+5046,learned part 2 + part 3,bulky,0.856632
+5046,learned part 1 + part 2 + part 3,long,0.901701
+5046,learned part 1 + part 2 + part 3,many,0.91474
+5046,learned part 1 + part 2 + part 3,late,0.883274
+5046,learned part 1 + part 2 + part 3,bulky,0.856657
+5046,learned all,long,0.904256
+5046,learned all,many,0.913864
+5046,learned all,late,0.885108
+5046,learned all,bulky,0.859937
+5046,learned part 2 + part 3 + rest,long,0.902377
+5046,learned part 2 + part 3 + rest,many,0.919685
+5046,learned part 2 + part 3 + rest,late,0.883699
+5046,learned part 2 + part 3 + rest,bulky,0.85638
+5046,one setting by hand,long,0.895308
+5046,one setting by hand,many,0.912928
+5046,one setting by hand,late,0.877658
+5046,one setting by hand,bulky,0.856435
+5046,control setting by hand,long,0.89459
+5046,control setting by hand,many,0.905744
+5046,control setting by hand,late,0.878989
+5046,control setting by hand,bulky,0.855723
+5046,that setting at its floor,long,0.895385
+5046,that setting at its floor,many,0.911026
+5046,that setting at its floor,late,0.875861
+5046,that setting at its floor,bulky,0.854775
+5046,three settings by hand,long,0.90046
+5046,three settings by hand,many,0.921461
+5046,three settings by hand,late,0.882234
+5046,three settings by hand,bulky,0.856435
+5046,"original, older version",long,0.893839
+5046,"original, older version",many,0.91537
+5046,"original, older version",late,0.885694
+5046,"original, older version",bulky,0.855242
+5047,learned nothing,long,0.893041
+5047,learned nothing,many,0.915111
+5047,learned nothing,late,0.87941
+5047,learned nothing,bulky,0.858164
+5047,learned part 1,long,0.892477
+5047,learned part 1,many,0.919223
+5047,learned part 1,late,0.882589
+5047,learned part 1,bulky,0.857473
+5047,learned part 2,long,0.894006
+5047,learned part 2,many,0.919651
+5047,learned part 2,late,0.884268
+5047,learned part 2,bulky,0.859257
+5047,learned part 3,long,0.88539
+5047,learned part 3,many,0.915724
+5047,learned part 3,late,0.881904
+5047,learned part 3,bulky,0.857777
+5047,learned part 1 + part 2,long,0.894006
+5047,learned part 1 + part 2,many,0.918502
+5047,learned part 1 + part 2,late,0.884585
+5047,learned part 1 + part 2,bulky,0.856722
+5047,learned part 1 + part 3,long,0.892486
+5047,learned part 1 + part 3,many,0.922813
+5047,learned part 1 + part 3,late,0.881349
+5047,learned part 1 + part 3,bulky,0.855284
+5047,learned part 2 + part 3,long,0.890606
+5047,learned part 2 + part 3,many,0.919651
+5047,learned part 2 + part 3,late,0.883247
+5047,learned part 2 + part 3,bulky,0.856604
+5047,learned part 1 + part 2 + part 3,long,0.892154
+5047,learned part 1 + part 2 + part 3,many,0.922344
+5047,learned part 1 + part 2 + part 3,late,0.885344
+5047,learned part 1 + part 2 + part 3,bulky,0.856477
+5047,learned all,long,0.89367
+5047,learned all,many,0.927789
+5047,learned all,late,0.886113
+5047,learned all,bulky,0.856078
+5047,learned part 2 + part 3 + rest,long,0.893324
+5047,learned part 2 + part 3 + rest,many,0.921104
+5047,learned part 2 + part 3 + rest,late,0.881698
+5047,learned part 2 + part 3 + rest,bulky,0.858096
+5047,one setting by hand,long,0.887233
+5047,one setting by hand,many,0.915111
+5047,one setting by hand,late,0.883189
+5047,one setting by hand,bulky,0.855182
+5047,control setting by hand,long,0.888347
+5047,control setting by hand,many,0.914959
+5047,control setting by hand,late,0.885142
+5047,control setting by hand,bulky,0.855602
+5047,that setting at its floor,long,0.889065
+5047,that setting at its floor,many,0.918053
+5047,that setting at its floor,late,0.885142
+5047,that setting at its floor,bulky,0.856695
+5047,three settings by hand,long,0.891164
+5047,three settings by hand,many,0.913607
+5047,three settings by hand,late,0.883604
+5047,three settings by hand,bulky,0.856702
+5047,"original, older version",long,0.888279
+5047,"original, older version",many,0.914919
+5047,"original, older version",late,0.878102
+5047,"original, older version",bulky,0.856136
+5048,learned nothing,long,0.891534
+5048,learned nothing,many,0.902225
+5048,learned nothing,late,0.873042
+5048,learned nothing,bulky,0.846236
+5048,learned part 1,long,0.899996
+5048,learned part 1,many,0.909389
+5048,learned part 1,late,0.868703
+5048,learned part 1,bulky,0.847853
+5048,learned part 2,long,0.891693
+5048,learned part 2,many,0.910168
+5048,learned part 2,late,0.874492
+5048,learned part 2,bulky,0.847356
+5048,learned part 3,long,0.893467
+5048,learned part 3,many,0.906175
+5048,learned part 3,late,0.875636
+5048,learned part 3,bulky,0.843355
+5048,learned part 1 + part 2,long,0.898095
+5048,learned part 1 + part 2,many,0.910683
+5048,learned part 1 + part 2,late,0.875919
+5048,learned part 1 + part 2,bulky,0.849186
+5048,learned part 1 + part 3,long,0.896772
+5048,learned part 1 + part 3,many,0.914904
+5048,learned part 1 + part 3,late,0.875986
+5048,learned part 1 + part 3,bulky,0.848118
+5048,learned part 2 + part 3,long,0.894473
+5048,learned part 2 + part 3,many,0.907976
+5048,learned part 2 + part 3,late,0.876264
+5048,learned part 2 + part 3,bulky,0.846673
+5048,learned part 1 + part 2 + part 3,long,0.898417
+5048,learned part 1 + part 2 + part 3,many,0.915105
+5048,learned part 1 + part 2 + part 3,late,0.875963
+5048,learned part 1 + part 2 + part 3,bulky,0.848577
+5048,learned all,long,0.893836
+5048,learned all,many,0.915817
+5048,learned all,late,0.875594
+5048,learned all,bulky,0.848146
+5048,learned part 2 + part 3 + rest,long,0.897551
+5048,learned part 2 + part 3 + rest,many,0.917652
+5048,learned part 2 + part 3 + rest,late,0.876238
+5048,learned part 2 + part 3 + rest,bulky,0.846791
+5048,one setting by hand,long,0.892079
+5048,one setting by hand,many,0.907958
+5048,one setting by hand,late,0.867627
+5048,one setting by hand,bulky,0.848547
+5048,control setting by hand,long,0.893421
+5048,control setting by hand,many,0.908642
+5048,control setting by hand,late,0.867596
+5048,control setting by hand,bulky,0.84778
+5048,that setting at its floor,long,0.886156
+5048,that setting at its floor,many,0.904072
+5048,that setting at its floor,late,0.870221
+5048,that setting at its floor,bulky,0.841124
+5048,three settings by hand,long,0.897787
+5048,three settings by hand,many,0.913417
+5048,three settings by hand,late,0.875832
+5048,three settings by hand,bulky,0.844676
+5048,"original, older version",long,0.888025
+5048,"original, older version",many,0.910173
+5048,"original, older version",late,0.874047
+5048,"original, older version",bulky,0.847058
+5049,learned nothing,long,0.897751
+5049,learned nothing,many,0.911253
+5049,learned nothing,late,0.879367
+5049,learned nothing,bulky,0.845909
+5049,learned part 1,long,0.899071
+5049,learned part 1,many,0.908089
+5049,learned part 1,late,0.878285
+5049,learned part 1,bulky,0.84156
+5049,learned part 2,long,0.900283
+5049,learned part 2,many,0.913634
+5049,learned part 2,late,0.879129
+5049,learned part 2,bulky,0.846619
+5049,learned part 3,long,0.899554
+5049,learned part 3,many,0.911696
+5049,learned part 3,late,0.87606
+5049,learned part 3,bulky,0.846607
+5049,learned part 1 + part 2,long,0.90257
+5049,learned part 1 + part 2,many,0.910747
+5049,learned part 1 + part 2,late,0.876201
+5049,learned part 1 + part 2,bulky,0.847506
+5049,learned part 1 + part 3,long,0.901121
+5049,learned part 1 + part 3,many,0.908496
+5049,learned part 1 + part 3,late,0.87759
+5049,learned part 1 + part 3,bulky,0.847704
+5049,learned part 2 + part 3,long,0.901057
+5049,learned part 2 + part 3,many,0.916337
+5049,learned part 2 + part 3,late,0.878559
+5049,learned part 2 + part 3,bulky,0.846683
+5049,learned part 1 + part 2 + part 3,long,0.895251
+5049,learned part 1 + part 2 + part 3,many,0.916873
+5049,learned part 1 + part 2 + part 3,late,0.879909
+5049,learned part 1 + part 2 + part 3,bulky,0.848034
+5049,learned all,long,0.901574
+5049,learned all,many,0.913995
+5049,learned all,late,0.877909
+5049,learned all,bulky,0.847685
+5049,learned part 2 + part 3 + rest,long,0.90197
+5049,learned part 2 + part 3 + rest,many,0.914878
+5049,learned part 2 + part 3 + rest,late,0.879011
+5049,learned part 2 + part 3 + rest,bulky,0.848376
+5049,one setting by hand,long,0.898793
+5049,one setting by hand,many,0.911931
+5049,one setting by hand,late,0.877368
+5049,one setting by hand,bulky,0.843933
+5049,control setting by hand,long,0.898793
+5049,control setting by hand,many,0.910012
+5049,control setting by hand,late,0.879495
+5049,control setting by hand,bulky,0.848058
+5049,that setting at its floor,long,0.899009
+5049,that setting at its floor,many,0.912395
+5049,that setting at its floor,late,0.87481
+5049,that setting at its floor,bulky,0.843013
+5049,three settings by hand,long,0.900567
+5049,three settings by hand,many,0.913338
+5049,three settings by hand,late,0.874763
+5049,three settings by hand,bulky,0.844079
+5049,"original, older version",long,0.894473
+5049,"original, older version",many,0.911985
+5049,"original, older version",late,0.873051
+5049,"original, older version",bulky,0.848465
+5050,learned nothing,long,0.886772
+5050,learned nothing,many,0.909522
+5050,learned nothing,late,0.892803
+5050,learned nothing,bulky,0.852317
+5050,learned part 1,long,0.880609
+5050,learned part 1,many,0.915431
+5050,learned part 1,late,0.886863
+5050,learned part 1,bulky,0.853906
+5050,learned part 2,long,0.883532
+5050,learned part 2,many,0.909522
+5050,learned part 2,late,0.892602
+5050,learned part 2,bulky,0.852333
+5050,learned part 3,long,0.880421
+5050,learned part 3,many,0.912792
+5050,learned part 3,late,0.884594
+5050,learned part 3,bulky,0.850558
+5050,learned part 1 + part 2,long,0.885864
+5050,learned part 1 + part 2,many,0.915796
+5050,learned part 1 + part 2,late,0.887675
+5050,learned part 1 + part 2,bulky,0.853824
+5050,learned part 1 + part 3,long,0.883518
+5050,learned part 1 + part 3,many,0.912526
+5050,learned part 1 + part 3,late,0.885312
+5050,learned part 1 + part 3,bulky,0.852196
+5050,learned part 2 + part 3,long,0.887176
+5050,learned part 2 + part 3,many,0.90841
+5050,learned part 2 + part 3,late,0.893174
+5050,learned part 2 + part 3,bulky,0.8508
+5050,learned part 1 + part 2 + part 3,long,0.886317
+5050,learned part 1 + part 2 + part 3,many,0.911133
+5050,learned part 1 + part 2 + part 3,late,0.885916
+5050,learned part 1 + part 2 + part 3,bulky,0.85101
+5050,learned all,long,0.882648
+5050,learned all,many,0.916412
+5050,learned all,late,0.887218
+5050,learned all,bulky,0.854205
+5050,learned part 2 + part 3 + rest,long,0.883389
+5050,learned part 2 + part 3 + rest,many,0.918333
+5050,learned part 2 + part 3 + rest,late,0.89389
+5050,learned part 2 + part 3 + rest,bulky,0.852402
+5050,one setting by hand,long,0.88531
+5050,one setting by hand,many,0.912494
+5050,one setting by hand,late,0.885643
+5050,one setting by hand,bulky,0.854023
+5050,control setting by hand,long,0.886021
+5050,control setting by hand,many,0.908219
+5050,control setting by hand,late,0.884713
+5050,control setting by hand,bulky,0.850266
+5050,that setting at its floor,long,0.876713
+5050,that setting at its floor,many,0.904772
+5050,that setting at its floor,late,0.885884
+5050,that setting at its floor,bulky,0.850266
+5050,three settings by hand,long,0.888905
+5050,three settings by hand,many,0.918264
+5050,three settings by hand,late,0.886038
+5050,three settings by hand,bulky,0.856072
+5050,"original, older version",long,0.883723
+5050,"original, older version",many,0.913116
+5050,"original, older version",late,0.892864
+5050,"original, older version",bulky,0.850978
+5051,learned nothing,long,0.892165
+5051,learned nothing,many,0.91118
+5051,learned nothing,late,0.877826
+5051,learned nothing,bulky,0.8419
+5051,learned part 1,long,0.895308
+5051,learned part 1,many,0.914244
+5051,learned part 1,late,0.879549
+5051,learned part 1,bulky,0.841877
+5051,learned part 2,long,0.89546
+5051,learned part 2,many,0.919446
+5051,learned part 2,late,0.878698
+5051,learned part 2,bulky,0.841884
+5051,learned part 3,long,0.891013
+5051,learned part 3,many,0.91248
+5051,learned part 3,late,0.877721
+5051,learned part 3,bulky,0.841294
+5051,learned part 1 + part 2,long,0.89639
+5051,learned part 1 + part 2,many,0.912984
+5051,learned part 1 + part 2,late,0.8802
+5051,learned part 1 + part 2,bulky,0.845547
+5051,learned part 1 + part 3,long,0.895591
+5051,learned part 1 + part 3,many,0.913923
+5051,learned part 1 + part 3,late,0.883951
+5051,learned part 1 + part 3,bulky,0.84298
+5051,learned part 2 + part 3,long,0.893066
+5051,learned part 2 + part 3,many,0.911632
+5051,learned part 2 + part 3,late,0.879576
+5051,learned part 2 + part 3,bulky,0.842751
+5051,learned part 1 + part 2 + part 3,long,0.901096
+5051,learned part 1 + part 2 + part 3,many,0.919509
+5051,learned part 1 + part 2 + part 3,late,0.883167
+5051,learned part 1 + part 2 + part 3,bulky,0.844692
+5051,learned all,long,0.899089
+5051,learned all,many,0.922504
+5051,learned all,late,0.883316
+5051,learned all,bulky,0.84344
+5051,learned part 2 + part 3 + rest,long,0.895371
+5051,learned part 2 + part 3 + rest,many,0.912924
+5051,learned part 2 + part 3 + rest,late,0.881845
+5051,learned part 2 + part 3 + rest,bulky,0.843566
+5051,one setting by hand,long,0.89544
+5051,one setting by hand,many,0.913821
+5051,one setting by hand,late,0.878154
+5051,one setting by hand,bulky,0.84129
+5051,control setting by hand,long,0.891842
+5051,control setting by hand,many,0.913619
+5051,control setting by hand,late,0.878761
+5051,control setting by hand,bulky,0.840325
+5051,that setting at its floor,long,0.893729
+5051,that setting at its floor,many,0.913033
+5051,that setting at its floor,late,0.877156
+5051,that setting at its floor,bulky,0.839309
+5051,three settings by hand,long,0.894643
+5051,three settings by hand,many,0.916452
+5051,three settings by hand,late,0.87881
+5051,three settings by hand,bulky,0.844011
+5051,"original, older version",long,0.892153
+5051,"original, older version",many,0.913442
+5051,"original, older version",late,0.878936
+5051,"original, older version",bulky,0.842955
+5052,learned nothing,long,0.893114
+5052,learned nothing,many,0.908553
+5052,learned nothing,late,0.874376
+5052,learned nothing,bulky,0.851522
+5052,learned part 1,long,0.894885
+5052,learned part 1,many,0.920908
+5052,learned part 1,late,0.870194
+5052,learned part 1,bulky,0.850207
+5052,learned part 2,long,0.897459
+5052,learned part 2,many,0.913191
+5052,learned part 2,late,0.86999
+5052,learned part 2,bulky,0.850119
+5052,learned part 3,long,0.891644
+5052,learned part 3,many,0.911148
+5052,learned part 3,late,0.868467
+5052,learned part 3,bulky,0.850121
+5052,learned part 1 + part 2,long,0.894882
+5052,learned part 1 + part 2,many,0.916897
+5052,learned part 1 + part 2,late,0.875837
+5052,learned part 1 + part 2,bulky,0.85213
+5052,learned part 1 + part 3,long,0.889112
+5052,learned part 1 + part 3,many,0.912472
+5052,learned part 1 + part 3,late,0.87462
+5052,learned part 1 + part 3,bulky,0.850181
+5052,learned part 2 + part 3,long,0.897008
+5052,learned part 2 + part 3,many,0.916336
+5052,learned part 2 + part 3,late,0.871342
+5052,learned part 2 + part 3,bulky,0.8514
+5052,learned part 1 + part 2 + part 3,long,0.896381
+5052,learned part 1 + part 2 + part 3,many,0.917826
+5052,learned part 1 + part 2 + part 3,late,0.871632
+5052,learned part 1 + part 2 + part 3,bulky,0.8514
+5052,learned all,long,0.89691
+5052,learned all,many,0.918282
+5052,learned all,late,0.87351
+5052,learned all,bulky,0.85108
+5052,learned part 2 + part 3 + rest,long,0.896374
+5052,learned part 2 + part 3 + rest,many,0.918021
+5052,learned part 2 + part 3 + rest,late,0.874469
+5052,learned part 2 + part 3 + rest,bulky,0.849852
+5052,one setting by hand,long,0.893319
+5052,one setting by hand,many,0.90914
+5052,one setting by hand,late,0.877815
+5052,one setting by hand,bulky,0.84948
+5052,control setting by hand,long,0.890431
+5052,control setting by hand,many,0.907124
+5052,control setting by hand,late,0.874376
+5052,control setting by hand,bulky,0.849975
+5052,that setting at its floor,long,0.888946
+5052,that setting at its floor,many,0.900679
+5052,that setting at its floor,late,0.872342
+5052,that setting at its floor,bulky,0.846447
+5052,three settings by hand,long,0.894646
+5052,three settings by hand,many,0.90914
+5052,three settings by hand,late,0.87602
+5052,three settings by hand,bulky,0.852907
+5052,"original, older version",long,0.888061
+5052,"original, older version",many,0.911637
+5052,"original, older version",late,0.872009
+5052,"original, older version",bulky,0.845665
+5053,learned nothing,long,0.898303
+5053,learned nothing,many,0.911482
+5053,learned nothing,late,0.88052
+5053,learned nothing,bulky,0.855145
+5053,learned part 1,long,0.897932
+5053,learned part 1,many,0.923219
+5053,learned part 1,late,0.878555
+5053,learned part 1,bulky,0.854004
+5053,learned part 2,long,0.893889
+5053,learned part 2,many,0.916169
+5053,learned part 2,late,0.881229
+5053,learned part 2,bulky,0.853477
+5053,learned part 3,long,0.895008
+5053,learned part 3,many,0.913429
+5053,learned part 3,late,0.878643
+5053,learned part 3,bulky,0.852983
+5053,learned part 1 + part 2,long,0.899493
+5053,learned part 1 + part 2,many,0.918913
+5053,learned part 1 + part 2,late,0.880309
+5053,learned part 1 + part 2,bulky,0.85437
+5053,learned part 1 + part 3,long,0.896943
+5053,learned part 1 + part 3,many,0.915758
+5053,learned part 1 + part 3,late,0.882232
+5053,learned part 1 + part 3,bulky,0.853489
+5053,learned part 2 + part 3,long,0.900252
+5053,learned part 2 + part 3,many,0.913248
+5053,learned part 2 + part 3,late,0.882692
+5053,learned part 2 + part 3,bulky,0.85424
+5053,learned part 1 + part 2 + part 3,long,0.899493
+5053,learned part 1 + part 2 + part 3,many,0.918333
+5053,learned part 1 + part 2 + part 3,late,0.881052
+5053,learned part 1 + part 2 + part 3,bulky,0.85536
+5053,learned all,long,0.899598
+5053,learned all,many,0.920064
+5053,learned all,late,0.882531
+5053,learned all,bulky,0.856662
+5053,learned part 2 + part 3 + rest,long,0.898751
+5053,learned part 2 + part 3 + rest,many,0.91765
+5053,learned part 2 + part 3 + rest,late,0.876264
+5053,learned part 2 + part 3 + rest,bulky,0.856795
+5053,one setting by hand,long,0.897932
+5053,one setting by hand,many,0.911322
+5053,one setting by hand,late,0.88225
+5053,one setting by hand,bulky,0.855616
+5053,control setting by hand,long,0.896097
+5053,control setting by hand,many,0.918116
+5053,control setting by hand,late,0.881229
+5053,control setting by hand,bulky,0.855113
+5053,that setting at its floor,long,0.898303
+5053,that setting at its floor,many,0.911543
+5053,that setting at its floor,late,0.881804
+5053,that setting at its floor,bulky,0.855549
+5053,three settings by hand,long,0.901536
+5053,three settings by hand,many,0.914428
+5053,three settings by hand,late,0.880916
+5053,three settings by hand,bulky,0.85652
+5053,"original, older version",long,0.892611
+5053,"original, older version",many,0.912988
+5053,"original, older version",late,0.874086
+5053,"original, older version",bulky,0.855486
+5054,learned nothing,long,0.891323
+5054,learned nothing,many,0.916071
+5054,learned nothing,late,0.887043
+5054,learned nothing,bulky,0.854302
+5054,learned part 1,long,0.895799
+5054,learned part 1,many,0.914525
+5054,learned part 1,late,0.885449
+5054,learned part 1,bulky,0.855681
+5054,learned part 2,long,0.890235
+5054,learned part 2,many,0.911483
+5054,learned part 2,late,0.88615
+5054,learned part 2,bulky,0.858007
+5054,learned part 3,long,0.891323
+5054,learned part 3,many,0.91466
+5054,learned part 3,late,0.885177
+5054,learned part 3,bulky,0.855665
+5054,learned part 1 + part 2,long,0.894887
+5054,learned part 1 + part 2,many,0.914224
+5054,learned part 1 + part 2,late,0.885133
+5054,learned part 1 + part 2,bulky,0.859791
+5054,learned part 1 + part 3,long,0.894453
+5054,learned part 1 + part 3,many,0.917703
+5054,learned part 1 + part 3,late,0.888305
+5054,learned part 1 + part 3,bulky,0.858045
+5054,learned part 2 + part 3,long,0.893655
+5054,learned part 2 + part 3,many,0.915857
+5054,learned part 2 + part 3,late,0.884787
+5054,learned part 2 + part 3,bulky,0.861715
+5054,learned part 1 + part 2 + part 3,long,0.895365
+5054,learned part 1 + part 2 + part 3,many,0.916873
+5054,learned part 1 + part 2 + part 3,late,0.888233
+5054,learned part 1 + part 2 + part 3,bulky,0.861151
+5054,learned all,long,0.892988
+5054,learned all,many,0.915956
+5054,learned all,late,0.883802
+5054,learned all,bulky,0.858977
+5054,learned part 2 + part 3 + rest,long,0.89362
+5054,learned part 2 + part 3 + rest,many,0.91938
+5054,learned part 2 + part 3 + rest,late,0.885283
+5054,learned part 2 + part 3 + rest,bulky,0.859054
+5054,one setting by hand,long,0.888354
+5054,one setting by hand,many,0.919775
+5054,one setting by hand,late,0.888595
+5054,one setting by hand,bulky,0.854381
+5054,control setting by hand,long,0.891732
+5054,control setting by hand,many,0.914184
+5054,control setting by hand,late,0.885314
+5054,control setting by hand,bulky,0.855852
+5054,that setting at its floor,long,0.888876
+5054,that setting at its floor,many,0.905824
+5054,that setting at its floor,late,0.87929
+5054,that setting at its floor,bulky,0.853942
+5054,three settings by hand,long,0.895067
+5054,three settings by hand,many,0.914738
+5054,three settings by hand,late,0.886415
+5054,three settings by hand,bulky,0.859496
+5054,"original, older version",long,0.888502
+5054,"original, older version",many,0.910885
+5054,"original, older version",late,0.886205
+5054,"original, older version",bulky,0.858983
+5055,learned nothing,long,0.884449
+5055,learned nothing,many,0.910658
+5055,learned nothing,late,0.88911
+5055,learned nothing,bulky,0.855796
+5055,learned part 1,long,0.892675
+5055,learned part 1,many,0.911972
+5055,learned part 1,late,0.892561
+5055,learned part 1,bulky,0.859492
+5055,learned part 2,long,0.890651
+5055,learned part 2,many,0.915901
+5055,learned part 2,late,0.890823
+5055,learned part 2,bulky,0.861741
+5055,learned part 3,long,0.888024
+5055,learned part 3,many,0.917315
+5055,learned part 3,late,0.89351
+5055,learned part 3,bulky,0.860836
+5055,learned part 1 + part 2,long,0.891918
+5055,learned part 1 + part 2,many,0.919784
+5055,learned part 1 + part 2,late,0.895348
+5055,learned part 1 + part 2,bulky,0.862584
+5055,learned part 1 + part 3,long,0.8887
+5055,learned part 1 + part 3,many,0.919257
+5055,learned part 1 + part 3,late,0.888517
+5055,learned part 1 + part 3,bulky,0.857234
+5055,learned part 2 + part 3,long,0.892589
+5055,learned part 2 + part 3,many,0.917342
+5055,learned part 2 + part 3,late,0.890484
+5055,learned part 2 + part 3,bulky,0.859289
+5055,learned part 1 + part 2 + part 3,long,0.890035
+5055,learned part 1 + part 2 + part 3,many,0.918212
+5055,learned part 1 + part 2 + part 3,late,0.894541
+5055,learned part 1 + part 2 + part 3,bulky,0.858506
+5055,learned all,long,0.893589
+5055,learned all,many,0.921705
+5055,learned all,late,0.893574
+5055,learned all,bulky,0.858328
+5055,learned part 2 + part 3 + rest,long,0.889958
+5055,learned part 2 + part 3 + rest,many,0.915002
+5055,learned part 2 + part 3 + rest,late,0.890661
+5055,learned part 2 + part 3 + rest,bulky,0.859833
+5055,one setting by hand,long,0.885805
+5055,one setting by hand,many,0.920728
+5055,one setting by hand,late,0.890845
+5055,one setting by hand,bulky,0.857391
+5055,control setting by hand,long,0.888533
+5055,control setting by hand,many,0.910658
+5055,control setting by hand,late,0.887403
+5055,control setting by hand,bulky,0.858207
+5055,that setting at its floor,long,0.890206
+5055,that setting at its floor,many,0.913592
+5055,that setting at its floor,late,0.887831
+5055,that setting at its floor,bulky,0.85841
+5055,three settings by hand,long,0.891312
+5055,three settings by hand,many,0.915604
+5055,three settings by hand,late,0.89005
+5055,three settings by hand,bulky,0.859828
+5055,"original, older version",long,0.889305
+5055,"original, older version",many,0.913238
+5055,"original, older version",late,0.87936
+5055,"original, older version",bulky,0.858447
+5056,learned nothing,long,0.898327
+5056,learned nothing,many,0.914081
+5056,learned nothing,late,0.882616
+5056,learned nothing,bulky,0.849762
+5056,learned part 1,long,0.896244
+5056,learned part 1,many,0.92057
+5056,learned part 1,late,0.878034
+5056,learned part 1,bulky,0.848571
+5056,learned part 2,long,0.89396
+5056,learned part 2,many,0.920066
+5056,learned part 2,late,0.879166
+5056,learned part 2,bulky,0.844608
+5056,learned part 3,long,0.891437
+5056,learned part 3,many,0.911437
+5056,learned part 3,late,0.881327
+5056,learned part 3,bulky,0.849792
+5056,learned part 1 + part 2,long,0.900755
+5056,learned part 1 + part 2,many,0.913125
+5056,learned part 1 + part 2,late,0.889847
+5056,learned part 1 + part 2,bulky,0.849762
+5056,learned part 1 + part 3,long,0.898534
+5056,learned part 1 + part 3,many,0.909839
+5056,learned part 1 + part 3,late,0.881741
+5056,learned part 1 + part 3,bulky,0.850774
+5056,learned part 2 + part 3,long,0.898948
+5056,learned part 2 + part 3,many,0.915737
+5056,learned part 2 + part 3,late,0.885205
+5056,learned part 2 + part 3,bulky,0.849528
+5056,learned part 1 + part 2 + part 3,long,0.900327
+5056,learned part 1 + part 2 + part 3,many,0.920762
+5056,learned part 1 + part 2 + part 3,late,0.879593
+5056,learned part 1 + part 2 + part 3,bulky,0.84621
+5056,learned all,long,0.897367
+5056,learned all,many,0.920061
+5056,learned all,late,0.888201
+5056,learned all,bulky,0.849019
+5056,learned part 2 + part 3 + rest,long,0.894504
+5056,learned part 2 + part 3 + rest,many,0.911435
+5056,learned part 2 + part 3 + rest,late,0.888073
+5056,learned part 2 + part 3 + rest,bulky,0.849396
+5056,one setting by hand,long,0.892469
+5056,one setting by hand,many,0.913289
+5056,one setting by hand,late,0.883533
+5056,one setting by hand,bulky,0.849652
+5056,control setting by hand,long,0.901519
+5056,control setting by hand,many,0.915755
+5056,control setting by hand,late,0.879339
+5056,control setting by hand,bulky,0.846449
+5056,that setting at its floor,long,0.890187
+5056,that setting at its floor,many,0.919434
+5056,that setting at its floor,late,0.882258
+5056,that setting at its floor,bulky,0.845662
+5056,three settings by hand,long,0.896583
+5056,three settings by hand,many,0.919406
+5056,three settings by hand,late,0.890126
+5056,three settings by hand,bulky,0.850117
+5056,"original, older version",long,0.89595
+5056,"original, older version",many,0.910089
+5056,"original, older version",late,0.888024
+5056,"original, older version",bulky,0.845926
+5057,learned nothing,long,0.901459
+5057,learned nothing,many,0.908121
+5057,learned nothing,late,0.874951
+5057,learned nothing,bulky,0.850823
+5057,learned part 1,long,0.898825
+5057,learned part 1,many,0.918553
+5057,learned part 1,late,0.869525
+5057,learned part 1,bulky,0.850266
+5057,learned part 2,long,0.90116
+5057,learned part 2,many,0.92304
+5057,learned part 2,late,0.878328
+5057,learned part 2,bulky,0.85151
+5057,learned part 3,long,0.90049
+5057,learned part 3,many,0.914148
+5057,learned part 3,late,0.881554
+5057,learned part 3,bulky,0.852278
+5057,learned part 1 + part 2,long,0.902204
+5057,learned part 1 + part 2,many,0.915534
+5057,learned part 1 + part 2,late,0.879609
+5057,learned part 1 + part 2,bulky,0.846884
+5057,learned part 1 + part 3,long,0.902946
+5057,learned part 1 + part 3,many,0.916436
+5057,learned part 1 + part 3,late,0.875753
+5057,learned part 1 + part 3,bulky,0.848025
+5057,learned part 2 + part 3,long,0.898121
+5057,learned part 2 + part 3,many,0.919386
+5057,learned part 2 + part 3,late,0.879221
+5057,learned part 2 + part 3,bulky,0.847176
+5057,learned part 1 + part 2 + part 3,long,0.904229
+5057,learned part 1 + part 2 + part 3,many,0.917532
+5057,learned part 1 + part 2 + part 3,late,0.879221
+5057,learned part 1 + part 2 + part 3,bulky,0.84951
+5057,learned all,long,0.900734
+5057,learned all,many,0.922
+5057,learned all,late,0.881539
+5057,learned all,bulky,0.850862
+5057,learned part 2 + part 3 + rest,long,0.901494
+5057,learned part 2 + part 3 + rest,many,0.918291
+5057,learned part 2 + part 3 + rest,late,0.880693
+5057,learned part 2 + part 3 + rest,bulky,0.850672
+5057,one setting by hand,long,0.901955
+5057,one setting by hand,many,0.91868
+5057,one setting by hand,late,0.875778
+5057,one setting by hand,bulky,0.845897
+5057,control setting by hand,long,0.900856
+5057,control setting by hand,many,0.910316
+5057,control setting by hand,late,0.87363
+5057,control setting by hand,bulky,0.851508
+5057,that setting at its floor,long,0.899759
+5057,that setting at its floor,many,0.909903
+5057,that setting at its floor,late,0.872904
+5057,that setting at its floor,bulky,0.845847
+5057,three settings by hand,long,0.902968
+5057,three settings by hand,many,0.919913
+5057,three settings by hand,late,0.87333
+5057,three settings by hand,bulky,0.846929
+5057,"original, older version",long,0.89788
+5057,"original, older version",many,0.918538
+5057,"original, older version",late,0.869651
+5057,"original, older version",bulky,0.847148
+5058,learned nothing,long,0.892449
+5058,learned nothing,many,0.912514
+5058,learned nothing,late,0.884775
+5058,learned nothing,bulky,0.852732
+5058,learned part 1,long,0.893467
+5058,learned part 1,many,0.911534
+5058,learned part 1,late,0.885325
+5058,learned part 1,bulky,0.85155
+5058,learned part 2,long,0.891264
+5058,learned part 2,many,0.920576
+5058,learned part 2,late,0.884775
+5058,learned part 2,bulky,0.853625
+5058,learned part 3,long,0.895152
+5058,learned part 3,many,0.912928
+5058,learned part 3,late,0.879302
+5058,learned part 3,bulky,0.8539
+5058,learned part 1 + part 2,long,0.894744
+5058,learned part 1 + part 2,many,0.917187
+5058,learned part 1 + part 2,late,0.883551
+5058,learned part 1 + part 2,bulky,0.850067
+5058,learned part 1 + part 3,long,0.889437
+5058,learned part 1 + part 3,many,0.921649
+5058,learned part 1 + part 3,late,0.883288
+5058,learned part 1 + part 3,bulky,0.856199
+5058,learned part 2 + part 3,long,0.89493
+5058,learned part 2 + part 3,many,0.924688
+5058,learned part 2 + part 3,late,0.888016
+5058,learned part 2 + part 3,bulky,0.857277
+5058,learned part 1 + part 2 + part 3,long,0.893432
+5058,learned part 1 + part 2 + part 3,many,0.92218
+5058,learned part 1 + part 2 + part 3,late,0.88839
+5058,learned part 1 + part 2 + part 3,bulky,0.851611
+5058,learned all,long,0.893388
+5058,learned all,many,0.924688
+5058,learned all,late,0.882639
+5058,learned all,bulky,0.857851
+5058,learned part 2 + part 3 + rest,long,0.893284
+5058,learned part 2 + part 3 + rest,many,0.922358
+5058,learned part 2 + part 3 + rest,late,0.889007
+5058,learned part 2 + part 3 + rest,bulky,0.855549
+5058,one setting by hand,long,0.892484
+5058,one setting by hand,many,0.913703
+5058,one setting by hand,late,0.884687
+5058,one setting by hand,bulky,0.853658
+5058,control setting by hand,long,0.887516
+5058,control setting by hand,many,0.910084
+5058,control setting by hand,late,0.877271
+5058,control setting by hand,bulky,0.853087
+5058,that setting at its floor,long,0.889518
+5058,that setting at its floor,many,0.910873
+5058,that setting at its floor,late,0.883296
+5058,that setting at its floor,bulky,0.850381
+5058,three settings by hand,long,0.89174
+5058,three settings by hand,many,0.91889
+5058,three settings by hand,late,0.887098
+5058,three settings by hand,bulky,0.856432
+5058,"original, older version",long,0.88724
+5058,"original, older version",many,0.915541
+5058,"original, older version",late,0.884265
+5058,"original, older version",bulky,0.852243
+5059,learned nothing,long,0.893321
+5059,learned nothing,many,0.907698
+5059,learned nothing,late,0.87594
+5059,learned nothing,bulky,0.847616
+5059,learned part 1,long,0.899831
+5059,learned part 1,many,0.911285
+5059,learned part 1,late,0.874525
+5059,learned part 1,bulky,0.848641
+5059,learned part 2,long,0.893702
+5059,learned part 2,many,0.91132
+5059,learned part 2,late,0.877638
+5059,learned part 2,bulky,0.849341
+5059,learned part 3,long,0.899204
+5059,learned part 3,many,0.904602
+5059,learned part 3,late,0.873167
+5059,learned part 3,bulky,0.844105
+5059,learned part 1 + part 2,long,0.900046
+5059,learned part 1 + part 2,many,0.918688
+5059,learned part 1 + part 2,late,0.873918
+5059,learned part 1 + part 2,bulky,0.848116
+5059,learned part 1 + part 3,long,0.896774
+5059,learned part 1 + part 3,many,0.914402
+5059,learned part 1 + part 3,late,0.876155
+5059,learned part 1 + part 3,bulky,0.845356
+5059,learned part 2 + part 3,long,0.895761
+5059,learned part 2 + part 3,many,0.912358
+5059,learned part 2 + part 3,late,0.878834
+5059,learned part 2 + part 3,bulky,0.845428
+5059,learned part 1 + part 2 + part 3,long,0.897857
+5059,learned part 1 + part 2 + part 3,many,0.910891
+5059,learned part 1 + part 2 + part 3,late,0.874631
+5059,learned part 1 + part 2 + part 3,bulky,0.848252
+5059,learned all,long,0.892611
+5059,learned all,many,0.909949
+5059,learned all,late,0.879556
+5059,learned all,bulky,0.850309
+5059,learned part 2 + part 3 + rest,long,0.89384
+5059,learned part 2 + part 3 + rest,many,0.914439
+5059,learned part 2 + part 3 + rest,late,0.876443
+5059,learned part 2 + part 3 + rest,bulky,0.84874
+5059,one setting by hand,long,0.891248
+5059,one setting by hand,many,0.911285
+5059,one setting by hand,late,0.873645
+5059,one setting by hand,bulky,0.851276
+5059,control setting by hand,long,0.897044
+5059,control setting by hand,many,0.913456
+5059,control setting by hand,late,0.868696
+5059,control setting by hand,bulky,0.848011
+5059,that setting at its floor,long,0.895382
+5059,that setting at its floor,many,0.904666
+5059,that setting at its floor,late,0.876186
+5059,that setting at its floor,bulky,0.843479
+5059,three settings by hand,long,0.900046
+5059,three settings by hand,many,0.919417
+5059,three settings by hand,late,0.878072
+5059,three settings by hand,bulky,0.844412
+5059,"original, older version",long,0.902418
+5059,"original, older version",many,0.907348
+5059,"original, older version",late,0.876583
+5059,"original, older version",bulky,0.846989

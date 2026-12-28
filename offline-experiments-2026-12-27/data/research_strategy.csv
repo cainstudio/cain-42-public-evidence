@@ -1,0 +1,4501 @@
+group,strategy,life,gain,gain_unseen_domains
+0,A fixed schedule,0,0.06446,0.033899
+0,A fixed schedule,1,0.0,0.0
+0,A fixed schedule,2,-0.01041,0.066775
+0,A fixed schedule,3,0.138928,0.157375
+0,A fixed schedule,4,0.109148,0.173554
+0,A fixed schedule,5,0.080111,0.112082
+0,A fixed schedule,6,0.138928,0.157375
+0,A fixed schedule,7,0.099926,0.136855
+0,A fixed schedule,8,0.1271,0.103472
+0,A fixed schedule,9,0.099271,0.209366
+0,A fixed schedule,10,0.033644,0.108924
+0,A fixed schedule,11,0.152483,0.19861
+0,A fixed schedule,12,0.143211,0.151394
+0,A fixed schedule,13,0.0,0.0
+0,A fixed schedule,14,0.1271,0.103472
+0,A fixed schedule,15,0.040177,0.058758
+0,A fixed schedule,16,0.088378,0.048169
+0,A fixed schedule,17,0.117662,0.11925
+0,A fixed schedule,18,0.065363,0.128455
+0,A fixed schedule,19,0.177617,0.147816
+0,A fixed schedule,20,0.083313,0.199113
+0,A fixed schedule,21,-0.007948,-0.041539
+0,A fixed schedule,22,0.06469,0.021115
+0,A fixed schedule,23,0.031418,0.042495
+0,A fixed schedule,24,0.168395,0.111117
+0,B random,0,0.065979,-0.048413
+0,B random,1,0.0,0.0
+0,B random,2,0.0,0.0
+0,B random,3,0.138928,0.157375
+0,B random,4,0.109148,0.173554
+0,B random,5,0.058833,0.034265
+0,B random,6,0.138928,0.157375
+0,B random,7,0.119787,0.093994
+0,B random,8,0.1271,0.103472
+0,B random,9,0.126958,0.24847
+0,B random,10,0.0,0.0
+0,B random,11,0.169256,0.163382
+0,B random,12,0.103697,0.058388
+0,B random,13,0.0,0.0
+0,B random,14,0.148149,0.194074
+0,B random,15,0.040177,0.058758
+0,B random,16,0.088378,0.048169
+0,B random,17,0.067245,0.045555
+0,B random,18,0.065363,0.128455
+0,B random,19,0.097734,0.02295
+0,B random,20,0.083313,0.199113
+0,B random,21,0.00388,0.012363
+0,B random,22,0.06469,0.021115
+0,B random,23,0.031418,0.042495
+0,B random,24,0.081404,-0.004192
+0,C greedy,0,0.06446,0.033899
+0,C greedy,1,0.0,0.0
+0,C greedy,2,-0.01986,0.04286
+0,C greedy,3,0.105186,0.051603
+0,C greedy,4,0.109377,0.16077
+0,C greedy,5,0.058833,0.034265
+0,C greedy,6,0.138928,0.157375
+0,C greedy,7,0.085973,0.066784
+0,C greedy,8,0.1271,0.103472
+0,C greedy,9,0.099271,0.209366
+0,C greedy,10,0.013954,0.070071
+0,C greedy,11,0.169256,0.163382
+0,C greedy,12,0.103697,0.058388
+0,C greedy,13,0.0,0.0
+0,C greedy,14,0.148149,0.194074
+0,C greedy,15,0.039948,0.071542
+0,C greedy,16,0.088378,0.048169
+0,C greedy,17,0.084018,0.010327
+0,C greedy,18,0.065363,0.128455
+0,C greedy,19,0.177617,0.147816
+0,C greedy,20,0.073863,0.175198
+0,C greedy,21,0.031566,0.051467
+0,C greedy,22,0.06469,0.021115
+0,C greedy,23,0.031418,0.042495
+0,C greedy,24,0.168395,0.111117
+0,D least known first,0,0.06446,0.033899
+0,D least known first,1,0.0,0.0
+0,D least known first,2,-0.01041,0.066775
+0,D least known first,3,0.138928,0.157375
+0,D least known first,4,0.109148,0.173554
+0,D least known first,5,0.080111,0.112082
+0,D least known first,6,0.138928,0.157375
+0,D least known first,7,0.099926,0.136855
+0,D least known first,8,0.1271,0.103472
+0,D least known first,9,0.099271,0.209366
+0,D least known first,10,0.033644,0.108924
+0,D least known first,11,0.152483,0.19861
+0,D least known first,12,0.143211,0.151394
+0,D least known first,13,0.0,0.0
+0,D least known first,14,0.1271,0.103472
+0,D least known first,15,0.040177,0.058758
+0,D least known first,16,0.088378,0.048169
+0,D least known first,17,0.117662,0.11925
+0,D least known first,18,0.065363,0.128455
+0,D least known first,19,0.177617,0.147816
+0,D least known first,20,0.083313,0.199113
+0,D least known first,21,-0.007948,-0.041539
+0,D least known first,22,0.06469,0.021115
+0,D least known first,23,0.031418,0.042495
+0,D least known first,24,0.168395,0.111117
+0,T probability of being best,0,0.065979,-0.048413
+0,T probability of being best,1,0.0,0.0
+0,T probability of being best,2,-0.01041,0.066775
+0,T probability of being best,3,0.166614,0.196478
+0,T probability of being best,4,0.109377,0.16077
+0,T probability of being best,5,0.080111,0.112082
+0,T probability of being best,6,0.138928,0.157375
+0,T probability of being best,7,0.085973,0.066784
+0,T probability of being best,8,0.1271,0.103472
+0,T probability of being best,9,0.099271,0.209366
+0,T probability of being best,10,0.0,0.0
+0,T probability of being best,11,0.152483,0.19861
+0,T probability of being best,12,0.103697,0.058388
+0,T probability of being best,13,0.0,0.0
+0,T probability of being best,14,0.148149,0.194074
+0,T probability of being best,15,0.040177,0.058758
+0,T probability of being best,16,0.110947,0.056459
+0,T probability of being best,17,0.067245,0.045555
+0,T probability of being best,18,0.065363,0.128455
+0,T probability of being best,19,0.168395,0.111117
+0,T probability of being best,20,0.083084,0.211897
+0,T probability of being best,21,0.031566,0.051467
+0,T probability of being best,22,0.06469,0.021115
+0,T probability of being best,23,0.031418,0.042495
+0,T probability of being best,24,0.094532,-0.064081
+0,E most informative,0,0.06446,0.033899
+0,E most informative,1,0.0,0.0
+0,E most informative,2,-0.01041,0.066775
+0,E most informative,3,0.166614,0.196478
+0,E most informative,4,0.109377,0.16077
+0,E most informative,5,0.058833,0.034265
+0,E most informative,6,0.138928,0.157375
+0,E most informative,7,0.119787,0.093994
+0,E most informative,8,0.1271,0.103472
+0,E most informative,9,0.099271,0.209366
+0,E most informative,10,0.0,0.0
+0,E most informative,11,0.171382,0.17955
+0,E most informative,12,0.103697,0.058388
+0,E most informative,13,0.0,0.0
+0,E most informative,14,0.1271,0.103472
+0,E most informative,15,0.040177,0.058758
+0,E most informative,16,0.088378,0.048169
+0,E most informative,17,0.084018,0.010327
+0,E most informative,18,0.044314,0.037853
+0,E most informative,19,0.168395,0.111117
+0,E most informative,20,0.083084,0.211897
+0,E most informative,21,0.031566,0.051467
+0,E most informative,22,0.06469,0.021115
+0,E most informative,23,0.031418,0.042495
+0,E most informative,24,0.168395,0.111117
+0,I tuned,0,0.041286,-0.072871
+0,I tuned,1,0.0,0.0
+0,I tuned,2,-0.01041,0.066775
+0,I tuned,3,0.138928,0.157375
+0,I tuned,4,0.109377,0.16077
+0,I tuned,5,0.058833,0.034265
+0,I tuned,6,0.138928,0.157375
+0,I tuned,7,0.085973,0.066784
+0,I tuned,8,0.1271,0.103472
+0,I tuned,9,0.099271,0.209366
+0,I tuned,10,0.002125,0.016168
+0,I tuned,11,0.169256,0.163382
+0,I tuned,12,0.103697,0.058388
+0,I tuned,13,0.0,0.0
+0,I tuned,14,0.1271,0.103472
+0,I tuned,15,0.040177,0.058758
+0,I tuned,16,0.088378,0.048169
+0,I tuned,17,0.084018,0.010327
+0,I tuned,18,0.065363,0.128455
+0,I tuned,19,0.168395,0.111117
+0,I tuned,20,0.083313,0.199113
+0,I tuned,21,0.031566,0.051467
+0,I tuned,22,0.06469,0.021115
+0,I tuned,23,0.031418,0.042495
+0,I tuned,24,0.168395,0.111117
+0,N knowledge,0,0.0751,-0.045661
+0,N knowledge,1,0.0,0.0
+0,N knowledge,2,-0.01041,0.066775
+0,N knowledge,3,0.138928,0.157375
+0,N knowledge,4,0.109377,0.16077
+0,N knowledge,5,0.058833,0.034265
+0,N knowledge,6,0.138928,0.157375
+0,N knowledge,7,0.119787,0.093994
+0,N knowledge,8,0.1271,0.103472
+0,N knowledge,9,0.099271,0.209366
+0,N knowledge,10,0.04164,0.109174
+0,N knowledge,11,0.169256,0.163382
+0,N knowledge,12,0.103697,0.058388
+0,N knowledge,13,0.0,0.0
+0,N knowledge,14,0.148149,0.194074
+0,N knowledge,15,0.040177,0.058758
+0,N knowledge,16,0.088378,0.048169
+0,N knowledge,17,0.084018,0.010327
+0,N knowledge,18,0.065363,0.128455
+0,N knowledge,19,0.168395,0.111117
+0,N knowledge,20,0.093723,0.132338
+0,N knowledge,21,0.031566,0.051467
+0,N knowledge,22,0.06469,0.021115
+0,N knowledge,23,0.031418,0.042495
+0,N knowledge,24,0.196082,0.15022
+0,K scrambled knowledge,0,0.0751,-0.045661
+0,K scrambled knowledge,1,0.0,0.0
+0,K scrambled knowledge,2,-0.01041,0.066775
+0,K scrambled knowledge,3,0.138928,0.157375
+0,K scrambled knowledge,4,0.127613,0.175958
+0,K scrambled knowledge,5,0.058833,0.034265
+0,K scrambled knowledge,6,0.166614,0.196478
+0,K scrambled knowledge,7,0.119617,0.175708
+0,K scrambled knowledge,8,0.1271,0.103472
+0,K scrambled knowledge,9,0.099271,0.209366
+0,K scrambled knowledge,10,0.002125,0.016168
+0,K scrambled knowledge,11,0.171382,0.17955
+0,K scrambled knowledge,12,0.103697,0.058388
+0,K scrambled knowledge,13,0.0,0.0
+0,K scrambled knowledge,14,0.166614,0.196478
+0,K scrambled knowledge,15,0.040177,0.058758
+0,K scrambled knowledge,16,0.088378,0.048169
+0,K scrambled knowledge,17,0.084018,0.010327
+0,K scrambled knowledge,18,0.083828,0.130859
+0,K scrambled knowledge,19,0.168395,0.111117
+0,K scrambled knowledge,20,0.083084,0.211897
+0,K scrambled knowledge,21,0.031566,0.051467
+0,K scrambled knowledge,22,0.06469,0.021115
+0,K scrambled knowledge,23,0.031418,0.042495
+0,K scrambled knowledge,24,0.168395,0.111117
+1,A fixed schedule,0,0.0,0.0
+1,A fixed schedule,1,0.017709,0.061147
+1,A fixed schedule,2,0.042438,-0.021934
+1,A fixed schedule,3,0.107404,0.018003
+1,A fixed schedule,4,0.035734,0.053478
+1,A fixed schedule,5,0.089129,0.18073
+1,A fixed schedule,6,0.0,0.0
+1,A fixed schedule,7,0.048399,-0.119034
+1,A fixed schedule,8,-0.022975,-0.048743
+1,A fixed schedule,9,0.044501,0.037181
+1,A fixed schedule,10,0.020823,-0.107821
+1,A fixed schedule,11,0.126404,0.038962
+1,A fixed schedule,12,0.163864,0.183289
+1,A fixed schedule,13,-0.000594,-0.079888
+1,A fixed schedule,14,0.13212,0.084975
+1,A fixed schedule,15,0.126012,0.058949
+1,A fixed schedule,16,0.038174,0.024118
+1,A fixed schedule,17,0.032802,-0.199101
+1,A fixed schedule,18,0.099426,-0.041056
+1,A fixed schedule,19,0.099508,0.072264
+1,A fixed schedule,20,0.043517,-0.074637
+1,A fixed schedule,21,0.085275,0.20459
+1,A fixed schedule,22,0.122398,0.12264
+1,A fixed schedule,23,0.024239,0.100535
+1,A fixed schedule,24,0.088608,0.083714
+1,B random,0,0.0,0.0
+1,B random,1,0.017709,0.061147
+1,B random,2,0.042438,-0.021934
+1,B random,3,0.077899,-0.070128
+1,B random,4,0.024949,-0.023381
+1,B random,5,0.089129,0.18073
+1,B random,6,0.0,0.0
+1,B random,7,0.048399,-0.119034
+1,B random,8,-0.011258,0.034023
+1,B random,9,0.006649,-0.087159
+1,B random,10,0.020823,-0.107821
+1,B random,11,0.115146,0.072985
+1,B random,12,0.163864,0.183289
+1,B random,13,0.013901,-0.0255
+1,B random,14,0.148158,0.125179
+1,B random,15,0.119363,0.146108
+1,B random,16,0.061498,0.017065
+1,B random,17,0.032802,-0.199101
+1,B random,18,0.11957,0.022137
+1,B random,19,0.163864,0.183289
+1,B random,20,-0.007209,-0.039095
+1,B random,21,0.126241,0.159963
+1,B random,22,0.071994,0.05796
+1,B random,23,0.009229,0.066793
+1,B random,24,0.076891,0.000947
+1,C greedy,0,0.03026,0.001487
+1,C greedy,1,0.017709,0.061147
+1,C greedy,2,0.042438,-0.021934
+1,C greedy,3,0.100874,-0.021385
+1,C greedy,4,0.021238,-0.000911
+1,C greedy,5,0.120095,0.165753
+1,C greedy,6,0.001543,-0.014185
+1,C greedy,7,0.070127,-0.153585
+1,C greedy,8,-0.022975,-0.048743
+1,C greedy,9,0.006649,-0.087159
+1,C greedy,10,-0.009437,-0.109308
+1,C greedy,11,0.115146,0.072985
+1,C greedy,12,0.135241,0.125742
+1,C greedy,13,0.013901,-0.0255
+1,C greedy,14,0.13212,0.084975
+1,C greedy,15,0.136784,0.111556
+1,C greedy,16,0.057177,0.059628
+1,C greedy,17,0.032802,-0.199101
+1,C greedy,18,0.099426,-0.041056
+1,C greedy,19,0.143721,0.120096
+1,C greedy,20,0.049968,0.020533
+1,C greedy,21,0.106098,0.09677
+1,C greedy,22,0.095318,0.050908
+1,C greedy,23,0.024239,0.100535
+1,C greedy,24,0.088608,0.083714
+1,D least known first,0,0.0,0.0
+1,D least known first,1,0.017709,0.061147
+1,D least known first,2,0.042438,-0.021934
+1,D least known first,3,0.107404,0.018003
+1,D least known first,4,0.035734,0.053478
+1,D least known first,5,0.089129,0.18073
+1,D least known first,6,0.0,0.0
+1,D least known first,7,0.048399,-0.119034
+1,D least known first,8,-0.022975,-0.048743
+1,D least known first,9,0.044501,0.037181
+1,D least known first,10,0.020823,-0.107821
+1,D least known first,11,0.126404,0.038962
+1,D least known first,12,0.163864,0.183289
+1,D least known first,13,-0.000594,-0.079888
+1,D least known first,14,0.13212,0.084975
+1,D least known first,15,0.126012,0.058949
+1,D least known first,16,0.038174,0.024118
+1,D least known first,17,0.032802,-0.199101
+1,D least known first,18,0.099426,-0.041056
+1,D least known first,19,0.099508,0.072264
+1,D least known first,20,0.043517,-0.074637
+1,D least known first,21,0.085275,0.20459
+1,D least known first,22,0.122398,0.12264
+1,D least known first,23,0.024239,0.100535
+1,D least known first,24,0.088608,0.083714
+1,T probability of being best,0,0.021781,0.007133
+1,T probability of being best,1,0.017709,0.061147
+1,T probability of being best,2,0.042438,-0.021934
+1,T probability of being best,3,0.089616,0.012638
+1,T probability of being best,4,0.035734,0.053478
+1,T probability of being best,5,0.132646,0.106093
+1,T probability of being best,6,0.001543,-0.014185
+1,T probability of being best,7,0.065805,-0.111022
+1,T probability of being best,8,0.0,0.0
+1,T probability of being best,9,0.0,0.0
+1,T probability of being best,10,-0.009437,-0.109308
+1,T probability of being best,11,0.107139,-0.032251
+1,T probability of being best,12,0.136784,0.111556
+1,T probability of being best,13,0.013901,-0.0255
+1,T probability of being best,14,0.13212,0.084975
+1,T probability of being best,15,0.150251,0.159483
+1,T probability of being best,16,0.061498,0.017065
+1,T probability of being best,17,0.032802,-0.199101
+1,T probability of being best,18,0.11957,0.022137
+1,T probability of being best,19,0.075286,0.094491
+1,T probability of being best,20,-0.007209,-0.039095
+1,T probability of being best,21,0.126241,0.159963
+1,T probability of being best,22,0.122398,0.12264
+1,T probability of being best,23,0.024239,0.100535
+1,T probability of being best,24,0.088608,0.083714
+1,E most informative,0,0.03026,0.001487
+1,E most informative,1,0.017709,0.061147
+1,E most informative,2,0.042438,-0.021934
+1,E most informative,3,0.107404,0.018003
+1,E most informative,4,0.024949,-0.023381
+1,E most informative,5,0.132646,0.106093
+1,E most informative,6,0.0,0.0
+1,E most informative,7,0.054088,-0.193789
+1,E most informative,8,-0.022975,-0.048743
+1,E most informative,9,0.017421,-0.034552
+1,E most informative,10,-0.009437,-0.109308
+1,E most informative,11,0.119467,0.030422
+1,E most informative,12,0.136784,0.111556
+1,E most informative,13,0.013901,-0.0255
+1,E most informative,14,0.13212,0.084975
+1,E most informative,15,0.150251,0.159483
+1,E most informative,16,0.057177,0.059628
+1,E most informative,17,0.021806,-0.129375
+1,E most informative,18,0.11957,0.022137
+1,E most informative,19,0.16255,0.160436
+1,E most informative,20,-0.007209,-0.039095
+1,E most informative,21,0.126241,0.159963
+1,E most informative,22,0.071994,0.05796
+1,E most informative,23,-0.005266,0.012404
+1,E most informative,24,0.088608,0.083714
+1,I tuned,0,0.03026,0.001487
+1,I tuned,1,0.024239,0.100535
+1,I tuned,2,0.042438,-0.021934
+1,I tuned,3,0.107404,0.018003
+1,I tuned,4,0.024949,-0.023381
+1,I tuned,5,0.120095,0.165753
+1,I tuned,6,0.027309,0.034695
+1,I tuned,7,0.054088,-0.193789
+1,I tuned,8,-0.022975,-0.048743
+1,I tuned,9,0.017421,-0.034552
+1,I tuned,10,-0.009437,-0.109308
+1,I tuned,11,0.107139,-0.032251
+1,I tuned,12,0.136784,0.111556
+1,I tuned,13,-0.007879,-0.032632
+1,I tuned,14,0.137386,0.072571
+1,I tuned,15,0.136784,0.111556
+1,I tuned,16,0.061498,0.017065
+1,I tuned,17,0.043586,-0.122242
+1,I tuned,18,0.099426,-0.041056
+1,I tuned,19,0.143721,0.120096
+1,I tuned,20,-0.007209,-0.039095
+1,I tuned,21,0.106098,0.09677
+1,I tuned,22,0.090996,0.093471
+1,I tuned,23,-0.005266,0.012404
+1,I tuned,24,0.080602,-0.021522
+1,N knowledge,0,0.03026,0.001487
+1,N knowledge,1,0.017709,0.061147
+1,N knowledge,2,0.042438,-0.021934
+1,N knowledge,3,0.107404,0.018003
+1,N knowledge,4,0.021238,-0.000911
+1,N knowledge,5,0.132646,0.106093
+1,N knowledge,6,0.001543,-0.014185
+1,N knowledge,7,0.054088,-0.193789
+1,N knowledge,8,-0.022975,-0.048743
+1,N knowledge,9,0.017421,-0.034552
+1,N knowledge,10,-0.009437,-0.109308
+1,N knowledge,11,0.107139,-0.032251
+1,N knowledge,12,0.136784,0.111556
+1,N knowledge,13,0.013901,-0.0255
+1,N knowledge,14,0.13212,0.084975
+1,N knowledge,15,0.136784,0.111556
+1,N knowledge,16,0.057177,0.059628
+1,N knowledge,17,0.021806,-0.129375
+1,N knowledge,18,0.11957,0.022137
+1,N knowledge,19,0.143721,0.120096
+1,N knowledge,20,-0.007209,-0.039095
+1,N knowledge,21,0.126241,0.159963
+1,N knowledge,22,0.122398,0.12264
+1,N knowledge,23,-0.005266,0.012404
+1,N knowledge,24,0.088608,0.083714
+1,K scrambled knowledge,0,0.03026,0.001487
+1,K scrambled knowledge,1,0.017709,0.061147
+1,K scrambled knowledge,2,0.042438,-0.021934
+1,K scrambled knowledge,3,0.107404,0.018003
+1,K scrambled knowledge,4,0.024949,-0.023381
+1,K scrambled knowledge,5,0.089129,0.18073
+1,K scrambled knowledge,6,0.0,0.0
+1,K scrambled knowledge,7,0.054088,-0.193789
+1,K scrambled knowledge,8,0.0,0.0
+1,K scrambled knowledge,9,0.044501,0.037181
+1,K scrambled knowledge,10,0.020823,-0.107821
+1,K scrambled knowledge,11,0.108695,-0.022185
+1,K scrambled knowledge,12,0.135241,0.125742
+1,K scrambled knowledge,13,0.013901,-0.0255
+1,K scrambled knowledge,14,0.148158,0.125179
+1,K scrambled knowledge,15,0.150251,0.159483
+1,K scrambled knowledge,16,0.050726,-0.035542
+1,K scrambled knowledge,17,0.021806,-0.129375
+1,K scrambled knowledge,18,0.11957,0.022137
+1,K scrambled knowledge,19,0.143721,0.120096
+1,K scrambled knowledge,20,-0.007209,-0.039095
+1,K scrambled knowledge,21,0.126241,0.159963
+1,K scrambled knowledge,22,0.122398,0.12264
+1,K scrambled knowledge,23,0.024239,0.100535
+1,K scrambled knowledge,24,0.080602,-0.021522
+2,A fixed schedule,0,0.048101,0.047953
+2,A fixed schedule,1,0.032676,-0.093317
+2,A fixed schedule,2,0.084504,0.13452
+2,A fixed schedule,3,0.108123,0.227778
+2,A fixed schedule,4,0.050182,0.082798
+2,A fixed schedule,5,0.134947,0.143245
+2,A fixed schedule,6,-0.002062,0.007467
+2,A fixed schedule,7,0.0,0.0
+2,A fixed schedule,8,0.08977,0.107564
+2,A fixed schedule,9,-0.075994,-0.03504
+2,A fixed schedule,10,-0.059256,-0.109271
+2,A fixed schedule,11,0.063812,0.047926
+2,A fixed schedule,12,0.018058,0.067886
+2,A fixed schedule,13,-0.010063,-0.054465
+2,A fixed schedule,14,-0.027385,-0.01491
+2,A fixed schedule,15,-0.016075,-0.078493
+2,A fixed schedule,16,0.0,0.0
+2,A fixed schedule,17,-0.016401,0.079426
+2,A fixed schedule,18,0.027753,0.026582
+2,A fixed schedule,19,0.050199,0.079635
+2,A fixed schedule,20,0.064376,0.034062
+2,A fixed schedule,21,0.096674,0.100013
+2,A fixed schedule,22,0.041757,0.064048
+2,A fixed schedule,23,0.032761,0.004477
+2,A fixed schedule,24,0.0283,0.123629
+2,B random,0,0.07881,0.08414
+2,B random,1,0.14037,0.069102
+2,B random,2,0.084504,0.13452
+2,B random,3,0.108123,0.227778
+2,B random,4,0.050182,0.082798
+2,B random,5,0.072861,0.037265
+2,B random,6,0.046058,0.072947
+2,B random,7,0.0,0.0
+2,B random,8,0.08977,0.107564
+2,B random,9,-0.057495,-0.082783
+2,B random,10,0.03453,0.124088
+2,B random,11,0.063812,0.047926
+2,B random,12,0.00701,0.023833
+2,B random,13,0.0,0.0
+2,B random,14,-0.038433,-0.058962
+2,B random,15,-0.016075,-0.078493
+2,B random,16,0.0,0.0
+2,B random,17,-0.038056,-0.011015
+2,B random,18,0.00623,0.000459
+2,B random,19,0.08701,0.135852
+2,B random,20,0.134266,0.086181
+2,B random,21,0.109478,0.071277
+2,B random,22,0.041757,0.064048
+2,B random,23,0.025149,-0.042506
+2,B random,24,0.0283,0.123629
+2,C greedy,0,0.048101,0.047953
+2,C greedy,1,0.14037,0.069102
+2,C greedy,2,0.084504,0.13452
+2,C greedy,3,0.064536,0.074054
+2,C greedy,4,0.084258,0.10482
+2,C greedy,5,0.134947,0.143245
+2,C greedy,6,-0.002062,0.007467
+2,C greedy,7,0.0,0.0
+2,C greedy,8,0.105057,0.137658
+2,C greedy,9,-0.057495,-0.082783
+2,C greedy,10,0.042334,0.070227
+2,C greedy,11,0.063812,0.047926
+2,C greedy,12,-0.005948,-0.017067
+2,C greedy,13,0.0,0.0
+2,C greedy,14,-0.027385,-0.01491
+2,C greedy,15,-0.016075,-0.078493
+2,C greedy,16,0.0,0.0
+2,C greedy,17,0.002098,0.031683
+2,C greedy,18,-0.009057,-0.029635
+2,C greedy,19,0.050199,0.079635
+2,C greedy,20,0.098453,0.056085
+2,C greedy,21,0.087955,0.045154
+2,C greedy,22,0.041757,0.064048
+2,C greedy,23,0.030141,-0.024389
+2,C greedy,24,0.021524,0.026123
+2,D least known first,0,0.048101,0.047953
+2,D least known first,1,0.032676,-0.093317
+2,D least known first,2,0.084504,0.13452
+2,D least known first,3,0.108123,0.227778
+2,D least known first,4,0.050182,0.082798
+2,D least known first,5,0.134947,0.143245
+2,D least known first,6,-0.002062,0.007467
+2,D least known first,7,0.0,0.0
+2,D least known first,8,0.08977,0.107564
+2,D least known first,9,-0.075994,-0.03504
+2,D least known first,10,-0.059256,-0.109271
+2,D least known first,11,0.063812,0.047926
+2,D least known first,12,0.018058,0.067886
+2,D least known first,13,-0.010063,-0.054465
+2,D least known first,14,-0.027385,-0.01491
+2,D least known first,15,-0.016075,-0.078493
+2,D least known first,16,0.0,0.0
+2,D least known first,17,-0.016401,0.079426
+2,D least known first,18,0.027753,0.026582
+2,D least known first,19,0.050199,0.079635
+2,D least known first,20,0.064376,0.034062
+2,D least known first,21,0.096674,0.100013
+2,D least known first,22,0.041757,0.064048
+2,D least known first,23,0.032761,0.004477
+2,D least known first,24,0.0283,0.123629
+2,T probability of being best,0,0.050199,0.079635
+2,T probability of being best,1,0.14037,0.069102
+2,T probability of being best,2,0.123705,0.097384
+2,T probability of being best,3,0.064536,0.074054
+2,T probability of being best,4,0.084258,0.10482
+2,T probability of being best,5,0.134947,0.143245
+2,T probability of being best,6,-0.002062,0.007467
+2,T probability of being best,7,0.0,0.0
+2,T probability of being best,8,0.102728,0.148464
+2,T probability of being best,9,-0.057495,-0.082783
+2,T probability of being best,10,0.042334,0.070227
+2,T probability of being best,11,0.063812,0.047926
+2,T probability of being best,12,-0.005948,-0.017067
+2,T probability of being best,13,-0.010063,-0.054465
+2,T probability of being best,14,-0.027385,-0.01491
+2,T probability of being best,15,-0.016075,-0.078493
+2,T probability of being best,16,0.0,0.0
+2,T probability of being best,17,0.010063,0.054465
+2,T probability of being best,18,0.019554,-0.025131
+2,T probability of being best,19,0.050199,0.079635
+2,T probability of being best,20,0.098453,0.056085
+2,T probability of being best,21,0.087955,0.045154
+2,T probability of being best,22,0.041757,0.064048
+2,T probability of being best,23,0.015086,-0.096971
+2,T probability of being best,24,0.039491,0.002535
+2,E most informative,0,0.048101,0.047953
+2,E most informative,1,0.14037,0.069102
+2,E most informative,2,0.084504,0.13452
+2,E most informative,3,0.064536,0.074054
+2,E most informative,4,0.084258,0.10482
+2,E most informative,5,0.134947,0.143245
+2,E most informative,6,0.030571,0.072421
+2,E most informative,7,-0.05105,-0.091064
+2,E most informative,8,0.144548,0.140193
+2,E most informative,9,-0.057495,-0.082783
+2,E most informative,10,0.03453,0.124088
+2,E most informative,11,0.063812,0.047926
+2,E most informative,12,-0.005948,-0.017067
+2,E most informative,13,0.0,0.0
+2,E most informative,14,-0.027385,-0.01491
+2,E most informative,15,0.027511,0.07523
+2,E most informative,16,0.0,0.0
+2,E most informative,17,0.010063,0.054465
+2,E most informative,18,-0.009057,-0.029635
+2,E most informative,19,0.050199,0.079635
+2,E most informative,20,0.134266,0.086181
+2,E most informative,21,0.087955,0.045154
+2,E most informative,22,0.054715,0.104948
+2,E most informative,23,0.025149,-0.042506
+2,E most informative,24,0.021524,0.026123
+2,I tuned,0,0.048101,0.047953
+2,I tuned,1,0.098162,0.016413
+2,I tuned,2,0.084504,0.13452
+2,I tuned,3,0.064536,0.074054
+2,I tuned,4,0.084258,0.10482
+2,I tuned,5,0.09136,-0.010478
+2,I tuned,6,0.030571,0.072421
+2,I tuned,7,0.04182,-0.008271
+2,I tuned,8,0.105057,0.137658
+2,I tuned,9,-0.057495,-0.082783
+2,I tuned,10,0.042334,0.070227
+2,I tuned,11,0.063812,0.047926
+2,I tuned,12,-0.005948,-0.017067
+2,I tuned,13,0.046812,0.009846
+2,I tuned,14,-0.038433,-0.058962
+2,I tuned,15,-0.016075,-0.078493
+2,I tuned,16,0.0,0.0
+2,I tuned,17,0.010063,0.054465
+2,I tuned,18,0.00623,0.000459
+2,I tuned,19,0.050199,0.079635
+2,I tuned,20,0.098453,0.056085
+2,I tuned,21,0.087955,0.045154
+2,I tuned,22,0.057044,0.094142
+2,I tuned,23,0.025149,-0.042506
+2,I tuned,24,0.021524,0.026123
+2,N knowledge,0,0.048101,0.047953
+2,N knowledge,1,0.14037,0.069102
+2,N knowledge,2,0.013617,-0.005322
+2,N knowledge,3,0.064536,0.074054
+2,N knowledge,4,0.084258,0.10482
+2,N knowledge,5,0.134947,0.143245
+2,N knowledge,6,0.092871,0.082793
+2,N knowledge,7,-0.05105,-0.091064
+2,N knowledge,8,0.144548,0.140193
+2,N knowledge,9,-0.057495,-0.082783
+2,N knowledge,10,0.03453,0.124088
+2,N knowledge,11,0.123404,0.162391
+2,N knowledge,12,0.018058,0.067886
+2,N knowledge,13,0.0,0.0
+2,N knowledge,14,-0.027385,-0.01491
+2,N knowledge,15,0.038703,-0.045864
+2,N knowledge,16,0.0,0.0
+2,N knowledge,17,0.010063,0.054465
+2,N knowledge,18,0.00623,0.000459
+2,N knowledge,19,0.050199,0.079635
+2,N knowledge,20,0.134266,0.086181
+2,N knowledge,21,0.109478,0.071277
+2,N knowledge,22,0.057044,0.094142
+2,N knowledge,23,0.025149,-0.042506
+2,N knowledge,24,0.021524,0.026123
+2,K scrambled knowledge,0,0.050199,0.079635
+2,K scrambled knowledge,1,0.134266,0.086181
+2,K scrambled knowledge,2,0.084504,0.13452
+2,K scrambled knowledge,3,0.064536,0.074054
+2,K scrambled knowledge,4,0.084258,0.10482
+2,K scrambled knowledge,5,0.134947,0.143245
+2,K scrambled knowledge,6,-0.002062,0.007467
+2,K scrambled knowledge,7,0.04182,-0.008271
+2,K scrambled knowledge,8,0.144548,0.140193
+2,K scrambled knowledge,9,-0.057495,-0.082783
+2,K scrambled knowledge,10,0.03453,0.124088
+2,K scrambled knowledge,11,0.123404,0.162391
+2,K scrambled knowledge,12,0.018058,0.067886
+2,K scrambled knowledge,13,0.046812,0.009846
+2,K scrambled knowledge,14,-0.038433,-0.058962
+2,K scrambled knowledge,15,0.038703,-0.045864
+2,K scrambled knowledge,16,0.0,0.0
+2,K scrambled knowledge,17,0.0,0.0
+2,K scrambled knowledge,18,-0.011155,-0.061318
+2,K scrambled knowledge,19,0.050199,0.079635
+2,K scrambled knowledge,20,0.134266,0.086181
+2,K scrambled knowledge,21,0.087955,0.045154
+2,K scrambled knowledge,22,0.057044,0.094142
+2,K scrambled knowledge,23,0.025149,-0.042506
+2,K scrambled knowledge,24,0.039491,0.002535
+3,A fixed schedule,0,-0.005188,-0.009522
+3,A fixed schedule,1,0.02328,0.102227
+3,A fixed schedule,2,-0.01501,-0.039674
+3,A fixed schedule,3,0.084358,0.14144
+3,A fixed schedule,4,0.046221,0.095996
+3,A fixed schedule,5,0.015624,0.02881
+3,A fixed schedule,6,0.009333,0.011871
+3,A fixed schedule,7,0.074045,-0.06189
+3,A fixed schedule,8,0.057847,0.045292
+3,A fixed schedule,9,0.123239,0.109039
+3,A fixed schedule,10,0.006958,-0.034042
+3,A fixed schedule,11,-0.00259,0.089079
+3,A fixed schedule,12,0.074422,0.006285
+3,A fixed schedule,13,0.004918,-0.065295
+3,A fixed schedule,14,0.025474,0.004791
+3,A fixed schedule,15,0.032844,0.066382
+3,A fixed schedule,16,0.086268,0.099731
+3,A fixed schedule,17,0.007303,0.083172
+3,A fixed schedule,18,0.061003,0.079703
+3,A fixed schedule,19,0.066374,0.085305
+3,A fixed schedule,20,0.094113,0.0929
+3,A fixed schedule,21,-0.027723,0.041636
+3,A fixed schedule,22,0.05039,0.071454
+3,A fixed schedule,23,0.009659,0.032018
+3,A fixed schedule,24,0.034054,0.100651
+3,B random,0,-0.009357,0.01502
+3,B random,1,0.02328,0.102227
+3,B random,2,0.050146,0.006287
+3,B random,3,0.084358,0.14144
+3,B random,4,0.046221,0.095996
+3,B random,5,-0.00036,0.014959
+3,B random,6,0.002474,-0.008241
+3,B random,7,0.051104,-0.055659
+3,B random,8,0.093878,0.075113
+3,B random,9,0.041383,0.013048
+3,B random,10,0.050705,0.070194
+3,B random,11,0.050721,0.022717
+3,B random,12,0.074422,0.006285
+3,B random,13,0.018525,-0.083397
+3,B random,14,0.025474,0.004791
+3,B random,15,0.032844,0.066382
+3,B random,16,0.086268,0.099731
+3,B random,17,0.007303,0.083172
+3,B random,18,0.097891,0.163828
+3,B random,19,0.00036,-0.014959
+3,B random,20,0.094113,0.0929
+3,B random,21,-0.027723,0.041636
+3,B random,22,0.049533,0.01715
+3,B random,23,0.000388,0.077703
+3,B random,24,0.084358,0.14144
+3,C greedy,0,0.041033,0.086474
+3,C greedy,1,-0.027412,-0.016265
+3,C greedy,2,0.051004,0.06059
+3,C greedy,3,0.084358,0.14144
+3,C greedy,4,0.046221,0.095996
+3,C greedy,5,0.0,0.0
+3,C greedy,6,0.009333,0.011871
+3,C greedy,7,0.047021,-0.000451
+3,C greedy,8,0.052929,0.110586
+3,C greedy,9,0.119094,0.10669
+3,C greedy,10,-0.015669,-0.015111
+3,C greedy,11,0.028721,0.029152
+3,C greedy,12,0.067297,-0.01629
+3,C greedy,13,0.004918,-0.065295
+3,C greedy,14,0.025474,0.004791
+3,C greedy,15,0.032844,0.066382
+3,C greedy,16,0.086268,0.099731
+3,C greedy,17,0.007303,0.083172
+3,C greedy,18,0.097891,0.163828
+3,C greedy,19,0.00036,-0.014959
+3,C greedy,20,0.094113,0.0929
+3,C greedy,21,-0.020733,-0.004472
+3,C greedy,22,0.05039,0.071454
+3,C greedy,23,0.013805,0.034367
+3,C greedy,24,0.047471,0.057315
+3,D least known first,0,-0.005188,-0.009522
+3,D least known first,1,0.02328,0.102227
+3,D least known first,2,-0.01501,-0.039674
+3,D least known first,3,0.084358,0.14144
+3,D least known first,4,0.046221,0.095996
+3,D least known first,5,0.015624,0.02881
+3,D least known first,6,0.009333,0.011871
+3,D least known first,7,0.074045,-0.06189
+3,D least known first,8,0.057847,0.045292
+3,D least known first,9,0.123239,0.109039
+3,D least known first,10,0.006958,-0.034042
+3,D least known first,11,-0.00259,0.089079
+3,D least known first,12,0.074422,0.006285
+3,D least known first,13,0.004918,-0.065295
+3,D least known first,14,0.025474,0.004791
+3,D least known first,15,0.032844,0.066382
+3,D least known first,16,0.086268,0.099731
+3,D least known first,17,0.007303,0.083172
+3,D least known first,18,0.061003,0.079703
+3,D least known first,19,0.066374,0.085305
+3,D least known first,20,0.094113,0.0929
+3,D least known first,21,-0.027723,0.041636
+3,D least known first,22,0.05039,0.071454
+3,D least known first,23,0.009659,0.032018
+3,D least known first,24,0.034054,0.100651
+3,T probability of being best,0,0.040176,0.03217
+3,T probability of being best,1,-0.017753,0.015753
+3,T probability of being best,2,0.0,0.0
+3,T probability of being best,3,0.084358,0.14144
+3,T probability of being best,4,-0.019793,-0.004268
+3,T probability of being best,5,0.021792,0.081434
+3,T probability of being best,6,0.009333,0.011871
+3,T probability of being best,7,0.074045,-0.06189
+3,T probability of being best,8,0.093878,0.075113
+3,T probability of being best,9,0.119094,0.10669
+3,T probability of being best,10,0.050705,0.070194
+3,T probability of being best,11,0.028721,0.029152
+3,T probability of being best,12,0.08803,-0.011817
+3,T probability of being best,13,0.004918,-0.065295
+3,T probability of being best,14,0.025474,0.004791
+3,T probability of being best,15,0.032844,0.066382
+3,T probability of being best,16,0.042254,-0.006968
+3,T probability of being best,17,0.007303,0.083172
+3,T probability of being best,18,0.097891,0.163828
+3,T probability of being best,19,0.00036,-0.014959
+3,T probability of being best,20,0.094113,0.0929
+3,T probability of being best,21,0.02328,0.102227
+3,T probability of being best,22,0.05039,0.071454
+3,T probability of being best,23,0.009659,0.032018
+3,T probability of being best,24,0.084358,0.14144
+3,E most informative,0,0.041033,0.086474
+3,E most informative,1,0.02328,0.102227
+3,E most informative,2,-0.01501,-0.039674
+3,E most informative,3,0.084358,0.14144
+3,E most informative,4,0.046221,0.095996
+3,E most informative,5,0.015624,0.02881
+3,E most informative,6,0.009333,0.011871
+3,E most informative,7,0.096468,-0.013967
+3,E most informative,8,0.093878,0.075113
+3,E most informative,9,0.123239,0.109039
+3,E most informative,10,0.050705,0.070194
+3,E most informative,11,0.028721,0.029152
+3,E most informative,12,0.074422,0.006285
+3,E most informative,13,0.016332,0.014039
+3,E most informative,14,0.025474,0.004791
+3,E most informative,15,0.032844,0.066382
+3,E most informative,16,0.086268,0.099731
+3,E most informative,17,0.016265,0.035621
+3,E most informative,18,0.097891,0.163828
+3,E most informative,19,0.066374,0.085305
+3,E most informative,20,0.134653,0.188372
+3,E most informative,21,-0.043093,0.016922
+3,E most informative,22,0.05039,0.071454
+3,E most informative,23,0.013805,0.034367
+3,E most informative,24,0.084358,0.14144
+3,I tuned,0,0.041033,0.086474
+3,I tuned,1,0.02328,0.102227
+3,I tuned,2,0.051004,0.06059
+3,I tuned,3,0.084358,0.14144
+3,I tuned,4,0.046221,0.095996
+3,I tuned,5,0.021792,0.081434
+3,I tuned,6,0.004415,0.077166
+3,I tuned,7,0.096468,-0.013967
+3,I tuned,8,0.057847,0.045292
+3,I tuned,9,0.119094,0.10669
+3,I tuned,10,0.008899,0.051364
+3,I tuned,11,0.028362,0.044111
+3,I tuned,12,0.08803,-0.011817
+3,I tuned,13,0.004918,-0.065295
+3,I tuned,14,0.025474,0.004791
+3,I tuned,15,0.032844,0.066382
+3,I tuned,16,0.08541,0.045427
+3,I tuned,17,0.007303,0.083172
+3,I tuned,18,0.061003,0.079703
+3,I tuned,19,0.00036,-0.014959
+3,I tuned,20,0.134653,0.188372
+3,I tuned,21,-0.043093,0.016922
+3,I tuned,22,0.05039,0.071454
+3,I tuned,23,0.013805,0.034367
+3,I tuned,24,0.084358,0.14144
+3,N knowledge,0,0.041033,0.086474
+3,N knowledge,1,0.02328,0.102227
+3,N knowledge,2,0.050146,0.006287
+3,N knowledge,3,0.084358,0.14144
+3,N knowledge,4,0.046221,0.095996
+3,N knowledge,5,0.024208,0.081434
+3,N knowledge,6,0.009333,0.011871
+3,N knowledge,7,0.096468,-0.013967
+3,N knowledge,8,0.093878,0.075113
+3,N knowledge,9,0.123239,0.109039
+3,N knowledge,10,0.050705,0.070194
+3,N knowledge,11,0.028362,0.044111
+3,N knowledge,12,0.08803,-0.011817
+3,N knowledge,13,0.004918,-0.065295
+3,N knowledge,14,-0.011414,-0.079333
+3,N knowledge,15,0.032844,0.066382
+3,N knowledge,16,0.086268,0.099731
+3,N knowledge,17,0.016265,0.035621
+3,N knowledge,18,0.097891,0.163828
+3,N knowledge,19,0.0,0.0
+3,N knowledge,20,0.15927,0.13886
+3,N knowledge,21,-0.043093,0.016922
+3,N knowledge,22,0.05039,0.071454
+3,N knowledge,23,0.013805,0.034367
+3,N knowledge,24,0.047471,0.057315
+3,K scrambled knowledge,0,0.041033,0.086474
+3,K scrambled knowledge,1,0.02328,0.102227
+3,K scrambled knowledge,2,0.051004,0.06059
+3,K scrambled knowledge,3,0.084358,0.14144
+3,K scrambled knowledge,4,-0.019793,-0.004268
+3,K scrambled knowledge,5,0.021792,0.081434
+3,K scrambled knowledge,6,0.009333,0.011871
+3,K scrambled knowledge,7,0.096468,-0.013967
+3,K scrambled knowledge,8,0.093878,0.075113
+3,K scrambled knowledge,9,0.115905,0.174334
+3,K scrambled knowledge,10,0.050705,0.070194
+3,K scrambled knowledge,11,0.028362,0.044111
+3,K scrambled knowledge,12,0.074422,0.006285
+3,K scrambled knowledge,13,0.016332,0.014039
+3,K scrambled knowledge,14,0.025474,0.004791
+3,K scrambled knowledge,15,0.032844,0.066382
+3,K scrambled knowledge,16,0.086268,0.099731
+3,K scrambled knowledge,17,0.016265,0.035621
+3,K scrambled knowledge,18,0.097891,0.163828
+3,K scrambled knowledge,19,0.0,0.0
+3,K scrambled knowledge,20,0.15927,0.13886
+3,K scrambled knowledge,21,-0.027412,-0.016265
+3,K scrambled knowledge,22,0.05039,0.071454
+3,K scrambled knowledge,23,0.0,0.0
+3,K scrambled knowledge,24,0.084358,0.14144
+4,A fixed schedule,0,-0.083365,-0.158788
+4,A fixed schedule,1,-0.012816,0.024589
+4,A fixed schedule,2,0.090765,0.134757
+4,A fixed schedule,3,-0.094955,-0.069342
+4,A fixed schedule,4,0.091432,0.042445
+4,A fixed schedule,5,0.141874,0.143415
+4,A fixed schedule,6,0.060468,0.001068
+4,A fixed schedule,7,0.154179,0.155508
+4,A fixed schedule,8,0.010167,0.046714
+4,A fixed schedule,9,0.11837,0.146382
+4,A fixed schedule,10,0.035369,0.062763
+4,A fixed schedule,11,-0.046867,-0.077983
+4,A fixed schedule,12,0.111897,0.091265
+4,A fixed schedule,13,0.017501,-0.08201
+4,A fixed schedule,14,-0.014153,0.089492
+4,A fixed schedule,15,-0.071913,0.00809
+4,A fixed schedule,16,0.0,0.0
+4,A fixed schedule,17,0.057627,-0.039893
+4,A fixed schedule,18,0.106363,0.067153
+4,A fixed schedule,19,0.029586,-0.009472
+4,A fixed schedule,20,0.127584,0.101843
+4,A fixed schedule,21,0.10284,0.101034
+4,A fixed schedule,22,0.092996,0.02287
+4,A fixed schedule,23,0.025678,0.001265
+4,A fixed schedule,24,0.055468,0.067249
+4,B random,0,0.0259,-0.010577
+4,B random,1,0.111162,0.127133
+4,B random,2,0.119467,0.121165
+4,B random,3,0.0,0.0
+4,B random,4,0.107639,0.100237
+4,B random,5,0.141874,0.143415
+4,B random,6,0.047525,-0.016534
+4,B random,7,0.154179,0.155508
+4,B random,8,0.010167,0.046714
+4,B random,9,0.096771,0.077977
+4,B random,10,-0.012943,-0.017602
+4,B random,11,0.035284,-0.073975
+4,B random,12,0.111897,0.091265
+4,B random,13,0.017501,-0.08201
+4,B random,14,0.020296,0.131245
+4,B random,15,-0.071913,0.00809
+4,B random,16,0.0,0.0
+4,B random,17,0.057627,-0.039893
+4,B random,18,0.106363,0.067153
+4,B random,19,0.029586,-0.009472
+4,B random,20,0.127584,0.101843
+4,B random,21,0.10284,0.101034
+4,B random,22,0.092996,0.02287
+4,B random,23,-0.014447,-0.040852
+4,B random,24,0.085445,0.119399
+4,C greedy,0,0.039671,-0.016219
+4,C greedy,1,0.094955,0.069342
+4,C greedy,2,0.154836,0.183928
+4,C greedy,3,0.029977,0.05215
+4,C greedy,4,0.08604,0.031832
+4,C greedy,5,0.111897,0.091265
+4,C greedy,6,0.047525,-0.016534
+4,C greedy,7,0.154179,0.155508
+4,C greedy,8,0.010167,0.046714
+4,C greedy,9,0.096771,0.077977
+4,C greedy,10,0.035369,0.062763
+4,C greedy,11,0.0,0.0
+4,C greedy,12,0.111897,0.091265
+4,C greedy,13,0.017501,-0.08201
+4,C greedy,14,0.065735,0.134833
+4,C greedy,15,-0.071913,0.00809
+4,C greedy,16,0.0,0.0
+4,C greedy,17,0.057627,-0.039893
+4,C greedy,18,0.058838,0.083687
+4,C greedy,19,0.058288,-0.023064
+4,C greedy,20,0.127584,0.101843
+4,C greedy,21,0.119046,0.158825
+4,C greedy,22,0.079226,0.028512
+4,C greedy,23,0.031071,0.011878
+4,C greedy,24,0.00995,0.014519
+4,D least known first,0,-0.083365,-0.158788
+4,D least known first,1,-0.012816,0.024589
+4,D least known first,2,0.090765,0.134757
+4,D least known first,3,-0.094955,-0.069342
+4,D least known first,4,0.091432,0.042445
+4,D least known first,5,0.141874,0.143415
+4,D least known first,6,0.060468,0.001068
+4,D least known first,7,0.154179,0.155508
+4,D least known first,8,0.010167,0.046714
+4,D least known first,9,0.11837,0.146382
+4,D least known first,10,0.035369,0.062763
+4,D least known first,11,-0.046867,-0.077983
+4,D least known first,12,0.111897,0.091265
+4,D least known first,13,0.017501,-0.08201
+4,D least known first,14,-0.014153,0.089492
+4,D least known first,15,-0.071913,0.00809
+4,D least known first,16,0.0,0.0
+4,D least known first,17,0.057627,-0.039893
+4,D least known first,18,0.106363,0.067153
+4,D least known first,19,0.029586,-0.009472
+4,D least known first,20,0.127584,0.101843
+4,D least known first,21,0.10284,0.101034
+4,D least known first,22,0.092996,0.02287
+4,D least known first,23,0.025678,0.001265
+4,D least known first,24,0.055468,0.067249
+4,T probability of being best,0,0.039671,-0.016219
+4,T probability of being best,1,0.094955,0.069342
+4,T probability of being best,2,0.154836,0.183928
+4,T probability of being best,3,0.0,0.0
+4,T probability of being best,4,0.091432,0.042445
+4,T probability of being best,5,0.141874,0.143415
+4,T probability of being best,6,0.060468,0.001068
+4,T probability of being best,7,0.154179,0.155508
+4,T probability of being best,8,0.076027,0.058395
+4,T probability of being best,9,0.11837,0.146382
+4,T probability of being best,10,0.0,0.0
+4,T probability of being best,11,0.035284,-0.073975
+4,T probability of being best,12,0.093561,0.06305
+4,T probability of being best,13,0.017501,-0.08201
+4,T probability of being best,14,0.065735,0.134833
+4,T probability of being best,15,-0.051571,-0.032959
+4,T probability of being best,16,0.0,0.0
+4,T probability of being best,17,0.092996,0.02287
+4,T probability of being best,18,0.106363,0.067153
+4,T probability of being best,19,0.058288,-0.023064
+4,T probability of being best,20,0.127584,0.101843
+4,T probability of being best,21,0.10284,0.101034
+4,T probability of being best,22,0.092996,0.02287
+4,T probability of being best,23,0.025678,0.001265
+4,T probability of being best,24,0.055468,0.067249
+4,E most informative,0,0.039671,-0.016219
+4,E most informative,1,0.094955,0.069342
+4,E most informative,2,0.154836,0.183928
+4,E most informative,3,-0.094955,-0.069342
+4,E most informative,4,0.107639,0.100237
+4,E most informative,5,0.141874,0.143415
+4,E most informative,6,0.060468,0.001068
+4,E most informative,7,0.154179,0.155508
+4,E most informative,8,0.076027,0.058395
+4,E most informative,9,0.096771,0.077977
+4,E most informative,10,-0.012943,-0.017602
+4,E most informative,11,-0.004863,-0.051225
+4,E most informative,12,0.111897,0.091265
+4,E most informative,13,0.017501,-0.08201
+4,E most informative,14,-0.014153,0.089492
+4,E most informative,15,-0.071913,0.00809
+4,E most informative,16,-0.021599,-0.068405
+4,E most informative,17,0.057627,-0.039893
+4,E most informative,18,0.062131,0.032216
+4,E most informative,19,0.058288,-0.023064
+4,E most informative,20,0.127584,0.101843
+4,E most informative,21,0.10284,0.101034
+4,E most informative,22,0.092996,0.02287
+4,E most informative,23,0.025678,0.001265
+4,E most informative,24,0.085445,0.119399
+4,I tuned,0,0.039671,-0.016219
+4,I tuned,1,0.094955,0.069342
+4,I tuned,2,0.124859,0.131778
+4,I tuned,3,0.029977,0.05215
+4,I tuned,4,0.091432,0.042445
+4,I tuned,5,0.141874,0.143415
+4,I tuned,6,0.060468,0.001068
+4,I tuned,7,0.154179,0.155508
+4,I tuned,8,0.010167,0.046714
+4,I tuned,9,0.096771,0.077977
+4,I tuned,10,0.021599,0.068405
+4,I tuned,11,0.035284,-0.073975
+4,I tuned,12,0.111897,0.091265
+4,I tuned,13,0.063019,-0.02928
+4,I tuned,14,0.065735,0.134833
+4,I tuned,15,-0.071913,0.00809
+4,I tuned,16,-0.021599,-0.068405
+4,I tuned,17,0.092996,0.02287
+4,I tuned,18,0.058838,0.083687
+4,I tuned,19,0.058288,-0.023064
+4,I tuned,20,0.113814,0.107485
+4,I tuned,21,0.132816,0.153184
+4,I tuned,22,0.092996,0.02287
+4,I tuned,23,0.025678,0.001265
+4,I tuned,24,0.085445,0.119399
+4,N knowledge,0,0.0259,-0.010577
+4,N knowledge,1,0.094955,0.069342
+4,N knowledge,2,0.154836,0.183928
+4,N knowledge,3,-0.094955,-0.069342
+4,N knowledge,4,0.107639,0.100237
+4,N knowledge,5,0.141874,0.143415
+4,N knowledge,6,0.060468,0.001068
+4,N knowledge,7,0.154179,0.155508
+4,N knowledge,8,0.057692,0.03018
+4,N knowledge,9,0.096771,0.077977
+4,N knowledge,10,-0.012943,-0.017602
+4,N knowledge,11,0.045438,0.003588
+4,N knowledge,12,0.111897,0.091265
+4,N knowledge,13,0.017501,-0.08201
+4,N knowledge,14,-0.014153,0.089492
+4,N knowledge,15,-0.051571,-0.032959
+4,N knowledge,16,0.0,0.0
+4,N knowledge,17,0.057627,-0.039893
+4,N knowledge,18,0.106363,0.067153
+4,N knowledge,19,0.058288,-0.023064
+4,N knowledge,20,0.113814,0.107485
+4,N knowledge,21,0.119046,0.158825
+4,N knowledge,22,0.092996,0.02287
+4,N knowledge,23,-0.014447,-0.040852
+4,N knowledge,24,0.085445,0.119399
+4,K scrambled knowledge,0,0.039671,-0.016219
+4,K scrambled knowledge,1,0.124932,0.121492
+4,K scrambled knowledge,2,0.154836,0.183928
+4,K scrambled knowledge,3,0.029977,0.05215
+4,K scrambled knowledge,4,0.107639,0.100237
+4,K scrambled knowledge,5,0.141874,0.143415
+4,K scrambled knowledge,6,0.060468,0.001068
+4,K scrambled knowledge,7,0.114054,0.113392
+4,K scrambled knowledge,8,0.076027,0.058395
+4,K scrambled knowledge,9,0.102163,0.08859
+4,K scrambled knowledge,10,-0.012943,-0.017602
+4,K scrambled knowledge,11,0.045438,0.003588
+4,K scrambled knowledge,12,0.111897,0.091265
+4,K scrambled knowledge,13,0.017501,-0.08201
+4,K scrambled knowledge,14,-0.014153,0.089492
+4,K scrambled knowledge,15,-0.071913,0.00809
+4,K scrambled knowledge,16,-0.021599,-0.068405
+4,K scrambled knowledge,17,0.057627,-0.039893
+4,K scrambled knowledge,18,0.058838,0.083687
+4,K scrambled knowledge,19,0.058288,-0.023064
+4,K scrambled knowledge,20,0.127584,0.101843
+4,K scrambled knowledge,21,0.10284,0.101034
+4,K scrambled knowledge,22,0.092996,0.02287
+4,K scrambled knowledge,23,-0.014447,-0.040852
+4,K scrambled knowledge,24,0.085445,0.119399
+5,A fixed schedule,0,0.119581,0.100125
+5,A fixed schedule,1,0.047462,0.086593
+5,A fixed schedule,2,0.0,0.0
+5,A fixed schedule,3,0.145938,0.078823
+5,A fixed schedule,4,0.135022,0.095047
+5,A fixed schedule,5,0.187272,0.229515
+5,A fixed schedule,6,0.253559,0.257058
+5,A fixed schedule,7,0.161514,0.0619
+5,A fixed schedule,8,0.070806,0.081913
+5,A fixed schedule,9,0.086514,0.071735
+5,A fixed schedule,10,0.050937,0.017228
+5,A fixed schedule,11,0.094938,0.0604
+5,A fixed schedule,12,0.046667,0.029633
+5,A fixed schedule,13,0.030722,0.047266
+5,A fixed schedule,14,0.094,0.062545
+5,A fixed schedule,15,0.16722,0.188572
+5,A fixed schedule,16,0.024098,0.03195
+5,A fixed schedule,17,0.174292,0.100767
+5,A fixed schedule,18,0.094938,0.0604
+5,A fixed schedule,19,0.144068,0.155805
+5,A fixed schedule,20,0.070806,0.081913
+5,A fixed schedule,21,0.039034,0.071712
+5,A fixed schedule,22,0.08062,0.066514
+5,A fixed schedule,23,0.06216,0.125057
+5,A fixed schedule,24,0.066109,0.106508
+5,B random,0,0.119581,0.100125
+5,B random,1,0.047462,0.086593
+5,B random,2,0.0,0.0
+5,B random,3,0.219158,0.20485
+5,B random,4,0.135022,0.095047
+5,B random,5,0.187272,0.229515
+5,B random,6,0.253559,0.257058
+5,B random,7,0.161514,0.0619
+5,B random,8,-0.073974,0.028037
+5,B random,9,0.086514,0.071735
+5,B random,10,0.136742,0.136751
+5,B random,11,0.067699,-0.002968
+5,B random,12,0.046667,0.029633
+5,B random,13,0.030722,0.047266
+5,B random,14,0.079674,0.067332
+5,B random,15,0.16722,0.188572
+5,B random,16,0.047462,0.086593
+5,B random,17,0.174292,0.100767
+5,B random,18,0.030183,0.001117
+5,B random,19,0.144068,0.155805
+5,B random,20,0.070806,0.081913
+5,B random,21,0.079118,0.106358
+5,B random,22,0.08062,0.066514
+5,B random,23,0.06216,0.125057
+5,B random,24,0.019442,0.076875
+5,C greedy,0,0.119581,0.100125
+5,C greedy,1,0.047462,0.086593
+5,C greedy,2,0.040084,0.034647
+5,C greedy,3,0.15571,0.115559
+5,C greedy,4,0.135022,0.095047
+5,C greedy,5,0.187272,0.229515
+5,C greedy,6,0.253559,0.257058
+5,C greedy,7,0.161514,0.0619
+5,C greedy,8,0.070806,0.081913
+5,C greedy,9,0.086514,0.071735
+5,C greedy,10,0.136742,0.136751
+5,C greedy,11,0.094938,0.0604
+5,C greedy,12,0.086751,0.06428
+5,C greedy,13,0.030722,0.047266
+5,C greedy,14,0.081416,0.069049
+5,C greedy,15,0.16722,0.188572
+5,C greedy,16,0.047462,0.086593
+5,C greedy,17,0.134208,0.06612
+5,C greedy,18,0.071574,0.005757
+5,C greedy,19,0.144068,0.155805
+5,C greedy,20,0.070806,0.081913
+5,C greedy,21,0.079118,0.106358
+5,C greedy,22,0.144068,0.155805
+5,C greedy,23,0.06216,0.125057
+5,C greedy,24,0.066109,0.106508
+5,D least known first,0,0.119581,0.100125
+5,D least known first,1,0.047462,0.086593
+5,D least known first,2,0.0,0.0
+5,D least known first,3,0.145938,0.078823
+5,D least known first,4,0.135022,0.095047
+5,D least known first,5,0.187272,0.229515
+5,D least known first,6,0.253559,0.257058
+5,D least known first,7,0.161514,0.0619
+5,D least known first,8,0.070806,0.081913
+5,D least known first,9,0.086514,0.071735
+5,D least known first,10,0.050937,0.017228
+5,D least known first,11,0.094938,0.0604
+5,D least known first,12,0.046667,0.029633
+5,D least known first,13,0.030722,0.047266
+5,D least known first,14,0.094,0.062545
+5,D least known first,15,0.16722,0.188572
+5,D least known first,16,0.024098,0.03195
+5,D least known first,17,0.174292,0.100767
+5,D least known first,18,0.094938,0.0604
+5,D least known first,19,0.144068,0.155805
+5,D least known first,20,0.070806,0.081913
+5,D least known first,21,0.039034,0.071712
+5,D least known first,22,0.08062,0.066514
+5,D least known first,23,0.06216,0.125057
+5,D least known first,24,0.066109,0.106508
+5,T probability of being best,0,0.119581,0.100125
+5,T probability of being best,1,0.047462,0.086593
+5,T probability of being best,2,0.040084,0.034647
+5,T probability of being best,3,0.219158,0.20485
+5,T probability of being best,4,0.067699,-0.002968
+5,T probability of being best,5,0.187272,0.229515
+5,T probability of being best,6,0.253559,0.257058
+5,T probability of being best,7,0.161514,0.0619
+5,T probability of being best,8,0.070806,0.081913
+5,T probability of being best,9,0.086514,0.071735
+5,T probability of being best,10,0.136742,0.136751
+5,T probability of being best,11,0.055905,-0.011311
+5,T probability of being best,12,0.046667,0.029633
+5,T probability of being best,13,0.030722,0.047266
+5,T probability of being best,14,0.079674,0.067332
+5,T probability of being best,15,0.16722,0.188572
+5,T probability of being best,16,0.024098,0.03195
+5,T probability of being best,17,0.134208,0.06612
+5,T probability of being best,18,0.030183,0.001117
+5,T probability of being best,19,0.144068,0.155805
+5,T probability of being best,20,0.070806,0.081913
+5,T probability of being best,21,0.079118,0.106358
+5,T probability of being best,22,0.144068,0.155805
+5,T probability of being best,23,0.06216,0.125057
+5,T probability of being best,24,0.066109,0.106508
+5,E most informative,0,0.119581,0.100125
+5,E most informative,1,0.047462,0.086593
+5,E most informative,2,0.040084,0.034647
+5,E most informative,3,0.219158,0.20485
+5,E most informative,4,0.135022,0.095047
+5,E most informative,5,0.187272,0.229515
+5,E most informative,6,0.162915,0.150712
+5,E most informative,7,0.161514,0.0619
+5,E most informative,8,0.070806,0.081913
+5,E most informative,9,0.086514,0.071735
+5,E most informative,10,0.136742,0.136751
+5,E most informative,11,0.032778,-0.064656
+5,E most informative,12,0.046667,0.029633
+5,E most informative,13,0.030722,0.047266
+5,E most informative,14,0.081416,0.069049
+5,E most informative,15,0.16722,0.188572
+5,E most informative,16,0.047462,0.086593
+5,E most informative,17,0.174292,0.100767
+5,E most informative,18,0.094938,0.0604
+5,E most informative,19,0.144068,0.155805
+5,E most informative,20,0.070806,0.081913
+5,E most informative,21,0.039034,0.071712
+5,E most informative,22,0.144068,0.155805
+5,E most informative,23,0.06216,0.125057
+5,E most informative,24,0.066109,0.106508
+5,I tuned,0,0.119581,0.100125
+5,I tuned,1,0.024098,0.03195
+5,I tuned,2,0.040084,0.034647
+5,I tuned,3,0.15571,0.115559
+5,I tuned,4,0.135022,0.095047
+5,I tuned,5,0.187272,0.229515
+5,I tuned,6,0.253559,0.257058
+5,I tuned,7,0.161514,0.0619
+5,I tuned,8,0.070806,0.081913
+5,I tuned,9,0.086514,0.071735
+5,I tuned,10,0.050937,0.017228
+5,I tuned,11,0.094938,0.0604
+5,I tuned,12,0.086751,0.06428
+5,I tuned,13,0.030722,0.047266
+5,I tuned,14,0.081416,0.069049
+5,I tuned,15,0.127136,0.153925
+5,I tuned,16,0.047462,0.086593
+5,I tuned,17,0.134208,0.06612
+5,I tuned,18,0.055905,-0.011311
+5,I tuned,19,0.144068,0.155805
+5,I tuned,20,-0.01674,-0.039327
+5,I tuned,21,0.079118,0.106358
+5,I tuned,22,0.144068,0.155805
+5,I tuned,23,0.06216,0.125057
+5,I tuned,24,0.066109,0.106508
+5,N knowledge,0,0.119581,0.100125
+5,N knowledge,1,0.047462,0.086593
+5,N knowledge,2,0.040084,0.034647
+5,N knowledge,3,0.219158,0.20485
+5,N knowledge,4,0.135022,0.095047
+5,N knowledge,5,0.187272,0.229515
+5,N knowledge,6,0.162915,0.150712
+5,N knowledge,7,0.161514,0.0619
+5,N knowledge,8,0.070806,0.081913
+5,N knowledge,9,0.086514,0.071735
+5,N knowledge,10,0.136742,0.136751
+5,N knowledge,11,0.094938,0.0604
+5,N knowledge,12,0.046667,0.029633
+5,N knowledge,13,0.030722,0.047266
+5,N knowledge,14,0.081416,0.069049
+5,N knowledge,15,0.16722,0.188572
+5,N knowledge,16,0.047462,0.086593
+5,N knowledge,17,0.174292,0.100767
+5,N knowledge,18,0.055905,-0.011311
+5,N knowledge,19,0.144068,0.155805
+5,N knowledge,20,0.070806,0.081913
+5,N knowledge,21,0.039034,0.071712
+5,N knowledge,22,0.144068,0.155805
+5,N knowledge,23,0.06216,0.125057
+5,N knowledge,24,0.066109,0.106508
+5,K scrambled knowledge,0,0.119581,0.100125
+5,K scrambled knowledge,1,0.024098,0.03195
+5,K scrambled knowledge,2,0.040084,0.034647
+5,K scrambled knowledge,3,0.219158,0.20485
+5,K scrambled knowledge,4,0.135022,0.095047
+5,K scrambled knowledge,5,0.187272,0.229515
+5,K scrambled knowledge,6,0.162915,0.150712
+5,K scrambled knowledge,7,0.161514,0.0619
+5,K scrambled knowledge,8,0.070806,0.081913
+5,K scrambled knowledge,9,0.086514,0.071735
+5,K scrambled knowledge,10,0.136742,0.136751
+5,K scrambled knowledge,11,0.032778,-0.064656
+5,K scrambled knowledge,12,0.086751,0.06428
+5,K scrambled knowledge,13,0.030722,0.047266
+5,K scrambled knowledge,14,0.081416,0.069049
+5,K scrambled knowledge,15,0.16722,0.188572
+5,K scrambled knowledge,16,0.047462,0.086593
+5,K scrambled knowledge,17,0.174292,0.100767
+5,K scrambled knowledge,18,0.094938,0.0604
+5,K scrambled knowledge,19,0.144068,0.155805
+5,K scrambled knowledge,20,0.070806,0.081913
+5,K scrambled knowledge,21,0.079118,0.106358
+5,K scrambled knowledge,22,0.144068,0.155805
+5,K scrambled knowledge,23,0.06216,0.125057
+5,K scrambled knowledge,24,0.066109,0.106508
+6,A fixed schedule,0,0.094152,0.096285
+6,A fixed schedule,1,0.0,0.0
+6,A fixed schedule,2,0.084427,0.158965
+6,A fixed schedule,3,0.106927,0.10484
+6,A fixed schedule,4,0.054596,0.09583
+6,A fixed schedule,5,0.13089,0.158334
+6,A fixed schedule,6,0.170327,0.223223
+6,A fixed schedule,7,0.0,0.0
+6,A fixed schedule,8,0.054596,0.09583
+6,A fixed schedule,9,0.0,0.0
+6,A fixed schedule,10,0.104389,0.045184
+6,A fixed schedule,11,0.093751,0.105361
+6,A fixed schedule,12,0.029167,0.036485
+6,A fixed schedule,13,0.082434,0.008537
+6,A fixed schedule,14,0.082434,0.008537
+6,A fixed schedule,15,0.0,0.0
+6,A fixed schedule,16,0.0,0.0
+6,A fixed schedule,17,0.083888,0.125542
+6,A fixed schedule,18,0.136093,0.141324
+6,A fixed schedule,19,0.159139,0.102773
+6,A fixed schedule,20,0.0,0.0
+6,A fixed schedule,21,0.025382,-0.074944
+6,A fixed schedule,22,0.081211,0.091059
+6,A fixed schedule,23,0.156888,0.140932
+6,A fixed schedule,24,0.165746,0.22758
+6,B random,0,0.094152,0.096285
+6,B random,1,0.0,0.0
+6,B random,2,0.084427,0.158965
+6,B random,3,-0.020582,-0.03864
+6,B random,4,0.054596,0.09583
+6,B random,5,0.187529,0.228873
+6,B random,6,0.115731,0.127393
+6,B random,7,0.0,0.0
+6,B random,8,0.054596,0.09583
+6,B random,9,0.0,0.0
+6,B random,10,0.158985,0.141014
+6,B random,11,0.093751,0.105361
+6,B random,12,0.0,0.0
+6,B random,13,0.082434,0.008537
+6,B random,14,0.091498,0.054585
+6,B random,15,0.0,0.0
+6,B random,16,0.0,0.0
+6,B random,17,0.083888,0.125542
+6,B random,18,0.136093,0.141324
+6,B random,19,0.137042,0.035937
+6,B random,20,0.0,0.0
+6,B random,21,0.025382,-0.074944
+6,B random,22,0.081211,0.091059
+6,B random,23,0.156888,0.140932
+6,B random,24,0.128988,0.160975
+6,C greedy,0,0.094152,0.096285
+6,C greedy,1,0.0,0.0
+6,C greedy,2,0.084427,0.158965
+6,C greedy,3,0.06164,0.00893
+6,C greedy,4,-0.034519,-0.036334
+6,C greedy,5,0.13089,0.158334
+6,C greedy,6,0.170327,0.223223
+6,C greedy,7,0.0,0.0
+6,C greedy,8,0.054596,0.09583
+6,C greedy,9,0.0,0.0
+6,C greedy,10,0.158985,0.141014
+6,C greedy,11,0.133686,0.201422
+6,C greedy,12,-0.045287,-0.09591
+6,C greedy,13,0.082434,0.008537
+6,C greedy,14,0.082434,0.008537
+6,C greedy,15,0.0,0.0
+6,C greedy,16,0.0,0.0
+6,C greedy,17,0.051411,0.063917
+6,C greedy,18,0.136093,0.141324
+6,C greedy,19,0.173801,0.102543
+6,C greedy,20,0.0,0.0
+6,C greedy,21,0.025382,-0.074944
+6,C greedy,22,0.081211,0.091059
+6,C greedy,23,0.114911,0.070163
+6,C greedy,24,0.128988,0.160975
+6,D least known first,0,0.094152,0.096285
+6,D least known first,1,0.0,0.0
+6,D least known first,2,0.084427,0.158965
+6,D least known first,3,0.106927,0.10484
+6,D least known first,4,0.054596,0.09583
+6,D least known first,5,0.13089,0.158334
+6,D least known first,6,0.170327,0.223223
+6,D least known first,7,0.0,0.0
+6,D least known first,8,0.054596,0.09583
+6,D least known first,9,0.0,0.0
+6,D least known first,10,0.104389,0.045184
+6,D least known first,11,0.093751,0.105361
+6,D least known first,12,0.029167,0.036485
+6,D least known first,13,0.082434,0.008537
+6,D least known first,14,0.082434,0.008537
+6,D least known first,15,0.0,0.0
+6,D least known first,16,0.0,0.0
+6,D least known first,17,0.083888,0.125542
+6,D least known first,18,0.136093,0.141324
+6,D least known first,19,0.159139,0.102773
+6,D least known first,20,0.0,0.0
+6,D least known first,21,0.025382,-0.074944
+6,D least known first,22,0.081211,0.091059
+6,D least known first,23,0.156888,0.140932
+6,D least known first,24,0.165746,0.22758
+6,T probability of being best,0,0.094152,0.096285
+6,T probability of being best,1,0.0,0.0
+6,T probability of being best,2,0.084427,0.158965
+6,T probability of being best,3,0.113997,0.074488
+6,T probability of being best,4,0.054596,0.09583
+6,T probability of being best,5,0.13089,0.158334
+6,T probability of being best,6,0.170327,0.223223
+6,T probability of being best,7,0.0,0.0
+6,T probability of being best,8,0.054596,0.09583
+6,T probability of being best,9,0.0,0.0
+6,T probability of being best,10,0.158985,0.141014
+6,T probability of being best,11,0.091709,0.130652
+6,T probability of being best,12,-0.045287,-0.09591
+6,T probability of being best,13,0.082434,0.008537
+6,T probability of being best,14,0.082434,0.008537
+6,T probability of being best,15,0.0,0.0
+6,T probability of being best,16,0.0,0.0
+6,T probability of being best,17,0.083888,0.125542
+6,T probability of being best,18,0.136093,0.141324
+6,T probability of being best,19,0.084685,-0.029621
+6,T probability of being best,20,0.0,0.0
+6,T probability of being best,21,0.025382,-0.074944
+6,T probability of being best,22,0.081211,0.091059
+6,T probability of being best,23,0.156888,0.140932
+6,T probability of being best,24,0.151084,0.227811
+6,E most informative,0,0.094152,0.096285
+6,E most informative,1,0.0,0.0
+6,E most informative,2,0.084427,0.158965
+6,E most informative,3,0.06164,0.00893
+6,E most informative,4,0.054596,0.09583
+6,E most informative,5,0.13089,0.158334
+6,E most informative,6,0.170327,0.223223
+6,E most informative,7,0.0,0.0
+6,E most informative,8,0.054596,0.09583
+6,E most informative,9,0.0,0.0
+6,E most informative,10,0.158985,0.141014
+6,E most informative,11,0.091709,0.130652
+6,E most informative,12,0.006279,0.000962
+6,E most informative,13,0.082434,0.008537
+6,E most informative,14,0.082434,0.008537
+6,E most informative,15,0.0,0.0
+6,E most informative,16,0.0,0.0
+6,E most informative,17,0.051411,0.063917
+6,E most informative,18,0.136093,0.141324
+6,E most informative,19,0.084685,-0.029621
+6,E most informative,20,0.0,0.0
+6,E most informative,21,0.025382,-0.074944
+6,E most informative,22,0.081211,0.091059
+6,E most informative,23,0.156888,0.140932
+6,E most informative,24,0.151084,0.227811
+6,I tuned,0,0.094152,0.096285
+6,I tuned,1,0.0,0.0
+6,I tuned,2,0.084427,0.158965
+6,I tuned,3,0.06164,0.00893
+6,I tuned,4,0.017046,0.060538
+6,I tuned,5,0.13089,0.158334
+6,I tuned,6,0.081211,0.091059
+6,I tuned,7,0.0,0.0
+6,I tuned,8,0.054596,0.09583
+6,I tuned,9,0.0,0.0
+6,I tuned,10,0.108078,0.081923
+6,I tuned,11,0.133686,0.201422
+6,I tuned,12,-0.045287,-0.09591
+6,I tuned,13,0.127721,0.104448
+6,I tuned,14,0.120642,0.081611
+6,I tuned,15,0.0,0.0
+6,I tuned,16,0.0,0.0
+6,I tuned,17,0.051411,0.063917
+6,I tuned,18,0.150755,0.141094
+6,I tuned,19,0.159139,0.102773
+6,I tuned,20,0.0,0.0
+6,I tuned,21,0.025382,-0.074944
+6,I tuned,22,0.081211,0.091059
+6,I tuned,23,0.114911,0.070163
+6,I tuned,24,0.151084,0.227811
+6,N knowledge,0,0.094152,0.096285
+6,N knowledge,1,0.0,0.0
+6,N knowledge,2,0.084427,0.158965
+6,N knowledge,3,0.06164,0.00893
+6,N knowledge,4,0.054596,0.09583
+6,N knowledge,5,0.13089,0.158334
+6,N knowledge,6,0.081211,0.091059
+6,N knowledge,7,0.0,0.0
+6,N knowledge,8,0.054596,0.09583
+6,N knowledge,9,0.0,0.0
+6,N knowledge,10,0.108078,0.081923
+6,N knowledge,11,0.091709,0.130652
+6,N knowledge,12,-0.045287,-0.09591
+6,N knowledge,13,0.082434,0.008537
+6,N knowledge,14,0.082434,0.008537
+6,N knowledge,15,0.0,0.0
+6,N knowledge,16,0.0,0.0
+6,N knowledge,17,0.051411,0.063917
+6,N knowledge,18,0.150755,0.141094
+6,N knowledge,19,0.084685,-0.029621
+6,N knowledge,20,0.0,0.0
+6,N knowledge,21,0.025382,-0.074944
+6,N knowledge,22,0.081211,0.091059
+6,N knowledge,23,0.156888,0.140932
+6,N knowledge,24,0.151084,0.227811
+6,K scrambled knowledge,0,0.094152,0.096285
+6,K scrambled knowledge,1,0.0,0.0
+6,K scrambled knowledge,2,0.084427,0.158965
+6,K scrambled knowledge,3,0.06164,0.00893
+6,K scrambled knowledge,4,0.017046,0.060538
+6,K scrambled knowledge,5,0.150771,0.162267
+6,K scrambled knowledge,6,0.081211,0.091059
+6,K scrambled knowledge,7,0.0,0.0
+6,K scrambled knowledge,8,0.054596,0.09583
+6,K scrambled knowledge,9,0.0,0.0
+6,K scrambled knowledge,10,0.108078,0.081923
+6,K scrambled knowledge,11,0.133686,0.201422
+6,K scrambled knowledge,12,0.006279,0.000962
+6,K scrambled knowledge,13,0.127721,0.104448
+6,K scrambled knowledge,14,0.082434,0.008537
+6,K scrambled knowledge,15,0.0,0.0
+6,K scrambled knowledge,16,0.0,0.0
+6,K scrambled knowledge,17,0.051411,0.063917
+6,K scrambled knowledge,18,0.136093,0.141324
+6,K scrambled knowledge,19,0.137042,0.035937
+6,K scrambled knowledge,20,0.0,0.0
+6,K scrambled knowledge,21,0.077739,-0.009385
+6,K scrambled knowledge,22,0.081211,0.091059
+6,K scrambled knowledge,23,0.156888,0.140932
+6,K scrambled knowledge,24,0.151084,0.227811
+7,A fixed schedule,0,0.169637,0.2371
+7,A fixed schedule,1,0.06947,0.098596
+7,A fixed schedule,2,0.014508,-0.000751
+7,A fixed schedule,3,0.048642,0.117388
+7,A fixed schedule,4,0.067501,0.08411
+7,A fixed schedule,5,0.050612,0.131874
+7,A fixed schedule,6,0.086673,0.158007
+7,A fixed schedule,7,0.091812,0.114354
+7,A fixed schedule,8,0.030351,0.068306
+7,A fixed schedule,9,0.0,0.0
+7,A fixed schedule,10,0.027923,0.009289
+7,A fixed schedule,11,0.099959,0.123637
+7,A fixed schedule,12,0.118772,0.057253
+7,A fixed schedule,13,0.028889,0.051235
+7,A fixed schedule,14,0.041372,0.047426
+7,A fixed schedule,15,0.041581,0.018515
+7,A fixed schedule,16,0.099959,0.123637
+7,A fixed schedule,17,0.020176,0.129191
+7,A fixed schedule,18,0.0,0.0
+7,A fixed schedule,19,0.06947,0.098596
+7,A fixed schedule,20,0.0,0.0
+7,A fixed schedule,21,0.015864,0.032261
+7,A fixed schedule,22,0.078818,0.106737
+7,A fixed schedule,23,0.06739,0.13755
+7,A fixed schedule,24,0.053613,0.058096
+7,B random,0,0.169637,0.2371
+7,B random,1,0.06947,0.098596
+7,B random,2,0.031274,0.053199
+7,B random,3,0.020369,0.082574
+7,B random,4,0.067501,0.08411
+7,B random,5,-0.016779,-0.005676
+7,B random,6,0.086673,0.158007
+7,B random,7,0.091812,0.114354
+7,B random,8,0.016875,0.072956
+7,B random,9,0.0,0.0
+7,B random,10,0.027923,0.009289
+7,B random,11,0.069523,0.120954
+7,B random,12,0.118772,0.057253
+7,B random,13,0.028889,0.051235
+7,B random,14,-0.041581,-0.018515
+7,B random,15,0.034311,-0.051446
+7,B random,16,0.099959,0.123637
+7,B random,17,0.050612,0.131874
+7,B random,18,0.0,0.0
+7,B random,19,0.06947,0.098596
+7,B random,20,0.0,0.0
+7,B random,21,0.034866,-0.019695
+7,B random,22,0.010662,0.080259
+7,B random,23,0.06739,0.13755
+7,B random,24,0.025147,0.069899
+7,C greedy,0,0.169637,0.2371
+7,C greedy,1,0.06947,0.098596
+7,C greedy,2,0.031274,0.053199
+7,C greedy,3,0.048642,0.117388
+7,C greedy,4,0.06947,0.098596
+7,C greedy,5,0.050612,0.131874
+7,C greedy,6,0.086673,0.158007
+7,C greedy,7,0.091812,0.114354
+7,C greedy,8,0.016875,0.072956
+7,C greedy,9,0.0,0.0
+7,C greedy,10,0.027923,0.009289
+7,C greedy,11,0.099959,0.123637
+7,C greedy,12,0.149208,0.059936
+7,C greedy,13,0.028889,0.051235
+7,C greedy,14,0.041372,0.047426
+7,C greedy,15,0.066638,0.04146
+7,C greedy,16,0.097989,0.109151
+7,C greedy,17,0.050612,0.131874
+7,C greedy,18,-0.016682,-0.119573
+7,C greedy,19,0.06947,0.098596
+7,C greedy,20,0.0,0.0
+7,C greedy,21,0.040483,-0.007751
+7,C greedy,22,0.067662,0.151398
+7,C greedy,23,0.06739,0.13755
+7,C greedy,24,0.055583,0.072582
+7,D least known first,0,0.169637,0.2371
+7,D least known first,1,0.06947,0.098596
+7,D least known first,2,0.014508,-0.000751
+7,D least known first,3,0.048642,0.117388
+7,D least known first,4,0.067501,0.08411
+7,D least known first,5,0.050612,0.131874
+7,D least known first,6,0.086673,0.158007
+7,D least known first,7,0.091812,0.114354
+7,D least known first,8,0.030351,0.068306
+7,D least known first,9,0.0,0.0
+7,D least known first,10,0.027923,0.009289
+7,D least known first,11,0.099959,0.123637
+7,D least known first,12,0.118772,0.057253
+7,D least known first,13,0.028889,0.051235
+7,D least known first,14,0.041372,0.047426
+7,D least known first,15,0.041581,0.018515
+7,D least known first,16,0.099959,0.123637
+7,D least known first,17,0.020176,0.129191
+7,D least known first,18,0.0,0.0
+7,D least known first,19,0.06947,0.098596
+7,D least known first,20,0.0,0.0
+7,D least known first,21,0.015864,0.032261
+7,D least known first,22,0.078818,0.106737
+7,D least known first,23,0.06739,0.13755
+7,D least known first,24,0.053613,0.058096
+7,T probability of being best,0,0.169637,0.2371
+7,T probability of being best,1,0.06947,0.098596
+7,T probability of being best,2,0.031274,0.053199
+7,T probability of being best,3,0.020369,0.082574
+7,T probability of being best,4,0.067501,0.08411
+7,T probability of being best,5,0.050612,0.131874
+7,T probability of being best,6,0.05875,0.148718
+7,T probability of being best,7,0.091812,0.114354
+7,T probability of being best,8,0.016875,0.072956
+7,T probability of being best,9,0.0,0.0
+7,T probability of being best,10,0.027923,0.009289
+7,T probability of being best,11,0.099959,0.123637
+7,T probability of being best,12,0.149208,0.059936
+7,T probability of being best,13,0.002936,0.056432
+7,T probability of being best,14,-0.041581,-0.018515
+7,T probability of being best,15,0.066638,0.04146
+7,T probability of being best,16,0.099959,0.123637
+7,T probability of being best,17,0.050612,0.131874
+7,T probability of being best,18,-0.016682,-0.119573
+7,T probability of being best,19,0.06947,0.098596
+7,T probability of being best,20,0.0,0.0
+7,T probability of being best,21,0.070726,0.04155
+7,T probability of being best,22,0.067662,0.151398
+7,T probability of being best,23,0.06739,0.13755
+7,T probability of being best,24,0.053613,0.058096
+7,E most informative,0,0.169637,0.2371
+7,E most informative,1,0.06947,0.098596
+7,E most informative,2,0.031274,0.053199
+7,E most informative,3,0.048642,0.117388
+7,E most informative,4,0.067501,0.08411
+7,E most informative,5,0.050612,0.131874
+7,E most informative,6,0.086673,0.158007
+7,E most informative,7,0.091812,0.114354
+7,E most informative,8,0.016875,0.072956
+7,E most informative,9,0.0,0.0
+7,E most informative,10,0.027923,0.009289
+7,E most informative,11,0.099959,0.123637
+7,E most informative,12,0.149208,0.059936
+7,E most informative,13,0.028889,0.051235
+7,E most informative,14,0.012067,0.008714
+7,E most informative,15,0.066638,0.04146
+7,E most informative,16,0.099959,0.123637
+7,E most informative,17,0.050612,0.131874
+7,E most informative,18,-0.016682,-0.119573
+7,E most informative,19,0.06947,0.098596
+7,E most informative,20,0.0,0.0
+7,E most informative,21,0.04029,0.038866
+7,E most informative,22,-0.008205,0.070497
+7,E most informative,23,0.06739,0.13755
+7,E most informative,24,0.025147,0.069899
+7,I tuned,0,0.200073,0.239784
+7,I tuned,1,0.06947,0.098596
+7,I tuned,2,0.031274,0.053199
+7,I tuned,3,0.048642,0.117388
+7,I tuned,4,0.067501,0.08411
+7,I tuned,5,0.050612,0.131874
+7,I tuned,6,0.055814,0.092285
+7,I tuned,7,0.091812,0.114354
+7,I tuned,8,0.016875,0.072956
+7,I tuned,9,0.0,0.0
+7,I tuned,10,0.027923,0.009289
+7,I tuned,11,0.099959,0.123637
+7,I tuned,12,0.149208,0.059936
+7,I tuned,13,0.028889,0.051235
+7,I tuned,14,-0.041581,-0.018515
+7,I tuned,15,0.066638,0.04146
+7,I tuned,16,0.099959,0.123637
+7,I tuned,17,0.050612,0.131874
+7,I tuned,18,-0.016682,-0.119573
+7,I tuned,19,0.06947,0.098596
+7,I tuned,20,0.0,0.0
+7,I tuned,21,0.052441,0.002582
+7,I tuned,22,0.067662,0.151398
+7,I tuned,23,0.06739,0.13755
+7,I tuned,24,0.055583,0.072582
+7,N knowledge,0,0.169637,0.2371
+7,N knowledge,1,0.06947,0.098596
+7,N knowledge,2,0.031274,0.053199
+7,N knowledge,3,0.048642,0.117388
+7,N knowledge,4,0.06947,0.098596
+7,N knowledge,5,0.050612,0.131874
+7,N knowledge,6,0.086673,0.158007
+7,N knowledge,7,0.091812,0.114354
+7,N knowledge,8,0.016875,0.072956
+7,N knowledge,9,0.0,0.0
+7,N knowledge,10,0.027923,0.009289
+7,N knowledge,11,0.099959,0.123637
+7,N knowledge,12,0.149208,0.059936
+7,N knowledge,13,0.028889,0.051235
+7,N knowledge,14,-0.041581,-0.018515
+7,N knowledge,15,-0.006889,-0.033926
+7,N knowledge,16,0.099959,0.123637
+7,N knowledge,17,0.050612,0.131874
+7,N knowledge,18,-0.016682,-0.119573
+7,N knowledge,19,0.06947,0.098596
+7,N knowledge,20,0.0,0.0
+7,N knowledge,21,0.04029,0.038866
+7,N knowledge,22,-0.008205,0.070497
+7,N knowledge,23,0.06739,0.13755
+7,N knowledge,24,0.025147,0.069899
+7,K scrambled knowledge,0,0.169637,0.2371
+7,K scrambled knowledge,1,0.06947,0.098596
+7,K scrambled knowledge,2,0.031274,0.053199
+7,K scrambled knowledge,3,0.048642,0.117388
+7,K scrambled knowledge,4,0.067501,0.08411
+7,K scrambled knowledge,5,0.050612,0.131874
+7,K scrambled knowledge,6,0.086673,0.158007
+7,K scrambled knowledge,7,0.091812,0.114354
+7,K scrambled knowledge,8,0.016875,0.072956
+7,K scrambled knowledge,9,0.0,0.0
+7,K scrambled knowledge,10,0.027923,0.009289
+7,K scrambled knowledge,11,0.099959,0.123637
+7,K scrambled knowledge,12,0.149208,0.059936
+7,K scrambled knowledge,13,0.028889,0.051235
+7,K scrambled knowledge,14,-0.041581,-0.018515
+7,K scrambled knowledge,15,-0.006889,-0.033926
+7,K scrambled knowledge,16,0.099959,0.123637
+7,K scrambled knowledge,17,0.050612,0.131874
+7,K scrambled knowledge,18,-0.016682,-0.119573
+7,K scrambled knowledge,19,0.06947,0.098596
+7,K scrambled knowledge,20,0.0,0.0
+7,K scrambled knowledge,21,0.04029,0.038866
+7,K scrambled knowledge,22,0.010662,0.080259
+7,K scrambled knowledge,23,0.06739,0.13755
+7,K scrambled knowledge,24,0.055583,0.072582
+8,A fixed schedule,0,0.045747,-0.1293
+8,A fixed schedule,1,0.049668,-0.019084
+8,A fixed schedule,2,0.0,0.0
+8,A fixed schedule,3,0.091454,0.203805
+8,A fixed schedule,4,0.152402,0.084265
+8,A fixed schedule,5,0.020882,-0.252975
+8,A fixed schedule,6,0.423586,0.294788
+8,A fixed schedule,7,0.138452,0.154165
+8,A fixed schedule,8,0.094147,0.036175
+8,A fixed schedule,9,0.367977,0.273305
+8,A fixed schedule,10,0.057829,0.094204
+8,A fixed schedule,11,0.075993,-0.089434
+8,A fixed schedule,12,0.053815,0.041314
+8,A fixed schedule,13,0.027316,0.007452
+8,A fixed schedule,14,0.0,0.0
+8,A fixed schedule,15,0.083227,0.020544
+8,A fixed schedule,16,0.045238,-0.005625
+8,A fixed schedule,17,0.00982,0.011362
+8,A fixed schedule,18,0.0,0.0
+8,A fixed schedule,19,0.064342,0.077091
+8,A fixed schedule,20,0.106054,0.10892
+8,A fixed schedule,21,0.033694,-0.01747
+8,A fixed schedule,22,0.046143,0.06039
+8,A fixed schedule,23,0.046295,0.125941
+8,A fixed schedule,24,0.102042,0.042367
+8,B random,0,0.045747,-0.1293
+8,B random,1,0.049668,-0.019084
+8,B random,2,0.029001,0.038446
+8,B random,3,0.140805,0.223015
+8,B random,4,0.131617,0.04193
+8,B random,5,0.006282,-0.15809
+8,B random,6,0.402256,0.358201
+8,B random,7,0.151094,0.065441
+8,B random,8,0.120207,0.220444
+8,B random,9,0.43568,0.407298
+8,B random,10,0.0146,-0.094885
+8,B random,11,0.075993,-0.089434
+8,B random,12,0.074599,0.08365
+8,B random,13,-0.029001,-0.038446
+8,B random,14,0.0,0.0
+8,B random,15,0.06961,0.055935
+8,B random,16,0.045238,-0.005625
+8,B random,17,0.00982,0.011362
+8,B random,18,0.0,0.0
+8,B random,19,0.064342,0.077091
+8,B random,20,0.106054,0.10892
+8,B random,21,0.033694,-0.01747
+8,B random,22,0.025358,0.018055
+8,B random,23,0.059205,0.066135
+8,B random,24,0.102042,0.042367
+8,C greedy,0,0.045747,-0.1293
+8,C greedy,1,0.092897,0.170005
+8,C greedy,2,0.041643,-0.050277
+8,C greedy,3,0.140805,0.223015
+8,C greedy,4,0.131617,0.04193
+8,C greedy,5,0.006282,-0.15809
+8,C greedy,6,0.452849,0.412118
+8,C greedy,7,0.165768,0.161617
+8,C greedy,8,0.128897,0.15027
+8,C greedy,9,0.444371,0.337123
+8,C greedy,10,0.029274,0.00129
+8,C greedy,11,0.075993,-0.089434
+8,C greedy,12,0.027207,0.058277
+8,C greedy,13,0.027316,0.007452
+8,C greedy,14,0.0,0.0
+8,C greedy,15,0.111782,0.113458
+8,C greedy,16,0.045238,-0.005625
+8,C greedy,17,0.092897,0.170005
+8,C greedy,18,0.0,0.0
+8,C greedy,19,0.008025,0.031193
+8,C greedy,20,0.09869,0.244093
+8,C greedy,21,0.033694,-0.01747
+8,C greedy,22,0.025358,0.018055
+8,C greedy,23,0.046295,0.125941
+8,C greedy,24,0.102042,0.042367
+8,D least known first,0,0.045747,-0.1293
+8,D least known first,1,0.049668,-0.019084
+8,D least known first,2,0.0,0.0
+8,D least known first,3,0.091454,0.203805
+8,D least known first,4,0.152402,0.084265
+8,D least known first,5,0.020882,-0.252975
+8,D least known first,6,0.423586,0.294788
+8,D least known first,7,0.138452,0.154165
+8,D least known first,8,0.094147,0.036175
+8,D least known first,9,0.367977,0.273305
+8,D least known first,10,0.057829,0.094204
+8,D least known first,11,0.075993,-0.089434
+8,D least known first,12,0.053815,0.041314
+8,D least known first,13,0.027316,0.007452
+8,D least known first,14,0.0,0.0
+8,D least known first,15,0.083227,0.020544
+8,D least known first,16,0.045238,-0.005625
+8,D least known first,17,0.00982,0.011362
+8,D least known first,18,0.0,0.0
+8,D least known first,19,0.064342,0.077091
+8,D least known first,20,0.106054,0.10892
+8,D least known first,21,0.033694,-0.01747
+8,D least known first,22,0.046143,0.06039
+8,D least known first,23,0.046295,0.125941
+8,D least known first,24,0.102042,0.042367
+8,T probability of being best,0,0.045747,-0.1293
+8,T probability of being best,1,0.063635,0.052676
+8,T probability of being best,2,0.041643,-0.050277
+8,T probability of being best,3,0.106054,0.10892
+8,T probability of being best,4,0.096769,0.223145
+8,T probability of being best,5,0.055633,-0.13888
+8,T probability of being best,6,0.367977,0.273305
+8,T probability of being best,7,0.194323,0.254531
+8,T probability of being best,8,0.081505,0.124898
+8,T probability of being best,9,0.410677,0.354594
+8,T probability of being best,10,0.029274,0.00129
+8,T probability of being best,11,0.075993,-0.089434
+8,T probability of being best,12,0.074599,0.08365
+8,T probability of being best,13,0.027316,0.007452
+8,T probability of being best,14,0.0,0.0
+8,T probability of being best,15,0.068553,-0.075631
+8,T probability of being best,16,0.034849,0.023996
+8,T probability of being best,17,0.092897,0.170005
+8,T probability of being best,18,0.0,0.0
+8,T probability of being best,19,0.064342,0.077091
+8,T probability of being best,20,0.120728,0.205095
+8,T probability of being best,21,0.033694,-0.01747
+8,T probability of being best,22,0.046143,0.06039
+8,T probability of being best,23,0.059912,0.09055
+8,T probability of being best,24,0.102042,0.042367
+8,E most informative,0,0.045747,-0.1293
+8,E most informative,1,0.049668,-0.019084
+8,E most informative,2,0.041643,-0.050277
+8,E most informative,3,0.106054,0.10892
+8,E most informative,4,0.131617,0.04193
+8,E most informative,5,0.055633,-0.13888
+8,E most informative,6,0.402256,0.358201
+8,E most informative,7,0.165768,0.161617
+8,E most informative,8,0.128897,0.15027
+8,E most informative,9,0.444371,0.337123
+8,E most informative,10,0.057829,0.094204
+8,E most informative,11,0.075993,-0.089434
+8,E most informative,12,-0.00539,-0.024821
+8,E most informative,13,0.027316,0.007452
+8,E most informative,14,0.0,0.0
+8,E most informative,15,0.083227,0.020544
+8,E most informative,16,0.045238,-0.005625
+8,E most informative,17,0.092897,0.170005
+8,E most informative,18,0.0,0.0
+8,E most informative,19,0.064342,0.077091
+8,E most informative,20,0.120728,0.205095
+8,E most informative,21,0.042172,0.057524
+8,E most informative,22,0.025358,0.018055
+8,E most informative,23,0.088467,0.183465
+8,E most informative,24,0.102042,0.042367
+8,I tuned,0,0.045747,-0.1293
+8,I tuned,1,0.092897,0.170005
+8,I tuned,2,0.041643,-0.050277
+8,I tuned,3,0.106054,0.10892
+8,I tuned,4,0.131617,0.04193
+8,I tuned,5,-0.020761,-0.202698
+8,I tuned,6,0.452849,0.412118
+8,I tuned,7,0.16506,0.137201
+8,I tuned,8,0.120207,0.220444
+8,I tuned,9,0.399231,0.252649
+8,I tuned,10,0.029274,0.00129
+8,I tuned,11,0.075993,-0.089434
+8,I tuned,12,-0.001795,0.019831
+8,I tuned,13,-0.029001,-0.038446
+8,I tuned,14,0.0,0.0
+8,I tuned,15,0.06961,0.055935
+8,I tuned,16,0.045238,-0.005625
+8,I tuned,17,0.00982,0.011362
+8,I tuned,18,0.0,0.0
+8,I tuned,19,0.064342,0.077091
+8,I tuned,20,0.149283,0.298009
+8,I tuned,21,-0.013699,-0.042843
+8,I tuned,22,0.046143,0.06039
+8,I tuned,23,0.059912,0.09055
+8,I tuned,24,0.102042,0.042367
+8,N knowledge,0,0.045747,-0.1293
+8,N knowledge,1,0.049668,-0.019084
+8,N knowledge,2,0.041643,-0.050277
+8,N knowledge,3,0.106054,0.10892
+8,N knowledge,4,0.131617,0.04193
+8,N knowledge,5,0.055633,-0.13888
+8,N knowledge,6,0.388738,0.476003
+8,N knowledge,7,0.194323,0.254531
+8,N knowledge,8,0.128897,0.15027
+8,N knowledge,9,0.444371,0.337123
+8,N knowledge,10,0.029274,0.00129
+8,N knowledge,11,0.075993,-0.089434
+8,N knowledge,12,0.074599,0.08365
+8,N knowledge,13,0.027316,0.007452
+8,N knowledge,14,0.0,0.0
+8,N knowledge,15,0.068553,-0.075631
+8,N knowledge,16,0.045238,-0.005625
+8,N knowledge,17,0.092897,0.170005
+8,N knowledge,18,0.0,0.0
+8,N knowledge,19,0.064342,0.077091
+8,N knowledge,20,0.120728,0.205095
+8,N knowledge,21,-0.001057,-0.131566
+8,N knowledge,22,0.046143,0.06039
+8,N knowledge,23,0.088467,0.183465
+8,N knowledge,24,0.102042,0.042367
+8,K scrambled knowledge,0,0.045747,-0.1293
+8,K scrambled knowledge,1,0.049668,-0.019084
+8,K scrambled knowledge,2,0.041643,-0.050277
+8,K scrambled knowledge,3,0.106054,0.10892
+8,K scrambled knowledge,4,0.131617,0.04193
+8,K scrambled knowledge,5,0.020882,-0.252975
+8,K scrambled knowledge,6,0.40962,0.223028
+8,K scrambled knowledge,7,0.138452,0.154165
+8,K scrambled knowledge,8,0.128897,0.15027
+8,K scrambled knowledge,9,0.410677,0.354594
+8,K scrambled knowledge,10,0.029274,0.00129
+8,K scrambled knowledge,11,0.075993,-0.089434
+8,K scrambled knowledge,12,-0.00539,-0.024821
+8,K scrambled knowledge,13,0.027316,0.007452
+8,K scrambled knowledge,14,0.0,0.0
+8,K scrambled knowledge,15,0.068553,-0.075631
+8,K scrambled knowledge,16,0.045238,-0.005625
+8,K scrambled knowledge,17,0.00982,0.011362
+8,K scrambled knowledge,18,0.0,0.0
+8,K scrambled knowledge,19,0.064342,0.077091
+8,K scrambled knowledge,20,0.120728,0.205095
+8,K scrambled knowledge,21,-0.001057,-0.131566
+8,K scrambled knowledge,22,0.046143,0.06039
+8,K scrambled knowledge,23,0.088467,0.183465
+8,K scrambled knowledge,24,0.102042,0.042367
+9,A fixed schedule,0,-0.062494,-0.082758
+9,A fixed schedule,1,0.012938,0.017595
+9,A fixed schedule,2,0.038517,0.101233
+9,A fixed schedule,3,0.091409,0.112198
+9,A fixed schedule,4,0.013571,0.107366
+9,A fixed schedule,5,0.090262,0.146548
+9,A fixed schedule,6,0.0,0.0
+9,A fixed schedule,7,-0.019579,-0.040622
+9,A fixed schedule,8,-0.043329,-0.148126
+9,A fixed schedule,9,0.024638,-0.079668
+9,A fixed schedule,10,0.068568,0.085002
+9,A fixed schedule,11,0.0,0.0
+9,A fixed schedule,12,0.0,0.0
+9,A fixed schedule,13,-0.057684,-0.135652
+9,A fixed schedule,14,-0.027614,0.026586
+9,A fixed schedule,15,0.06349,0.035712
+9,A fixed schedule,16,0.010869,-0.094982
+9,A fixed schedule,17,0.0,0.0
+9,A fixed schedule,18,0.056834,0.009959
+9,A fixed schedule,19,-0.031213,0.00013
+9,A fixed schedule,20,-0.011614,0.005386
+9,A fixed schedule,21,0.013571,0.107366
+9,A fixed schedule,22,0.014452,0.038282
+9,A fixed schedule,23,0.432872,0.39
+9,A fixed schedule,24,0.0,0.0
+9,B random,0,-0.062494,-0.082758
+9,B random,1,0.069073,0.002247
+9,B random,2,0.038517,0.101233
+9,B random,3,0.091409,0.112198
+9,B random,4,0.013571,0.107366
+9,B random,5,0.090262,0.146548
+9,B random,6,0.0,0.0
+9,B random,7,0.0,0.0
+9,B random,8,-0.043329,-0.148126
+9,B random,9,0.024638,-0.079668
+9,B random,10,0.068568,0.085002
+9,B random,11,0.001354,-0.043787
+9,B random,12,0.0,0.0
+9,B random,13,-0.057684,-0.135652
+9,B random,14,0.0,0.0
+9,B random,15,0.056685,0.037031
+9,B random,16,0.052764,0.012253
+9,B random,17,0.0,0.0
+9,B random,18,0.056834,0.009959
+9,B random,19,-0.031213,0.00013
+9,B random,20,-0.006169,-0.010723
+9,B random,21,0.013571,0.107366
+9,B random,22,0.014452,0.038282
+9,B random,23,0.392549,0.296765
+9,B random,24,0.0,0.0
+9,C greedy,0,0.0,0.0
+9,C greedy,1,0.012938,0.017595
+9,C greedy,2,0.038517,0.101233
+9,C greedy,3,0.063086,0.112328
+9,C greedy,4,0.013571,0.107366
+9,C greedy,5,0.090262,0.146548
+9,C greedy,6,-0.056135,0.015348
+9,C greedy,7,0.0,0.0
+9,C greedy,8,0.042166,-0.027692
+9,C greedy,9,0.05659,0.005015
+9,C greedy,10,0.081788,0.027518
+9,C greedy,11,0.08685,0.076648
+9,C greedy,12,0.0,0.0
+9,C greedy,13,0.027811,-0.015218
+9,C greedy,14,0.0,0.0
+9,C greedy,15,0.06349,0.035712
+9,C greedy,16,0.052764,0.012253
+9,C greedy,17,0.0,0.0
+9,C greedy,18,0.056834,0.009959
+9,C greedy,19,-0.031213,0.00013
+9,C greedy,20,0.041733,0.029769
+9,C greedy,21,0.013571,0.107366
+9,C greedy,22,0.014452,0.038282
+9,C greedy,23,0.389958,0.347864
+9,C greedy,24,0.0,0.0
+9,D least known first,0,-0.062494,-0.082758
+9,D least known first,1,0.012938,0.017595
+9,D least known first,2,0.038517,0.101233
+9,D least known first,3,0.091409,0.112198
+9,D least known first,4,0.013571,0.107366
+9,D least known first,5,0.090262,0.146548
+9,D least known first,6,0.0,0.0
+9,D least known first,7,-0.019579,-0.040622
+9,D least known first,8,-0.043329,-0.148126
+9,D least known first,9,0.024638,-0.079668
+9,D least known first,10,0.068568,0.085002
+9,D least known first,11,0.0,0.0
+9,D least known first,12,0.0,0.0
+9,D least known first,13,-0.057684,-0.135652
+9,D least known first,14,-0.027614,0.026586
+9,D least known first,15,0.06349,0.035712
+9,D least known first,16,0.010869,-0.094982
+9,D least known first,17,0.0,0.0
+9,D least known first,18,0.056834,0.009959
+9,D least known first,19,-0.031213,0.00013
+9,D least known first,20,-0.011614,0.005386
+9,D least known first,21,0.013571,0.107366
+9,D least known first,22,0.014452,0.038282
+9,D least known first,23,0.432872,0.39
+9,D least known first,24,0.0,0.0
+9,T probability of being best,0,0.0,0.0
+9,T probability of being best,1,0.069073,0.002247
+9,T probability of being best,2,0.038517,0.101233
+9,T probability of being best,3,0.091409,0.112198
+9,T probability of being best,4,0.013571,0.107366
+9,T probability of being best,5,0.090262,0.146548
+9,T probability of being best,6,0.0,0.0
+9,T probability of being best,7,-0.019579,-0.040622
+9,T probability of being best,8,0.042166,-0.027692
+9,T probability of being best,9,0.096914,0.09825
+9,T probability of being best,10,0.068568,0.085002
+9,T probability of being best,11,0.08685,0.076648
+9,T probability of being best,12,0.0,0.0
+9,T probability of being best,13,-0.057684,-0.135652
+9,T probability of being best,14,-0.027614,0.026586
+9,T probability of being best,15,0.06349,0.035712
+9,T probability of being best,16,0.027032,-0.038716
+9,T probability of being best,17,0.0,0.0
+9,T probability of being best,18,0.11018,0.034342
+9,T probability of being best,19,-0.031213,0.00013
+9,T probability of being best,20,-0.011614,0.005386
+9,T probability of being best,21,0.013571,0.107366
+9,T probability of being best,22,0.014452,0.038282
+9,T probability of being best,23,0.365517,0.33548
+9,T probability of being best,24,0.0,0.0
+9,E most informative,0,-0.062494,-0.082758
+9,E most informative,1,0.069073,0.002247
+9,E most informative,2,0.038517,0.101233
+9,E most informative,3,0.091409,0.112198
+9,E most informative,4,0.013571,0.107366
+9,E most informative,5,0.090262,0.146548
+9,E most informative,6,-0.056135,0.015348
+9,E most informative,7,0.0,0.0
+9,E most informative,8,0.042166,-0.027692
+9,E most informative,9,0.096914,0.09825
+9,E most informative,10,0.068568,0.085002
+9,E most informative,11,0.08685,0.076648
+9,E most informative,12,0.0,0.0
+9,E most informative,13,-0.057684,-0.135652
+9,E most informative,14,-0.027614,0.026586
+9,E most informative,15,0.06349,0.035712
+9,E most informative,16,0.055654,0.012253
+9,E most informative,17,0.0,0.0
+9,E most informative,18,0.124771,0.076608
+9,E most informative,19,-0.031213,0.00013
+9,E most informative,20,0.041733,0.029769
+9,E most informative,21,0.013571,0.107366
+9,E most informative,22,0.014452,0.038282
+9,E most informative,23,0.389958,0.347864
+9,E most informative,24,0.0,0.0
+9,I tuned,0,-0.062494,-0.082758
+9,I tuned,1,0.012938,0.017595
+9,I tuned,2,0.038517,0.101233
+9,I tuned,3,0.063086,0.112328
+9,I tuned,4,0.013571,0.107366
+9,I tuned,5,0.090262,0.146548
+9,I tuned,6,-0.056135,0.015348
+9,I tuned,7,0.0,0.0
+9,I tuned,8,0.042166,-0.027692
+9,I tuned,9,0.096914,0.09825
+9,I tuned,10,0.081788,0.027518
+9,I tuned,11,0.08685,0.076648
+9,I tuned,12,0.0,0.0
+9,I tuned,13,0.027811,-0.015218
+9,I tuned,14,-0.027614,0.026586
+9,I tuned,15,0.06349,0.035712
+9,I tuned,16,0.027032,-0.038716
+9,I tuned,17,0.0,0.0
+9,I tuned,18,0.056834,0.009959
+9,I tuned,19,-0.031213,0.00013
+9,I tuned,20,0.041733,0.029769
+9,I tuned,21,0.013571,0.107366
+9,I tuned,22,0.014452,0.038282
+9,I tuned,23,0.389958,0.347864
+9,I tuned,24,0.0,0.0
+9,N knowledge,0,-0.062494,-0.082758
+9,N knowledge,1,0.012938,0.017595
+9,N knowledge,2,0.038517,0.101233
+9,N knowledge,3,0.063086,0.112328
+9,N knowledge,4,0.013571,0.107366
+9,N knowledge,5,0.090262,0.146548
+9,N knowledge,6,-0.056135,0.015348
+9,N knowledge,7,0.0,0.0
+9,N knowledge,8,0.042166,-0.027692
+9,N knowledge,9,0.096914,0.09825
+9,N knowledge,10,0.068568,0.085002
+9,N knowledge,11,0.08685,0.076648
+9,N knowledge,12,0.0,0.0
+9,N knowledge,13,0.027811,-0.015218
+9,N knowledge,14,-0.027614,0.026586
+9,N knowledge,15,0.06349,0.035712
+9,N knowledge,16,0.081085,0.152028
+9,N knowledge,17,0.0,0.0
+9,N knowledge,18,0.11018,0.034342
+9,N knowledge,19,-0.031213,0.00013
+9,N knowledge,20,0.041733,0.029769
+9,N knowledge,21,0.013571,0.107366
+9,N knowledge,22,0.014452,0.038282
+9,N knowledge,23,0.389958,0.347864
+9,N knowledge,24,0.0,0.0
+9,K scrambled knowledge,0,0.0,0.0
+9,K scrambled knowledge,1,0.012938,0.017595
+9,K scrambled knowledge,2,0.038517,0.101233
+9,K scrambled knowledge,3,0.063086,0.112328
+9,K scrambled knowledge,4,0.013571,0.107366
+9,K scrambled knowledge,5,0.090262,0.146548
+9,K scrambled knowledge,6,-0.056135,0.015348
+9,K scrambled knowledge,7,0.0,0.0
+9,K scrambled knowledge,8,0.042166,-0.027692
+9,K scrambled knowledge,9,0.096914,0.09825
+9,K scrambled knowledge,10,0.081788,0.027518
+9,K scrambled knowledge,11,0.08685,0.076648
+9,K scrambled knowledge,12,0.0,0.0
+9,K scrambled knowledge,13,-0.057684,-0.135652
+9,K scrambled knowledge,14,0.025732,0.050969
+9,K scrambled knowledge,15,0.06349,0.035712
+9,K scrambled knowledge,16,0.052764,0.012253
+9,K scrambled knowledge,17,0.0,0.0
+9,K scrambled knowledge,18,0.056834,0.009959
+9,K scrambled knowledge,19,-0.031213,0.00013
+9,K scrambled knowledge,20,0.041733,0.029769
+9,K scrambled knowledge,21,0.013571,0.107366
+9,K scrambled knowledge,22,0.014452,0.038282
+9,K scrambled knowledge,23,0.389958,0.347864
+9,K scrambled knowledge,24,0.0,0.0
+10,A fixed schedule,0,0.0,0.0
+10,A fixed schedule,1,0.07784,0.11923
+10,A fixed schedule,2,0.0,0.0
+10,A fixed schedule,3,0.098145,0.076861
+10,A fixed schedule,4,-0.015289,-0.053034
+10,A fixed schedule,5,-0.081154,-0.115109
+10,A fixed schedule,6,0.050486,0.059504
+10,A fixed schedule,7,0.04171,0.036868
+10,A fixed schedule,8,-0.046676,-0.107096
+10,A fixed schedule,9,0.03057,0.090971
+10,A fixed schedule,10,-0.007744,-0.009809
+10,A fixed schedule,11,-0.059547,-0.11853
+10,A fixed schedule,12,0.055712,0.011945
+10,A fixed schedule,13,0.038369,-0.06853
+10,A fixed schedule,14,0.050872,0.151064
+10,A fixed schedule,15,-0.010988,0.005511
+10,A fixed schedule,16,-0.026868,0.028323
+10,A fixed schedule,17,-0.016555,0.091153
+10,A fixed schedule,18,0.038293,0.130652
+10,A fixed schedule,19,0.062244,0.108876
+10,A fixed schedule,20,0.046741,0.100208
+10,A fixed schedule,21,0.05552,0.108646
+10,A fixed schedule,22,0.151957,0.083585
+10,A fixed schedule,23,0.054294,0.056953
+10,A fixed schedule,24,0.050736,-0.062404
+10,B random,0,0.0,0.0
+10,B random,1,0.07784,0.11923
+10,B random,2,-0.002751,-0.025029
+10,B random,3,0.098145,0.076861
+10,B random,4,0.047976,0.065422
+10,B random,5,-0.081154,-0.115109
+10,B random,6,0.050486,0.059504
+10,B random,7,0.04171,0.036868
+10,B random,8,-0.046676,-0.107096
+10,B random,9,0.03057,0.090971
+10,B random,10,0.027182,-0.038201
+10,B random,11,0.030543,0.021485
+10,B random,12,0.055712,0.011945
+10,B random,13,0.049528,-0.066352
+10,B random,14,-0.011158,-0.002177
+10,B random,15,-0.037928,-0.018425
+10,B random,16,-0.026868,0.028323
+10,B random,17,-0.016555,0.091153
+10,B random,18,0.038293,0.130652
+10,B random,19,0.086562,0.113772
+10,B random,20,0.0,0.0
+10,B random,21,-0.026868,0.028323
+10,B random,22,0.151957,0.083585
+10,B random,23,0.051543,0.031924
+10,B random,24,0.01581,-0.034012
+10,C greedy,0,0.054215,0.091173
+10,C greedy,1,0.07784,0.11923
+10,C greedy,2,-0.002751,-0.025029
+10,C greedy,3,0.029287,-0.045403
+10,C greedy,4,-0.015289,-0.053034
+10,C greedy,5,-0.06203,-0.153242
+10,C greedy,6,0.042141,0.030665
+10,C greedy,7,-0.018803,-0.056558
+10,C greedy,8,-0.046676,-0.107096
+10,C greedy,9,0.0,0.0
+10,C greedy,10,-0.007744,-0.009809
+10,C greedy,11,-0.007744,-0.009809
+10,C greedy,12,0.047339,-0.007027
+10,C greedy,13,0.038369,-0.06853
+10,C greedy,14,0.052106,0.116278
+10,C greedy,15,-0.010988,0.005511
+10,C greedy,16,-0.007744,-0.009809
+10,C greedy,17,0.0,0.0
+10,C greedy,18,0.120682,0.210975
+10,C greedy,19,0.080969,0.109963
+10,C greedy,20,0.045224,0.040393
+10,C greedy,21,0.05552,0.108646
+10,C greedy,22,0.065228,0.003257
+10,C greedy,23,0.051543,0.031924
+10,C greedy,24,0.01581,-0.034012
+10,D least known first,0,0.0,0.0
+10,D least known first,1,0.07784,0.11923
+10,D least known first,2,0.0,0.0
+10,D least known first,3,0.098145,0.076861
+10,D least known first,4,-0.015289,-0.053034
+10,D least known first,5,-0.081154,-0.115109
+10,D least known first,6,0.050486,0.059504
+10,D least known first,7,0.04171,0.036868
+10,D least known first,8,-0.046676,-0.107096
+10,D least known first,9,0.03057,0.090971
+10,D least known first,10,-0.007744,-0.009809
+10,D least known first,11,-0.059547,-0.11853
+10,D least known first,12,0.055712,0.011945
+10,D least known first,13,0.038369,-0.06853
+10,D least known first,14,0.050872,0.151064
+10,D least known first,15,-0.010988,0.005511
+10,D least known first,16,-0.026868,0.028323
+10,D least known first,17,-0.016555,0.091153
+10,D least known first,18,0.038293,0.130652
+10,D least known first,19,0.062244,0.108876
+10,D least known first,20,0.046741,0.100208
+10,D least known first,21,0.05552,0.108646
+10,D least known first,22,0.151957,0.083585
+10,D least known first,23,0.054294,0.056953
+10,D least known first,24,0.050736,-0.062404
+10,T probability of being best,0,0.0,0.0
+10,T probability of being best,1,0.07784,0.11923
+10,T probability of being best,2,-0.024977,-0.087162
+10,T probability of being best,3,0.029287,-0.045403
+10,T probability of being best,4,0.047976,0.065422
+10,T probability of being best,5,-0.06203,-0.153242
+10,T probability of being best,6,0.042141,0.030665
+10,T probability of being best,7,-0.018803,-0.056558
+10,T probability of being best,8,-0.046676,-0.107096
+10,T probability of being best,9,0.03057,0.090971
+10,T probability of being best,10,0.036796,0.10756
+10,T probability of being best,11,-0.007744,-0.009809
+10,T probability of being best,12,0.055712,0.011945
+10,T probability of being best,13,0.082909,0.048839
+10,T probability of being best,14,-0.011158,-0.002177
+10,T probability of being best,15,-0.018803,-0.056558
+10,T probability of being best,16,0.054286,0.143432
+10,T probability of being best,17,-0.016555,0.091153
+10,T probability of being best,18,0.075789,0.15528
+10,T probability of being best,19,0.080969,0.109963
+10,T probability of being best,20,0.045224,0.040393
+10,T probability of being best,21,0.05552,0.108646
+10,T probability of being best,22,0.161571,0.229346
+10,T probability of being best,23,0.051543,0.031924
+10,T probability of being best,24,0.01581,-0.034012
+10,E most informative,0,0.054215,0.091173
+10,E most informative,1,0.07784,0.11923
+10,E most informative,2,-0.024977,-0.087162
+10,E most informative,3,0.029287,-0.045403
+10,E most informative,4,-0.015289,-0.053034
+10,E most informative,5,-0.081154,-0.115109
+10,E most informative,6,0.026168,0.054608
+10,E most informative,7,0.04171,0.036868
+10,E most informative,8,0.016588,0.011359
+10,E most informative,9,0.03057,0.090971
+10,E most informative,10,-0.007744,-0.009809
+10,E most informative,11,0.036796,0.10756
+10,E most informative,12,0.038369,-0.06853
+10,E most informative,13,0.038369,-0.06853
+10,E most informative,14,0.033381,0.115191
+10,E most informative,15,-0.037928,-0.018425
+10,E most informative,16,-0.026868,0.028323
+10,E most informative,17,0.0,0.0
+10,E most informative,18,0.120682,0.210975
+10,E most informative,19,0.062244,0.108876
+10,E most informative,20,0.045224,0.040393
+10,E most informative,21,0.054286,0.143432
+10,E most informative,22,0.13232,0.165011
+10,E most informative,23,0.051543,0.031924
+10,E most informative,24,0.01581,-0.034012
+10,I tuned,0,0.054215,0.091173
+10,I tuned,1,0.054098,-0.002718
+10,I tuned,2,-0.024977,-0.087162
+10,I tuned,3,0.029287,-0.045403
+10,I tuned,4,-0.015289,-0.053034
+10,I tuned,5,-0.06203,-0.153242
+10,I tuned,6,0.042141,0.030665
+10,I tuned,7,-0.018803,-0.056558
+10,I tuned,8,-0.046676,-0.107096
+10,I tuned,9,0.03057,0.090971
+10,I tuned,10,-0.007744,-0.009809
+10,I tuned,11,0.007545,0.043225
+10,I tuned,12,0.038369,-0.06853
+10,I tuned,13,0.076656,-0.037236
+10,I tuned,14,-0.011158,-0.002177
+10,I tuned,15,-0.018803,-0.056558
+10,I tuned,16,0.054286,0.143432
+10,I tuned,17,-0.016555,0.091153
+10,I tuned,18,0.120682,0.210975
+10,I tuned,19,0.062244,0.108876
+10,I tuned,20,0.045224,0.040393
+10,I tuned,21,0.054286,0.143432
+10,I tuned,22,0.161571,0.229346
+10,I tuned,23,0.054294,0.056953
+10,I tuned,24,0.01581,-0.034012
+10,N knowledge,0,0.054215,0.091173
+10,N knowledge,1,0.050736,-0.062404
+10,N knowledge,2,-0.024977,-0.087162
+10,N knowledge,3,0.029287,-0.045403
+10,N knowledge,4,-0.015289,-0.053034
+10,N knowledge,5,-0.081154,-0.115109
+10,N knowledge,6,0.026168,0.054608
+10,N knowledge,7,0.04171,0.036868
+10,N knowledge,8,0.016588,0.011359
+10,N knowledge,9,0.03057,0.090971
+10,N knowledge,10,0.027182,-0.038201
+10,N knowledge,11,-0.059547,-0.11853
+10,N knowledge,12,0.038369,-0.06853
+10,N knowledge,13,0.038369,-0.06853
+10,N knowledge,14,0.033381,0.115191
+10,N knowledge,15,0.04171,0.036868
+10,N knowledge,16,0.036796,0.10756
+10,N knowledge,17,0.0,0.0
+10,N knowledge,18,0.120682,0.210975
+10,N knowledge,19,0.062244,0.108876
+10,N knowledge,20,0.045224,0.040393
+10,N knowledge,21,0.054286,0.143432
+10,N knowledge,22,0.151957,0.083585
+10,N knowledge,23,0.051543,0.031924
+10,N knowledge,24,0.01581,-0.034012
+10,K scrambled knowledge,0,0.054215,0.091173
+10,K scrambled knowledge,1,0.07784,0.11923
+10,K scrambled knowledge,2,-0.024977,-0.087162
+10,K scrambled knowledge,3,0.029287,-0.045403
+10,K scrambled knowledge,4,-0.015289,-0.053034
+10,K scrambled knowledge,5,-0.081154,-0.115109
+10,K scrambled knowledge,6,0.026168,0.054608
+10,K scrambled knowledge,7,0.04171,0.036868
+10,K scrambled knowledge,8,0.016588,0.011359
+10,K scrambled knowledge,9,0.03057,0.090971
+10,K scrambled knowledge,10,-0.007744,-0.009809
+10,K scrambled knowledge,11,0.036796,0.10756
+10,K scrambled knowledge,12,0.038369,-0.06853
+10,K scrambled knowledge,13,0.038369,-0.06853
+10,K scrambled knowledge,14,0.033381,0.115191
+10,K scrambled knowledge,15,-0.037928,-0.018425
+10,K scrambled knowledge,16,0.036796,0.10756
+10,K scrambled knowledge,17,0.028338,0.146848
+10,K scrambled knowledge,18,0.120682,0.210975
+10,K scrambled knowledge,19,0.062244,0.108876
+10,K scrambled knowledge,20,0.045224,0.040393
+10,K scrambled knowledge,21,0.054286,0.143432
+10,K scrambled knowledge,22,0.185888,0.234242
+10,K scrambled knowledge,23,0.051543,0.031924
+10,K scrambled knowledge,24,0.01581,-0.034012
+11,A fixed schedule,0,0.0,0.0
+11,A fixed schedule,1,0.122277,0.125298
+11,A fixed schedule,2,0.138671,0.196467
+11,A fixed schedule,3,0.148817,0.187071
+11,A fixed schedule,4,0.038846,0.07479
+11,A fixed schedule,5,0.004996,0.100711
+11,A fixed schedule,6,0.050443,0.070119
+11,A fixed schedule,7,0.033824,0.050397
+11,A fixed schedule,8,0.12345,0.199037
+11,A fixed schedule,9,0.057526,0.072823
+11,A fixed schedule,10,0.0,0.0
+11,A fixed schedule,11,0.0,0.0
+11,A fixed schedule,12,0.169886,0.162558
+11,A fixed schedule,13,0.049761,0.0247
+11,A fixed schedule,14,0.079485,0.061183
+11,A fixed schedule,15,0.030336,-0.020233
+11,A fixed schedule,16,0.168942,0.285918
+11,A fixed schedule,17,0.057526,0.072823
+11,A fixed schedule,18,0.101924,0.101718
+11,A fixed schedule,19,0.013343,0.029533
+11,A fixed schedule,20,0.084782,0.034314
+11,A fixed schedule,21,0.013116,0.024135
+11,A fixed schedule,22,0.004555,0.054766
+11,A fixed schedule,23,0.020881,0.072257
+11,A fixed schedule,24,0.088071,0.095022
+11,B random,0,0.0,0.0
+11,B random,1,0.122277,0.125298
+11,B random,2,0.138671,0.196467
+11,B random,3,0.148817,0.187071
+11,B random,4,0.038662,0.051823
+11,B random,5,0.0,0.0
+11,B random,6,0.050443,0.070119
+11,B random,7,0.026606,0.018695
+11,B random,8,0.150056,0.217732
+11,B random,9,0.064744,0.104525
+11,B random,10,0.0,0.0
+11,B random,11,0.0,0.0
+11,B random,12,0.169444,0.116612
+11,B random,13,0.049761,0.0247
+11,B random,14,0.084297,0.138927
+11,B random,15,0.036645,0.000565
+11,B random,16,0.177474,0.237707
+11,B random,17,0.057526,0.072823
+11,B random,18,0.101924,0.101718
+11,B random,19,0.013343,0.029533
+11,B random,20,0.084782,0.034314
+11,B random,21,-0.044619,-0.09112
+11,B random,22,0.0,0.0
+11,B random,23,0.007542,0.019293
+11,B random,24,0.088071,0.095022
+11,C greedy,0,0.0,0.0
+11,C greedy,1,0.177474,0.237707
+11,C greedy,2,0.138671,0.196467
+11,C greedy,3,0.148817,0.187071
+11,C greedy,4,0.038662,0.051823
+11,C greedy,5,0.0,0.0
+11,C greedy,6,0.050443,0.070119
+11,C greedy,7,0.026606,0.018695
+11,C greedy,8,0.150056,0.217732
+11,C greedy,9,0.064744,0.104525
+11,C greedy,10,0.0,0.0
+11,C greedy,11,0.0,0.0
+11,C greedy,12,0.169886,0.162558
+11,C greedy,13,0.049761,0.0247
+11,C greedy,14,0.092828,0.090716
+11,C greedy,15,0.03052,0.002735
+11,C greedy,16,0.170256,0.206005
+11,C greedy,17,0.057526,0.072823
+11,C greedy,18,0.109142,0.13342
+11,C greedy,19,-0.000184,-0.022967
+11,C greedy,20,0.166734,0.136535
+11,C greedy,21,0.013116,0.024135
+11,C greedy,22,0.013528,0.0525
+11,C greedy,23,0.020881,0.072257
+11,C greedy,24,0.088071,0.095022
+11,D least known first,0,0.0,0.0
+11,D least known first,1,0.122277,0.125298
+11,D least known first,2,0.138671,0.196467
+11,D least known first,3,0.148817,0.187071
+11,D least known first,4,0.038846,0.07479
+11,D least known first,5,0.004996,0.100711
+11,D least known first,6,0.050443,0.070119
+11,D least known first,7,0.033824,0.050397
+11,D least known first,8,0.12345,0.199037
+11,D least known first,9,0.057526,0.072823
+11,D least known first,10,0.0,0.0
+11,D least known first,11,0.0,0.0
+11,D least known first,12,0.169886,0.162558
+11,D least known first,13,0.049761,0.0247
+11,D least known first,14,0.079485,0.061183
+11,D least known first,15,0.030336,-0.020233
+11,D least known first,16,0.168942,0.285918
+11,D least known first,17,0.057526,0.072823
+11,D least known first,18,0.101924,0.101718
+11,D least known first,19,0.013343,0.029533
+11,D least known first,20,0.084782,0.034314
+11,D least known first,21,0.013116,0.024135
+11,D least known first,22,0.004555,0.054766
+11,D least known first,23,0.020881,0.072257
+11,D least known first,24,0.088071,0.095022
+11,T probability of being best,0,0.0,0.0
+11,T probability of being best,1,0.177474,0.237707
+11,T probability of being best,2,0.138671,0.196467
+11,T probability of being best,3,0.148817,0.187071
+11,T probability of being best,4,0.038662,0.051823
+11,T probability of being best,5,0.0,0.0
+11,T probability of being best,6,0.050443,0.070119
+11,T probability of being best,7,0.026606,0.018695
+11,T probability of being best,8,0.143747,0.196934
+11,T probability of being best,9,0.051217,0.052025
+11,T probability of being best,10,0.0,0.0
+11,T probability of being best,11,0.0,0.0
+11,T probability of being best,12,0.169886,0.162558
+11,T probability of being best,13,0.049761,0.0247
+11,T probability of being best,14,0.040639,-0.013607
+11,T probability of being best,15,0.036645,0.000565
+11,T probability of being best,16,0.170256,0.206005
+11,T probability of being best,17,0.056213,0.152736
+11,T probability of being best,18,0.100611,0.18163
+11,T probability of being best,19,0.013343,0.029533
+11,T probability of being best,20,0.172853,0.129336
+11,T probability of being best,21,0.013116,0.024135
+11,T probability of being best,22,0.013528,0.0525
+11,T probability of being best,23,0.020881,0.072257
+11,T probability of being best,24,0.088071,0.095022
+11,E most informative,0,-0.004996,-0.100711
+11,E most informative,1,0.177474,0.237707
+11,E most informative,2,0.138671,0.196467
+11,E most informative,3,0.148817,0.187071
+11,E most informative,4,0.038662,0.051823
+11,E most informative,5,0.004996,0.100711
+11,E most informative,6,0.050443,0.070119
+11,E most informative,7,0.026606,0.018695
+11,E most informative,8,0.150056,0.217732
+11,E most informative,9,0.064744,0.104525
+11,E most informative,10,0.0,0.0
+11,E most informative,11,0.0,0.0
+11,E most informative,12,0.164889,0.061846
+11,E most informative,13,0.049761,0.0247
+11,E most informative,14,0.0793,0.038215
+11,E most informative,15,0.036645,0.000565
+11,E most informative,16,0.170256,0.206005
+11,E most informative,17,0.056213,0.152736
+11,E most informative,18,0.109142,0.13342
+11,E most informative,19,0.013343,0.029533
+11,E most informative,20,0.172853,0.129336
+11,E most informative,21,0.013116,0.024135
+11,E most informative,22,0.004555,0.054766
+11,E most informative,23,0.020881,0.072257
+11,E most informative,24,0.088071,0.095022
+11,I tuned,0,0.0,0.0
+11,I tuned,1,0.177474,0.237707
+11,I tuned,2,0.138671,0.196467
+11,I tuned,3,0.148817,0.187071
+11,I tuned,4,0.038662,0.051823
+11,I tuned,5,0.004996,0.100711
+11,I tuned,6,0.050443,0.070119
+11,I tuned,7,0.033824,0.050397
+11,I tuned,8,0.143931,0.219901
+11,I tuned,9,0.064744,0.104525
+11,I tuned,10,0.0,0.0
+11,I tuned,11,0.0,0.0
+11,I tuned,12,0.169886,0.162558
+11,I tuned,13,0.049761,0.0247
+11,I tuned,14,0.092828,0.090716
+11,I tuned,15,0.035332,0.080478
+11,I tuned,16,0.177474,0.237707
+11,I tuned,17,0.056213,0.152736
+11,I tuned,18,0.109142,0.13342
+11,I tuned,19,-0.000184,-0.022967
+11,I tuned,20,0.172853,0.129336
+11,I tuned,21,0.049761,0.0247
+11,I tuned,22,0.013528,0.0525
+11,I tuned,23,0.020881,0.072257
+11,I tuned,24,0.088071,0.095022
+11,N knowledge,0,-0.004996,-0.100711
+11,N knowledge,1,0.177474,0.237707
+11,N knowledge,2,0.138671,0.196467
+11,N knowledge,3,0.148817,0.187071
+11,N knowledge,4,0.038662,0.051823
+11,N knowledge,5,0.004996,0.100711
+11,N knowledge,6,0.050443,0.070119
+11,N knowledge,7,0.033824,0.050397
+11,N knowledge,8,0.150056,0.217732
+11,N knowledge,9,0.064744,0.104525
+11,N knowledge,10,0.0,0.0
+11,N knowledge,11,0.0,0.0
+11,N knowledge,12,0.164889,0.061846
+11,N knowledge,13,0.049761,0.0247
+11,N knowledge,14,0.0793,0.038215
+11,N knowledge,15,0.036645,0.000565
+11,N knowledge,16,0.170256,0.206005
+11,N knowledge,17,0.056213,0.152736
+11,N knowledge,18,0.109142,0.13342
+11,N knowledge,19,0.013343,0.029533
+11,N knowledge,20,0.172853,0.129336
+11,N knowledge,21,0.01393,0.137364
+11,N knowledge,22,0.004555,0.054766
+11,N knowledge,23,0.020881,0.072257
+11,N knowledge,24,0.088071,0.095022
+11,K scrambled knowledge,0,-0.004996,-0.100711
+11,K scrambled knowledge,1,0.177474,0.237707
+11,K scrambled knowledge,2,0.138671,0.196467
+11,K scrambled knowledge,3,0.148817,0.187071
+11,K scrambled knowledge,4,0.038662,0.051823
+11,K scrambled knowledge,5,0.004996,0.100711
+11,K scrambled knowledge,6,0.050443,0.070119
+11,K scrambled knowledge,7,0.026606,0.018695
+11,K scrambled knowledge,8,0.150056,0.217732
+11,K scrambled knowledge,9,0.064744,0.104525
+11,K scrambled knowledge,10,0.0,0.0
+11,K scrambled knowledge,11,0.0,0.0
+11,K scrambled knowledge,12,0.164889,0.061846
+11,K scrambled knowledge,13,0.049761,0.0247
+11,K scrambled knowledge,14,0.0793,0.038215
+11,K scrambled knowledge,15,0.036645,0.000565
+11,K scrambled knowledge,16,0.177474,0.237707
+11,K scrambled knowledge,17,0.056213,0.152736
+11,K scrambled knowledge,18,0.109142,0.13342
+11,K scrambled knowledge,19,0.013343,0.029533
+11,K scrambled knowledge,20,0.172853,0.129336
+11,K scrambled knowledge,21,0.013116,0.024135
+11,K scrambled knowledge,22,0.004555,0.054766
+11,K scrambled knowledge,23,0.020881,0.072257
+11,K scrambled knowledge,24,0.088071,0.095022
+12,A fixed schedule,0,0.086198,0.130947
+12,A fixed schedule,1,0.0,0.0
+12,A fixed schedule,2,0.050508,0.09374
+12,A fixed schedule,3,-0.003734,0.10665
+12,A fixed schedule,4,0.363193,0.306342
+12,A fixed schedule,5,0.158503,0.067192
+12,A fixed schedule,6,0.133731,0.152987
+12,A fixed schedule,7,0.095511,0.161921
+12,A fixed schedule,8,0.085044,-0.037657
+12,A fixed schedule,9,0.070176,0.090106
+12,A fixed schedule,10,0.053094,-0.00546
+12,A fixed schedule,11,0.205025,0.195125
+12,A fixed schedule,12,0.185082,0.203466
+12,A fixed schedule,13,0.076356,0.009261
+12,A fixed schedule,14,0.043845,0.133984
+12,A fixed schedule,15,0.032745,-0.048403
+12,A fixed schedule,16,0.027669,0.135951
+12,A fixed schedule,17,0.185082,0.203466
+12,A fixed schedule,18,0.0,0.0
+12,A fixed schedule,19,-0.055797,-0.122479
+12,A fixed schedule,20,0.076356,0.009261
+12,A fixed schedule,21,0.457647,0.340221
+12,A fixed schedule,22,0.057609,-0.010755
+12,A fixed schedule,23,0.0,0.0
+12,A fixed schedule,24,0.133731,0.152987
+12,B random,0,0.086198,0.130947
+12,B random,1,0.0,0.0
+12,B random,2,0.050508,0.09374
+12,B random,3,-0.003734,0.10665
+12,B random,4,0.457647,0.340221
+12,B random,5,0.158503,0.067192
+12,B random,6,0.133731,0.152987
+12,B random,7,0.171217,0.175782
+12,B random,8,0.079131,0.002542
+12,B random,9,0.070176,0.090106
+12,B random,10,0.004711,-0.002866
+12,B random,11,0.205025,0.195125
+12,B random,12,0.175051,0.241555
+12,B random,13,0.066326,0.04735
+12,B random,14,0.036283,0.083305
+12,B random,15,0.066326,0.04735
+12,B random,16,0.027669,0.135951
+12,B random,17,0.13298,0.154786
+12,B random,18,0.0,0.0
+12,B random,19,-0.086198,-0.130947
+12,B random,20,0.076356,0.009261
+12,B random,21,0.421957,0.303014
+12,B random,22,0.0,0.0
+12,B random,23,0.0,0.0
+12,B random,24,0.116139,0.140397
+12,C greedy,0,0.086198,0.130947
+12,C greedy,1,0.02602,0.045074
+12,C greedy,2,0.0681,0.10633
+12,C greedy,3,-0.022481,0.086634
+12,C greedy,4,0.439549,0.315604
+12,C greedy,5,0.176601,0.091809
+12,C greedy,6,0.133731,0.152987
+12,C greedy,7,0.171217,0.175782
+12,C greedy,8,0.122743,0.060205
+12,C greedy,9,0.070176,0.090106
+12,C greedy,10,-0.010032,-0.047667
+12,C greedy,11,0.205025,0.195125
+12,C greedy,12,0.203179,0.228083
+12,C greedy,13,0.076356,0.009261
+12,C greedy,14,0.036283,0.083305
+12,C greedy,15,0.066326,0.04735
+12,C greedy,16,0.020107,0.085272
+12,C greedy,17,0.203179,0.228083
+12,C greedy,18,0.0,0.0
+12,C greedy,19,0.0,0.0
+12,C greedy,20,0.076356,0.009261
+12,C greedy,21,0.421957,0.303014
+12,C greedy,22,0.057609,-0.010755
+12,C greedy,23,0.057609,-0.010755
+12,C greedy,24,0.133731,0.152987
+12,D least known first,0,0.086198,0.130947
+12,D least known first,1,0.0,0.0
+12,D least known first,2,0.050508,0.09374
+12,D least known first,3,-0.003734,0.10665
+12,D least known first,4,0.363193,0.306342
+12,D least known first,5,0.158503,0.067192
+12,D least known first,6,0.133731,0.152987
+12,D least known first,7,0.095511,0.161921
+12,D least known first,8,0.085044,-0.037657
+12,D least known first,9,0.070176,0.090106
+12,D least known first,10,0.053094,-0.00546
+12,D least known first,11,0.205025,0.195125
+12,D least known first,12,0.185082,0.203466
+12,D least known first,13,0.076356,0.009261
+12,D least known first,14,0.043845,0.133984
+12,D least known first,15,0.032745,-0.048403
+12,D least known first,16,0.027669,0.135951
+12,D least known first,17,0.185082,0.203466
+12,D least known first,18,0.0,0.0
+12,D least known first,19,-0.055797,-0.122479
+12,D least known first,20,0.076356,0.009261
+12,D least known first,21,0.457647,0.340221
+12,D least known first,22,0.057609,-0.010755
+12,D least known first,23,0.0,0.0
+12,D least known first,24,0.133731,0.152987
+12,T probability of being best,0,0.010491,0.117085
+12,T probability of being best,1,0.02602,0.045074
+12,T probability of being best,2,0.0681,0.10633
+12,T probability of being best,3,-0.022481,0.086634
+12,T probability of being best,4,0.457647,0.340221
+12,T probability of being best,5,0.158503,0.067192
+12,T probability of being best,6,0.116139,0.140397
+12,T probability of being best,7,0.135528,0.138575
+12,T probability of being best,8,0.122743,0.060205
+12,T probability of being best,9,0.070176,0.090106
+12,T probability of being best,10,-0.022612,-0.019321
+12,T probability of being best,11,0.205025,0.195125
+12,T probability of being best,12,0.203179,0.228083
+12,T probability of being best,13,0.076356,0.009261
+12,T probability of being best,14,0.036283,0.083305
+12,T probability of being best,15,0.076356,0.009261
+12,T probability of being best,16,0.027669,0.135951
+12,T probability of being best,17,0.16749,0.190876
+12,T probability of being best,18,0.0,0.0
+12,T probability of being best,19,0.0,0.0
+12,T probability of being best,20,0.076356,0.009261
+12,T probability of being best,21,0.457647,0.340221
+12,T probability of being best,22,0.057609,-0.010755
+12,T probability of being best,23,0.057609,-0.010755
+12,T probability of being best,24,0.088703,0.135397
+12,E most informative,0,0.086198,0.130947
+12,E most informative,1,0.061709,0.082281
+12,E most informative,2,-0.015459,0.001109
+12,E most informative,3,0.036283,0.083305
+12,E most informative,4,0.457647,0.340221
+12,E most informative,5,0.158503,0.067192
+12,E most informative,6,0.133731,0.152987
+12,E most informative,7,0.15312,0.151165
+12,E most informative,8,0.122743,0.060205
+12,E most informative,9,0.070176,0.090106
+12,E most informative,10,0.004711,-0.002866
+12,E most informative,11,0.205025,0.195125
+12,E most informative,12,0.185082,0.203466
+12,E most informative,13,0.076356,0.009261
+12,E most informative,14,0.036283,0.083305
+12,E most informative,15,0.076356,0.009261
+12,E most informative,16,0.027669,0.135951
+12,E most informative,17,0.185082,0.203466
+12,E most informative,18,0.0,0.0
+12,E most informative,19,-0.113466,-0.141713
+12,E most informative,20,0.076356,0.009261
+12,E most informative,21,0.457647,0.340221
+12,E most informative,22,0.057609,-0.010755
+12,E most informative,23,-0.003496,-0.053409
+12,E most informative,24,0.133731,0.152987
+12,I tuned,0,0.086198,0.130947
+12,I tuned,1,0.061709,0.082281
+12,I tuned,2,0.05807,0.144419
+12,I tuned,3,0.036283,0.083305
+12,I tuned,4,0.457647,0.340221
+12,I tuned,5,0.158503,0.067192
+12,I tuned,6,0.116139,0.140397
+12,I tuned,7,0.135528,0.138575
+12,I tuned,8,0.122743,0.060205
+12,I tuned,9,0.070176,0.090106
+12,I tuned,10,-0.010032,-0.047667
+12,I tuned,11,0.205025,0.195125
+12,I tuned,12,0.185082,0.203466
+12,I tuned,13,0.076356,0.009261
+12,I tuned,14,0.036283,0.083305
+12,I tuned,15,0.076356,0.009261
+12,I tuned,16,0.020107,0.085272
+12,I tuned,17,0.185082,0.203466
+12,I tuned,18,0.0,0.0
+12,I tuned,19,0.0,0.0
+12,I tuned,20,0.076356,0.009261
+12,I tuned,21,0.421957,0.303014
+12,I tuned,22,0.057609,-0.010755
+12,I tuned,23,0.057609,-0.010755
+12,I tuned,24,0.133731,0.152987
+12,N knowledge,0,0.086198,0.130947
+12,N knowledge,1,0.02602,0.045074
+12,N knowledge,2,0.050508,0.09374
+12,N knowledge,3,0.036283,0.083305
+12,N knowledge,4,0.457647,0.340221
+12,N knowledge,5,0.158503,0.067192
+12,N knowledge,6,0.133731,0.152987
+12,N knowledge,7,0.15312,0.151165
+12,N knowledge,8,0.122743,0.060205
+12,N knowledge,9,0.070176,0.090106
+12,N knowledge,10,0.004711,-0.002866
+12,N knowledge,11,0.223123,0.219742
+12,N knowledge,12,0.185082,0.203466
+12,N knowledge,13,0.076356,0.009261
+12,N knowledge,14,0.043845,0.133984
+12,N knowledge,15,0.076356,0.009261
+12,N knowledge,16,0.027669,0.135951
+12,N knowledge,17,0.16749,0.190876
+12,N knowledge,18,0.0,0.0
+12,N knowledge,19,0.0,0.0
+12,N knowledge,20,0.076356,0.009261
+12,N knowledge,21,0.457647,0.340221
+12,N knowledge,22,0.057609,-0.010755
+12,N knowledge,23,-0.003496,-0.053409
+12,N knowledge,24,0.133731,0.152987
+12,K scrambled knowledge,0,0.086198,0.130947
+12,K scrambled knowledge,1,0.02602,0.045074
+12,K scrambled knowledge,2,0.050508,0.09374
+12,K scrambled knowledge,3,0.036283,0.083305
+12,K scrambled knowledge,4,0.457647,0.340221
+12,K scrambled knowledge,5,0.158503,0.067192
+12,K scrambled knowledge,6,0.133731,0.152987
+12,K scrambled knowledge,7,0.15312,0.151165
+12,K scrambled knowledge,8,0.122743,0.060205
+12,K scrambled knowledge,9,0.070176,0.090106
+12,K scrambled knowledge,10,0.004711,-0.002866
+12,K scrambled knowledge,11,0.205025,0.195125
+12,K scrambled knowledge,12,0.185082,0.203466
+12,K scrambled knowledge,13,0.076356,0.009261
+12,K scrambled knowledge,14,0.036283,0.083305
+12,K scrambled knowledge,15,0.076356,0.009261
+12,K scrambled knowledge,16,0.027669,0.135951
+12,K scrambled knowledge,17,0.185082,0.203466
+12,K scrambled knowledge,18,0.0,0.0
+12,K scrambled knowledge,19,-0.133516,-0.02431
+12,K scrambled knowledge,20,0.076356,0.009261
+12,K scrambled knowledge,21,0.457647,0.340221
+12,K scrambled knowledge,22,0.057609,-0.010755
+12,K scrambled knowledge,23,0.057609,-0.010755
+12,K scrambled knowledge,24,0.133731,0.152987
+13,A fixed schedule,0,0.042772,0.095919
+13,A fixed schedule,1,-0.018876,0.119439
+13,A fixed schedule,2,0.098459,0.146918
+13,A fixed schedule,3,0.072867,0.042367
+13,A fixed schedule,4,0.016879,0.036572
+13,A fixed schedule,5,0.005504,0.068641
+13,A fixed schedule,6,0.14692,0.140091
+13,A fixed schedule,7,0.122222,0.194194
+13,A fixed schedule,8,0.191849,0.131709
+13,A fixed schedule,9,0.04765,0.158006
+13,A fixed schedule,10,0.0,0.0
+13,A fixed schedule,11,0.028926,0.082544
+13,A fixed schedule,12,0.059575,0.093126
+13,A fixed schedule,13,0.112056,0.152463
+13,A fixed schedule,14,0.031506,-0.008194
+13,A fixed schedule,15,-0.020533,-0.030181
+13,A fixed schedule,16,0.048104,0.07829
+13,A fixed schedule,17,0.037268,0.027277
+13,A fixed schedule,18,0.046836,0.148689
+13,A fixed schedule,19,0.0,0.0
+13,A fixed schedule,20,0.126204,0.05266
+13,A fixed schedule,21,0.0,0.0
+13,A fixed schedule,22,0.035766,0.02657
+13,A fixed schedule,23,0.049753,-0.020176
+13,A fixed schedule,24,0.112169,0.194194
+13,B random,0,-0.001251,-0.073537
+13,B random,1,-0.007415,0.029839
+13,B random,2,0.098459,0.146918
+13,B random,3,0.037268,0.027277
+13,B random,4,-0.080033,-0.0461
+13,B random,5,0.005504,0.068641
+13,B random,6,0.133703,0.230215
+13,B random,7,0.039698,0.078572
+13,B random,8,0.191849,0.131709
+13,B random,9,0.105343,0.157622
+13,B random,10,0.0,0.0
+13,B random,11,0.028926,0.082544
+13,B random,12,0.114061,0.098213
+13,B random,13,0.142151,0.09891
+13,B random,14,0.105343,0.157622
+13,B random,15,-0.020533,-0.030181
+13,B random,16,0.048104,0.07829
+13,B random,17,0.037268,0.027277
+13,B random,18,0.0,0.0
+13,B random,19,0.0,0.0
+13,B random,20,0.145013,-0.01698
+13,B random,21,0.0,0.0
+13,B random,22,0.035766,0.02657
+13,B random,23,0.066351,0.066308
+13,B random,24,0.112169,0.194194
+13,C greedy,0,0.042772,0.095919
+13,C greedy,1,-0.030208,0.063071
+13,C greedy,2,0.098459,0.146918
+13,C greedy,3,0.072867,0.042367
+13,C greedy,4,0.0,0.0
+13,C greedy,5,0.005504,0.068641
+13,C greedy,6,0.090931,0.134296
+13,C greedy,7,0.122222,0.194194
+13,C greedy,8,0.13461,0.052377
+13,C greedy,9,0.039698,0.078572
+13,C greedy,10,0.0,0.0
+13,C greedy,11,0.028926,0.082544
+13,C greedy,12,0.040224,-0.067602
+13,C greedy,13,0.112056,0.152463
+13,C greedy,14,0.105343,0.157622
+13,C greedy,15,-0.020533,-0.030181
+13,C greedy,16,0.031506,-0.008194
+13,C greedy,17,0.037268,0.027277
+13,C greedy,18,0.0,0.0
+13,C greedy,19,0.0,0.0
+13,C greedy,20,0.145013,-0.01698
+13,C greedy,21,0.074118,0.115904
+13,C greedy,22,0.035766,0.02657
+13,C greedy,23,0.140469,0.182212
+13,C greedy,24,0.112169,0.194194
+13,D least known first,0,0.042772,0.095919
+13,D least known first,1,-0.018876,0.119439
+13,D least known first,2,0.098459,0.146918
+13,D least known first,3,0.072867,0.042367
+13,D least known first,4,0.016879,0.036572
+13,D least known first,5,0.005504,0.068641
+13,D least known first,6,0.14692,0.140091
+13,D least known first,7,0.122222,0.194194
+13,D least known first,8,0.191849,0.131709
+13,D least known first,9,0.04765,0.158006
+13,D least known first,10,0.0,0.0
+13,D least known first,11,0.028926,0.082544
+13,D least known first,12,0.059575,0.093126
+13,D least known first,13,0.112056,0.152463
+13,D least known first,14,0.031506,-0.008194
+13,D least known first,15,-0.020533,-0.030181
+13,D least known first,16,0.048104,0.07829
+13,D least known first,17,0.037268,0.027277
+13,D least known first,18,0.046836,0.148689
+13,D least known first,19,0.0,0.0
+13,D least known first,20,0.126204,0.05266
+13,D least known first,21,0.0,0.0
+13,D least known first,22,0.035766,0.02657
+13,D least known first,23,0.049753,-0.020176
+13,D least known first,24,0.112169,0.194194
+13,T probability of being best,0,0.042772,0.095919
+13,T probability of being best,1,0.031105,0.130654
+13,T probability of being best,2,0.098459,0.146918
+13,T probability of being best,3,0.072867,0.042367
+13,T probability of being best,4,0.0,0.0
+13,T probability of being best,5,0.035599,0.015089
+13,T probability of being best,6,0.14692,0.140091
+13,T probability of being best,7,0.122222,0.194194
+13,T probability of being best,8,0.13461,0.052377
+13,T probability of being best,9,0.105343,0.157622
+13,T probability of being best,10,0.0,0.0
+13,T probability of being best,11,0.028926,0.082544
+13,T probability of being best,12,0.056822,0.018881
+13,T probability of being best,13,0.142151,0.09891
+13,T probability of being best,14,0.105343,0.157622
+13,T probability of being best,15,-0.020533,-0.030181
+13,T probability of being best,16,0.092127,0.247746
+13,T probability of being best,17,0.037268,0.027277
+13,T probability of being best,18,0.03362,0.238813
+13,T probability of being best,19,0.0,0.0
+13,T probability of being best,20,0.152849,0.075775
+13,T probability of being best,21,0.0,0.0
+13,T probability of being best,22,0.005644,-0.057165
+13,T probability of being best,23,0.140469,0.182212
+13,T probability of being best,24,0.112169,0.194194
+13,E most informative,0,0.042772,0.095919
+13,E most informative,1,0.031105,0.130654
+13,E most informative,2,0.115338,0.18349
+13,E most informative,3,0.072867,0.042367
+13,E most informative,4,0.016879,0.036572
+13,E most informative,5,0.005504,0.068641
+13,E most informative,6,0.14692,0.140091
+13,E most informative,7,0.122222,0.194194
+13,E most informative,8,0.208728,0.168281
+13,E most informative,9,0.039698,0.078572
+13,E most informative,10,0.0,0.0
+13,E most informative,11,0.028926,0.082544
+13,E most informative,12,0.040224,-0.067602
+13,E most informative,13,0.142151,0.09891
+13,E most informative,14,0.105343,0.157622
+13,E most informative,15,-0.020533,-0.030181
+13,E most informative,16,0.048104,0.07829
+13,E most informative,17,0.072867,0.042367
+13,E most informative,18,0.046836,0.148689
+13,E most informative,19,0.0,0.0
+13,E most informative,20,0.126204,0.05266
+13,E most informative,21,0.0,0.0
+13,E most informative,22,-0.014215,0.015355
+13,E most informative,23,0.140469,0.182212
+13,E most informative,24,0.112169,0.194194
+13,I tuned,0,0.072867,0.042367
+13,I tuned,1,0.031105,0.130654
+13,I tuned,2,0.098459,0.146918
+13,I tuned,3,0.072867,0.042367
+13,I tuned,4,0.016879,0.036572
+13,I tuned,5,0.035599,0.015089
+13,I tuned,6,0.133703,0.230215
+13,I tuned,7,0.122222,0.194194
+13,I tuned,8,0.13461,0.052377
+13,I tuned,9,0.039698,0.078572
+13,I tuned,10,0.0,0.0
+13,I tuned,11,0.028926,0.082544
+13,I tuned,12,0.040224,-0.067602
+13,I tuned,13,0.142151,0.09891
+13,I tuned,14,0.105343,0.157622
+13,I tuned,15,-0.020533,-0.030181
+13,I tuned,16,0.092127,0.247746
+13,I tuned,17,-0.001705,0.006178
+13,I tuned,18,0.046836,0.148689
+13,I tuned,19,0.0,0.0
+13,I tuned,20,0.126204,0.05266
+13,I tuned,21,0.074118,0.115904
+13,I tuned,22,0.015486,-0.050847
+13,I tuned,23,0.140469,0.182212
+13,I tuned,24,0.112169,0.194194
+13,N knowledge,0,0.042772,0.095919
+13,N knowledge,1,0.0,0.0
+13,N knowledge,2,0.115338,0.18349
+13,N knowledge,3,0.072867,0.042367
+13,N knowledge,4,0.0,0.0
+13,N knowledge,5,0.035599,0.015089
+13,N knowledge,6,0.14692,0.140091
+13,N knowledge,7,0.122222,0.194194
+13,N knowledge,8,0.208728,0.168281
+13,N knowledge,9,0.039698,0.078572
+13,N knowledge,10,0.0,0.0
+13,N knowledge,11,0.028926,0.082544
+13,N knowledge,12,0.056822,0.018881
+13,N knowledge,13,0.142151,0.09891
+13,N knowledge,14,0.105343,0.157622
+13,N knowledge,15,-0.020533,-0.030181
+13,N knowledge,16,0.031506,-0.008194
+13,N knowledge,17,0.072867,0.042367
+13,N knowledge,18,0.046836,0.148689
+13,N knowledge,19,0.0,0.0
+13,N knowledge,20,0.126204,0.05266
+13,N knowledge,21,0.074118,0.115904
+13,N knowledge,22,0.029388,-0.009844
+13,N knowledge,23,0.140469,0.182212
+13,N knowledge,24,0.112169,0.194194
+13,K scrambled knowledge,0,0.042772,0.095919
+13,K scrambled knowledge,1,0.036609,0.199295
+13,K scrambled knowledge,2,0.098459,0.146918
+13,K scrambled knowledge,3,0.072867,0.042367
+13,K scrambled knowledge,4,0.0,0.0
+13,K scrambled knowledge,5,0.005504,0.068641
+13,K scrambled knowledge,6,0.14692,0.140091
+13,K scrambled knowledge,7,0.122222,0.194194
+13,K scrambled knowledge,8,0.208728,0.168281
+13,K scrambled knowledge,9,0.039698,0.078572
+13,K scrambled knowledge,10,0.0,0.0
+13,K scrambled knowledge,11,0.028926,0.082544
+13,K scrambled knowledge,12,0.056822,0.018881
+13,K scrambled knowledge,13,0.142151,0.09891
+13,K scrambled knowledge,14,0.105343,0.157622
+13,K scrambled knowledge,15,-0.020533,-0.030181
+13,K scrambled knowledge,16,0.086623,0.179105
+13,K scrambled knowledge,17,0.072867,0.042367
+13,K scrambled knowledge,18,0.046836,0.148689
+13,K scrambled knowledge,19,0.0,0.0
+13,K scrambled knowledge,20,0.126204,0.05266
+13,K scrambled knowledge,21,0.074118,0.115904
+13,K scrambled knowledge,22,-0.014215,0.015355
+13,K scrambled knowledge,23,0.140469,0.182212
+13,K scrambled knowledge,24,0.112169,0.194194
+14,A fixed schedule,0,0.094117,0.114937
+14,A fixed schedule,1,-0.024413,-0.026147
+14,A fixed schedule,2,0.067763,0.053748
+14,A fixed schedule,3,0.148973,0.134853
+14,A fixed schedule,4,-0.011328,-0.001831
+14,A fixed schedule,5,0.040312,0.150943
+14,A fixed schedule,6,0.041538,0.169345
+14,A fixed schedule,7,0.082887,0.117427
+14,A fixed schedule,8,0.05655,0.011496
+14,A fixed schedule,9,0.0,0.0
+14,A fixed schedule,10,0.120088,0.081258
+14,A fixed schedule,11,0.0491,0.012629
+14,A fixed schedule,12,0.0,0.0
+14,A fixed schedule,13,-0.01927,-0.018536
+14,A fixed schedule,14,0.071355,0.087748
+14,A fixed schedule,15,0.072493,0.109979
+14,A fixed schedule,16,0.145504,0.103252
+14,A fixed schedule,17,0.050752,0.115376
+14,A fixed schedule,18,-0.020258,0.07531
+14,A fixed schedule,19,0.052971,0.101721
+14,A fixed schedule,20,0.145716,0.046867
+14,A fixed schedule,21,0.143849,0.089568
+14,A fixed schedule,22,0.109632,0.172268
+14,A fixed schedule,23,0.0596,0.088336
+14,A fixed schedule,24,0.090861,0.026951
+14,B random,0,0.094117,0.114937
+14,B random,1,-0.02104,-0.127518
+14,B random,2,0.067763,0.053748
+14,B random,3,0.117122,-0.027515
+14,B random,4,0.0,0.0
+14,B random,5,0.040312,0.150943
+14,B random,6,-0.019032,0.093712
+14,B random,7,0.042245,0.040641
+14,B random,8,0.059807,0.099482
+14,B random,9,0.056228,0.189707
+14,B random,10,0.120088,0.081258
+14,B random,11,0.0491,0.012629
+14,B random,12,0.0,0.0
+14,B random,13,0.007683,0.060992
+14,B random,14,0.071355,0.087748
+14,B random,15,0.072493,0.109979
+14,B random,16,0.145504,0.103252
+14,B random,17,0.071355,0.087748
+14,B random,18,-0.020258,0.07531
+14,B random,19,0.052971,0.101721
+14,B random,20,0.148973,0.134853
+14,B random,21,0.143849,0.089568
+14,B random,22,0.109632,0.172268
+14,B random,23,0.018958,0.01155
+14,B random,24,0.090861,0.026951
+14,C greedy,0,0.094117,0.114937
+14,C greedy,1,0.020603,-0.027628
+14,C greedy,2,0.086774,0.116571
+14,C greedy,3,0.148973,0.134853
+14,C greedy,4,0.0,0.0
+14,C greedy,5,0.040312,0.150943
+14,C greedy,6,0.041538,0.169345
+14,C greedy,7,0.082887,0.117427
+14,C greedy,8,0.05655,0.011496
+14,C greedy,9,0.056228,0.189707
+14,C greedy,10,0.120088,0.081258
+14,C greedy,11,0.0491,0.012629
+14,C greedy,12,-0.011328,-0.001831
+14,C greedy,13,0.007683,0.060992
+14,C greedy,14,0.071355,0.087748
+14,C greedy,15,0.113372,0.146585
+14,C greedy,16,0.145504,0.103252
+14,C greedy,17,0.071355,0.087748
+14,C greedy,18,0.040312,0.150943
+14,C greedy,19,0.056228,0.189707
+14,C greedy,20,0.145716,0.046867
+14,C greedy,21,0.143849,0.089568
+14,C greedy,22,0.063145,0.120846
+14,C greedy,23,0.018958,0.01155
+14,C greedy,24,0.090861,0.026951
+14,D least known first,0,0.094117,0.114937
+14,D least known first,1,-0.024413,-0.026147
+14,D least known first,2,0.067763,0.053748
+14,D least known first,3,0.148973,0.134853
+14,D least known first,4,-0.011328,-0.001831
+14,D least known first,5,0.040312,0.150943
+14,D least known first,6,0.041538,0.169345
+14,D least known first,7,0.082887,0.117427
+14,D least known first,8,0.05655,0.011496
+14,D least known first,9,0.0,0.0
+14,D least known first,10,0.120088,0.081258
+14,D least known first,11,0.0491,0.012629
+14,D least known first,12,0.0,0.0
+14,D least known first,13,-0.01927,-0.018536
+14,D least known first,14,0.071355,0.087748
+14,D least known first,15,0.072493,0.109979
+14,D least known first,16,0.145504,0.103252
+14,D least known first,17,0.050752,0.115376
+14,D least known first,18,-0.020258,0.07531
+14,D least known first,19,0.052971,0.101721
+14,D least known first,20,0.145716,0.046867
+14,D least known first,21,0.143849,0.089568
+14,D least known first,22,0.109632,0.172268
+14,D least known first,23,0.0596,0.088336
+14,D least known first,24,0.090861,0.026951
+14,T probability of being best,0,0.094117,0.114937
+14,T probability of being best,1,0.020603,-0.027628
+14,T probability of being best,2,0.086774,0.116571
+14,T probability of being best,3,0.148973,0.134853
+14,T probability of being best,4,0.0,0.0
+14,T probability of being best,5,0.040312,0.150943
+14,T probability of being best,6,0.041538,0.169345
+14,T probability of being best,7,0.082887,0.117427
+14,T probability of being best,8,0.05655,0.011496
+14,T probability of being best,9,0.056228,0.189707
+14,T probability of being best,10,0.120088,0.081258
+14,T probability of being best,11,0.0491,0.012629
+14,T probability of being best,12,0.0,0.0
+14,T probability of being best,13,-0.018375,0.074024
+14,T probability of being best,14,0.071355,0.087748
+14,T probability of being best,15,0.133801,0.211038
+14,T probability of being best,16,0.145504,0.103252
+14,T probability of being best,17,0.071355,0.087748
+14,T probability of being best,18,-0.00033,0.074157
+14,T probability of being best,19,0.056228,0.189707
+14,T probability of being best,20,0.148973,0.134853
+14,T probability of being best,21,0.143849,0.089568
+14,T probability of being best,22,0.109632,0.172268
+14,T probability of being best,23,0.0596,0.088336
+14,T probability of being best,24,0.099962,0.089573
+14,E most informative,0,0.094117,0.114937
+14,E most informative,1,-0.024413,-0.026147
+14,E most informative,2,0.095876,0.179194
+14,E most informative,3,0.148973,0.134853
+14,E most informative,4,0.0,0.0
+14,E most informative,5,0.040312,0.150943
+14,E most informative,6,0.026953,0.079528
+14,E most informative,7,0.082887,0.117427
+14,E most informative,8,0.05655,0.011496
+14,E most informative,9,0.056228,0.189707
+14,E most informative,10,0.120088,0.081258
+14,E most informative,11,0.003115,0.026813
+14,E most informative,12,0.0,0.0
+14,E most informative,13,0.019011,0.062823
+14,E most informative,14,0.071355,0.087748
+14,E most informative,15,0.113372,0.146585
+14,E most informative,16,0.145504,0.103252
+14,E most informative,17,0.071355,0.087748
+14,E most informative,18,0.046157,0.125579
+14,E most informative,19,0.052971,0.101721
+14,E most informative,20,0.145716,0.046867
+14,E most informative,21,0.143849,0.089568
+14,E most informative,22,0.109632,0.172268
+14,E most informative,23,0.0596,0.088336
+14,E most informative,24,0.090861,0.026951
+14,I tuned,0,0.094117,0.114937
+14,I tuned,1,0.020603,-0.027628
+14,I tuned,2,0.086774,0.116571
+14,I tuned,3,0.134388,0.045035
+14,I tuned,4,0.0,0.0
+14,I tuned,5,0.040312,0.150943
+14,I tuned,6,0.041538,0.169345
+14,I tuned,7,0.082887,0.117427
+14,I tuned,8,0.05655,0.011496
+14,I tuned,9,0.056228,0.189707
+14,I tuned,10,0.131416,0.083089
+14,I tuned,11,0.003115,0.026813
+14,I tuned,12,0.0,0.0
+14,I tuned,13,0.019011,0.062823
+14,I tuned,14,0.071355,0.087748
+14,I tuned,15,0.113372,0.146585
+14,I tuned,16,0.145504,0.103252
+14,I tuned,17,0.071355,0.087748
+14,I tuned,18,0.040312,0.150943
+14,I tuned,19,0.056228,0.189707
+14,I tuned,20,0.145716,0.046867
+14,I tuned,21,0.143849,0.089568
+14,I tuned,22,0.063476,0.046689
+14,I tuned,23,0.0596,0.088336
+14,I tuned,24,0.090861,0.026951
+14,N knowledge,0,0.094117,0.114937
+14,N knowledge,1,-0.024413,-0.026147
+14,N knowledge,2,0.067763,0.053748
+14,N knowledge,3,0.148973,0.134853
+14,N knowledge,4,0.0,0.0
+14,N knowledge,5,0.040312,0.150943
+14,N knowledge,6,0.041538,0.169345
+14,N knowledge,7,0.082887,0.117427
+14,N knowledge,8,0.059807,0.099482
+14,N knowledge,9,0.056228,0.189707
+14,N knowledge,10,0.120088,0.081258
+14,N knowledge,11,0.003115,0.026813
+14,N knowledge,12,0.0,0.0
+14,N knowledge,13,-0.018375,0.074024
+14,N knowledge,14,0.071355,0.087748
+14,N knowledge,15,0.113372,0.146585
+14,N knowledge,16,0.145504,0.103252
+14,N knowledge,17,0.050752,0.115376
+14,N knowledge,18,0.040312,0.150943
+14,N knowledge,19,0.056228,0.189707
+14,N knowledge,20,0.148973,0.134853
+14,N knowledge,21,0.143849,0.089568
+14,N knowledge,22,0.063476,0.046689
+14,N knowledge,23,0.0596,0.088336
+14,N knowledge,24,0.090861,0.026951
+14,K scrambled knowledge,0,0.094117,0.114937
+14,K scrambled knowledge,1,-0.024413,-0.026147
+14,K scrambled knowledge,2,0.095876,0.179194
+14,K scrambled knowledge,3,0.148973,0.134853
+14,K scrambled knowledge,4,0.0,0.0
+14,K scrambled knowledge,5,0.040312,0.150943
+14,K scrambled knowledge,6,-0.019032,0.093712
+14,K scrambled knowledge,7,0.082887,0.117427
+14,K scrambled knowledge,8,0.05655,0.011496
+14,K scrambled knowledge,9,0.056228,0.189707
+14,K scrambled knowledge,10,0.120088,0.081258
+14,K scrambled knowledge,11,0.003115,0.026813
+14,K scrambled knowledge,12,0.0,0.0
+14,K scrambled knowledge,13,0.019011,0.062823
+14,K scrambled knowledge,14,0.071355,0.087748
+14,K scrambled knowledge,15,0.113372,0.146585
+14,K scrambled knowledge,16,0.145504,0.103252
+14,K scrambled knowledge,17,0.071355,0.087748
+14,K scrambled knowledge,18,0.046157,0.125579
+14,K scrambled knowledge,19,0.052971,0.101721
+14,K scrambled knowledge,20,0.145716,0.046867
+14,K scrambled knowledge,21,0.143849,0.089568
+14,K scrambled knowledge,22,0.109632,0.172268
+14,K scrambled knowledge,23,0.0596,0.088336
+14,K scrambled knowledge,24,0.090861,0.026951
+15,A fixed schedule,0,0.14782,0.246868
+15,A fixed schedule,1,0.012256,0.023534
+15,A fixed schedule,2,0.081955,0.02625
+15,A fixed schedule,3,0.0,0.0
+15,A fixed schedule,4,0.0,0.0
+15,A fixed schedule,5,0.128017,0.062545
+15,A fixed schedule,6,0.033056,-0.029143
+15,A fixed schedule,7,0.058925,-0.007616
+15,A fixed schedule,8,0.053132,0.040021
+15,A fixed schedule,9,0.456385,0.30689
+15,A fixed schedule,10,0.03777,0.063084
+15,A fixed schedule,11,0.116965,0.046335
+15,A fixed schedule,12,0.045845,0.046413
+15,A fixed schedule,13,-0.005083,-0.059369
+15,A fixed schedule,14,0.181031,0.286676
+15,A fixed schedule,15,0.019368,0.012607
+15,A fixed schedule,16,0.116834,0.035601
+15,A fixed schedule,17,0.039287,0.081592
+15,A fixed schedule,18,0.059375,0.007566
+15,A fixed schedule,19,0.129319,0.151219
+15,A fixed schedule,20,0.0,0.0
+15,A fixed schedule,21,0.441465,0.422327
+15,A fixed schedule,22,0.015633,-0.097087
+15,A fixed schedule,23,0.0,0.0
+15,A fixed schedule,24,0.073508,0.05971
+15,B random,0,0.14782,0.246868
+15,B random,1,0.04662,0.092677
+15,B random,2,0.070911,0.143434
+15,B random,3,0.0,0.0
+15,B random,4,0.0,0.0
+15,B random,5,0.128017,0.062545
+15,B random,6,0.033056,-0.029143
+15,B random,7,0.084232,0.082125
+15,B random,8,0.053132,0.040021
+15,B random,9,0.456385,0.30689
+15,B random,10,0.03777,0.063084
+15,B random,11,0.116965,0.046335
+15,B random,12,0.009045,0.043158
+15,B random,13,0.007113,-0.147218
+15,B random,14,0.146667,0.217533
+15,B random,15,0.02052,0.041942
+15,B random,16,0.138401,0.150864
+15,B random,17,0.039287,0.081592
+15,B random,18,0.01286,0.120271
+15,B random,19,0.141516,0.06337
+15,B random,20,-0.022168,-0.156992
+15,B random,21,0.441465,0.422327
+15,B random,22,0.037801,0.059905
+15,B random,23,0.0,0.0
+15,B random,24,0.03841,-0.016706
+15,C greedy,0,0.14782,0.246868
+15,C greedy,1,0.04662,0.092677
+15,C greedy,2,0.070911,0.143434
+15,C greedy,3,0.0,0.0
+15,C greedy,4,-0.021567,-0.115262
+15,C greedy,5,0.128017,0.062545
+15,C greedy,6,0.033056,-0.029143
+15,C greedy,7,0.096428,-0.005724
+15,C greedy,8,0.053132,0.040021
+15,C greedy,9,0.441465,0.422327
+15,C greedy,10,0.03777,0.063084
+15,C greedy,11,0.116965,0.046335
+15,C greedy,12,0.045845,0.046413
+15,C greedy,13,-0.005083,-0.059369
+15,C greedy,14,0.134411,0.193999
+15,C greedy,15,0.019368,0.012607
+15,C greedy,16,0.116834,0.035601
+15,C greedy,17,0.039287,0.081592
+15,C greedy,18,0.043742,0.104653
+15,C greedy,19,0.141516,0.06337
+15,C greedy,20,0.0,0.0
+15,C greedy,21,0.478553,0.463882
+15,C greedy,22,0.015633,-0.097087
+15,C greedy,23,0.03541,0.079845
+15,C greedy,24,0.00161,-0.01996
+15,D least known first,0,0.14782,0.246868
+15,D least known first,1,0.012256,0.023534
+15,D least known first,2,0.081955,0.02625
+15,D least known first,3,0.0,0.0
+15,D least known first,4,0.0,0.0
+15,D least known first,5,0.128017,0.062545
+15,D least known first,6,0.033056,-0.029143
+15,D least known first,7,0.058925,-0.007616
+15,D least known first,8,0.053132,0.040021
+15,D least known first,9,0.456385,0.30689
+15,D least known first,10,0.03777,0.063084
+15,D least known first,11,0.116965,0.046335
+15,D least known first,12,0.045845,0.046413
+15,D least known first,13,-0.005083,-0.059369
+15,D least known first,14,0.181031,0.286676
+15,D least known first,15,0.019368,0.012607
+15,D least known first,16,0.116834,0.035601
+15,D least known first,17,0.039287,0.081592
+15,D least known first,18,0.059375,0.007566
+15,D least known first,19,0.129319,0.151219
+15,D least known first,20,0.0,0.0
+15,D least known first,21,0.441465,0.422327
+15,D least known first,22,0.015633,-0.097087
+15,D least known first,23,0.0,0.0
+15,D least known first,24,0.073508,0.05971
+15,T probability of being best,0,0.14782,0.246868
+15,T probability of being best,1,0.012256,0.023534
+15,T probability of being best,2,0.070911,0.143434
+15,T probability of being best,3,0.0,0.0
+15,T probability of being best,4,-0.032611,0.001921
+15,T probability of being best,5,0.090816,0.04437
+15,T probability of being best,6,0.033056,-0.029143
+15,T probability of being best,7,0.046098,0.029868
+15,T probability of being best,8,0.053132,0.040021
+15,T probability of being best,9,0.441465,0.422327
+15,T probability of being best,10,0.036435,0.014081
+15,T probability of being best,11,0.116965,0.046335
+15,T probability of being best,12,0.009045,0.043158
+15,T probability of being best,13,-0.005083,-0.059369
+15,T probability of being best,14,0.181031,0.286676
+15,T probability of being best,15,0.019368,0.012607
+15,T probability of being best,16,0.116834,0.035601
+15,T probability of being best,17,0.039287,0.081592
+15,T probability of being best,18,0.059375,0.007566
+15,T probability of being best,19,0.129319,0.151219
+15,T probability of being best,20,-0.022168,-0.156992
+15,T probability of being best,21,0.441465,0.422327
+15,T probability of being best,22,0.037801,0.059905
+15,T probability of being best,23,0.03541,0.079845
+15,T probability of being best,24,0.00161,-0.01996
+15,E most informative,0,0.14782,0.246868
+15,E most informative,1,-0.025879,-0.028723
+15,E most informative,2,0.070911,0.143434
+15,E most informative,3,0.0,0.0
+15,E most informative,4,-0.032611,0.001921
+15,E most informative,5,0.090816,0.04437
+15,E most informative,6,0.033056,-0.029143
+15,E most informative,7,0.096428,-0.005724
+15,E most informative,8,0.053132,0.040021
+15,E most informative,9,0.456385,0.30689
+15,E most informative,10,0.03777,0.063084
+15,E most informative,11,0.116965,0.046335
+15,E most informative,12,0.045845,0.046413
+15,E most informative,13,0.007113,-0.147218
+15,E most informative,14,0.146667,0.217533
+15,E most informative,15,0.019368,0.012607
+15,E most informative,16,0.116834,0.035601
+15,E most informative,17,0.039287,0.081592
+15,E most informative,18,0.059375,0.007566
+15,E most informative,19,0.141516,0.06337
+15,E most informative,20,-0.022168,-0.156992
+15,E most informative,21,0.441465,0.422327
+15,E most informative,22,0.015633,-0.097087
+15,E most informative,23,0.03541,0.079845
+15,E most informative,24,0.00161,-0.01996
+15,I tuned,0,0.14782,0.246868
+15,I tuned,1,-0.025879,-0.028723
+15,I tuned,2,0.031624,0.061842
+15,I tuned,3,0.0,0.0
+15,I tuned,4,-0.032611,0.001921
+15,I tuned,5,0.091528,0.06272
+15,I tuned,6,0.033056,-0.029143
+15,I tuned,7,0.096428,-0.005724
+15,I tuned,8,0.019368,0.012607
+15,I tuned,9,0.441465,0.422327
+15,I tuned,10,0.03777,0.063084
+15,I tuned,11,0.116965,0.046335
+15,I tuned,12,0.059375,0.007566
+15,I tuned,13,0.007113,-0.147218
+15,I tuned,14,0.146667,0.217533
+15,I tuned,15,0.019368,0.012607
+15,I tuned,16,0.066503,0.071193
+15,I tuned,17,0.050331,-0.035592
+15,I tuned,18,0.059375,0.007566
+15,I tuned,19,0.141516,0.06337
+15,I tuned,20,0.0,0.0
+15,I tuned,21,0.445342,0.424074
+15,I tuned,22,-0.005861,-0.011051
+15,I tuned,23,0.03541,0.079845
+15,I tuned,24,0.00161,-0.01996
+15,N knowledge,0,0.14782,0.246868
+15,N knowledge,1,-0.025879,-0.028723
+15,N knowledge,2,0.070911,0.143434
+15,N knowledge,3,0.0,0.0
+15,N knowledge,4,-0.032611,0.001921
+15,N knowledge,5,0.090816,0.04437
+15,N knowledge,6,0.033056,-0.029143
+15,N knowledge,7,0.096428,-0.005724
+15,N knowledge,8,0.053132,0.040021
+15,N knowledge,9,0.456385,0.30689
+15,N knowledge,10,0.03777,0.063084
+15,N knowledge,11,0.116965,0.046335
+15,N knowledge,12,0.080943,0.122829
+15,N knowledge,13,0.007113,-0.147218
+15,N knowledge,14,0.146667,0.217533
+15,N knowledge,15,0.019368,0.012607
+15,N knowledge,16,0.116834,0.035601
+15,N knowledge,17,0.039287,0.081592
+15,N knowledge,18,0.059375,0.007566
+15,N knowledge,19,0.141516,0.06337
+15,N knowledge,20,0.0,0.0
+15,N knowledge,21,0.478553,0.463882
+15,N knowledge,22,0.015633,-0.097087
+15,N knowledge,23,0.03541,0.079845
+15,N knowledge,24,0.00161,-0.01996
+15,K scrambled knowledge,0,0.14782,0.246868
+15,K scrambled knowledge,1,-0.025879,-0.028723
+15,K scrambled knowledge,2,0.070911,0.143434
+15,K scrambled knowledge,3,0.0,0.0
+15,K scrambled knowledge,4,-0.032611,0.001921
+15,K scrambled knowledge,5,0.090816,0.04437
+15,K scrambled knowledge,6,0.033056,-0.029143
+15,K scrambled knowledge,7,0.096428,-0.005724
+15,K scrambled knowledge,8,0.053132,0.040021
+15,K scrambled knowledge,9,0.456385,0.30689
+15,K scrambled knowledge,10,0.03777,0.063084
+15,K scrambled knowledge,11,0.116965,0.046335
+15,K scrambled knowledge,12,0.045845,0.046413
+15,K scrambled knowledge,13,0.007113,-0.147218
+15,K scrambled knowledge,14,0.14323,0.226771
+15,K scrambled knowledge,15,0.019368,0.012607
+15,K scrambled knowledge,16,0.116834,0.035601
+15,K scrambled knowledge,17,0.039287,0.081592
+15,K scrambled knowledge,18,0.059375,0.007566
+15,K scrambled knowledge,19,0.129319,0.151219
+15,K scrambled knowledge,20,-0.022168,-0.156992
+15,K scrambled knowledge,21,0.445342,0.424074
+15,K scrambled knowledge,22,0.037801,0.059905
+15,K scrambled knowledge,23,0.03541,0.079845
+15,K scrambled knowledge,24,0.00161,-0.01996
+16,A fixed schedule,0,0.011353,0.005186
+16,A fixed schedule,1,0.044887,-0.028483
+16,A fixed schedule,2,0.027793,0.011605
+16,A fixed schedule,3,0.04708,-0.008885
+16,A fixed schedule,4,0.075781,0.081792
+16,A fixed schedule,5,0.30995,0.306307
+16,A fixed schedule,6,-0.032935,-0.049507
+16,A fixed schedule,7,0.038118,0.02645
+16,A fixed schedule,8,-0.002992,0.019003
+16,A fixed schedule,9,0.042501,0.098186
+16,A fixed schedule,10,0.06984,0.100159
+16,A fixed schedule,11,0.012764,-0.09439
+16,A fixed schedule,12,0.054561,0.038569
+16,A fixed schedule,13,0.047419,-0.024632
+16,A fixed schedule,14,0.0,0.0
+16,A fixed schedule,15,0.0,0.0
+16,A fixed schedule,16,0.0,0.0
+16,A fixed schedule,17,0.131791,0.191678
+16,A fixed schedule,18,0.054748,0.0715
+16,A fixed schedule,19,-0.020506,-0.02669
+16,A fixed schedule,20,0.085873,0.060148
+16,A fixed schedule,21,0.145382,0.114523
+16,A fixed schedule,22,-0.016443,-0.012119
+16,A fixed schedule,23,0.01319,-0.041095
+16,A fixed schedule,24,0.121098,0.11082
+16,B random,0,0.043011,-0.000532
+16,B random,1,0.066882,0.043014
+16,B random,2,0.027793,0.011605
+16,B random,3,0.04708,-0.008885
+16,B random,4,0.075781,0.081792
+16,B random,5,0.277015,0.2568
+16,B random,6,-0.032935,-0.049507
+16,B random,7,0.054456,0.017461
+16,B random,8,-0.002992,0.019003
+16,B random,9,0.042501,0.098186
+16,B random,10,0.050038,0.04826
+16,B random,11,0.051464,0.06305
+16,B random,12,0.083059,0.083491
+16,B random,13,0.047419,-0.024632
+16,B random,14,0.0,0.0
+16,B random,15,0.0,0.0
+16,B random,16,0.010181,-0.028931
+16,B random,17,0.134064,0.178625
+16,B random,18,0.054456,0.017461
+16,B random,19,-0.020506,-0.02669
+16,B random,20,0.054456,0.017461
+16,B random,21,0.112446,0.065017
+16,B random,22,-0.008096,0.019186
+16,B random,23,0.01319,-0.041095
+16,B random,24,0.073253,0.082157
+16,C greedy,0,0.043011,-0.000532
+16,C greedy,1,0.04708,-0.008885
+16,C greedy,2,0.008096,-0.019186
+16,C greedy,3,0.04708,-0.008885
+16,C greedy,4,0.01239,-0.002494
+16,C greedy,5,0.313096,0.341347
+16,C greedy,6,-0.032935,-0.049507
+16,C greedy,7,0.117847,0.101747
+16,C greedy,8,0.01239,-0.002494
+16,C greedy,9,0.042501,0.098186
+16,C greedy,10,0.06984,0.100159
+16,C greedy,11,0.012764,-0.09439
+16,C greedy,12,0.054456,0.017461
+16,C greedy,13,0.051315,0.103485
+16,C greedy,14,0.0,0.0
+16,C greedy,15,0.0,0.0
+16,C greedy,16,0.002085,-0.009745
+16,C greedy,17,0.12888,0.064746
+16,C greedy,18,0.117847,0.101747
+16,C greedy,19,0.00347,0.074822
+16,C greedy,20,0.090538,0.102008
+16,C greedy,21,0.135516,0.173982
+16,C greedy,22,0.035977,0.06344
+16,C greedy,23,0.048318,0.02801
+16,C greedy,24,0.123291,0.130418
+16,D least known first,0,0.011353,0.005186
+16,D least known first,1,0.044887,-0.028483
+16,D least known first,2,0.027793,0.011605
+16,D least known first,3,0.04708,-0.008885
+16,D least known first,4,0.075781,0.081792
+16,D least known first,5,0.30995,0.306307
+16,D least known first,6,-0.032935,-0.049507
+16,D least known first,7,0.038118,0.02645
+16,D least known first,8,-0.002992,0.019003
+16,D least known first,9,0.042501,0.098186
+16,D least known first,10,0.06984,0.100159
+16,D least known first,11,0.012764,-0.09439
+16,D least known first,12,0.054561,0.038569
+16,D least known first,13,0.047419,-0.024632
+16,D least known first,14,0.0,0.0
+16,D least known first,15,0.0,0.0
+16,D least known first,16,0.0,0.0
+16,D least known first,17,0.131791,0.191678
+16,D least known first,18,0.054748,0.0715
+16,D least known first,19,-0.020506,-0.02669
+16,D least known first,20,0.085873,0.060148
+16,D least known first,21,0.145382,0.114523
+16,D least known first,22,-0.016443,-0.012119
+16,D least known first,23,0.01319,-0.041095
+16,D least known first,24,0.121098,0.11082
+16,T probability of being best,0,0.043011,-0.000532
+16,T probability of being best,1,0.044887,-0.028483
+16,T probability of being best,2,0.027793,0.011605
+16,T probability of being best,3,0.04708,-0.008885
+16,T probability of being best,4,0.01239,-0.002494
+16,T probability of being best,5,0.313096,0.341347
+16,T probability of being best,6,-0.032935,-0.049507
+16,T probability of being best,7,0.117847,0.101747
+16,T probability of being best,8,0.075781,0.081792
+16,T probability of being best,9,0.042501,0.098186
+16,T probability of being best,10,0.06984,0.100159
+16,T probability of being best,11,0.051464,0.06305
+16,T probability of being best,12,0.054456,0.017461
+16,T probability of being best,13,0.056959,0.0753
+16,T probability of being best,14,0.0,0.0
+16,T probability of being best,15,0.0,0.0
+16,T probability of being best,16,0.011353,0.005186
+16,T probability of being best,17,0.129306,0.118041
+16,T probability of being best,18,0.117847,0.101747
+16,T probability of being best,19,0.00347,0.074822
+16,T probability of being best,20,0.055733,0.072685
+16,T probability of being best,21,0.135516,0.173982
+16,T probability of being best,22,0.035977,0.06344
+16,T probability of being best,23,0.01319,-0.041095
+16,T probability of being best,24,0.123291,0.130418
+16,E most informative,0,0.073466,0.034247
+16,E most informative,1,0.044887,-0.028483
+16,E most informative,2,0.027793,0.011605
+16,E most informative,3,0.04708,-0.008885
+16,E most informative,4,0.01239,-0.002494
+16,E most informative,5,0.30995,0.306307
+16,E most informative,6,-0.032935,-0.049507
+16,E most informative,7,0.117847,0.101747
+16,E most informative,8,-0.002992,0.019003
+16,E most informative,9,0.042501,0.098186
+16,E most informative,10,0.047845,0.028663
+16,E most informative,11,0.051464,0.06305
+16,E most informative,12,0.087391,0.066967
+16,E most informative,13,0.047419,-0.024632
+16,E most informative,14,0.0,0.0
+16,E most informative,15,0.0,0.0
+16,E most informative,16,0.011353,0.005186
+16,E most informative,17,0.129306,0.118041
+16,E most informative,18,0.117847,0.101747
+16,E most informative,19,0.00347,0.074822
+16,E most informative,20,0.085873,0.060148
+16,E most informative,21,0.112446,0.065017
+16,E most informative,22,-0.016443,-0.012119
+16,E most informative,23,0.035185,0.030402
+16,E most informative,24,0.123291,0.130418
+16,I tuned,0,0.038679,0.015991
+16,I tuned,1,0.044887,-0.028483
+16,I tuned,2,0.027793,0.011605
+16,I tuned,3,0.04708,-0.008885
+16,I tuned,4,0.01239,-0.002494
+16,I tuned,5,0.30995,0.306307
+16,I tuned,6,-0.032935,-0.049507
+16,I tuned,7,0.117847,0.101747
+16,I tuned,8,0.01239,-0.002494
+16,I tuned,9,0.042501,0.098186
+16,I tuned,10,0.06984,0.100159
+16,I tuned,11,0.012764,-0.09439
+16,I tuned,12,0.054456,0.017461
+16,I tuned,13,0.051315,0.103485
+16,I tuned,14,0.0,0.0
+16,I tuned,15,0.0,0.0
+16,I tuned,16,0.011353,0.005186
+16,I tuned,17,0.131499,0.137639
+16,I tuned,18,0.054456,0.017461
+16,I tuned,19,0.00347,0.074822
+16,I tuned,20,0.051837,-0.055432
+16,I tuned,21,0.112446,0.065017
+16,I tuned,22,-0.016443,-0.012119
+16,I tuned,23,0.035185,0.030402
+16,I tuned,24,0.14636,0.239383
+16,N knowledge,0,0.073466,0.034247
+16,N knowledge,1,0.044887,-0.028483
+16,N knowledge,2,0.027793,0.011605
+16,N knowledge,3,0.04708,-0.008885
+16,N knowledge,4,0.01239,-0.002494
+16,N knowledge,5,0.30995,0.306307
+16,N knowledge,6,-0.032935,-0.049507
+16,N knowledge,7,0.117847,0.101747
+16,N knowledge,8,0.075781,0.081792
+16,N knowledge,9,0.042501,0.098186
+16,N knowledge,10,0.047845,0.028663
+16,N knowledge,11,0.012764,-0.09439
+16,N knowledge,12,0.054456,0.017461
+16,N knowledge,13,0.047419,-0.024632
+16,N knowledge,14,0.0,0.0
+16,N knowledge,15,0.0,0.0
+16,N knowledge,16,0.010181,-0.028931
+16,N knowledge,17,0.129306,0.118041
+16,N knowledge,18,0.117847,0.101747
+16,N knowledge,19,0.00347,0.074822
+16,N knowledge,20,0.051837,-0.055432
+16,N knowledge,21,0.112446,0.065017
+16,N knowledge,22,-0.016443,-0.012119
+16,N knowledge,23,0.035185,0.030402
+16,N knowledge,24,0.123291,0.130418
+16,K scrambled knowledge,0,0.038679,0.015991
+16,K scrambled knowledge,1,0.044887,-0.028483
+16,K scrambled knowledge,2,0.027793,0.011605
+16,K scrambled knowledge,3,0.04708,-0.008885
+16,K scrambled knowledge,4,0.01239,-0.002494
+16,K scrambled knowledge,5,0.277015,0.2568
+16,K scrambled knowledge,6,-0.032935,-0.049507
+16,K scrambled knowledge,7,0.117847,0.101747
+16,K scrambled knowledge,8,0.01239,-0.002494
+16,K scrambled knowledge,9,0.042501,0.098186
+16,K scrambled knowledge,10,0.047845,0.028663
+16,K scrambled knowledge,11,0.051464,0.06305
+16,K scrambled knowledge,12,0.054456,0.017461
+16,K scrambled knowledge,13,0.047419,-0.024632
+16,K scrambled knowledge,14,0.0,0.0
+16,K scrambled knowledge,15,0.0,0.0
+16,K scrambled knowledge,16,0.010181,-0.028931
+16,K scrambled knowledge,17,0.129306,0.118041
+16,K scrambled knowledge,18,0.054456,0.017461
+16,K scrambled knowledge,19,0.00347,0.074822
+16,K scrambled knowledge,20,0.085873,0.060148
+16,K scrambled knowledge,21,0.112446,0.065017
+16,K scrambled knowledge,22,-0.016443,-0.012119
+16,K scrambled knowledge,23,0.035185,0.030402
+16,K scrambled knowledge,24,0.123291,0.130418
+17,A fixed schedule,0,0.0,0.0
+17,A fixed schedule,1,0.0,0.0
+17,A fixed schedule,2,0.134166,0.011898
+17,A fixed schedule,3,0.100388,-0.075027
+17,A fixed schedule,4,0.115124,0.142594
+17,A fixed schedule,5,0.0948,0.052437
+17,A fixed schedule,6,0.133806,0.104695
+17,A fixed schedule,7,0.113982,0.111252
+17,A fixed schedule,8,0.044702,0.001725
+17,A fixed schedule,9,0.042969,0.032137
+17,A fixed schedule,10,0.060876,-0.121896
+17,A fixed schedule,11,-0.014295,-0.135795
+17,A fixed schedule,12,0.109074,0.037324
+17,A fixed schedule,13,0.006009,-0.036699
+17,A fixed schedule,14,0.107106,-0.005351
+17,A fixed schedule,15,0.100388,-0.075027
+17,A fixed schedule,16,0.114386,-0.031123
+17,A fixed schedule,17,0.019107,-0.037683
+17,A fixed schedule,18,0.01735,-0.066525
+17,A fixed schedule,19,0.142515,0.099499
+17,A fixed schedule,20,0.023814,-0.063203
+17,A fixed schedule,21,0.0,0.0
+17,A fixed schedule,22,0.05351,0.090772
+17,A fixed schedule,23,0.0,0.0
+17,A fixed schedule,24,0.030987,0.004301
+17,B random,0,0.019554,0.034221
+17,B random,1,0.0,0.0
+17,B random,2,0.134166,0.011898
+17,B random,3,0.100008,-0.092046
+17,B random,4,0.155205,0.261524
+17,B random,5,0.153946,0.150162
+17,B random,6,0.133806,0.104695
+17,B random,7,0.113982,0.111252
+17,B random,8,0.044323,-0.015295
+17,B random,9,0.042969,0.032137
+17,B random,10,0.095289,-0.067675
+17,B random,11,-0.014295,-0.135795
+17,B random,12,0.109191,0.117344
+17,B random,13,0.0,0.0
+17,B random,14,0.073219,-0.034976
+17,B random,15,0.065285,-0.109122
+17,B random,16,0.114386,-0.031123
+17,B random,17,-0.020856,-0.076594
+17,B random,18,0.01735,-0.066525
+17,B random,19,0.183079,0.149943
+17,B random,20,-0.013709,-0.080397
+17,B random,21,0.0,0.0
+17,B random,22,0.065258,0.050595
+17,B random,23,0.0,0.0
+17,B random,24,0.049413,-0.015058
+17,C greedy,0,0.0,0.0
+17,C greedy,1,0.0,0.0
+17,C greedy,2,0.134166,0.011898
+17,C greedy,3,0.100388,-0.075027
+17,C greedy,4,0.115124,0.142594
+17,C greedy,5,0.107856,0.067931
+17,C greedy,6,0.140194,0.085015
+17,C greedy,7,0.102881,0.077861
+17,C greedy,8,0.044323,-0.015295
+17,C greedy,9,0.03667,0.028338
+17,C greedy,10,0.132812,-0.050482
+17,C greedy,11,-0.014295,-0.135795
+17,C greedy,12,0.109074,0.037324
+17,C greedy,13,0.0,0.0
+17,C greedy,14,0.107106,-0.005351
+17,C greedy,15,0.100388,-0.075027
+17,C greedy,16,0.077938,-0.00115
+17,C greedy,17,0.019107,-0.037683
+17,C greedy,18,0.0,0.0
+17,C greedy,19,0.183079,0.149943
+17,C greedy,20,0.057217,0.034908
+17,C greedy,21,0.0,0.0
+17,C greedy,22,0.065258,0.050595
+17,C greedy,23,0.0,0.0
+17,C greedy,24,0.049413,-0.015058
+17,D least known first,0,0.0,0.0
+17,D least known first,1,0.0,0.0
+17,D least known first,2,0.134166,0.011898
+17,D least known first,3,0.100388,-0.075027
+17,D least known first,4,0.115124,0.142594
+17,D least known first,5,0.0948,0.052437
+17,D least known first,6,0.133806,0.104695
+17,D least known first,7,0.113982,0.111252
+17,D least known first,8,0.044702,0.001725
+17,D least known first,9,0.042969,0.032137
+17,D least known first,10,0.060876,-0.121896
+17,D least known first,11,-0.014295,-0.135795
+17,D least known first,12,0.109074,0.037324
+17,D least known first,13,0.006009,-0.036699
+17,D least known first,14,0.107106,-0.005351
+17,D least known first,15,0.100388,-0.075027
+17,D least known first,16,0.114386,-0.031123
+17,D least known first,17,0.019107,-0.037683
+17,D least known first,18,0.01735,-0.066525
+17,D least known first,19,0.142515,0.099499
+17,D least known first,20,0.023814,-0.063203
+17,D least known first,21,0.0,0.0
+17,D least known first,22,0.05351,0.090772
+17,D least known first,23,0.0,0.0
+17,D least known first,24,0.030987,0.004301
+17,T probability of being best,0,0.019174,0.017202
+17,T probability of being best,1,0.000379,0.01702
+17,T probability of being best,2,0.122418,0.052075
+17,T probability of being best,3,0.093999,-0.055347
+17,T probability of being best,4,0.115124,0.142594
+17,T probability of being best,5,0.0948,0.052437
+17,T probability of being best,6,0.133806,0.104695
+17,T probability of being best,7,0.113982,0.111252
+17,T probability of being best,8,0.044323,-0.015295
+17,T probability of being best,9,0.042969,0.032137
+17,T probability of being best,10,0.132812,-0.050482
+17,T probability of being best,11,-0.014295,-0.135795
+17,T probability of being best,12,0.109074,0.037324
+17,T probability of being best,13,0.0,0.0
+17,T probability of being best,14,0.064372,0.030526
+17,T probability of being best,15,0.054914,-0.058287
+17,T probability of being best,16,0.077938,-0.00115
+17,T probability of being best,17,-0.130047,-0.193938
+17,T probability of being best,18,0.01735,-0.066525
+17,T probability of being best,19,0.176781,0.146144
+17,T probability of being best,20,-0.013709,-0.080397
+17,T probability of being best,21,0.0,0.0
+17,T probability of being best,22,0.065258,0.050595
+17,T probability of being best,23,0.0,0.0
+17,T probability of being best,24,0.043114,-0.018857
+17,E most informative,0,-0.014713,-0.012424
+17,E most informative,1,0.000379,0.01702
+17,E most informative,2,0.122418,0.052075
+17,E most informative,3,0.100388,-0.075027
+17,E most informative,4,0.121802,0.163413
+17,E most informative,5,0.107856,0.067931
+17,E most informative,6,0.140194,0.085015
+17,E most informative,7,0.113982,0.111252
+17,E most informative,8,0.044323,-0.015295
+17,E most informative,9,0.002404,-0.018307
+17,E most informative,10,0.132812,-0.050482
+17,E most informative,11,-0.014295,-0.135795
+17,E most informative,12,0.109074,0.037324
+17,E most informative,13,0.0,0.0
+17,E most informative,14,0.107106,-0.005351
+17,E most informative,15,0.100388,-0.075027
+17,E most informative,16,0.077938,-0.00115
+17,E most informative,17,0.019107,-0.037683
+17,E most informative,18,0.01735,-0.066525
+17,E most informative,19,0.176781,0.146144
+17,E most informative,20,-0.013709,-0.080397
+17,E most informative,21,0.0,0.0
+17,E most informative,22,0.05351,0.090772
+17,E most informative,23,0.010984,-0.046629
+17,E most informative,24,0.049413,-0.015058
+17,I tuned,0,-0.014713,-0.012424
+17,I tuned,1,0.000379,0.01702
+17,I tuned,2,0.134283,0.091917
+17,I tuned,3,0.100388,-0.075027
+17,I tuned,4,0.115124,0.142594
+17,I tuned,5,0.107856,0.067931
+17,I tuned,6,0.140194,0.085015
+17,I tuned,7,0.102881,0.077861
+17,I tuned,8,0.044323,-0.015295
+17,I tuned,9,0.042969,0.032137
+17,I tuned,10,0.132812,-0.050482
+17,I tuned,11,-0.057264,-0.167932
+17,I tuned,12,0.109074,0.037324
+17,I tuned,13,0.0,0.0
+17,I tuned,14,0.107106,-0.005351
+17,I tuned,15,0.100388,-0.075027
+17,I tuned,16,0.077938,-0.00115
+17,I tuned,17,0.019107,-0.037683
+17,I tuned,18,0.01735,-0.066525
+17,I tuned,19,0.183079,0.149943
+17,I tuned,20,0.017516,-0.067003
+17,I tuned,21,0.0,0.0
+17,I tuned,22,0.065258,0.050595
+17,I tuned,23,0.010984,-0.046629
+17,I tuned,24,0.049413,-0.015058
+17,N knowledge,0,0.00819,0.063831
+17,N knowledge,1,0.000379,0.01702
+17,N knowledge,2,0.122418,0.052075
+17,N knowledge,3,0.100388,-0.075027
+17,N knowledge,4,0.121802,0.163413
+17,N knowledge,5,0.107856,0.067931
+17,N knowledge,6,0.140194,0.085015
+17,N knowledge,7,0.114244,0.048252
+17,N knowledge,8,0.044323,-0.015295
+17,N knowledge,9,0.042969,0.032137
+17,N knowledge,10,0.132812,-0.050482
+17,N knowledge,11,-0.014295,-0.135795
+17,N knowledge,12,0.109074,0.037324
+17,N knowledge,13,0.0,0.0
+17,N knowledge,14,0.107106,-0.005351
+17,N knowledge,15,0.100388,-0.075027
+17,N knowledge,16,0.166215,0.04763
+17,N knowledge,17,0.019107,-0.037683
+17,N knowledge,18,0.01735,-0.066525
+17,N knowledge,19,0.176781,0.146144
+17,N knowledge,20,0.006152,-0.037393
+17,N knowledge,21,0.0,0.0
+17,N knowledge,22,0.05351,0.090772
+17,N knowledge,23,0.010984,-0.046629
+17,N knowledge,24,0.043114,-0.018857
+17,K scrambled knowledge,0,-0.014713,-0.012424
+17,K scrambled knowledge,1,0.000379,0.01702
+17,K scrambled knowledge,2,0.134166,0.011898
+17,K scrambled knowledge,3,0.100388,-0.075027
+17,K scrambled knowledge,4,0.121802,0.163413
+17,K scrambled knowledge,5,0.153946,0.150162
+17,K scrambled knowledge,6,0.140194,0.085015
+17,K scrambled knowledge,7,0.102881,0.077861
+17,K scrambled knowledge,8,0.044323,-0.015295
+17,K scrambled knowledge,9,0.002404,-0.018307
+17,K scrambled knowledge,10,0.132812,-0.050482
+17,K scrambled knowledge,11,-0.014295,-0.135795
+17,K scrambled knowledge,12,0.109074,0.037324
+17,K scrambled knowledge,13,0.012687,-0.01588
+17,K scrambled knowledge,14,0.107106,-0.005351
+17,K scrambled knowledge,15,0.054914,-0.058287
+17,K scrambled knowledge,16,0.166215,0.04763
+17,K scrambled knowledge,17,0.019107,-0.037683
+17,K scrambled knowledge,18,0.01735,-0.066525
+17,K scrambled knowledge,19,0.176781,0.146144
+17,K scrambled knowledge,20,0.006152,-0.037393
+17,K scrambled knowledge,21,0.0,0.0
+17,K scrambled knowledge,22,0.05351,0.090772
+17,K scrambled knowledge,23,0.010984,-0.046629
+17,K scrambled knowledge,24,0.049413,-0.015058
+18,A fixed schedule,0,0.002152,0.067626
+18,A fixed schedule,1,0.0,0.0
+18,A fixed schedule,2,0.07367,0.036764
+18,A fixed schedule,3,-0.009804,0.064843
+18,A fixed schedule,4,0.085654,0.082579
+18,A fixed schedule,5,0.039517,0.063066
+18,A fixed schedule,6,0.025686,0.024099
+18,A fixed schedule,7,0.126744,0.224853
+18,A fixed schedule,8,0.107558,0.180861
+18,A fixed schedule,9,0.080188,0.099835
+18,A fixed schedule,10,0.010254,0.0164
+18,A fixed schedule,11,0.131307,0.1616
+18,A fixed schedule,12,-0.073284,-0.150568
+18,A fixed schedule,13,0.053331,0.029558
+18,A fixed schedule,14,0.0,0.0
+18,A fixed schedule,15,0.14538,0.139993
+18,A fixed schedule,16,-0.008237,0.006563
+18,A fixed schedule,17,0.003584,0.043914
+18,A fixed schedule,18,0.050206,0.11062
+18,A fixed schedule,19,0.0,0.0
+18,A fixed schedule,20,-0.006946,0.042097
+18,A fixed schedule,21,-0.044728,-0.054198
+18,A fixed schedule,22,0.0,0.0
+18,A fixed schedule,23,0.185187,0.220258
+18,A fixed schedule,24,0.064382,0.071851
+18,B random,0,0.049038,0.083207
+18,B random,1,0.0,0.0
+18,B random,2,0.07367,0.036764
+18,B random,3,-0.017605,0.043404
+18,B random,4,0.0,0.0
+18,B random,5,0.039517,0.063066
+18,B random,6,0.025686,0.024099
+18,B random,7,0.078001,0.123496
+18,B random,8,0.107558,0.180861
+18,B random,9,0.143064,0.197903
+18,B random,10,0.023483,-0.027339
+18,B random,11,0.131307,0.1616
+18,B random,12,-0.067485,-0.134357
+18,B random,13,0.08376,0.07007
+18,B random,14,0.0,0.0
+18,B random,15,0.14538,0.139993
+18,B random,16,0.055072,0.053108
+18,B random,17,0.003584,0.043914
+18,B random,18,0.046622,0.066707
+18,B random,19,0.0,0.0
+18,B random,20,-0.006946,0.042097
+18,B random,21,0.008936,0.021092
+18,B random,22,0.0,0.0
+18,B random,23,0.185187,0.220258
+18,B random,24,0.064382,0.071851
+18,C greedy,0,0.088978,0.152298
+18,C greedy,1,0.0,0.0
+18,C greedy,2,0.07367,0.036764
+18,C greedy,3,0.05569,0.169208
+18,C greedy,4,0.085654,0.082579
+18,C greedy,5,0.039517,0.063066
+18,C greedy,6,0.025554,0.035273
+18,C greedy,7,0.120701,0.197452
+18,C greedy,8,0.098621,0.159769
+18,C greedy,9,0.1093,0.14504
+18,C greedy,10,0.073129,0.114467
+18,C greedy,11,0.131307,0.1616
+18,C greedy,12,0.036614,0.081835
+18,C greedy,13,0.132503,0.171426
+18,C greedy,14,-0.067868,-0.036715
+18,C greedy,15,0.14538,0.139993
+18,C greedy,16,0.051614,0.08844
+18,C greedy,17,0.003584,0.043914
+18,C greedy,18,0.050206,0.11062
+18,C greedy,19,0.0,0.0
+18,C greedy,20,0.073836,0.099368
+18,C greedy,21,0.005478,0.056423
+18,C greedy,22,-0.037222,-0.017532
+18,C greedy,23,0.185187,0.220258
+18,C greedy,24,0.064382,0.071851
+18,D least known first,0,0.002152,0.067626
+18,D least known first,1,0.0,0.0
+18,D least known first,2,0.07367,0.036764
+18,D least known first,3,-0.009804,0.064843
+18,D least known first,4,0.085654,0.082579
+18,D least known first,5,0.039517,0.063066
+18,D least known first,6,0.025686,0.024099
+18,D least known first,7,0.126744,0.224853
+18,D least known first,8,0.107558,0.180861
+18,D least known first,9,0.080188,0.099835
+18,D least known first,10,0.010254,0.0164
+18,D least known first,11,0.131307,0.1616
+18,D least known first,12,-0.073284,-0.150568
+18,D least known first,13,0.053331,0.029558
+18,D least known first,14,0.0,0.0
+18,D least known first,15,0.14538,0.139993
+18,D least known first,16,-0.008237,0.006563
+18,D least known first,17,0.003584,0.043914
+18,D least known first,18,0.050206,0.11062
+18,D least known first,19,0.0,0.0
+18,D least known first,20,-0.006946,0.042097
+18,D least known first,21,-0.044728,-0.054198
+18,D least known first,22,0.0,0.0
+18,D least known first,23,0.185187,0.220258
+18,D least known first,24,0.064382,0.071851
+18,T probability of being best,0,0.088978,0.152298
+18,T probability of being best,1,0.0,0.0
+18,T probability of being best,2,0.170742,0.136173
+18,T probability of being best,3,0.012424,0.124274
+18,T probability of being best,4,0.092564,0.102335
+18,T probability of being best,5,0.039517,0.063066
+18,T probability of being best,6,0.025554,0.035273
+18,T probability of being best,7,0.120701,0.197452
+18,T probability of being best,8,0.112117,0.171031
+18,T probability of being best,9,0.1093,0.14504
+18,T probability of being best,10,0.023483,-0.027339
+18,T probability of being best,11,0.131307,0.1616
+18,T probability of being best,12,0.073836,0.099368
+18,T probability of being best,13,0.132503,0.171426
+18,T probability of being best,14,-0.067868,-0.036715
+18,T probability of being best,15,0.14538,0.139993
+18,T probability of being best,16,-0.008237,0.006563
+18,T probability of being best,17,0.003584,0.043914
+18,T probability of being best,18,0.050206,0.11062
+18,T probability of being best,19,0.0,0.0
+18,T probability of being best,20,0.073836,0.099368
+18,T probability of being best,21,0.0,0.0
+18,T probability of being best,22,-0.037222,-0.017532
+18,T probability of being best,23,0.179144,0.192857
+18,T probability of being best,24,0.064382,0.071851
+18,E most informative,0,0.088978,0.152298
+18,E most informative,1,0.0,0.0
+18,E most informative,2,0.170742,0.136173
+18,E most informative,3,0.012424,0.124274
+18,E most informative,4,0.076814,0.002219
+18,E most informative,5,0.039517,0.063066
+18,E most informative,6,0.025554,0.035273
+18,E most informative,7,0.126744,0.224853
+18,E most informative,8,0.112117,0.171031
+18,E most informative,9,0.1093,0.14504
+18,E most informative,10,0.073129,0.114467
+18,E most informative,11,0.131307,0.1616
+18,E most informative,12,0.073836,0.099368
+18,E most informative,13,0.132503,0.171426
+18,E most informative,14,-0.067868,-0.036715
+18,E most informative,15,0.14538,0.139993
+18,E most informative,16,-0.008237,0.006563
+18,E most informative,17,-0.026446,-0.036956
+18,E most informative,18,0.050206,0.11062
+18,E most informative,19,0.0,0.0
+18,E most informative,20,-0.006946,0.042097
+18,E most informative,21,0.005478,0.056423
+18,E most informative,22,0.0,0.0
+18,E most informative,23,0.185187,0.220258
+18,E most informative,24,0.064382,0.071851
+18,I tuned,0,0.020059,0.026829
+18,I tuned,1,0.0,0.0
+18,I tuned,2,0.170742,0.136173
+18,I tuned,3,0.012424,0.124274
+18,I tuned,4,0.085654,0.082579
+18,I tuned,5,0.039517,0.063066
+18,I tuned,6,0.025554,0.035273
+18,I tuned,7,0.126744,0.224853
+18,I tuned,8,0.098621,0.159769
+18,I tuned,9,0.1093,0.14504
+18,I tuned,10,0.073129,0.114467
+18,I tuned,11,0.131307,0.1616
+18,I tuned,12,0.073836,0.099368
+18,I tuned,13,0.132503,0.171426
+18,I tuned,14,-0.004559,0.00983
+18,I tuned,15,0.14538,0.139993
+18,I tuned,16,0.055072,0.053108
+18,I tuned,17,0.003584,0.043914
+18,I tuned,18,0.058223,0.065459
+18,I tuned,19,0.0,0.0
+18,I tuned,20,0.073836,0.099368
+18,I tuned,21,0.005478,0.056423
+18,I tuned,22,0.0,0.0
+18,I tuned,23,0.185187,0.220258
+18,I tuned,24,0.064382,0.071851
+18,N knowledge,0,0.088978,0.152298
+18,N knowledge,1,0.0,0.0
+18,N knowledge,2,0.170742,0.136173
+18,N knowledge,3,0.012424,0.124274
+18,N knowledge,4,0.076814,0.002219
+18,N knowledge,5,-0.00029,-0.017199
+18,N knowledge,6,0.025554,0.035273
+18,N knowledge,7,0.126744,0.224853
+18,N knowledge,8,0.098621,0.159769
+18,N knowledge,9,0.1093,0.14504
+18,N knowledge,10,0.023483,-0.027339
+18,N knowledge,11,0.131307,0.1616
+18,N knowledge,12,0.073836,0.099368
+18,N knowledge,13,0.092696,0.091161
+18,N knowledge,14,-0.004559,0.00983
+18,N knowledge,15,0.14538,0.139993
+18,N knowledge,16,-0.008237,0.006563
+18,N knowledge,17,0.003584,0.043914
+18,N knowledge,18,0.058223,0.065459
+18,N knowledge,19,0.0,0.0
+18,N knowledge,20,-0.006946,0.042097
+18,N knowledge,21,0.005478,0.056423
+18,N knowledge,22,0.0,0.0
+18,N knowledge,23,0.185187,0.220258
+18,N knowledge,24,0.064382,0.071851
+18,K scrambled knowledge,0,0.088978,0.152298
+18,K scrambled knowledge,1,0.0,0.0
+18,K scrambled knowledge,2,0.170742,0.136173
+18,K scrambled knowledge,3,0.012424,0.124274
+18,K scrambled knowledge,4,0.076814,0.002219
+18,K scrambled knowledge,5,0.039517,0.063066
+18,K scrambled knowledge,6,0.025554,0.035273
+18,K scrambled knowledge,7,0.126744,0.224853
+18,K scrambled knowledge,8,0.112117,0.171031
+18,K scrambled knowledge,9,0.1093,0.14504
+18,K scrambled knowledge,10,0.073129,0.114467
+18,K scrambled knowledge,11,0.131307,0.1616
+18,K scrambled knowledge,12,0.073836,0.099368
+18,K scrambled knowledge,13,0.092696,0.091161
+18,K scrambled knowledge,14,-0.004559,0.00983
+18,K scrambled knowledge,15,0.14538,0.139993
+18,K scrambled knowledge,16,-0.008237,0.006563
+18,K scrambled knowledge,17,0.003584,0.043914
+18,K scrambled knowledge,18,0.050206,0.11062
+18,K scrambled knowledge,19,0.0,0.0
+18,K scrambled knowledge,20,0.073836,0.099368
+18,K scrambled knowledge,21,0.005478,0.056423
+18,K scrambled knowledge,22,0.0,0.0
+18,K scrambled knowledge,23,0.185187,0.220258
+18,K scrambled knowledge,24,0.064382,0.071851
+19,A fixed schedule,0,0.010645,0.075968
+19,A fixed schedule,1,0.194926,0.185083
+19,A fixed schedule,2,0.13287,0.086547
+19,A fixed schedule,3,0.100494,0.055453
+19,A fixed schedule,4,-0.004272,-0.070024
+19,A fixed schedule,5,0.02293,-0.018575
+19,A fixed schedule,6,0.050929,0.101575
+19,A fixed schedule,7,0.028085,0.074164
+19,A fixed schedule,8,0.074365,0.100002
+19,A fixed schedule,9,0.132999,0.090779
+19,A fixed schedule,10,-0.086475,-0.12689
+19,A fixed schedule,11,-0.032505,-0.035326
+19,A fixed schedule,12,0.015247,0.016645
+19,A fixed schedule,13,0.042947,0.012924
+19,A fixed schedule,14,0.006425,-0.067167
+19,A fixed schedule,15,0.006701,-0.132143
+19,A fixed schedule,16,0.06211,0.111056
+19,A fixed schedule,17,0.006701,-0.132143
+19,A fixed schedule,18,0.158782,0.141589
+19,A fixed schedule,19,0.055871,0.145227
+19,A fixed schedule,20,0.046558,-0.13298
+19,A fixed schedule,21,0.055566,0.10289
+19,A fixed schedule,22,0.034626,-0.055822
+19,A fixed schedule,23,-0.04628,-0.025838
+19,A fixed schedule,24,-0.005664,0.06076
+19,B random,0,0.055092,0.116193
+19,B random,1,0.130091,0.147837
+19,B random,2,0.055029,0.045838
+19,B random,3,0.100494,0.055453
+19,B random,4,-0.004272,-0.070024
+19,B random,5,0.060757,0.055432
+19,B random,6,-0.00881,-0.0166
+19,B random,7,0.001621,-0.021635
+19,B random,8,0.074365,0.100002
+19,B random,9,0.132999,0.090779
+19,B random,10,0.0,0.0
+19,B random,11,-0.032707,-0.036531
+19,B random,12,0.015247,0.016645
+19,B random,13,0.00512,-0.061083
+19,B random,14,0.006425,-0.067167
+19,B random,15,0.032129,0.000715
+19,B random,16,0.023979,0.052684
+19,B random,17,0.017084,-0.014724
+19,B random,18,0.114569,0.066094
+19,B random,19,0.055871,0.145227
+19,B random,20,0.102429,0.012247
+19,B random,21,0.001621,-0.021635
+19,B random,22,0.034626,-0.055822
+19,B random,23,0.0,0.0
+19,B random,24,0.008813,0.090355
+19,C greedy,0,0.055092,0.116193
+19,C greedy,1,0.161652,0.162708
+19,C greedy,2,0.13287,0.086547
+19,C greedy,3,0.100494,0.055453
+19,C greedy,4,0.037592,0.109278
+19,C greedy,5,0.060757,0.055432
+19,C greedy,6,0.003178,0.049604
+19,C greedy,7,0.061359,0.09654
+19,C greedy,8,0.074365,0.100002
+19,C greedy,9,0.132999,0.090779
+19,C greedy,10,0.013006,0.003462
+19,C greedy,11,0.0,0.0
+19,C greedy,12,0.015247,0.016645
+19,C greedy,13,-0.001501,-0.027301
+19,C greedy,14,0.0,0.0
+19,C greedy,15,0.0474,-0.03359
+19,C greedy,16,0.08896,0.200599
+19,C greedy,17,-0.008472,-0.178818
+19,C greedy,18,0.16766,0.053177
+19,C greedy,19,0.0,0.0
+19,C greedy,20,0.046558,-0.13298
+19,C greedy,21,0.074365,0.100002
+19,C greedy,22,0.10737,0.065815
+19,C greedy,23,-0.04551,-0.038788
+19,C greedy,24,0.008813,0.090355
+19,D least known first,0,0.010645,0.075968
+19,D least known first,1,0.194926,0.185083
+19,D least known first,2,0.13287,0.086547
+19,D least known first,3,0.100494,0.055453
+19,D least known first,4,-0.004272,-0.070024
+19,D least known first,5,0.02293,-0.018575
+19,D least known first,6,0.050929,0.101575
+19,D least known first,7,0.028085,0.074164
+19,D least known first,8,0.074365,0.100002
+19,D least known first,9,0.132999,0.090779
+19,D least known first,10,-0.086475,-0.12689
+19,D least known first,11,-0.032505,-0.035326
+19,D least known first,12,0.015247,0.016645
+19,D least known first,13,0.042947,0.012924
+19,D least known first,14,0.006425,-0.067167
+19,D least known first,15,0.006701,-0.132143
+19,D least known first,16,0.06211,0.111056
+19,D least known first,17,0.006701,-0.132143
+19,D least known first,18,0.158782,0.141589
+19,D least known first,19,0.055871,0.145227
+19,D least known first,20,0.046558,-0.13298
+19,D least known first,21,0.055566,0.10289
+19,D least known first,22,0.034626,-0.055822
+19,D least known first,23,-0.04628,-0.025838
+19,D least known first,24,-0.005664,0.06076
+19,T probability of being best,0,0.008813,0.090355
+19,T probability of being best,1,0.170104,0.114538
+19,T probability of being best,2,0.13287,0.086547
+19,T probability of being best,3,0.132999,0.090779
+19,T probability of being best,4,-0.004272,-0.070024
+19,T probability of being best,5,0.060757,0.055432
+19,T probability of being best,6,-0.00881,-0.0166
+19,T probability of being best,7,0.061359,0.09654
+19,T probability of being best,8,0.074365,0.100002
+19,T probability of being best,9,0.132999,0.090779
+19,T probability of being best,10,0.013006,0.003462
+19,T probability of being best,11,0.0,0.0
+19,T probability of being best,12,0.015247,0.016645
+19,T probability of being best,13,-0.001501,-0.027301
+19,T probability of being best,14,0.006425,-0.067167
+19,T probability of being best,15,0.006701,-0.132143
+19,T probability of being best,16,0.057518,0.163836
+19,T probability of being best,17,-0.008472,-0.178818
+19,T probability of being best,18,0.158782,0.141589
+19,T probability of being best,19,0.0,0.0
+19,T probability of being best,20,0.102429,0.012247
+19,T probability of being best,21,0.074365,0.100002
+19,T probability of being best,22,0.10737,0.065815
+19,T probability of being best,23,-0.04628,-0.025838
+19,T probability of being best,24,0.042087,0.112731
+19,E most informative,0,0.017265,0.042186
+19,E most informative,1,0.170104,0.114538
+19,E most informative,2,0.13287,0.086547
+19,E most informative,3,0.132999,0.090779
+19,E most informative,4,-0.02533,0.083687
+19,E most informative,5,-0.039435,-0.101638
+19,E most informative,6,0.003178,0.049604
+19,E most informative,7,0.061359,0.09654
+19,E most informative,8,0.074365,0.100002
+19,E most informative,9,0.146004,0.094241
+19,E most informative,10,0.013006,0.003462
+19,E most informative,11,-0.032505,-0.035326
+19,E most informative,12,0.015247,0.016645
+19,E most informative,13,-0.001501,-0.027301
+19,E most informative,14,0.006425,-0.067167
+19,E most informative,15,0.0474,-0.03359
+19,E most informative,16,0.08896,0.200599
+19,E most informative,17,0.0,0.0
+19,E most informative,18,0.135853,0.160164
+19,E most informative,19,0.073307,0.216065
+19,E most informative,20,0.046558,-0.13298
+19,E most informative,21,0.029917,0.059777
+19,E most informative,22,0.10737,0.065815
+19,E most informative,23,-0.04628,-0.025838
+19,E most informative,24,0.042087,0.112731
+19,I tuned,0,0.017265,0.042186
+19,I tuned,1,0.161652,0.162708
+19,I tuned,2,0.13287,0.086547
+19,I tuned,3,0.132999,0.090779
+19,I tuned,4,0.035761,0.123665
+19,I tuned,5,0.060757,0.055432
+19,I tuned,6,0.003178,0.049604
+19,I tuned,7,0.043924,0.025703
+19,I tuned,8,0.074365,0.100002
+19,I tuned,9,0.146004,0.094241
+19,I tuned,10,0.013006,0.003462
+19,I tuned,11,-0.032505,-0.035326
+19,I tuned,12,0.015247,0.016645
+19,I tuned,13,-0.001501,-0.027301
+19,I tuned,14,0.001832,-0.014387
+19,I tuned,15,0.0474,-0.03359
+19,I tuned,16,0.08896,0.200599
+19,I tuned,17,0.040014,-0.033298
+19,I tuned,18,0.135853,0.160164
+19,I tuned,19,0.073307,0.216065
+19,I tuned,20,0.08659,0.060709
+19,I tuned,21,0.029917,0.059777
+19,I tuned,22,0.10737,0.065815
+19,I tuned,23,-0.04628,-0.025838
+19,I tuned,24,0.042087,0.112731
+19,N knowledge,0,0.017265,0.042186
+19,N knowledge,1,0.194926,0.185083
+19,N knowledge,2,0.13287,0.086547
+19,N knowledge,3,0.132999,0.090779
+19,N knowledge,4,0.037592,0.109278
+19,N knowledge,5,0.060757,0.055432
+19,N knowledge,6,0.003178,0.049604
+19,N knowledge,7,0.061359,0.09654
+19,N knowledge,8,0.074365,0.100002
+19,N knowledge,9,0.132999,0.090779
+19,N knowledge,10,0.013006,0.003462
+19,N knowledge,11,-0.032505,-0.035326
+19,N knowledge,12,0.015247,0.016645
+19,N knowledge,13,0.042947,0.012924
+19,N knowledge,14,0.006425,-0.067167
+19,N knowledge,15,0.0474,-0.03359
+19,N knowledge,16,0.056253,0.164068
+19,N knowledge,17,0.0,0.0
+19,N knowledge,18,0.135853,0.160164
+19,N knowledge,19,0.073307,0.216065
+19,N knowledge,20,0.046558,-0.13298
+19,N knowledge,21,0.029917,0.059777
+19,N knowledge,22,0.10737,0.065815
+19,N knowledge,23,-0.04551,-0.038788
+19,N knowledge,24,0.042087,0.112731
+19,K scrambled knowledge,0,0.017265,0.042186
+19,K scrambled knowledge,1,0.170104,0.114538
+19,K scrambled knowledge,2,0.13287,0.086547
+19,K scrambled knowledge,3,0.132999,0.090779
+19,K scrambled knowledge,4,0.037592,0.109278
+19,K scrambled knowledge,5,-0.011987,-0.066204
+19,K scrambled knowledge,6,0.018424,0.066249
+19,K scrambled knowledge,7,0.061359,0.09654
+19,K scrambled knowledge,8,0.074365,0.100002
+19,K scrambled knowledge,9,0.146004,0.094241
+19,K scrambled knowledge,10,0.013006,0.003462
+19,K scrambled knowledge,11,-0.032505,-0.035326
+19,K scrambled knowledge,12,0.015247,0.016645
+19,K scrambled knowledge,13,-0.001501,-0.027301
+19,K scrambled knowledge,14,0.001832,-0.014387
+19,K scrambled knowledge,15,0.0474,-0.03359
+19,K scrambled knowledge,16,0.08896,0.200599
+19,K scrambled knowledge,17,0.0,0.0
+19,K scrambled knowledge,18,0.135853,0.160164
+19,K scrambled knowledge,19,0.073307,0.216065
+19,K scrambled knowledge,20,0.046558,-0.13298
+19,K scrambled knowledge,21,0.029917,0.059777
+19,K scrambled knowledge,22,0.10737,0.065815
+19,K scrambled knowledge,23,-0.04628,-0.025838
+19,K scrambled knowledge,24,0.042087,0.112731

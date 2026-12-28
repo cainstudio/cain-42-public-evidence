@@ -1,0 +1,487 @@
+line,arm,domain,unseen_domain,quality
+0,luck,REPAIR,False,0.589116
+0,luck,MATH,False,0.611474
+0,luck,CAUSAL,True,0.630602
+0,luck,SCHED,True,0.819657
+0,luck,ROUTE,False,0.70415
+0,luck,SUBLINEAR_SPARSE,True,0.523673
+0,luck,HIGH_NOISE_DUEL,False,0.641232
+0,luck,DRIFT_NONSTATIONARY,False,0.539647
+0,luck,HEAVY_TAIL_CONT,False,0.76883
+0,no descent,REPAIR,False,0.590539
+0,no descent,MATH,False,0.611611
+0,no descent,CAUSAL,True,0.668837
+0,no descent,SCHED,True,0.801348
+0,no descent,ROUTE,False,0.755609
+0,no descent,SUBLINEAR_SPARSE,True,0.466009
+0,no descent,HIGH_NOISE_DUEL,False,0.699591
+0,no descent,DRIFT_NONSTATIONARY,False,0.523997
+0,no descent,HEAVY_TAIL_CONT,False,0.747589
+0,memory,REPAIR,False,0.627912
+0,memory,MATH,False,0.538161
+0,memory,CAUSAL,True,0.652912
+0,memory,SCHED,True,0.836061
+0,memory,ROUTE,False,0.700706
+0,memory,SUBLINEAR_SPARSE,True,0.567238
+0,memory,HIGH_NOISE_DUEL,False,0.685938
+0,memory,DRIFT_NONSTATIONARY,False,0.679072
+0,memory,HEAVY_TAIL_CONT,False,0.71845
+0,only new,REPAIR,False,0.575818
+0,only new,MATH,False,0.594289
+0,only new,CAUSAL,True,0.663795
+0,only new,SCHED,True,0.812132
+0,only new,ROUTE,False,0.731717
+0,only new,SUBLINEAR_SPARSE,True,0.513585
+0,only new,HIGH_NOISE_DUEL,False,0.682908
+0,only new,DRIFT_NONSTATIONARY,False,0.626866
+0,only new,HEAVY_TAIL_CONT,False,0.817391
+0,templates,REPAIR,False,0.648952
+0,templates,MATH,False,0.576179
+0,templates,CAUSAL,True,0.609998
+0,templates,SCHED,True,0.798644
+0,templates,ROUTE,False,0.752805
+0,templates,SUBLINEAR_SPARSE,True,0.587835
+0,templates,HIGH_NOISE_DUEL,False,0.742994
+0,templates,DRIFT_NONSTATIONARY,False,0.716611
+0,templates,HEAVY_TAIL_CONT,False,0.767818
+0,old engine,REPAIR,False,0.567012
+0,old engine,MATH,False,0.552418
+0,old engine,CAUSAL,True,0.604101
+0,old engine,SCHED,True,0.841163
+0,old engine,ROUTE,False,0.700203
+0,old engine,SUBLINEAR_SPARSE,True,0.513796
+0,old engine,HIGH_NOISE_DUEL,False,0.702821
+0,old engine,DRIFT_NONSTATIONARY,False,0.703626
+0,old engine,HEAVY_TAIL_CONT,False,0.754757
+0,"memory + search, weighed",REPAIR,False,0.569037
+0,"memory + search, weighed",MATH,False,0.567377
+0,"memory + search, weighed",CAUSAL,True,0.602758
+0,"memory + search, weighed",SCHED,True,0.790932
+0,"memory + search, weighed",ROUTE,False,0.699123
+0,"memory + search, weighed",SUBLINEAR_SPARSE,True,0.409591
+0,"memory + search, weighed",HIGH_NOISE_DUEL,False,0.718406
+0,"memory + search, weighed",DRIFT_NONSTATIONARY,False,0.672224
+0,"memory + search, weighed",HEAVY_TAIL_CONT,False,0.786245
+0,"memory + search, highest",REPAIR,False,0.569037
+0,"memory + search, highest",MATH,False,0.567377
+0,"memory + search, highest",CAUSAL,True,0.604497
+0,"memory + search, highest",SCHED,True,0.790932
+0,"memory + search, highest",ROUTE,False,0.569507
+0,"memory + search, highest",SUBLINEAR_SPARSE,True,0.409591
+0,"memory + search, highest",HIGH_NOISE_DUEL,False,0.718406
+0,"memory + search, highest",DRIFT_NONSTATIONARY,False,0.672224
+0,"memory + search, highest",HEAVY_TAIL_CONT,False,0.786245
+0,fresh search,REPAIR,False,0.420831
+0,fresh search,MATH,False,0.605919
+0,fresh search,CAUSAL,True,0.660153
+0,fresh search,SCHED,True,0.811512
+0,fresh search,ROUTE,False,0.723714
+0,fresh search,SUBLINEAR_SPARSE,True,0.468431
+0,fresh search,HIGH_NOISE_DUEL,False,0.70663
+0,fresh search,DRIFT_NONSTATIONARY,False,0.611507
+0,fresh search,HEAVY_TAIL_CONT,False,0.758602
+1,luck,REPAIR,False,0.596347
+1,luck,MATH,False,0.643692
+1,luck,CAUSAL,True,0.691966
+1,luck,SCHED,False,0.769306
+1,luck,ROUTE,True,0.679139
+1,luck,SUBLINEAR_SPARSE,True,0.548143
+1,luck,HIGH_NOISE_DUEL,False,0.703544
+1,luck,DRIFT_NONSTATIONARY,False,0.601749
+1,luck,HEAVY_TAIL_CONT,False,0.725222
+1,no descent,REPAIR,False,0.66289
+1,no descent,MATH,False,0.602822
+1,no descent,CAUSAL,True,0.73871
+1,no descent,SCHED,False,0.792611
+1,no descent,ROUTE,True,0.726563
+1,no descent,SUBLINEAR_SPARSE,True,0.597771
+1,no descent,HIGH_NOISE_DUEL,False,0.735612
+1,no descent,DRIFT_NONSTATIONARY,False,0.727739
+1,no descent,HEAVY_TAIL_CONT,False,0.775023
+1,memory,REPAIR,False,0.656431
+1,memory,MATH,False,0.621699
+1,memory,CAUSAL,True,0.654811
+1,memory,SCHED,False,0.7264
+1,memory,ROUTE,True,0.628363
+1,memory,SUBLINEAR_SPARSE,True,0.608637
+1,memory,HIGH_NOISE_DUEL,False,0.707552
+1,memory,DRIFT_NONSTATIONARY,False,0.622554
+1,memory,HEAVY_TAIL_CONT,False,0.750034
+1,only new,REPAIR,False,0.680779
+1,only new,MATH,False,0.612936
+1,only new,CAUSAL,True,0.601846
+1,only new,SCHED,False,0.771402
+1,only new,ROUTE,True,0.565157
+1,only new,SUBLINEAR_SPARSE,True,0.502788
+1,only new,HIGH_NOISE_DUEL,False,0.682488
+1,only new,DRIFT_NONSTATIONARY,False,0.615399
+1,only new,HEAVY_TAIL_CONT,False,0.697469
+1,templates,REPAIR,False,0.674862
+1,templates,MATH,False,0.59232
+1,templates,CAUSAL,True,0.68731
+1,templates,SCHED,False,0.750901
+1,templates,ROUTE,True,0.609082
+1,templates,SUBLINEAR_SPARSE,True,0.471479
+1,templates,HIGH_NOISE_DUEL,False,0.730144
+1,templates,DRIFT_NONSTATIONARY,False,0.613564
+1,templates,HEAVY_TAIL_CONT,False,0.675416
+1,old engine,REPAIR,False,0.592364
+1,old engine,MATH,False,0.52466
+1,old engine,CAUSAL,True,0.696019
+1,old engine,SCHED,False,0.719457
+1,old engine,ROUTE,True,0.56868
+1,old engine,SUBLINEAR_SPARSE,True,0.407933
+1,old engine,HIGH_NOISE_DUEL,False,0.732551
+1,old engine,DRIFT_NONSTATIONARY,False,0.642399
+1,old engine,HEAVY_TAIL_CONT,False,0.649651
+1,"memory + search, weighed",REPAIR,False,0.611328
+1,"memory + search, weighed",MATH,False,0.621699
+1,"memory + search, weighed",CAUSAL,True,0.673707
+1,"memory + search, weighed",SCHED,False,0.773524
+1,"memory + search, weighed",ROUTE,True,0.651961
+1,"memory + search, weighed",SUBLINEAR_SPARSE,True,0.608637
+1,"memory + search, weighed",HIGH_NOISE_DUEL,False,0.707552
+1,"memory + search, weighed",DRIFT_NONSTATIONARY,False,0.6209
+1,"memory + search, weighed",HEAVY_TAIL_CONT,False,0.750034
+1,"memory + search, highest",REPAIR,False,0.611328
+1,"memory + search, highest",MATH,False,0.621699
+1,"memory + search, highest",CAUSAL,True,0.681097
+1,"memory + search, highest",SCHED,False,0.773524
+1,"memory + search, highest",ROUTE,True,0.651961
+1,"memory + search, highest",SUBLINEAR_SPARSE,True,0.608637
+1,"memory + search, highest",HIGH_NOISE_DUEL,False,0.686455
+1,"memory + search, highest",DRIFT_NONSTATIONARY,False,0.6209
+1,"memory + search, highest",HEAVY_TAIL_CONT,False,0.770436
+1,fresh search,REPAIR,False,0.5738
+1,fresh search,MATH,False,0.618052
+1,fresh search,CAUSAL,True,0.720325
+1,fresh search,SCHED,False,0.798891
+1,fresh search,ROUTE,True,0.701028
+1,fresh search,SUBLINEAR_SPARSE,True,0.574562
+1,fresh search,HIGH_NOISE_DUEL,False,0.708195
+1,fresh search,DRIFT_NONSTATIONARY,False,0.64809
+1,fresh search,HEAVY_TAIL_CONT,False,0.767621
+2,luck,REPAIR,False,0.657108
+2,luck,MATH,True,0.546062
+2,luck,CAUSAL,False,0.612144
+2,luck,SCHED,False,0.772283
+2,luck,ROUTE,True,0.457264
+2,luck,SUBLINEAR_SPARSE,True,0.500019
+2,luck,HIGH_NOISE_DUEL,False,0.728442
+2,luck,DRIFT_NONSTATIONARY,False,0.618512
+2,luck,HEAVY_TAIL_CONT,False,0.760868
+2,no descent,REPAIR,False,0.662013
+2,no descent,MATH,True,0.593763
+2,no descent,CAUSAL,False,0.656417
+2,no descent,SCHED,False,0.814502
+2,no descent,ROUTE,True,0.582007
+2,no descent,SUBLINEAR_SPARSE,True,0.519405
+2,no descent,HIGH_NOISE_DUEL,False,0.744746
+2,no descent,DRIFT_NONSTATIONARY,False,0.681363
+2,no descent,HEAVY_TAIL_CONT,False,0.740271
+2,memory,REPAIR,False,0.651216
+2,memory,MATH,True,0.565725
+2,memory,CAUSAL,False,0.673762
+2,memory,SCHED,False,0.836966
+2,memory,ROUTE,True,0.583865
+2,memory,SUBLINEAR_SPARSE,True,0.502607
+2,memory,HIGH_NOISE_DUEL,False,0.712362
+2,memory,DRIFT_NONSTATIONARY,False,0.474979
+2,memory,HEAVY_TAIL_CONT,False,0.759541
+2,only new,REPAIR,False,0.638736
+2,only new,MATH,True,0.596773
+2,only new,CAUSAL,False,0.654064
+2,only new,SCHED,False,0.811982
+2,only new,ROUTE,True,0.609677
+2,only new,SUBLINEAR_SPARSE,True,0.502887
+2,only new,HIGH_NOISE_DUEL,False,0.750435
+2,only new,DRIFT_NONSTATIONARY,False,0.664393
+2,only new,HEAVY_TAIL_CONT,False,0.741881
+2,templates,REPAIR,False,0.613891
+2,templates,MATH,True,0.622031
+2,templates,CAUSAL,False,0.5987
+2,templates,SCHED,False,0.764003
+2,templates,ROUTE,True,0.581776
+2,templates,SUBLINEAR_SPARSE,True,0.519323
+2,templates,HIGH_NOISE_DUEL,False,0.696472
+2,templates,DRIFT_NONSTATIONARY,False,0.639275
+2,templates,HEAVY_TAIL_CONT,False,0.61994
+2,old engine,REPAIR,False,0.663956
+2,old engine,MATH,True,0.698895
+2,old engine,CAUSAL,False,0.54834
+2,old engine,SCHED,False,0.743868
+2,old engine,ROUTE,True,0.448752
+2,old engine,SUBLINEAR_SPARSE,True,0.491405
+2,old engine,HIGH_NOISE_DUEL,False,0.676072
+2,old engine,DRIFT_NONSTATIONARY,False,0.630242
+2,old engine,HEAVY_TAIL_CONT,False,0.738071
+2,"memory + search, weighed",REPAIR,False,0.617369
+2,"memory + search, weighed",MATH,True,0.608842
+2,"memory + search, weighed",CAUSAL,False,0.663637
+2,"memory + search, weighed",SCHED,False,0.644229
+2,"memory + search, weighed",ROUTE,True,0.575621
+2,"memory + search, weighed",SUBLINEAR_SPARSE,True,0.4709
+2,"memory + search, weighed",HIGH_NOISE_DUEL,False,0.729046
+2,"memory + search, weighed",DRIFT_NONSTATIONARY,False,0.474979
+2,"memory + search, weighed",HEAVY_TAIL_CONT,False,0.749506
+2,"memory + search, highest",REPAIR,False,0.617369
+2,"memory + search, highest",MATH,True,0.608842
+2,"memory + search, highest",CAUSAL,False,0.658929
+2,"memory + search, highest",SCHED,False,0.644229
+2,"memory + search, highest",ROUTE,True,0.575621
+2,"memory + search, highest",SUBLINEAR_SPARSE,True,0.514318
+2,"memory + search, highest",HIGH_NOISE_DUEL,False,0.712362
+2,"memory + search, highest",DRIFT_NONSTATIONARY,False,0.602917
+2,"memory + search, highest",HEAVY_TAIL_CONT,False,0.749506
+2,fresh search,REPAIR,False,0.5789
+2,fresh search,MATH,True,0.53953
+2,fresh search,CAUSAL,False,0.639786
+2,fresh search,SCHED,False,0.715509
+2,fresh search,ROUTE,True,0.575621
+2,fresh search,SUBLINEAR_SPARSE,True,0.486316
+2,fresh search,HIGH_NOISE_DUEL,False,0.690057
+2,fresh search,DRIFT_NONSTATIONARY,False,0.666174
+2,fresh search,HEAVY_TAIL_CONT,False,0.660568
+3,luck,REPAIR,False,0.518822
+3,luck,MATH,False,0.531026
+3,luck,CAUSAL,True,0.609474
+3,luck,SCHED,True,0.621562
+3,luck,ROUTE,False,0.460967
+3,luck,SUBLINEAR_SPARSE,False,0.467917
+3,luck,HIGH_NOISE_DUEL,True,0.696229
+3,luck,DRIFT_NONSTATIONARY,False,0.601303
+3,luck,HEAVY_TAIL_CONT,False,0.784279
+3,no descent,REPAIR,False,0.566145
+3,no descent,MATH,False,0.577851
+3,no descent,CAUSAL,True,0.67883
+3,no descent,SCHED,True,0.783477
+3,no descent,ROUTE,False,0.646759
+3,no descent,SUBLINEAR_SPARSE,False,0.540223
+3,no descent,HIGH_NOISE_DUEL,True,0.619493
+3,no descent,DRIFT_NONSTATIONARY,False,0.388142
+3,no descent,HEAVY_TAIL_CONT,False,0.791809
+3,memory,REPAIR,False,0.625822
+3,memory,MATH,False,0.566552
+3,memory,CAUSAL,True,0.601774
+3,memory,SCHED,True,0.723866
+3,memory,ROUTE,False,0.562023
+3,memory,SUBLINEAR_SPARSE,False,0.576657
+3,memory,HIGH_NOISE_DUEL,True,0.693613
+3,memory,DRIFT_NONSTATIONARY,False,0.766862
+3,memory,HEAVY_TAIL_CONT,False,0.771303
+3,only new,REPAIR,False,0.657503
+3,only new,MATH,False,0.604659
+3,only new,CAUSAL,True,0.664297
+3,only new,SCHED,True,0.809
+3,only new,ROUTE,False,0.705958
+3,only new,SUBLINEAR_SPARSE,False,0.609696
+3,only new,HIGH_NOISE_DUEL,True,0.682975
+3,only new,DRIFT_NONSTATIONARY,False,0.552821
+3,only new,HEAVY_TAIL_CONT,False,0.793599
+3,templates,REPAIR,False,0.57073
+3,templates,MATH,False,0.568371
+3,templates,CAUSAL,True,0.709839
+3,templates,SCHED,True,0.785992
+3,templates,ROUTE,False,0.617703
+3,templates,SUBLINEAR_SPARSE,False,0.55032
+3,templates,HIGH_NOISE_DUEL,True,0.715953
+3,templates,DRIFT_NONSTATIONARY,False,0.59558
+3,templates,HEAVY_TAIL_CONT,False,0.744256
+3,old engine,REPAIR,False,0.657524
+3,old engine,MATH,False,0.606439
+3,old engine,CAUSAL,True,0.619195
+3,old engine,SCHED,True,0.71728
+3,old engine,ROUTE,False,0.723351
+3,old engine,SUBLINEAR_SPARSE,False,0.617386
+3,old engine,HIGH_NOISE_DUEL,True,0.719962
+3,old engine,DRIFT_NONSTATIONARY,False,0.745103
+3,old engine,HEAVY_TAIL_CONT,False,0.797245
+3,"memory + search, weighed",REPAIR,False,0.629825
+3,"memory + search, weighed",MATH,False,0.578727
+3,"memory + search, weighed",CAUSAL,True,0.601774
+3,"memory + search, weighed",SCHED,True,0.71044
+3,"memory + search, weighed",ROUTE,False,0.476093
+3,"memory + search, weighed",SUBLINEAR_SPARSE,False,0.630073
+3,"memory + search, weighed",HIGH_NOISE_DUEL,True,0.712671
+3,"memory + search, weighed",DRIFT_NONSTATIONARY,False,0.705526
+3,"memory + search, weighed",HEAVY_TAIL_CONT,False,0.75069
+3,"memory + search, highest",REPAIR,False,0.632215
+3,"memory + search, highest",MATH,False,0.578727
+3,"memory + search, highest",CAUSAL,True,0.686764
+3,"memory + search, highest",SCHED,True,0.71044
+3,"memory + search, highest",ROUTE,False,0.476093
+3,"memory + search, highest",SUBLINEAR_SPARSE,False,0.636805
+3,"memory + search, highest",HIGH_NOISE_DUEL,True,0.712671
+3,"memory + search, highest",DRIFT_NONSTATIONARY,False,0.705526
+3,"memory + search, highest",HEAVY_TAIL_CONT,False,0.774148
+3,fresh search,REPAIR,False,0.628396
+3,fresh search,MATH,False,0.598826
+3,fresh search,CAUSAL,True,0.624693
+3,fresh search,SCHED,True,0.757646
+3,fresh search,ROUTE,False,0.502554
+3,fresh search,SUBLINEAR_SPARSE,False,0.555322
+3,fresh search,HIGH_NOISE_DUEL,True,0.611571
+3,fresh search,DRIFT_NONSTATIONARY,False,0.594637
+3,fresh search,HEAVY_TAIL_CONT,False,0.806755
+4,luck,REPAIR,False,0.626682
+4,luck,MATH,False,0.556521
+4,luck,CAUSAL,True,0.648113
+4,luck,SCHED,False,0.827133
+4,luck,ROUTE,True,0.616646
+4,luck,SUBLINEAR_SPARSE,True,0.561949
+4,luck,HIGH_NOISE_DUEL,False,0.664986
+4,luck,DRIFT_NONSTATIONARY,False,0.578542
+4,luck,HEAVY_TAIL_CONT,False,0.743329
+4,no descent,REPAIR,False,0.640486
+4,no descent,MATH,False,0.604256
+4,no descent,CAUSAL,True,0.664118
+4,no descent,SCHED,False,0.884388
+4,no descent,ROUTE,True,0.609442
+4,no descent,SUBLINEAR_SPARSE,True,0.575928
+4,no descent,HIGH_NOISE_DUEL,False,0.76177
+4,no descent,DRIFT_NONSTATIONARY,False,0.685398
+4,no descent,HEAVY_TAIL_CONT,False,0.794461
+4,memory,REPAIR,False,0.639097
+4,memory,MATH,False,0.562512
+4,memory,CAUSAL,True,0.680071
+4,memory,SCHED,False,0.832663
+4,memory,ROUTE,True,0.617013
+4,memory,SUBLINEAR_SPARSE,True,0.556951
+4,memory,HIGH_NOISE_DUEL,False,0.718556
+4,memory,DRIFT_NONSTATIONARY,False,0.637009
+4,memory,HEAVY_TAIL_CONT,False,0.787423
+4,only new,REPAIR,False,0.634405
+4,only new,MATH,False,0.565606
+4,only new,CAUSAL,True,0.735203
+4,only new,SCHED,False,0.763821
+4,only new,ROUTE,True,0.652492
+4,only new,SUBLINEAR_SPARSE,True,0.433492
+4,only new,HIGH_NOISE_DUEL,False,0.692746
+4,only new,DRIFT_NONSTATIONARY,False,0.630521
+4,only new,HEAVY_TAIL_CONT,False,0.773584
+4,templates,REPAIR,False,0.649684
+4,templates,MATH,False,0.564938
+4,templates,CAUSAL,True,0.701964
+4,templates,SCHED,False,0.755317
+4,templates,ROUTE,True,0.698077
+4,templates,SUBLINEAR_SPARSE,True,0.515833
+4,templates,HIGH_NOISE_DUEL,False,0.708729
+4,templates,DRIFT_NONSTATIONARY,False,0.66897
+4,templates,HEAVY_TAIL_CONT,False,0.733297
+4,old engine,REPAIR,False,0.682802
+4,old engine,MATH,False,0.584946
+4,old engine,CAUSAL,True,0.670558
+4,old engine,SCHED,False,0.808096
+4,old engine,ROUTE,True,0.62974
+4,old engine,SUBLINEAR_SPARSE,True,0.507048
+4,old engine,HIGH_NOISE_DUEL,False,0.740128
+4,old engine,DRIFT_NONSTATIONARY,False,0.663317
+4,old engine,HEAVY_TAIL_CONT,False,0.786452
+4,"memory + search, weighed",REPAIR,False,0.616451
+4,"memory + search, weighed",MATH,False,0.459271
+4,"memory + search, weighed",CAUSAL,True,0.603332
+4,"memory + search, weighed",SCHED,False,0.822111
+4,"memory + search, weighed",ROUTE,True,0.624464
+4,"memory + search, weighed",SUBLINEAR_SPARSE,True,0.556951
+4,"memory + search, weighed",HIGH_NOISE_DUEL,False,0.705508
+4,"memory + search, weighed",DRIFT_NONSTATIONARY,False,0.695511
+4,"memory + search, weighed",HEAVY_TAIL_CONT,False,0.804679
+4,"memory + search, highest",REPAIR,False,0.616451
+4,"memory + search, highest",MATH,False,0.598461
+4,"memory + search, highest",CAUSAL,True,0.603332
+4,"memory + search, highest",SCHED,False,0.822111
+4,"memory + search, highest",ROUTE,True,0.608334
+4,"memory + search, highest",SUBLINEAR_SPARSE,True,0.556951
+4,"memory + search, highest",HIGH_NOISE_DUEL,False,0.705508
+4,"memory + search, highest",DRIFT_NONSTATIONARY,False,0.695511
+4,"memory + search, highest",HEAVY_TAIL_CONT,False,0.804679
+4,fresh search,REPAIR,False,0.604781
+4,fresh search,MATH,False,0.545571
+4,fresh search,CAUSAL,True,0.576796
+4,fresh search,SCHED,False,0.74962
+4,fresh search,ROUTE,True,0.523803
+4,fresh search,SUBLINEAR_SPARSE,True,0.363466
+4,fresh search,HIGH_NOISE_DUEL,False,0.654348
+4,fresh search,DRIFT_NONSTATIONARY,False,0.73262
+4,fresh search,HEAVY_TAIL_CONT,False,0.764481
+5,luck,REPAIR,False,0.529835
+5,luck,MATH,False,0.46516
+5,luck,CAUSAL,True,0.499641
+5,luck,SCHED,False,0.764369
+5,luck,ROUTE,True,0.424128
+5,luck,SUBLINEAR_SPARSE,False,0.430332
+5,luck,HIGH_NOISE_DUEL,False,0.717672
+5,luck,DRIFT_NONSTATIONARY,False,0.647852
+5,luck,HEAVY_TAIL_CONT,True,0.761318
+5,no descent,REPAIR,False,0.651388
+5,no descent,MATH,False,0.608764
+5,no descent,CAUSAL,True,0.621011
+5,no descent,SCHED,False,0.815485
+5,no descent,ROUTE,True,0.64623
+5,no descent,SUBLINEAR_SPARSE,False,0.440609
+5,no descent,HIGH_NOISE_DUEL,False,0.74687
+5,no descent,DRIFT_NONSTATIONARY,False,0.701139
+5,no descent,HEAVY_TAIL_CONT,True,0.792231
+5,memory,REPAIR,False,0.640728
+5,memory,MATH,False,0.518438
+5,memory,CAUSAL,True,0.652268
+5,memory,SCHED,False,0.76592
+5,memory,ROUTE,True,0.612145
+5,memory,SUBLINEAR_SPARSE,False,0.531603
+5,memory,HIGH_NOISE_DUEL,False,0.755669
+5,memory,DRIFT_NONSTATIONARY,False,0.617416
+5,memory,HEAVY_TAIL_CONT,True,0.607413
+5,only new,REPAIR,False,0.706687
+5,only new,MATH,False,0.581971
+5,only new,CAUSAL,True,0.671767
+5,only new,SCHED,False,0.797848
+5,only new,ROUTE,True,0.652351
+5,only new,SUBLINEAR_SPARSE,False,0.558117
+5,only new,HIGH_NOISE_DUEL,False,0.71742
+5,only new,DRIFT_NONSTATIONARY,False,0.724578
+5,only new,HEAVY_TAIL_CONT,True,0.755104
+5,templates,REPAIR,False,0.615297
+5,templates,MATH,False,0.583087
+5,templates,CAUSAL,True,0.677855
+5,templates,SCHED,False,0.819707
+5,templates,ROUTE,True,0.661827
+5,templates,SUBLINEAR_SPARSE,False,0.465382
+5,templates,HIGH_NOISE_DUEL,False,0.738894
+5,templates,DRIFT_NONSTATIONARY,False,0.638695
+5,templates,HEAVY_TAIL_CONT,True,0.770776
+5,old engine,REPAIR,False,0.587402
+5,old engine,MATH,False,0.531175
+5,old engine,CAUSAL,True,0.558711
+5,old engine,SCHED,False,0.788562
+5,old engine,ROUTE,True,0.567754
+5,old engine,SUBLINEAR_SPARSE,False,0.427854
+5,old engine,HIGH_NOISE_DUEL,False,0.655848
+5,old engine,DRIFT_NONSTATIONARY,False,0.648783
+5,old engine,HEAVY_TAIL_CONT,True,0.732653
+5,"memory + search, weighed",REPAIR,False,0.658552
+5,"memory + search, weighed",MATH,False,0.586849
+5,"memory + search, weighed",CAUSAL,True,0.669193
+5,"memory + search, weighed",SCHED,False,0.775662
+5,"memory + search, weighed",ROUTE,True,0.521947
+5,"memory + search, weighed",SUBLINEAR_SPARSE,False,0.512005
+5,"memory + search, weighed",HIGH_NOISE_DUEL,False,0.747295
+5,"memory + search, weighed",DRIFT_NONSTATIONARY,False,0.675504
+5,"memory + search, weighed",HEAVY_TAIL_CONT,True,0.77302
+5,"memory + search, highest",REPAIR,False,0.658552
+5,"memory + search, highest",MATH,False,0.586849
+5,"memory + search, highest",CAUSAL,True,0.669193
+5,"memory + search, highest",SCHED,False,0.775662
+5,"memory + search, highest",ROUTE,True,0.520497
+5,"memory + search, highest",SUBLINEAR_SPARSE,False,0.512005
+5,"memory + search, highest",HIGH_NOISE_DUEL,False,0.747295
+5,"memory + search, highest",DRIFT_NONSTATIONARY,False,0.675504
+5,"memory + search, highest",HEAVY_TAIL_CONT,True,0.769775
+5,fresh search,REPAIR,False,0.661537
+5,fresh search,MATH,False,0.575483
+5,fresh search,CAUSAL,True,0.534601
+5,fresh search,SCHED,False,0.640163
+5,fresh search,ROUTE,True,0.592059
+5,fresh search,SUBLINEAR_SPARSE,False,0.514798
+5,fresh search,HIGH_NOISE_DUEL,False,0.691867
+5,fresh search,DRIFT_NONSTATIONARY,False,0.618428
+5,fresh search,HEAVY_TAIL_CONT,True,0.757007

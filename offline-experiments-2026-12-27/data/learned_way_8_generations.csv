@@ -1,0 +1,1681 @@
+line,arm,kind,quality
+4000,original,long,0.901861
+4000,original,many,0.914798
+4000,original,late,0.875247
+4000,original,bulky,0.853106
+4000,generation 2,long,0.897975
+4000,generation 2,many,0.913115
+4000,generation 2,late,0.88412
+4000,generation 2,bulky,0.856908
+4000,generation 4,long,0.899656
+4000,generation 4,many,0.919762
+4000,generation 4,late,0.879107
+4000,generation 4,bulky,0.85629
+4000,generation 8,long,0.901461
+4000,generation 8,many,0.918606
+4000,generation 8,late,0.876421
+4000,generation 8,bulky,0.853842
+4000,scrambled,long,0.89288
+4000,scrambled,many,0.907913
+4000,scrambled,late,0.875391
+4000,scrambled,bulky,0.852183
+4000,random teachers,long,0.896611
+4000,random teachers,many,0.910943
+4000,random teachers,late,0.870448
+4000,random teachers,bulky,0.855852
+4000,all the computing,long,0.901861
+4000,all the computing,many,0.910557
+4000,all the computing,late,0.87602
+4000,all the computing,bulky,0.855572
+4001,original,long,0.885605
+4001,original,many,0.913089
+4001,original,late,0.880281
+4001,original,bulky,0.849247
+4001,generation 2,long,0.892275
+4001,generation 2,many,0.919462
+4001,generation 2,late,0.880332
+4001,generation 2,bulky,0.85397
+4001,generation 4,long,0.890079
+4001,generation 4,many,0.920713
+4001,generation 4,late,0.876153
+4001,generation 4,bulky,0.853327
+4001,generation 8,long,0.894773
+4001,generation 8,many,0.917201
+4001,generation 8,late,0.879855
+4001,generation 8,bulky,0.856584
+4001,scrambled,long,0.893813
+4001,scrambled,many,0.916409
+4001,scrambled,late,0.87625
+4001,scrambled,bulky,0.8497
+4001,random teachers,long,0.887683
+4001,random teachers,many,0.91274
+4001,random teachers,late,0.877961
+4001,random teachers,bulky,0.852154
+4001,all the computing,long,0.891492
+4001,all the computing,many,0.921002
+4001,all the computing,late,0.880281
+4001,all the computing,bulky,0.852795
+4002,original,long,0.891246
+4002,original,many,0.907172
+4002,original,late,0.883609
+4002,original,bulky,0.849767
+4002,generation 2,long,0.897121
+4002,generation 2,many,0.9159
+4002,generation 2,late,0.882502
+4002,generation 2,bulky,0.855292
+4002,generation 4,long,0.898243
+4002,generation 4,many,0.915402
+4002,generation 4,late,0.881766
+4002,generation 4,bulky,0.847839
+4002,generation 8,long,0.896419
+4002,generation 8,many,0.915146
+4002,generation 8,late,0.884613
+4002,generation 8,bulky,0.85416
+4002,scrambled,long,0.894835
+4002,scrambled,many,0.91061
+4002,scrambled,late,0.878796
+4002,scrambled,bulky,0.848531
+4002,random teachers,long,0.889267
+4002,random teachers,many,0.915047
+4002,random teachers,late,0.881149
+4002,random teachers,bulky,0.849348
+4002,all the computing,long,0.895205
+4002,all the computing,many,0.911599
+4002,all the computing,late,0.883609
+4002,all the computing,bulky,0.850686
+4003,original,long,0.897796
+4003,original,many,0.915117
+4003,original,late,0.887366
+4003,original,bulky,0.848802
+4003,generation 2,long,0.895879
+4003,generation 2,many,0.916936
+4003,generation 2,late,0.892132
+4003,generation 2,bulky,0.850643
+4003,generation 4,long,0.893967
+4003,generation 4,many,0.921323
+4003,generation 4,late,0.887839
+4003,generation 4,bulky,0.847532
+4003,generation 8,long,0.89955
+4003,generation 8,many,0.920482
+4003,generation 8,late,0.891378
+4003,generation 8,bulky,0.854445
+4003,scrambled,long,0.89546
+4003,scrambled,many,0.911097
+4003,scrambled,late,0.885356
+4003,scrambled,bulky,0.849723
+4003,random teachers,long,0.894603
+4003,random teachers,many,0.916204
+4003,random teachers,late,0.880363
+4003,random teachers,bulky,0.852626
+4003,all the computing,long,0.89343
+4003,all the computing,many,0.916646
+4003,all the computing,late,0.883988
+4003,all the computing,bulky,0.850361
+4004,original,long,0.894085
+4004,original,many,0.909996
+4004,original,late,0.882927
+4004,original,bulky,0.853351
+4004,generation 2,long,0.894023
+4004,generation 2,many,0.918367
+4004,generation 2,late,0.894683
+4004,generation 2,bulky,0.859588
+4004,generation 4,long,0.895886
+4004,generation 4,many,0.913676
+4004,generation 4,late,0.892804
+4004,generation 4,bulky,0.857054
+4004,generation 8,long,0.898469
+4004,generation 8,many,0.910264
+4004,generation 8,late,0.890634
+4004,generation 8,bulky,0.858103
+4004,scrambled,long,0.897476
+4004,scrambled,many,0.913034
+4004,scrambled,late,0.88518
+4004,scrambled,bulky,0.854904
+4004,random teachers,long,0.892954
+4004,random teachers,many,0.908125
+4004,random teachers,late,0.882193
+4004,random teachers,bulky,0.856813
+4004,all the computing,long,0.895052
+4004,all the computing,many,0.912145
+4004,all the computing,late,0.88708
+4004,all the computing,bulky,0.853071
+4005,original,long,0.889803
+4005,original,many,0.915589
+4005,original,late,0.876351
+4005,original,bulky,0.845094
+4005,generation 2,long,0.898417
+4005,generation 2,many,0.924185
+4005,generation 2,late,0.881872
+4005,generation 2,bulky,0.849384
+4005,generation 4,long,0.900417
+4005,generation 4,many,0.923347
+4005,generation 4,late,0.881187
+4005,generation 4,bulky,0.845749
+4005,generation 8,long,0.896949
+4005,generation 8,many,0.920137
+4005,generation 8,late,0.883237
+4005,generation 8,bulky,0.844601
+4005,scrambled,long,0.896769
+4005,scrambled,many,0.918231
+4005,scrambled,late,0.884443
+4005,scrambled,bulky,0.846839
+4005,random teachers,long,0.891915
+4005,random teachers,many,0.918507
+4005,random teachers,late,0.876029
+4005,random teachers,bulky,0.845812
+4005,all the computing,long,0.900158
+4005,all the computing,many,0.919579
+4005,all the computing,late,0.877741
+4005,all the computing,bulky,0.847262
+4006,original,long,0.891966
+4006,original,many,0.911884
+4006,original,late,0.875479
+4006,original,bulky,0.855552
+4006,generation 2,long,0.891614
+4006,generation 2,many,0.920381
+4006,generation 2,late,0.883536
+4006,generation 2,bulky,0.854977
+4006,generation 4,long,0.89088
+4006,generation 4,many,0.918418
+4006,generation 4,late,0.882639
+4006,generation 4,bulky,0.85309
+4006,generation 8,long,0.895735
+4006,generation 8,many,0.916876
+4006,generation 8,late,0.881592
+4006,generation 8,bulky,0.853125
+4006,scrambled,long,0.891138
+4006,scrambled,many,0.91151
+4006,scrambled,late,0.877186
+4006,scrambled,bulky,0.853708
+4006,random teachers,long,0.891528
+4006,random teachers,many,0.908598
+4006,random teachers,late,0.876127
+4006,random teachers,bulky,0.847771
+4006,all the computing,long,0.8922
+4006,all the computing,many,0.919524
+4006,all the computing,late,0.877695
+4006,all the computing,bulky,0.855552
+4007,original,long,0.878361
+4007,original,many,0.903418
+4007,original,late,0.871454
+4007,original,bulky,0.848834
+4007,generation 2,long,0.88533
+4007,generation 2,many,0.920323
+4007,generation 2,late,0.88179
+4007,generation 2,bulky,0.852637
+4007,generation 4,long,0.885255
+4007,generation 4,many,0.92181
+4007,generation 4,late,0.881223
+4007,generation 4,bulky,0.852843
+4007,generation 8,long,0.887308
+4007,generation 8,many,0.920668
+4007,generation 8,late,0.882034
+4007,generation 8,bulky,0.850786
+4007,scrambled,long,0.881833
+4007,scrambled,many,0.911233
+4007,scrambled,late,0.872374
+4007,scrambled,bulky,0.850338
+4007,random teachers,long,0.885401
+4007,random teachers,many,0.911392
+4007,random teachers,late,0.874419
+4007,random teachers,bulky,0.848039
+4007,all the computing,long,0.885581
+4007,all the computing,many,0.914774
+4007,all the computing,late,0.881153
+4007,all the computing,bulky,0.849772
+4008,original,long,0.891888
+4008,original,many,0.910915
+4008,original,late,0.880293
+4008,original,bulky,0.851897
+4008,generation 2,long,0.89361
+4008,generation 2,many,0.914351
+4008,generation 2,late,0.883609
+4008,generation 2,bulky,0.852773
+4008,generation 4,long,0.895071
+4008,generation 4,many,0.912893
+4008,generation 4,late,0.883603
+4008,generation 4,bulky,0.848207
+4008,generation 8,long,0.893833
+4008,generation 8,many,0.917787
+4008,generation 8,late,0.886323
+4008,generation 8,bulky,0.852639
+4008,scrambled,long,0.888255
+4008,scrambled,many,0.908771
+4008,scrambled,late,0.876953
+4008,scrambled,bulky,0.843346
+4008,random teachers,long,0.889214
+4008,random teachers,many,0.916849
+4008,random teachers,late,0.884792
+4008,random teachers,bulky,0.848757
+4008,all the computing,long,0.890568
+4008,all the computing,many,0.916255
+4008,all the computing,late,0.88334
+4008,all the computing,bulky,0.851897
+4009,original,long,0.89142
+4009,original,many,0.912699
+4009,original,late,0.882903
+4009,original,bulky,0.848219
+4009,generation 2,long,0.892949
+4009,generation 2,many,0.915455
+4009,generation 2,late,0.888909
+4009,generation 2,bulky,0.845882
+4009,generation 4,long,0.893619
+4009,generation 4,many,0.917998
+4009,generation 4,late,0.889418
+4009,generation 4,bulky,0.851614
+4009,generation 8,long,0.896319
+4009,generation 8,many,0.92264
+4009,generation 8,late,0.888558
+4009,generation 8,bulky,0.850416
+4009,scrambled,long,0.884906
+4009,scrambled,many,0.911487
+4009,scrambled,late,0.884718
+4009,scrambled,bulky,0.846432
+4009,random teachers,long,0.890804
+4009,random teachers,many,0.91604
+4009,random teachers,late,0.884898
+4009,random teachers,bulky,0.847119
+4009,all the computing,long,0.893737
+4009,all the computing,many,0.919664
+4009,all the computing,late,0.885546
+4009,all the computing,bulky,0.847917
+4010,original,long,0.900413
+4010,original,many,0.915922
+4010,original,late,0.871159
+4010,original,bulky,0.852725
+4010,generation 2,long,0.903327
+4010,generation 2,many,0.910687
+4010,generation 2,late,0.881133
+4010,generation 2,bulky,0.855559
+4010,generation 4,long,0.90078
+4010,generation 4,many,0.915977
+4010,generation 4,late,0.877533
+4010,generation 4,bulky,0.861799
+4010,generation 8,long,0.90093
+4010,generation 8,many,0.911917
+4010,generation 8,late,0.880809
+4010,generation 8,bulky,0.859525
+4010,scrambled,long,0.898197
+4010,scrambled,many,0.911306
+4010,scrambled,late,0.882422
+4010,scrambled,bulky,0.857451
+4010,random teachers,long,0.893305
+4010,random teachers,many,0.906773
+4010,random teachers,late,0.875658
+4010,random teachers,bulky,0.8555
+4010,all the computing,long,0.900413
+4010,all the computing,many,0.915922
+4010,all the computing,late,0.8798
+4010,all the computing,bulky,0.854096
+4011,original,long,0.895162
+4011,original,many,0.908695
+4011,original,late,0.871287
+4011,original,bulky,0.849554
+4011,generation 2,long,0.896993
+4011,generation 2,many,0.904753
+4011,generation 2,late,0.877624
+4011,generation 2,bulky,0.855434
+4011,generation 4,long,0.895345
+4011,generation 4,many,0.911105
+4011,generation 4,late,0.873806
+4011,generation 4,bulky,0.85323
+4011,generation 8,long,0.896068
+4011,generation 8,many,0.911864
+4011,generation 8,late,0.87726
+4011,generation 8,bulky,0.855718
+4011,scrambled,long,0.889232
+4011,scrambled,many,0.906506
+4011,scrambled,late,0.866287
+4011,scrambled,bulky,0.8534
+4011,random teachers,long,0.89735
+4011,random teachers,many,0.905225
+4011,random teachers,late,0.876125
+4011,random teachers,bulky,0.850751
+4011,all the computing,long,0.895162
+4011,all the computing,many,0.908695
+4011,all the computing,late,0.87503
+4011,all the computing,bulky,0.856129
+4012,original,long,0.900447
+4012,original,many,0.905008
+4012,original,late,0.876411
+4012,original,bulky,0.843228
+4012,generation 2,long,0.897787
+4012,generation 2,many,0.910055
+4012,generation 2,late,0.880524
+4012,generation 2,bulky,0.852108
+4012,generation 4,long,0.898799
+4012,generation 4,many,0.91187
+4012,generation 4,late,0.88049
+4012,generation 4,bulky,0.848797
+4012,generation 8,long,0.903451
+4012,generation 8,many,0.910759
+4012,generation 8,late,0.883543
+4012,generation 8,bulky,0.849446
+4012,scrambled,long,0.897648
+4012,scrambled,many,0.905867
+4012,scrambled,late,0.878381
+4012,scrambled,bulky,0.845683
+4012,random teachers,long,0.894759
+4012,random teachers,many,0.907816
+4012,random teachers,late,0.880686
+4012,random teachers,bulky,0.846223
+4012,all the computing,long,0.900484
+4012,all the computing,many,0.908127
+4012,all the computing,late,0.879645
+4012,all the computing,bulky,0.848322
+4013,original,long,0.896033
+4013,original,many,0.913757
+4013,original,late,0.876812
+4013,original,bulky,0.85942
+4013,generation 2,long,0.902652
+4013,generation 2,many,0.911565
+4013,generation 2,late,0.88162
+4013,generation 2,bulky,0.86115
+4013,generation 4,long,0.90107
+4013,generation 4,many,0.916864
+4013,generation 4,late,0.883432
+4013,generation 4,bulky,0.861425
+4013,generation 8,long,0.901459
+4013,generation 8,many,0.913775
+4013,generation 8,late,0.884987
+4013,generation 8,bulky,0.863193
+4013,scrambled,long,0.899857
+4013,scrambled,many,0.910444
+4013,scrambled,late,0.88011
+4013,scrambled,bulky,0.859114
+4013,random teachers,long,0.897856
+4013,random teachers,many,0.909637
+4013,random teachers,late,0.874849
+4013,random teachers,bulky,0.862158
+4013,all the computing,long,0.899927
+4013,all the computing,many,0.913757
+4013,all the computing,late,0.882904
+4013,all the computing,bulky,0.857473
+4014,original,long,0.891555
+4014,original,many,0.917236
+4014,original,late,0.878828
+4014,original,bulky,0.851623
+4014,generation 2,long,0.896646
+4014,generation 2,many,0.914795
+4014,generation 2,late,0.880315
+4014,generation 2,bulky,0.852202
+4014,generation 4,long,0.895474
+4014,generation 4,many,0.920474
+4014,generation 4,late,0.881152
+4014,generation 4,bulky,0.85371
+4014,generation 8,long,0.895086
+4014,generation 8,many,0.922928
+4014,generation 8,late,0.877811
+4014,generation 8,bulky,0.854379
+4014,scrambled,long,0.889192
+4014,scrambled,many,0.914911
+4014,scrambled,late,0.875282
+4014,scrambled,bulky,0.848637
+4014,random teachers,long,0.891754
+4014,random teachers,many,0.913042
+4014,random teachers,late,0.877275
+4014,random teachers,bulky,0.853413
+4014,all the computing,long,0.892627
+4014,all the computing,many,0.91953
+4014,all the computing,late,0.880688
+4014,all the computing,bulky,0.852765
+4015,original,long,0.895585
+4015,original,many,0.910342
+4015,original,late,0.892207
+4015,original,bulky,0.856386
+4015,generation 2,long,0.895428
+4015,generation 2,many,0.90851
+4015,generation 2,late,0.895965
+4015,generation 2,bulky,0.851454
+4015,generation 4,long,0.897049
+4015,generation 4,many,0.904479
+4015,generation 4,late,0.893776
+4015,generation 4,bulky,0.855164
+4015,generation 8,long,0.894875
+4015,generation 8,many,0.911191
+4015,generation 8,late,0.890054
+4015,generation 8,bulky,0.857886
+4015,scrambled,long,0.8934
+4015,scrambled,many,0.910974
+4015,scrambled,late,0.894198
+4015,scrambled,bulky,0.857382
+4015,random teachers,long,0.888386
+4015,random teachers,many,0.903463
+4015,random teachers,late,0.888481
+4015,random teachers,bulky,0.854641
+4015,all the computing,long,0.895585
+4015,all the computing,many,0.910342
+4015,all the computing,late,0.892207
+4015,all the computing,bulky,0.856386
+4016,original,long,0.893783
+4016,original,many,0.912757
+4016,original,late,0.877528
+4016,original,bulky,0.847213
+4016,generation 2,long,0.897702
+4016,generation 2,many,0.917737
+4016,generation 2,late,0.877744
+4016,generation 2,bulky,0.848887
+4016,generation 4,long,0.891652
+4016,generation 4,many,0.915281
+4016,generation 4,late,0.876895
+4016,generation 4,bulky,0.844408
+4016,generation 8,long,0.893073
+4016,generation 8,many,0.920322
+4016,generation 8,late,0.883595
+4016,generation 8,bulky,0.848149
+4016,scrambled,long,0.888595
+4016,scrambled,many,0.915154
+4016,scrambled,late,0.877765
+4016,scrambled,bulky,0.849502
+4016,random teachers,long,0.886349
+4016,random teachers,many,0.913009
+4016,random teachers,late,0.869587
+4016,random teachers,bulky,0.844974
+4016,all the computing,long,0.893783
+4016,all the computing,many,0.912757
+4016,all the computing,late,0.883768
+4016,all the computing,bulky,0.850919
+4017,original,long,0.892219
+4017,original,many,0.916511
+4017,original,late,0.874637
+4017,original,bulky,0.853555
+4017,generation 2,long,0.897738
+4017,generation 2,many,0.919702
+4017,generation 2,late,0.876225
+4017,generation 2,bulky,0.858361
+4017,generation 4,long,0.897494
+4017,generation 4,many,0.917477
+4017,generation 4,late,0.878713
+4017,generation 4,bulky,0.857194
+4017,generation 8,long,0.8955
+4017,generation 8,many,0.917399
+4017,generation 8,late,0.877822
+4017,generation 8,bulky,0.857321
+4017,scrambled,long,0.898618
+4017,scrambled,many,0.919083
+4017,scrambled,late,0.874485
+4017,scrambled,bulky,0.856452
+4017,random teachers,long,0.894864
+4017,random teachers,many,0.914921
+4017,random teachers,late,0.879755
+4017,random teachers,bulky,0.853674
+4017,all the computing,long,0.899487
+4017,all the computing,many,0.916511
+4017,all the computing,late,0.872982
+4017,all the computing,bulky,0.857763
+4018,original,long,0.898408
+4018,original,many,0.909615
+4018,original,late,0.887993
+4018,original,bulky,0.847554
+4018,generation 2,long,0.898621
+4018,generation 2,many,0.91721
+4018,generation 2,late,0.886128
+4018,generation 2,bulky,0.849366
+4018,generation 4,long,0.901572
+4018,generation 4,many,0.912642
+4018,generation 4,late,0.886225
+4018,generation 4,bulky,0.848919
+4018,generation 8,long,0.900778
+4018,generation 8,many,0.917795
+4018,generation 8,late,0.883048
+4018,generation 8,bulky,0.84572
+4018,scrambled,long,0.892273
+4018,scrambled,many,0.908263
+4018,scrambled,late,0.881255
+4018,scrambled,bulky,0.848499
+4018,random teachers,long,0.886376
+4018,random teachers,many,0.903399
+4018,random teachers,late,0.884191
+4018,random teachers,bulky,0.846534
+4018,all the computing,long,0.900132
+4018,all the computing,many,0.914655
+4018,all the computing,late,0.887993
+4018,all the computing,bulky,0.849979
+4019,original,long,0.895497
+4019,original,many,0.905912
+4019,original,late,0.873971
+4019,original,bulky,0.853665
+4019,generation 2,long,0.897873
+4019,generation 2,many,0.914271
+4019,generation 2,late,0.878466
+4019,generation 2,bulky,0.856174
+4019,generation 4,long,0.900559
+4019,generation 4,many,0.918198
+4019,generation 4,late,0.881193
+4019,generation 4,bulky,0.854352
+4019,generation 8,long,0.89995
+4019,generation 8,many,0.919667
+4019,generation 8,late,0.878756
+4019,generation 8,bulky,0.860049
+4019,scrambled,long,0.900819
+4019,scrambled,many,0.921944
+4019,scrambled,late,0.869289
+4019,scrambled,bulky,0.855926
+4019,random teachers,long,0.893018
+4019,random teachers,many,0.920817
+4019,random teachers,late,0.88109
+4019,random teachers,bulky,0.854564
+4019,all the computing,long,0.899925
+4019,all the computing,many,0.91696
+4019,all the computing,late,0.878401
+4019,all the computing,bulky,0.857457
+4020,original,long,0.891776
+4020,original,many,0.913095
+4020,original,late,0.890083
+4020,original,bulky,0.845648
+4020,generation 2,long,0.894239
+4020,generation 2,many,0.912828
+4020,generation 2,late,0.89138
+4020,generation 2,bulky,0.84856
+4020,generation 4,long,0.887272
+4020,generation 4,many,0.918947
+4020,generation 4,late,0.891436
+4020,generation 4,bulky,0.847264
+4020,generation 8,long,0.895491
+4020,generation 8,many,0.914477
+4020,generation 8,late,0.891769
+4020,generation 8,bulky,0.850749
+4020,scrambled,long,0.887011
+4020,scrambled,many,0.910022
+4020,scrambled,late,0.883436
+4020,scrambled,bulky,0.848469
+4020,random teachers,long,0.887371
+4020,random teachers,many,0.910699
+4020,random teachers,late,0.890985
+4020,random teachers,bulky,0.849806
+4020,all the computing,long,0.892409
+4020,all the computing,many,0.913095
+4020,all the computing,late,0.888692
+4020,all the computing,bulky,0.848117
+4021,original,long,0.898643
+4021,original,many,0.916297
+4021,original,late,0.873267
+4021,original,bulky,0.851426
+4021,generation 2,long,0.895067
+4021,generation 2,many,0.916528
+4021,generation 2,late,0.880949
+4021,generation 2,bulky,0.853171
+4021,generation 4,long,0.900811
+4021,generation 4,many,0.917208
+4021,generation 4,late,0.881901
+4021,generation 4,bulky,0.855441
+4021,generation 8,long,0.897951
+4021,generation 8,many,0.916691
+4021,generation 8,late,0.882932
+4021,generation 8,bulky,0.857666
+4021,scrambled,long,0.896967
+4021,scrambled,many,0.914417
+4021,scrambled,late,0.877035
+4021,scrambled,bulky,0.854275
+4021,random teachers,long,0.900014
+4021,random teachers,many,0.917708
+4021,random teachers,late,0.874782
+4021,random teachers,bulky,0.850888
+4021,all the computing,long,0.899906
+4021,all the computing,many,0.916297
+4021,all the computing,late,0.87797
+4021,all the computing,bulky,0.852467
+4022,original,long,0.885886
+4022,original,many,0.900627
+4022,original,late,0.888936
+4022,original,bulky,0.85227
+4022,generation 2,long,0.893168
+4022,generation 2,many,0.910093
+4022,generation 2,late,0.891993
+4022,generation 2,bulky,0.854883
+4022,generation 4,long,0.893611
+4022,generation 4,many,0.913019
+4022,generation 4,late,0.89358
+4022,generation 4,bulky,0.855535
+4022,generation 8,long,0.891334
+4022,generation 8,many,0.909645
+4022,generation 8,late,0.891948
+4022,generation 8,bulky,0.857201
+4022,scrambled,long,0.888999
+4022,scrambled,many,0.900722
+4022,scrambled,late,0.890283
+4022,scrambled,bulky,0.855296
+4022,random teachers,long,0.889049
+4022,random teachers,many,0.906731
+4022,random teachers,late,0.887564
+4022,random teachers,bulky,0.85574
+4022,all the computing,long,0.893135
+4022,all the computing,many,0.910747
+4022,all the computing,late,0.888936
+4022,all the computing,bulky,0.856646
+4023,original,long,0.892492
+4023,original,many,0.913268
+4023,original,late,0.888006
+4023,original,bulky,0.852669
+4023,generation 2,long,0.895042
+4023,generation 2,many,0.904498
+4023,generation 2,late,0.891217
+4023,generation 2,bulky,0.851961
+4023,generation 4,long,0.89745
+4023,generation 4,many,0.916713
+4023,generation 4,late,0.893383
+4023,generation 4,bulky,0.853394
+4023,generation 8,long,0.89844
+4023,generation 8,many,0.916842
+4023,generation 8,late,0.894342
+4023,generation 8,bulky,0.855861
+4023,scrambled,long,0.887957
+4023,scrambled,many,0.904399
+4023,scrambled,late,0.887636
+4023,scrambled,bulky,0.851014
+4023,random teachers,long,0.89468
+4023,random teachers,many,0.907245
+4023,random teachers,late,0.888247
+4023,random teachers,bulky,0.847554
+4023,all the computing,long,0.900625
+4023,all the computing,many,0.913268
+4023,all the computing,late,0.891316
+4023,all the computing,bulky,0.850941
+4024,original,long,0.897082
+4024,original,many,0.914569
+4024,original,late,0.881304
+4024,original,bulky,0.850657
+4024,generation 2,long,0.893968
+4024,generation 2,many,0.913135
+4024,generation 2,late,0.881443
+4024,generation 2,bulky,0.84981
+4024,generation 4,long,0.891668
+4024,generation 4,many,0.920412
+4024,generation 4,late,0.879299
+4024,generation 4,bulky,0.848065
+4024,generation 8,long,0.892606
+4024,generation 8,many,0.915673
+4024,generation 8,late,0.882656
+4024,generation 8,bulky,0.847056
+4024,scrambled,long,0.886717
+4024,scrambled,many,0.906361
+4024,scrambled,late,0.873187
+4024,scrambled,bulky,0.844592
+4024,random teachers,long,0.89588
+4024,random teachers,many,0.903898
+4024,random teachers,late,0.877367
+4024,random teachers,bulky,0.849132
+4024,all the computing,long,0.895621
+4024,all the computing,many,0.914569
+4024,all the computing,late,0.881304
+4024,all the computing,bulky,0.84439
+4025,original,long,0.882503
+4025,original,many,0.909129
+4025,original,late,0.871669
+4025,original,bulky,0.849411
+4025,generation 2,long,0.892827
+4025,generation 2,many,0.91307
+4025,generation 2,late,0.874424
+4025,generation 2,bulky,0.849373
+4025,generation 4,long,0.890887
+4025,generation 4,many,0.910197
+4025,generation 4,late,0.871741
+4025,generation 4,bulky,0.845001
+4025,generation 8,long,0.894296
+4025,generation 8,many,0.915246
+4025,generation 8,late,0.871242
+4025,generation 8,bulky,0.847772
+4025,scrambled,long,0.891337
+4025,scrambled,many,0.901731
+4025,scrambled,late,0.874929
+4025,scrambled,bulky,0.845414
+4025,random teachers,long,0.889058
+4025,random teachers,many,0.910919
+4025,random teachers,late,0.866174
+4025,random teachers,bulky,0.847809
+4025,all the computing,long,0.890421
+4025,all the computing,many,0.9126
+4025,all the computing,late,0.871669
+4025,all the computing,bulky,0.848016
+4026,original,long,0.890937
+4026,original,many,0.907762
+4026,original,late,0.879057
+4026,original,bulky,0.840653
+4026,generation 2,long,0.898388
+4026,generation 2,many,0.913295
+4026,generation 2,late,0.885402
+4026,generation 2,bulky,0.845055
+4026,generation 4,long,0.895722
+4026,generation 4,many,0.914926
+4026,generation 4,late,0.88384
+4026,generation 4,bulky,0.844214
+4026,generation 8,long,0.895995
+4026,generation 8,many,0.915759
+4026,generation 8,late,0.885018
+4026,generation 8,bulky,0.846148
+4026,scrambled,long,0.895397
+4026,scrambled,many,0.915601
+4026,scrambled,late,0.882877
+4026,scrambled,bulky,0.839009
+4026,random teachers,long,0.889968
+4026,random teachers,many,0.910635
+4026,random teachers,late,0.883877
+4026,random teachers,bulky,0.83997
+4026,all the computing,long,0.891692
+4026,all the computing,many,0.910727
+4026,all the computing,late,0.878282
+4026,all the computing,bulky,0.842458
+4027,original,long,0.888815
+4027,original,many,0.91438
+4027,original,late,0.886443
+4027,original,bulky,0.851692
+4027,generation 2,long,0.894063
+4027,generation 2,many,0.913476
+4027,generation 2,late,0.896228
+4027,generation 2,bulky,0.853696
+4027,generation 4,long,0.891864
+4027,generation 4,many,0.917133
+4027,generation 4,late,0.894394
+4027,generation 4,bulky,0.855623
+4027,generation 8,long,0.894549
+4027,generation 8,many,0.911592
+4027,generation 8,late,0.893644
+4027,generation 8,bulky,0.853255
+4027,scrambled,long,0.887162
+4027,scrambled,many,0.907765
+4027,scrambled,late,0.887816
+4027,scrambled,bulky,0.854038
+4027,random teachers,long,0.893788
+4027,random teachers,many,0.919719
+4027,random teachers,late,0.890971
+4027,random teachers,bulky,0.853359
+4027,all the computing,long,0.89276
+4027,all the computing,many,0.913592
+4027,all the computing,late,0.893446
+4027,all the computing,bulky,0.851069
+4028,original,long,0.887754
+4028,original,many,0.91631
+4028,original,late,0.878197
+4028,original,bulky,0.852923
+4028,generation 2,long,0.892395
+4028,generation 2,many,0.928555
+4028,generation 2,late,0.885493
+4028,generation 2,bulky,0.849314
+4028,generation 4,long,0.893627
+4028,generation 4,many,0.923067
+4028,generation 4,late,0.879699
+4028,generation 4,bulky,0.856297
+4028,generation 8,long,0.894838
+4028,generation 8,many,0.924701
+4028,generation 8,late,0.886472
+4028,generation 8,bulky,0.852667
+4028,scrambled,long,0.892489
+4028,scrambled,many,0.911293
+4028,scrambled,late,0.871818
+4028,scrambled,bulky,0.851466
+4028,random teachers,long,0.886347
+4028,random teachers,many,0.915565
+4028,random teachers,late,0.884625
+4028,random teachers,bulky,0.85098
+4028,all the computing,long,0.896653
+4028,all the computing,many,0.916338
+4028,all the computing,late,0.880789
+4028,all the computing,bulky,0.852923
+4029,original,long,0.890156
+4029,original,many,0.903501
+4029,original,late,0.890819
+4029,original,bulky,0.847982
+4029,generation 2,long,0.892439
+4029,generation 2,many,0.917755
+4029,generation 2,late,0.891405
+4029,generation 2,bulky,0.850291
+4029,generation 4,long,0.891743
+4029,generation 4,many,0.914236
+4029,generation 4,late,0.888313
+4029,generation 4,bulky,0.850404
+4029,generation 8,long,0.892862
+4029,generation 8,many,0.918609
+4029,generation 8,late,0.893279
+4029,generation 8,bulky,0.851593
+4029,scrambled,long,0.884806
+4029,scrambled,many,0.905484
+4029,scrambled,late,0.889407
+4029,scrambled,bulky,0.845413
+4029,random teachers,long,0.885995
+4029,random teachers,many,0.911611
+4029,random teachers,late,0.890621
+4029,random teachers,bulky,0.848877
+4029,all the computing,long,0.890156
+4029,all the computing,many,0.908431
+4029,all the computing,late,0.890819
+4029,all the computing,bulky,0.849416
+4030,original,long,0.881344
+4030,original,many,0.901046
+4030,original,late,0.878444
+4030,original,bulky,0.859858
+4030,generation 2,long,0.886778
+4030,generation 2,many,0.907051
+4030,generation 2,late,0.884789
+4030,generation 2,bulky,0.859078
+4030,generation 4,long,0.884228
+4030,generation 4,many,0.908158
+4030,generation 4,late,0.886457
+4030,generation 4,bulky,0.861035
+4030,generation 8,long,0.893409
+4030,generation 8,many,0.903717
+4030,generation 8,late,0.883158
+4030,generation 8,bulky,0.858251
+4030,scrambled,long,0.88934
+4030,scrambled,many,0.912897
+4030,scrambled,late,0.880562
+4030,scrambled,bulky,0.85387
+4030,random teachers,long,0.882113
+4030,random teachers,many,0.902734
+4030,random teachers,late,0.887236
+4030,random teachers,bulky,0.860193
+4030,all the computing,long,0.88173
+4030,all the computing,many,0.90076
+4030,all the computing,late,0.880485
+4030,all the computing,bulky,0.859858
+4031,original,long,0.890313
+4031,original,many,0.90742
+4031,original,late,0.883374
+4031,original,bulky,0.854958
+4031,generation 2,long,0.896499
+4031,generation 2,many,0.917202
+4031,generation 2,late,0.891597
+4031,generation 2,bulky,0.850866
+4031,generation 4,long,0.898213
+4031,generation 4,many,0.920083
+4031,generation 4,late,0.890687
+4031,generation 4,bulky,0.853885
+4031,generation 8,long,0.897619
+4031,generation 8,many,0.920748
+4031,generation 8,late,0.891761
+4031,generation 8,bulky,0.855681
+4031,scrambled,long,0.898928
+4031,scrambled,many,0.911691
+4031,scrambled,late,0.885329
+4031,scrambled,bulky,0.853687
+4031,random teachers,long,0.887759
+4031,random teachers,many,0.910883
+4031,random teachers,late,0.883713
+4031,random teachers,bulky,0.855459
+4031,all the computing,long,0.896091
+4031,all the computing,many,0.90742
+4031,all the computing,late,0.88971
+4031,all the computing,bulky,0.854958
+4032,original,long,0.893252
+4032,original,many,0.911474
+4032,original,late,0.883478
+4032,original,bulky,0.853349
+4032,generation 2,long,0.894076
+4032,generation 2,many,0.921036
+4032,generation 2,late,0.883819
+4032,generation 2,bulky,0.854253
+4032,generation 4,long,0.897369
+4032,generation 4,many,0.919252
+4032,generation 4,late,0.887812
+4032,generation 4,bulky,0.858665
+4032,generation 8,long,0.896586
+4032,generation 8,many,0.919525
+4032,generation 8,late,0.885779
+4032,generation 8,bulky,0.855061
+4032,scrambled,long,0.888732
+4032,scrambled,many,0.920188
+4032,scrambled,late,0.877686
+4032,scrambled,bulky,0.855478
+4032,random teachers,long,0.888233
+4032,random teachers,many,0.919649
+4032,random teachers,late,0.88368
+4032,random teachers,bulky,0.854466
+4032,all the computing,long,0.898708
+4032,all the computing,many,0.91312
+4032,all the computing,late,0.881009
+4032,all the computing,bulky,0.854694
+4033,original,long,0.88673
+4033,original,many,0.915002
+4033,original,late,0.876596
+4033,original,bulky,0.847254
+4033,generation 2,long,0.8964
+4033,generation 2,many,0.916367
+4033,generation 2,late,0.881049
+4033,generation 2,bulky,0.855136
+4033,generation 4,long,0.894545
+4033,generation 4,many,0.920723
+4033,generation 4,late,0.881277
+4033,generation 4,bulky,0.851344
+4033,generation 8,long,0.896814
+4033,generation 8,many,0.918148
+4033,generation 8,late,0.880391
+4033,generation 8,bulky,0.849321
+4033,scrambled,long,0.884373
+4033,scrambled,many,0.906742
+4033,scrambled,late,0.872096
+4033,scrambled,bulky,0.851459
+4033,random teachers,long,0.890517
+4033,random teachers,many,0.907504
+4033,random teachers,late,0.87401
+4033,random teachers,bulky,0.850968
+4033,all the computing,long,0.893946
+4033,all the computing,many,0.913214
+4033,all the computing,late,0.879595
+4033,all the computing,bulky,0.847254
+4034,original,long,0.883389
+4034,original,many,0.910984
+4034,original,late,0.888583
+4034,original,bulky,0.845733
+4034,generation 2,long,0.890245
+4034,generation 2,many,0.909756
+4034,generation 2,late,0.889651
+4034,generation 2,bulky,0.845191
+4034,generation 4,long,0.883909
+4034,generation 4,many,0.91717
+4034,generation 4,late,0.895264
+4034,generation 4,bulky,0.846437
+4034,generation 8,long,0.889637
+4034,generation 8,many,0.913647
+4034,generation 8,late,0.895964
+4034,generation 8,bulky,0.848376
+4034,scrambled,long,0.889343
+4034,scrambled,many,0.90712
+4034,scrambled,late,0.89043
+4034,scrambled,bulky,0.844288
+4034,random teachers,long,0.883765
+4034,random teachers,many,0.91246
+4034,random teachers,late,0.890225
+4034,random teachers,bulky,0.84301
+4034,all the computing,long,0.88672
+4034,all the computing,many,0.907452
+4034,all the computing,late,0.892144
+4034,all the computing,bulky,0.845906
+4035,original,long,0.894287
+4035,original,many,0.922275
+4035,original,late,0.882043
+4035,original,bulky,0.84659
+4035,generation 2,long,0.899307
+4035,generation 2,many,0.921915
+4035,generation 2,late,0.883727
+4035,generation 2,bulky,0.852462
+4035,generation 4,long,0.899396
+4035,generation 4,many,0.922312
+4035,generation 4,late,0.883849
+4035,generation 4,bulky,0.848449
+4035,generation 8,long,0.896771
+4035,generation 8,many,0.915368
+4035,generation 8,late,0.89022
+4035,generation 8,bulky,0.853427
+4035,scrambled,long,0.899209
+4035,scrambled,many,0.914682
+4035,scrambled,late,0.887362
+4035,scrambled,bulky,0.848683
+4035,random teachers,long,0.894069
+4035,random teachers,many,0.913283
+4035,random teachers,late,0.884079
+4035,random teachers,bulky,0.852383
+4035,all the computing,long,0.894287
+4035,all the computing,many,0.922275
+4035,all the computing,late,0.889493
+4035,all the computing,bulky,0.847805
+4036,original,long,0.897372
+4036,original,many,0.913848
+4036,original,late,0.882695
+4036,original,bulky,0.853922
+4036,generation 2,long,0.904741
+4036,generation 2,many,0.915946
+4036,generation 2,late,0.879545
+4036,generation 2,bulky,0.859156
+4036,generation 4,long,0.901622
+4036,generation 4,many,0.921588
+4036,generation 4,late,0.886182
+4036,generation 4,bulky,0.860351
+4036,generation 8,long,0.901226
+4036,generation 8,many,0.920228
+4036,generation 8,late,0.886538
+4036,generation 8,bulky,0.857906
+4036,scrambled,long,0.901204
+4036,scrambled,many,0.915693
+4036,scrambled,late,0.87772
+4036,scrambled,bulky,0.857033
+4036,random teachers,long,0.897211
+4036,random teachers,many,0.921412
+4036,random teachers,late,0.878069
+4036,random teachers,bulky,0.858353
+4036,all the computing,long,0.901522
+4036,all the computing,many,0.913052
+4036,all the computing,late,0.882695
+4036,all the computing,bulky,0.857928
+4037,original,long,0.894996
+4037,original,many,0.902085
+4037,original,late,0.885471
+4037,original,bulky,0.847288
+4037,generation 2,long,0.89413
+4037,generation 2,many,0.913821
+4037,generation 2,late,0.886396
+4037,generation 2,bulky,0.850149
+4037,generation 4,long,0.89917
+4037,generation 4,many,0.914916
+4037,generation 4,late,0.88715
+4037,generation 4,bulky,0.853401
+4037,generation 8,long,0.89066
+4037,generation 8,many,0.916774
+4037,generation 8,late,0.885919
+4037,generation 8,bulky,0.849968
+4037,scrambled,long,0.892636
+4037,scrambled,many,0.914361
+4037,scrambled,late,0.877027
+4037,scrambled,bulky,0.847836
+4037,random teachers,long,0.888577
+4037,random teachers,many,0.909576
+4037,random teachers,late,0.886417
+4037,random teachers,bulky,0.850786
+4037,all the computing,long,0.89667
+4037,all the computing,many,0.915553
+4037,all the computing,late,0.882344
+4037,all the computing,bulky,0.849834
+4038,original,long,0.887102
+4038,original,many,0.902359
+4038,original,late,0.894695
+4038,original,bulky,0.84628
+4038,generation 2,long,0.891643
+4038,generation 2,many,0.910317
+4038,generation 2,late,0.892691
+4038,generation 2,bulky,0.848472
+4038,generation 4,long,0.896489
+4038,generation 4,many,0.914754
+4038,generation 4,late,0.898145
+4038,generation 4,bulky,0.849497
+4038,generation 8,long,0.892182
+4038,generation 8,many,0.909455
+4038,generation 8,late,0.896811
+4038,generation 8,bulky,0.846134
+4038,scrambled,long,0.888838
+4038,scrambled,many,0.908227
+4038,scrambled,late,0.893979
+4038,scrambled,bulky,0.84488
+4038,random teachers,long,0.888549
+4038,random teachers,many,0.91278
+4038,random teachers,late,0.897144
+4038,random teachers,bulky,0.845114
+4038,all the computing,long,0.89293
+4038,all the computing,many,0.913767
+4038,all the computing,late,0.894295
+4038,all the computing,bulky,0.850106
+4039,original,long,0.897039
+4039,original,many,0.913004
+4039,original,late,0.876701
+4039,original,bulky,0.845909
+4039,generation 2,long,0.891133
+4039,generation 2,many,0.923757
+4039,generation 2,late,0.881232
+4039,generation 2,bulky,0.851491
+4039,generation 4,long,0.898601
+4039,generation 4,many,0.925171
+4039,generation 4,late,0.874176
+4039,generation 4,bulky,0.853795
+4039,generation 8,long,0.892427
+4039,generation 8,many,0.923896
+4039,generation 8,late,0.877686
+4039,generation 8,bulky,0.849131
+4039,scrambled,long,0.888011
+4039,scrambled,many,0.918791
+4039,scrambled,late,0.876666
+4039,scrambled,bulky,0.848674
+4039,random teachers,long,0.894642
+4039,random teachers,many,0.913575
+4039,random teachers,late,0.87396
+4039,random teachers,bulky,0.847607
+4039,all the computing,long,0.897039
+4039,all the computing,many,0.921002
+4039,all the computing,late,0.877729
+4039,all the computing,bulky,0.848967
+4040,original,long,0.884766
+4040,original,many,0.912994
+4040,original,late,0.886022
+4040,original,bulky,0.860275
+4040,generation 2,long,0.890086
+4040,generation 2,many,0.919515
+4040,generation 2,late,0.887997
+4040,generation 2,bulky,0.859486
+4040,generation 4,long,0.89073
+4040,generation 4,many,0.917
+4040,generation 4,late,0.889906
+4040,generation 4,bulky,0.866111
+4040,generation 8,long,0.888521
+4040,generation 8,many,0.911368
+4040,generation 8,late,0.889128
+4040,generation 8,bulky,0.86609
+4040,scrambled,long,0.888142
+4040,scrambled,many,0.906698
+4040,scrambled,late,0.886228
+4040,scrambled,bulky,0.85899
+4040,random teachers,long,0.887453
+4040,random teachers,many,0.914768
+4040,random teachers,late,0.89215
+4040,random teachers,bulky,0.860874
+4040,all the computing,long,0.884623
+4040,all the computing,many,0.917056
+4040,all the computing,late,0.892493
+4040,all the computing,bulky,0.862752
+4041,original,long,0.89814
+4041,original,many,0.91389
+4041,original,late,0.880471
+4041,original,bulky,0.857234
+4041,generation 2,long,0.903898
+4041,generation 2,many,0.920662
+4041,generation 2,late,0.87579
+4041,generation 2,bulky,0.857883
+4041,generation 4,long,0.896701
+4041,generation 4,many,0.916435
+4041,generation 4,late,0.881533
+4041,generation 4,bulky,0.858397
+4041,generation 8,long,0.902576
+4041,generation 8,many,0.925185
+4041,generation 8,late,0.878283
+4041,generation 8,bulky,0.858999
+4041,scrambled,long,0.897406
+4041,scrambled,many,0.906188
+4041,scrambled,late,0.875495
+4041,scrambled,bulky,0.856969
+4041,random teachers,long,0.900227
+4041,random teachers,many,0.919863
+4041,random teachers,late,0.877742
+4041,random teachers,bulky,0.857197
+4041,all the computing,long,0.900175
+4041,all the computing,many,0.916894
+4041,all the computing,late,0.880471
+4041,all the computing,bulky,0.858707
+4042,original,long,0.894498
+4042,original,many,0.906429
+4042,original,late,0.879634
+4042,original,bulky,0.855016
+4042,generation 2,long,0.898793
+4042,generation 2,many,0.916809
+4042,generation 2,late,0.886544
+4042,generation 2,bulky,0.855118
+4042,generation 4,long,0.89533
+4042,generation 4,many,0.91893
+4042,generation 4,late,0.88713
+4042,generation 4,bulky,0.850832
+4042,generation 8,long,0.900579
+4042,generation 8,many,0.913907
+4042,generation 8,late,0.887557
+4042,generation 8,bulky,0.8512
+4042,scrambled,long,0.897111
+4042,scrambled,many,0.902716
+4042,scrambled,late,0.872494
+4042,scrambled,bulky,0.850314
+4042,random teachers,long,0.891706
+4042,random teachers,many,0.912179
+4042,random teachers,late,0.881544
+4042,random teachers,bulky,0.846736
+4042,all the computing,long,0.893717
+4042,all the computing,many,0.913596
+4042,all the computing,late,0.881403
+4042,all the computing,bulky,0.855016
+4043,original,long,0.902652
+4043,original,many,0.915943
+4043,original,late,0.897192
+4043,original,bulky,0.858778
+4043,generation 2,long,0.906269
+4043,generation 2,many,0.910125
+4043,generation 2,late,0.896959
+4043,generation 2,bulky,0.856808
+4043,generation 4,long,0.903302
+4043,generation 4,many,0.909007
+4043,generation 4,late,0.89669
+4043,generation 4,bulky,0.857883
+4043,generation 8,long,0.905129
+4043,generation 8,many,0.913398
+4043,generation 8,late,0.896444
+4043,generation 8,bulky,0.857439
+4043,scrambled,long,0.897151
+4043,scrambled,many,0.917339
+4043,scrambled,late,0.89236
+4043,scrambled,bulky,0.856818
+4043,random teachers,long,0.901673
+4043,random teachers,many,0.911103
+4043,random teachers,late,0.897831
+4043,random teachers,bulky,0.856482
+4043,all the computing,long,0.907196
+4043,all the computing,many,0.917363
+4043,all the computing,late,0.897192
+4043,all the computing,bulky,0.859455
+4044,original,long,0.894016
+4044,original,many,0.913395
+4044,original,late,0.891283
+4044,original,bulky,0.846771
+4044,generation 2,long,0.901581
+4044,generation 2,many,0.915825
+4044,generation 2,late,0.897895
+4044,generation 2,bulky,0.853379
+4044,generation 4,long,0.89787
+4044,generation 4,many,0.916477
+4044,generation 4,late,0.900851
+4044,generation 4,bulky,0.851644
+4044,generation 8,long,0.897084
+4044,generation 8,many,0.914655
+4044,generation 8,late,0.897354
+4044,generation 8,bulky,0.850256
+4044,scrambled,long,0.889794
+4044,scrambled,many,0.913281
+4044,scrambled,late,0.88956
+4044,scrambled,bulky,0.847954
+4044,random teachers,long,0.891042
+4044,random teachers,many,0.916174
+4044,random teachers,late,0.892785
+4044,random teachers,bulky,0.849301
+4044,all the computing,long,0.89361
+4044,all the computing,many,0.907237
+4044,all the computing,late,0.896155
+4044,all the computing,bulky,0.849309
+4045,original,long,0.890455
+4045,original,many,0.91585
+4045,original,late,0.877702
+4045,original,bulky,0.849946
+4045,generation 2,long,0.890081
+4045,generation 2,many,0.914706
+4045,generation 2,late,0.878979
+4045,generation 2,bulky,0.849517
+4045,generation 4,long,0.892161
+4045,generation 4,many,0.919975
+4045,generation 4,late,0.875305
+4045,generation 4,bulky,0.848898
+4045,generation 8,long,0.897835
+4045,generation 8,many,0.912949
+4045,generation 8,late,0.87327
+4045,generation 8,bulky,0.849138
+4045,scrambled,long,0.887637
+4045,scrambled,many,0.91555
+4045,scrambled,late,0.880174
+4045,scrambled,bulky,0.847542
+4045,random teachers,long,0.888327
+4045,random teachers,many,0.914963
+4045,random teachers,late,0.874777
+4045,random teachers,bulky,0.846162
+4045,all the computing,long,0.89359
+4045,all the computing,many,0.91585
+4045,all the computing,late,0.877937
+4045,all the computing,bulky,0.846956
+4046,original,long,0.888124
+4046,original,many,0.917631
+4046,original,late,0.888175
+4046,original,bulky,0.854897
+4046,generation 2,long,0.895939
+4046,generation 2,many,0.92727
+4046,generation 2,late,0.88815
+4046,generation 2,bulky,0.854878
+4046,generation 4,long,0.889565
+4046,generation 4,many,0.922648
+4046,generation 4,late,0.881826
+4046,generation 4,bulky,0.850931
+4046,generation 8,long,0.895337
+4046,generation 8,many,0.925033
+4046,generation 8,late,0.88833
+4046,generation 8,bulky,0.854827
+4046,scrambled,long,0.895729
+4046,scrambled,many,0.914426
+4046,scrambled,late,0.883377
+4046,scrambled,bulky,0.852361
+4046,random teachers,long,0.897563
+4046,random teachers,many,0.917876
+4046,random teachers,late,0.883962
+4046,random teachers,bulky,0.851179
+4046,all the computing,long,0.889575
+4046,all the computing,many,0.928301
+4046,all the computing,late,0.888175
+4046,all the computing,bulky,0.854897
+4047,original,long,0.890591
+4047,original,many,0.919101
+4047,original,late,0.879372
+4047,original,bulky,0.855097
+4047,generation 2,long,0.893952
+4047,generation 2,many,0.911851
+4047,generation 2,late,0.885268
+4047,generation 2,bulky,0.859855
+4047,generation 4,long,0.893607
+4047,generation 4,many,0.91974
+4047,generation 4,late,0.882167
+4047,generation 4,bulky,0.861023
+4047,generation 8,long,0.899174
+4047,generation 8,many,0.924789
+4047,generation 8,late,0.885145
+4047,generation 8,bulky,0.857054
+4047,scrambled,long,0.892578
+4047,scrambled,many,0.919975
+4047,scrambled,late,0.882086
+4047,scrambled,bulky,0.860519
+4047,random teachers,long,0.89214
+4047,random teachers,many,0.922839
+4047,random teachers,late,0.880789
+4047,random teachers,bulky,0.853089
+4047,all the computing,long,0.889455
+4047,all the computing,many,0.918172
+4047,all the computing,late,0.881825
+4047,all the computing,bulky,0.85948
+4048,original,long,0.8826
+4048,original,many,0.92104
+4048,original,late,0.874734
+4048,original,bulky,0.84701
+4048,generation 2,long,0.891553
+4048,generation 2,many,0.915893
+4048,generation 2,late,0.877517
+4048,generation 2,bulky,0.850321
+4048,generation 4,long,0.897976
+4048,generation 4,many,0.919363
+4048,generation 4,late,0.8809
+4048,generation 4,bulky,0.850147
+4048,generation 8,long,0.895799
+4048,generation 8,many,0.919207
+4048,generation 8,late,0.881965
+4048,generation 8,bulky,0.848502
+4048,scrambled,long,0.888429
+4048,scrambled,many,0.909965
+4048,scrambled,late,0.873141
+4048,scrambled,bulky,0.845327
+4048,random teachers,long,0.885708
+4048,random teachers,many,0.909391
+4048,random teachers,late,0.871157
+4048,random teachers,bulky,0.845813
+4048,all the computing,long,0.894432
+4048,all the computing,many,0.92104
+4048,all the computing,late,0.878159
+4048,all the computing,bulky,0.848089
+4049,original,long,0.90095
+4049,original,many,0.910545
+4049,original,late,0.868447
+4049,original,bulky,0.843092
+4049,generation 2,long,0.897551
+4049,generation 2,many,0.91839
+4049,generation 2,late,0.867697
+4049,generation 2,bulky,0.840358
+4049,generation 4,long,0.896199
+4049,generation 4,many,0.914782
+4049,generation 4,late,0.869165
+4049,generation 4,bulky,0.841007
+4049,generation 8,long,0.897602
+4049,generation 8,many,0.915576
+4049,generation 8,late,0.865924
+4049,generation 8,bulky,0.843725
+4049,scrambled,long,0.897566
+4049,scrambled,many,0.904441
+4049,scrambled,late,0.866886
+4049,scrambled,bulky,0.841002
+4049,random teachers,long,0.889452
+4049,random teachers,many,0.913515
+4049,random teachers,late,0.866043
+4049,random teachers,bulky,0.841917
+4049,all the computing,long,0.90095
+4049,all the computing,many,0.912581
+4049,all the computing,late,0.868447
+4049,all the computing,bulky,0.84184
+4050,original,long,0.890923
+4050,original,many,0.908141
+4050,original,late,0.887952
+4050,original,bulky,0.853112
+4050,generation 2,long,0.896311
+4050,generation 2,many,0.91512
+4050,generation 2,late,0.892883
+4050,generation 2,bulky,0.852058
+4050,generation 4,long,0.894382
+4050,generation 4,many,0.918074
+4050,generation 4,late,0.895664
+4050,generation 4,bulky,0.852761
+4050,generation 8,long,0.892977
+4050,generation 8,many,0.914412
+4050,generation 8,late,0.891565
+4050,generation 8,bulky,0.851533
+4050,scrambled,long,0.883474
+4050,scrambled,many,0.906255
+4050,scrambled,late,0.890175
+4050,scrambled,bulky,0.851322
+4050,random teachers,long,0.897966
+4050,random teachers,many,0.91553
+4050,random teachers,late,0.889247
+4050,random teachers,bulky,0.850962
+4050,all the computing,long,0.894257
+4050,all the computing,many,0.912316
+4050,all the computing,late,0.893002
+4050,all the computing,bulky,0.85418
+4051,original,long,0.888175
+4051,original,many,0.91353
+4051,original,late,0.885644
+4051,original,bulky,0.860031
+4051,generation 2,long,0.889347
+4051,generation 2,many,0.910433
+4051,generation 2,late,0.892911
+4051,generation 2,bulky,0.856001
+4051,generation 4,long,0.892925
+4051,generation 4,many,0.918272
+4051,generation 4,late,0.892745
+4051,generation 4,bulky,0.858756
+4051,generation 8,long,0.89477
+4051,generation 8,many,0.91928
+4051,generation 8,late,0.89328
+4051,generation 8,bulky,0.857786
+4051,scrambled,long,0.897062
+4051,scrambled,many,0.915756
+4051,scrambled,late,0.888665
+4051,scrambled,bulky,0.856945
+4051,random teachers,long,0.884087
+4051,random teachers,many,0.906942
+4051,random teachers,late,0.888768
+4051,random teachers,bulky,0.856365
+4051,all the computing,long,0.888175
+4051,all the computing,many,0.91353
+4051,all the computing,late,0.885644
+4051,all the computing,bulky,0.860031
+4052,original,long,0.890312
+4052,original,many,0.915498
+4052,original,late,0.884387
+4052,original,bulky,0.851329
+4052,generation 2,long,0.898767
+4052,generation 2,many,0.910748
+4052,generation 2,late,0.880777
+4052,generation 2,bulky,0.851784
+4052,generation 4,long,0.892847
+4052,generation 4,many,0.920523
+4052,generation 4,late,0.886244
+4052,generation 4,bulky,0.85021
+4052,generation 8,long,0.893614
+4052,generation 8,many,0.925378
+4052,generation 8,late,0.883021
+4052,generation 8,bulky,0.849572
+4052,scrambled,long,0.893698
+4052,scrambled,many,0.909616
+4052,scrambled,late,0.881729
+4052,scrambled,bulky,0.84792
+4052,random teachers,long,0.890494
+4052,random teachers,many,0.911779
+4052,random teachers,late,0.883139
+4052,random teachers,bulky,0.851161
+4052,all the computing,long,0.895374
+4052,all the computing,many,0.919695
+4052,all the computing,late,0.887422
+4052,all the computing,bulky,0.851461
+4053,original,long,0.887088
+4053,original,many,0.909468
+4053,original,late,0.865483
+4053,original,bulky,0.850514
+4053,generation 2,long,0.888256
+4053,generation 2,many,0.908237
+4053,generation 2,late,0.866799
+4053,generation 2,bulky,0.849392
+4053,generation 4,long,0.894296
+4053,generation 4,many,0.90508
+4053,generation 4,late,0.865066
+4053,generation 4,bulky,0.852033
+4053,generation 8,long,0.895717
+4053,generation 8,many,0.916713
+4053,generation 8,late,0.867329
+4053,generation 8,bulky,0.852784
+4053,scrambled,long,0.887438
+4053,scrambled,many,0.906866
+4053,scrambled,late,0.854724
+4053,scrambled,bulky,0.847221
+4053,random teachers,long,0.895609
+4053,random teachers,many,0.90658
+4053,random teachers,late,0.859217
+4053,random teachers,bulky,0.848047
+4053,all the computing,long,0.891963
+4053,all the computing,many,0.913227
+4053,all the computing,late,0.865483
+4053,all the computing,bulky,0.850514
+4054,original,long,0.897505
+4054,original,many,0.912007
+4054,original,late,0.884094
+4054,original,bulky,0.846595
+4054,generation 2,long,0.898212
+4054,generation 2,many,0.917465
+4054,generation 2,late,0.885868
+4054,generation 2,bulky,0.848551
+4054,generation 4,long,0.899336
+4054,generation 4,many,0.916865
+4054,generation 4,late,0.889179
+4054,generation 4,bulky,0.84658
+4054,generation 8,long,0.898731
+4054,generation 8,many,0.921987
+4054,generation 8,late,0.883032
+4054,generation 8,bulky,0.84959
+4054,scrambled,long,0.896209
+4054,scrambled,many,0.915548
+4054,scrambled,late,0.885575
+4054,scrambled,bulky,0.848894
+4054,random teachers,long,0.895692
+4054,random teachers,many,0.913859
+4054,random teachers,late,0.880076
+4054,random teachers,bulky,0.844659
+4054,all the computing,long,0.897505
+4054,all the computing,many,0.920971
+4054,all the computing,late,0.884094
+4054,all the computing,bulky,0.846644
+4055,original,long,0.88759
+4055,original,many,0.908137
+4055,original,late,0.867529
+4055,original,bulky,0.851673
+4055,generation 2,long,0.897797
+4055,generation 2,many,0.916088
+4055,generation 2,late,0.877507
+4055,generation 2,bulky,0.856127
+4055,generation 4,long,0.895221
+4055,generation 4,many,0.914056
+4055,generation 4,late,0.880905
+4055,generation 4,bulky,0.854987
+4055,generation 8,long,0.89411
+4055,generation 8,many,0.918784
+4055,generation 8,late,0.881013
+4055,generation 8,bulky,0.851971
+4055,scrambled,long,0.891353
+4055,scrambled,many,0.91168
+4055,scrambled,late,0.876413
+4055,scrambled,bulky,0.85557
+4055,random teachers,long,0.886175
+4055,random teachers,many,0.90421
+4055,random teachers,late,0.882492
+4055,random teachers,bulky,0.851415
+4055,all the computing,long,0.889603
+4055,all the computing,many,0.907724
+4055,all the computing,late,0.882338
+4055,all the computing,bulky,0.852009
+4056,original,long,0.895763
+4056,original,many,0.923296
+4056,original,late,0.876866
+4056,original,bulky,0.850129
+4056,generation 2,long,0.895948
+4056,generation 2,many,0.923127
+4056,generation 2,late,0.881811
+4056,generation 2,bulky,0.853575
+4056,generation 4,long,0.900511
+4056,generation 4,many,0.924337
+4056,generation 4,late,0.885287
+4056,generation 4,bulky,0.852989
+4056,generation 8,long,0.897393
+4056,generation 8,many,0.922066
+4056,generation 8,late,0.88355
+4056,generation 8,bulky,0.851837
+4056,scrambled,long,0.891963
+4056,scrambled,many,0.917849
+4056,scrambled,late,0.877802
+4056,scrambled,bulky,0.848572
+4056,random teachers,long,0.898641
+4056,random teachers,many,0.912439
+4056,random teachers,late,0.875762
+4056,random teachers,bulky,0.853048
+4056,all the computing,long,0.897266
+4056,all the computing,many,0.923296
+4056,all the computing,late,0.880614
+4056,all the computing,bulky,0.851303
+4057,original,long,0.903387
+4057,original,many,0.918047
+4057,original,late,0.904671
+4057,original,bulky,0.855953
+4057,generation 2,long,0.905345
+4057,generation 2,many,0.921432
+4057,generation 2,late,0.902975
+4057,generation 2,bulky,0.856659
+4057,generation 4,long,0.905881
+4057,generation 4,many,0.922963
+4057,generation 4,late,0.901103
+4057,generation 4,bulky,0.854937
+4057,generation 8,long,0.905403
+4057,generation 8,many,0.920153
+4057,generation 8,late,0.901193
+4057,generation 8,bulky,0.858326
+4057,scrambled,long,0.903595
+4057,scrambled,many,0.916771
+4057,scrambled,late,0.898798
+4057,scrambled,bulky,0.852714
+4057,random teachers,long,0.901761
+4057,random teachers,many,0.918177
+4057,random teachers,late,0.895689
+4057,random teachers,bulky,0.854876
+4057,all the computing,long,0.901771
+4057,all the computing,many,0.921144
+4057,all the computing,late,0.904671
+4057,all the computing,bulky,0.855953
+4058,original,long,0.886185
+4058,original,many,0.910851
+4058,original,late,0.885084
+4058,original,bulky,0.851579
+4058,generation 2,long,0.89099
+4058,generation 2,many,0.918504
+4058,generation 2,late,0.889439
+4058,generation 2,bulky,0.856267
+4058,generation 4,long,0.885535
+4058,generation 4,many,0.915475
+4058,generation 4,late,0.889032
+4058,generation 4,bulky,0.854639
+4058,generation 8,long,0.887344
+4058,generation 8,many,0.918965
+4058,generation 8,late,0.892602
+4058,generation 8,bulky,0.852855
+4058,scrambled,long,0.886802
+4058,scrambled,many,0.918614
+4058,scrambled,late,0.885176
+4058,scrambled,bulky,0.847811
+4058,random teachers,long,0.885891
+4058,random teachers,many,0.904942
+4058,random teachers,late,0.88191
+4058,random teachers,bulky,0.851032
+4058,all the computing,long,0.886185
+4058,all the computing,many,0.917435
+4058,all the computing,late,0.891605
+4058,all the computing,bulky,0.8513
+4059,original,long,0.896451
+4059,original,many,0.919097
+4059,original,late,0.895471
+4059,original,bulky,0.851506
+4059,generation 2,long,0.898566
+4059,generation 2,many,0.918312
+4059,generation 2,late,0.900031
+4059,generation 2,bulky,0.852965
+4059,generation 4,long,0.893985
+4059,generation 4,many,0.923242
+4059,generation 4,late,0.900641
+4059,generation 4,bulky,0.856927
+4059,generation 8,long,0.900736
+4059,generation 8,many,0.922661
+4059,generation 8,late,0.898872
+4059,generation 8,bulky,0.856683
+4059,scrambled,long,0.891918
+4059,scrambled,many,0.912706
+4059,scrambled,late,0.895099
+4059,scrambled,bulky,0.85289
+4059,random teachers,long,0.89133
+4059,random teachers,many,0.918179
+4059,random teachers,late,0.89496
+4059,random teachers,bulky,0.852913
+4059,all the computing,long,0.893924
+4059,all the computing,many,0.918754
+4059,all the computing,late,0.895471
+4059,all the computing,bulky,0.856916

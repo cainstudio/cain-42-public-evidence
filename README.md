@@ -5,6 +5,10 @@ This repository holds results that anyone can check. The engine source code is p
 
 **Status:** recursive self-improvement: EXPERIMENTAL. AGI: NOT ESTABLISHED. Independent scientific replications: 0.
 
+## New on 28 December 2026: raw results of finished experiments
+- [Can a search improve the way it searches?](archive-study-2026-12-28) A small open study: plan, code and all raw results. The improved search beat the first one on new tasks, but a randomly changed one did as well.
+- [15 finished offline experiments and scans](offline-experiments-2026-12-27): score tables with a check program. A learned way of making programs helps a little and does not keep growing; the failures are included.
+
 ## Check the numbers
 Needs Python 3.8 or newer and nothing else:
 
