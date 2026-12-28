@@ -22,7 +22,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 **477 of 3,024 scored generations improved on tasks kept aside; 111 of them improved again after inheriting an improvement. The improvements do not compound:** after the first one, the next is about nine times less likely.
 
 ## The most public RSI evidence we found on GitHub
-**15,175 evidence files in cainstudio's public repositories; none of the 276 other RSI and agent projects we counted had more** (28 December 2026). [The count, its method and its limits](github-evidence-count): a whole account is compared with single repositories, and files are recognised by name and type. More files is not stronger evidence.
+**13,307 evidence files in cainstudio's public repositories about RSI, the most among 267 accounts we counted** (28 December 2026). Counting everything in an account, SalesforceAIResearch has more (15,510 against 15,213). [The count, its method, its limits and a correction](github-evidence-count): files are recognised by name and type, and more files is not stronger evidence.
 
 **New here?** [For investors](https://github.com/cainstudio/cainstudio/blob/main/INVESTORS.md) · [For scientists](https://github.com/cainstudio/cainstudio/blob/main/SCIENTISTS.md)
 
