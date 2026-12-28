@@ -15,6 +15,8 @@ This repository holds results that anyone can check, failures included. The engi
 ## The most public RSI evidence we found on GitHub
 **15,175 evidence files in cainstudio's public repositories; none of the 276 other RSI and agent projects we counted had more** (28 December 2026). [The count, its method and its limits](github-evidence-count): a whole account is compared with single repositories, and files are recognised by name and type. More files is not stronger evidence.
 
+**New here?** [For investors](https://github.com/cainstudio/cainstudio/blob/main/INVESTORS.md) · [For scientists](https://github.com/cainstudio/cainstudio/blob/main/SCIENTISTS.md)
+
 ## Find it
 | What | Where | Status |
 |---|---|---|

@@ -17,3 +17,5 @@ Status on 28 December 2026: RSI: EXPERIMENTAL. Second-order improvement: NOT EST
 - [Generation history](generation-history-2026-12-28/README.md): data, ledgers and a check program
 - [Count of public RSI evidence](github-evidence-count/README.md): method, limits and script
 - [Prior work](PRIOR_WORK.md)
+- [For investors](https://github.com/cainstudio/cainstudio/blob/main/INVESTORS.md)
+- [For scientists](https://github.com/cainstudio/cainstudio/blob/main/SCIENTISTS.md)
