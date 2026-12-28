@@ -25,7 +25,7 @@ def pages(root):
     load = lambda n: json.loads((root / n).read_text(encoding="utf-8"))
     claims, found, gates, repos, reg = (load(n) for n in ("status/claims.json", "status/audit_findings.json", "status/gates.json", "status/repositories.json", "REGISTRY.json"))
     note = "<!-- Written by status/build.py from the data files. Do not edit by hand. -->\n\n"
-    by = {c["id"]: c for c in claims["claims"]}; newest = max(reg["packages"], key=lambda p: (p["date"], p["id"].startswith("generation")))
+    by = {c["id"]: c for c in claims["claims"]}; newest = max(reg["packages"], key=lambda p: (p["date"], p["initiative"]))
     say = lambda i: f"**{by[i]['outcome']}** ({by[i]['limit']})"
     status = f"""{note}# CAIN-42: where the research stands
 
@@ -40,7 +40,9 @@ def pages(root):
 
 Every answer with its evidence: [claim registry](CLAIM_REGISTRY.md). All experiments: [registry](REGISTRY.md). All repositories: [map](FIRME_AI_REPOSITORY_MAP.md).
 
-## Five gates before we may call it compounding intelligence
+## Gates before we may speak of compounding intelligence
+
+No gate can be passed by a document.
 
 {table(['Gate', 'State', 'Why'], [[g['gate'], g['state'], g['why']] for g in gates])}
 
@@ -97,7 +99,7 @@ def problems(root):
         if LEVELS.index(c["level"]) > 3 if c["level"] in LEVELS else False:
             if not c.get("outside_report"): bad.append(f"{c['id']}: independent, but without a report from outside")
         for x in c["check"]:
-            if not (root / x.split()[-1]).is_file(): bad.append(f"{c['id']}: check program missing")
+            if not any((root / w).is_file() for w in x.split() if w.endswith(".py")): bad.append(f"{c['id']}: check program missing")
     for page in sorted(root.rglob("*.md")):
         if ".git" in page.relative_to(root).parts: continue
         text = page.read_text(encoding="utf-8"); name = page.relative_to(root)

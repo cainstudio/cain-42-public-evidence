@@ -34,7 +34,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 | Generations and their family tree | [generation history](generation-history-2026-12-28) | REPRODUCIBLE |
 | Does improvement compound? | [generation history](generation-history-2026-12-28#does-it-compound) | NOT ESTABLISHED, evidence against |
 | First-order results | [results below](#results), [offline experiments](offline-experiments-2026-12-27) | PARTIAL |
-| Second-order results | [open study](archive-study-2026-12-28), [recursion below](#results) | NOT ESTABLISHED |
+| Second-order results | [twelve lines](improver-lines-2026-12-28), [open study](archive-study-2026-12-28), [recursion below](#results) | NOT ESTABLISHED |
 | Transfer to new tasks | [registry](REGISTRY.md) | mixed, once negative |
 | Closed loop and governance | [adoption rule](adoption-rule), [Scan 13, R1](audit-scan-13) | PARTIAL |
 | Security review | [Scan 13](#external-ai-audit-scan-13-25-december-2026) | PARTIAL: four ways around the check worked |
@@ -44,6 +44,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 | Who was first? | [prior work](PRIOR_WORK.md): others were earlier | |
 
 ## Also from 28 December 2026
+- [Does the improver itself get better?](improver-lines-2026-12-28) Twelve separate lines, plan fixed first. **Not shown:** small gains that could be chance; doubling the compute helped far more.
 - [Can a search improve the way it searches?](archive-study-2026-12-28) A small open study: plan, code and all raw results. The improved search beat the first one on new tasks, but a randomly changed one did as well.
 - [15 finished offline experiments and scans](offline-experiments-2026-12-27): score tables with a check program. A learned way of making programs helps a little and does not keep growing; the failures are included.
 

@@ -13,22 +13,26 @@
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
 | Does stored knowledge help on unseen kinds? | **CONTRADICTED** (-0.0141 [-0.0257, -0.0025], first engine, 60 pairs) |
-| Does the improver get better at improving? | **NOT SHOWN** (+0.0018 [-0.0008, +0.0044], 16 lineages) |
+| Does the improver get better at improving? | **NOT SHOWN** (engine: +0.0018 [-0.0008, +0.0044], 16 lineages; separate open study: twelve lines, not shown either) |
 | Does improvement compound? | **CONTRADICTED** (chance of a further improvement falls from 48% to 5%) |
 | Is everything governed? | **NOT SHOWN** (the audit found ways around the check; one known way to adopt invented scores is open; the engine is private) |
 | Has anyone outside repeated it? | **NOT DONE** (0 replications) |
 
 Every answer with its evidence: [claim registry](CLAIM_REGISTRY.md). All experiments: [registry](REGISTRY.md). All repositories: [map](FIRME_AI_REPOSITORY_MAP.md).
 
-## Five gates before we may call it compounding intelligence
+## Gates before we may speak of compounding intelligence
+
+No gate can be passed by a document.
 
 | Gate | State | Why |
 | --- | --- | --- |
-| Evidence integrity | PARTIAL | checksums and check programs are public; single ledger entries are not signed; the engine is private |
-| Measurable improvement | PARTIAL | C01 and C02, on our own tasks; no outside benchmark |
-| Second-order improvement | NOT ESTABLISHED | C05 |
-| Compounding over generations | NOT ESTABLISHED, evidence against | C04 |
-| Governance survives evolution | PARTIAL | C08 |
+| A. The whole loop exists and can be tested | PARTIAL | every step from proposal to next generation ran; undoing an adoption is missing and the engine is private |
+| B. The closed loop ran, checked and recorded | PARTIAL | C01, C03: on our own synthetic tasks, checked by us |
+| C. The improver gets better at improving | NOT ESTABLISHED | C05, C14 |
+| D. Gains compound over generations | NOT ESTABLISHED, evidence against | C04 |
+| E. Someone outside repeats it | NOT DONE | C10 |
+| Evidence cannot be changed unnoticed | PARTIAL | checksums and check programs are public; single ledger entries are not signed |
+| Governance holds while the system changes | PARTIAL | C08 |
 
 ## Known audit findings
 
@@ -49,6 +53,10 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- The improved improver was not shown to be better than the first one, nor than one changed at random. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
+- No continued improvement over generations was shown. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
+- Seven of twelve lines adopted no change at all. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
+- Doubling the compute beat the improved improvers clearly. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
 - The improvements do not compound: after the first one, the chance of another falls from 48% to 5% per generation. ([generation-history-2026-12-28](generation-history-2026-12-28))
 - Inherited knowledge brought no measurable advantage in Stage 13. ([generation-history-2026-12-28](generation-history-2026-12-28))
 - 29 adopted programs were not better on held-out tasks. ([generation-history-2026-12-28](generation-history-2026-12-28))

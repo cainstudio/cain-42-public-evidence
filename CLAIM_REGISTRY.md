@@ -11,7 +11,7 @@ Each claim has a level (how far the work got) and an outcome (what came out). Th
 | C02 | With equal compute, the learned search beats the original search | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](README.md) | `python3 -I check.py` | +0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better |
 | C03 | Lineages improve again after inheriting an improvement | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](generation-history-2026-12-28/README.md) | `python3 -I generation-history-2026-12-28/verify_generations.py` | 111 generations; later gains are much smaller |
 | C04 | Improvement compounds over generations | TESTED | CONTRADICTED | [open](generation-history-2026-12-28/README.md) | `python3 -I generation-history-2026-12-28/verify_generations.py` | chance of a further improvement falls from 48% to 5% |
-| C05 | The improver gets better at improving (second order) | TESTED | NOT SHOWN | [open](README.md) | `python3 -I check.py` | +0.0018 [-0.0008, +0.0044], 16 lineages |
+| C05 | The improver gets better at improving (second order) | TESTED | NOT SHOWN | [open](README.md) | `python3 -I check.py` | engine: +0.0018 [-0.0008, +0.0044], 16 lineages; separate open study: twelve lines, not shown either |
 | C06 | Stored knowledge helps on kinds of task it never saw | TESTED | CONTRADICTED | [open](README.md) | `python3 -I check.py` | -0.0141 [-0.0257, -0.0025], first engine, 60 pairs |
 | C07 | The learned search also works on new kinds of task | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](README.md) | `python3 -I check.py` | +0.0146 [+0.0104, +0.0187]; the new kinds were made by us |
 | C08 | No execution without authorization, everywhere | IMPLEMENTED | NOT SHOWN | [open](audit-scan-13/README.md) | - | the audit found ways around the check; one known way to adopt invented scores is open; the engine is private |
@@ -20,6 +20,7 @@ Each claim has a level (how far the work got) and an outcome (what came out). Th
 | C11 | One working system made of all FIRME AI products | PROPOSED | NOT TRUE TODAY | [open](status/repositories.json) | - | the products run separately; no joint experiment exists |
 | C12 | A superorganism of research engines | PROPOSED | RESEARCH GOAL | [open](SUPERORGANISM_STATUS.md) | - | a name for the goal, not a result |
 | C13 | AGI | PROPOSED | NOT ESTABLISHED | [open](SUPERORGANISM_STATUS.md) | - | no evidence for it |
+| C14 | An improved editor writes better targets than the first editor, at equal compute (open study) | TESTED | NOT SHOWN | [open](improver-lines-2026-12-28/README.md) | `python3 improver-lines-2026-12-28/recheck.py improver-lines-2026-12-28/results` | +0.147 points [+0.015, +0.280], p = 0.127 after correction; double compute +0.657 |
 
 A check program shows that a number follows from the published files. It does not show that the private engine produced them.
 Found a mistake? [Open an issue](https://github.com/cainstudio/cain-42-public-evidence/issues).

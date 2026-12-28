@@ -62,7 +62,7 @@
    "check": [
     "python3 -I check.py"
    ],
-   "limit": "+0.0018 [-0.0008, +0.0044], 16 lineages"
+   "limit": "engine: +0.0018 [-0.0008, +0.0044], 16 lineages; separate open study: twelve lines, not shown either"
   },
   {
    "id": "C06",
@@ -139,6 +139,17 @@
    "evidence": "SUPERORGANISM_STATUS.md",
    "check": [],
    "limit": "no evidence for it"
+  },
+  {
+   "id": "C14",
+   "claim": "An improved editor writes better targets than the first editor, at equal compute (open study)",
+   "level": "TESTED",
+   "outcome": "NOT SHOWN",
+   "evidence": "improver-lines-2026-12-28/README.md",
+   "check": [
+    "python3 improver-lines-2026-12-28/recheck.py improver-lines-2026-12-28/results"
+   ],
+   "limit": "+0.147 points [+0.015, +0.280], p = 0.127 after correction; double compute +0.657"
   }
  ]
 }
