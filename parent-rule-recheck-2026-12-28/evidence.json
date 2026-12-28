@@ -1,0 +1,124 @@
+{
+ "source_revision": null,
+ "related": [
+  "feedback-study-2026-12-28"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "parent-rule-recheck-2026-12-28",
+ "initiative": "RSI-COMPETE-1",
+ "title": "Whose rule for choosing parents finds better formulas?",
+ "category": "evolution",
+ "date": "2026-12-28",
+ "question": "At equal numbers of candidates, does CAIN's archive search find better packing formulas than parent rules from OpenEvolve and DGM?",
+ "result": "QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model.",
+ "status": "REPRODUCIBLE",
+ "raw_results": [
+  "results/rows.jsonl"
+ ],
+ "reproduce": [
+  "python3 recheck.py results/rows.jsonl out.json"
+ ],
+ "claims": [
+  {
+   "claim": "OpenEvolve, default",
+   "file": "results/recheck.txt",
+   "contains": "CAIN - openevolve                  mean -0.519 [-0.786,-0.252]"
+  },
+  {
+   "claim": "OpenEvolve, cells",
+   "file": "results/recheck.txt",
+   "contains": "CAIN - openevolve cells            mean -0.613 [-0.898,-0.327]"
+  },
+  {
+   "claim": "DGM rule",
+   "file": "results/recheck.txt",
+   "contains": "CAIN - dgm                         mean -0.674 [-0.902,-0.446]"
+  },
+  {
+   "claim": "DGM rule, rescaled",
+   "file": "results/recheck.txt",
+   "contains": "CAIN - dgm rescaled                mean -0.578 [-0.818,-0.339]"
+  },
+  {
+   "claim": "greedy does as well",
+   "file": "results/recheck.txt",
+   "contains": "cain archive minus greedy          mean +0.075 [-0.265,+0.414]"
+  },
+  {
+   "claim": "replay",
+   "file": "results/replay.txt",
+   "contains": "different: 2"
+  }
+ ],
+ "negative_findings": [
+  "Simple greedy search did as well as CAIN's rule.",
+  "CAIN was not shown better than fresh random formulas.",
+  "Two of 14 repeated searches, both with OpenEvolve's database, did not come out the same.",
+  "The pilot's hidden instances share random numbers with the training instances of three tasks; without them the four differences stay."
+ ],
+ "limitations": [
+  "One task, chosen by CAIN, on which its archive was developed.",
+  "Parent and population rules only; DGM and OpenEvolve were not run as whole systems and had no language model.",
+  "The DGM rule was written again by us.",
+  "The search programs are not in the package; the comparison can be recalculated, the searches cannot be repeated from here.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "Not evidence of recursive self-improvement."
+ ],
+ "experiments": [
+  {
+   "id": "parent-rule-openevolve",
+   "category": "evolution",
+   "question": "Better than OpenEvolve's database, default settings?",
+   "outcome": "SUPPORTED",
+   "result": "-0.52 points of waste [-0.79, -0.25], 28 of 40 tasks",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "parent-rule-openevolve-cells",
+   "category": "evolution",
+   "question": "Better than the same database with CAIN's cells?",
+   "outcome": "SUPPORTED",
+   "result": "-0.61 [-0.90, -0.33], 30 of 40",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "parent-rule-dgm",
+   "category": "evolution",
+   "question": "Better than the DGM rule?",
+   "outcome": "SUPPORTED",
+   "result": "-0.67 [-0.90, -0.45], 32 of 40",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "parent-rule-dgm-rescaled",
+   "category": "evolution",
+   "question": "Better than the DGM rule with rescaled scores?",
+   "outcome": "SUPPORTED",
+   "result": "-0.58 [-0.82, -0.34], 31 of 40",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "parent-rule-greedy",
+   "category": "evolution",
+   "question": "Better than simple greedy search?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.07 [-0.26, +0.41], 17 of 40",
+   "file": "results/rows.jsonl",
+   "exploratory": true
+  },
+  {
+   "id": "parent-rule-fresh",
+   "category": "evolution",
+   "question": "Better than fresh random formulas?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.22 [-0.51, +0.08], 28 of 40",
+   "file": "results/rows.jsonl",
+   "exploratory": true
+  }
+ ]
+}

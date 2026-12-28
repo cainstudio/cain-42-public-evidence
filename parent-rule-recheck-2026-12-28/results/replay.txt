@@ -1,0 +1,15 @@
+same 0 weibull cain archive
+same 0 weibull greedy
+same 0 weibull random
+same 0 weibull dgm
+same 0 weibull dgm rescaled
+same 0 weibull openevolve
+same 0 weibull openevolve cells
+same 39 uniform cain archive
+same 39 uniform greedy
+same 39 uniform random
+same 39 uniform dgm
+same 39 uniform dgm rescaled
+DIFFERENT 39 uniform openevolve
+DIFFERENT 39 uniform openevolve cells
+different: 2

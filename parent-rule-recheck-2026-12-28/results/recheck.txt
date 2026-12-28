@@ -1,0 +1,30 @@
+{'rows_sha256': '2db9da5581e329bcc188bc8ef6bca37a99340a51fdce13bf677040969a28abeb', 'rows': 560, 'arms': ['cain archive', 'dgm', 'dgm rescaled', 'greedy', 'openevolve', 'openevolve cells', 'random'], 'tasks': 40, 'missing': 0, 'measured': [1000]}
+cain archive       {'mean': 3.336, 'median': 3.278, 'sd': 0.606, 'uniform': 3.39, 'weibull': 3.282}
+dgm                {'mean': 4.01, 'median': 4.078, 'sd': 0.354, 'uniform': 4.096, 'weibull': 3.925}
+dgm rescaled       {'mean': 3.915, 'median': 4.077, 'sd': 0.506, 'uniform': 4.006, 'weibull': 3.824}
+greedy             {'mean': 3.262, 'median': 3.204, 'sd': 0.766, 'uniform': 3.422, 'weibull': 3.101}
+openevolve         {'mean': 3.855, 'median': 3.96, 'sd': 0.506, 'uniform': 3.901, 'weibull': 3.809}
+openevolve cells   {'mean': 3.949, 'median': 4.204, 'sd': 0.612, 'uniform': 3.957, 'weibull': 3.941}
+random             {'mean': 3.553, 'median': 3.654, 'sd': 0.716, 'uniform': 3.432, 'weibull': 3.673}
+CAIN - openevolve                  mean -0.519 [-0.786,-0.252] dz -0.62 28:12 wil 0.00082 flip 0.00041 sign 0.017 holm(w) 0.00082
+CAIN - openevolve cells            mean -0.613 [-0.898,-0.327] dz -0.69 30:10 wil 0.00037 flip 0.0001 sign 0.0022 holm(w) 0.00074
+CAIN - dgm                         mean -0.674 [-0.902,-0.446] dz -0.95 32:8 wil 9.2e-06 flip 1e-05 sign 0.00018 holm(w) 3.7e-05
+CAIN - dgm rescaled                mean -0.578 [-0.818,-0.339] dz -0.77 31:9 wil 6.6e-05 flip 4e-05 sign 0.00068 holm(w) 0.0002
+uniform: CAIN - openevolve         mean -0.511 [-0.888,-0.133] dz -0.43 25:14 wil 0.018 flip 0.009 sign 0.11 holm(w) nan
+uniform: CAIN - openevolve cells   mean -0.567 [-1.019,-0.115] dz -0.40 27:12 wil 0.019 flip 0.016 sign 0.024 holm(w) nan
+uniform: CAIN - dgm                mean -0.705 [-1.057,-0.353] dz -0.64 29:10 wil 0.0006 flip 0.00035 sign 0.0034 holm(w) nan
+uniform: CAIN - dgm rescaled       mean -0.615 [-0.977,-0.253] dz -0.54 26:13 wil 0.0028 flip 0.0018 sign 0.053 holm(w) nan
+weibull: CAIN - openevolve         mean -0.527 [-0.840,-0.213] dz -0.54 27:12 wil 0.0028 flip 0.0015 sign 0.024 holm(w) nan
+weibull: CAIN - openevolve cells   mean -0.658 [-0.969,-0.348] dz -0.68 31:9 wil 0.00023 flip 0.00014 sign 0.00068 holm(w) nan
+weibull: CAIN - dgm                mean -0.642 [-0.989,-0.295] dz -0.59 28:10 wil 0.00087 flip 0.00059 sign 0.0051 holm(w) nan
+weibull: CAIN - dgm rescaled       mean -0.541 [-0.881,-0.201] dz -0.51 26:12 wil 0.0033 flip 0.0027 sign 0.034 holm(w) nan
+cain archive minus greedy          mean +0.075 [-0.265,+0.414] dz +0.07 17:23 wil 0.68 flip 0.66 sign 0.43 holm(w) nan
+cain archive minus random          mean -0.216 [-0.514,+0.081] dz -0.23 28:12 wil 0.064 flip 0.15 sign 0.017 holm(w) nan
+openevolve minus random            mean +0.302 [+0.025,+0.580] dz +0.35 12:28 wil 0.038 flip 0.033 sign 0.017 holm(w) nan
+openevolve minus greedy            mean +0.593 [+0.313,+0.874] dz +0.68 10:30 wil 0.00032 flip 0.00011 sign 0.0022 holm(w) nan
+openevolve cells minus random      mean +0.396 [+0.096,+0.697] dz +0.42 13:27 wil 0.013 flip 0.011 sign 0.038 holm(w) nan
+openevolve cells minus greedy      mean +0.687 [+0.372,+1.002] dz +0.70 6:34 wil 0.00018 flip 0.00011 sign 8.4e-06 holm(w) nan
+dgm minus random                   mean +0.458 [+0.217,+0.698] dz +0.61 10:30 wil 0.00058 flip 0.00019 sign 0.0022 holm(w) nan
+dgm minus greedy                   mean +0.748 [+0.489,+1.008] dz +0.92 9:31 wil 1.7e-05 flip 1e-05 sign 0.00068 holm(w) nan
+dgm rescaled minus random          mean +0.362 [+0.058,+0.666] dz +0.38 14:26 wil 0.085 flip 0.021 sign 0.081 holm(w) nan
+dgm rescaled minus greedy          mean +0.653 [+0.361,+0.945] dz +0.71 10:30 wil 0.00018 flip 7e-05 sign 0.0022 holm(w) nan

@@ -93,6 +93,96 @@
    "outside_replications": 0
   },
   {
+   "folder": "parent-rule-recheck-2026-12-28",
+   "id": "parent-rule-recheck-2026-12-28",
+   "initiative": "RSI-COMPETE-1",
+   "title": "Whose rule for choosing parents finds better formulas?",
+   "category": "evolution",
+   "date": "2026-12-28",
+   "status": "REPRODUCIBLE",
+   "result": "QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 recheck.py results/rows.jsonl out.json"
+   ],
+   "limitations": [
+    "One task, chosen by CAIN, on which its archive was developed.",
+    "Parent and population rules only; DGM and OpenEvolve were not run as whole systems and had no language model.",
+    "The DGM rule was written again by us.",
+    "The search programs are not in the package; the comparison can be recalculated, the searches cannot be repeated from here.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "Not evidence of recursive self-improvement."
+   ],
+   "negative_findings": [
+    "Simple greedy search did as well as CAIN's rule.",
+    "CAIN was not shown better than fresh random formulas.",
+    "Two of 14 repeated searches, both with OpenEvolve's database, did not come out the same.",
+    "The pilot's hidden instances share random numbers with the training instances of three tasks; without them the four differences stay."
+   ],
+   "related": [
+    "feedback-study-2026-12-28"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "parent-rule-openevolve",
+     "category": "evolution",
+     "question": "Better than OpenEvolve's database, default settings?",
+     "outcome": "SUPPORTED",
+     "result": "-0.52 points of waste [-0.79, -0.25], 28 of 40 tasks",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "parent-rule-openevolve-cells",
+     "category": "evolution",
+     "question": "Better than the same database with CAIN's cells?",
+     "outcome": "SUPPORTED",
+     "result": "-0.61 [-0.90, -0.33], 30 of 40",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "parent-rule-dgm",
+     "category": "evolution",
+     "question": "Better than the DGM rule?",
+     "outcome": "SUPPORTED",
+     "result": "-0.67 [-0.90, -0.45], 32 of 40",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "parent-rule-dgm-rescaled",
+     "category": "evolution",
+     "question": "Better than the DGM rule with rescaled scores?",
+     "outcome": "SUPPORTED",
+     "result": "-0.58 [-0.82, -0.34], 31 of 40",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "parent-rule-greedy",
+     "category": "evolution",
+     "question": "Better than simple greedy search?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.07 [-0.26, +0.41], 17 of 40",
+     "file": "results/rows.jsonl",
+     "exploratory": true
+    },
+    {
+     "id": "parent-rule-fresh",
+     "category": "evolution",
+     "question": "Better than fresh random formulas?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.22 [-0.51, +0.08], 28 of 40",
+     "file": "results/rows.jsonl",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "ca9c83466c7008e81b1ba36c96ac18452e5df5dd3559c002a599af065c42ff5e",
+   "outside_replications": 0
+  },
+  {
    "folder": "improver-lines-2026-12-28",
    "id": "improver-lines-2026-12-28",
    "initiative": "CM-RSI-070",
@@ -162,7 +252,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "2e1090a16744ff72575fc1e28ed692b74366514efd77ae3ff61a5fdda87a7e5e",
+   "manifest_sha256": "4a2a1c3dabd37244999e3ed0abea36114bfa82ea38143a65457adab45640748b",
    "outside_replications": 0
   },
   {
@@ -394,7 +484,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "4991aa0eaffeb295710d9c8d9e3084c478d545c2a56c795fee4b49cf08626e06",
+   "manifest_sha256": "9496fb0ddd624b6634b13849f238d33889bd48d6d2f847b731c8b62a84b9eb15",
    "outside_replications": 0
   },
   {
