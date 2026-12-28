@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Does what one cycle learned help the next?](feedback-study-2026-12-28) |
-| Its result | Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help. |
+| Newest experiment | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) |
+| Its result | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -61,6 +61,10 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - 25 of 120 winners collapsed in at least one foreign world, even with the most compute. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
 - Eight separate searches were worse than one long search. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
 - A longer exam with fewer candidates was worse. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
+- Simple greedy search did as well as CAIN's rule. ([parent-rule-recheck-2026-12-28](parent-rule-recheck-2026-12-28))
+- CAIN was not shown better than fresh random formulas. ([parent-rule-recheck-2026-12-28](parent-rule-recheck-2026-12-28))
+- Two of 14 repeated searches, both with OpenEvolve's database, did not come out the same. ([parent-rule-recheck-2026-12-28](parent-rule-recheck-2026-12-28))
+- The pilot's hidden instances share random numbers with the training instances of three tasks; without them the four differences stay. ([parent-rule-recheck-2026-12-28](parent-rule-recheck-2026-12-28))
 - The improved improver was not shown to be better than the first one, nor than one changed at random. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
 - No continued improvement over generations was shown. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
 - Seven of twelve lines adopted no change at all. ([improver-lines-2026-12-28](improver-lines-2026-12-28))

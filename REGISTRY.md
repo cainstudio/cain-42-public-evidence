@@ -5,6 +5,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
+| [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
 | [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
 | [3,584 generations, counted and checked](generation-history-2026-12-28) | 2026-12-28 | generations, exploratory | REPRODUCIBLE | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
 | [Does what one cycle learned help the next?](feedback-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help. |
@@ -24,6 +25,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does 16 times the compute help in foreign worlds? | transfer | **NOT SHOWN** | +15.99 points [+5.67, +27.50], 32 to 28 tasks, p = 0.058 after correction | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Eight separate searches better than one, equal compute? | evolution | **CONTRADICTED** | -0.32 points [-0.40, -0.24] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Fewer candidates with a longer exam better, equal compute? | evolution | **CONTRADICTED** | -0.89 points [-1.07, -0.72] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Better than OpenEvolve's database, default settings? | evolution | **SUPPORTED** | -0.52 points of waste [-0.79, -0.25], 28 of 40 tasks | [rows.jsonl](parent-rule-recheck-2026-12-28/results/rows.jsonl) |
+| Better than the same database with CAIN's cells? | evolution | **SUPPORTED** | -0.61 [-0.90, -0.33], 30 of 40 | [rows.jsonl](parent-rule-recheck-2026-12-28/results/rows.jsonl) |
+| Better than the DGM rule? | evolution | **SUPPORTED** | -0.67 [-0.90, -0.45], 32 of 40 | [rows.jsonl](parent-rule-recheck-2026-12-28/results/rows.jsonl) |
+| Better than the DGM rule with rescaled scores? | evolution | **SUPPORTED** | -0.58 [-0.82, -0.34], 31 of 40 | [rows.jsonl](parent-rule-recheck-2026-12-28/results/rows.jsonl) |
+| Better than simple greedy search? | evolution, exploratory | **NOT SHOWN** | +0.07 [-0.26, +0.41], 17 of 40 | [rows.jsonl](parent-rule-recheck-2026-12-28/results/rows.jsonl) |
+| Better than fresh random formulas? | evolution, exploratory | **NOT SHOWN** | -0.22 [-0.51, +0.08], 28 of 40 | [rows.jsonl](parent-rule-recheck-2026-12-28/results/rows.jsonl) |
 | Improved improver better than the first one, twelve lines? | second order | **NOT SHOWN** | +0.147 points [+0.015, +0.280], p = 0.127 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
 | Better than an improver changed at random? | second order | **NOT SHOWN** | +0.095 points [+0.001, +0.190], p = 0.146 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
 | Third generation better than the first? | generations | **NOT SHOWN** | +0.036 points [-0.018, +0.090] | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
@@ -73,15 +80,15 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 9 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 17 |
-| SUPPORTED | 17 |
+| NOT SHOWN | 19 |
+| SUPPORTED | 21 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 3 |
 | closed loop | 1 |
-| evolution | 16 |
+| evolution | 22 |
 | first order | 3 |
 | generations | 5 |
 | governance | 2 |
@@ -93,12 +100,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 5 |
+| REPRODUCIBLE | 6 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| evolution | 2 |
+| evolution | 3 |
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |
