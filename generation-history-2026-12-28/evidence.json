@@ -1,0 +1,105 @@
+{
+ "source_revision": null,
+ "related": [
+  "learned-search-and-recursion"
+ ],
+ "outside_checks": [],
+ "exploratory": true,
+ "id": "generation-history-2026-12-28",
+ "initiative": "CM-RSI-072",
+ "title": "3,584 generations, counted and checked",
+ "category": "generations",
+ "date": "2026-12-28",
+ "question": "How many generations did the engine really run, and did its improvements compound?",
+ "result": "3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound.",
+ "status": "REPRODUCIBLE",
+ "raw_results": [
+  "data/generations.csv",
+  "data/held_out_scores.csv",
+  "data/stage12_ledger.jsonl",
+  "data/stage13_ledger.jsonl",
+  "data/main_line.csv",
+  "data/repeats.csv"
+ ],
+ "reproduce": [
+  "python3 -I verify_generations.py",
+  "python3 -B test_verify_generations.py"
+ ],
+ "claims": [
+  {
+   "claim": "different generations",
+   "file": "results/summary.json",
+   "contains": "\"different_generations\": 3584"
+  },
+  {
+   "claim": "improved again",
+   "file": "results/summary.json",
+   "contains": "\"improved_again_after_inheriting_an_improvement\": 111"
+  },
+  {
+   "claim": "no problems found",
+   "file": "results/summary.json",
+   "contains": "\"problems\": []"
+  }
+ ],
+ "negative_findings": [
+  "The improvements do not compound: after the first one, the chance of another falls from 48% to 5% per generation.",
+  "Inherited knowledge brought no measurable advantage in Stage 13.",
+  "29 adopted programs were not better on held-out tasks.",
+  "G13 and G14 of the main line were worse than their parents.",
+  "96 generations left only a fingerprint."
+ ],
+ "limitations": [
+  "One company planned, ran and checked it; nobody outside has repeated it.",
+  "The complete records with the invented programs are private, so a fingerprint cannot be compared with its content.",
+  "Only the campaign approvals are signed, not each ledger entry; the key was on the machine that ran the campaigns.",
+  "Synthetic tasks made by the same company."
+ ],
+ "experiments": [
+  {
+   "id": "generations-improve",
+   "category": "first_order",
+   "question": "Do generations improve the score on held-out tasks?",
+   "outcome": "SUPPORTED",
+   "result": "477 of 3,024 did; final score +0.086 [+0.074, +0.099] over the start in Stage 13",
+   "file": "data/held_out_scores.csv",
+   "exploratory": true
+  },
+  {
+   "id": "generations-compound",
+   "category": "generations",
+   "question": "Do improvements compound over generations?",
+   "outcome": "CONTRADICTED",
+   "result": "chance of another improvement 0.054 against 0.476 before the first; plateau",
+   "file": "data/held_out_scores.csv",
+   "exploratory": true
+  },
+  {
+   "id": "generations-again",
+   "category": "generations",
+   "question": "Do lineages improve again after inheriting an improvement?",
+   "outcome": "SUPPORTED",
+   "result": "111 generations did, with gains about a third as large",
+   "file": "data/held_out_scores.csv",
+   "exploratory": true
+  },
+  {
+   "id": "generations-inherited-knowledge",
+   "category": "second_order",
+   "question": "Does inherited knowledge raise the number of improvement cycles? (Stage 13, planned)",
+   "outcome": "NOT_SHOWN",
+   "result": "difference 0.0, p = 0.54; final score +0.001 [-0.004, +0.005]",
+   "file": "data/generations.csv",
+   "exploratory": false
+  },
+  {
+   "id": "generations-ledger",
+   "category": "governance",
+   "question": "Is every generation of Stages 12 and 13 in the ledger of its signed campaign approval?",
+   "outcome": "SUPPORTED",
+   "result": "2,704 of 2,704; 96 further entries have no kept record",
+   "file": "data/stage13_ledger.jsonl",
+   "exploratory": false
+  }
+ ]
+}

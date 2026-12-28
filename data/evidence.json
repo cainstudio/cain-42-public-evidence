@@ -1,0 +1,94 @@
+{
+ "source_revision": null,
+ "related": [],
+ "outside_checks": [],
+ "exploratory": true,
+ "id": "learned-search-and-recursion",
+ "initiative": "Stages 20.33 to 20.37",
+ "title": "Learned search, recursion, five generations",
+ "category": "second_order",
+ "date": "2026-12-26",
+ "question": "Does a learned search beat the original, and does an improver that improves itself beat a fixed one?",
+ "result": "The learned search does at equal compute; for the improver it is not shown.",
+ "status": "PARTIAL",
+ "raw_results": [
+  "first_engine.csv",
+  "five_generation_pilot.csv",
+  "five_seed_comparison.csv",
+  "learned_search.csv",
+  "recursion.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "learned search",
+   "file": "README.md",
+   "contains": "+0.0186 [+0.0139, +0.0233]"
+  },
+  {
+   "claim": "recursion not shown",
+   "file": "README.md",
+   "contains": "not shown"
+  }
+ ],
+ "negative_findings": [
+  "Recursion was not better than a fixed improver.",
+  "Twice the compute helps more than learning.",
+  "Worse on an unseen kind of task.",
+  "The comparison of four searches could not answer its question."
+ ],
+ "limitations": [
+  "One project planned, ran and checked it; nobody outside has repeated it.",
+  "Synthetic tasks made by the same project.",
+  "The engine is private: arithmetic only. Exploratory, 5 and 16 lineages."
+ ],
+ "experiments": [
+  {
+   "id": "engine-learned-search",
+   "category": "first_order",
+   "question": "Learned search better than the original at equal compute?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0186 [+0.0139, +0.0233]",
+   "file": "learned_search.csv",
+   "exploratory": true
+  },
+  {
+   "id": "engine-recursion",
+   "category": "second_order",
+   "question": "Improver that improves itself better than a fixed one?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0018 [-0.0008, +0.0044], 16 lineages",
+   "file": "recursion.csv",
+   "exploratory": true
+  },
+  {
+   "id": "engine-first-unseen",
+   "category": "transfer",
+   "question": "Does stored knowledge help on an unseen kind?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.0141 [-0.0257, -0.0025]",
+   "file": "first_engine.csv",
+   "exploratory": true
+  },
+  {
+   "id": "engine-five-generations",
+   "category": "generations",
+   "question": "Steady improvement over five generations?",
+   "outcome": "NOT_SHOWN",
+   "result": "0.497, 0.579, 0.660, then 0.616; one seed",
+   "file": "five_generation_pilot.csv",
+   "exploratory": true
+  },
+  {
+   "id": "engine-four-searches",
+   "category": "second_order",
+   "question": "Does a search that changes its inventing find more?",
+   "outcome": "INVALID",
+   "result": "both kinds of task were unsuitable",
+   "file": "five_seed_comparison.csv",
+   "exploratory": true
+  }
+ ]
+}

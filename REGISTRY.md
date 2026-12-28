@@ -1,0 +1,90 @@
+# Evidence registry
+
+Written by `check_evidence.py` after every package passed. One line per package; the counts are packages, not proofs of RSI.
+
+| Package | Date | Kind | Status | Result |
+|---|---|---|---|---|
+| [3,584 generations, counted and checked](generation-history-2026-12-28) | 2026-12-28 | generations, exploratory | REPRODUCIBLE | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
+| [Can a search improve the way it searches?](archive-study-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Better than the first settings on new tasks, but random settings did as well. |
+| [Finished offline experiments](offline-experiments-2026-12-27) | 2026-12-27 | first order | PARTIAL | A learned way of making programs helps a little and does not keep growing; most other ideas did not help. |
+| [Learned search, recursion, five generations](data) | 2026-12-26 | second order, exploratory | PARTIAL | The learned search does at equal compute; for the improver it is not shown. |
+| [The stricter adoption rule](adoption-rule) | 2026-12-26 | governance | LOCALLY TESTED | Worse champions fell from 54.3% to 3.0% in simulation; that number cannot be checked here. |
+| [External AI audit, Scan 13](audit-scan-13) | 2026-12-25 | audit | PARTIAL | QUALIFIED on every certificate; one recursion result was not confirmed. |
+
+## Experiments and checks
+
+| Question | Kind | Outcome | Result | Raw data |
+|---|---|---|---|---|
+| Do generations improve the score on held-out tasks? | first order, exploratory | **SUPPORTED** | 477 of 3,024 did; final score +0.086 [+0.074, +0.099] over the start in Stage 13 | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
+| Do improvements compound over generations? | generations, exploratory | **CONTRADICTED** | chance of another improvement 0.054 against 0.476 before the first; plateau | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
+| Do lineages improve again after inheriting an improvement? | generations, exploratory | **SUPPORTED** | 111 generations did, with gains about a third as large | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
+| Does inherited knowledge raise the number of improvement cycles? (Stage 13, planned) | second order | **NOT SHOWN** | difference 0.0, p = 0.54; final score +0.001 [-0.004, +0.005] | [generations.csv](generation-history-2026-12-28/data/generations.csv) |
+| Is every generation of Stages 12 and 13 in the ledger of its signed campaign approval? | governance | **SUPPORTED** | 2,704 of 2,704; 96 further entries have no kept record | [stage13_ledger.jsonl](generation-history-2026-12-28/data/stage13_ledger.jsonl) |
+| Archive better than greedy search? | evolution | **NOT SHOWN** | -0.15 points [-0.46, +0.16] | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
+| Archive better than random search? | evolution | **SUPPORTED** | +0.28 points [+0.06, +0.51] | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
+| Improved improver better than the first, new tasks? | second order | **SUPPORTED** | +0.36 points [+0.12, +0.60]; random settings did as well | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
+| The same in a world it never saw? | transfer | **NOT SHOWN** | +0.27 points [+0.02, +0.52], p = 0.063 after correction | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
+| Does a learned way of making programs help on new kinds of tasks? | first order | **SUPPORTED** | +0.0038 [+0.0033, +0.0043], 60 lines | [learned_way_8_generations.csv](offline-experiments-2026-12-27/data/learned_way_8_generations.csv) |
+| Does that gain keep growing over generations? | generations | **NOT SHOWN** | generation 8 minus 4: +0.0004 [-0.0000, +0.0009] | [learned_way_8_generations.csv](offline-experiments-2026-12-27/data/learned_way_8_generations.csv) |
+| Does the gain survive learning other tasks? | transfer | **SUPPORTED** | kept, +0.0001 [-0.0003, +0.0004]; the second learning added nothing, so no proof against forgetting | [retention.csv](offline-experiments-2026-12-27/data/retention.csv) |
+| Is the more frequent use of one part the main cause? | evolution | **CONTRADICTED** | at least half of the gain was predicted, a fifth was found | [causes_of_the_gain.csv](offline-experiments-2026-12-27/data/causes_of_the_gain.csv) |
+| Is a crossover with only legal programs better? | negative | **CONTRADICTED** | -0.0084 [-0.0155, -0.0013] | [crossover_legal_children.csv](offline-experiments-2026-12-27/data/crossover_legal_children.csv) |
+| Does keeping the structure help a crossover? | negative | **INVALID** | both arms were the same operator | [crossover_same_operator.csv](offline-experiments-2026-12-27/data/crossover_same_operator.csv) |
+| Does choosing experiments by evidence beat a schedule? | evolution | **SUPPORTED** | +0.0061 [+0.0028, +0.0094], below the 0.01 called worthwhile | [research_strategy.csv](offline-experiments-2026-12-27/data/research_strategy.csv) |
+| Does a mechanism predict part effects on unseen kinds? | transfer | **NOT SHOWN** | p = 0.25; far-reaching moves help on 12 of 12 kinds | [part_effects_unseen_kinds.csv](offline-experiments-2026-12-27/data/part_effects_unseen_kinds.csv) |
+| Does the repaired reuse of parts improve the whole engine? | evolution, exploratory | **NOT SHOWN** | +0.0007 [-0.0032, +0.0045] | [reused_parts_whole_engine.csv](offline-experiments-2026-12-27/data/reused_parts_whole_engine.csv) |
+| Does judging parts by context help? | evolution, exploratory | **NOT SHOWN** | no gain shown | [context_of_parts.csv](offline-experiments-2026-12-27/data/context_of_parts.csv) |
+| Do teams beat one searcher at equal compute? | evolution, exploratory | **NOT SHOWN** | silent team -0.0126; no honest team won | [teams_pilot.csv](offline-experiments-2026-12-27/data/teams_pilot.csv) |
+| Does testing champions again help? | evolution, exploratory | **DESCRIPTIVE** | +0.0291 [+0.0032, +0.0549], six lines, no plan | [champion_memory_6_lines.csv](offline-experiments-2026-12-27/data/champion_memory_6_lines.csv) |
+| Does the first lead of the new credit repeat? | negative, exploratory | **NOT SHOWN** | all differences within the noise | [champion_memory_9_lines.csv](offline-experiments-2026-12-27/data/champion_memory_9_lines.csv) |
+| Do 80 kinds of choice tasks leave room to improve? | benchmark | **CONTRADICTED** | 0 of 80 | [room_choice_80_kinds.csv](offline-experiments-2026-12-27/data/room_choice_80_kinds.csv) |
+| Do ordering tasks leave room? First scan | benchmark | **CONTRADICTED** | 3 of 18, 9 needed | [room_ordering_first_scan.csv](offline-experiments-2026-12-27/data/room_ordering_first_scan.csv) |
+| Do ordering tasks leave room? Second scan, new problems | benchmark | **SUPPORTED** | 13 of 18; a second chance after a failure | [room_ordering_second_scan.csv](offline-experiments-2026-12-27/data/room_ordering_second_scan.csv) |
+| Learned search better than the original at equal compute? | first order, exploratory | **SUPPORTED** | +0.0186 [+0.0139, +0.0233] | [learned_search.csv](data/learned_search.csv) |
+| Improver that improves itself better than a fixed one? | second order, exploratory | **NOT SHOWN** | +0.0018 [-0.0008, +0.0044], 16 lineages | [recursion.csv](data/recursion.csv) |
+| Does stored knowledge help on an unseen kind? | transfer, exploratory | **CONTRADICTED** | -0.0141 [-0.0257, -0.0025] | [first_engine.csv](data/first_engine.csv) |
+| Steady improvement over five generations? | generations, exploratory | **NOT SHOWN** | 0.497, 0.579, 0.660, then 0.616; one seed | [five_generation_pilot.csv](data/five_generation_pilot.csv) |
+| Does a search that changes its inventing find more? | second order, exploratory | **INVALID** | both kinds of task were unsuitable | [five_seed_comparison.csv](data/five_seed_comparison.csv) |
+| Does the rule keep the champion when the gain is unclear? | governance | **SUPPORTED** | its own tests pass | [test_champion_policy.py](adoption-rule/test_champion_policy.py) |
+| Governed loop | closed loop | **DESCRIPTIVE** | QUALIFIED | [ATTESTATION_R1_GOVERNED_LOOP_PR11.txt](audit-scan-13/ATTESTATION_R1_GOVERNED_LOOP_PR11.txt) |
+| Learned search and recursion | second order | **DESCRIPTIVE** | QUALIFIED; one result not confirmed | [ATTESTATION_R2_META_LEARNING_PR12.txt](audit-scan-13/ATTESTATION_R2_META_LEARNING_PR12.txt) |
+| Public claims | audit | **DESCRIPTIVE** | QUALIFIED | [ATTESTATION_R5_PUBLIC_CLAIMS_AND_OVERALL_RSI.txt](audit-scan-13/ATTESTATION_R5_PUBLIC_CLAIMS_AND_OVERALL_RSI.txt) |
+
+| Outcome | Experiments |
+|---|---|
+| CONTRADICTED | 6 |
+| DESCRIPTIVE | 4 |
+| INVALID | 2 |
+| NOT SHOWN | 11 |
+| SUPPORTED | 11 |
+
+| Kind | Experiments |
+|---|---|
+| audit | 1 |
+| benchmark | 3 |
+| closed loop | 1 |
+| evolution | 8 |
+| first order | 3 |
+| generations | 4 |
+| governance | 2 |
+| negative | 3 |
+| second order | 5 |
+| transfer | 4 |
+
+| Status | Packages |
+|---|---|
+| LOCALLY_TESTED | 1 |
+| PARTIAL | 3 |
+| REPRODUCIBLE | 2 |
+
+| Kind | Packages |
+|---|---|
+| audit | 1 |
+| first_order | 1 |
+| generations | 1 |
+| governance | 1 |
+| second_order | 2 |
+
+Outside replications: **0**
+
+**What a status needs:** LOCALLY TESTED: commands to repeat. REPRODUCIBLE: raw results and commands in the package. INDEPENDENTLY VERIFIED: a report by someone outside, on this package. EXTERNALLY REPLICATED: a repeat by someone outside. NOT ESTABLISHED and FAILED are results too.

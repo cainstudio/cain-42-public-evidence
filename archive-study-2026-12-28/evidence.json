@@ -1,0 +1,91 @@
+{
+ "source_revision": null,
+ "related": [],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "archive-study-2026-12-28",
+ "initiative": "CM-RSI-067",
+ "title": "Can a search improve the way it searches?",
+ "category": "second_order",
+ "date": "2026-12-28",
+ "question": "Is a search better after its own ten settings were improved by search?",
+ "result": "Better than the first settings on new tasks, but random settings did as well.",
+ "status": "REPRODUCIBLE",
+ "raw_results": [
+  "results/rows.jsonl",
+  "results/archives.jsonl",
+  "results/improvers.json"
+ ],
+ "reproduce": [
+  "python3 analyse.py results",
+  "python3 recheck.py results",
+  "python3 -m unittest test_archive"
+ ],
+ "claims": [
+  {
+   "claim": "H3",
+   "file": "results/analysis.txt",
+   "contains": "+0.00359 [+0.00117, +0.00602]"
+  },
+  {
+   "claim": "random control did as well",
+   "file": "results/analysis.txt",
+   "contains": "archive, final improver vs archive, randomly changed improver: -0.00043"
+  },
+  {
+   "claim": "plan fixed first",
+   "file": "FROZEN_AT",
+   "contains": "2026-12-28T02:36:46Z"
+  }
+ ],
+ "negative_findings": [
+  "The archive did not beat greedy search on the main task.",
+  "Randomly changed settings did as well as the improved ones.",
+  "Two of three improver generations were rejected.",
+  "The second world failed after correction."
+ ],
+ "limitations": [
+  "One project planned, ran and checked it; nobody outside has repeated it.",
+  "Synthetic tasks made by the same project.",
+  "One improver line, ten settings, one kind of problem. Not the CAIN-42 engine.",
+  "The second check was written by the same project."
+ ],
+ "experiments": [
+  {
+   "id": "archive-h1",
+   "category": "evolution",
+   "question": "Archive better than greedy search?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.15 points [-0.46, +0.16]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "archive-h2",
+   "category": "evolution",
+   "question": "Archive better than random search?",
+   "outcome": "SUPPORTED",
+   "result": "+0.28 points [+0.06, +0.51]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "archive-h3",
+   "category": "second_order",
+   "question": "Improved improver better than the first, new tasks?",
+   "outcome": "SUPPORTED",
+   "result": "+0.36 points [+0.12, +0.60]; random settings did as well",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "archive-h4",
+   "category": "transfer",
+   "question": "The same in a world it never saw?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.27 points [+0.02, +0.52], p = 0.063 after correction",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}

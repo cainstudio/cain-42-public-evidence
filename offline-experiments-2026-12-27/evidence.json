@@ -1,0 +1,212 @@
+{
+ "source_revision": null,
+ "related": [
+  "learned-search-and-recursion"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "offline-experiments-2026-12-27",
+ "initiative": "CM-RSI-004 to CM-RSI-020",
+ "title": "Finished offline experiments",
+ "category": "first_order",
+ "date": "2026-12-27",
+ "question": "Which ways of learning, combining and choosing programs help a small search?",
+ "result": "A learned way of making programs helps a little and does not keep growing; most other ideas did not help.",
+ "status": "PARTIAL",
+ "raw_results": [
+  "data/causes_of_the_gain.csv",
+  "data/champion_memory_6_lines.csv",
+  "data/champion_memory_9_lines.csv",
+  "data/context_of_parts.csv",
+  "data/crossover_legal_children.csv",
+  "data/crossover_same_operator.csv",
+  "data/learned_way_8_generations.csv",
+  "data/part_effects_unseen_kinds.csv",
+  "data/research_strategy.csv",
+  "data/retention.csv",
+  "data/reused_parts_whole_engine.csv",
+  "data/room_choice_80_kinds.csv",
+  "data/room_ordering_first_scan.csv",
+  "data/room_ordering_second_scan.csv",
+  "data/teams_pilot.csv"
+ ],
+ "reproduce": [
+  "python3 -I offline-experiments-2026-12-27/check.py"
+ ],
+ "claims": [
+  {
+   "claim": "learned way helps",
+   "file": "README.md",
+   "contains": "+0.0038 [+0.0033, +0.0043]"
+  },
+  {
+   "claim": "growth not shown",
+   "file": "README.md",
+   "contains": "**not shown**"
+  },
+  {
+   "claim": "teams lost",
+   "file": "README.md",
+   "contains": "**no honest team won**"
+  }
+ ],
+ "negative_findings": [
+  "No growth over generations was shown.",
+  "A crossover with only legal programs was worse.",
+  "Two compared operators turned out to be the same one.",
+  "0 of 80 choice tasks leave room for improvement.",
+  "No honest team beat a single searcher."
+ ],
+ "limitations": [
+  "One project planned, ran and checked it; nobody outside has repeated it.",
+  "Synthetic tasks made by the same project.",
+  "The engine is private: the arithmetic can be repeated, the runs cannot. That is why the status is PARTIAL.",
+  "Offline engineering outside the approval path."
+ ],
+ "experiments": [
+  {
+   "id": "offline-learned-way",
+   "category": "first_order",
+   "question": "Does a learned way of making programs help on new kinds of tasks?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0038 [+0.0033, +0.0043], 60 lines",
+   "file": "data/learned_way_8_generations.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-growth",
+   "category": "generations",
+   "question": "Does that gain keep growing over generations?",
+   "outcome": "NOT_SHOWN",
+   "result": "generation 8 minus 4: +0.0004 [-0.0000, +0.0009]",
+   "file": "data/learned_way_8_generations.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-retention",
+   "category": "transfer",
+   "question": "Does the gain survive learning other tasks?",
+   "outcome": "SUPPORTED",
+   "result": "kept, +0.0001 [-0.0003, +0.0004]; the second learning added nothing, so no proof against forgetting",
+   "file": "data/retention.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-causes",
+   "category": "evolution",
+   "question": "Is the more frequent use of one part the main cause?",
+   "outcome": "CONTRADICTED",
+   "result": "at least half of the gain was predicted, a fifth was found",
+   "file": "data/causes_of_the_gain.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-legal-crossover",
+   "category": "negative",
+   "question": "Is a crossover with only legal programs better?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.0084 [-0.0155, -0.0013]",
+   "file": "data/crossover_legal_children.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-same-crossover",
+   "category": "negative",
+   "question": "Does keeping the structure help a crossover?",
+   "outcome": "INVALID",
+   "result": "both arms were the same operator",
+   "file": "data/crossover_same_operator.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-research-choice",
+   "category": "evolution",
+   "question": "Does choosing experiments by evidence beat a schedule?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0061 [+0.0028, +0.0094], below the 0.01 called worthwhile",
+   "file": "data/research_strategy.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-part-effects",
+   "category": "transfer",
+   "question": "Does a mechanism predict part effects on unseen kinds?",
+   "outcome": "NOT_SHOWN",
+   "result": "p = 0.25; far-reaching moves help on 12 of 12 kinds",
+   "file": "data/part_effects_unseen_kinds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-reuse-repair",
+   "category": "evolution",
+   "question": "Does the repaired reuse of parts improve the whole engine?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0007 [-0.0032, +0.0045]",
+   "file": "data/reused_parts_whole_engine.csv",
+   "exploratory": true
+  },
+  {
+   "id": "offline-part-context",
+   "category": "evolution",
+   "question": "Does judging parts by context help?",
+   "outcome": "NOT_SHOWN",
+   "result": "no gain shown",
+   "file": "data/context_of_parts.csv",
+   "exploratory": true
+  },
+  {
+   "id": "offline-teams",
+   "category": "evolution",
+   "question": "Do teams beat one searcher at equal compute?",
+   "outcome": "NOT_SHOWN",
+   "result": "silent team -0.0126; no honest team won",
+   "file": "data/teams_pilot.csv",
+   "exploratory": true
+  },
+  {
+   "id": "offline-champions-6",
+   "category": "evolution",
+   "question": "Does testing champions again help?",
+   "outcome": "DESCRIPTIVE",
+   "result": "+0.0291 [+0.0032, +0.0549], six lines, no plan",
+   "file": "data/champion_memory_6_lines.csv",
+   "exploratory": true
+  },
+  {
+   "id": "offline-champions-9",
+   "category": "negative",
+   "question": "Does the first lead of the new credit repeat?",
+   "outcome": "NOT_SHOWN",
+   "result": "all differences within the noise",
+   "file": "data/champion_memory_9_lines.csv",
+   "exploratory": true
+  },
+  {
+   "id": "offline-room-choice",
+   "category": "benchmark",
+   "question": "Do 80 kinds of choice tasks leave room to improve?",
+   "outcome": "CONTRADICTED",
+   "result": "0 of 80",
+   "file": "data/room_choice_80_kinds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-room-order-1",
+   "category": "benchmark",
+   "question": "Do ordering tasks leave room? First scan",
+   "outcome": "CONTRADICTED",
+   "result": "3 of 18, 9 needed",
+   "file": "data/room_ordering_first_scan.csv",
+   "exploratory": false
+  },
+  {
+   "id": "offline-room-order-2",
+   "category": "benchmark",
+   "question": "Do ordering tasks leave room? Second scan, new problems",
+   "outcome": "SUPPORTED",
+   "result": "13 of 18; a second chance after a failure",
+   "file": "data/room_ordering_second_scan.csv",
+   "exploratory": false
+  }
+ ]
+}

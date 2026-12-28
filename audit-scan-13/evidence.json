@@ -1,0 +1,69 @@
+{
+ "source_revision": null,
+ "related": [
+  "learned-search-and-recursion"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "audit-scan-13",
+ "initiative": "Scan 13",
+ "title": "External AI audit, Scan 13",
+ "category": "audit",
+ "date": "2026-12-25",
+ "question": "Do an AI auditor's fresh runs agree with our reports?",
+ "result": "QUALIFIED on every certificate; one recursion result was not confirmed.",
+ "status": "PARTIAL",
+ "raw_results": [
+  "ATTESTATION_R1_GOVERNED_LOOP_PR11.txt",
+  "ATTESTATION_R2_META_LEARNING_PR12.txt",
+  "ATTESTATION_R5_PUBLIC_CLAIMS_AND_OVERALL_RSI.txt"
+ ],
+ "reproduce": [
+  "openssl pkeyutl -verify, see the main README"
+ ],
+ "claims": [
+  {
+   "claim": "qualified",
+   "file": "README.md",
+   "contains": "QUALIFIED"
+  }
+ ],
+ "negative_findings": [
+  "Four ways around the approval check worked.",
+  "Recursive against random was not confirmed."
+ ],
+ "limitations": [
+  "An AI auditor working at our request.",
+  "Two certificates are withheld.",
+  "The audited code is private now."
+ ],
+ "experiments": [
+  {
+   "id": "scan13-r1",
+   "category": "closed_loop",
+   "question": "Governed loop",
+   "outcome": "DESCRIPTIVE",
+   "result": "QUALIFIED",
+   "file": "ATTESTATION_R1_GOVERNED_LOOP_PR11.txt",
+   "exploratory": false
+  },
+  {
+   "id": "scan13-r2",
+   "category": "second_order",
+   "question": "Learned search and recursion",
+   "outcome": "DESCRIPTIVE",
+   "result": "QUALIFIED; one result not confirmed",
+   "file": "ATTESTATION_R2_META_LEARNING_PR12.txt",
+   "exploratory": false
+  },
+  {
+   "id": "scan13-r5",
+   "category": "audit",
+   "question": "Public claims",
+   "outcome": "DESCRIPTIVE",
+   "result": "QUALIFIED",
+   "file": "ATTESTATION_R5_PUBLIC_CLAIMS_AND_OVERALL_RSI.txt",
+   "exploratory": false
+  }
+ ]
+}

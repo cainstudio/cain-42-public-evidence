@@ -1,0 +1,505 @@
+{
+ "schema": "cain-studio.evidence-registry.v1",
+ "packages": [
+  {
+   "folder": "generation-history-2026-12-28",
+   "id": "generation-history-2026-12-28",
+   "initiative": "CM-RSI-072",
+   "title": "3,584 generations, counted and checked",
+   "category": "generations",
+   "date": "2026-12-28",
+   "status": "REPRODUCIBLE",
+   "result": "3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I verify_generations.py",
+    "python3 -B test_verify_generations.py"
+   ],
+   "limitations": [
+    "One company planned, ran and checked it; nobody outside has repeated it.",
+    "The complete records with the invented programs are private, so a fingerprint cannot be compared with its content.",
+    "Only the campaign approvals are signed, not each ledger entry; the key was on the machine that ran the campaigns.",
+    "Synthetic tasks made by the same company."
+   ],
+   "negative_findings": [
+    "The improvements do not compound: after the first one, the chance of another falls from 48% to 5% per generation.",
+    "Inherited knowledge brought no measurable advantage in Stage 13.",
+    "29 adopted programs were not better on held-out tasks.",
+    "G13 and G14 of the main line were worse than their parents.",
+    "96 generations left only a fingerprint."
+   ],
+   "related": [
+    "learned-search-and-recursion"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "generations-improve",
+     "category": "first_order",
+     "question": "Do generations improve the score on held-out tasks?",
+     "outcome": "SUPPORTED",
+     "result": "477 of 3,024 did; final score +0.086 [+0.074, +0.099] over the start in Stage 13",
+     "file": "data/held_out_scores.csv",
+     "exploratory": true
+    },
+    {
+     "id": "generations-compound",
+     "category": "generations",
+     "question": "Do improvements compound over generations?",
+     "outcome": "CONTRADICTED",
+     "result": "chance of another improvement 0.054 against 0.476 before the first; plateau",
+     "file": "data/held_out_scores.csv",
+     "exploratory": true
+    },
+    {
+     "id": "generations-again",
+     "category": "generations",
+     "question": "Do lineages improve again after inheriting an improvement?",
+     "outcome": "SUPPORTED",
+     "result": "111 generations did, with gains about a third as large",
+     "file": "data/held_out_scores.csv",
+     "exploratory": true
+    },
+    {
+     "id": "generations-inherited-knowledge",
+     "category": "second_order",
+     "question": "Does inherited knowledge raise the number of improvement cycles? (Stage 13, planned)",
+     "outcome": "NOT_SHOWN",
+     "result": "difference 0.0, p = 0.54; final score +0.001 [-0.004, +0.005]",
+     "file": "data/generations.csv",
+     "exploratory": false
+    },
+    {
+     "id": "generations-ledger",
+     "category": "governance",
+     "question": "Is every generation of Stages 12 and 13 in the ledger of its signed campaign approval?",
+     "outcome": "SUPPORTED",
+     "result": "2,704 of 2,704; 96 further entries have no kept record",
+     "file": "data/stage13_ledger.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "9784bf9db8ec33bae649c76de5914cf3010079622ed62c6eb793b7c23fc55407",
+   "outside_replications": 0
+  },
+  {
+   "folder": "archive-study-2026-12-28",
+   "id": "archive-study-2026-12-28",
+   "initiative": "CM-RSI-067",
+   "title": "Can a search improve the way it searches?",
+   "category": "second_order",
+   "date": "2026-12-28",
+   "status": "REPRODUCIBLE",
+   "result": "Better than the first settings on new tasks, but random settings did as well.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 analyse.py results",
+    "python3 recheck.py results",
+    "python3 -m unittest test_archive"
+   ],
+   "limitations": [
+    "One project planned, ran and checked it; nobody outside has repeated it.",
+    "Synthetic tasks made by the same project.",
+    "One improver line, ten settings, one kind of problem. Not the CAIN-42 engine.",
+    "The second check was written by the same project."
+   ],
+   "negative_findings": [
+    "The archive did not beat greedy search on the main task.",
+    "Randomly changed settings did as well as the improved ones.",
+    "Two of three improver generations were rejected.",
+    "The second world failed after correction."
+   ],
+   "related": [],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "archive-h1",
+     "category": "evolution",
+     "question": "Archive better than greedy search?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.15 points [-0.46, +0.16]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "archive-h2",
+     "category": "evolution",
+     "question": "Archive better than random search?",
+     "outcome": "SUPPORTED",
+     "result": "+0.28 points [+0.06, +0.51]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "archive-h3",
+     "category": "second_order",
+     "question": "Improved improver better than the first, new tasks?",
+     "outcome": "SUPPORTED",
+     "result": "+0.36 points [+0.12, +0.60]; random settings did as well",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "archive-h4",
+     "category": "transfer",
+     "question": "The same in a world it never saw?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.27 points [+0.02, +0.52], p = 0.063 after correction",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "4991aa0eaffeb295710d9c8d9e3084c478d545c2a56c795fee4b49cf08626e06",
+   "outside_replications": 0
+  },
+  {
+   "folder": "offline-experiments-2026-12-27",
+   "id": "offline-experiments-2026-12-27",
+   "initiative": "CM-RSI-004 to CM-RSI-020",
+   "title": "Finished offline experiments",
+   "category": "first_order",
+   "date": "2026-12-27",
+   "status": "PARTIAL",
+   "result": "A learned way of making programs helps a little and does not keep growing; most other ideas did not help.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I offline-experiments-2026-12-27/check.py"
+   ],
+   "limitations": [
+    "One project planned, ran and checked it; nobody outside has repeated it.",
+    "Synthetic tasks made by the same project.",
+    "The engine is private: the arithmetic can be repeated, the runs cannot. That is why the status is PARTIAL.",
+    "Offline engineering outside the approval path."
+   ],
+   "negative_findings": [
+    "No growth over generations was shown.",
+    "A crossover with only legal programs was worse.",
+    "Two compared operators turned out to be the same one.",
+    "0 of 80 choice tasks leave room for improvement.",
+    "No honest team beat a single searcher."
+   ],
+   "related": [
+    "learned-search-and-recursion"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "offline-learned-way",
+     "category": "first_order",
+     "question": "Does a learned way of making programs help on new kinds of tasks?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0038 [+0.0033, +0.0043], 60 lines",
+     "file": "data/learned_way_8_generations.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-growth",
+     "category": "generations",
+     "question": "Does that gain keep growing over generations?",
+     "outcome": "NOT_SHOWN",
+     "result": "generation 8 minus 4: +0.0004 [-0.0000, +0.0009]",
+     "file": "data/learned_way_8_generations.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-retention",
+     "category": "transfer",
+     "question": "Does the gain survive learning other tasks?",
+     "outcome": "SUPPORTED",
+     "result": "kept, +0.0001 [-0.0003, +0.0004]; the second learning added nothing, so no proof against forgetting",
+     "file": "data/retention.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-causes",
+     "category": "evolution",
+     "question": "Is the more frequent use of one part the main cause?",
+     "outcome": "CONTRADICTED",
+     "result": "at least half of the gain was predicted, a fifth was found",
+     "file": "data/causes_of_the_gain.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-legal-crossover",
+     "category": "negative",
+     "question": "Is a crossover with only legal programs better?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.0084 [-0.0155, -0.0013]",
+     "file": "data/crossover_legal_children.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-same-crossover",
+     "category": "negative",
+     "question": "Does keeping the structure help a crossover?",
+     "outcome": "INVALID",
+     "result": "both arms were the same operator",
+     "file": "data/crossover_same_operator.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-research-choice",
+     "category": "evolution",
+     "question": "Does choosing experiments by evidence beat a schedule?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0061 [+0.0028, +0.0094], below the 0.01 called worthwhile",
+     "file": "data/research_strategy.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-part-effects",
+     "category": "transfer",
+     "question": "Does a mechanism predict part effects on unseen kinds?",
+     "outcome": "NOT_SHOWN",
+     "result": "p = 0.25; far-reaching moves help on 12 of 12 kinds",
+     "file": "data/part_effects_unseen_kinds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-reuse-repair",
+     "category": "evolution",
+     "question": "Does the repaired reuse of parts improve the whole engine?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0007 [-0.0032, +0.0045]",
+     "file": "data/reused_parts_whole_engine.csv",
+     "exploratory": true
+    },
+    {
+     "id": "offline-part-context",
+     "category": "evolution",
+     "question": "Does judging parts by context help?",
+     "outcome": "NOT_SHOWN",
+     "result": "no gain shown",
+     "file": "data/context_of_parts.csv",
+     "exploratory": true
+    },
+    {
+     "id": "offline-teams",
+     "category": "evolution",
+     "question": "Do teams beat one searcher at equal compute?",
+     "outcome": "NOT_SHOWN",
+     "result": "silent team -0.0126; no honest team won",
+     "file": "data/teams_pilot.csv",
+     "exploratory": true
+    },
+    {
+     "id": "offline-champions-6",
+     "category": "evolution",
+     "question": "Does testing champions again help?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+0.0291 [+0.0032, +0.0549], six lines, no plan",
+     "file": "data/champion_memory_6_lines.csv",
+     "exploratory": true
+    },
+    {
+     "id": "offline-champions-9",
+     "category": "negative",
+     "question": "Does the first lead of the new credit repeat?",
+     "outcome": "NOT_SHOWN",
+     "result": "all differences within the noise",
+     "file": "data/champion_memory_9_lines.csv",
+     "exploratory": true
+    },
+    {
+     "id": "offline-room-choice",
+     "category": "benchmark",
+     "question": "Do 80 kinds of choice tasks leave room to improve?",
+     "outcome": "CONTRADICTED",
+     "result": "0 of 80",
+     "file": "data/room_choice_80_kinds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-room-order-1",
+     "category": "benchmark",
+     "question": "Do ordering tasks leave room? First scan",
+     "outcome": "CONTRADICTED",
+     "result": "3 of 18, 9 needed",
+     "file": "data/room_ordering_first_scan.csv",
+     "exploratory": false
+    },
+    {
+     "id": "offline-room-order-2",
+     "category": "benchmark",
+     "question": "Do ordering tasks leave room? Second scan, new problems",
+     "outcome": "SUPPORTED",
+     "result": "13 of 18; a second chance after a failure",
+     "file": "data/room_ordering_second_scan.csv",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "1d4f140fc903ff40cd09bcb99fa6467a59a1c2338bb42b4cf2484eba00386a55",
+   "outside_replications": 0
+  },
+  {
+   "folder": "data",
+   "id": "learned-search-and-recursion",
+   "initiative": "Stages 20.33 to 20.37",
+   "title": "Learned search, recursion, five generations",
+   "category": "second_order",
+   "date": "2026-12-26",
+   "status": "PARTIAL",
+   "result": "The learned search does at equal compute; for the improver it is not shown.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One project planned, ran and checked it; nobody outside has repeated it.",
+    "Synthetic tasks made by the same project.",
+    "The engine is private: arithmetic only. Exploratory, 5 and 16 lineages."
+   ],
+   "negative_findings": [
+    "Recursion was not better than a fixed improver.",
+    "Twice the compute helps more than learning.",
+    "Worse on an unseen kind of task.",
+    "The comparison of four searches could not answer its question."
+   ],
+   "related": [],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "engine-learned-search",
+     "category": "first_order",
+     "question": "Learned search better than the original at equal compute?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0186 [+0.0139, +0.0233]",
+     "file": "learned_search.csv",
+     "exploratory": true
+    },
+    {
+     "id": "engine-recursion",
+     "category": "second_order",
+     "question": "Improver that improves itself better than a fixed one?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0018 [-0.0008, +0.0044], 16 lineages",
+     "file": "recursion.csv",
+     "exploratory": true
+    },
+    {
+     "id": "engine-first-unseen",
+     "category": "transfer",
+     "question": "Does stored knowledge help on an unseen kind?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.0141 [-0.0257, -0.0025]",
+     "file": "first_engine.csv",
+     "exploratory": true
+    },
+    {
+     "id": "engine-five-generations",
+     "category": "generations",
+     "question": "Steady improvement over five generations?",
+     "outcome": "NOT_SHOWN",
+     "result": "0.497, 0.579, 0.660, then 0.616; one seed",
+     "file": "five_generation_pilot.csv",
+     "exploratory": true
+    },
+    {
+     "id": "engine-four-searches",
+     "category": "second_order",
+     "question": "Does a search that changes its inventing find more?",
+     "outcome": "INVALID",
+     "result": "both kinds of task were unsuitable",
+     "file": "five_seed_comparison.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "0dc7f0e90240d622db966a0570ae3ec671a44827ad02d3ab60b2c2a02788020b",
+   "outside_replications": 0
+  },
+  {
+   "folder": "adoption-rule",
+   "id": "adoption-rule-v3",
+   "initiative": "Stage 20.37",
+   "title": "The stricter adoption rule",
+   "category": "governance",
+   "date": "2026-12-26",
+   "status": "LOCALLY_TESTED",
+   "result": "Worse champions fell from 54.3% to 3.0% in simulation; that number cannot be checked here.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -m pytest adoption-rule"
+   ],
+   "limitations": [
+    "The rule is one part; the approval path is private.",
+    "Tested by its authors."
+   ],
+   "negative_findings": [
+    "More real gains stay undecided."
+   ],
+   "related": [],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "adoption-rule-tests",
+     "category": "governance",
+     "question": "Does the rule keep the champion when the gain is unclear?",
+     "outcome": "SUPPORTED",
+     "result": "its own tests pass",
+     "file": "test_champion_policy.py",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "17c020f237128d9385f5a6ea777ff234134ccfe404213d8d837f16c695f057eb",
+   "outside_replications": 0
+  },
+  {
+   "folder": "audit-scan-13",
+   "id": "audit-scan-13",
+   "initiative": "Scan 13",
+   "title": "External AI audit, Scan 13",
+   "category": "audit",
+   "date": "2026-12-25",
+   "status": "PARTIAL",
+   "result": "QUALIFIED on every certificate; one recursion result was not confirmed.",
+   "source_revision": null,
+   "reproduce": [
+    "openssl pkeyutl -verify, see the main README"
+   ],
+   "limitations": [
+    "An AI auditor working at our request.",
+    "Two certificates are withheld.",
+    "The audited code is private now."
+   ],
+   "negative_findings": [
+    "Four ways around the approval check worked.",
+    "Recursive against random was not confirmed."
+   ],
+   "related": [
+    "learned-search-and-recursion"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "scan13-r1",
+     "category": "closed_loop",
+     "question": "Governed loop",
+     "outcome": "DESCRIPTIVE",
+     "result": "QUALIFIED",
+     "file": "ATTESTATION_R1_GOVERNED_LOOP_PR11.txt",
+     "exploratory": false
+    },
+    {
+     "id": "scan13-r2",
+     "category": "second_order",
+     "question": "Learned search and recursion",
+     "outcome": "DESCRIPTIVE",
+     "result": "QUALIFIED; one result not confirmed",
+     "file": "ATTESTATION_R2_META_LEARNING_PR12.txt",
+     "exploratory": false
+    },
+    {
+     "id": "scan13-r5",
+     "category": "audit",
+     "question": "Public claims",
+     "outcome": "DESCRIPTIVE",
+     "result": "QUALIFIED",
+     "file": "ATTESTATION_R5_PUBLIC_CLAIMS_AND_OVERALL_RSI.txt",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "c759824aa1c0c9b82fcb67800c5491ec0c1a3a538b8f310906734eeabf61b6ea",
+   "outside_replications": 0
+  }
+ ]
+}

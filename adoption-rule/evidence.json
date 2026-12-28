@@ -1,0 +1,45 @@
+{
+ "source_revision": null,
+ "related": [],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "adoption-rule-v3",
+ "initiative": "Stage 20.37",
+ "title": "The stricter adoption rule",
+ "category": "governance",
+ "date": "2026-12-26",
+ "question": "Can the rule be fooled by chance?",
+ "result": "Worse champions fell from 54.3% to 3.0% in simulation; that number cannot be checked here.",
+ "status": "LOCALLY_TESTED",
+ "raw_results": [
+  "test_champion_policy.py"
+ ],
+ "reproduce": [
+  "python3 -m pytest adoption-rule"
+ ],
+ "claims": [
+  {
+   "claim": "simulation",
+   "file": "README.md",
+   "contains": "3.0%"
+  }
+ ],
+ "negative_findings": [
+  "More real gains stay undecided."
+ ],
+ "limitations": [
+  "The rule is one part; the approval path is private.",
+  "Tested by its authors."
+ ],
+ "experiments": [
+  {
+   "id": "adoption-rule-tests",
+   "category": "governance",
+   "question": "Does the rule keep the champion when the gain is unclear?",
+   "outcome": "SUPPORTED",
+   "result": "its own tests pass",
+   "file": "test_champion_policy.py",
+   "exploratory": false
+  }
+ ]
+}

@@ -1,11 +1,38 @@
-# CAIN-42 RSI-X: public evidence
+# FIRME AI RSI 2027: public evidence of CAIN-42 RSI-X
 
-CAIN-42 is an experimental research platform for governed recursive self-improvement, by FIRME AI Corporation. It invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks; self-improvement of the process has not been shown.
-This repository holds results that anyone can check. The engine source code is private and is not here.
+**FIRME AI Corporation. CAIN-42: governed AI research and experimental recursive self-improvement system.**
+*Building the governance infrastructure for recursive self-improvement.*
 
-**Status:** recursive self-improvement: EXPERIMENTAL. AGI: NOT ESTABLISHED. Independent scientific replications: 0.
+CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks; self-improvement of the process has not been shown.
+This repository holds results that anyone can check, failures included. The engine source code is private and is not here.
 
-## New on 28 December 2026: raw results of finished experiments
+**Status:** recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. Independent external replications: 0.
+
+## New on 28 December 2026: 3,584 generations, counted and checked
+[Every generation we could identify](generation-history-2026-12-28), with its parent, fingerprint and result, and a check program that needs nothing but Python.
+**477 of 3,024 scored generations improved on tasks kept aside; 111 of them improved again after inheriting an improvement. The improvements do not compound:** after the first one, the next is about nine times less likely.
+
+## The most public RSI evidence we found on GitHub
+**15,175 evidence files in cainstudio's public repositories; none of the 276 other RSI and agent projects we counted had more** (28 December 2026). [The count, its method and its limits](github-evidence-count): a whole account is compared with single repositories, and files are recognised by name and type. More files is not stronger evidence.
+
+## Find it
+| What | Where | Status |
+|---|---|---|
+| Every experiment and its outcome | [registry](REGISTRY.md) | recalculated by [check_evidence.py](check_evidence.py) |
+| Fifteen measures, no ranking | [scoreboard](SCOREBOARD.md) | |
+| Generations and their family tree | [generation history](generation-history-2026-12-28) | REPRODUCIBLE |
+| Does improvement compound? | [generation history](generation-history-2026-12-28#does-it-compound) | NOT ESTABLISHED, evidence against |
+| First-order results | [results below](#results), [offline experiments](offline-experiments-2026-12-27) | PARTIAL |
+| Second-order results | [open study](archive-study-2026-12-28), [recursion below](#results) | NOT ESTABLISHED |
+| Transfer to new tasks | [registry](REGISTRY.md) | mixed, once negative |
+| Closed loop and governance | [adoption rule](adoption-rule), [Scan 13, R1](audit-scan-13) | PARTIAL |
+| Security review | [Scan 13](#external-ai-audit-scan-13-25-december-2026) | PARTIAL: four ways around the check worked |
+| Outside benchmarks | none valid yet | NOT ESTABLISHED |
+| Outside replications | none yet; [run our checks](REGISTRY.md) and open an issue | 0 |
+| Failures | rows "NOT SHOWN", "CONTRADICTED" and "INVALID" in the [registry](REGISTRY.md) | |
+| Who was first? | [prior work](PRIOR_WORK.md): others were earlier | |
+
+## Also from 28 December 2026
 - [Can a search improve the way it searches?](archive-study-2026-12-28) A small open study: plan, code and all raw results. The improved search beat the first one on new tasks, but a randomly changed one did as well.
 - [15 finished offline experiments and scans](offline-experiments-2026-12-27): score tables with a check program. A learned way of making programs helps a little and does not keep growing; the failures are included.
 
