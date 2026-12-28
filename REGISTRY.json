@@ -247,6 +247,87 @@
    "outside_replications": 0
   },
   {
+   "folder": "feedback-study-2026-12-28",
+   "id": "feedback-study-2026-12-28",
+   "initiative": "CM-RSI-075",
+   "title": "Does what one cycle learned help the next?",
+   "category": "evolution",
+   "date": "2026-12-28",
+   "status": "REPRODUCIBLE",
+   "result": "Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 analyse.py results",
+    "python3 recheck.py feedback .",
+    "python3 -m unittest test_cycles"
+   ],
+   "limitations": [
+    "One project planned, ran and checked it; nobody outside has repeated it.",
+    "Synthetic tasks made by the same project, one kind of problem.",
+    "Not the CAIN-42 engine; not second-order improvement."
+   ],
+   "negative_findings": [
+    "Learning which kinds of change work did not help.",
+    "The advantage was largest in cycle 5 and smaller afterwards.",
+    "In one of the two foreign worlds the memory brought no clear gain.",
+    "One long search with the same total compute did at least as well (looked at afterwards, other tasks)."
+   ],
+   "related": [
+    "scaling-study-2026-12-28",
+    "improver-lines-2026-12-28"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "feedback-f1",
+     "category": "evolution",
+     "question": "Do checked findings help later cycles?",
+     "outcome": "SUPPORTED",
+     "result": "+1.10 points [+0.98, +1.22], 59 of 60 lines",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f2",
+     "category": "evolution",
+     "question": "Is it the evidence and not only starting material?",
+     "outcome": "SUPPORTED",
+     "result": "+0.74 points [+0.58, +0.89], 55 of 60 lines",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f3",
+     "category": "evolution",
+     "question": "Does the advantage grow from cycles 2-4 to 6-8?",
+     "outcome": "SUPPORTED",
+     "result": "+0.31 points [+0.10, +0.53]; largest in cycle 5",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f4",
+     "category": "evolution",
+     "question": "Does learning which kinds of change work help?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.09 points [-0.21, +0.03]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f5",
+     "category": "transfer",
+     "question": "Do checked findings help a new search in foreign worlds?",
+     "outcome": "SUPPORTED",
+     "result": "+0.59 points [+0.46, +0.71]; nearly all from one of two worlds",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "0a1fb1138e498ad4425a1876a66623c8aec69f5d461606cd61b8775d9a18473c",
+   "outside_replications": 0
+  },
+  {
    "folder": "archive-study-2026-12-28",
    "id": "archive-study-2026-12-28",
    "initiative": "CM-RSI-067",

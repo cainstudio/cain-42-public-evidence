@@ -44,6 +44,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 | Who was first? | [prior work](PRIOR_WORK.md): others were earlier | |
 
 ## Also from 28 December 2026
+- [Does what one cycle learned help the next?](feedback-study-2026-12-28) 60 lines of eight cycles, plan fixed first. **Yes: checked findings helped on 59 of 60 lines** against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help, so this is not second-order improvement.
 - [What does more compute buy?](scaling-study-2026-12-28) 60 tasks, plan fixed first. More compute helped every time at home, by less each time. **The results did not carry over** to worlds the search never saw.
 - [Does the improver itself get better?](improver-lines-2026-12-28) Twelve separate lines, plan fixed first. **Not shown:** small gains that could be chance; doubling the compute helped far more.
 - [Can a search improve the way it searches?](archive-study-2026-12-28) A small open study: plan, code and all raw results. The improved search beat the first one on new tasks, but a randomly changed one did as well.

@@ -172,6 +172,28 @@
     "python3 scaling-study-2026-12-28/recheck.py scaling scaling-study-2026-12-28"
    ],
    "limit": "-11.38 points [-15.41, -7.80] against best fit, a simple known rule"
+  },
+  {
+   "id": "C17",
+   "claim": "Checked findings from earlier cycles make later cycles better (open study)",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "feedback-study-2026-12-28/README.md",
+   "check": [
+    "python3 feedback-study-2026-12-28/recheck.py feedback feedback-study-2026-12-28"
+   ],
+   "limit": "+0.74 points against a memory that ignores results; knowledge is passed on, not a better way of learning"
+  },
+  {
+   "id": "C18",
+   "claim": "Learning which kinds of change work makes the search better (open study)",
+   "level": "TESTED",
+   "outcome": "NOT SHOWN",
+   "evidence": "feedback-study-2026-12-28/README.md",
+   "check": [
+    "python3 feedback-study-2026-12-28/recheck.py feedback feedback-study-2026-12-28"
+   ],
+   "limit": "-0.09 points [-0.21, +0.03]"
   }
  ]
 }

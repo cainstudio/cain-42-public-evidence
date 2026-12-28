@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [What does more compute buy?](scaling-study-2026-12-28) |
-| Its result | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
+| Newest experiment | [Does what one cycle learned help the next?](feedback-study-2026-12-28) |
+| Its result | Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -70,6 +70,10 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - 29 adopted programs were not better on held-out tasks. ([generation-history-2026-12-28](generation-history-2026-12-28))
 - G13 and G14 of the main line were worse than their parents. ([generation-history-2026-12-28](generation-history-2026-12-28))
 - 96 generations left only a fingerprint. ([generation-history-2026-12-28](generation-history-2026-12-28))
+- Learning which kinds of change work did not help. ([feedback-study-2026-12-28](feedback-study-2026-12-28))
+- The advantage was largest in cycle 5 and smaller afterwards. ([feedback-study-2026-12-28](feedback-study-2026-12-28))
+- In one of the two foreign worlds the memory brought no clear gain. ([feedback-study-2026-12-28](feedback-study-2026-12-28))
+- One long search with the same total compute did at least as well (looked at afterwards, other tasks). ([feedback-study-2026-12-28](feedback-study-2026-12-28))
 - The archive did not beat greedy search on the main task. ([archive-study-2026-12-28](archive-study-2026-12-28))
 - Randomly changed settings did as well as the improved ones. ([archive-study-2026-12-28](archive-study-2026-12-28))
 - Two of three improver generations were rejected. ([archive-study-2026-12-28](archive-study-2026-12-28))

@@ -7,6 +7,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
 | [3,584 generations, counted and checked](generation-history-2026-12-28) | 2026-12-28 | generations, exploratory | REPRODUCIBLE | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
+| [Does what one cycle learned help the next?](feedback-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help. |
 | [Can a search improve the way it searches?](archive-study-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Better than the first settings on new tasks, but random settings did as well. |
 | [Finished offline experiments](offline-experiments-2026-12-27) | 2026-12-27 | first order | PARTIAL | A learned way of making programs helps a little and does not keep growing; most other ideas did not help. |
 | [Learned search, recursion, five generations](data) | 2026-12-26 | second order, exploratory | PARTIAL | The learned search does at equal compute; for the improver it is not shown. |
@@ -32,6 +33,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do lineages improve again after inheriting an improvement? | generations, exploratory | **SUPPORTED** | 111 generations did, with gains about a third as large | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
 | Does inherited knowledge raise the number of improvement cycles? (Stage 13, planned) | second order | **NOT SHOWN** | difference 0.0, p = 0.54; final score +0.001 [-0.004, +0.005] | [generations.csv](generation-history-2026-12-28/data/generations.csv) |
 | Is every generation of Stages 12 and 13 in the ledger of its signed campaign approval? | governance | **SUPPORTED** | 2,704 of 2,704; 96 further entries have no kept record | [stage13_ledger.jsonl](generation-history-2026-12-28/data/stage13_ledger.jsonl) |
+| Do checked findings help later cycles? | evolution | **SUPPORTED** | +1.10 points [+0.98, +1.22], 59 of 60 lines | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Is it the evidence and not only starting material? | evolution | **SUPPORTED** | +0.74 points [+0.58, +0.89], 55 of 60 lines | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Does the advantage grow from cycles 2-4 to 6-8? | evolution | **SUPPORTED** | +0.31 points [+0.10, +0.53]; largest in cycle 5 | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Does learning which kinds of change work help? | evolution | **NOT SHOWN** | -0.09 points [-0.21, +0.03] | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Do checked findings help a new search in foreign worlds? | transfer | **SUPPORTED** | +0.59 points [+0.46, +0.71]; nearly all from one of two worlds | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
 | Archive better than greedy search? | evolution | **NOT SHOWN** | -0.15 points [-0.46, +0.16] | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
 | Archive better than random search? | evolution | **SUPPORTED** | +0.28 points [+0.06, +0.51] | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
 | Improved improver better than the first, new tasks? | second order | **SUPPORTED** | +0.36 points [+0.12, +0.60]; random settings did as well | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
@@ -67,32 +73,32 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 9 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 16 |
-| SUPPORTED | 13 |
+| NOT SHOWN | 17 |
+| SUPPORTED | 17 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 3 |
 | closed loop | 1 |
-| evolution | 12 |
+| evolution | 16 |
 | first order | 3 |
 | generations | 5 |
 | governance | 2 |
 | negative | 3 |
 | second order | 7 |
-| transfer | 7 |
+| transfer | 8 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 4 |
+| REPRODUCIBLE | 5 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| evolution | 1 |
+| evolution | 2 |
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |

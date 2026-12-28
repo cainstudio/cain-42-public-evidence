@@ -1,0 +1,120 @@
+{
+ "source_revision": null,
+ "related": [
+  "scaling-study-2026-12-28",
+  "improver-lines-2026-12-28"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "feedback-study-2026-12-28",
+ "initiative": "CM-RSI-075",
+ "title": "Does what one cycle learned help the next?",
+ "category": "evolution",
+ "date": "2026-12-28",
+ "question": "Does what one research cycle found out make the next cycles better?",
+ "result": "Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help.",
+ "status": "REPRODUCIBLE",
+ "raw_results": [
+  "results/rows.jsonl"
+ ],
+ "reproduce": [
+  "python3 analyse.py results",
+  "python3 recheck.py feedback .",
+  "python3 -m unittest test_cycles"
+ ],
+ "claims": [
+  {
+   "claim": "F1",
+   "file": "results/analysis.txt",
+   "contains": "mean +1.102 [+0.976, +1.223]"
+  },
+  {
+   "claim": "F2",
+   "file": "results/analysis.txt",
+   "contains": "mean +0.741 [+0.582, +0.893]"
+  },
+  {
+   "claim": "F3",
+   "file": "results/analysis.txt",
+   "contains": "mean +0.313 [+0.100, +0.529]"
+  },
+  {
+   "claim": "F4",
+   "file": "results/analysis.txt",
+   "contains": "mean -0.090 [-0.206, +0.026]"
+  },
+  {
+   "claim": "F5",
+   "file": "results/analysis.txt",
+   "contains": "mean +0.588 [+0.464, +0.712]"
+  },
+  {
+   "claim": "second check",
+   "file": "results/recheck.txt",
+   "contains": "planned numbers different: 0"
+  },
+  {
+   "claim": "plan fixed first",
+   "file": "FROZEN_AT",
+   "contains": "2026-12-28T11:25:34Z"
+  }
+ ],
+ "negative_findings": [
+  "Learning which kinds of change work did not help.",
+  "The advantage was largest in cycle 5 and smaller afterwards.",
+  "In one of the two foreign worlds the memory brought no clear gain.",
+  "One long search with the same total compute did at least as well (looked at afterwards, other tasks)."
+ ],
+ "limitations": [
+  "One project planned, ran and checked it; nobody outside has repeated it.",
+  "Synthetic tasks made by the same project, one kind of problem.",
+  "Not the CAIN-42 engine; not second-order improvement."
+ ],
+ "experiments": [
+  {
+   "id": "feedback-f1",
+   "category": "evolution",
+   "question": "Do checked findings help later cycles?",
+   "outcome": "SUPPORTED",
+   "result": "+1.10 points [+0.98, +1.22], 59 of 60 lines",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "feedback-f2",
+   "category": "evolution",
+   "question": "Is it the evidence and not only starting material?",
+   "outcome": "SUPPORTED",
+   "result": "+0.74 points [+0.58, +0.89], 55 of 60 lines",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "feedback-f3",
+   "category": "evolution",
+   "question": "Does the advantage grow from cycles 2-4 to 6-8?",
+   "outcome": "SUPPORTED",
+   "result": "+0.31 points [+0.10, +0.53]; largest in cycle 5",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "feedback-f4",
+   "category": "evolution",
+   "question": "Does learning which kinds of change work help?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.09 points [-0.21, +0.03]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "feedback-f5",
+   "category": "transfer",
+   "question": "Do checked findings help a new search in foreign worlds?",
+   "outcome": "SUPPORTED",
+   "result": "+0.59 points [+0.46, +0.71]; nearly all from one of two worlds",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}
