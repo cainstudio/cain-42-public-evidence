@@ -5,7 +5,7 @@
 Status on 28 December 2026: RSI: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. Independent external replications: 0.
 
 ## Facts that can be quoted
-- Public evidence files: 15,175 in the public repositories of cainstudio. Among 276 other RSI and agent projects counted on 28 December 2026, none had more. A whole account was compared with single repositories; files were recognised by name and type; quantity is not quality. Source: github-evidence-count/README.md
+- Public evidence files: 13,307 in cainstudio's public repositories about RSI, the most among 267 GitHub accounts counted on 28 December 2026. Counting whole accounts, cainstudio is second (15,213) after SalesforceAIResearch (15,510). Repositories were recognised as RSI by keywords, files by name and type; quantity is not quality. Source: github-evidence-count/README.md
 - Generations: 3,584 different generations identified, 3,472 of them linked by fingerprint; 477 of 3,024 scored generations improved on held-out tasks; 111 improved again after inheriting an improvement. The improvements do not compound. Source: generation-history-2026-12-28/README.md
 - First-order improvement: at equal compute, a learned search beat the original by +0.0186 [+0.0139, +0.0233] on CAIN's own synthetic tasks. Doubling the compute helped more. Source: README.md
 - Not first: earlier public self-improvement loops exist (STOP, Goedel Agent, SICA, Darwin Goedel Machine). Source: PRIOR_WORK.md
@@ -13,6 +13,9 @@ Status on 28 December 2026: RSI: EXPERIMENTAL. Second-order improvement: NOT EST
 ## Files
 - [Front page](README.md): results and how to check them
 - [Registry](REGISTRY.md): every experiment with its outcome; machine-readable: REGISTRY.json
+- [Status](SUPERORGANISM_STATUS.md): current answers, five gates, open audit findings, failures
+- [Claim registry](CLAIM_REGISTRY.md): each claim with level, outcome, evidence and check; machine-readable: status/claims.json
+- [Repository map](FIRME_AI_REPOSITORY_MAP.md): 795 public repositories by group; machine-readable: status/repositories.json
 - [Scoreboard](SCOREBOARD.md): fifteen measures without a ranking
 - [Generation history](generation-history-2026-12-28/README.md): data, ledgers and a check program
 - [Count of public RSI evidence](github-evidence-count/README.md): method, limits and script

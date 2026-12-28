@@ -8,12 +8,21 @@ This repository holds results that anyone can check, failures included. The engi
 
 **Status:** recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. Independent external replications: 0.
 
+## Start here
+| You want to know | Page |
+|---|---|
+| Where does the research stand, failures and open audit findings included? | **[Status](SUPERORGANISM_STATUS.md)** |
+| What exactly do we claim, and how do I check it? | **[Claim registry](CLAIM_REGISTRY.md)** |
+| Which of our 795 public repositories holds what? | **[Repository map](FIRME_AI_REPOSITORY_MAP.md)** |
+
+These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
+
 ## New on 28 December 2026: 3,584 generations, counted and checked
 [Every generation we could identify](generation-history-2026-12-28), with its parent, fingerprint and result, and a check program that needs nothing but Python.
 **477 of 3,024 scored generations improved on tasks kept aside; 111 of them improved again after inheriting an improvement. The improvements do not compound:** after the first one, the next is about nine times less likely.
 
 ## The most public RSI evidence we found on GitHub
-**15,175 evidence files in cainstudio's public repositories; none of the 276 other RSI and agent projects we counted had more** (28 December 2026). [The count, its method and its limits](github-evidence-count): a whole account is compared with single repositories, and files are recognised by name and type. More files is not stronger evidence.
+**13,307 evidence files in cainstudio's public repositories about RSI, the most among 267 accounts we counted** (28 December 2026). Counting everything in an account, SalesforceAIResearch has more (15,510 against 15,213). [The count, its method, its limits and a correction](github-evidence-count): files are recognised by name and type, and more files is not stronger evidence.
 
 **New here?** [For investors](https://github.com/cainstudio/cainstudio/blob/main/INVESTORS.md) · [For scientists](https://github.com/cainstudio/cainstudio/blob/main/SCIENTISTS.md)
 
@@ -25,7 +34,7 @@ This repository holds results that anyone can check, failures included. The engi
 | Generations and their family tree | [generation history](generation-history-2026-12-28) | REPRODUCIBLE |
 | Does improvement compound? | [generation history](generation-history-2026-12-28#does-it-compound) | NOT ESTABLISHED, evidence against |
 | First-order results | [results below](#results), [offline experiments](offline-experiments-2026-12-27) | PARTIAL |
-| Second-order results | [open study](archive-study-2026-12-28), [recursion below](#results) | NOT ESTABLISHED |
+| Second-order results | [twelve lines](improver-lines-2026-12-28), [open study](archive-study-2026-12-28), [recursion below](#results) | NOT ESTABLISHED |
 | Transfer to new tasks | [registry](REGISTRY.md) | mixed, once negative |
 | Closed loop and governance | [adoption rule](adoption-rule), [Scan 13, R1](audit-scan-13) | PARTIAL |
 | Security review | [Scan 13](#external-ai-audit-scan-13-25-december-2026) | PARTIAL: four ways around the check worked |
@@ -35,6 +44,7 @@ This repository holds results that anyone can check, failures included. The engi
 | Who was first? | [prior work](PRIOR_WORK.md): others were earlier | |
 
 ## Also from 28 December 2026
+- [Does the improver itself get better?](improver-lines-2026-12-28) Twelve separate lines, plan fixed first. **Not shown:** small gains that could be chance; doubling the compute helped far more.
 - [Can a search improve the way it searches?](archive-study-2026-12-28) A small open study: plan, code and all raw results. The improved search beat the first one on new tasks, but a randomly changed one did as well.
 - [15 finished offline experiments and scans](offline-experiments-2026-12-27): score tables with a check program. A learned way of making programs helps a little and does not keep growing; the failures are included.
 

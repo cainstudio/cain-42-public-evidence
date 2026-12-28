@@ -1,0 +1,84 @@
+<!-- Written by status/build.py from the data files. Do not edit by hand. -->
+
+# CAIN-42: where the research stands
+
+**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. Independent replications: 0.**
+"Superorganism" is the name of a research goal. It is not a result. State: 2026-12-28.
+
+| Question | Answer |
+| --- | --- |
+| Newest experiment | [3,584 generations, counted and checked](generation-history-2026-12-28) |
+| Its result | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
+| Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
+| Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
+| Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
+| Does stored knowledge help on unseen kinds? | **CONTRADICTED** (-0.0141 [-0.0257, -0.0025], first engine, 60 pairs) |
+| Does the improver get better at improving? | **NOT SHOWN** (engine: +0.0018 [-0.0008, +0.0044], 16 lineages; separate open study: twelve lines, not shown either) |
+| Does improvement compound? | **CONTRADICTED** (chance of a further improvement falls from 48% to 5%) |
+| Is everything governed? | **NOT SHOWN** (the audit found ways around the check; one known way to adopt invented scores is open; the engine is private) |
+| Has anyone outside repeated it? | **NOT DONE** (0 replications) |
+
+Every answer with its evidence: [claim registry](CLAIM_REGISTRY.md). All experiments: [registry](REGISTRY.md). All repositories: [map](FIRME_AI_REPOSITORY_MAP.md).
+
+## Gates before we may speak of compounding intelligence
+
+No gate can be passed by a document.
+
+| Gate | State | Why |
+| --- | --- | --- |
+| A. The whole loop exists and can be tested | PARTIAL | every step from proposal to next generation ran; undoing an adoption is missing and the engine is private |
+| B. The closed loop ran, checked and recorded | PARTIAL | C01, C03: on our own synthetic tasks, checked by us |
+| C. The improver gets better at improving | NOT ESTABLISHED | C05, C14 |
+| D. Gains compound over generations | NOT ESTABLISHED, evidence against | C04 |
+| E. Someone outside repeats it | NOT DONE | C10 |
+| Evidence cannot be changed unnoticed | PARTIAL | checksums and check programs are public; single ledger entries are not signed |
+| Governance holds while the system changes | PARTIAL | C08 |
+
+## Known audit findings
+
+State according to our own records. Repaired means our own tests pass; nobody outside has tested the repairs again. Details that would help an attacker are left out.
+
+| No. | Finding | State | What is known |
+| --- | --- | --- | --- |
+| F01 | Prompt firewall can be passed | OPEN | 68 cases in scan 12; library security NOT CERTIFIED |
+| F02 | NaN and infinity accepted in budgets | PARTIAL | repaired in the budget library; the same mistake was found and fixed in Quorum Audit on 28 December (own tests); not every other place was tested |
+| F03 | Gate passed by case, path, spaces, sudo | PARTIAL | repaired in Action Gate, own tests pass; other places not tested |
+| F04 | Keystone passed, bundles forged | PARTIAL | own tests pass; no proof against a coordinated return to an older copy |
+| F05 | Cut-off history not noticed | PARTIAL | noticed when the last entry is kept elsewhere; otherwise a shortened history still looks whole. The same gap in Governed Memory: F12 |
+| F06 | RSE-3, 64 rows differ | PARTIAL | 880 of 880 recorded results repeat at the published commit; the original difference is not explained |
+| F07 | RSI-X policy history inconsistent | PARTIAL | generations G0 to G10 are bound together in the published copy; the old campaign was not run again |
+| F08 | Superorganism checksums differ | OPEN | 65 files matched in version 7; scan 12 reports two bundles that failed |
+| F09 | Engines withheld | DISCLOSED | three engines and 439 bundles are private; not tested by the auditor |
+| F10 | RSI-X levels L1 to L6 not run | NOT RUN | no record of a run found |
+| F11 | Quorum Audit: one person approving twice counted as two; NaN allowed | PARTIAL | fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-quorum-audit/pull/1); found by us; names are still believed as given |
+| F12 | Governed Memory: removed, reordered or changed entries not noticed | PARTIAL | fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-governed-memory/pull/1); found by us; nothing is signed |
+| F13 | PROOFLOOP: another command after the fix accepted as proof | PARTIAL | fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-proofloop/pull/1); found by us; bundles are not signed |
+| F14 | FALSEWORK misses common fake tests | OPEN | missed 8 of 12 fake tests tried on 28 December; the README names them ([pull request 1](https://github.com/cainstudio/cain42-falsework/pull/1)) |
+
+## Failed and negative results
+
+- The improved improver was not shown to be better than the first one, nor than one changed at random. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
+- No continued improvement over generations was shown. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
+- Seven of twelve lines adopted no change at all. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
+- Doubling the compute beat the improved improvers clearly. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
+- The improvements do not compound: after the first one, the chance of another falls from 48% to 5% per generation. ([generation-history-2026-12-28](generation-history-2026-12-28))
+- Inherited knowledge brought no measurable advantage in Stage 13. ([generation-history-2026-12-28](generation-history-2026-12-28))
+- 29 adopted programs were not better on held-out tasks. ([generation-history-2026-12-28](generation-history-2026-12-28))
+- G13 and G14 of the main line were worse than their parents. ([generation-history-2026-12-28](generation-history-2026-12-28))
+- 96 generations left only a fingerprint. ([generation-history-2026-12-28](generation-history-2026-12-28))
+- The archive did not beat greedy search on the main task. ([archive-study-2026-12-28](archive-study-2026-12-28))
+- Randomly changed settings did as well as the improved ones. ([archive-study-2026-12-28](archive-study-2026-12-28))
+- Two of three improver generations were rejected. ([archive-study-2026-12-28](archive-study-2026-12-28))
+- The second world failed after correction. ([archive-study-2026-12-28](archive-study-2026-12-28))
+- No growth over generations was shown. ([offline-experiments-2026-12-27](offline-experiments-2026-12-27))
+- A crossover with only legal programs was worse. ([offline-experiments-2026-12-27](offline-experiments-2026-12-27))
+- Two compared operators turned out to be the same one. ([offline-experiments-2026-12-27](offline-experiments-2026-12-27))
+- 0 of 80 choice tasks leave room for improvement. ([offline-experiments-2026-12-27](offline-experiments-2026-12-27))
+- No honest team beat a single searcher. ([offline-experiments-2026-12-27](offline-experiments-2026-12-27))
+- Recursion was not better than a fixed improver. ([learned-search-and-recursion](data))
+- Twice the compute helps more than learning. ([learned-search-and-recursion](data))
+- Worse on an unseen kind of task. ([learned-search-and-recursion](data))
+- The comparison of four searches could not answer its question. ([learned-search-and-recursion](data))
+- More real gains stay undecided. ([adoption-rule-v3](adoption-rule))
+- Four ways around the approval check worked. ([audit-scan-13](audit-scan-13))
+- Recursive against random was not confirmed. ([audit-scan-13](audit-scan-13))

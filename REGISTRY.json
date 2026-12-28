@@ -2,6 +2,79 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "improver-lines-2026-12-28",
+   "id": "improver-lines-2026-12-28",
+   "initiative": "CM-RSI-070",
+   "title": "Does the improver itself get better? Twelve lines",
+   "category": "second_order",
+   "date": "2026-12-28",
+   "status": "REPRODUCIBLE",
+   "result": "Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 analyse.py results",
+    "python3 recheck.py results",
+    "python3 -m unittest test_archive"
+   ],
+   "limitations": [
+    "One project planned, ran and checked it; nobody outside has repeated it.",
+    "Synthetic tasks made by the same project; one kind of problem.",
+    "Ten settings of a small open search, not the CAIN-42 engine and not an agent that rewrites itself.",
+    "Twelve lines, chosen for the computing time: a small real effect can have been missed.",
+    "The second program shares the search code and was written after the run."
+   ],
+   "negative_findings": [
+    "The improved improver was not shown to be better than the first one, nor than one changed at random.",
+    "No continued improvement over generations was shown.",
+    "Seven of twelve lines adopted no change at all.",
+    "Doubling the compute beat the improved improvers clearly."
+   ],
+   "related": [
+    "archive-study-2026-12-28"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "lines-q1",
+     "category": "second_order",
+     "question": "Improved improver better than the first one, twelve lines?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.147 points [+0.015, +0.280], p = 0.127 after correction",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lines-q2",
+     "category": "second_order",
+     "question": "Better than an improver changed at random?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.095 points [+0.001, +0.190], p = 0.146 after correction",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lines-q3",
+     "category": "generations",
+     "question": "Third generation better than the first?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.036 points [-0.018, +0.090]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lines-q4",
+     "category": "transfer",
+     "question": "Improved improver better in a world it never saw?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.111 points [-0.018, +0.241]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "2e1090a16744ff72575fc1e28ed692b74366514efd77ae3ff61a5fdda87a7e5e",
+   "outside_replications": 0
+  },
+  {
    "folder": "generation-history-2026-12-28",
    "id": "generation-history-2026-12-28",
    "initiative": "CM-RSI-072",

@@ -1,0 +1,114 @@
+{
+ "source_revision": null,
+ "related": [
+  "archive-study-2026-12-28"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "improver-lines-2026-12-28",
+ "initiative": "CM-RSI-070",
+ "title": "Does the improver itself get better? Twelve lines",
+ "category": "second_order",
+ "date": "2026-12-28",
+ "question": "Do three generations of improving a search make it better at searching than the first version and than random changes?",
+ "result": "Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much.",
+ "status": "REPRODUCIBLE",
+ "raw_results": [
+  "results/rows.jsonl",
+  "results/line_00.json",
+  "results/line_01.json",
+  "results/line_02.json",
+  "results/line_03.json",
+  "results/line_04.json",
+  "results/line_05.json",
+  "results/line_06.json",
+  "results/line_07.json",
+  "results/line_08.json",
+  "results/line_09.json",
+  "results/line_10.json",
+  "results/line_11.json"
+ ],
+ "reproduce": [
+  "python3 analyse.py results",
+  "python3 recheck.py results",
+  "python3 -m unittest test_archive"
+ ],
+ "claims": [
+  {
+   "claim": "Q1",
+   "file": "results/analysis.txt",
+   "contains": "+0.147 [+0.015, +0.280] points, lines 5:0, Holm p=0.127 NOT SHOWN"
+  },
+  {
+   "claim": "Q2",
+   "file": "results/analysis.txt",
+   "contains": "+0.095 [+0.001, +0.190] points, lines 5:0, Holm p=0.146 NOT SHOWN"
+  },
+  {
+   "claim": "double compute",
+   "file": "results/analysis.txt",
+   "contains": "start, double compute vs start: +0.657"
+  },
+  {
+   "claim": "second program agrees",
+   "file": "results/recheck.txt",
+   "contains": "different: 0"
+  },
+  {
+   "claim": "plan fixed first",
+   "file": "FROZEN_AT",
+   "contains": "2026-12-28T03:24:58Z"
+  }
+ ],
+ "negative_findings": [
+  "The improved improver was not shown to be better than the first one, nor than one changed at random.",
+  "No continued improvement over generations was shown.",
+  "Seven of twelve lines adopted no change at all.",
+  "Doubling the compute beat the improved improvers clearly."
+ ],
+ "limitations": [
+  "One project planned, ran and checked it; nobody outside has repeated it.",
+  "Synthetic tasks made by the same project; one kind of problem.",
+  "Ten settings of a small open search, not the CAIN-42 engine and not an agent that rewrites itself.",
+  "Twelve lines, chosen for the computing time: a small real effect can have been missed.",
+  "The second program shares the search code and was written after the run."
+ ],
+ "experiments": [
+  {
+   "id": "lines-q1",
+   "category": "second_order",
+   "question": "Improved improver better than the first one, twelve lines?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.147 points [+0.015, +0.280], p = 0.127 after correction",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lines-q2",
+   "category": "second_order",
+   "question": "Better than an improver changed at random?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.095 points [+0.001, +0.190], p = 0.146 after correction",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lines-q3",
+   "category": "generations",
+   "question": "Third generation better than the first?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.036 points [-0.018, +0.090]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lines-q4",
+   "category": "transfer",
+   "question": "Improved improver better in a world it never saw?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.111 points [-0.018, +0.241]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}

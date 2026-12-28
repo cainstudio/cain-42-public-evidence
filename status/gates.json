@@ -1,0 +1,37 @@
+[
+ {
+  "gate": "A. The whole loop exists and can be tested",
+  "state": "PARTIAL",
+  "why": "every step from proposal to next generation ran; undoing an adoption is missing and the engine is private"
+ },
+ {
+  "gate": "B. The closed loop ran, checked and recorded",
+  "state": "PARTIAL",
+  "why": "C01, C03: on our own synthetic tasks, checked by us"
+ },
+ {
+  "gate": "C. The improver gets better at improving",
+  "state": "NOT ESTABLISHED",
+  "why": "C05, C14"
+ },
+ {
+  "gate": "D. Gains compound over generations",
+  "state": "NOT ESTABLISHED, evidence against",
+  "why": "C04"
+ },
+ {
+  "gate": "E. Someone outside repeats it",
+  "state": "NOT DONE",
+  "why": "C10"
+ },
+ {
+  "gate": "Evidence cannot be changed unnoticed",
+  "state": "PARTIAL",
+  "why": "checksums and check programs are public; single ledger entries are not signed"
+ },
+ {
+  "gate": "Governance holds while the system changes",
+  "state": "PARTIAL",
+  "why": "C08"
+ }
+]

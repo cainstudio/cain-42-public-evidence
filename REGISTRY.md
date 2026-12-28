@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
 | [3,584 generations, counted and checked](generation-history-2026-12-28) | 2026-12-28 | generations, exploratory | REPRODUCIBLE | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
 | [Can a search improve the way it searches?](archive-study-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Better than the first settings on new tasks, but random settings did as well. |
 | [Finished offline experiments](offline-experiments-2026-12-27) | 2026-12-27 | first order | PARTIAL | A learned way of making programs helps a little and does not keep growing; most other ideas did not help. |
@@ -15,6 +16,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Improved improver better than the first one, twelve lines? | second order | **NOT SHOWN** | +0.147 points [+0.015, +0.280], p = 0.127 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
+| Better than an improver changed at random? | second order | **NOT SHOWN** | +0.095 points [+0.001, +0.190], p = 0.146 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
+| Third generation better than the first? | generations | **NOT SHOWN** | +0.036 points [-0.018, +0.090] | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
+| Improved improver better in a world it never saw? | transfer | **NOT SHOWN** | +0.111 points [-0.018, +0.241] | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
 | Do generations improve the score on held-out tasks? | first order, exploratory | **SUPPORTED** | 477 of 3,024 did; final score +0.086 [+0.074, +0.099] over the start in Stage 13 | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
 | Do improvements compound over generations? | generations, exploratory | **CONTRADICTED** | chance of another improvement 0.054 against 0.476 before the first; plateau | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
 | Do lineages improve again after inheriting an improvement? | generations, exploratory | **SUPPORTED** | 111 generations did, with gains about a third as large | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
@@ -55,7 +60,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 6 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 11 |
+| NOT SHOWN | 15 |
 | SUPPORTED | 11 |
 
 | Kind | Experiments |
@@ -65,17 +70,17 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | closed loop | 1 |
 | evolution | 8 |
 | first order | 3 |
-| generations | 4 |
+| generations | 5 |
 | governance | 2 |
 | negative | 3 |
-| second order | 5 |
-| transfer | 4 |
+| second order | 7 |
+| transfer | 5 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 2 |
+| REPRODUCIBLE | 3 |
 
 | Kind | Packages |
 |---|---|
@@ -83,7 +88,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |
-| second_order | 2 |
+| second_order | 3 |
 
 Outside replications: **0**
 

@@ -1,0 +1,21 @@
+name: evidence
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - run: python3 -I check_evidence.py .
+      - run: python3 -I check.py
+      - run: python3 -I generation-history-2026-12-28/verify_generations.py
+      - run: python3 -I status/build.py --check
+      - run: python3 -B status/test_build.py
+      - run: python3 -B test_check_evidence.py
