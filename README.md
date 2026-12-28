@@ -127,6 +127,20 @@ In the pilot, a worse program became champion because any gain on nine reused ta
 The price: more real gains are left undecided. These three numbers come from the private engine, use the programs of one pilot, and cannot be checked here. The rule itself can: `python3 -m pytest adoption-rule`.
 The fix makes adoption safer. It does not show that the search improves itself, and the comparison above has not been repeated with it.
 
+## External AI audit, Scan 16 (28 December 2026)
+Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. Grokbot, an external AI auditor commissioned by us, checked this repository and 14 others at their locked commits.
+
+- **Reproduced:** every published number, checksum and signature. All four open studies are byte-identical to the published analyses, and all four were re-run with fresh seeds. 23 checksum lists (350 entries) and the root manifest (81 of 81) verify. Checksums and signatures were the one item marked GREEN.
+- **Held:** 42 attacks on the KSR-87 verifiers altered no sealed evidence. All 7 KSR-87 gaps and all 9 open-core bypasses from Scan 15 are closed.
+- **Blocked a PASS:** 22 open-core bypasses the Scan 15 repair did not catch, and **READMEs that called some of them fixed while they still worked**; a crash in `falsework` on `assert 1 == 1`; two reproducibility defects; stale texts and a dead link; and a defect register that omitted these findings. All are listed in the register, and the repairs are described there.
+- **Not shown:** recursive or second-order self-improvement, and AGI. Open-core security against a real attacker is not established.
+- **Could not be audited:** the engine, approval gate, prompt firewall and MCPGate, because they are private.
+
+One fresh-seed result differed from the published one in a way worth naming: on new test seeds the archive beat greedy (+0.39, p 0.017) where the published run had not shown a difference, and the improved improver was **not** significant (+0.22, p 0.17) where the published run had shown a gain. Both are single re-runs.
+
+## External AI audit, Scan 15 (28 December 2026)
+Overall verdict: **QUALIFIED**. Grokbot checked the public-evidence scope at locked commits. Published numbers, checksums and signatures reproduced; a PASS was blocked by open-core bypasses, stale texts and gaps in the KSR-87 verifiers. Scan 15 also found that we had marked defect D-04 closed too early. Every finding is in the defect register, and the repairs were audited again in Scan 16.
+
 ## External AI audit, Scan 14 (28 December 2026)
 Overall verdict: **QUALIFIED**. Grokbot, an external AI auditor working at CAIN's request, checked this repository at commit `e86220c1` and several others.
 

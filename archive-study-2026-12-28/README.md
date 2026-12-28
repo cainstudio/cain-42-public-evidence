@@ -21,4 +21,6 @@ Needs Python 3, numpy and a C compiler.
     python3 recheck.py results       # a second program: 80 of the 1,600 scores calculated again, 24 saved archives checked
     python3 -m unittest test_archive # tests of the archive
 
+**One thing to know before you run `analyse.py`.** It writes `results/analysis.json` again, over the copy that `SHA256SUMS` lists. The file is frozen, so we do not change the program. On this machine the new copy came out byte for byte the same; on the Scan 16 auditor's machine it did not, and `SHA256SUMS` and `check_evidence.py` then failed on that one file. A different Python or numpy version is enough to change how a number is printed. **If that happens, nothing is wrong with the evidence:** restore the file with `git checkout results/analysis.json` and check again. `recheck.py` reads the rows and writes nothing.
+
 Our own run: 80 scores, 0 different; 24 archives, 0 broken links (`results/recheck.txt`). **We would welcome a repeat by someone else:** open an issue with your numbers, also if they differ.
