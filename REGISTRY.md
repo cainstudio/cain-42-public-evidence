@@ -4,8 +4,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
 | [3,584 generations, counted and checked](generation-history-2026-12-28) | 2026-12-28 | generations, exploratory | REPRODUCIBLE | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
+| [Does what one cycle learned help the next?](feedback-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help. |
 | [Can a search improve the way it searches?](archive-study-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Better than the first settings on new tasks, but random settings did as well. |
 | [Finished offline experiments](offline-experiments-2026-12-27) | 2026-12-27 | first order | PARTIAL | A learned way of making programs helps a little and does not keep growing; most other ideas did not help. |
 | [Learned search, recursion, five generations](data) | 2026-12-26 | second order, exploratory | PARTIAL | The learned search does at equal compute; for the improver it is not shown. |
@@ -16,6 +18,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Does 16 times the compute help at home? | evolution | **SUPPORTED** | +1.41 points [+1.26, +1.56], 60 of 60 tasks | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Does a doubling bring less later? | evolution | **SUPPORTED** | +0.33 points [+0.25, +0.41] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Is the best result better than best fit in foreign worlds? | transfer | **CONTRADICTED** | -11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5 | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Does 16 times the compute help in foreign worlds? | transfer | **NOT SHOWN** | +15.99 points [+5.67, +27.50], 32 to 28 tasks, p = 0.058 after correction | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Eight separate searches better than one, equal compute? | evolution | **CONTRADICTED** | -0.32 points [-0.40, -0.24] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Fewer candidates with a longer exam better, equal compute? | evolution | **CONTRADICTED** | -0.89 points [-1.07, -0.72] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Improved improver better than the first one, twelve lines? | second order | **NOT SHOWN** | +0.147 points [+0.015, +0.280], p = 0.127 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
 | Better than an improver changed at random? | second order | **NOT SHOWN** | +0.095 points [+0.001, +0.190], p = 0.146 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
 | Third generation better than the first? | generations | **NOT SHOWN** | +0.036 points [-0.018, +0.090] | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
@@ -25,6 +33,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do lineages improve again after inheriting an improvement? | generations, exploratory | **SUPPORTED** | 111 generations did, with gains about a third as large | [held_out_scores.csv](generation-history-2026-12-28/data/held_out_scores.csv) |
 | Does inherited knowledge raise the number of improvement cycles? (Stage 13, planned) | second order | **NOT SHOWN** | difference 0.0, p = 0.54; final score +0.001 [-0.004, +0.005] | [generations.csv](generation-history-2026-12-28/data/generations.csv) |
 | Is every generation of Stages 12 and 13 in the ledger of its signed campaign approval? | governance | **SUPPORTED** | 2,704 of 2,704; 96 further entries have no kept record | [stage13_ledger.jsonl](generation-history-2026-12-28/data/stage13_ledger.jsonl) |
+| Do checked findings help later cycles? | evolution | **SUPPORTED** | +1.10 points [+0.98, +1.22], 59 of 60 lines | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Is it the evidence and not only starting material? | evolution | **SUPPORTED** | +0.74 points [+0.58, +0.89], 55 of 60 lines | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Does the advantage grow from cycles 2-4 to 6-8? | evolution | **SUPPORTED** | +0.31 points [+0.10, +0.53]; largest in cycle 5 | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Does learning which kinds of change work help? | evolution | **NOT SHOWN** | -0.09 points [-0.21, +0.03] | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
+| Do checked findings help a new search in foreign worlds? | transfer | **SUPPORTED** | +0.59 points [+0.46, +0.71]; nearly all from one of two worlds | [rows.jsonl](feedback-study-2026-12-28/results/rows.jsonl) |
 | Archive better than greedy search? | evolution | **NOT SHOWN** | -0.15 points [-0.46, +0.16] | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
 | Archive better than random search? | evolution | **SUPPORTED** | +0.28 points [+0.06, +0.51] | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
 | Improved improver better than the first, new tasks? | second order | **SUPPORTED** | +0.36 points [+0.12, +0.60]; random settings did as well | [rows.jsonl](archive-study-2026-12-28/results/rows.jsonl) |
@@ -57,34 +70,35 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 6 |
+| CONTRADICTED | 9 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 15 |
-| SUPPORTED | 11 |
+| NOT SHOWN | 17 |
+| SUPPORTED | 17 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 3 |
 | closed loop | 1 |
-| evolution | 8 |
+| evolution | 16 |
 | first order | 3 |
 | generations | 5 |
 | governance | 2 |
 | negative | 3 |
 | second order | 7 |
-| transfer | 5 |
+| transfer | 8 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 3 |
+| REPRODUCIBLE | 5 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
+| evolution | 2 |
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |

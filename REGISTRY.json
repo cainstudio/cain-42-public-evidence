@@ -2,6 +2,97 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "scaling-study-2026-12-28",
+   "id": "scaling-study-2026-12-28",
+   "initiative": "CM-RSI-074",
+   "title": "What does more compute buy?",
+   "category": "evolution",
+   "date": "2026-12-28",
+   "status": "REPRODUCIBLE",
+   "result": "More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 analyse.py results",
+    "python3 recheck.py scaling .",
+    "python3 -m unittest test_scale"
+   ],
+   "limitations": [
+    "One project planned, ran and checked it; nobody outside has repeated it.",
+    "Synthetic tasks made by the same project, one kind of problem.",
+    "Not the CAIN-42 engine, and not a test of recursion.",
+    "A small trial had already hinted at the negative result for transfer."
+   ],
+   "negative_findings": [
+    "The best programs were worse than best fit in the foreign worlds, on all 60 tasks on average.",
+    "25 of 120 winners collapsed in at least one foreign world, even with the most compute.",
+    "Eight separate searches were worse than one long search.",
+    "A longer exam with fewer candidates was worse."
+   ],
+   "related": [
+    "improver-lines-2026-12-28",
+    "archive-study-2026-12-28"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "scaling-p1",
+     "category": "evolution",
+     "question": "Does 16 times the compute help at home?",
+     "outcome": "SUPPORTED",
+     "result": "+1.41 points [+1.26, +1.56], 60 of 60 tasks",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "scaling-p2",
+     "category": "evolution",
+     "question": "Does a doubling bring less later?",
+     "outcome": "SUPPORTED",
+     "result": "+0.33 points [+0.25, +0.41]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "scaling-p3",
+     "category": "transfer",
+     "question": "Is the best result better than best fit in foreign worlds?",
+     "outcome": "CONTRADICTED",
+     "result": "-11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "scaling-p4",
+     "category": "transfer",
+     "question": "Does 16 times the compute help in foreign worlds?",
+     "outcome": "NOT_SHOWN",
+     "result": "+15.99 points [+5.67, +27.50], 32 to 28 tasks, p = 0.058 after correction",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "scaling-p5",
+     "category": "evolution",
+     "question": "Eight separate searches better than one, equal compute?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.32 points [-0.40, -0.24]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "scaling-p6",
+     "category": "evolution",
+     "question": "Fewer candidates with a longer exam better, equal compute?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.89 points [-1.07, -0.72]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "e95f63935c19ba1487d61cd1b082872fcd15d999def6c598eaa986ae96ab8320",
+   "outside_replications": 0
+  },
+  {
    "folder": "improver-lines-2026-12-28",
    "id": "improver-lines-2026-12-28",
    "initiative": "CM-RSI-070",
@@ -153,6 +244,87 @@
     }
    ],
    "manifest_sha256": "9784bf9db8ec33bae649c76de5914cf3010079622ed62c6eb793b7c23fc55407",
+   "outside_replications": 0
+  },
+  {
+   "folder": "feedback-study-2026-12-28",
+   "id": "feedback-study-2026-12-28",
+   "initiative": "CM-RSI-075",
+   "title": "Does what one cycle learned help the next?",
+   "category": "evolution",
+   "date": "2026-12-28",
+   "status": "REPRODUCIBLE",
+   "result": "Checked findings from earlier cycles helped on 59 of 60 lines against no memory, and on 55 of 60 against a memory that ignores results. Learning how to search did not help.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 analyse.py results",
+    "python3 recheck.py feedback .",
+    "python3 -m unittest test_cycles"
+   ],
+   "limitations": [
+    "One project planned, ran and checked it; nobody outside has repeated it.",
+    "Synthetic tasks made by the same project, one kind of problem.",
+    "Not the CAIN-42 engine; not second-order improvement."
+   ],
+   "negative_findings": [
+    "Learning which kinds of change work did not help.",
+    "The advantage was largest in cycle 5 and smaller afterwards.",
+    "In one of the two foreign worlds the memory brought no clear gain.",
+    "One long search with the same total compute did at least as well (looked at afterwards, other tasks)."
+   ],
+   "related": [
+    "scaling-study-2026-12-28",
+    "improver-lines-2026-12-28"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "feedback-f1",
+     "category": "evolution",
+     "question": "Do checked findings help later cycles?",
+     "outcome": "SUPPORTED",
+     "result": "+1.10 points [+0.98, +1.22], 59 of 60 lines",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f2",
+     "category": "evolution",
+     "question": "Is it the evidence and not only starting material?",
+     "outcome": "SUPPORTED",
+     "result": "+0.74 points [+0.58, +0.89], 55 of 60 lines",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f3",
+     "category": "evolution",
+     "question": "Does the advantage grow from cycles 2-4 to 6-8?",
+     "outcome": "SUPPORTED",
+     "result": "+0.31 points [+0.10, +0.53]; largest in cycle 5",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f4",
+     "category": "evolution",
+     "question": "Does learning which kinds of change work help?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.09 points [-0.21, +0.03]",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "feedback-f5",
+     "category": "transfer",
+     "question": "Do checked findings help a new search in foreign worlds?",
+     "outcome": "SUPPORTED",
+     "result": "+0.59 points [+0.46, +0.71]; nearly all from one of two worlds",
+     "file": "results/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "0a1fb1138e498ad4425a1876a66623c8aec69f5d461606cd61b8775d9a18473c",
    "outside_replications": 0
   },
   {

@@ -150,6 +150,50 @@
     "python3 improver-lines-2026-12-28/recheck.py improver-lines-2026-12-28/results"
    ],
    "limit": "+0.147 points [+0.015, +0.280], p = 0.127 after correction; double compute +0.657"
+  },
+  {
+   "id": "C15",
+   "claim": "More compute finds better programs on the same kind of task (open study)",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "scaling-study-2026-12-28/README.md",
+   "check": [
+    "python3 scaling-study-2026-12-28/recheck.py scaling scaling-study-2026-12-28"
+   ],
+   "limit": "+1.41 points for 16 times the compute, 60 of 60 tasks; each doubling brings less"
+  },
+  {
+   "id": "C16",
+   "claim": "What this search finds also works in worlds it never saw (open study)",
+   "level": "TESTED",
+   "outcome": "CONTRADICTED",
+   "evidence": "scaling-study-2026-12-28/README.md",
+   "check": [
+    "python3 scaling-study-2026-12-28/recheck.py scaling scaling-study-2026-12-28"
+   ],
+   "limit": "-11.38 points [-15.41, -7.80] against best fit, a simple known rule"
+  },
+  {
+   "id": "C17",
+   "claim": "Checked findings from earlier cycles make later cycles better (open study)",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "feedback-study-2026-12-28/README.md",
+   "check": [
+    "python3 feedback-study-2026-12-28/recheck.py feedback feedback-study-2026-12-28"
+   ],
+   "limit": "+0.74 points against a memory that ignores results; knowledge is passed on, not a better way of learning"
+  },
+  {
+   "id": "C18",
+   "claim": "Learning which kinds of change work makes the search better (open study)",
+   "level": "TESTED",
+   "outcome": "NOT SHOWN",
+   "evidence": "feedback-study-2026-12-28/README.md",
+   "check": [
+    "python3 feedback-study-2026-12-28/recheck.py feedback feedback-study-2026-12-28"
+   ],
+   "limit": "-0.09 points [-0.21, +0.03]"
   }
  ]
 }
