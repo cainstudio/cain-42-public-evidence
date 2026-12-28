@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
 | [3,584 generations, counted and checked](generation-history-2026-12-28) | 2026-12-28 | generations, exploratory | REPRODUCIBLE | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
 | [Can a search improve the way it searches?](archive-study-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Better than the first settings on new tasks, but random settings did as well. |
@@ -16,6 +17,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Does 16 times the compute help at home? | evolution | **SUPPORTED** | +1.41 points [+1.26, +1.56], 60 of 60 tasks | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Does a doubling bring less later? | evolution | **SUPPORTED** | +0.33 points [+0.25, +0.41] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Is the best result better than best fit in foreign worlds? | transfer | **CONTRADICTED** | -11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5 | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Does 16 times the compute help in foreign worlds? | transfer | **NOT SHOWN** | +15.99 points [+5.67, +27.50], 32 to 28 tasks, p = 0.058 after correction | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Eight separate searches better than one, equal compute? | evolution | **CONTRADICTED** | -0.32 points [-0.40, -0.24] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
+| Fewer candidates with a longer exam better, equal compute? | evolution | **CONTRADICTED** | -0.89 points [-1.07, -0.72] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Improved improver better than the first one, twelve lines? | second order | **NOT SHOWN** | +0.147 points [+0.015, +0.280], p = 0.127 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
 | Better than an improver changed at random? | second order | **NOT SHOWN** | +0.095 points [+0.001, +0.190], p = 0.146 after correction | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
 | Third generation better than the first? | generations | **NOT SHOWN** | +0.036 points [-0.018, +0.090] | [rows.jsonl](improver-lines-2026-12-28/results/rows.jsonl) |
@@ -57,34 +64,35 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 6 |
+| CONTRADICTED | 9 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 15 |
-| SUPPORTED | 11 |
+| NOT SHOWN | 16 |
+| SUPPORTED | 13 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 3 |
 | closed loop | 1 |
-| evolution | 8 |
+| evolution | 12 |
 | first order | 3 |
 | generations | 5 |
 | governance | 2 |
 | negative | 3 |
 | second order | 7 |
-| transfer | 5 |
+| transfer | 7 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 3 |
+| REPRODUCIBLE | 4 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
+| evolution | 1 |
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |

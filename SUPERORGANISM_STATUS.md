@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [3,584 generations, counted and checked](generation-history-2026-12-28) |
-| Its result | 3,584 different generations; 477 of 3,024 scored ones improved; the improvements do not compound. |
+| Newest experiment | [What does more compute buy?](scaling-study-2026-12-28) |
+| Its result | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -41,8 +41,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 | No. | Finding | State | What is known |
 | --- | --- | --- | --- |
 | F01 | Prompt firewall can be passed | OPEN | 68 cases in scan 12; library security NOT CERTIFIED |
-| F02 | NaN and infinity accepted in budgets | PARTIAL | repaired in the budget library; the same mistake was found and fixed in Quorum Audit on 28 December (own tests); not every other place was tested |
-| F03 | Gate passed by case, path, spaces, sudo | PARTIAL | repaired in Action Gate, own tests pass; other places not tested |
+| F02 | NaN and infinity accepted in budgets | OPEN | on 28 December tried again on eight libraries: Wallet Mandate and Policy Algebra still had it, although listed as repaired or safe. Fixed on a private branch, own tests pass, not released yet |
+| F03 | Gate passed by case, path, spaces, sudo | OPEN | corrected on 28 December: a rule that blocks a command could still be passed in another way in Action Gate and CAIN Gate. Fixed on a private branch, own tests pass, not released yet. Block lists are never complete; use default deny |
 | F04 | Keystone passed, bundles forged | PARTIAL | own tests pass; no proof against a coordinated return to an older copy |
 | F05 | Cut-off history not noticed | PARTIAL | noticed when the last entry is kept elsewhere; otherwise a shortened history still looks whole. The same gap in Governed Memory: F12 |
 | F06 | RSE-3, 64 rows differ | PARTIAL | 880 of 880 recorded results repeat at the published commit; the original difference is not explained |
@@ -50,13 +50,17 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 | F08 | Superorganism checksums differ | OPEN | 65 files matched in version 7; scan 12 reports two bundles that failed |
 | F09 | Engines withheld | DISCLOSED | three engines and 439 bundles are private; not tested by the auditor |
 | F10 | RSI-X levels L1 to L6 not run | NOT RUN | no record of a run found |
-| F11 | Quorum Audit: one person approving twice counted as two; NaN allowed | PARTIAL | fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-quorum-audit/pull/1); found by us; names are still believed as given |
-| F12 | Governed Memory: removed, reordered or changed entries not noticed | PARTIAL | fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-governed-memory/pull/1); found by us; nothing is signed |
-| F13 | PROOFLOOP: another command after the fix accepted as proof | PARTIAL | fixed in our own tests, waiting in [pull request 1](https://github.com/cainstudio/cain42-proofloop/pull/1); found by us; bundles are not signed |
+| F11 | Quorum Audit: one person approving twice counted as two; NaN allowed | PARTIAL | fixed in our own tests, merged with [pull request 1](https://github.com/cainstudio/cain42-quorum-audit/pull/1); found by us; names are still believed as given |
+| F12 | Governed Memory: removed, reordered or changed entries not noticed | PARTIAL | fixed in our own tests, merged with [pull request 1](https://github.com/cainstudio/cain42-governed-memory/pull/1); found by us; nothing is signed |
+| F13 | PROOFLOOP: another command after the fix accepted as proof | PARTIAL | fixed in our own tests, merged with [pull request 1](https://github.com/cainstudio/cain42-proofloop/pull/1); found by us; bundles are not signed |
 | F14 | FALSEWORK misses common fake tests | OPEN | missed 8 of 12 fake tests tried on 28 December; the README names them ([pull request 1](https://github.com/cainstudio/cain42-falsework/pull/1)) |
 
 ## Failed and negative results
 
+- The best programs were worse than best fit in the foreign worlds, on all 60 tasks on average. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
+- 25 of 120 winners collapsed in at least one foreign world, even with the most compute. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
+- Eight separate searches were worse than one long search. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
+- A longer exam with fewer candidates was worse. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
 - The improved improver was not shown to be better than the first one, nor than one changed at random. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
 - No continued improvement over generations was shown. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
 - Seven of twelve lines adopted no change at all. ([improver-lines-2026-12-28](improver-lines-2026-12-28))
