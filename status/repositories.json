@@ -1111,7 +1111,7 @@
   {
    "name": "cain-42-agi-rsi-portal",
    "role": "start",
-   "description": "CAIN-42 live interactive research portal. Reproducibility and evidence integrity certified by Grokbot, an external AI auditor, on Christmas Eve, December 24, 2026. Evidence feed, charts and sandbox. AGI: not established. RSI: experimental.",
+   "description": "CAIN-42 live interactive research portal. Latest external AI audit: Scan 15, 28 December 2026, QUALIFIED. Evidence feed, charts and sandbox. AGI: not established. RSI: experimental.",
    "branch": "main",
    "commit": "e2e314c3dd310832ea422d8f7afc6a95bba3a22e",
    "last_push": "2026-12-28",
@@ -10055,7 +10055,7 @@
   {
    "name": "cain42-rsi-portal",
    "role": "research",
-   "description": "Live interactive CAIN-42 AGI/RSI evidence portal: certified invention, failure-directed discovery, meta-improvement nulls, transfer, compounding — every number from the sealed record",
+   "description": "Live interactive CAIN-42 AGI/RSI evidence portal: invention, failure-directed discovery, meta-improvement nulls, transfer, compounding — every number from the sealed record",
    "branch": "main",
    "commit": "1d77470ffe331d99545403bbf5a0a00283f9eef0",
    "last_push": "2026-12-27",
