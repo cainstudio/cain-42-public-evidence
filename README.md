@@ -6,7 +6,7 @@
 CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks; self-improvement of the process has not been shown.
 This repository holds results that anyone can check, failures included. The engine source code is private and is not here.
 
-**Status:** recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. Independent external replications: 0.
+**Status:** recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. [Signed checks on record](#find-it): 3. Independent scientific replications: none yet, open call.
 
 ## Start here
 | You want to know | Page |
@@ -39,7 +39,8 @@ These pages are written by [a program](status/build.py) from data files, and [an
 | Closed loop and governance | [adoption rule](adoption-rule), [Scan 13, R1](audit-scan-13) | PARTIAL |
 | Security review | [Scan 13](#external-ai-audit-scan-13-25-december-2026) | PARTIAL: four ways around the check worked |
 | Outside benchmarks | none valid yet | NOT ESTABLISHED |
-| Outside replications | none yet; [run our checks](REGISTRY.md) and open an issue | 0 |
+| Signed checks on record | [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid offline review, 165 checks); [Darla Brown](https://zenodo.org/records/25246277) (rerun of the older KSR-81R engine; raw output not public; not related to FIRME AI, according to FIRME AI); Grokbot (AI audits at CAIN's request, latest verdict QUALIFIED) | **3** |
+| Independent scientific replications | none yet; [run our checks](REGISTRY.md) and open an issue | OPEN CALL |
 | Failures | rows "NOT SHOWN", "CONTRADICTED" and "INVALID" in the [registry](REGISTRY.md) | |
 | Who was first? | [prior work](PRIOR_WORK.md): others were earlier | |
 
