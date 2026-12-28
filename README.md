@@ -8,6 +8,15 @@ This repository holds results that anyone can check, failures included. The engi
 
 **Status:** recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. Independent external replications: 0.
 
+## Start here
+| You want to know | Page |
+|---|---|
+| Where does the research stand, failures and open audit findings included? | **[Status](SUPERORGANISM_STATUS.md)** |
+| What exactly do we claim, and how do I check it? | **[Claim registry](CLAIM_REGISTRY.md)** |
+| Which of our 795 public repositories holds what? | **[Repository map](FIRME_AI_REPOSITORY_MAP.md)** |
+
+These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
+
 ## New on 28 December 2026: 3,584 generations, counted and checked
 [Every generation we could identify](generation-history-2026-12-28), with its parent, fingerprint and result, and a check program that needs nothing but Python.
 **477 of 3,024 scored generations improved on tasks kept aside; 111 of them improved again after inheriting an improvement. The improvements do not compound:** after the first one, the next is about nine times less likely.

@@ -1,0 +1,27 @@
+[
+ {
+  "gate": "Evidence integrity",
+  "state": "PARTIAL",
+  "why": "checksums and check programs are public; single ledger entries are not signed; the engine is private"
+ },
+ {
+  "gate": "Measurable improvement",
+  "state": "PARTIAL",
+  "why": "C01 and C02, on our own tasks; no outside benchmark"
+ },
+ {
+  "gate": "Second-order improvement",
+  "state": "NOT ESTABLISHED",
+  "why": "C05"
+ },
+ {
+  "gate": "Compounding over generations",
+  "state": "NOT ESTABLISHED, evidence against",
+  "why": "C04"
+ },
+ {
+  "gate": "Governance survives evolution",
+  "state": "PARTIAL",
+  "why": "C08"
+ }
+]

@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-28",
+ "labels": [
+  "PROPOSED",
+  "IMPLEMENTED",
+  "TESTED",
+  "EXPERIMENTALLY DEMONSTRATED",
+  "INDEPENDENTLY VERIFIED",
+  "INDEPENDENTLY REPLICATED"
+ ],
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "CAIN-42 finds better programs than it started with, on its own synthetic tasks",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "generation-history-2026-12-28/README.md",
+   "check": [
+    "python3 -I generation-history-2026-12-28/verify_generations.py"
+   ],
+   "limit": "477 of 3,024 scored generations; tasks made by us"
+  },
+  {
+   "id": "C02",
+   "claim": "With equal compute, the learned search beats the original search",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "README.md",
+   "check": [
+    "python3 -I check.py"
+   ],
+   "limit": "+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better"
+  },
+  {
+   "id": "C03",
+   "claim": "Lineages improve again after inheriting an improvement",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "generation-history-2026-12-28/README.md",
+   "check": [
+    "python3 -I generation-history-2026-12-28/verify_generations.py"
+   ],
+   "limit": "111 generations; later gains are much smaller"
+  },
+  {
+   "id": "C04",
+   "claim": "Improvement compounds over generations",
+   "level": "TESTED",
+   "outcome": "CONTRADICTED",
+   "evidence": "generation-history-2026-12-28/README.md",
+   "check": [
+    "python3 -I generation-history-2026-12-28/verify_generations.py"
+   ],
+   "limit": "chance of a further improvement falls from 48% to 5%"
+  },
+  {
+   "id": "C05",
+   "claim": "The improver gets better at improving (second order)",
+   "level": "TESTED",
+   "outcome": "NOT SHOWN",
+   "evidence": "README.md",
+   "check": [
+    "python3 -I check.py"
+   ],
+   "limit": "+0.0018 [-0.0008, +0.0044], 16 lineages"
+  },
+  {
+   "id": "C06",
+   "claim": "Stored knowledge helps on kinds of task it never saw",
+   "level": "TESTED",
+   "outcome": "CONTRADICTED",
+   "evidence": "README.md",
+   "check": [
+    "python3 -I check.py"
+   ],
+   "limit": "-0.0141 [-0.0257, -0.0025], first engine, 60 pairs"
+  },
+  {
+   "id": "C07",
+   "claim": "The learned search also works on new kinds of task",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "README.md",
+   "check": [
+    "python3 -I check.py"
+   ],
+   "limit": "+0.0146 [+0.0104, +0.0187]; the new kinds were made by us"
+  },
+  {
+   "id": "C08",
+   "claim": "No execution without authorization, everywhere",
+   "level": "IMPLEMENTED",
+   "outcome": "NOT SHOWN",
+   "evidence": "audit-scan-13/README.md",
+   "check": [],
+   "limit": "the audit found ways around the check; one known way to adopt invented scores is open; the engine is private"
+  },
+  {
+   "id": "C09",
+   "claim": "Checked by someone outside",
+   "level": "TESTED",
+   "outcome": "PARTLY",
+   "evidence": "audit-scan-13/README.md",
+   "check": [],
+   "limit": "an external AI auditor, working at our request; all published verdicts of that audit: QUALIFIED"
+  },
+  {
+   "id": "C10",
+   "claim": "Repeated by an independent group",
+   "level": "PROPOSED",
+   "outcome": "NOT DONE",
+   "evidence": "REGISTRY.md",
+   "check": [],
+   "limit": "0 replications"
+  },
+  {
+   "id": "C11",
+   "claim": "One working system made of all FIRME AI products",
+   "level": "PROPOSED",
+   "outcome": "NOT TRUE TODAY",
+   "evidence": "status/repositories.json",
+   "check": [],
+   "limit": "the products run separately; no joint experiment exists"
+  },
+  {
+   "id": "C12",
+   "claim": "A superorganism of research engines",
+   "level": "PROPOSED",
+   "outcome": "RESEARCH GOAL",
+   "evidence": "SUPERORGANISM_STATUS.md",
+   "check": [],
+   "limit": "a name for the goal, not a result"
+  },
+  {
+   "id": "C13",
+   "claim": "AGI",
+   "level": "PROPOSED",
+   "outcome": "NOT ESTABLISHED",
+   "evidence": "SUPERORGANISM_STATUS.md",
+   "check": [],
+   "limit": "no evidence for it"
+  }
+ ]
+}

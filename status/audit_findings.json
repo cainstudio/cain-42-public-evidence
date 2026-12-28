@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-28",
+ "note": "State according to our own records. Repaired means our own tests pass; nobody outside has tested the repairs again. Details that would help an attacker are left out.",
+ "findings": [
+  {
+   "finding": "Prompt firewall can be passed",
+   "state": "OPEN",
+   "known": "68 cases in scan 12; library security NOT CERTIFIED",
+   "id": "F01"
+  },
+  {
+   "finding": "NaN and infinity accepted in budgets",
+   "state": "PARTIAL",
+   "known": "repaired in the budget library, own tests pass; not every place that uses it was tested",
+   "id": "F02"
+  },
+  {
+   "finding": "Gate passed by case, path, spaces, sudo",
+   "state": "PARTIAL",
+   "known": "repaired in Action Gate, own tests pass; other places not tested",
+   "id": "F03"
+  },
+  {
+   "finding": "Keystone passed, bundles forged",
+   "state": "PARTIAL",
+   "known": "own tests pass; no proof against a coordinated return to an older copy",
+   "id": "F04"
+  },
+  {
+   "finding": "Cut-off history not noticed",
+   "state": "PARTIAL",
+   "known": "noticed when the last entry is kept elsewhere; otherwise a shortened history still looks whole",
+   "id": "F05"
+  },
+  {
+   "finding": "RSE-3, 64 rows differ",
+   "state": "PARTIAL",
+   "known": "880 of 880 recorded results repeat at the published commit; the original difference is not explained",
+   "id": "F06"
+  },
+  {
+   "finding": "RSI-X policy history inconsistent",
+   "state": "PARTIAL",
+   "known": "generations G0 to G10 are bound together in the published copy; the old campaign was not run again",
+   "id": "F07"
+  },
+  {
+   "finding": "Superorganism checksums differ",
+   "state": "OPEN",
+   "known": "65 files matched in version 7; scan 12 reports two bundles that failed",
+   "id": "F08"
+  },
+  {
+   "finding": "Engines withheld",
+   "state": "DISCLOSED",
+   "known": "three engines and 439 bundles are private; not tested by the auditor",
+   "id": "F09"
+  },
+  {
+   "finding": "RSI-X levels L1 to L6 not run",
+   "state": "NOT RUN",
+   "known": "no record of a run found",
+   "id": "F10"
+  }
+ ]
+}

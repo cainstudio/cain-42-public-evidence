@@ -13,6 +13,9 @@ Status on 28 December 2026: RSI: EXPERIMENTAL. Second-order improvement: NOT EST
 ## Files
 - [Front page](README.md): results and how to check them
 - [Registry](REGISTRY.md): every experiment with its outcome; machine-readable: REGISTRY.json
+- [Status](SUPERORGANISM_STATUS.md): current answers, five gates, open audit findings, failures
+- [Claim registry](CLAIM_REGISTRY.md): each claim with level, outcome, evidence and check; machine-readable: status/claims.json
+- [Repository map](FIRME_AI_REPOSITORY_MAP.md): 795 public repositories by group; machine-readable: status/repositories.json
 - [Scoreboard](SCOREBOARD.md): fifteen measures without a ranking
 - [Generation history](generation-history-2026-12-28/README.md): data, ledgers and a check program
 - [Count of public RSI evidence](github-evidence-count/README.md): method, limits and script
