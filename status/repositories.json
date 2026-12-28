@@ -4049,7 +4049,7 @@
   {
    "name": "cain-42-public-evidence",
    "role": "start",
-   "description": "RSI (recursive self-improvement) evidence by CAIN Studio: public score tables, check program, signed audit certificates and a count of RSI evidence on GitHub. CAIN-42 RSI-X, experimental. No engine code.",
+   "description": "RSI (recursive self-improvement) evidence by CAIN Studio: public score tables, check program, signed external audit attestations and a count of RSI evidence on GitHub. CAIN-42 RSI-X, experimental. No engine code.",
    "branch": "main",
    "commit": "67c5f72c2dc5a221fa3d5ba3247ca274ba615dc2",
    "last_push": "2026-12-28",

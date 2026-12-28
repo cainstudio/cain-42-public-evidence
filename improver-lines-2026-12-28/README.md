@@ -25,6 +25,8 @@ Plan and programs were fixed first (`PLAN.md`, `FROZEN.sha256`, `FROZEN_AT`). Ne
     python3 recheck.py results       # a second program: all 36 decisions, the four intervals, 48 of the 4,320 scores calculated again
     python3 -m unittest test_archive
 
+**One thing to know before you run `analyse.py`.** It writes `results/analysis.json` again, over the copy that `SHA256SUMS` lists. The file is frozen, so we do not change the program. On this machine the new copy came out byte for byte the same; on the Scan 16 auditor's machine it did not, and `SHA256SUMS` and `check_evidence.py` then failed on that one file. A different Python or numpy version is enough to change how a number is printed. **If that happens, nothing is wrong with the evidence:** restore the file with `git checkout results/analysis.json` and check again. `recheck.py` reads the rows and writes nothing.
+
 Our run: 36 decisions, 0 wrong; 48 scores, 0 different (`results/recheck.txt`). The second program uses the same search code to repeat a score, so it finds changed records but not a mistake in the search itself. `recheck.py` was written after the run.
 
 **Before this:** [the same question with one line](../archive-study-2026-12-28). There random settings did as well as the improved ones.
