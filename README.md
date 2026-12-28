@@ -126,6 +126,19 @@ In the pilot, a worse program became champion because any gain on nine reused ta
 The price: more real gains are left undecided. These three numbers come from the private engine, use the programs of one pilot, and cannot be checked here. The rule itself can: `python3 -m pytest adoption-rule`.
 The fix makes adoption safer. It does not show that the search improves itself, and the comparison above has not been repeated with it.
 
+## External AI audit, Scan 14 (28 December 2026)
+Overall verdict: **QUALIFIED**. Grokbot, an external AI auditor working at CAIN's request, checked this repository at commit `e86220c1` and several others.
+
+- **Reproduced:** the published numbers of the open studies here. The generation history is internally consistent, and all checksums match. The feedback study also held up with fresh seeds: +1.28 [1.14, 1.41] and +0.87 [0.69, 1.06], 40 lines. These are first-order gains on CAIN's own synthetic tasks.
+- **Not shown:** recursive or second-order self-improvement, and AGI.
+- **Could not be audited:** the engine, approval gate, prompt firewall and MCPGate, because they are private. Where the RSI-X scores came from could therefore not be checked.
+- **One defect found:** the verifier of study KSR-87 passes 11 of 12 checks and fails one, because one seed file is not in the sealed list. Only 5 of 16 planned seeds are present.
+- **Certification:** library security and the overall release are NOT CERTIFIED. Reproducibility could not be confirmed again for the private releases.
+
+**Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0.
+
+The fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication. CAIN checked the signatures of the verdict and the evidence manifest on 28 December 2026: both are valid for the key in the report (SHA-256 of the key file `27afd2b35aa2e9e3358cba51635c9ff57f1cfc26ee99c7f528a9daca9d553ae4`). CAIN has not received the archive with the logs, and the audit files are not included here.
+
 ## External AI audit, Scan 13 (25 December 2026)
 The auditor is Grokbot, an external AI auditor working at CAIN's request. It had access to the code. Its fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication.
 
