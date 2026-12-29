@@ -1,0 +1,102 @@
+{
+ "source_revision": null,
+ "related": [
+  "improver-lines-2026-12-28"
+ ],
+ "outside_checks": [],
+ "exploratory": true,
+ "id": "rule-search-2026-12-18",
+ "initiative": "L2, L3, B5, B6, B7",
+ "title": "Can the improver find a better way of producing candidates?",
+ "category": "second_order",
+ "date": "2026-12-18",
+ "question": "Can an improver that may change how candidates are made find a useful rule that was removed, and can the choice itself be improved?",
+ "result": "Narrow gains: the removed rule was found again in 8 of 8 seeds; no better pre-test was found; the improver of the improver chose the better exam in 2 of 8 seeds.",
+ "status": "LOCALLY_TESTED",
+ "raw_results": [
+  "B5_RESULTS.json",
+  "B6_RESULTS.json",
+  "B7_RESULTS.json",
+  "L2_L3_RESULTS.json"
+ ],
+ "reproduce": [
+  "python3 -I recheck.py"
+ ],
+ "claims": [
+  {
+   "claim": "B5",
+   "file": "recheck.txt",
+   "contains": "RECIPE_INVENTION   seeds 8  solved 0.446  rule found 3/8"
+  },
+  {
+   "claim": "B6 pre-test",
+   "file": "recheck.txt",
+   "contains": "B6_PREDICTIVE      seeds 8  solved 0.571  rule found 8/8  improver operations   50523"
+  },
+  {
+   "claim": "B6 full",
+   "file": "recheck.txt",
+   "contains": "B5_RECIPE          seeds 8  solved 0.571  rule found 8/8  improver operations  107976"
+  },
+  {
+   "claim": "L3",
+   "file": "recheck.txt",
+   "contains": "change adopted 2/8  all operations  137892"
+  },
+  {
+   "claim": "luck",
+   "file": "recheck.txt",
+   "contains": "2/8 against 0/8 0.233"
+  }
+ ],
+ "negative_findings": [
+  "B7: no setting of the pre-test beat the default.",
+  "B5 solved fewer tasks than plain tuning of settings.",
+  "L3: 2 of 8 against 0 of 8 could be luck, with 3.9 times the operations."
+ ],
+ "limitations": [
+  "Eight seeds and seven held-out tasks of one kind.",
+  "The rule was made by people and removed from the starting set.",
+  "Computing was not equal between the arms.",
+  "The engine is private: the experiments cannot be repeated from this folder.",
+  "One project; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "rules-l3",
+   "category": "second_order",
+   "question": "Does an improver of the improver choose the better exam?",
+   "outcome": "NOT_SHOWN",
+   "result": "2 of 8 seeds against 0 of 8, p = 0.23, 3.9 times the operations",
+   "file": "L2_L3_RESULTS.json",
+   "exploratory": true
+  },
+  {
+   "id": "rules-b5",
+   "category": "second_order",
+   "question": "Is changing the rules better than tuning settings?",
+   "outcome": "NOT_SHOWN",
+   "result": "0.446 against 0.482 of held-out tasks",
+   "file": "B5_RESULTS.json",
+   "exploratory": true
+  },
+  {
+   "id": "rules-b6",
+   "category": "second_order",
+   "question": "Does trying missing rules first find the removed rule?",
+   "outcome": "SUPPORTED",
+   "result": "8 of 8 seeds; 0.571 against 0.429 for tuning",
+   "file": "B6_RESULTS.json",
+   "exploratory": true
+  },
+  {
+   "id": "rules-b7",
+   "category": "second_order",
+   "question": "Is another pre-test better than the default?",
+   "outcome": "NOT_SHOWN",
+   "result": "seven settings, none better, one dearer",
+   "file": "B7_RESULTS.json",
+   "exploratory": true
+  }
+ ]
+}

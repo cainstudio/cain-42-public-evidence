@@ -1,0 +1,12 @@
+meta_test   chosen process - first process             +0.0672 [+0.0585, +0.0760]  campaigns better/equal/worse 39/0/1
+meta_test   chosen process - random process            +0.0552 [+0.0441, +0.0663]  campaigns better/equal/worse 34/5/1
+meta_test   chosen - first, wording A                  +0.0120 [+0.0025, +0.0214]  campaigns better/equal/worse 29/4/7
+meta_test   chosen - first, wording B                  +0.2177 [+0.1949, +0.2404]  campaigns better/equal/worse 39/1/0
+meta_test   chosen - first, wording C                  +0.0000 [+0.0000, +0.0000]  campaigns better/equal/worse 0/40/0
+meta_test   chosen - first, wording struct             -0.0006 [-0.0013, +0.0002]  campaigns better/equal/worse 7/22/11
+replication chosen process - first process             +0.0773 [+0.0663, +0.0883]  campaigns better/equal/worse 20/0/0
+replication chosen process - random process            +0.0659 [+0.0497, +0.0822]  campaigns better/equal/worse 18/1/1
+replication chosen - first, wording A                  +0.0227 [+0.0117, +0.0337]  campaigns better/equal/worse 16/2/2
+replication chosen - first, wording B                  +0.2365 [+0.2105, +0.2624]  campaigns better/equal/worse 20/0/0
+replication chosen - first, wording C                  +0.0000 [+0.0000, +0.0000]  campaigns better/equal/worse 0/20/0
+replication chosen - first, wording struct             +0.0000 [-0.0017, +0.0017]  campaigns better/equal/worse 5/11/4

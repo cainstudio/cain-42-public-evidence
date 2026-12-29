@@ -1,0 +1,20 @@
+4608 rows, 4 chains
+OK   main  generation 1: parent 0.553 child 0.633 gain +0.0803 [+0.0703, +0.0903] over 16 campaigns, resampled [+0.0689, +0.0918] (99%), effect 4.3 sd, campaigns up 16/16, tasks better/equal/worse 405/47/124, added ['lexicon', 'neg_scope', 'provenance', 'retraction', 'shrink', 'uncertainty'], votes 4 of 8
+OK   main  generation 2: parent 0.597 child 0.774 gain +0.1776 [+0.1570, +0.1981] over 16 campaigns, resampled [+0.1545, +0.2006] (99%), effect 4.6 sd, campaigns up 16/16, tasks better/equal/worse 401/58/117, added ['halving'], votes 8 of 8
+      same program, two sets of campaigns: generation 1 as child 0.633, as parent 0.597 (noise between sets -0.036)
+      generations in a row: 2; rule asked for 3 or more; then: no development episode found an improvement on top of the parent
+OK   rep1  generation 1: parent 0.537 child 0.611 gain +0.0747 [+0.0583, +0.0911] over 16 campaigns, resampled [+0.0544, +0.0933] (99%), effect 2.4 sd, campaigns up 15/16, tasks better/equal/worse 392/50/134, added ['lexicon', 'neg_scope', 'provenance', 'retraction', 'shrink', 'uncertainty'], votes 5 of 8
+OK   rep1  generation 2: parent 0.648 child 0.816 gain +0.1680 [+0.1521, +0.1839] over 16 campaigns, resampled [+0.1517, +0.1882] (99%), effect 5.6 sd, campaigns up 16/16, tasks better/equal/worse 410/46/120, added ['halving'], votes 8 of 8
+      same program, two sets of campaigns: generation 1 as child 0.611, as parent 0.648 (noise between sets +0.036)
+      generations in a row: 2; rule asked for 3 or more; then: no development episode found an improvement on top of the parent
+OK   rep2  generation 1: parent 0.524 child 0.616 gain +0.0920 [+0.0814, +0.1026] over 16 campaigns, resampled [+0.0810, +0.1046] (99%), effect 4.6 sd, campaigns up 16/16, tasks better/equal/worse 423/43/110, added ['lexicon', 'neg_scope', 'provenance', 'retraction', 'shrink', 'uncertainty'], votes 4 of 8
+OK   rep2  generation 2: parent 0.612 child 0.788 gain +0.1765 [+0.1601, +0.1929] over 16 campaigns, resampled [+0.1580, +0.1954] (99%), effect 5.7 sd, campaigns up 16/16, tasks better/equal/worse 408/55/113, added ['halving'], votes 8 of 8
+      same program, two sets of campaigns: generation 1 as child 0.616, as parent 0.612 (noise between sets -0.004)
+      generations in a row: 2; rule asked for 3 or more; then: no development episode found an improvement on top of the parent
+OK   rep3  generation 1: parent 0.538 child 0.617 gain +0.0787 [+0.0679, +0.0896] over 16 campaigns, resampled [+0.0653, +0.0902] (99%), effect 3.9 sd, campaigns up 16/16, tasks better/equal/worse 405/42/129, added ['lexicon', 'neg_scope', 'provenance', 'retraction', 'shrink', 'uncertainty'], votes 4 of 8
+OK   rep3  generation 2: parent 0.628 child 0.824 gain +0.1967 [+0.1808, +0.2127] over 16 campaigns, resampled [+0.1791, +0.2150] (99%), effect 6.6 sd, campaigns up 16/16, tasks better/equal/worse 421/57/98, added ['halving'], votes 8 of 8
+      same program, two sets of campaigns: generation 1 as child 0.617, as parent 0.628 (noise between sets +0.011)
+      generations in a row: 2; rule asked for 3 or more; then: no development episode found an improvement on top of the parent
+mean gain, generation 1: 0.0814  generation 2: 0.1797
+VERDICT by the rule fixed before the run: COMPOUNDING NOT ESTABLISHED (needs 3 generations in the main chain and in 2 of 3 repeats; all reached 2)
+every published number follows from the rows

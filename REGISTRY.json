@@ -166,6 +166,79 @@
    "outside_replications": 0
   },
   {
+   "folder": "second-order-audit-2026-12-29",
+   "id": "second-order-audit-2026-12-29",
+   "initiative": "E172, E179",
+   "title": "An improvement process that improved itself once (E172), and two generations in four chains (E179), checked again",
+   "category": "second_order",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I recalc_e172.py",
+    "python3 -I recalc_e179.py"
+   ],
+   "limitations": [
+    "A small world made by the same team; eight ready-made changes, none written by CAIN.",
+    "One step of the process; it was not used to improve itself again.",
+    "The start of E172 was weak: people had already found a better process.",
+    "The four chains share programs and task maker: repeats, not independent replications.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "The engine is private."
+   ],
+   "negative_findings": [
+    "E172: on a wording the search never saw, the better process brought exactly nothing.",
+    "E179: three generations were required, two were reached; compounding not established.",
+    "E170: from a stronger start no better process was found."
+   ],
+   "related": [
+    "improver-lines-2026-12-28",
+    "rule-search-2026-12-18"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "e172-process",
+     "category": "second_order",
+     "question": "Does the process CAIN chose make better improvements than its first one?",
+     "outcome": "SUPPORTED",
+     "result": "+0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077",
+     "file": "e172/campaigns.csv",
+     "exploratory": false
+    },
+    {
+     "id": "e172-new-wording",
+     "category": "second_order",
+     "question": "Does that carry over to a wording it never saw?",
+     "outcome": "NOT_SHOWN",
+     "result": "0.000 in 40 of 40 campaigns",
+     "file": "e172/campaigns.csv",
+     "exploratory": true
+    },
+    {
+     "id": "e179-two-steps",
+     "category": "generations",
+     "question": "Is each of two generations better than its parent?",
+     "outcome": "SUPPORTED",
+     "result": "+0.081, then +0.180, 4 of 4 chains",
+     "file": "e179/sealed_rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "e179-three-steps",
+     "category": "generations",
+     "question": "Do gains build up over three generations, as the plan required?",
+     "outcome": "NOT_SHOWN",
+     "result": "every chain stopped after two",
+     "file": "e179/sealed_rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "b308287a1322561f0ccbd5d1f7d3a96b3672fa47e5049b1634e8fd616ba40c60",
+   "outside_replications": 0
+  },
+  {
    "folder": "search-policy-studies-2026-12-29",
    "id": "search-policy-studies-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",
@@ -833,6 +906,108 @@
     }
    ],
    "manifest_sha256": "53764b0a7cade0ffa1687777fa648d6e84298050011256dff9e2822ddd7e30ef",
+   "outside_replications": 0
+  },
+  {
+   "folder": "compounding-45-worlds-2026-12-29",
+   "id": "compounding-45-worlds-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "Knowledge built on earlier knowledge beats knowledge handed over once, in 45 simulated worlds",
+   "category": "first_order",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Yes in these simulated worlds: all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]; a control for the schedule of attempts, added afterwards, holds. Gains shrink from round to round. Not second-order improvement.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up logic problems, built so that they share parts.",
+    "Compounding means here that later knowledge builds usefully on earlier knowledge; more than the sum of parts was not measured.",
+    "Equal counted steps, not equal time: growing knowledge used 4 to 34% more processor time in three measured worlds; a control for that is running.",
+    "The deciding win is small and its interval includes gains below the planned useful size.",
+    "The search programs are not published; the check covers the arithmetic only.",
+    "The order plan before results is shown only by our own records; no public registration.",
+    "The control was added after the result, on the same worlds.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "The way of learning never changed: not second-order improvement, not recursive self-improvement."
+   ],
+   "negative_findings": [
+    "The planned tests mixed knowledge with the schedule of attempts; a control had to be added after the result.",
+    "New solutions per round shrink after the second round: growth does not speed up.",
+    "In worlds with two 4-bit numbers growing knowledge was not ahead of the half-time hand-over on the exam (-0.2 points).",
+    "Earlier versions of the experiment did not compound."
+   ],
+   "related": [
+    "five-tests-no-compounding-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "compound-t1",
+     "category": "first_order",
+     "question": "Does growing knowledge beat one hand-over at half time on new problems?",
+     "outcome": "SUPPORTED",
+     "result": "+3.2 points [+0.7, +5.6]",
+     "file": "worlds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "compound-t2",
+     "category": "first_order",
+     "question": "Does it beat one early hand-over?",
+     "outcome": "SUPPORTED",
+     "result": "+4.6 points [+2.1, +7.1]",
+     "file": "worlds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "compound-t3",
+     "category": "first_order",
+     "question": "Does it beat no hand-over while learning?",
+     "outcome": "SUPPORTED",
+     "result": "+8.9 points [+6.4, +11.5]",
+     "file": "worlds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "compound-t4",
+     "category": "first_order",
+     "question": "Does it beat a memory of random circuits?",
+     "outcome": "SUPPORTED",
+     "result": "+26.3 points [+23.4, +29.3]",
+     "file": "worlds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "compound-t5",
+     "category": "first_order",
+     "question": "Does it solve more learning problems than one hand-over at half time?",
+     "outcome": "SUPPORTED",
+     "result": "+14.2 points [+12.1, +16.3]",
+     "file": "worlds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "compound-k1",
+     "category": "first_order",
+     "question": "Control: does it still win on new problems when the rival has the same six rounds?",
+     "outcome": "SUPPORTED",
+     "result": "+3.7 points [+1.4, +6.1]",
+     "file": "control.csv",
+     "exploratory": true
+    },
+    {
+     "id": "compound-k2",
+     "category": "first_order",
+     "question": "Control: does it still solve more learning problems?",
+     "outcome": "SUPPORTED",
+     "result": "+17.6 points [+15.5, +19.8]",
+     "file": "control.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "357666e7ee48171bfa6b97c952ff65b8085c409b7196ad5cbce95d69709b1ef0",
    "outside_replications": 0
   },
   {
@@ -1729,6 +1904,76 @@
     }
    ],
    "manifest_sha256": "c759824aa1c0c9b82fcb67800c5491ec0c1a3a538b8f310906734eeabf61b6ea",
+   "outside_replications": 0
+  },
+  {
+   "folder": "rule-search-2026-12-18",
+   "id": "rule-search-2026-12-18",
+   "initiative": "L2, L3, B5, B6, B7",
+   "title": "Can the improver find a better way of producing candidates?",
+   "category": "second_order",
+   "date": "2026-12-18",
+   "status": "LOCALLY_TESTED",
+   "result": "Narrow gains: the removed rule was found again in 8 of 8 seeds; no better pre-test was found; the improver of the improver chose the better exam in 2 of 8 seeds.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I recheck.py"
+   ],
+   "limitations": [
+    "Eight seeds and seven held-out tasks of one kind.",
+    "The rule was made by people and removed from the starting set.",
+    "Computing was not equal between the arms.",
+    "The engine is private: the experiments cannot be repeated from this folder.",
+    "One project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "B7: no setting of the pre-test beat the default.",
+    "B5 solved fewer tasks than plain tuning of settings.",
+    "L3: 2 of 8 against 0 of 8 could be luck, with 3.9 times the operations."
+   ],
+   "related": [
+    "improver-lines-2026-12-28"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "rules-l3",
+     "category": "second_order",
+     "question": "Does an improver of the improver choose the better exam?",
+     "outcome": "NOT_SHOWN",
+     "result": "2 of 8 seeds against 0 of 8, p = 0.23, 3.9 times the operations",
+     "file": "L2_L3_RESULTS.json",
+     "exploratory": true
+    },
+    {
+     "id": "rules-b5",
+     "category": "second_order",
+     "question": "Is changing the rules better than tuning settings?",
+     "outcome": "NOT_SHOWN",
+     "result": "0.446 against 0.482 of held-out tasks",
+     "file": "B5_RESULTS.json",
+     "exploratory": true
+    },
+    {
+     "id": "rules-b6",
+     "category": "second_order",
+     "question": "Does trying missing rules first find the removed rule?",
+     "outcome": "SUPPORTED",
+     "result": "8 of 8 seeds; 0.571 against 0.429 for tuning",
+     "file": "B6_RESULTS.json",
+     "exploratory": true
+    },
+    {
+     "id": "rules-b7",
+     "category": "second_order",
+     "question": "Is another pre-test better than the default?",
+     "outcome": "NOT_SHOWN",
+     "result": "seven settings, none better, one dearer",
+     "file": "B7_RESULTS.json",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "0934e83a91b8376dcf4621eca106254e52539ff8e483c8791d579dc05382d3f1",
    "outside_replications": 0
   }
  ]

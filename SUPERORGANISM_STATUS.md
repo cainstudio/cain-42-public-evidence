@@ -3,7 +3,7 @@
 # CAIN-42: where the research stands
 
 **AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. Independent replications: 0.**
-"Superorganism" is the name of a research goal. It is not a result. State: 2026-12-28.
+"Superorganism" is the name of a research goal. It is not a result. State: 2026-12-29.
 
 | Question | Answer |
 | --- | --- |
@@ -66,6 +66,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - Our simple hyperdimensional memory always chose best fit and was 0.909 points worse than an ordinary regression. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - The same regression also beat the learner that keeps ten examples (0.112 against 0.251, described comparison). ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
+- E172: on a wording the search never saw, the better process brought exactly nothing. ([second-order-audit-2026-12-29](second-order-audit-2026-12-29))
+- E179: three generations were required, two were reached; compounding not established. ([second-order-audit-2026-12-29](second-order-audit-2026-12-29))
+- E170: from a stronger start no better process was found. ([second-order-audit-2026-12-29](second-order-audit-2026-12-29))
 - Choosing by score did worse than accepting every random change. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - Random settings without any search did better than the evolved policies. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - The archive with credit had no useful effect. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
@@ -103,6 +106,10 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - More varied experience was not shown to help. ([designed-schedules-2026-12-29](designed-schedules-2026-12-29))
 - Inputs that look important were not shown to be the ones that matter. ([designed-schedules-2026-12-29](designed-schedules-2026-12-29))
 - On two of eight kinds the fixed rule was slightly better than the designed schedules. ([designed-schedules-2026-12-29](designed-schedules-2026-12-29))
+- The planned tests mixed knowledge with the schedule of attempts; a control had to be added after the result. ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
+- New solutions per round shrink after the second round: growth does not speed up. ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
+- In worlds with two 4-bit numbers growing knowledge was not ahead of the half-time hand-over on the exam (-0.2 points). ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
+- Earlier versions of the experiment did not compound. ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
 - All three methods that only watch make many false causal claims. ([causal-methods-known-truth-2026-12-29](causal-methods-known-truth-2026-12-29))
 - The coin still missed about one true pair in ten. ([causal-methods-known-truth-2026-12-29](causal-methods-known-truth-2026-12-29))
 - The best programs were worse than best fit in the foreign worlds, on all 60 tasks on average. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
@@ -142,3 +149,6 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - More real gains stay undecided. ([adoption-rule-v3](adoption-rule))
 - Four ways around the approval check worked. ([audit-scan-13](audit-scan-13))
 - Recursive against random was not confirmed. ([audit-scan-13](audit-scan-13))
+- B7: no setting of the pre-test beat the default. ([rule-search-2026-12-18](rule-search-2026-12-18))
+- B5 solved fewer tasks than plain tuning of settings. ([rule-search-2026-12-18](rule-search-2026-12-18))
+- L3: 2 of 8 against 0 of 8 could be luck, with 3.9 times the operations. ([rule-search-2026-12-18](rule-search-2026-12-18))

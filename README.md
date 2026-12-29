@@ -5,7 +5,7 @@
 
 **Our goal: to lead recursive self-improvement in 2027, and to prove it in the open. Equal compute, fresh tasks, every failure published.** This is a goal, not a result; the status below says what is shown so far.
 
-CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks; self-improvement of the process has not been shown.
+CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks. In one small test its search also improved its own improvement process, by one step; lasting self-improvement has not been shown.
 This repository holds results that anyone can check, failures included. The engine source code is private and is not here.
 
 **Status:** recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. [Signed checks on record](#find-it): 3. Independent scientific replications: none yet, open call.
@@ -14,10 +14,19 @@ This repository holds results that anyone can check, failures included. The engi
 | You want to know | Page |
 |---|---|
 | Where does the research stand, failures and open audit findings included? | **[Status](SUPERORGANISM_STATUS.md)** |
+| **Does it get better at getting better? Wins and losses** | **[Second-order evidence](SECOND_ORDER.md)** |
+| Third order: what it means and where we stand | [Third order](THIRD_ORDER.md) |
+| What does compounding mean here, and what is shown? | **[Compounding](COMPOUNDING.md)** |
 | What exactly do we claim, and how do I check it? | **[Claim registry](CLAIM_REGISTRY.md)** |
 | Which of our 795 public repositories holds what? | **[Repository map](FIRME_AI_REPOSITORY_MAP.md)** |
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
+
+## New on 29 December 2026: the second-order evidence on one page
+[Our tests of "getting better at getting better"](SECOND_ORDER.md), wins and losses. The strongest win: [CAIN's search changed its own improvement process](second-order-audit-2026-12-29/README.md), and the new process made better improvements in 39 of 40 new campaigns, by +0.067 on a scale from 0 to 1. **On a wording it had never seen it gained exactly nothing,** and a chain of better and better improvers has not been shown.
+
+## New on 29 December 2026: knowledge that builds on knowledge
+[Five planned tests in 45 simulated worlds](compounding-45-worlds-2026-12-29): knowledge built on earlier knowledge **beat knowledge handed over once**, with an equal count of computing steps, by a small 3.2 points of 100 on new problems. A control added afterwards shows that the schedule of attempts does not explain it. **The gains shrink from round to round,** and the way of learning never changed: second-order self-improvement is not established. Our earlier search engines still [do not compound](five-tests-no-compounding-2026-12-29).
 
 ## New on 29 December 2026: foreseeing a collapse from small failures
 [Five planned tests in 160 simulated networks](failure-cascades-2026-12-29): software that had only seen small failures foresaw large ones better than simple rules and named how failures spread in 141 of 160. **Its plan for protecting parts was not shown to be better than a simple one,** and in each kind of network one simple rule still beats it. Simulation only.

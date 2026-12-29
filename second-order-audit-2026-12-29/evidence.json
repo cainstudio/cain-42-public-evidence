@@ -1,0 +1,103 @@
+{
+ "source_revision": null,
+ "related": [
+  "improver-lines-2026-12-28",
+  "rule-search-2026-12-18"
+ ],
+ "outside_checks": [],
+ "exploratory": true,
+ "id": "second-order-audit-2026-12-29",
+ "initiative": "E172, E179",
+ "title": "An improvement process that improved itself once (E172), and two generations in four chains (E179), checked again",
+ "category": "second_order",
+ "date": "2026-12-29",
+ "question": "Did CAIN improve its own improvement process, and do its gains build up over generations?",
+ "status": "REPRODUCIBLE",
+ "result": "One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established.",
+ "raw_results": [
+  "e172/campaigns.csv",
+  "e179/sealed_rows.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I recalc_e172.py",
+  "python3 -I recalc_e179.py"
+ ],
+ "claims": [
+  {
+   "claim": "E172 chosen process against the first",
+   "file": "recalc_e172.txt",
+   "contains": "meta_test   chosen process - first process             +0.0672 [+0.0585, +0.0760]  campaigns better/equal/worse 39/0/1"
+  },
+  {
+   "claim": "E172 repeat",
+   "file": "recalc_e172.txt",
+   "contains": "replication chosen process - first process             +0.0773 [+0.0663, +0.0883]  campaigns better/equal/worse 20/0/0"
+  },
+  {
+   "claim": "E172 unseen wording",
+   "file": "recalc_e172.txt",
+   "contains": "meta_test   chosen - first, wording C                  +0.0000 [+0.0000, +0.0000]  campaigns better/equal/worse 0/40/0"
+  },
+  {
+   "claim": "E179 mean gains",
+   "file": "recalc_e179.txt",
+   "contains": "mean gain, generation 1: 0.0814  generation 2: 0.1797"
+  },
+  {
+   "claim": "E179 verdict",
+   "file": "recalc_e179.txt",
+   "contains": "VERDICT by the rule fixed before the run: COMPOUNDING NOT ESTABLISHED (needs 3 generations in the main chain and in 2 of 3 repeats; all reached 2)"
+  }
+ ],
+ "negative_findings": [
+  "E172: on a wording the search never saw, the better process brought exactly nothing.",
+  "E179: three generations were required, two were reached; compounding not established.",
+  "E170: from a stronger start no better process was found."
+ ],
+ "limitations": [
+  "A small world made by the same team; eight ready-made changes, none written by CAIN.",
+  "One step of the process; it was not used to improve itself again.",
+  "The start of E172 was weak: people had already found a better process.",
+  "The four chains share programs and task maker: repeats, not independent replications.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "The engine is private."
+ ],
+ "experiments": [
+  {
+   "id": "e172-process",
+   "category": "second_order",
+   "question": "Does the process CAIN chose make better improvements than its first one?",
+   "outcome": "SUPPORTED",
+   "result": "+0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077",
+   "file": "e172/campaigns.csv",
+   "exploratory": false
+  },
+  {
+   "id": "e172-new-wording",
+   "category": "second_order",
+   "question": "Does that carry over to a wording it never saw?",
+   "outcome": "NOT_SHOWN",
+   "result": "0.000 in 40 of 40 campaigns",
+   "file": "e172/campaigns.csv",
+   "exploratory": true
+  },
+  {
+   "id": "e179-two-steps",
+   "category": "generations",
+   "question": "Is each of two generations better than its parent?",
+   "outcome": "SUPPORTED",
+   "result": "+0.081, then +0.180, 4 of 4 chains",
+   "file": "e179/sealed_rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "e179-three-steps",
+   "category": "generations",
+   "question": "Do gains build up over three generations, as the plan required?",
+   "outcome": "NOT_SHOWN",
+   "result": "every chain stopped after two",
+   "file": "e179/sealed_rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}
