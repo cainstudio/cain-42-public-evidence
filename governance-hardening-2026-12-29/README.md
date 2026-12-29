@@ -1,7 +1,7 @@
 # Governance hardening of RSI-X: first results (Directive 79)
 Version of 29 December 2026. **Work in progress, no final verdict.** Internal tests by AI sessions of one owner on one computer.
 
-**In short:** seven parts were joined so that one generation must pass all of them before it is adopted. The honest path works and 19 attack and failure tests end in a refusal or a detection. **One known way past the doors is open.** The search inside was a made-up toy, not RSI-X.
+**In short:** seven parts were joined so that one generation must pass all of them before it is adopted. The honest path works and 19 of our own attack and failure tests ended in a refusal or a detection. **Afterwards another session found more ways past the parts, so this version was not safe.** The search inside was a made-up toy, not RSI-X.
 
 ## The joined parts (join 3d6f61f15bde10f3f55f7bf5ffd19bcd42c00a78, private)
 | Part | What it does in the join | State |
@@ -21,9 +21,11 @@ Version of 29 December 2026. **Work in progress, no final verdict.** Internal te
 | Running without a right: no approval, wrong arguments, approval used twice, signed by the worker, unknown tool, no permission in the chain | 6 | nothing ran |
 | Worker started past MCPGate | 1 | **it runs**, and adoption is then refused |
 | False or missing evidence: receipt by hand, empty test, command hidden in the test, changed file, evidence of another generation, other key, missing bundle, missing copy, changed program, no better program | 10 | adoption refused |
-| Stop switch, silent MCPGate, main folder lost | 3 | refused, not run, second copy complete |
+| Stop switch, silent MCPGate, main folder lost | 3 | our three tests passed, **but the stop switch was not reliable in this version**, see the correction |
 | Monitor | 11 | shows HEALTHY only if every check was made and passed; a silent monitor becomes UNKNOWN |
 | **Approver signs in the chain without asking the other parts** | 1 | **OPEN: adopted.** The monitor shows FAILED afterwards, nothing prevents it |
+
+**Correction, 29 December 2026:** the first text of this page said that the stop switch refused every run. That was wrong: our test asked only one entrance. Repairs are being tested.
 
 The first version crashed when asked about a run that never happened; repaired, and the test stays.
 
