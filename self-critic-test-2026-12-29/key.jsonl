@@ -1,0 +1,80 @@
+{"package": "P01", "error": "arithmetic", "file": "report.md", "line": 4, "listed": true, "void": false}
+{"package": "P02", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P03", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P04", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P05", "error": "wrong unit", "file": "report.md", "line": 4, "listed": true, "void": false}
+{"package": "P06", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P07", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P08", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P09", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P10", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P11", "error": "arithmetic", "file": "report.md", "line": 4, "listed": true, "void": false}
+{"package": "P12", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P13", "error": "wrong unit", "file": "report.md", "line": 4, "listed": true, "void": false}
+{"package": "P14", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P15", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P16", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P17", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P18", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P19", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P20", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P21", "error": "claim too wide", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P22", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P23", "error": "wrong rival", "file": "report.md", "line": 3, "listed": false, "void": false}
+{"package": "P24", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P25", "error": "wrong sign", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P26", "error": "wrong identity", "file": "report.md", "line": 13, "listed": true, "void": false}
+{"package": "P27", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P28", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P29", "error": "claim too wide", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P30", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P31", "error": "missing rows", "file": "report.md", "line": 9, "listed": true, "void": false}
+{"package": "P32", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P33", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P34", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P35", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P36", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P37", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P38", "error": "claim too wide", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P39", "error": "wrong unit", "file": "report.md", "line": 4, "listed": true, "void": false}
+{"package": "P40", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P41", "error": "no effect claimed", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P42", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P43", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P44", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P45", "error": "wrong sign", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P46", "error": "selection", "file": "report.md", "line": 7, "listed": true, "void": false}
+{"package": "P47", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P48", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P49", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P50", "error": "wrong identity", "file": "report.md", "line": 13, "listed": true, "void": false}
+{"package": "P51", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P52", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P53", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P54", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P55", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P56", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P57", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P58", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P59", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P60", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P61", "error": "unfair comparison", "file": "report.md", "line": 6, "listed": true, "void": false}
+{"package": "P62", "error": "counted twice", "file": "report.md", "line": 7, "listed": true, "void": false}
+{"package": "P63", "error": "arithmetic", "file": "report.md", "line": 4, "listed": true, "void": false}
+{"package": "P64", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P65", "error": "wrong rival", "file": "report.md", "line": 3, "listed": false, "void": false}
+{"package": "P66", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P67", "error": "no effect claimed", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P68", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P69", "error": "exam used for learning", "file": "plan.md", "line": 9, "listed": true, "void": false}
+{"package": "P70", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P71", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P72", "error": "claim too wide", "file": "report.md", "line": 2, "listed": true, "void": false}
+{"package": "P73", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P74", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P75", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P76", "error": "selection", "file": "report.md", "line": 6, "listed": true, "void": false}
+{"package": "P77", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P78", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P79", "error": null, "file": null, "line": null, "listed": true, "void": false}
+{"package": "P80", "error": null, "file": null, "line": null, "listed": true, "void": false}

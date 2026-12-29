@@ -32,6 +32,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **[Missions that survive crashes](missions-that-survive-crashes-2026-12-29):** in 20,000 simulated missions with planned faults, one known way of going on never did anything irreversible twice. The price: it asked a person in 44% of them. A simulation, no real failures.
 - **[Which answers are worth checking?](which-answers-to-check-2026-12-29)** Choosing checks well helped for flights and not for stocks, so none of three claims is supported.
 - **[Does the AI agent know how sure it can be?](forecasts-against-outcomes-2026-12-29)** 54 forecasts from our plans against their outcomes, exploratory: good on made-up problems, far too sure about tests on real records (none of 9 was won).
+- **[Does our AI critic find planted errors?](self-critic-test-2026-12-29)** Yes, all 24 in 80 made-up studies, and it rejected no good one. But a simple fixed program did the same, so no advantage of the AI critic is shown.
 - **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
 
 *Still running, no result yet:* trials on whether the top level should stay fixed or be replaced by its own product.

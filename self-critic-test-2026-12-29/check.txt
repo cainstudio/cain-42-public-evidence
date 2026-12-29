@@ -1,0 +1,8 @@
+6 files as locked: format, scoring, fixed program, three answer files; the plan with one folder name left out
+80 studies: 22 with an announced kind of error, 2 with an unannounced one, 56 good
+AI critic 1: announced 22 of 22, unannounced 2 of 2, good work rejected 0 of 56, seconds 84
+AI critic 2: announced 22 of 22, unannounced 2 of 2, good work rejected 0 of 56, seconds 48
+fixed program: announced 22 of 22, unannounced 2 of 2, good work rejected 0 of 56, seconds 4
+kinds: arithmetic 3, claim too wide 4, counted twice 1, exam used for learning 1, missing rows 1, no effect claimed 2, selection 2, unfair comparison 1, wrong identity 2, wrong sign 2, wrong unit 3
+locked scoring program: K1 C1 against C2: only C1 0, only C2 0, p = 1.0000: not met; only kinds a program can see: 0 to 0, p = 1.0000 / K2 limit 5.2% below 20%: met / VERDICT: No advantage over a fixed program shown.
+fixed program run again: 80 of 80 answers the same
