@@ -16,6 +16,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [One good question repairs more code; equations found in simulation do not win on real El Nino records](repair-questions-and-real-forecasts-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. One chosen question raises correct repairs from 80% to 95.5%; a vote does not help. Found equations beat similar past states on simulated systems, but win nothing at 6 months on real El Nino records. |
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
 | [Missions that survive crashes: nothing irreversible twice, at the price of asking a person](missions-that-survive-crashes-2026-12-29) | 2026-12-29 | verification | REPRODUCIBLE | Yes in simulation: 0 of 20,000 missions with planned faults, and no false finish. It asked a person in 43.9% of them. The usual way, saving progress, repeated something irreversible in 36.8%. |
+| [Does it help to remember how good each source is?](memory-of-sources-2026-12-29) | 2026-12-29 | first order, exploratory | REPRODUCIBLE | A little: +0.054 points per fact against a new start, with few facts per round. Looking at all old statements again is better than the record, and growth over the rounds was not shown. Made-up facts, known methods; not compounding. |
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
 | [A queue of jobs with unknown running times: our elaborate rule lost to a simple one](job-queue-unknown-times-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. The textbook rule that may swap running jobs did slightly better (0.827 against 0.823 of the value in time) with about a fifth of the processor time. Swapping itself helped (+0.046 and +0.041) but wastes more machine time. Simulation only. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
@@ -94,6 +95,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do earlier formulas waste bins for ever on some stream? | negative, exploratory | **SUPPORTED** | 51 cases accepted by Lean: 50 of 60 formulas and best fit | [index.json](packing-proofs-lean-2026-12-29/index.json) |
 | Can a mission go on after a crash without doing anything irreversible twice? | verification | **SUPPORTED** | 0 of 20,000 missions; asks a person in 43.9% | [missions.csv](missions-that-survive-crashes-2026-12-29/missions.csv) |
 | Does it ask less often than always asking? | verification | **SUPPORTED** | 43.9% against 58.4% of missions | [missions.csv](missions-that-survive-crashes-2026-12-29/missions.csv) |
+| Does a record of the sources beat a new start in every round? | first order, exploratory | **SUPPORTED** | +0.062 (+0.035 to +0.090), again +0.054 (+0.032 to +0.075) points per fact | [rows_controls.csv](memory-of-sources-2026-12-29/rows_controls.csv) |
+| Does the right record beat a record with mixed-up names? | first order, exploratory | **SUPPORTED** | +0.056 (+0.032 to +0.080) points per fact | [rows_controls.csv](memory-of-sources-2026-12-29/rows_controls.csv) |
+| Does the record do better than all raw statements at once? | first order, exploratory | **CONTRADICTED** | -0.033 (-0.050 to -0.017) points per fact | [rows_controls.csv](memory-of-sources-2026-12-29/rows_controls.csv) |
+| Does the advantage of the record grow over the rounds? | first order, exploratory | **NOT SHOWN** | +0.039 (-0.041 to +0.120) from round 2 to round 5 | [rows_first.csv](memory-of-sources-2026-12-29/rows_first.csv) |
 | Does looking ahead pack better than best fit? | closed loop | **SUPPORTED** | -0.90 [-1.21, -0.59] points, second set -0.97 [-1.32, -0.61] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Does choosing again beat choosing once? | closed loop | **NOT SHOWN** | -0.60 [-1.11, -0.09], but second set -0.27 [-0.76, +0.23] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Does it need true information about its stream? | closed loop | **SUPPORTED** | -0.54 [-0.94, -0.15], second set -0.49 [-0.83, -0.15] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
@@ -243,11 +248,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 21 |
+| CONTRADICTED | 22 |
 | DESCRIPTIVE | 10 |
 | INVALID | 2 |
-| NOT SHOWN | 68 |
-| SUPPORTED | 91 |
+| NOT SHOWN | 69 |
+| SUPPORTED | 93 |
 
 | Kind | Experiments |
 |---|---|
@@ -255,7 +260,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 19 |
 | evolution | 39 |
-| first order | 44 |
+| first order | 48 |
 | generations | 11 |
 | governance | 3 |
 | negative | 32 |
@@ -267,7 +272,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 32 |
+| REPRODUCIBLE | 33 |
 
 | Kind | Packages |
 |---|---|
@@ -275,7 +280,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 2 |
 | closed_loop | 3 |
 | evolution | 4 |
-| first_order | 6 |
+| first_order | 7 |
 | generations | 2 |
 | governance | 2 |
 | negative | 11 |

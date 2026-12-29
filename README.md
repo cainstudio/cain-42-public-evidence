@@ -36,6 +36,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **[Which part of an acting agent helps?](agent-in-a-grid-world-2026-12-29)** In a made-up grid world, planning again after every step helped most, a textbook idea. Three agents that share were not shown to beat one with the same experience in the normal worlds, and barely did in the harder ones.
 - **[Does it pay to see which advisers err together?](advisers-with-common-errors-2026-12-29)** Yes, a little: 0.02 and 0.01 points per question over the best usual method. The advisers are programs, not people.
 - **[A queue of jobs with unknown running times](job-queue-unknown-times-2026-12-29):** our elaborate rule lost, by a little, to a simple textbook rule that needs a fifth of the processor time.
+- **[Does it help to remember how good each source is?](memory-of-sources-2026-12-29)** A little, in made-up facts: a checked record beat a new start by 0.05 points per fact. Looking at all old statements again did better, and the advantage was not shown to grow, so this is not compounding.
 - **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
 
 *Still running, no result yet:* trials on whether the top level should stay fixed or be replaced by its own product.
@@ -128,6 +129,7 @@ Most packages need only Python 3.10 or newer. These need more:
 |---|---|
 | [scaling](scaling-study-2026-12-28), [improver lines](improver-lines-2026-12-28), [feedback](feedback-study-2026-12-28) and [archive](archive-study-2026-12-28) studies | numpy, scipy and the C compiler gcc |
 | [when to stop an exam](when-to-stop-an-exam-2026-12-29) | numpy, scipy |
+| new rows of [the memory of sources](memory-of-sources-2026-12-29) | numpy |
 | the second counts and new rows of [the acting agent](agent-in-a-grid-world-2026-12-29), [the advisers](advisers-with-common-errors-2026-12-29) and [the job queue](job-queue-unknown-times-2026-12-29) | numpy, scipy; gcc for the first and third |
 | [small switch and learning](small-switch-and-learning-2026-12-29) | gcc |
 | [hypotheses, proofs, tracing](hypotheses-proofs-tracing-2026-12-29) | gcc; Lean for the proofs |
