@@ -28,12 +28,14 @@ The nearest thing we have is **L3**: an improver of the improver chose a better 
 | Five generations of | Shown? |
 |---|---|
 | running the loop: proposal, approval, exam, decision, record | **yes**, in one recorded run |
-| improvement | **three of five**: 0.692, 0.871, 0.890, 0.915; generations 4 and 5 brought nothing better and were not adopted |
-| inheritance | in the three adopted generations |
+| improvement | **three of five**: 0.692, 0.871, 0.890, 0.915; generations 4 and 5 were refused (reported change -0.004 and 0.000; their exam rows were not kept, so these two cannot be recalculated) |
+| inheritance | **yes**: the solver in the three adopted generations, search knowledge in all five; whether that knowledge helped was not tested |
 | a better way of improving, second or third order | **no** |
 | approval by a person | **no**: a program signed every approval |
+| signed proof that an approved job ran | **no**: the ledger has no execution records, and the receipts are not signed |
+| the full chain CAIN, MCPGate, ClawX | **no**: they were not part of this run |
 
-The auditor repeated the run 40 times with new random numbers; all 40 improved. Verdict: QUALIFIED, because approver, witness and engine ran on one machine.
+A second program, written by another AI session of the project, checked the raw records on 29 December: hashes, parents, signatures and the gains of generations 1 to 3 agree. The records themselves are private. The outside AI auditor repeated the run 40 times with new random numbers; all 40 improved. Verdict: QUALIFIED, because approver, witness and engine ran on one machine.
 
 ## What comes next
 A test is being prepared. Its result will be published, whatever it shows.
