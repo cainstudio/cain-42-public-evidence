@@ -277,6 +277,15 @@
      "note": null
     },
     {
+     "question": "Can a learned rule for choosing experiments beat the textbook rule?",
+     "outcome": "NOT_SHOWN",
+     "result": "error +0.0048 (-0.0012 to +0.0108), 400 worlds",
+     "size": "400 worlds",
+     "exploratory": false,
+     "package": "finding-causes-exam-2026-12-29",
+     "note": null
+    },
+    {
      "question": "Improved improver better than the first one, twelve lines?",
      "outcome": "NOT_SHOWN",
      "result": "+0.147 points [+0.015, +0.280], p = 0.127 after correction",

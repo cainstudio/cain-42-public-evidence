@@ -21,6 +21,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [What stands behind our five-generation claims: an internal audit](foundation-audit-2026-12-29) | 2026-12-29 | verification, exploratory | PARTIAL | RSI-X never improved five times in a row (at most 3 of 5). One small separate study, E181, did so six times by choosing from ready-made changes. Second-order improvement and compounding are not established. |
 | [Five planned tests: CAIN's improvements do not compound](five-tests-no-compounding-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems. |
 | [Five generations in a row (Directive 78): closed without a test, verdict E](five-generation-trials-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | No. The five-generation test was not run; six trial chains had one to three steps up, never five, and on average one plain search with far less computing did better. Verdict E: not enough evidence. |
+| [Can a program find causes by choosing its own experiments?](finding-causes-exam-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Textbook choice of experiments beats chance and a fixed order. A learned choice is not shown to beat the textbook. When one other mechanism changes, plain correlations predict better than causes. Generational compounding is not established. |
 | [Foreseeing collapses from small failures, in simulated networks](failure-cascades-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software. |
 | [Designed schedules beat simple rules; a learned chooser does not](designed-schedules-2026-12-29) | 2026-12-29 | evolution | REPRODUCIBLE | Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems. |
 | [Coordinating, remembering, inheriting: four tests, mostly without the gain we hoped for](coordination-and-memory-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Methods help each other when they hand solutions on. An adapting coordinator, a memory of earlier problems and four generations are not shown to beat a good single method, a mixed-up memory and one long run. |
@@ -109,6 +110,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do five generations beat one plain search? | negative, exploratory | **NOT SHOWN** | plain search 0.602 after 1,000 scores; chains ended between 0.51 and 0.61 | [plain_search.csv](five-generation-trials-2026-12-29/plain_search.csv) |
 | Does a fixed top level find an improver better than guessing? | second order, exploratory | **NOT SHOWN** | +0.023 (standard error 0.0099) over six chains; second session +0.013 (0.0095) | [improver_retest.csv](five-generation-trials-2026-12-29/improver_retest.csv) |
 | Does the improver change at all in the first setting? | negative, exploratory | **NOT SHOWN** | replaced in 0 of 10 generations, two chains | [first_setting.csv](five-generation-trials-2026-12-29/first_setting.csv) |
+| Does choosing experiments by expected information find causes sooner than chance? | first order | **SUPPORTED** | error -0.0133 (-0.0193 to -0.0072), 400 worlds | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| Does it find causes sooner than a fixed order? | first order | **SUPPORTED** | error -0.0115 (-0.0172 to -0.0058), 400 worlds | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| Can a learned rule for choosing experiments beat the textbook rule? | second order | **NOT SHOWN** | error +0.0048 (-0.0012 to +0.0108), 400 worlds | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| Are causal claims reliable when a cause is hidden, if a direct experiment confirms them? | verification | **SUPPORTED** | 0 false of 315 claims, at most 1.7% | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| What-if questions: does the right assumption about noise beat the wrong one? | first order | **SUPPORTED** | error -0.0132 (-0.0141 to -0.0124), 400 worlds; nearly a check | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| When one other mechanism changes, do causes predict better than all correlations? | negative | **CONTRADICTED** | error +0.0124 (+0.0084 to +0.0164), 423 worlds | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| Eight steps ahead with one variable held: does a step model beat a fair average? | first order | **SUPPORTED** | error -0.0128 (-0.0148 to -0.0109), 600 worlds; nearly a check | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| Do inherited arrows help more than inheriting only how common arrows are? | first order | **SUPPORTED** | error -0.0460 (-0.0537 to -0.0384), 60 lines | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| Does doubt keep the cost of false inheritance under 0.02? | first order | **SUPPORTED** | error +0.0050 (-0.0018 to +0.0118), 60 lines | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
+| Does more data still help from generation 2 to 5? (Not better learning) | first order | **SUPPORTED** | error -0.0132 (-0.0206 to -0.0058), 60 lines | [rows.tar.xz](finding-causes-exam-2026-12-29/rows.tar.xz) |
 | Does the software foresee damage better than the best simple rule? | first order | **SUPPORTED** | -0.126 [-0.156, -0.096] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
 | Does it foresee the point of collapse better? | first order | **SUPPORTED** | -2.5 parts [-3.6, -1.4] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
 | Is its protection plan better than a simple plan? | first order | **NOT SHOWN** | -0.006 [-0.014, +0.001] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
@@ -204,11 +215,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 19 |
+| CONTRADICTED | 20 |
 | DESCRIPTIVE | 9 |
 | INVALID | 2 |
-| NOT SHOWN | 61 |
-| SUPPORTED | 68 |
+| NOT SHOWN | 62 |
+| SUPPORTED | 76 |
 
 | Kind | Experiments |
 |---|---|
@@ -216,19 +227,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 12 |
 | evolution | 39 |
-| first order | 24 |
+| first order | 31 |
 | generations | 11 |
 | governance | 3 |
-| negative | 30 |
-| second order | 15 |
+| negative | 31 |
+| second order | 16 |
 | transfer | 9 |
-| verification | 5 |
+| verification | 6 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 26 |
+| REPRODUCIBLE | 27 |
 
 | Kind | Packages |
 |---|---|
@@ -236,7 +247,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 2 |
 | closed_loop | 2 |
 | evolution | 4 |
-| first_order | 4 |
+| first_order | 5 |
 | generations | 2 |
 | governance | 2 |
 | negative | 9 |

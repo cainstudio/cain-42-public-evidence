@@ -1,0 +1,8 @@
+PLAN.md as frozen
+RULE.txt as frozen
+exam.py as frozen
+second_count.py as frozen
+350391 rows
+exam-report.txt comes out the same
+second-count.txt same means and verdicts, interval ends within 0.001
+all right

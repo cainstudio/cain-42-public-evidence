@@ -1,0 +1,12 @@
+discover 1000200 200 worlds, 148 s, 20:15:10
+discover 1000000 200 worlds, 150 s, 20:15:12
+hidden 2000200 200 worlds, 58 s, 20:16:08
+hidden 2000000 200 worlds, 57 s, 20:16:09
+inherit 6130 30 worlds, 108 s, 20:17:56
+inherit 6100 30 worlds, 107 s, 20:17:56
+rule 1000200 200 worlds, 20 s, 20:18:16
+rule 1000000 200 worlds, 20 s, 20:18:16
+time 3000000 600 worlds, 1 s, 20:18:17
+counter 4000000 400 worlds, 33 s, 20:18:50
+shift 5100000 600 worlds, 31 s, 20:19:21
+ALL
