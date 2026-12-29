@@ -1,0 +1,7 @@
+20000 missions, each with 1 to 3 planned faults
+start again: correct 35.7%, false finish 17.8%, twice 51.1% (10211), asks 0.0%
+save progress: correct 47.7%, false finish 20.4%, twice 36.8% (7354), asks 0.0%
+check first: correct 67.0%, false finish 0.0%, twice 7.8% (1565), asks 26.1%
+check first, with key: correct 70.3%, false finish 0.0%, twice 4.1% (816), asks 26.1%
+repeat only if safe: correct 56.1%, false finish 0.0%, twice 0.0% (0), asks 43.9%
+always ask: correct 41.6%, false finish 0.0%, twice 0.0% (0), asks 58.4%

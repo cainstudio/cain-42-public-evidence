@@ -57,6 +57,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- None of the three claims holds in both worlds. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
+- The rule for choosing was no better than checking what is most disputed. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
+- The forecasts were too confident. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
 - Stopping by the value of information was no better than two simple tuned limits, and worse when the noise doubled. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
 - The learning rule lost to never changing anything in three of six situations. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
 - With 86% good candidates, accepting everything without an exam was better; that rival was missing in the plan. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
@@ -90,6 +93,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A limit on clock time made one correct repair look wrong on a busy server; found by our own repeat. ([repair-questions-and-real-forecasts-2026-12-29](repair-questions-and-real-forecasts-2026-12-29))
 - 50 of 60 earlier formulas have a proven endless loss on some stream. ([packing-proofs-lean-2026-12-29](packing-proofs-lean-2026-12-29))
 - For 10 formulas no such stream was found, which proves nothing. ([packing-proofs-lean-2026-12-29](packing-proofs-lean-2026-12-29))
+- The safe way finishes fewer missions by itself than checking first with a key (56.1% against 70.3%). ([missions-that-survive-crashes-2026-12-29](missions-that-survive-crashes-2026-12-29))
+- A late effect is still done twice by both ways that only check first. ([missions-that-survive-crashes-2026-12-29](missions-that-survive-crashes-2026-12-29))
+- A fault with nested arguments was found after the exam; the exam could not show it. ([missions-that-survive-crashes-2026-12-29](missions-that-survive-crashes-2026-12-29))
 - The cheap version is not shown better than best fit, twice. ([look-ahead-packing-2026-12-29](look-ahead-packing-2026-12-29))
 - That choosing again beats choosing once was shown on the first set and not on the second. ([look-ahead-packing-2026-12-29](look-ahead-packing-2026-12-29))
 - Random mixing of two rules is not shown better than best fit. ([look-ahead-packing-2026-12-29](look-ahead-packing-2026-12-29))

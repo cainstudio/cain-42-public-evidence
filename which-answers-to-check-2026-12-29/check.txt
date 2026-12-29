@@ -1,0 +1,13 @@
+T1 10 chosen checks against 10 random, flights: +3.66 (+2.35 to +4.97), better on 16 of 16 days
+T1 10 chosen checks against 10 random, stocks: -0.18 (-0.49 to +0.14), better on 3 of 11 days
+   T1: NOT SUPPORTED, both worlds were needed
+T2 20 chosen checks against the plain vote, flights: +12.85 (+12.21 to +13.49), better on 16 of 16 days
+T2 20 chosen checks against the plain vote, stocks: -0.07 (-0.63 to +0.48), better on 4 of 11 days
+   T2: NOT SUPPORTED, both worlds were needed
+T3 copies counted once against weights alone, flights: +0.70 (+0.39 to +1.01), better on 15 of 16 days
+T3 copies counted once against weights alone, stocks: -0.03 (-0.65 to +0.60), better on 5 of 11 days
+   T3: NOT SUPPORTED, both worlds were needed
+beside: 10 checks, most to learn against most disputed, flights: +0.07 (-0.06 to +0.20), better on 8 of 16 days
+beside: 10 checks, most to learn against most disputed, stocks: -0.16 (-0.89 to +0.57), better on 6 of 11 days
+flights: vote 85.5%, weights 97.9%, ask 3: accurate and wide 97.3%, ceiling 99.3%
+stocks: vote 91.9%, weights 94.1%, ask 3: accurate and wide 93.5%, ceiling 99.2%
