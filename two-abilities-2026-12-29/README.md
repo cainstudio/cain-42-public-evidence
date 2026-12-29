@@ -3,6 +3,8 @@
 
 **In 45 new simulated worlds, building on knowledge and choosing knowledge together solved 10.8 points of 100 more than the sum of their separate gains.** This was the expected kind of interaction, and it is no discovery: a growing store of knowledge helps only if the right things are found in it, like a library and its catalogue.
 
+**Added on 29 December 2026:** these problems are not hard for an established method. A decision diagram, a textbook technique, solved 86.4 of 100 of the new problems without any learning; our best method solved 54.2. The comparisons between our own methods stay as they are, but they show nothing about skill at building circuits.
+
 | Ability | Without | With |
 |---|---|---|
 | **A: building on knowledge** | solved problems do not help while learning | parts of solved circuits are stored after each of six rounds and offered for the next problems |
