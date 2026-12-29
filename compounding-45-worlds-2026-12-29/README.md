@@ -5,6 +5,8 @@
 
 *Changed on 29 December 2026, 17:00 UTC: the result of the second control was added. It weakens the claim. [How to read it](CONTROL_TIME_RULE.md) was fixed before its scores were seen.*
 
+**Added on 29 December 2026:** these problems are not hard for an established method. A decision diagram, a textbook technique, solved 87.1 of 100 of the new problems in these 45 worlds without any learning; our growing knowledge solved 53.7. The comparisons between our own methods stay as they are, but they show nothing about skill at building circuits. This comparison was not planned beforehand, the diagram's bookkeeping is not counted in its steps, and it was checked only by a second session of the same project, on 18 of the 45 worlds.
+
 **What the word means here:** later knowledge builds usefully on earlier knowledge. It does not mean that gains grow, or that parts together give more than their sum; the test has no arms for that. In fact knowledge keeps paying, by less each time: the first hand-over adds 5.8 exam points over none, all further ones together 3.2.
 
 ## What was tested

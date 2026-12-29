@@ -3,6 +3,8 @@ What we mean by compounding, what the experiments show, and where to check it. W
 
 **In 45 simulated worlds, knowledge built on earlier knowledge beat knowledge handed over once, with an equal count of computing steps. A rival with 35% more computing did just as well on new problems. Second-order self-improvement: not established.**
 
+**Added on 29 December 2026:** these problems are not hard for an established method. A decision diagram, a textbook technique, solved 87.1 of 100 of the new problems in these 45 worlds without any learning; our growing knowledge solved 53.7. The comparisons between our own methods stay as they are, but they show nothing about skill at building circuits. This comparison was not planned beforehand, the diagram's bookkeeping is not counted in its steps, and it was checked only by a second session of the same project, on 18 of the 45 worlds.
+
 ## Eight different claims
 | | Claim | Status | Evidence |
 |---|---|---|---|
