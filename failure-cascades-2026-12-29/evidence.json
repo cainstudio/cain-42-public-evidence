@@ -1,0 +1,129 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "failure-cascades-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Foreseeing collapses from small failures, in simulated networks",
+ "category": "first_order",
+ "related": [
+  "repair-questions-and-real-forecasts-2026-12-29"
+ ],
+ "question": "Can software foresee a collapse when it has only seen small failures?",
+ "result": "Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software.",
+ "raw_results": [
+  "exam-rows-0.jsonl",
+  "exam-rows-1.jsonl",
+  "exam-rows-2.jsonl",
+  "exam-rows-3.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I recheck.py"
+ ],
+ "claims": [
+  {
+   "claim": "damage foreseen better than the best simple rule",
+   "file": "recheck.txt",
+   "contains": "T1 damage error, learned - best simple: -0.126 (-0.157 to -0.094), n 160"
+  },
+  {
+   "claim": "point of collapse foreseen better",
+   "file": "recheck.txt",
+   "contains": "T2 tipping error, learned - best simple: -2.524 (-3.620 to -1.428), n 160"
+  },
+  {
+   "claim": "protection plan not shown better",
+   "file": "recheck.txt",
+   "contains": "T3 damage after protection, learned plan - worst when hit: -0.006 (-0.014 to +0.001), n 160"
+  },
+  {
+   "claim": "names how failures spread",
+   "file": "recheck.txt",
+   "contains": "T4 right world minus 0.75: +0.131 (+0.064 to +0.198), n 160"
+  },
+  {
+   "claim": "better than the size curve",
+   "file": "recheck.txt",
+   "contains": "T5 damage error, learned - size curve: -0.096 (-0.127 to -0.065), n 160"
+  },
+  {
+   "claim": "80 of 80 threshold networks named rightly",
+   "file": "recheck.txt",
+   "contains": "threshold: right world 80 of 80; damage small 0.09, large 0.86"
+  },
+  {
+   "claim": "61 of 80 contagion networks named rightly",
+   "file": "recheck.txt",
+   "contains": "contagion: right world 61 of 80"
+  },
+  {
+   "claim": "networks simulated again",
+   "file": "world.txt",
+   "contains": "16 networks, 96 points: mean difference -0.0029"
+  }
+ ],
+ "negative_findings": [
+  "The protection plan was not shown to be better than a simple plan.",
+  "In threshold networks a simple curve of damage by size predicted damage better than the software.",
+  "In contagion networks adding up single parts predicted damage better than the software.",
+  "It misses the point of collapse by about three failed parts.",
+  "19 of 80 contagion networks were taken for threshold networks."
+ ],
+ "limitations": [
+  "Simulated networks of 50 parts only.",
+  "Both ways of spreading were among the explanations the software could choose from.",
+  "Known techniques; no claim of novelty.",
+  "The learning program is not in the folder.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "Not evidence of intelligence or of recursive self-improvement."
+ ],
+ "experiments": [
+  {
+   "id": "cascade-damage",
+   "category": "first_order",
+   "question": "Does the software foresee damage better than the best simple rule?",
+   "outcome": "SUPPORTED",
+   "result": "-0.126 [-0.156, -0.096]",
+   "file": "exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "cascade-tipping",
+   "category": "first_order",
+   "question": "Does it foresee the point of collapse better?",
+   "outcome": "SUPPORTED",
+   "result": "-2.5 parts [-3.6, -1.4]",
+   "file": "exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "cascade-protection",
+   "category": "first_order",
+   "question": "Is its protection plan better than a simple plan?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.006 [-0.014, +0.001]",
+   "file": "exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "cascade-mechanism",
+   "category": "first_order",
+   "question": "Does it name how failures spread in more than 75%?",
+   "outcome": "SUPPORTED",
+   "result": "0.88 [0.81, 0.94]",
+   "file": "exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "cascade-size-curve",
+   "category": "first_order",
+   "question": "Is it better than a curve of damage by size?",
+   "outcome": "SUPPORTED",
+   "result": "-0.096 [-0.128, -0.066]",
+   "file": "exam-rows-0.jsonl",
+   "exploratory": false
+  }
+ ]
+}

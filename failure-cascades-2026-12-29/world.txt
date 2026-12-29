@@ -1,0 +1,1 @@
+16 networks, 96 points: mean difference -0.0029, mean absolute 0.0125, largest 0.146

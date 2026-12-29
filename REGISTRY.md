@@ -12,6 +12,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
 | [Five planned tests: CAIN's improvements do not compound](five-tests-no-compounding-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems. |
+| [Foreseeing collapses from small failures, in simulated networks](failure-cascades-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software. |
 | [Designed schedules beat simple rules; a learned chooser does not](designed-schedules-2026-12-29) | 2026-12-29 | evolution | REPRODUCIBLE | Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems. |
 | [Watching is not enough: causal methods against known answers](causal-methods-known-truth-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction). |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
@@ -69,6 +70,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Are four generations equal to one long run within 0.05? | evolution | **SUPPORTED** | +0.020 [-0.006, +0.046] | [rows.jsonl](five-tests-no-compounding-2026-12-29/policy-search/rows.jsonl) |
 | Is CAIN's policy search better than racing? | evolution | **CONTRADICTED** | -0.254 [-0.293, -0.216] | [rows.jsonl](five-tests-no-compounding-2026-12-29/policy-search/rows.jsonl) |
 | Does evolution beat both its start and random search? | evolution | **NOT SHOWN** | against the start +0.025 [-0.005, +0.055], against random +0.064 [+0.027, +0.101] | [rows.jsonl](five-tests-no-compounding-2026-12-29/policy-search/rows.jsonl) |
+| Does the software foresee damage better than the best simple rule? | first order | **SUPPORTED** | -0.126 [-0.156, -0.096] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
+| Does it foresee the point of collapse better? | first order | **SUPPORTED** | -2.5 parts [-3.6, -1.4] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
+| Is its protection plan better than a simple plan? | first order | **NOT SHOWN** | -0.006 [-0.014, +0.001] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
+| Does it name how failures spread in more than 75%? | first order | **SUPPORTED** | 0.88 [0.81, 0.94] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
+| Is it better than a curve of damage by size? | first order | **SUPPORTED** | -0.096 [-0.128, -0.066] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
 | Does stopping a late choice make a learned chooser cheaper on new kinds? | evolution | **SUPPORTED** | 0.77 [0.66, 0.88] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
 | Is the learned chooser cheaper than a simple fixed rule? | evolution | **NOT SHOWN** | 1.04 [0.94, 1.16] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
 | Does more varied experience help on new kinds? | evolution | **NOT SHOWN** | 0.93 [0.82, 1.05] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
@@ -139,8 +145,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 17 |
 | DESCRIPTIVE | 5 |
 | INVALID | 2 |
-| NOT SHOWN | 35 |
-| SUPPORTED | 45 |
+| NOT SHOWN | 36 |
+| SUPPORTED | 49 |
 
 | Kind | Experiments |
 |---|---|
@@ -148,7 +154,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 12 |
 | evolution | 39 |
-| first order | 4 |
+| first order | 9 |
 | generations | 6 |
 | governance | 2 |
 | negative | 15 |
@@ -159,7 +165,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 16 |
+| REPRODUCIBLE | 17 |
 
 | Kind | Packages |
 |---|---|
@@ -167,7 +173,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 2 |
 | closed_loop | 2 |
 | evolution | 4 |
-| first_order | 1 |
+| first_order | 2 |
 | generations | 1 |
 | governance | 1 |
 | negative | 5 |

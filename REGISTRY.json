@@ -661,6 +661,88 @@
    "outside_replications": 0
   },
   {
+   "folder": "failure-cascades-2026-12-29",
+   "id": "failure-cascades-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "Foreseeing collapses from small failures, in simulated networks",
+   "category": "first_order",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I recheck.py"
+   ],
+   "limitations": [
+    "Simulated networks of 50 parts only.",
+    "Both ways of spreading were among the explanations the software could choose from.",
+    "Known techniques; no claim of novelty.",
+    "The learning program is not in the folder.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "Not evidence of intelligence or of recursive self-improvement."
+   ],
+   "negative_findings": [
+    "The protection plan was not shown to be better than a simple plan.",
+    "In threshold networks a simple curve of damage by size predicted damage better than the software.",
+    "In contagion networks adding up single parts predicted damage better than the software.",
+    "It misses the point of collapse by about three failed parts.",
+    "19 of 80 contagion networks were taken for threshold networks."
+   ],
+   "related": [
+    "repair-questions-and-real-forecasts-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "cascade-damage",
+     "category": "first_order",
+     "question": "Does the software foresee damage better than the best simple rule?",
+     "outcome": "SUPPORTED",
+     "result": "-0.126 [-0.156, -0.096]",
+     "file": "exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "cascade-tipping",
+     "category": "first_order",
+     "question": "Does it foresee the point of collapse better?",
+     "outcome": "SUPPORTED",
+     "result": "-2.5 parts [-3.6, -1.4]",
+     "file": "exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "cascade-protection",
+     "category": "first_order",
+     "question": "Is its protection plan better than a simple plan?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.006 [-0.014, +0.001]",
+     "file": "exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "cascade-mechanism",
+     "category": "first_order",
+     "question": "Does it name how failures spread in more than 75%?",
+     "outcome": "SUPPORTED",
+     "result": "0.88 [0.81, 0.94]",
+     "file": "exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "cascade-size-curve",
+     "category": "first_order",
+     "question": "Is it better than a curve of damage by size?",
+     "outcome": "SUPPORTED",
+     "result": "-0.096 [-0.128, -0.066]",
+     "file": "exam-rows-0.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "5add137c1e21b8a339bbdc656493ba558e4fdeb76900df54586c3444d82b7a3f",
+   "outside_replications": 0
+  },
+  {
    "folder": "designed-schedules-2026-12-29",
    "id": "designed-schedules-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

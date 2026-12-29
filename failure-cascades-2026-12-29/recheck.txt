@@ -1,0 +1,11 @@
+T1 damage error, learned - best simple: -0.126 (-0.157 to -0.094), n 160
+T2 tipping error, learned - best simple: -2.524 (-3.620 to -1.428), n 160
+T3 damage after protection, learned plan - worst when hit: -0.006 (-0.014 to +0.001), n 160
+T4 right world minus 0.75: +0.131 (+0.064 to +0.198), n 160
+T5 damage error, learned - size curve: -0.096 (-0.127 to -0.065), n 160
+threshold: right world 80 of 80; damage small 0.09, large 0.86
+  damage error: learned 0.154, always together 0.169, always alone 0.519, size curve 0.124, add up 0.515, black box 0.394, best simple 0.310
+  damage after protection: nobody 0.797, learned plan 0.577, fails most often 0.619, worst when hit 0.584, most links (knows the true network) 0.548, random 0.623
+contagion: right world 61 of 80; damage small 0.13, large 0.42
+  damage error: learned 0.052, always together 0.145, always alone 0.012, size curve 0.273, add up 0.031, black box 0.047, best simple 0.147
+  damage after protection: nobody 0.356, learned plan 0.302, fails most often 0.300, worst when hit 0.308, most links (knows the true network) 0.297, random 0.314
