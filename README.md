@@ -22,7 +22,7 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
-## New on 29 December 2026: all results on one scoreboard, and seven new packages
+## New on 29 December 2026: all results on one scoreboard, and eight new packages
 - **[Scoreboard by dimension](SCOREBOARD_BY_DIMENSION.md):** what is supported, not shown and contradicted, for twelve questions from capability to governance. There is no total score, so a good row cannot hide a bad one.
 - **[The governed loop runs with a real task](governed-loop-trials-2026-12-29):** two trial generations were proposed, permitted, run, checked and only then adopted: 386, then 365 gates, no wrong circuit. **This shows that the parts work together, not self-improvement.** A program gave the permissions, not a person.
 - **[What stands behind our five-generation claims](foundation-audit-2026-12-29):** an internal audit. RSI-X has never improved five times in a row; its best line has 3 of 5 steps. One small separate study improved six times, by choosing from changes that people had written.
@@ -31,6 +31,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **[Can a program find causes by choosing its own experiments?](finding-causes-exam-2026-12-29)** In small made-up worlds yes, with textbook methods: eight of ten planned tests supported. A learned way of choosing experiments did not beat the textbook, and when one other mechanism changed, plain correlations predicted better.
 - **[Missions that survive crashes](missions-that-survive-crashes-2026-12-29):** in 20,000 simulated missions with planned faults, one known way of going on never did anything irreversible twice. The price: it asked a person in 44% of them. A simulation, no real failures.
 - **[Which answers are worth checking?](which-answers-to-check-2026-12-29)** Choosing checks well helped for flights and not for stocks, so none of three claims is supported.
+- **[Does the AI agent know how sure it can be?](forecasts-against-outcomes-2026-12-29)** 54 forecasts from our plans against their outcomes, exploratory: good on made-up problems, far too sure about tests on real records (none of 9 was won).
 - **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
 
 *Still running, no result yet:* trials on whether the top level should stay fixed or be replaced by its own product.

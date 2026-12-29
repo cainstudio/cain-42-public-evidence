@@ -1,0 +1,55 @@
+experiment,test,forecast,came_true,records,trial_seen,forecast_in,outcome_in
+causal,K1,0.85,1,made-up,0,causal-methods-known-truth-2026-12-29/PLAN.md,causal-methods-known-truth-2026-12-29/report.txt
+causal,K2,0.85,1,made-up,0,causal-methods-known-truth-2026-12-29/PLAN.md,causal-methods-known-truth-2026-12-29/report.txt
+causal,K3,0.95,1,made-up,0,causal-methods-known-truth-2026-12-29/PLAN.md,causal-methods-known-truth-2026-12-29/report.txt
+causal,K4,0.98,1,made-up,0,causal-methods-known-truth-2026-12-29/PLAN.md,causal-methods-known-truth-2026-12-29/report.txt
+compounding,T1,0.85,1,made-up,1,compounding-45-worlds-2026-12-29/PLAN.md,compounding-45-worlds-2026-12-29/README.md
+compounding,T2,0.97,1,made-up,1,compounding-45-worlds-2026-12-29/PLAN.md,compounding-45-worlds-2026-12-29/README.md
+compounding,T3,0.85,1,made-up,1,compounding-45-worlds-2026-12-29/PLAN.md,compounding-45-worlds-2026-12-29/README.md
+compounding,T4,0.97,1,made-up,1,compounding-45-worlds-2026-12-29/PLAN.md,compounding-45-worlds-2026-12-29/README.md
+compounding,T5,0.95,1,made-up,1,compounding-45-worlds-2026-12-29/PLAN.md,compounding-45-worlds-2026-12-29/README.md
+compounding,T6,0.70,1,made-up,1,compounding-45-worlds-2026-12-29/PLAN.md,compounding-45-worlds-2026-12-29/README.md
+compounding,T7,0.75,1,made-up,1,compounding-45-worlds-2026-12-29/PLAN.md,compounding-45-worlds-2026-12-29/README.md
+two abilities,I1,0.95,1,made-up,1,two-abilities-2026-12-29/PLAN.md,two-abilities-2026-12-29/README.md
+two abilities,I2,0.85,1,made-up,1,two-abilities-2026-12-29/PLAN.md,two-abilities-2026-12-29/README.md
+two abilities,I3,0.95,1,made-up,1,two-abilities-2026-12-29/PLAN.md,two-abilities-2026-12-29/README.md
+science,S1,0.90,1,made-up,0,hypotheses-proofs-tracing-2026-12-29/science/PLAN.md,hypotheses-proofs-tracing-2026-12-29/science/RESULT.md
+science,S2,0.50,0,made-up,0,hypotheses-proofs-tracing-2026-12-29/science/PLAN.md,hypotheses-proofs-tracing-2026-12-29/science/RESULT.md
+closed loop,L1,0.35,1,made-up,0,look-ahead-packing-2026-12-29/closed_loop/PLAN.md,look-ahead-packing-2026-12-29/closed_loop/report.txt
+closed loop,L2,0.95,1,made-up,0,look-ahead-packing-2026-12-29/closed_loop/PLAN.md,look-ahead-packing-2026-12-29/closed_loop/report.txt
+closed loop,L3,0.60,1,made-up,0,look-ahead-packing-2026-12-29/closed_loop/PLAN.md,look-ahead-packing-2026-12-29/closed_loop/report.txt
+look ahead,C0,0.95,1,made-up,0,look-ahead-packing-2026-12-29/original/PLAN.md,look-ahead-packing-2026-12-29/README.md
+look ahead,C1,0.60,1,made-up,0,look-ahead-packing-2026-12-29/original/PLAN.md,look-ahead-packing-2026-12-29/README.md
+look ahead,C2,0.90,1,made-up,0,look-ahead-packing-2026-12-29/original/PLAN.md,look-ahead-packing-2026-12-29/README.md
+look ahead,C3,0.10,0,made-up,0,look-ahead-packing-2026-12-29/original/PLAN.md,look-ahead-packing-2026-12-29/README.md
+look ahead,C4,0.80,0,made-up,0,look-ahead-packing-2026-12-29/original/PLAN.md,look-ahead-packing-2026-12-29/README.md
+dynamics,Y1,0.60,1,made-up,1,repair-questions-and-real-forecasts-2026-12-29/dynamics/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/dynamics/RESULT.md
+dynamics,Y2,0.65,1,made-up,1,repair-questions-and-real-forecasts-2026-12-29/dynamics/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/dynamics/RESULT.md
+dynamics,Y3,0.97,1,made-up,1,repair-questions-and-real-forecasts-2026-12-29/dynamics/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/dynamics/RESULT.md
+el nino,R1,0.20,0,real,0,repair-questions-and-real-forecasts-2026-12-29/elnino/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/elnino/RESULT.md
+el nino,R2,0.30,0,real,0,repair-questions-and-real-forecasts-2026-12-29/elnino/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/elnino/RESULT.md
+el nino,R3,0.40,0,real,0,repair-questions-and-real-forecasts-2026-12-29/elnino/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/elnino/RESULT.md
+repair,T1,0.85,1,made-up,0,repair-questions-and-real-forecasts-2026-12-29/repair/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/repair/RESULT.md
+repair,T2,0.35,0,made-up,0,repair-questions-and-real-forecasts-2026-12-29/repair/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/repair/RESULT.md
+repair,T3,0.85,1,made-up,0,repair-questions-and-real-forecasts-2026-12-29/repair/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/repair/RESULT.md
+repair,T4,0.70,1,made-up,0,repair-questions-and-real-forecasts-2026-12-29/repair/PLAN.md,repair-questions-and-real-forecasts-2026-12-29/repair/RESULT.md
+small switch,D1,0.75,1,made-up,0,small-switch-and-learning-2026-12-29/compact/PLAN.md,small-switch-and-learning-2026-12-29/compact/RESULT.md
+small switch,D2,0.45,1,made-up,0,small-switch-and-learning-2026-12-29/compact/PLAN.md,small-switch-and-learning-2026-12-29/compact/RESULT.md
+small switch,D3,0.97,1,made-up,0,small-switch-and-learning-2026-12-29/compact/PLAN.md,small-switch-and-learning-2026-12-29/compact/RESULT.md
+small switch,D4,0.55,0,made-up,0,small-switch-and-learning-2026-12-29/compact/PLAN.md,small-switch-and-learning-2026-12-29/compact/RESULT.md
+real forecasts,W1,0.60,0,real,0,small-switch-and-learning-2026-12-29/forecasts/PLAN.md,small-switch-and-learning-2026-12-29/forecasts/RESULT.md
+real forecasts,W2,0.20,0,real,0,small-switch-and-learning-2026-12-29/forecasts/PLAN.md,small-switch-and-learning-2026-12-29/forecasts/RESULT.md
+real forecasts,W3,0.80,0,real,0,small-switch-and-learning-2026-12-29/forecasts/PLAN.md,small-switch-and-learning-2026-12-29/forecasts/RESULT.md
+lifelong,F1,0.85,1,made-up,0,small-switch-and-learning-2026-12-29/lifelong/PLAN.md,small-switch-and-learning-2026-12-29/lifelong/RESULT.md
+lifelong,F2,0.80,1,made-up,0,small-switch-and-learning-2026-12-29/lifelong/PLAN.md,small-switch-and-learning-2026-12-29/lifelong/RESULT.md
+lifelong,F3,0.75,1,made-up,0,small-switch-and-learning-2026-12-29/lifelong/PLAN.md,small-switch-and-learning-2026-12-29/lifelong/RESULT.md
+paradigm,P1,0.70,0,made-up,0,small-switch-and-learning-2026-12-29/paradigm/PLAN.md,small-switch-and-learning-2026-12-29/paradigm/RESULT.md
+paradigm,P2,0.15,0,made-up,0,small-switch-and-learning-2026-12-29/paradigm/PLAN.md,small-switch-and-learning-2026-12-29/paradigm/RESULT.md
+exam stop,T1,0.85,1,made-up,0,when-to-stop-an-exam-2026-12-29/PLAN.md,when-to-stop-an-exam-2026-12-29/RESULT.md
+exam stop,T2 equal,0.60,1,made-up,0,when-to-stop-an-exam-2026-12-29/PLAN.md,when-to-stop-an-exam-2026-12-29/RESULT.md
+exam learn,L1,0.50,1,made-up,0,when-to-stop-an-exam-2026-12-29/LEARN_PLAN.md,when-to-stop-an-exam-2026-12-29/LEARN_RESULT.md
+exam learn,L2,0.40,1,made-up,0,when-to-stop-an-exam-2026-12-29/LEARN_PLAN.md,when-to-stop-an-exam-2026-12-29/LEARN_RESULT.md
+exam learn,L3,0.70,1,made-up,0,when-to-stop-an-exam-2026-12-29/LEARN_PLAN.md,when-to-stop-an-exam-2026-12-29/LEARN_RESULT.md
+which answers,T1,0.75,0,real,0,which-answers-to-check-2026-12-29/README.md,which-answers-to-check-2026-12-29/README.md
+which answers,T2,0.80,0,real,0,which-answers-to-check-2026-12-29/README.md,which-answers-to-check-2026-12-29/README.md
+which answers,T3,0.50,0,real,0,which-answers-to-check-2026-12-29/README.md,which-answers-to-check-2026-12-29/README.md
