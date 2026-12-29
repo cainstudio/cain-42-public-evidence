@@ -35,7 +35,7 @@ The nearest thing we have is **L3**: an improver of the improver chose a better 
 | signed proof that an approved job ran | **no**: the ledger has no execution records, and the receipts are not signed |
 | the full chain CAIN, MCPGate, ClawX | **no**: they were not part of this run |
 
-A second program, written by another AI session of the project, checked the raw records on 29 December: hashes, parents, signatures and the gains of generations 1 to 3 agree. The records themselves are private. The outside AI auditor repeated the run 40 times with new random numbers; all 40 improved. Verdict: QUALIFIED, because approver, witness and engine ran on one machine.
+A second program, written by another AI session of the project, checked the raw records on 29 December: hashes, parents, signatures and the gains of generations 1 to 3 agree. [The full audit](docs/third-order-compounding/FIVE_GENERATION_GOVERNANCE_AUDIT.md). The records themselves are private. The outside AI auditor repeated the run 40 times with new random numbers; all 40 improved. Verdict: QUALIFIED, because approver, witness and engine ran on one machine.
 
 ## What comes next
 A test is being prepared. Its result will be published, whatever it shows.
