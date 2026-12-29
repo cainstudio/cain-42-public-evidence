@@ -5,3 +5,6 @@ first session, 120 pairs, self-replacing minus guessing: +0.000 +0.002 -0.000 +0
 first session, 120 pairs, fixed minus guessing: +0.000 +0.049 +0.035 +0.000 +0.003 +0.049; mean +0.023, standard error over six chains 0.0099
 second session, 100 pairs, self-replacing minus guessing: +0.000 -0.003 -0.012 -0.005 -0.000 -0.006; mean -0.004, standard error over six chains 0.0018
 second session, 100 pairs, fixed minus guessing: +0.000 +0.030 +0.020 -0.005 -0.013 +0.048; mean +0.013, standard error over six chains 0.0095
+first setting, 2 chains: improver replaced in 0 of 10 generations; solver of generation 5: self-replacing 0.599 0.606; fixed 0.603 0.578; improver drawn by chance 0.614 0.606; only the solver changes 0.609 0.610; hand-made improver 0.609 0.615; one plain search 0.602 0.607
+first setting, solver after generation 1: self-replacing 0.511 0.538; fixed 0.603 0.350; improver drawn by chance 0.592 0.600; only the solver changes 0.598 0.610; hand-made improver 0.606 0.615
+later chains, self-replacing divided by fixed: tests in the search of the top level 1.14 1.25 1.09 1.24 1.06; processor time 0.45 0.36 0.50 0.42 0.81

@@ -1,0 +1,63 @@
+chain,line,generation,solver_score,improver_score,solver_adopted,improver_adopted
+0,self-replacing,0,0.349646,0.478975,,
+0,self-replacing,1,0.511154,0.478975,1,0
+0,self-replacing,2,0.550054,0.478975,1,0
+0,self-replacing,3,0.550054,0.478975,0,0
+0,self-replacing,4,0.598987,0.478975,1,0
+0,self-replacing,5,0.598987,0.478975,0,0
+0,fixed,0,0.349646,0.478975,,
+0,fixed,1,0.602825,0.478975,1,0
+0,fixed,2,0.602825,0.478975,0,0
+0,fixed,3,0.602825,0.478975,0,0
+0,fixed,4,0.602825,0.478975,0,0
+0,fixed,5,0.602825,0.478975,0,0
+0,improver drawn by chance,0,0.349646,0.478975,,
+0,improver drawn by chance,1,0.591641,0.478975,1,0
+0,improver drawn by chance,2,0.599885,0.478975,1,0
+0,improver drawn by chance,3,0.613816,0.478975,1,0
+0,improver drawn by chance,4,0.613816,0.478975,0,0
+0,improver drawn by chance,5,0.613816,0.478975,0,0
+0,only the solver changes,0,0.349646,,,
+0,only the solver changes,1,0.598399,,1,
+0,only the solver changes,2,0.600585,,1,
+0,only the solver changes,3,0.608753,,1,
+0,only the solver changes,4,0.608753,,0,
+0,only the solver changes,5,0.608753,,0,
+0,hand-made improver,0,0.349646,,,
+0,hand-made improver,1,0.605704,,1,
+0,hand-made improver,2,0.609152,,1,
+0,hand-made improver,3,0.609152,,0,
+0,hand-made improver,4,0.609152,,0,
+0,hand-made improver,5,0.609152,,0,
+0,one plain search,5,0.601744,,,
+1,self-replacing,0,0.349547,0.488801,,
+1,self-replacing,1,0.53766,0.488801,1,0
+1,self-replacing,2,0.53766,0.488801,0,0
+1,self-replacing,3,0.53766,0.488801,0,0
+1,self-replacing,4,0.53766,0.488801,0,0
+1,self-replacing,5,0.605688,0.488801,1,0
+1,fixed,0,0.349547,0.488801,,
+1,fixed,1,0.349547,0.488801,0,0
+1,fixed,2,0.51804,0.488801,1,0
+1,fixed,3,0.550414,0.488801,1,0
+1,fixed,4,0.550414,0.488801,0,0
+1,fixed,5,0.578434,0.488801,1,0
+1,improver drawn by chance,0,0.349547,0.488801,,
+1,improver drawn by chance,1,0.599779,0.488801,1,0
+1,improver drawn by chance,2,0.599779,0.488801,0,0
+1,improver drawn by chance,3,0.605832,0.488801,1,0
+1,improver drawn by chance,4,0.605832,0.488801,0,0
+1,improver drawn by chance,5,0.605832,0.488801,0,0
+1,only the solver changes,0,0.349547,,,
+1,only the solver changes,1,0.609721,,1,
+1,only the solver changes,2,0.609721,,0,
+1,only the solver changes,3,0.609721,,0,
+1,only the solver changes,4,0.609721,,0,
+1,only the solver changes,5,0.609721,,0,
+1,hand-made improver,0,0.349547,,,
+1,hand-made improver,1,0.615226,,1,
+1,hand-made improver,2,0.615226,,0,
+1,hand-made improver,3,0.615226,,0,
+1,hand-made improver,4,0.615226,,0,
+1,hand-made improver,5,0.615226,,0,
+1,one plain search,5,0.606749,,,
