@@ -18,7 +18,7 @@ CAIN-42 investigates whether its improvement machinery can itself be changed to 
 | Regression control, quarantine, rollback | worse candidates are kept but never become parents | IMPLEMENTED, TESTED |
 | Unseen worlds | exam worlds that no trial has used | IMPLEMENTED, TESTED |
 | Equal computing | refuses unequal cost; a better cost counter is being built, because counted cost and real time differed up to threefold | PARTIALLY IMPLEMENTED |
-| Meta-improver | program that changes the learner, and program that changes the improver | PARTIALLY IMPLEMENTED; pilot not finished |
+| Meta-improver | program that changes the learner, and program that changes the improver | PARTIALLY IMPLEMENTED |
 | Knowledge genome | findings with source, fingerprint, ancestry and state | IMPLEMENTED, TESTED; states of knowledge kept by the AI agent, not versions of a self-improving program |
 | Interaction registry | which abilities help or hinder each other | PARTIALLY IMPLEMENTED |
 | Second-order experiment | changed improver against the frozen original | PLANNED |
@@ -44,5 +44,3 @@ Only Generation 0 exists in this programme. One trial of the machinery in tiny w
 
 ## Limits
 Software of one project, written by an AI agent (Claude) under the owner's direction. Not public, so outsiders cannot check it yet. No claim of second-order improvement, of compounding over generations or of AGI. [All evidence on compounding](COMPOUNDING.md)
-
-**Ready for the next generation when** the pilot has shown how large the second-order test must be, its plan is frozen, and the owner has signed it.

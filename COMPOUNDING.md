@@ -11,7 +11,7 @@ What we mean by compounding, what the experiments show, and where to check it. W
 | C | Two abilities together give more than the sum of their gains | **not established**; planned test running | no result yet |
 | D | Knowledge builds on knowledge (**CAIN-74-C001**) | **supported in one kind of simulated world**, internal | [45 worlds](compounding-45-worlds-2026-12-29/README.md) |
 | E | Ways of improving can be selected or changed | narrow results, good and bad | [B5 to B7](rule-search-2026-12-18/README.md), [five tests](five-tests-no-compounding-2026-12-29/README.md) |
-| F | Second-order: a changed improver beats the original on unseen problems at equal computing | **not established in general**; one step supported in one small test (E172), not in others | [all second-order tests](SECOND_ORDER.md) |
+| F | Second-order: a changed improver beats the original on unseen problems at equal computing | **not established in general**; one step supported in one small test (E172), not in others | [second-order evidence](SECOND_ORDER.md) |
 | G | Gains compound over generations | **not established, evidence against**: chance of a further improvement falls from 48% to 5% | [generation history](generation-history-2026-12-28/README.md) |
 | H | Others have repeated it | **0 independent replications** | open call below |
 
@@ -47,7 +47,7 @@ These changes were mostly designed by people and AI assistants. In E172 CAIN's s
 |---|---|---|
 | All four gates of the first compounding study | learned blocks help at once, then gains level off | the 45-world design, with problems that share parts |
 | B7: no better pre-test found | with one useful rule to find, there is nothing to improve | tasks with room above the best design made by people |
-| Improver of the improver, twelve lines | effect too small for the test; doubling the computing helped far more | second-order test on unseen worlds against the frozen original, first a pilot to set its size |
+| Improver of the improver, twelve lines | effect too small for the test; doubling the computing helped far more | a second-order test on unseen worlds against the frozen original is being prepared |
 
 ## What a fair comparison needs here
 Equal computing · unseen problems · the original method frozen · the same scoring · many seeds · uncertainty shown · plan fixed first · failures published. **Not every older experiment met all of these;** each page says where.
