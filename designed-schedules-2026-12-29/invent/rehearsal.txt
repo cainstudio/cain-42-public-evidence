@@ -1,0 +1,24 @@
+1177 problems, 8 kinds, typical cost in microseconds on them | on the training problems
+evolved                       194 |     224   runs 176 to 232
+random design                 210 |     256   runs 190 to 267
+fixed rule                    217 |     280
+greedy schedule               211 |     274
+best two-way rule             264 |     245
+all in turn                   520 |     717
+learned chooser, switches     234 | 
+perfect choice                104 | 
+T1 'evolved' / 'fixed rule': 0.894 (0.851 to 0.938) BETTER
+T2 'evolved' / 'greedy schedule': 0.920 (0.880 to 0.960) BETTER
+T3 'evolved' / 'random design': 0.922 (0.892 to 0.952) BETTER
+T4 'evolved' / 'best two-way rule': 0.735 (0.658 to 0.814) BETTER
+s 'greedy schedule' / 'fixed rule': 0.971 (0.953 to 0.989)
+s 'evolved' / 'learned chooser, switches': 0.828 (0.755 to 0.903)
+s 'evolved' / 'all in turn': 0.373 (0.350 to 0.399)
+circle                evolved: 743  fixed rule: 1038  greedy schedule: 984  random design: 871  best two-way rule: 1175  learned chooser, switches: 1041  perfect choice: 350
+two strong groups     evolved: 353  fixed rule: 349  greedy schedule: 356  random design: 373  best two-way rule: 366  learned chooser, switches: 313  perfect choice: 217
+common factor         evolved: 21  fixed rule: 21  greedy schedule: 21  random design: 21  best two-way rule: 21  learned chooser, switches: 21  perfect choice: 21
+all scales            evolved: 222  fixed rule: 215  greedy schedule: 227  random design: 211  best two-way rule: 211  learned chooser, switches: 198  perfect choice: 141
+big and small         evolved: 360  fixed rule: 371  greedy schedule: 344  random design: 479  best two-way rule: 1085  learned chooser, switches: 523  perfect choice: 140
+opposite              evolved: 52  fixed rule: 59  greedy schedule: 58  random design: 55  best two-way rule: 57  learned chooser, switches: 60  perfect choice: 30
+steps                 evolved: 663  fixed rule: 921  greedy schedule: 778  random design: 753  best two-way rule: 1555  learned chooser, switches: 1604  perfect choice: 210
+mostly equal          evolved: 78  fixed rule: 90  greedy schedule: 87  random design: 82  best two-way rule: 100  learned chooser, switches: 88  perfect choice: 41

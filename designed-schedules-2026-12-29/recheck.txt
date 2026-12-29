@@ -1,0 +1,18 @@
+== choose
+factors 30 30 branch time 10000
+T1 switches / learned: 0.77 (0.66 to 0.88)
+T2 switches / static: 1.04 (0.94 to 1.15)
+T3 varied / switches: 0.93 (0.82 to 1.05)
+T4 confidence minus good: +0.151 (+0.103 to +0.201)
+== invent
+T1 evolved / fixed rule: 0.920 (0.882 to 0.956)
+T2 evolved / greedy schedule: 0.858 (0.825 to 0.891)
+T3 evolved / random design: 0.927 (0.897 to 0.956)
+T4 evolved / best two-way rule: 0.906 (0.867 to 0.943)
+1184 problems in 310 groups; typical cost in microseconds:
+  evolved: 171
+  random design: 185
+  fixed rule: 186
+  greedy schedule: 200
+  best two-way rule: 189
+  all in turn: 559

@@ -661,6 +661,99 @@
    "outside_replications": 0
   },
   {
+   "folder": "designed-schedules-2026-12-29",
+   "id": "designed-schedules-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "Designed schedules beat simple rules; a learned chooser does not",
+   "category": "evolution",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I recheck.py"
+   ],
+   "limitations": [
+    "One type of problem, five methods, own problems.",
+    "Cost is counted steps, not a stopwatch.",
+    "The effort of designing is not counted.",
+    "Known ideas; no claim of novelty.",
+    "The program that evolved the schedules is not in the folder.",
+    "One test failed at the freeze of the second plan; the fault was in the test.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "Not evidence of recursive self-improvement."
+   ],
+   "negative_findings": [
+    "The learned chooser was not better than a simple fixed rule.",
+    "Its confidence was 15 points too high on new kinds of problems.",
+    "More varied experience was not shown to help.",
+    "Inputs that look important were not shown to be the ones that matter.",
+    "On two of eight kinds the fixed rule was slightly better than the designed schedules."
+   ],
+   "related": [
+    "five-tests-no-compounding-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "switch-late-choice",
+     "category": "evolution",
+     "question": "Does stopping a late choice make a learned chooser cheaper on new kinds?",
+     "outcome": "SUPPORTED",
+     "result": "0.77 [0.66, 0.88]",
+     "file": "choose/exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "chooser-fixed-rule",
+     "category": "evolution",
+     "question": "Is the learned chooser cheaper than a simple fixed rule?",
+     "outcome": "NOT_SHOWN",
+     "result": "1.04 [0.94, 1.16]",
+     "file": "choose/exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "varied-experience",
+     "category": "evolution",
+     "question": "Does more varied experience help on new kinds?",
+     "outcome": "NOT_SHOWN",
+     "result": "0.93 [0.82, 1.05]",
+     "file": "choose/exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "confidence-new-kinds",
+     "category": "evolution",
+     "question": "Does the chooser's confidence match the facts on new kinds?",
+     "outcome": "CONTRADICTED",
+     "result": "+0.151 [+0.105, +0.201], too sure",
+     "file": "choose/exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "important-inputs",
+     "category": "evolution",
+     "question": "Do inputs that look important drive the choice?",
+     "outcome": "NOT_SHOWN",
+     "result": "rank agreement +0.45, p 0.11",
+     "file": "choose/exam-rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "designed-schedules",
+     "category": "evolution",
+     "question": "Are evolved schedules cheaper than four rivals on new kinds?",
+     "outcome": "SUPPORTED",
+     "result": "0.92 [0.88, 0.96], 0.86 [0.83, 0.89], 0.93 [0.90, 0.96], 0.91 [0.87, 0.94]",
+     "file": "invent/exam-rows-0.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "53764b0a7cade0ffa1687777fa648d6e84298050011256dff9e2822ddd7e30ef",
+   "outside_replications": 0
+  },
+  {
    "folder": "causal-methods-known-truth-2026-12-29",
    "id": "causal-methods-known-truth-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

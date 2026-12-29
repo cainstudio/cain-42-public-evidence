@@ -1,0 +1,4 @@
+T1 evolved / fixed rule: 0.920 (0.882 to 0.956)
+T2 evolved / greedy schedule: 0.858 (0.825 to 0.891)
+T3 evolved / random design: 0.927 (0.897 to 0.956)
+T4 evolved / best two-way rule: 0.906 (0.867 to 0.943)

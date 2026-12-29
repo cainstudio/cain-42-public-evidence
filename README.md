@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: software that designs a better schedule
+[Two planned tests](designed-schedules-2026-12-29): five exact methods solve the same problem; which should run first, and for how long? A learned chooser **only equalled a simple rule** and was much too sure of itself on new kinds of problems. Schedules designed by evolution then **beat four rivals by 7 to 14%** on eight other new kinds. One type of problem, a small gain, a known idea; not self-improvement.
+
 ## New on 29 December 2026: our improvements do not compound
 [Five planned tests](five-tests-no-compounding-2026-12-29): the newest version of our search, G2, beat greedy search but **lost to the version before it**; all four gates of the compounding study failed; CAIN's search for its own settings **lost to a known method and to random search**. What did work: learned building blocks help new searches on other problems, and from a good start evolution beats random search.
 

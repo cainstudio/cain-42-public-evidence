@@ -1,0 +1,55 @@
+problems no method solved within 50 ms, left out for every arm: 321 of 3680
+set on the training problems: {'best single': 'branch', 'branch first, microseconds': 10000, 'gives up after this many times the predicted cost': [30, 30]}
+== known kinds, 436 problems: typical cost in microseconds (geometric mean) | mean cost
+random method            6242 |    40153
+best single               179 |    17325
+all in turn               710 |     7224
+branch, then all          185 |     6348
+learned                   181 |    11732
+learned, switches         181 |     4038
+varied, learned           244 |    10940
+varied, switches          237 |     4665
+perfect choice            142 |     1445
+== fresh kinds, 1177 problems: typical cost in microseconds (geometric mean) | mean cost
+random method            2457 |    25183
+best single               380 |    85909
+all in turn               520 |     8561
+branch, then all          243 |    10095
+learned                   331 |    70790
+learned, switches         253 |    13048
+varied, learned           295 |    53422
+varied, switches          234 |    15180
+perfect choice            104 |     1712
+== main tests, 98.75% intervals over groups; below 1 = cheaper
+T1 fresh kinds, cost of 'learned, switches' / 'learned': 0.77 (0.66 to 0.88) BETTER
+T2 fresh kinds, cost of 'learned, switches' / 'branch, then all': 1.04 (0.94 to 1.16) not shown
+T3 fresh kinds, cost of 'varied, switches' / 'learned, switches': 0.93 (0.82 to 1.05) not shown
+T4 fresh kinds, stated confidence minus share of good choices: +0.151 (+0.105 to +0.201) TOO SURE
+== secondary, 95%, no verdict
+s known kinds, cost of 'learned, switches' / 'learned': 1.00 (0.93 to 1.07)
+s known kinds, cost of 'learned, switches' / 'branch, then all': 0.98 (0.89 to 1.09)
+s fresh kinds, cost of 'varied, learned' / 'learned': 0.89 (0.80 to 0.99)
+s fresh kinds, cost of 'varied, switches' / 'branch, then all': 0.96 (0.87 to 1.07)
+s fresh kinds, cost of 'learned' / 'best single': 0.87 (0.80 to 0.94)
+known kinds, confidence minus good: -0.069 (-0.102 to -0.032)
+fresh kinds, varied experience, confidence minus good: +0.065 (+0.028 to +0.104)
+known kinds: good choices 92.4%, with varied experience 80.0%; gave up 3.9%; low confidence warns of a bad choice (0.5 = chance) 0.815
+   says 25 to 50%: 7 problems, mean 35%, really good 71%
+   says 50 to 75%: 40 problems, mean 65%, really good 68%
+   says 75 to 100%: 389 problems, mean 89%, really good 95%
+fresh kinds: good choices 70.4%, with varied experience 71.5%; gave up 28.9%; low confidence warns of a bad choice (0.5 = chance) 0.546
+   says 25 to 50%: 47 problems, mean 41%, really good 60%
+   says 50 to 75%: 90 problems, mean 60%, really good 58%
+   says 75 to 100%: 1040 problems, mean 90%, really good 72%
+uncorrelated     branch, then all: 55  learned: 55  learned, switches: 55  varied, switches: 151  perfect choice: 55  | says 92%, good 100%
+weak             branch, then all: 66  learned: 83  learned, switches: 83  varied, switches: 113  perfect choice: 66  | says 85%, good 93%
+strong           branch, then all: 337  learned: 347  learned, switches: 286  varied, switches: 269  perfect choice: 151  | says 80%, good 76%
+subset sum       branch, then all: 466  learned: 412  learned, switches: 412  varied, switches: 363  perfect choice: 357  | says 87%, good 96%
+circle           branch, then all: 1177  learned: 1414  learned, switches: 951  varied, switches: 1112  perfect choice: 350  | says 82%, good 62%
+two strong groupsbranch, then all: 335  learned: 317  learned, switches: 338  varied, switches: 329  perfect choice: 217  | says 80%, good 88%
+common factor    branch, then all: 21  learned: 21  learned, switches: 21  varied, switches: 28  perfect choice: 21  | says 92%, good 100%
+all scales       branch, then all: 213  learned: 260  learned, switches: 376  varied, switches: 200  perfect choice: 141  | says 90%, good 84%
+big and small    branch, then all: 476  learned: 1186  learned, switches: 397  varied, switches: 591  perfect choice: 140  | says 84%, good 52%
+opposite         branch, then all: 66  learned: 81  learned, switches: 61  varied, switches: 49  perfect choice: 30  | says 91%, good 76%
+steps            branch, then all: 1485  learned: 3959  learned, switches: 1452  varied, switches: 1552  perfect choice: 210  | says 78%, good 32%
+mostly equal     branch, then all: 98  learned: 119  learned, switches: 101  varied, switches: 71  perfect choice: 41  | says 91%, good 70%

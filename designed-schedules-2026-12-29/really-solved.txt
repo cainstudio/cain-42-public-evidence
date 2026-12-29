@@ -1,0 +1,2 @@
+made again: 4960 problems, equal 4960; solved again 248 with all five methods, different answer or cost 0
+best design really executed: 198 problems, wrong answers 0, cost outside 0.19 to 3 times the calculated one 0

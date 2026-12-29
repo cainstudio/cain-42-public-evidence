@@ -1,0 +1,5 @@
+factors 30 30 branch time 10000
+T1 switches / learned: 0.77 (0.66 to 0.88)
+T2 switches / static: 1.04 (0.94 to 1.15)
+T3 varied / switches: 0.93 (0.82 to 1.05)
+T4 confidence minus good: +0.151 (+0.103 to +0.201)
