@@ -1,0 +1,98 @@
+{
+ "id": "memory-of-sources-2026-12-29",
+ "initiative": "Directive 108",
+ "title": "Does it help to remember how good each source is?",
+ "category": "first_order",
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Does a record of how reliable each source is help with new facts from the same sources, and does that help grow?",
+ "result": "A little: +0.054 points per fact against a new start, with few facts per round. Looking at all old statements again is better than the record, and growth over the rounds was not shown. Made-up facts, known methods; not compounding.",
+ "raw_results": [
+  "rows_first.csv",
+  "rows_controls.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "record against new start, first run",
+   "file": "check.txt",
+   "contains": "A gain, record against new start: +0.062 (+0.035 to +0.090) SUPPORTED"
+  },
+  {
+   "claim": "record against new start, control run",
+   "file": "check.txt",
+   "contains": "A again, record against new start, gain: +0.054 (+0.032 to +0.075) SUPPORTED"
+  },
+  {
+   "claim": "all raw statements are better",
+   "file": "check.txt",
+   "contains": "Q1 record against all raw statements, gain: -0.033 (-0.050 to -0.017) CONTRADICTED"
+  },
+  {
+   "claim": "growth not shown",
+   "file": "check.txt",
+   "contains": "C gain, does A grow from round 2 to round 5: +0.039 (-0.041 to +0.120) NOT SHOWN"
+  },
+  {
+   "claim": "better best guess not confirmed",
+   "file": "check.txt",
+   "contains": "A again, record against new start, best guess: +0.004 (-0.005 to +0.012) NOT SHOWN"
+  }
+ ],
+ "negative_findings": [
+  "The advantage of the record was not shown to grow over the rounds.",
+  "Looking at all raw statements again did better than the record.",
+  "More right best guesses, seen in the first run, were not confirmed.",
+  "A record with mixed-up names, believed blindly, did great harm."
+ ],
+ "limitations": [
+  "Made-up facts and sources, written by the same AI session as the methods; no text is read.",
+  "Exploratory; no locked exam plan.",
+  "Stronger usual methods were not compared yet.",
+  "All checks come from sessions of the same AI model; nobody outside has repeated it."
+ ],
+ "related": [],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "sources-record-new-start",
+   "category": "first_order",
+   "question": "Does a record of the sources beat a new start in every round?",
+   "outcome": "SUPPORTED",
+   "result": "+0.062 (+0.035 to +0.090), again +0.054 (+0.032 to +0.075) points per fact",
+   "file": "rows_controls.csv",
+   "exploratory": true
+  },
+  {
+   "id": "sources-record-mixed",
+   "category": "first_order",
+   "question": "Does the right record beat a record with mixed-up names?",
+   "outcome": "SUPPORTED",
+   "result": "+0.056 (+0.032 to +0.080) points per fact",
+   "file": "rows_controls.csv",
+   "exploratory": true
+  },
+  {
+   "id": "sources-record-raw",
+   "category": "first_order",
+   "question": "Does the record do better than all raw statements at once?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.033 (-0.050 to -0.017) points per fact",
+   "file": "rows_controls.csv",
+   "exploratory": true
+  },
+  {
+   "id": "sources-record-growth",
+   "category": "first_order",
+   "question": "Does the advantage of the record grow over the rounds?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.039 (-0.041 to +0.120) from round 2 to round 5",
+   "file": "rows_first.csv",
+   "exploratory": true
+  }
+ ]
+}

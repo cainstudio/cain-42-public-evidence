@@ -1,0 +1,32 @@
+programs and questions as fixed before the runs
+first run, 80 series, mean of rounds 2 to 5
+  textbook, new start           gain 0.334  wrong 0.188  best guess 0.752  Brier 0.181
+  textbook, keeps quality       gain 0.360  wrong 0.175  best guess 0.760  Brier 0.172
+  new start                     gain 0.373  wrong 0.172  best guess 0.768  Brier 0.168
+  record, blind                 gain 0.447  wrong 0.138  best guess 0.794  Brier 0.144
+  record, checked               gain 0.436  wrong 0.144  best guess 0.789  Brier 0.148
+  told everything               gain 0.504  wrong 0.103  best guess 0.804  Brier 0.129
+A gain, record against new start: +0.062 (+0.035 to +0.090) SUPPORTED
+A best guess, record against new start: +0.022 (+0.011 to +0.033) SUPPORTED
+B gain, record against textbook that keeps quality: +0.076 (+0.048 to +0.104) SUPPORTED
+C gain, does A grow from round 2 to round 5: +0.039 (-0.041 to +0.120) NOT SHOWN
+control run, 80 other series, mean of rounds 2 to 5
+  new start                     gain 0.354  wrong 0.175  best guess 0.764  Brier 0.170
+  new start, double computing   gain 0.355  wrong 0.175  best guess 0.762  Brier 0.170
+  record, checked               gain 0.407  wrong 0.147  best guess 0.767  Brier 0.152
+  record, blind                 gain 0.424  wrong 0.138  best guess 0.774  Brier 0.149
+  mixed-up names, checked       gain 0.352  wrong 0.176  best guess 0.764  Brier 0.171
+  mixed-up names, blind         gain 0.095  wrong 0.250  best guess 0.657  Brier 0.242
+  all raw statements at once    gain 0.441  wrong 0.134  best guess 0.780  Brier 0.145
+Q1 record against all raw statements, best guess: -0.013 (-0.019 to -0.007) CONTRADICTED
+Q1 record against all raw statements, gain: -0.033 (-0.050 to -0.017) CONTRADICTED
+Q1 record against all raw statements, Brier (minus is better): +0.007 (+0.003 to +0.011)
+Q2 record against mixed-up names, best guess: +0.004 (-0.006 to +0.013) NOT SHOWN
+Q2 record against mixed-up names, gain: +0.056 (+0.032 to +0.080) SUPPORTED
+Q2 record against mixed-up names, Brier (minus is better): -0.019 (-0.025 to -0.013)
+Q3 record against new start with double computing, best guess: +0.005 (-0.003 to +0.013) NOT SHOWN
+Q3 record against new start with double computing, gain: +0.052 (+0.031 to +0.074) SUPPORTED
+Q3 record against new start with double computing, Brier (minus is better): -0.018 (-0.023 to -0.013)
+A again, record against new start, best guess: +0.004 (-0.005 to +0.012) NOT SHOWN
+A again, record against new start, gain: +0.054 (+0.032 to +0.075) SUPPORTED
+A again, record against new start, Brier (minus is better): -0.018 (-0.023 to -0.013)
