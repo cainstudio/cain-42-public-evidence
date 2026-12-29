@@ -1,0 +1,10 @@
+51 rules, 51 theorems written, same rate: 51 longest cycle 17
+false theorem refused
+parts without an error: 6 of 6
+102 statements rest on standard axioms only (102 expected)
+
+real	1m11.179s
+user	1m11.698s
+sys	0m14.294s
+
+[exited with code 0]

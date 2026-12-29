@@ -1,0 +1,461 @@
+[
+{
+"rule": "best fit",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 0",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 0",
+"proved": true,
+"rounds before": 2,
+"rounds": 3,
+"opened": 10,
+"perfect": 9,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 1",
+"proved": true,
+"rounds before": 0,
+"rounds": 2,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 2",
+"proved": true,
+"rounds before": 3,
+"rounds": 2,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 2",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 3",
+"proved": true,
+"rounds before": 0,
+"rounds": 4,
+"opened": 9,
+"perfect": 8,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 4",
+"proved": true,
+"rounds before": 2,
+"rounds": 3,
+"opened": 10,
+"perfect": 9,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 5",
+"proved": true,
+"rounds before": 0,
+"rounds": 4,
+"opened": 13,
+"perfect": 12,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 5",
+"proved": true,
+"rounds before": 0,
+"rounds": 5,
+"opened": 21,
+"perfect": 20,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 7",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 7",
+"proved": true,
+"rounds before": 4,
+"rounds": 3,
+"opened": 10,
+"perfect": 9,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 8",
+"proved": true,
+"rounds before": 3,
+"rounds": 17,
+"opened": 52,
+"perfect": 51,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 9",
+"proved": true,
+"rounds before": 0,
+"rounds": 1,
+"opened": 6,
+"perfect": 5,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 9",
+"proved": true,
+"rounds before": 0,
+"rounds": 5,
+"opened": 21,
+"perfect": 20,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 10",
+"proved": true,
+"rounds before": 0,
+"rounds": 2,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 10",
+"proved": true,
+"rounds before": 1,
+"rounds": 6,
+"opened": 25,
+"perfect": 24,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 11",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 12",
+"proved": true,
+"rounds before": 4,
+"rounds": 6,
+"opened": 13,
+"perfect": 12,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 13",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 16,
+"perfect": 15,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 13",
+"proved": true,
+"rounds before": 0,
+"rounds": 4,
+"opened": 13,
+"perfect": 12,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 14",
+"proved": true,
+"rounds before": 7,
+"rounds": 10,
+"opened": 51,
+"perfect": 50,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 14",
+"proved": true,
+"rounds before": 1,
+"rounds": 3,
+"opened": 10,
+"perfect": 9,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 15",
+"proved": true,
+"rounds before": 5,
+"rounds": 4,
+"opened": 17,
+"perfect": 16,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 16",
+"proved": true,
+"rounds before": 3,
+"rounds": 1,
+"opened": 6,
+"perfect": 5,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 16",
+"proved": true,
+"rounds before": 1,
+"rounds": 2,
+"opened": 9,
+"perfect": 8,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 17",
+"proved": true,
+"rounds before": 2,
+"rounds": 3,
+"opened": 13,
+"perfect": 12,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 18",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 18",
+"proved": true,
+"rounds before": 4,
+"rounds": 8,
+"opened": 25,
+"perfect": 24,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 19",
+"proved": true,
+"rounds before": 3,
+"rounds": 2,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 19",
+"proved": true,
+"rounds before": 3,
+"rounds": 6,
+"opened": 13,
+"perfect": 12,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 20",
+"proved": true,
+"rounds before": 2,
+"rounds": 1,
+"opened": 6,
+"perfect": 5,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 20",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 10,
+"perfect": 9,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 21",
+"proved": true,
+"rounds before": 2,
+"rounds": 3,
+"opened": 10,
+"perfect": 9,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 21",
+"proved": true,
+"rounds before": 2,
+"rounds": 6,
+"opened": 31,
+"perfect": 30,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 22",
+"proved": true,
+"rounds before": 2,
+"rounds": 9,
+"opened": 28,
+"perfect": 27,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 22",
+"proved": true,
+"rounds before": 8,
+"rounds": 6,
+"opened": 26,
+"perfect": 24,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 23",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 23",
+"proved": true,
+"rounds before": 2,
+"rounds": 6,
+"opened": 13,
+"perfect": 12,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 24",
+"proved": true,
+"rounds before": 0,
+"rounds": 2,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 24",
+"proved": true,
+"rounds before": 5,
+"rounds": 10,
+"opened": 41,
+"perfect": 40,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 25",
+"proved": true,
+"rounds before": 0,
+"rounds": 2,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 25",
+"proved": true,
+"rounds before": 4,
+"rounds": 2,
+"opened": 11,
+"perfect": 10,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 26",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 26",
+"proved": true,
+"rounds before": 7,
+"rounds": 3,
+"opened": 13,
+"perfect": 12,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 27",
+"proved": true,
+"rounds before": 0,
+"rounds": 3,
+"opened": 7,
+"perfect": 6,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 27",
+"proved": true,
+"rounds before": 1,
+"rounds": 3,
+"opened": 10,
+"perfect": 9,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 28",
+"proved": true,
+"rounds before": 1,
+"rounds": 12,
+"opened": 37,
+"perfect": 36,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 28",
+"proved": true,
+"rounds before": 3,
+"rounds": 5,
+"opened": 17,
+"perfect": 15,
+"same rate as certificate": true
+},
+{
+"rule": "weibull 29",
+"proved": true,
+"rounds before": 3,
+"rounds": 2,
+"opened": 9,
+"perfect": 8,
+"same rate as certificate": true
+},
+{
+"rule": "uniform 29",
+"proved": true,
+"rounds before": 1,
+"rounds": 6,
+"opened": 19,
+"perfect": 18,
+"same rate as certificate": true
+}
+]

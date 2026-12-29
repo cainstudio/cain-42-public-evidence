@@ -19,6 +19,10 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: repeat one of our results yourself
+[A small package that needs only Python](look-ahead-packing-2026-12-29): choose your own streams and see whether our packing loop still beats best fit. It did on two sets of 96 streams, at about eight times the work; a cheap version did not. **Nobody outside the project has repeated it yet.** [Send us a failure too](look-ahead-packing-2026-12-29/REPORT_FORM.md).
+Also new: [a proof against our own work](packing-proofs-lean-2026-12-29), 50 of 60 earlier formulas waste bins for ever on some stream, and [why logs do not show causes](causal-methods-known-truth-2026-12-29).
+
 ## New on 29 December 2026: our evolved search policies lose to random settings
 [280 runs with the plan fixed first](search-policy-studies-2026-12-29): choosing policies by score did **worse** than accepting every random change, and 120 of 120 random settings beat our starting policy. This weakens what an earlier public result of ours means; the page says how.
 

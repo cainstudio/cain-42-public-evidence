@@ -1,0 +1,19 @@
+changed files: none
+new streams 10000 to 10095
+96 streams; bins above the least possible number, percent:
+  best fit         7.47
+  sum of squares   8.27
+  mix              7.10
+  look ahead       6.51
+  once             6.78
+  sham             7.00
+  cheap            7.30
+C0 look ahead - best fit     -0.97 (-1.32 to -0.61)  YES
+C1 look ahead - once         -0.27 (-0.76 to +0.23)  not shown
+C2 look ahead - sham         -0.49 (-0.83 to -0.15)  YES
+C3 mix - best fit            -0.37 (-0.94 to +0.19)  not shown
+C4 cheap - best fit          -0.17 (-0.36 to +0.02)  not shown
+reading, C1 by kind of stream: steady +0.03 (-0.33 to +0.38) changing -0.57 (-1.48 to +0.35)
+waste per block in the log of look ahead: best fit 5.00 (939 blocks), sum of squares 8.06 (836); best fit - sum of squares -3.06 bins
+waste per block in the log of mix: best fit 0.32 (909 blocks), sum of squares 13.96 (915); best fit - sum of squares -13.64 bins
+exit 0

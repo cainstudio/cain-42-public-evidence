@@ -121,6 +121,190 @@
    "outside_replications": 0
   },
   {
+   "folder": "packing-proofs-lean-2026-12-29",
+   "id": "packing-proofs-lean-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics.",
+   "source_revision": null,
+   "reproduce": [
+    "bash check.sh"
+   ],
+   "limitations": [
+    "That each table equals the formula program was measured in Python, not proven.",
+    "The formulas are not in the package.",
+    "Built streams, not average ones.",
+    "Not new mathematics.",
+    "Nobody outside the project has read the proofs."
+   ],
+   "negative_findings": [
+    "50 of 60 earlier formulas have a proven endless loss on some stream.",
+    "For 10 formulas no such stream was found, which proves nothing."
+   ],
+   "related": [
+    "search-policy-studies-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "proof-endless-waste",
+     "category": "negative",
+     "question": "Do earlier formulas waste bins for ever on some stream?",
+     "outcome": "SUPPORTED",
+     "result": "51 cases accepted by Lean: 50 of 60 formulas and best fit",
+     "file": "index.json",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "039e74428f907dccd832de71ff77116ae1b69ebd15398605ee88d42ee9a3d588",
+   "outside_replications": 0
+  },
+  {
+   "folder": "look-ahead-packing-2026-12-29",
+   "id": "look-ahead-packing-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "A packing loop that looks ahead beats best fit; a cheap version is not shown to",
+   "category": "closed_loop",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I verify.py",
+    "python3 -I reproduce.py same",
+    "python3 -I reproduce.py new 31415"
+   ],
+   "limitations": [
+    "One simulated task; streams from one generator.",
+    "About eight times the packing work of a fixed rule, not equal compute.",
+    "Choosing among known rules by simulation is an old idea.",
+    "Written by an outside AI agent; not a capability of CAIN's software and not recursive self-improvement.",
+    "Run only inside the project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The cheap version is not shown better than best fit, twice.",
+    "That choosing again beats choosing once was shown on the first set and not on the second.",
+    "Random mixing of two rules is not shown better than best fit."
+   ],
+   "related": [
+    "causal-methods-known-truth-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "lookahead-best-fit",
+     "category": "closed_loop",
+     "question": "Does looking ahead pack better than best fit?",
+     "outcome": "SUPPORTED",
+     "result": "-0.90 [-1.21, -0.59] points, second set -0.97 [-1.32, -0.61]",
+     "file": "original/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lookahead-adapting",
+     "category": "closed_loop",
+     "question": "Does choosing again beat choosing once?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.60 [-1.11, -0.09], but second set -0.27 [-0.76, +0.23]",
+     "file": "original/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lookahead-true-information",
+     "category": "closed_loop",
+     "question": "Does it need true information about its stream?",
+     "outcome": "SUPPORTED",
+     "result": "-0.54 [-0.94, -0.15], second set -0.49 [-0.83, -0.15]",
+     "file": "original/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lookahead-mix",
+     "category": "negative",
+     "question": "Is random mixing of two rules better than best fit?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.31 [-0.38, +1.00]",
+     "file": "original/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lookahead-cheap",
+     "category": "negative",
+     "question": "Does a cheap version beat best fit?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.15 [-0.31, +0.01]",
+     "file": "original/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "bc019395e5967e1a165328ffb1f3d72b7a22b7c5a531ea6cea7d99e126bf68ec",
+   "outside_replications": 0
+  },
+  {
+   "folder": "causal-methods-known-truth-2026-12-29",
+   "id": "causal-methods-known-truth-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "Watching is not enough: causal methods against known answers",
+   "category": "benchmark",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction).",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I truth.py report",
+    "python3 -I test_truth.py"
+   ],
+   "limitations": [
+    "Textbook knowledge; small made-up worlds.",
+    "Correlation is a weak opponent by design.",
+    "Own short version of PC, not compared with an established one.",
+    "CAIN-42 has no causal engine; an outside AI agent wrote this.",
+    "Run only inside the project."
+   ],
+   "negative_findings": [
+    "All three methods that only watch make many false causal claims.",
+    "The coin still missed about one true pair in ten."
+   ],
+   "related": [
+    "look-ahead-packing-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "causes-coin-against-prediction",
+     "category": "benchmark",
+     "question": "Does an experiment make fewer false causal claims than prediction?",
+     "outcome": "SUPPORTED",
+     "result": "-61.5 points [-63.4, -59.6]",
+     "file": "rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "causes-coin-against-pc",
+     "category": "benchmark",
+     "question": "Does an experiment find more true causes than PC?",
+     "outcome": "SUPPORTED",
+     "result": "+48.3 points [+41.6, +55.1]",
+     "file": "rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "causes-hidden",
+     "category": "benchmark",
+     "question": "Do hidden causes make PC worse?",
+     "outcome": "SUPPORTED",
+     "result": "+19.2 points [+3.7, +35.6] false claims",
+     "file": "rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "761ff431aed741ff780aaedde989ea30445980aae964ea749abe640f9ff11a58",
+   "outside_replications": 0
+  },
+  {
    "folder": "scaling-study-2026-12-28",
    "id": "scaling-study-2026-12-28",
    "initiative": "CM-RSI-074",

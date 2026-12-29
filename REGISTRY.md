@@ -5,6 +5,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
+| [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
+| [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
+| [Watching is not enough: causal methods against known answers](causal-methods-known-truth-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction). |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
 | [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
@@ -29,6 +32,15 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Are four generations better than one long run? | generations, exploratory | **NOT SHOWN** | -0.003 [-0.094, +0.089] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Do formulas that see the bins beat sum of squares on streams of 2,000 items? | first order | **SUPPORTED** | +0.20 [+0.07, +0.33] points of waste, second program | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Do these formulas still beat the known rules on streams of 5,000 items? | negative | **CONTRADICTED** | they lose to sum of squares by 0.34 and 0.56 points, to SS' by 0.33 and 0.75 | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Do earlier formulas waste bins for ever on some stream? | negative, exploratory | **SUPPORTED** | 51 cases accepted by Lean: 50 of 60 formulas and best fit | [index.json](packing-proofs-lean-2026-12-29/index.json) |
+| Does looking ahead pack better than best fit? | closed loop | **SUPPORTED** | -0.90 [-1.21, -0.59] points, second set -0.97 [-1.32, -0.61] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
+| Does choosing again beat choosing once? | closed loop | **NOT SHOWN** | -0.60 [-1.11, -0.09], but second set -0.27 [-0.76, +0.23] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
+| Does it need true information about its stream? | closed loop | **SUPPORTED** | -0.54 [-0.94, -0.15], second set -0.49 [-0.83, -0.15] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
+| Is random mixing of two rules better than best fit? | negative | **NOT SHOWN** | +0.31 [-0.38, +1.00] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
+| Does a cheap version beat best fit? | negative | **NOT SHOWN** | -0.15 [-0.31, +0.01] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
+| Does an experiment make fewer false causal claims than prediction? | benchmark | **SUPPORTED** | -61.5 points [-63.4, -59.6] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
+| Does an experiment find more true causes than PC? | benchmark | **SUPPORTED** | +48.3 points [+41.6, +55.1] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
+| Do hidden causes make PC worse? | benchmark | **SUPPORTED** | +19.2 points [+3.7, +35.6] false claims | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Does 16 times the compute help at home? | evolution | **SUPPORTED** | +1.41 points [+1.26, +1.56], 60 of 60 tasks | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Does a doubling bring less later? | evolution | **SUPPORTED** | +0.33 points [+0.25, +0.41] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Is the best result better than best fit in foreign worlds? | transfer | **CONTRADICTED** | -11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5 | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
@@ -90,19 +102,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 12 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 23 |
-| SUPPORTED | 23 |
+| NOT SHOWN | 26 |
+| SUPPORTED | 29 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 3 |
-| closed loop | 1 |
+| benchmark | 6 |
+| closed loop | 4 |
 | evolution | 26 |
 | first order | 4 |
 | generations | 6 |
 | governance | 2 |
-| negative | 6 |
+| negative | 9 |
 | second order | 7 |
 | transfer | 8 |
 
@@ -110,16 +122,18 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 7 |
+| REPRODUCIBLE | 10 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
+| benchmark | 1 |
+| closed_loop | 1 |
 | evolution | 3 |
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |
-| negative | 1 |
+| negative | 2 |
 | second_order | 3 |
 
 Outside replications: **0**
