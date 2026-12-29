@@ -28,6 +28,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does it carry over to unseen kinds? | closed loop | **SUPPORTED** | -0.97 [-1.25, -0.69] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | No loss against the full memory? | negative | **NOT SHOWN** | -0.08 [-0.28, +0.13] | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | Do ten kept examples per world prevent forgetting? | closed loop | **SUPPORTED** | -0.312 [-0.384, -0.243] points | [exam-rows-0.jsonl](small-switch-and-learning-2026-12-29/lifelong/exam-rows-0.jsonl) |
+| Is a brain-inspired memory better than an ordinary regression on this task? | negative | **CONTRADICTED** | +0.909 [+0.760, +1.065] points of loss | [rows.json](small-switch-and-learning-2026-12-29/paradigm/rows.json) |
 | Is it better to change only the population settings? | evolution | **SUPPORTED** | +0.064 [+0.039, +0.090] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Does an archive with credit help? | evolution | **NOT SHOWN** | +0.021 [-0.003, +0.044] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Are both ideas together more than their sum? | evolution | **NOT SHOWN** | +0.051 [-0.004, +0.106] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
@@ -104,7 +105,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 12 |
+| CONTRADICTED | 13 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
 | NOT SHOWN | 27 |
@@ -119,7 +120,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first order | 4 |
 | generations | 6 |
 | governance | 2 |
-| negative | 10 |
+| negative | 11 |
 | second order | 7 |
 | transfer | 8 |
 

@@ -60,6 +60,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - The rule is worse than best fit on 902 of 4,851 uniform ranges of sizes, by up to 2.3 points. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - That it loses nothing against a memory of all training streams was not shown. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
+- Our simple hyperdimensional memory always chose best fit and was 0.909 points worse than an ordinary regression. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
+- The same regression also beat the learner that keeps ten examples (0.112 against 0.251, described comparison). ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - Choosing by score did worse than accepting every random change. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - Random settings without any search did better than the evolved policies. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - The archive with credit had no useful effect. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))

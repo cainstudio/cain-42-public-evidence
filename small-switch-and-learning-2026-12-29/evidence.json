@@ -19,7 +19,8 @@
   "compact/exam-2.jsonl",
   "lifelong/exam-rows-0.jsonl",
   "lifelong/exam-rows-1.jsonl",
-  "lifelong/exam-rows-2.jsonl"
+  "lifelong/exam-rows-2.jsonl",
+  "paradigm/rows.json"
  ],
  "reproduce": [
   "python3 -I compact/compact.py check",
@@ -66,12 +67,19 @@
    "claim": "six damaged proofs refused",
    "file": "safety/check.txt",
    "contains": "original accepted: 6 statements"
+  },
+  {
+   "claim": "the brain-inspired memory is worse than running sums",
+   "file": "paradigm/report.txt",
+   "contains": "P2 hyperdimensional - running sums                  +0.909 (+0.760 to +1.065) above 0"
   }
  ],
  "negative_findings": [
   "The rule is worse than best fit on 902 of 4,851 uniform ranges of sizes, by up to 2.3 points.",
   "That it loses nothing against a memory of all training streams was not shown.",
-  "A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won."
+  "A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won.",
+  "Our simple hyperdimensional memory always chose best fit and was 0.909 points worse than an ordinary regression.",
+  "The same regression also beat the learner that keeps ten examples (0.112 against 0.251, described comparison)."
  ],
  "limitations": [
   "Simulated streams of 5,000 whole sizes, bins of 100.",
@@ -116,6 +124,15 @@
    "outcome": "SUPPORTED",
    "result": "-0.312 [-0.384, -0.243] points",
    "file": "lifelong/exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "hyperdimensional-memory",
+   "category": "negative",
+   "question": "Is a brain-inspired memory better than an ordinary regression on this task?",
+   "outcome": "CONTRADICTED",
+   "result": "+0.909 [+0.760, +1.065] points of loss",
+   "file": "paradigm/rows.json",
    "exploratory": false
   }
  ]

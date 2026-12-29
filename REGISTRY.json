@@ -27,7 +27,9 @@
    "negative_findings": [
     "The rule is worse than best fit on 902 of 4,851 uniform ranges of sizes, by up to 2.3 points.",
     "That it loses nothing against a memory of all training streams was not shown.",
-    "A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won."
+    "A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won.",
+    "Our simple hyperdimensional memory always chose best fit and was 0.909 points worse than an ordinary regression.",
+    "The same regression also beat the learner that keeps ten examples (0.112 against 0.251, described comparison)."
    ],
    "related": [
     "look-ahead-packing-2026-12-29"
@@ -69,9 +71,18 @@
      "result": "-0.312 [-0.384, -0.243] points",
      "file": "lifelong/exam-rows-0.jsonl",
      "exploratory": false
+    },
+    {
+     "id": "hyperdimensional-memory",
+     "category": "negative",
+     "question": "Is a brain-inspired memory better than an ordinary regression on this task?",
+     "outcome": "CONTRADICTED",
+     "result": "+0.909 [+0.760, +1.065] points of loss",
+     "file": "paradigm/rows.json",
+     "exploratory": false
     }
    ],
-   "manifest_sha256": "76346a00c989dbd3689b36d0d5b7091de44c0c2632479238aa417ef4a06e84e9",
+   "manifest_sha256": "3ecc1ee341f7370a61b7d18140bd47cfe5118fc01fe3ac625fb9677b85c98beb",
    "outside_replications": 0
   },
   {

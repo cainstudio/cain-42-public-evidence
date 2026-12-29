@@ -28,3 +28,5 @@ Forecasts of the AI agent: F1 0.85, F2 0.8, F3 0.75; all three yes.
 **Checks:** 24 orders, 144 courses, 120 fresh streams per world; the averages were recounted and a tenth of the packing results made again with other code (`second.txt`).
 
 **Limits:** simulation, one small net, one task, four worlds. The three tests treat streams as the source of chance and average over orders, so they say nothing about other kinds of worlds. Forgetting and replay are textbook knowledge; nothing here is new to science. The AI agent wrote learner, plan and analysis. The learning method itself did not change, so this is **not** self-improvement. It is not connected to CAIN's memory or to MCPGate.
+
+**Added the same day:** on 120 other new streams per world, an ordinary regression kept as running sums, which cannot forget by design, did better than the net that keeps ten examples: 0.112 against 0.251 (described comparison, `../paradigm/RESULT.md`). Replay helps this net, but the net is not the best method here.
