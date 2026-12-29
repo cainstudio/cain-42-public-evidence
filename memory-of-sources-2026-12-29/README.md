@@ -27,12 +27,12 @@ Ten sources report on 8 new facts in each of five rounds. Some copy each other, 
 ## What goes with these numbers
 - **More observations help; the record keeps part of that help.** It is a shorter, slightly worse summary.
 - **It helps to know when to answer, hardly what the answer is.** The first run showed more right best guesses (+0.022); the control run did not confirm it (+0.004, -0.005 to +0.012).
-- **A wrong record believed blindly does great harm.** Checking it first prevents that, at a small cost while the record is right.
+- **A wrong record believed blindly does great harm.** In this run, checking it first prevented that, at a small cost while the record is right.
 
 ## Limits
 - One made-up world, written by the same AI session as the methods.
-- In the first run the record also beat a textbook method that keeps only the quality of each source (+0.076). That is a weak rival; tests against stronger usual methods are not finished and not here.
-- Small trials that are not in this package showed no gain with 40 facts per round.
+- In the first run the record also beat a textbook method that keeps only the quality of each source (+0.076). That is a weak rival. A stronger usual method was tested later, in a run of its own that will be published separately; the memory was not tried together with it.
+- Small trials that are not in this package showed no gain with 40 facts per round. In small trials with sources that were exchanged midway, an earlier version of the check did not prevent all of the harm.
 - The control run was asked for by a second AI session, which then counted both runs from the raw rows with its own program and repeated six series; all agreed. Both sessions run on the same AI model, so this is an internal check. That session had seen the first results before it counted.
 
 Independent replications: 0. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
