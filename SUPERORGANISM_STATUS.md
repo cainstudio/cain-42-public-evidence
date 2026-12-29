@@ -97,6 +97,7 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - 98 of its 134 false findings came from a flaw of our design: the general rule was not tested again. ([hypotheses-proofs-tracing-2026-12-29](hypotheses-proofs-tracing-2026-12-29))
 - None of the 527 number patterns was false, so the search for counterexamples had nothing to do; the forecast was wrong. ([hypotheses-proofs-tracing-2026-12-29](hypotheses-proofs-tracing-2026-12-29))
 - 35 numbers on two of our own pages had no saved report in their folder. ([hypotheses-proofs-tracing-2026-12-29](hypotheses-proofs-tracing-2026-12-29))
+- No advantage of several generations over one long run was shown for this search. ([governed-loop-trials-2026-12-29](governed-loop-trials-2026-12-29))
 - G2 lost to its predecessor G1 on 560 new tasks. ([five-tests-no-compounding-2026-12-29](five-tests-no-compounding-2026-12-29))
 - The known rule sum of squares beat G2 in 554 of 560 tasks. ([five-tests-no-compounding-2026-12-29](five-tests-no-compounding-2026-12-29))
 - All four gates of the compounding study failed. ([five-tests-no-compounding-2026-12-29](five-tests-no-compounding-2026-12-29))

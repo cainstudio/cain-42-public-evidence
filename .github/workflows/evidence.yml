@@ -17,5 +17,6 @@ jobs:
       - run: python3 -I check.py
       - run: python3 -I generation-history-2026-12-28/verify_generations.py
       - run: python3 -I status/build.py --check
+      - run: python3 -I status/scoreboard.py . --check
       - run: python3 -B status/test_build.py
       - run: python3 -B test_check_evidence.py
