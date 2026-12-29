@@ -166,6 +166,79 @@
    "outside_replications": 0
   },
   {
+   "folder": "second-order-audit-2026-12-29",
+   "id": "second-order-audit-2026-12-29",
+   "initiative": "E172, E179",
+   "title": "An improvement process that improved itself once (E172), and two generations in four chains (E179), checked again",
+   "category": "second_order",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I recalc_e172.py",
+    "python3 -I recalc_e179.py"
+   ],
+   "limitations": [
+    "A small world made by the same team; eight ready-made changes, none written by CAIN.",
+    "One step of the process; it was not used to improve itself again.",
+    "The start of E172 was weak: people had already found a better process.",
+    "The four chains share programs and task maker: repeats, not independent replications.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "The engine is private."
+   ],
+   "negative_findings": [
+    "E172: on a wording the search never saw, the better process brought exactly nothing.",
+    "E179: three generations were required, two were reached; compounding not established.",
+    "E170: from a stronger start no better process was found."
+   ],
+   "related": [
+    "improver-lines-2026-12-28",
+    "rule-search-2026-12-18"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "e172-process",
+     "category": "second_order",
+     "question": "Does the process CAIN chose make better improvements than its first one?",
+     "outcome": "SUPPORTED",
+     "result": "+0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077",
+     "file": "e172/campaigns.csv",
+     "exploratory": false
+    },
+    {
+     "id": "e172-new-wording",
+     "category": "second_order",
+     "question": "Does that carry over to a wording it never saw?",
+     "outcome": "NOT_SHOWN",
+     "result": "0.000 in 40 of 40 campaigns",
+     "file": "e172/campaigns.csv",
+     "exploratory": true
+    },
+    {
+     "id": "e179-two-steps",
+     "category": "generations",
+     "question": "Is each of two generations better than its parent?",
+     "outcome": "SUPPORTED",
+     "result": "+0.081, then +0.180, 4 of 4 chains",
+     "file": "e179/sealed_rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "e179-three-steps",
+     "category": "generations",
+     "question": "Do gains build up over three generations, as the plan required?",
+     "outcome": "NOT_SHOWN",
+     "result": "every chain stopped after two",
+     "file": "e179/sealed_rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "b308287a1322561f0ccbd5d1f7d3a96b3672fa47e5049b1634e8fd616ba40c60",
+   "outside_replications": 0
+  },
+  {
    "folder": "search-policy-studies-2026-12-29",
    "id": "search-policy-studies-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",
@@ -1831,6 +1904,76 @@
     }
    ],
    "manifest_sha256": "c759824aa1c0c9b82fcb67800c5491ec0c1a3a538b8f310906734eeabf61b6ea",
+   "outside_replications": 0
+  },
+  {
+   "folder": "rule-search-2026-12-18",
+   "id": "rule-search-2026-12-18",
+   "initiative": "L2, L3, B5, B6, B7",
+   "title": "Can the improver find a better way of producing candidates?",
+   "category": "second_order",
+   "date": "2026-12-18",
+   "status": "LOCALLY_TESTED",
+   "result": "Narrow gains: the removed rule was found again in 8 of 8 seeds; no better pre-test was found; the improver of the improver chose the better exam in 2 of 8 seeds.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I recheck.py"
+   ],
+   "limitations": [
+    "Eight seeds and seven held-out tasks of one kind.",
+    "The rule was made by people and removed from the starting set.",
+    "Computing was not equal between the arms.",
+    "The engine is private: the experiments cannot be repeated from this folder.",
+    "One project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "B7: no setting of the pre-test beat the default.",
+    "B5 solved fewer tasks than plain tuning of settings.",
+    "L3: 2 of 8 against 0 of 8 could be luck, with 3.9 times the operations."
+   ],
+   "related": [
+    "improver-lines-2026-12-28"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "rules-l3",
+     "category": "second_order",
+     "question": "Does an improver of the improver choose the better exam?",
+     "outcome": "NOT_SHOWN",
+     "result": "2 of 8 seeds against 0 of 8, p = 0.23, 3.9 times the operations",
+     "file": "L2_L3_RESULTS.json",
+     "exploratory": true
+    },
+    {
+     "id": "rules-b5",
+     "category": "second_order",
+     "question": "Is changing the rules better than tuning settings?",
+     "outcome": "NOT_SHOWN",
+     "result": "0.446 against 0.482 of held-out tasks",
+     "file": "B5_RESULTS.json",
+     "exploratory": true
+    },
+    {
+     "id": "rules-b6",
+     "category": "second_order",
+     "question": "Does trying missing rules first find the removed rule?",
+     "outcome": "SUPPORTED",
+     "result": "8 of 8 seeds; 0.571 against 0.429 for tuning",
+     "file": "B6_RESULTS.json",
+     "exploratory": true
+    },
+    {
+     "id": "rules-b7",
+     "category": "second_order",
+     "question": "Is another pre-test better than the default?",
+     "outcome": "NOT_SHOWN",
+     "result": "seven settings, none better, one dearer",
+     "file": "B7_RESULTS.json",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "0934e83a91b8376dcf4621eca106254e52539ff8e483c8791d579dc05382d3f1",
    "outside_replications": 0
   }
  ]

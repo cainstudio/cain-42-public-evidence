@@ -3,7 +3,7 @@
 # What we claim, and what we do not
 
 Each claim has a level (how far the work got) and an outcome (what came out). The levels are not interchangeable: PROPOSED, IMPLEMENTED, TESTED, EXPERIMENTALLY DEMONSTRATED, INDEPENDENTLY VERIFIED, INDEPENDENTLY REPLICATED.
-**No claim is INDEPENDENTLY VERIFIED or INDEPENDENTLY REPLICATED.** State: 2026-12-28.
+**No claim is INDEPENDENTLY VERIFIED or INDEPENDENTLY REPLICATED.** State: 2026-12-29.
 
 | No. | Claim | Level | Outcome | Evidence | Check it | Limit |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,10 @@ Each claim has a level (how far the work got) and an outcome (what came out). Th
 | C16 | What this search finds also works in worlds it never saw (open study) | TESTED | CONTRADICTED | [open](scaling-study-2026-12-28/README.md) | `python3 scaling-study-2026-12-28/recheck.py scaling scaling-study-2026-12-28` | -11.38 points [-15.41, -7.80] against best fit, a simple known rule |
 | C17 | Checked findings from earlier cycles make later cycles better (open study) | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](feedback-study-2026-12-28/README.md) | `python3 feedback-study-2026-12-28/recheck.py feedback feedback-study-2026-12-28` | +0.74 points against a memory that ignores results; knowledge is passed on, not a better way of learning |
 | C18 | Learning which kinds of change work makes the search better (open study) | TESTED | NOT SHOWN | [open](feedback-study-2026-12-28/README.md) | `python3 feedback-study-2026-12-28/recheck.py feedback feedback-study-2026-12-28` | -0.09 points [-0.21, +0.03] |
+| C19 | CAIN's own search found a better improvement process than its first one (E172) | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](second-order-audit-2026-12-29/README.md) | `python3 -I second-order-audit-2026-12-29/recalc_e172.py` | +0.067 [+0.059, +0.076], one step, weak start; exactly 0 on a wording it never saw |
+| C20 | Two generations in a row beat their parent (E179) | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](second-order-audit-2026-12-29/README.md) | `python3 -I second-order-audit-2026-12-29/recalc_e179.py` | 4 of 4 chains; the plan required three generations, so compounding is not established; same improvement process throughout |
+| C21 | Knowledge built on earlier knowledge beats knowledge handed over once (CAIN-74-C001) | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](compounding-45-worlds-2026-12-29/README.md) | `python3 -I compounding-45-worlds-2026-12-29/check.py` | +3.2 points of 100 [+0.7, +5.6] in one kind of simulated world; gains shrink from round to round |
+| C22 | Second-order compounding: better improvers make still better improvers | PROPOSED | NOT ESTABLISHED | [open](SECOND_ORDER.md) | `python3 -I second-order-audit-2026-12-29/recalc_e172.py` | no step beyond the first has been shown |
 
 A check program shows that a number follows from the published files. It does not show that the private engine produced them.
 Found a mistake? [Open an issue](https://github.com/cainstudio/cain-42-public-evidence/issues).

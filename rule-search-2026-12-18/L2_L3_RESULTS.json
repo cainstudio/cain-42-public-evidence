@@ -1,0 +1,544 @@
+{
+  "l2": {
+    "NO_IMPROVER": {
+      "held_solve_rate": {
+        "mean": 0.14285714285714285,
+        "sd": 0.0,
+        "n": 8
+      },
+      "use_library_final_rate": 0.0,
+      "memory_boost_final_rate": 0.0,
+      "improver_ops": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "n": 8
+      },
+      "total_ops": {
+        "mean": 20450.625,
+        "sd": 431.6989485079355,
+        "n": 8
+      },
+      "raw": [
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 20464,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 20322,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 20530,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 21382,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 19827,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 20358,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 20345,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 20377,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        }
+      ]
+    },
+    "FROZEN_IMPROVER_EASY": {
+      "held_solve_rate": {
+        "mean": 0.4821428571428571,
+        "sd": 0.07393559564382367,
+        "n": 8
+      },
+      "use_library_final_rate": 0.0,
+      "memory_boost_final_rate": 1.0,
+      "improver_ops": {
+        "mean": 19648.125,
+        "sd": 2991.7163462515246,
+        "n": 8
+      },
+      "total_ops": {
+        "mean": 31903.125,
+        "sd": 4470.447994089311,
+        "n": 8
+      },
+      "raw": [
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 18946,
+          "total_ops": 28055,
+          "use_library_final": false,
+          "memory_boost_final": 1.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 23043,
+          "total_ops": 31635,
+          "use_library_final": false,
+          "memory_boost_final": 1.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 16860,
+          "total_ops": 32614,
+          "use_library_final": false,
+          "memory_boost_final": 0.5
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 19794,
+          "total_ops": 35902,
+          "use_library_final": false,
+          "memory_boost_final": 1.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 22638,
+          "total_ops": 31593,
+          "use_library_final": false,
+          "memory_boost_final": 1.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 14111,
+          "total_ops": 23320,
+          "use_library_final": false,
+          "memory_boost_final": 0.5
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 21145,
+          "total_ops": 35660,
+          "use_library_final": false,
+          "memory_boost_final": 0.5
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 20648,
+          "total_ops": 36446,
+          "use_library_final": false,
+          "memory_boost_final": 1.0
+        }
+      ]
+    },
+    "IMPROVED_IMPROVER_HARD": {
+      "held_solve_rate": {
+        "mean": 0.5535714285714285,
+        "sd": 0.050507627227610534,
+        "n": 8
+      },
+      "use_library_final_rate": 0.875,
+      "memory_boost_final_rate": 0.25,
+      "improver_ops": {
+        "mean": 47865.875,
+        "sd": 5243.3744161424465,
+        "n": 8
+      },
+      "total_ops": {
+        "mean": 63959.5,
+        "sd": 5272.897874982978,
+        "n": 8
+      },
+      "raw": [
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 56026,
+          "total_ops": 72542,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 46431,
+          "total_ops": 63179,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 42098,
+          "total_ops": 56381,
+          "use_library_final": true,
+          "memory_boost_final": 1.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 40810,
+          "total_ops": 57899,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 49355,
+          "total_ops": 65631,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "dev_solve_rate": 1.0,
+          "improver_ops": 53358,
+          "total_ops": 67979,
+          "use_library_final": false,
+          "memory_boost_final": 0.5
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 45427,
+          "total_ops": 62131,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 49422,
+          "total_ops": 65934,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        }
+      ]
+    },
+    "RANDOM_MODIFICATION": {
+      "held_solve_rate": {
+        "mean": 0.30357142857142855,
+        "sd": 0.19374324026579107,
+        "n": 8
+      },
+      "use_library_final_rate": 0.625,
+      "memory_boost_final_rate": 0.5,
+      "improver_ops": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "n": 8
+      },
+      "total_ops": {
+        "mean": 16082.125,
+        "sd": 4961.370589363387,
+        "n": 8
+      },
+      "raw": [
+        {
+          "gen": 2,
+          "held_solve_rate": 0.14285714285714285,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 22947,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.2857142857142857,
+          "dev_solve_rate": 0.9090909090909091,
+          "improver_ops": 0,
+          "total_ops": 20004,
+          "use_library_final": true,
+          "memory_boost_final": 0.5
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.2857142857142857,
+          "dev_solve_rate": 0.9090909090909091,
+          "improver_ops": 0,
+          "total_ops": 20210,
+          "use_library_final": true,
+          "memory_boost_final": 1.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.2857142857142857,
+          "dev_solve_rate": 0.9090909090909091,
+          "improver_ops": 0,
+          "total_ops": 11727,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9090909090909091,
+          "improver_ops": 0,
+          "total_ops": 16905,
+          "use_library_final": true,
+          "memory_boost_final": 0.5
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.0,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 10662,
+          "use_library_final": false,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "dev_solve_rate": 0.9545454545454546,
+          "improver_ops": 0,
+          "total_ops": 16704,
+          "use_library_final": true,
+          "memory_boost_final": 0.0
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.2857142857142857,
+          "dev_solve_rate": 0.9090909090909091,
+          "improver_ops": 0,
+          "total_ops": 9498,
+          "use_library_final": false,
+          "memory_boost_final": 1.0
+        }
+      ]
+    }
+  },
+  "l3": {
+    "WITH_META": {
+      "held_solve_rate": {
+        "mean": 0.5178571428571428,
+        "sd": 0.07393559564382367,
+        "n": 8
+      },
+      "hard_adoption_rate": 0.25,
+      "use_library_final_rate": 0.5,
+      "raw": [
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 20396,
+          "meta_ops": 64387,
+          "total_ops": 99291,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 15904,
+          "meta_ops": 84830,
+          "total_ops": 115010,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 20636,
+          "meta_ops": 62734,
+          "total_ops": 98108,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "improver_ops": 48364,
+          "meta_ops": 162643,
+          "total_ops": 227115,
+          "improver_probe_levels_final": "hard",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "improver_ops": 24294,
+          "meta_ops": 55844,
+          "total_ops": 94552,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": true
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "improver_ops": 21625,
+          "meta_ops": 81000,
+          "total_ops": 117431,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": true
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "improver_ops": 29317,
+          "meta_ops": 86952,
+          "total_ops": 131023,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": true
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "improver_ops": 47269,
+          "meta_ops": 159100,
+          "total_ops": 220608,
+          "improver_probe_levels_final": "hard",
+          "solver_use_library_final": true
+        }
+      ]
+    },
+    "NO_META": {
+      "held_solve_rate": {
+        "mean": 0.46428571428571425,
+        "sd": 0.06613000712661081,
+        "n": 8
+      },
+      "hard_adoption_rate": 0.0,
+      "use_library_final_rate": 0.25,
+      "raw": [
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "improver_ops": 23748,
+          "meta_ops": 0,
+          "total_ops": 38479,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": true
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 20211,
+          "meta_ops": 0,
+          "total_ops": 34487,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 24776,
+          "meta_ops": 0,
+          "total_ops": 39514,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.5714285714285714,
+          "improver_ops": 30207,
+          "meta_ops": 0,
+          "total_ops": 47296,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": true
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 20079,
+          "meta_ops": 0,
+          "total_ops": 34188,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 14904,
+          "meta_ops": 0,
+          "total_ops": 24113,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 24226,
+          "meta_ops": 0,
+          "total_ops": 38741,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        },
+        {
+          "gen": 2,
+          "held_solve_rate": 0.42857142857142855,
+          "improver_ops": 19945,
+          "meta_ops": 0,
+          "total_ops": 29004,
+          "improver_probe_levels_final": "easy",
+          "solver_use_library_final": false
+        }
+      ]
+    }
+  }
+}

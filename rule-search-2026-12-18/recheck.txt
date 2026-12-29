@@ -1,0 +1,31 @@
+B5
+  FROZEN_NAIVE       seeds 8  solved 0.143  rule found 0/8  improver operations       0  all operations   20451
+  PARAMETER_TUNING   seeds 8  solved 0.482  rule found 0/8  improver operations   52007  all operations   65032
+  RECIPE_INVENTION   seeds 8  solved 0.446  rule found 3/8  improver operations  116553  all operations  128585
+  RANDOM_RECIPE      seeds 8  solved 0.286  rule found 2/8  improver operations       0  all operations   19594
+  EXTRA_SEARCH       seeds 8  solved 0.143  rule found 0/8  improver operations       0  all operations   20775
+B6
+  FROZEN_NAIVE       seeds 8  solved 0.143  rule found 0/8  improver operations       0  all operations   20451
+  PARAMETER_TUNING   seeds 8  solved 0.429  rule found 0/8  improver operations   48438  all operations   60150
+  B5_RECIPE          seeds 8  solved 0.571  rule found 8/8  improver operations  107976  all operations  122820
+  B6_PREDICTIVE      seeds 8  solved 0.571  rule found 8/8  improver operations   50523  all operations   67134
+  RANDOM_RECIPE      seeds 8  solved 0.214  rule found 3/8  improver operations       0  all operations   19112
+  EXTRA_SEARCH       seeds 8  solved 0.143  rule found 0/8  improver operations       0  all operations   20775
+B7
+  default            seeds 8  solved 0.571  rule found 8/8  improver operations   50330
+  hard3              seeds 8  solved 0.571  rule found 8/8  improver operations   50330
+  cheap25            seeds 8  solved 0.571  rule found 8/8  improver operations   50330
+  cheap75            seeds 8  solved 0.571  rule found 8/8  improver operations   50330
+  efficiency         seeds 8  solved 0.571  rule found 8/8  improver operations   50330
+  minus_ops          seeds 8  solved 0.571  rule found 8/8  improver operations   50330
+  easy_hard          seeds 8  solved 0.571  rule found 8/8  improver operations   50330
+  top2               seeds 8  solved 0.571  rule found 8/8  improver operations   82260
+L2
+  NO_IMPROVER              seeds 8  solved 0.143  change adopted 0/8  all operations   20451
+  FROZEN_IMPROVER_EASY     seeds 8  solved 0.482  change adopted 0/8  all operations   31903
+  IMPROVED_IMPROVER_HARD   seeds 8  solved 0.554  change adopted 7/8  all operations   63960
+  RANDOM_MODIFICATION      seeds 8  solved 0.304  change adopted 5/8  all operations   16082
+L3
+  WITH_META                seeds 8  solved 0.518  change adopted 2/8  all operations  137892
+  NO_META                  seeds 8  solved 0.464  change adopted 0/8  all operations   35728
+chance of a difference this large by luck, one-sided exact test: 8/8 against 3/8 0.013; 3/8 against 0/8 0.100; 2/8 against 0/8 0.233

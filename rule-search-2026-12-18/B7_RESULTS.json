@@ -1,0 +1,378 @@
+{
+  "default": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 50329.625,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50109
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50124
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 52057
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50354
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50101
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 49288
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50209
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50395
+      }
+    ]
+  },
+  "hard3": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 50329.625,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50109
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50124
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 52057
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50354
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50101
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 49288
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50209
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50395
+      }
+    ]
+  },
+  "cheap25": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 50329.625,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50109
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50124
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 52057
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50354
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50101
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 49288
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50209
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50395
+      }
+    ]
+  },
+  "cheap75": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 50329.625,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50109
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50124
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 52057
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50354
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50101
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 49288
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50209
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50395
+      }
+    ]
+  },
+  "efficiency": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 50329.625,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50109
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50124
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 52057
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50354
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50101
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 49288
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50209
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50395
+      }
+    ]
+  },
+  "minus_ops": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 50329.625,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50109
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50124
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 52057
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50354
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50101
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 49288
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50209
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50395
+      }
+    ]
+  },
+  "easy_hard": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 50329.625,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50109
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50124
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 52057
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50354
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50101
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 49288
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50209
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 50395
+      }
+    ]
+  },
+  "top2": {
+    "held_solve_rate": 0.5714285714285714,
+    "library_reuse_rate": 1.0,
+    "improver_ops": 82260.375,
+    "raw": [
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 81936
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 81731
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 85012
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 82256
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 81668
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 80934
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 82225
+      },
+      {
+        "held_solve_rate": 0.5714285714285714,
+        "has_library_reuse": true,
+        "improver_ops": 82321
+      }
+    ]
+  }
+}

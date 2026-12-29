@@ -6,6 +6,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|---|---|---|
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
+| [An improvement process that improved itself once (E172), and two generations in four chains (E179), checked again](second-order-audit-2026-12-29) | 2026-12-29 | second order, exploratory | REPRODUCIBLE | One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established. |
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
 | [One good question repairs more code; equations found in simulation do not win on real El Nino records](repair-questions-and-real-forecasts-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. One chosen question raises correct repairs from 80% to 95.5%; a vote does not help. Found equations beat similar past states on simulated systems, but win nothing at 6 months on real El Nino records. |
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
@@ -26,6 +27,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Learned search, recursion, five generations](data) | 2026-12-26 | second order, exploratory | PARTIAL | The learned search does at equal compute; for the improver it is not shown. |
 | [The stricter adoption rule](adoption-rule) | 2026-12-26 | governance | LOCALLY TESTED | Worse champions fell from 54.3% to 3.0% in simulation; that number cannot be checked here. |
 | [External AI audit, Scan 13](audit-scan-13) | 2026-12-25 | audit | PARTIAL | QUALIFIED on every certificate; one recursion result was not confirmed. |
+| [Can the improver find a better way of producing candidates?](rule-search-2026-12-18) | 2026-12-18 | second order, exploratory | LOCALLY TESTED | Narrow gains: the removed rule was found again in 8 of 8 seeds; no better pre-test was found; the improver of the improver chose the better exam in 2 of 8 seeds. |
 
 ## Experiments and checks
 
@@ -41,6 +43,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | No loss against the full memory? | negative | **NOT SHOWN** | -0.08 [-0.28, +0.13] | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | Do ten kept examples per world prevent forgetting? | closed loop | **SUPPORTED** | -0.312 [-0.384, -0.243] points | [exam-rows-0.jsonl](small-switch-and-learning-2026-12-29/lifelong/exam-rows-0.jsonl) |
 | Is a brain-inspired memory better than an ordinary regression on this task? | negative | **CONTRADICTED** | +0.909 [+0.760, +1.065] points of loss | [rows.json](small-switch-and-learning-2026-12-29/paradigm/rows.json) |
+| Does the process CAIN chose make better improvements than its first one? | second order | **SUPPORTED** | +0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077 | [campaigns.csv](second-order-audit-2026-12-29/e172/campaigns.csv) |
+| Does that carry over to a wording it never saw? | second order, exploratory | **NOT SHOWN** | 0.000 in 40 of 40 campaigns | [campaigns.csv](second-order-audit-2026-12-29/e172/campaigns.csv) |
+| Is each of two generations better than its parent? | generations | **SUPPORTED** | +0.081, then +0.180, 4 of 4 chains | [sealed_rows.jsonl](second-order-audit-2026-12-29/e179/sealed_rows.jsonl) |
+| Do gains build up over three generations, as the plan required? | generations | **NOT SHOWN** | every chain stopped after two | [sealed_rows.jsonl](second-order-audit-2026-12-29/e179/sealed_rows.jsonl) |
 | Is it better to change only the population settings? | evolution | **SUPPORTED** | +0.064 [+0.039, +0.090] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Does an archive with credit help? | evolution | **NOT SHOWN** | +0.021 [-0.003, +0.044] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Are both ideas together more than their sum? | evolution | **NOT SHOWN** | +0.051 [-0.004, +0.106] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
@@ -147,14 +153,18 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Governed loop | closed loop | **DESCRIPTIVE** | QUALIFIED | [ATTESTATION_R1_GOVERNED_LOOP_PR11.txt](audit-scan-13/ATTESTATION_R1_GOVERNED_LOOP_PR11.txt) |
 | Learned search and recursion | second order | **DESCRIPTIVE** | QUALIFIED; one result not confirmed | [ATTESTATION_R2_META_LEARNING_PR12.txt](audit-scan-13/ATTESTATION_R2_META_LEARNING_PR12.txt) |
 | Public claims | audit | **DESCRIPTIVE** | QUALIFIED | [ATTESTATION_R5_PUBLIC_CLAIMS_AND_OVERALL_RSI.txt](audit-scan-13/ATTESTATION_R5_PUBLIC_CLAIMS_AND_OVERALL_RSI.txt) |
+| Does an improver of the improver choose the better exam? | second order, exploratory | **NOT SHOWN** | 2 of 8 seeds against 0 of 8, p = 0.23, 3.9 times the operations | [L2_L3_RESULTS.json](rule-search-2026-12-18/L2_L3_RESULTS.json) |
+| Is changing the rules better than tuning settings? | second order, exploratory | **NOT SHOWN** | 0.446 against 0.482 of held-out tasks | [B5_RESULTS.json](rule-search-2026-12-18/B5_RESULTS.json) |
+| Does trying missing rules first find the removed rule? | second order, exploratory | **SUPPORTED** | 8 of 8 seeds; 0.571 against 0.429 for tuning | [B6_RESULTS.json](rule-search-2026-12-18/B6_RESULTS.json) |
+| Is another pre-test better than the default? | second order, exploratory | **NOT SHOWN** | seven settings, none better, one dearer | [B7_RESULTS.json](rule-search-2026-12-18/B7_RESULTS.json) |
 
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 17 |
 | DESCRIPTIVE | 5 |
 | INVALID | 2 |
-| NOT SHOWN | 36 |
-| SUPPORTED | 56 |
+| NOT SHOWN | 41 |
+| SUPPORTED | 59 |
 
 | Kind | Experiments |
 |---|---|
@@ -163,17 +173,17 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | closed loop | 12 |
 | evolution | 39 |
 | first order | 16 |
-| generations | 6 |
+| generations | 8 |
 | governance | 2 |
 | negative | 15 |
-| second order | 7 |
+| second order | 13 |
 | transfer | 8 |
 
 | Status | Packages |
 |---|---|
-| LOCALLY_TESTED | 1 |
+| LOCALLY_TESTED | 2 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 18 |
+| REPRODUCIBLE | 19 |
 
 | Kind | Packages |
 |---|---|
@@ -185,7 +195,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | generations | 1 |
 | governance | 1 |
 | negative | 5 |
-| second_order | 3 |
+| second_order | 5 |
 
 Outside replications: **0**
 

@@ -1,0 +1,820 @@
+{
+  "FROZEN_NAIVE": {
+    "held_solve_rate": {
+      "mean": 0.14285714285714285,
+      "sd": 0.0
+    },
+    "library_reuse_rate": 0.0,
+    "total_ops": 20450.625,
+    "adopted": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": [
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20464,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20322,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20530,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 21382,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 19827,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20358,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20345,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20377,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      }
+    ]
+  },
+  "PARAMETER_TUNING": {
+    "held_solve_rate": {
+      "mean": 0.4821428571428571,
+      "sd": 0.07393559564382367
+    },
+    "library_reuse_rate": 0.0,
+    "total_ops": 65031.5,
+    "adopted": [
+      "memory_boost",
+      "max_candidates",
+      "memory_boost",
+      "max_candidates",
+      null,
+      "max_candidates",
+      "max_candidates",
+      "max_candidates"
+    ],
+    "raw": [
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 61782,
+        "total_ops": 77029,
+        "adopted_lever": "memory_boost",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 54720,
+        "total_ops": 70763,
+        "adopted_lever": "max_candidates",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 40255,
+        "total_ops": 48754,
+        "adopted_lever": "memory_boost",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 54605,
+        "total_ops": 70713,
+        "adopted_lever": "max_candidates",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 56627,
+        "total_ops": 70736,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 48110,
+        "total_ops": 57319,
+        "adopted_lever": "max_candidates",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 45496,
+        "total_ops": 54678,
+        "adopted_lever": "max_candidates",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 54462,
+        "total_ops": 70260,
+        "adopted_lever": "max_candidates",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      }
+    ]
+  },
+  "RECIPE_INVENTION": {
+    "held_solve_rate": {
+      "mean": 0.4464285714285714,
+      "sd": 0.19374324026579107
+    },
+    "library_reuse_rate": 0.375,
+    "total_ops": 128585.0,
+    "adopted": [
+      null,
+      "max_candidates",
+      "recipe_int",
+      "memory_boost",
+      "memory_boost",
+      "max_candidates",
+      "recipe_int",
+      null
+    ],
+    "raw": [
+      {
+        "gen": 2,
+        "held_solve_rate": 0.0,
+        "held_solved": 0,
+        "improver_ops": 97943,
+        "total_ops": 108553,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 117278,
+        "total_ops": 126497,
+        "adopted_lever": "max_candidates",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 110399,
+        "total_ops": 124725,
+        "adopted_lever": "recipe_int",
+        "has_library_reuse": true,
+        "recipe": [
+          "library_reuse",
+          "rc_with_mean",
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 88412,
+        "total_ops": 97101,
+        "adopted_lever": "memory_boost",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 149970,
+        "total_ops": 163278,
+        "adopted_lever": "memory_boost",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 123448,
+        "total_ops": 132657,
+        "adopted_lever": "max_candidates",
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 122949,
+        "total_ops": 137335,
+        "adopted_lever": "recipe_int",
+        "has_library_reuse": true,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "library_reuse",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 122022,
+        "total_ops": 138534,
+        "adopted_lever": null,
+        "has_library_reuse": true,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "library_reuse",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      }
+    ]
+  },
+  "RANDOM_RECIPE": {
+    "held_solve_rate": {
+      "mean": 0.2857142857142857,
+      "sd": 0.17074694419062766
+    },
+    "library_reuse_rate": 0.25,
+    "total_ops": 19593.5,
+    "adopted": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": [
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 19169,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_chain_rmm",
+          "bin_over_reduces",
+          "rc_over_transforms",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 19039,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_chain_rmm",
+          "bin_over_reduces",
+          "rc_over_transforms",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20511,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.2857142857142857,
+        "held_solved": 2,
+        "improver_ops": 0,
+        "total_ops": 19796,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "reduce_over_transform",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 22954,
+        "adopted_lever": null,
+        "has_library_reuse": true,
+        "recipe": [
+          "library_reuse",
+          "base_ops",
+          "reduce_over_transform",
+          "rc_with_mean",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.5714285714285714,
+        "held_solved": 4,
+        "improver_ops": 0,
+        "total_ops": 13197,
+        "adopted_lever": null,
+        "has_library_reuse": true,
+        "recipe": [
+          "library_reuse",
+          "base_ops",
+          "bin_over_reduces",
+          "reduce_over_transform",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 0,
+        "total_ops": 18855,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "bin_over_reduces",
+          "reduce_over_transform",
+          "bin_chain_rmm",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.42857142857142855,
+        "held_solved": 3,
+        "improver_ops": 0,
+        "total_ops": 23227,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "bin_chain_rmm",
+          "reduce_over_transform",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      }
+    ]
+  },
+  "EXTRA_SEARCH": {
+    "held_solve_rate": {
+      "mean": 0.14285714285714285,
+      "sd": 0.0
+    },
+    "library_reuse_rate": 0.0,
+    "total_ops": 20775.25,
+    "adopted": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "raw": [
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20464,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 21640,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20717,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 21972,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 19827,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20445,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20760,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      },
+      {
+        "gen": 2,
+        "held_solve_rate": 0.14285714285714285,
+        "held_solved": 1,
+        "improver_ops": 0,
+        "total_ops": 20377,
+        "adopted_lever": null,
+        "has_library_reuse": false,
+        "recipe": [
+          "base_ops",
+          "reduce_over_transform",
+          "bin_over_reduces",
+          "bin_chain_rmm",
+          "rc_over_transforms",
+          "reduce_over_depth2",
+          "reduce_over_depth3"
+        ]
+      }
+    ]
+  }
+}
