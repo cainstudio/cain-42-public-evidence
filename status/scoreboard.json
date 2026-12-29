@@ -668,10 +668,29 @@
   },
   {
    "dimension": "Reliability: crashes, and keeping old abilities",
-   "state": "NOT MEASURED in public",
-   "summary": "No public test yet of crashes during a campaign, or of whether later generations keep what earlier ones could do.",
+   "state": "SIMULATED CRASHES ONLY",
+   "summary": "In simulated missions one way of going on after a crash never did anything irreversible twice, but often had to ask a person. No public test yet of crashes during a real campaign, or of whether later generations keep what earlier ones could do.",
    "all_rows_of_category": null,
-   "evidence": []
+   "evidence": [
+    {
+     "question": "Can a mission go on after a crash without doing anything irreversible twice?",
+     "outcome": "SUPPORTED",
+     "result": "0 of 20,000 missions; asks a person in 43.9%",
+     "size": "20,000 simulated missions",
+     "exploratory": false,
+     "package": "missions-that-survive-crashes-2026-12-29",
+     "note": null
+    },
+    {
+     "question": "Does it ask less often than always asking?",
+     "outcome": "SUPPORTED",
+     "result": "43.9% against 58.4% of missions",
+     "size": "20,000 simulated missions",
+     "exploratory": false,
+     "package": "missions-that-survive-crashes-2026-12-29",
+     "note": null
+    }
+   ]
   },
   {
    "dimension": "Independent repetition",

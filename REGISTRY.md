@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
 | [Our methods against strong rivals: three first looks](strong-rivals-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | A textbook method solves 86.4 and 87.1 of 100 of our circuit problems, our best 54.2 and 53.7. Five generations are not shown to beat one run with the same work. Our planner is not better than textbook ways of dealing with change. |
@@ -13,6 +14,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [L1 to L6 of RSI-X: what exists, what ran, what was shown](rsix-levels-2026-12-29) | 2026-12-29 | generations, exploratory | LOCALLY TESTED | Two of five steps gained (+0.0711, +0.0778), then zero. The changed policy was not better than the first at equal compute: -0.0016 [-0.0388, +0.0370]. |
 | [One good question repairs more code; equations found in simulation do not win on real El Nino records](repair-questions-and-real-forecasts-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. One chosen question raises correct repairs from 80% to 95.5%; a vote does not help. Found equations beat similar past states on simulated systems, but win nothing at 6 months on real El Nino records. |
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
+| [Missions that survive crashes: nothing irreversible twice, at the price of asking a person](missions-that-survive-crashes-2026-12-29) | 2026-12-29 | verification | REPRODUCIBLE | Yes in simulation: 0 of 20,000 missions with planned faults, and no false finish. It asked a person in 43.9% of them. The usual way, saving progress, repeated something irreversible in 36.8%. |
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
 | [The governed loop runs with a real task: two trial generations](governed-loop-trials-2026-12-29) | 2026-12-29 | governance, exploratory | REPRODUCIBLE | Yes, for two trial generations on one computer: 386, then 365 gates, no wrong circuit. This is no self-improvement: the search method stays the same. |
@@ -40,6 +42,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Do 10 well chosen checks beat 10 random ones, in both worlds? | negative | **NOT SHOWN** | flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
+| Do 20 well chosen checks beat a plain vote, in both worlds? | negative | **NOT SHOWN** | flights +12.85 (+12.21 to +13.49), stocks -0.07 (-0.63 to +0.48) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
+| Does counting copies only once help, in both worlds? | negative | **NOT SHOWN** | flights +0.70 (+0.39 to +1.01), stocks -0.03 (-0.65 to +0.60) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Does stopping by the value of information beat a fixed exam? | benchmark | **SUPPORTED** | +0.0028 [+0.0023, +0.0032] | [cells.json](when-to-stop-an-exam-2026-12-29/cells.json) |
 | Does it beat two simple tuned limits? | negative | **NOT SHOWN** | -0.0002 [-0.0007, +0.0002] | [cells.json](when-to-stop-an-exam-2026-12-29/cells.json) |
 | Does learning the noise help the rule? | benchmark | **SUPPORTED** | +0.0034 [+0.0030, +0.0039] | [learn_cells.json](when-to-stop-an-exam-2026-12-29/learn_cells.json) |
@@ -79,6 +84,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do found equations beat similar past states from unusual starts? | closed loop | **SUPPORTED** | -0.675 [-1.239, -0.152]; simulation | [rows-0.jsonl](repair-questions-and-real-forecasts-2026-12-29/dynamics/rows-0.jsonl) |
 | Do they beat a simple rule on real El Nino records? | negative | **NOT SHOWN** | -0.003 [-0.161, +0.144] degrees | [rows.jsonl](repair-questions-and-real-forecasts-2026-12-29/elnino/rows.jsonl) |
 | Do earlier formulas waste bins for ever on some stream? | negative, exploratory | **SUPPORTED** | 51 cases accepted by Lean: 50 of 60 formulas and best fit | [index.json](packing-proofs-lean-2026-12-29/index.json) |
+| Can a mission go on after a crash without doing anything irreversible twice? | verification | **SUPPORTED** | 0 of 20,000 missions; asks a person in 43.9% | [missions.csv](missions-that-survive-crashes-2026-12-29/missions.csv) |
+| Does it ask less often than always asking? | verification | **SUPPORTED** | 43.9% against 58.4% of missions | [missions.csv](missions-that-survive-crashes-2026-12-29/missions.csv) |
 | Does looking ahead pack better than best fit? | closed loop | **SUPPORTED** | -0.90 [-1.21, -0.59] points, second set -0.97 [-1.32, -0.61] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Does choosing again beat choosing once? | closed loop | **NOT SHOWN** | -0.60 [-1.11, -0.09], but second set -0.27 [-0.76, +0.23] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Does it need true information about its stream? | closed loop | **SUPPORTED** | -0.54 [-0.94, -0.15], second set -0.49 [-0.83, -0.15] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
@@ -200,8 +207,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 19 |
 | DESCRIPTIVE | 9 |
 | INVALID | 2 |
-| NOT SHOWN | 58 |
-| SUPPORTED | 66 |
+| NOT SHOWN | 61 |
+| SUPPORTED | 68 |
 
 | Kind | Experiments |
 |---|---|
@@ -212,16 +219,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first order | 24 |
 | generations | 11 |
 | governance | 3 |
-| negative | 27 |
+| negative | 30 |
 | second order | 15 |
 | transfer | 9 |
-| verification | 3 |
+| verification | 5 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 24 |
+| REPRODUCIBLE | 26 |
 
 | Kind | Packages |
 |---|---|
@@ -232,9 +239,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 4 |
 | generations | 2 |
 | governance | 2 |
-| negative | 8 |
+| negative | 9 |
 | second_order | 5 |
-| verification | 1 |
+| verification | 2 |
 
 Outside replications: **0**
 

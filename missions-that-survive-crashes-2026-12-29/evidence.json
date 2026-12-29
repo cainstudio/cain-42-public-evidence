@@ -1,0 +1,63 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "related": [],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "id": "missions-that-survive-crashes-2026-12-29",
+ "initiative": "Directive 53",
+ "title": "Missions that survive crashes: nothing irreversible twice, at the price of asking a person",
+ "category": "verification",
+ "question": "Can a program go on after crashes without doing anything irreversible twice?",
+ "result": "Yes in simulation: 0 of 20,000 missions with planned faults, and no false finish. It asked a person in 43.9% of them. The usual way, saving progress, repeated something irreversible in 36.8%.",
+ "raw_results": [
+  "missions.csv"
+ ],
+ "claims": [
+  {
+   "claim": "nothing irreversible twice",
+   "file": "check.txt",
+   "contains": "repeat only if safe: correct 56.1%, false finish 0.0%, twice 0.0% (0), asks 43.9%"
+  },
+  {
+   "claim": "the usual way",
+   "file": "check.txt",
+   "contains": "save progress: correct 47.7%, false finish 20.4%, twice 36.8% (7354), asks 0.0%"
+  }
+ ],
+ "negative_findings": [
+  "The safe way finishes fewer missions by itself than checking first with a key (56.1% against 70.3%).",
+  "A late effect is still done twice by both ways that only check first.",
+  "A fault with nested arguments was found after the exam; the exam could not show it."
+ ],
+ "limitations": [
+  "Simulated missions; faults and their shares chosen by us.",
+  "One worker at a time; no attackers, no damaged records.",
+  "The programs are not published; the check covers the counting only.",
+  "Checked by the same session only; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "crash-twice",
+   "category": "verification",
+   "question": "Can a mission go on after a crash without doing anything irreversible twice?",
+   "outcome": "SUPPORTED",
+   "result": "0 of 20,000 missions; asks a person in 43.9%",
+   "file": "missions.csv",
+   "exploratory": false
+  },
+  {
+   "id": "crash-asks",
+   "category": "verification",
+   "question": "Does it ask less often than always asking?",
+   "outcome": "SUPPORTED",
+   "result": "43.9% against 58.4% of missions",
+   "file": "missions.csv",
+   "exploratory": false
+  }
+ ]
+}

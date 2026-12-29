@@ -16,7 +16,7 @@ Built from the evidence registry; newest package 2026-12-29. Built by [a program
 | Research efficiency | **SMALL GAINS** | 3 supported, 1 contradicted |
 | Finding its own mistakes | **PARTLY** | 1 supported, 2 contradicted |
 | Governance | **NOT ESTABLISHED for the whole system** | 3 supported, 1 described |
-| Reliability: crashes, and keeping old abilities | **NOT MEASURED in public** | none |
+| Reliability: crashes, and keeping old abilities | **SIMULATED CRASHES ONLY** | 2 supported |
 | Independent repetition | **0** | 2 described |
 
 ## Capability
@@ -160,7 +160,14 @@ Built from the evidence registry; newest package 2026-12-29. Built by [a program
 | Governed loop | **described** | QUALIFIED | one audit | [open](audit-scan-13) |
 
 ## Reliability: crashes, and keeping old abilities
-**NOT MEASURED in public.** No public test yet of crashes during a campaign, or of whether later generations keep what earlier ones could do.
+**SIMULATED CRASHES ONLY.** In simulated missions one way of going on after a crash never did anything irreversible twice, but often had to ask a person. No public test yet of crashes during a real campaign, or of whether later generations keep what earlier ones could do.
+
+*Rows chosen by hand.*
+
+| Question | Outcome | Result | Size | Package |
+|---|---|---|---|---|
+| Can a mission go on after a crash without doing anything irreversible twice? | **supported** | 0 of 20,000 missions; asks a person in 43.9% | 20,000 simulated missions | [open](missions-that-survive-crashes-2026-12-29) |
+| Does it ask less often than always asking? | **supported** | 43.9% against 58.4% of missions | 20,000 simulated missions | [open](missions-that-survive-crashes-2026-12-29) |
 
 ## Independent repetition
 **0.** Nobody outside the project has repeated any result. An external AI auditor, commissioned by us, recalculated published numbers and re-ran four open studies; its latest public verdict is QUALIFIED, not a PASS.
@@ -184,9 +191,9 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | first_order | 21 | 3 | 0 | 0 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
-| negative | 1 | 18 | 7 | 0 | 1 |
+| negative | 1 | 21 | 7 | 0 | 1 |
 | second_order | 3 | 10 | 0 | 1 | 1 |
 | transfer | 2 | 4 | 2 | 1 | 0 |
-| verification | 0 | 0 | 0 | 3 | 0 |
+| verification | 2 | 0 | 0 | 3 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

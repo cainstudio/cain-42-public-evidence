@@ -2,6 +2,64 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "which-answers-to-check-2026-12-29",
+   "id": "which-answers-to-check-2026-12-29",
+   "initiative": "Directive 51",
+   "title": "Which few answers are worth checking? Three claims, none supported in both worlds",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Two old public data sets; days of one world are not independent.",
+    "Developed on flights, so flights is the easier world.",
+    "The source records have no licence and are not included; the check covers the arithmetic only.",
+    "Checked by the same session only; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "None of the three claims holds in both worlds.",
+    "The rule for choosing was no better than checking what is most disputed.",
+    "The forecasts were too confident."
+   ],
+   "related": [],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "checks-t1",
+     "category": "negative",
+     "question": "Do 10 well chosen checks beat 10 random ones, in both worlds?",
+     "outcome": "NOT_SHOWN",
+     "result": "flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14)",
+     "file": "days.csv",
+     "exploratory": false
+    },
+    {
+     "id": "checks-t2",
+     "category": "negative",
+     "question": "Do 20 well chosen checks beat a plain vote, in both worlds?",
+     "outcome": "NOT_SHOWN",
+     "result": "flights +12.85 (+12.21 to +13.49), stocks -0.07 (-0.63 to +0.48)",
+     "file": "days.csv",
+     "exploratory": false
+    },
+    {
+     "id": "checks-t3",
+     "category": "negative",
+     "question": "Does counting copies only once help, in both worlds?",
+     "outcome": "NOT_SHOWN",
+     "result": "flights +0.70 (+0.39 to +1.01), stocks -0.03 (-0.65 to +0.60)",
+     "file": "days.csv",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "417bf290637f42816cb9cca916aa1b79b423af4b227979e846c69a570c4a41ba",
+   "outside_replications": 0
+  },
+  {
    "folder": "when-to-stop-an-exam-2026-12-29",
    "id": "when-to-stop-an-exam-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",
@@ -681,6 +739,55 @@
     }
    ],
    "manifest_sha256": "039e74428f907dccd832de71ff77116ae1b69ebd15398605ee88d42ee9a3d588",
+   "outside_replications": 0
+  },
+  {
+   "folder": "missions-that-survive-crashes-2026-12-29",
+   "id": "missions-that-survive-crashes-2026-12-29",
+   "initiative": "Directive 53",
+   "title": "Missions that survive crashes: nothing irreversible twice, at the price of asking a person",
+   "category": "verification",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Yes in simulation: 0 of 20,000 missions with planned faults, and no false finish. It asked a person in 43.9% of them. The usual way, saving progress, repeated something irreversible in 36.8%.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Simulated missions; faults and their shares chosen by us.",
+    "One worker at a time; no attackers, no damaged records.",
+    "The programs are not published; the check covers the counting only.",
+    "Checked by the same session only; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The safe way finishes fewer missions by itself than checking first with a key (56.1% against 70.3%).",
+    "A late effect is still done twice by both ways that only check first.",
+    "A fault with nested arguments was found after the exam; the exam could not show it."
+   ],
+   "related": [],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "crash-twice",
+     "category": "verification",
+     "question": "Can a mission go on after a crash without doing anything irreversible twice?",
+     "outcome": "SUPPORTED",
+     "result": "0 of 20,000 missions; asks a person in 43.9%",
+     "file": "missions.csv",
+     "exploratory": false
+    },
+    {
+     "id": "crash-asks",
+     "category": "verification",
+     "question": "Does it ask less often than always asking?",
+     "outcome": "SUPPORTED",
+     "result": "43.9% against 58.4% of missions",
+     "file": "missions.csv",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "3f0a5a7e73a60ef3ce7961aa7b7702999fe924688c3618f34da2c010e0ad3fda",
    "outside_replications": 0
   },
   {
