@@ -181,11 +181,12 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | benchmark | 8 | 0 | 2 | 0 | 0 |
 | closed_loop | 9 | 1 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
-| first_order | 19 | 3 | 0 | 0 | 0 |
+| first_order | 21 | 3 | 0 | 0 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
-| negative | 1 | 11 | 7 | 0 | 1 |
+| negative | 1 | 18 | 7 | 0 | 1 |
 | second_order | 3 | 10 | 0 | 1 | 1 |
 | transfer | 2 | 4 | 2 | 1 | 0 |
+| verification | 0 | 0 | 0 | 1 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

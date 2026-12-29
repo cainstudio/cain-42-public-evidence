@@ -160,7 +160,7 @@
     "Made-up problems of our own.",
     "The counted steps of the decision diagram leave out its bookkeeping.",
     "Generations: three seeds only.",
-    "Generations and planning have not been checked by a second session.",
+    "Generations: a second session repeated one of three seeds. Planning: only the best possible values of the first table were recalculated by a second session.",
     "The programs are not published; the check covers the arithmetic only.",
     "Checked inside the same project; nobody outside has repeated it."
    ],
@@ -213,7 +213,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "b9f6fbac32204bd4f12e04bdaff9e4b94b63dd35262928f694800ce1f1c0f91a",
+   "manifest_sha256": "897133bbfee497c3a4bd52a0a0665d2c8d7612c161b44db7ff76052fc45cf116",
    "outside_replications": 0
   },
   {
@@ -1227,6 +1227,132 @@
     }
    ],
    "manifest_sha256": "53764b0a7cade0ffa1687777fa648d6e84298050011256dff9e2822ddd7e30ef",
+   "outside_replications": 0
+  },
+  {
+   "folder": "coordination-and-memory-2026-12-29",
+   "id": "coordination-and-memory-2026-12-29",
+   "initiative": "Directives 63, 68 and 69; pilots 1 and 2",
+   "title": "Coordinating, remembering, inheriting: four tests, mostly without the gain we hoped for",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Methods help each other when they hand solutions on. An adapting coordinator, a memory of earlier problems and four generations are not shown to beat a good single method, a mixed-up memory and one long run.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up problems of our own; first order only.",
+    "Parts 3 and 4 are exploratory, 12 chains per arm.",
+    "The order plan before results is shown only by our own records.",
+    "The search programs are not published; the check covers the arithmetic only.",
+    "Checked inside the same project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The coordinator is not shown to beat tabu search alone or a learned fixed plan.",
+    "The memory is not shown to help; a mixed-up memory did as well.",
+    "Four generations did not beat one long run with the same tasks.",
+    "The training score exaggerates the real gain about eight times."
+   ],
+   "related": [
+    "five-tests-no-compounding-2026-12-29",
+    "search-policy-studies-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "coord-t1",
+     "category": "negative",
+     "question": "Does an adapting coordinator beat the best single search method?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.039 (-0.131 to +0.052), minus = better",
+     "file": "coordination.csv",
+     "exploratory": false
+    },
+    {
+     "id": "coord-t2",
+     "category": "negative",
+     "question": "Does an adapting coordinator beat a learned fixed plan?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.025 (-0.091 to +0.042)",
+     "file": "coordination.csv",
+     "exploratory": false
+    },
+    {
+     "id": "coord-t3",
+     "category": "first_order",
+     "question": "Does the coordinator beat plain rotation?",
+     "outcome": "SUPPORTED",
+     "result": "-0.152 (-0.246 to -0.058)",
+     "file": "coordination.csv",
+     "exploratory": false
+    },
+    {
+     "id": "coord-t4",
+     "category": "first_order",
+     "question": "Do search methods help each other by handing solutions on?",
+     "outcome": "SUPPORTED",
+     "result": "-0.208 (-0.344 to -0.073)",
+     "file": "coordination.csv",
+     "exploratory": false
+    },
+    {
+     "id": "coord-t5",
+     "category": "negative",
+     "question": "Does a learned fixed plan beat the best single search method?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.015 (-0.098 to +0.068)",
+     "file": "coordination.csv",
+     "exploratory": false
+    },
+    {
+     "id": "memory-m1",
+     "category": "negative",
+     "question": "Does a memory of earlier problems beat the method that was best on average?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.013 (-0.072 to +0.097)",
+     "file": "memory.csv",
+     "exploratory": false
+    },
+    {
+     "id": "memory-m2",
+     "category": "negative",
+     "question": "Does the content of the memory matter?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.003 (-0.079 to +0.085)",
+     "file": "memory.csv",
+     "exploratory": false
+    },
+    {
+     "id": "memory-m3",
+     "category": "negative",
+     "question": "Do lessons from other kinds of problems help?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.005 (-0.085 to +0.075)",
+     "file": "memory.csv",
+     "exploratory": false
+    },
+    {
+     "id": "inherit-long-run",
+     "category": "negative",
+     "question": "Do four generations that inherit beat one long run with the same tasks?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.003, standard error 0.042, 12 chains",
+     "file": "inheriting.csv",
+     "exploratory": true
+    },
+    {
+     "id": "judge-itself",
+     "category": "verification",
+     "question": "Does the training score predict the gain on new tasks?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+0.370 in training, +0.047 on new tasks; exam 14 of 14 accepted changes really better, 20 of 34 refused ones too",
+     "file": "exams.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "4b0d2f457fec20c132563556dbd4de4aa07db6a2abd845743cbc0988b38a0b15",
    "outside_replications": 0
   },
   {

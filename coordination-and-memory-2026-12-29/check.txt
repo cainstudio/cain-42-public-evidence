@@ -1,0 +1,25 @@
+1. Coordinating search methods, 99% intervals, minus = better
+T1 coordinator against alone tabu: -0.039 (-0.131 to +0.052) not shown, 320 problems
+T2 coordinator against plan: -0.025 (-0.091 to +0.042) not shown, 320 problems
+T3 coordinator against rotate: -0.152 (-0.246 to -0.058) BETTER, 320 problems
+T4 rotate against rotate, nothing handed on: -0.208 (-0.344 to -0.073) BETTER, 320 problems
+T5 plan against alone tabu: -0.015 (-0.098 to +0.068) not shown, 320 problems
+2. Remembering earlier problems, 98.75% intervals, minus = better
+M1 memory against general best: +0.013 (-0.072 to +0.097) not shown, 450 problems
+M2 memory against mixed-up memory: +0.003 (-0.079 to +0.085) not shown, 450 problems
+M3 memory without this kind against general best: -0.005 (-0.085 to +0.075) not shown, 450 problems
+mean scores: memory -1.21, general best -1.23, mixed-up memory -1.22, memory without this kind -1.23, best possible -1.70
+3. Inheriting, exploratory, mean gain on new tasks, 12 chains per arm
+checked: +0.041 +0.114 +0.160 +0.183
+flat-more-candidates: +0.077
+flat-more-tasks: +0.226
+none: +0.104 +0.075 +0.078 +0.119
+raw: +0.104 +0.169 +0.205 +0.223
+at the end, raw against none: +0.104, standard error 0.040, better in 9 of 12
+at the end, checked against none: +0.064, standard error 0.040, better in 8 of 12
+at the end, raw against flat-more-tasks: -0.003, standard error 0.042, better in 5 of 12
+at the end, checked against flat-more-tasks: -0.043, standard error 0.039, better in 4 of 12
+at the end, raw against flat-more-candidates: +0.146, standard error 0.031, better in 11 of 12
+4. Judging itself, exploratory
+108 runs: training gain +0.370, gain on new tasks +0.047; 107 believed they were better, 41 of these were not
+exam: accepted 14, really better 14; refused 34, really better 20

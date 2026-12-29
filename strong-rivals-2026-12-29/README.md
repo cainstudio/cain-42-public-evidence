@@ -14,7 +14,7 @@ Two of our published tests ask for logic circuits: [two abilities](../two-abilit
 The comparisons between our own methods stay as they are, but they show nothing about skill at building circuits.
 - **Work:** at most about 1 million counted steps per problem for the diagram, and no learning. Its bookkeeping is not counted in the steps; processor time is in the table.
 - **Size:** at most 80 gates per circuit.
-- **Checked** by a second session of the same project on 14 of the first and 18 of the second 45 worlds: no difference, no wrong circuit.
+- **Checked** by a second session of the same project on 14 of the first and all 45 of the second worlds: no difference, no wrong circuit.
 
 ## 2. Generations against one long run
 A program makes twelve correct circuits smaller. Each generation starts from the circuits of its parent; every parent is checked before use.
@@ -58,7 +58,7 @@ With known chances there is almost nothing left to win. After an unnoticed chang
 **Our planner is not better than textbook methods.** When the world changes twice it is clearly worse (85.1% against 96.5%), because it assumes one change at most.
 
 ## Limits
-- Parts 2 and 3 have not been checked by a second session.
+- Part 2: a second session repeated one of three seeds, with the same result. Part 3: it recalculated the best possible values of the first table with its own solver, 60 of 60 equal; the rest is not checked.
 - Made-up problems of our own; three seeds in part 2; part 3 is a first look on development worlds.
 - The programs are not published. `python3 -I check.py` recalculates every number from the tables; it cannot show how the rows came about.
 - Everything was written by an AI agent (Claude). No language model takes part in the tests.
