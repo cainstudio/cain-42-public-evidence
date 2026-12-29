@@ -1,0 +1,47 @@
+problems no method solved in time, left out: 235 of 2560
+set on the training problems: {'best single': 'branch', 'branch first, microseconds': 10000, 'far': 1.486}
+== known kinds, 592 problems: typical cost in microseconds | solved
+random method             3261 | 100.0%
+best single                 94 |  96.5%
+formula rule              5086 |  66.9%
+branch first                95 |  96.8%
+learned                     86 |  98.0%
+learned with doubt          86 |  98.0%
+all in turn                353 | 100.0%
+perfect choice              71 | 100.0%
+== new kinds, 840 problems: typical cost in microseconds | solved
+random method             3930 | 100.0%
+best single                771 |  78.6%
+formula rule              4067 |  71.0%
+branch first               638 |  86.5%
+learned                    557 |  83.5%
+learned with doubt         593 |  86.0%
+all in turn                798 | 100.0%
+perfect choice             160 | 100.0%
+== main tests, 98.75% intervals over groups; below 1 = cheaper
+T1 known kinds, cost of learned / branch first: 0.91 (0.77 to 1.06) not shown
+T2 new kinds, cost of learned / branch first: 0.87 (0.72 to 1.05) not shown
+T3 new kinds, cost of learned with doubt / learned: 1.06 (0.92 to 1.23) not shown
+T4 new kinds, stated confidence minus share of good choices: +0.047 (-0.014 to +0.110) not shown
+== secondary, 95%, no verdict
+known kinds, stated confidence minus share of good choices: -0.075 (-0.102 to -0.046)
+known kinds: in doubt 3%; good choices 93.4%; distance warns of a bad choice (0.5 = chance) 0.610; low confidence warns 0.810; Brier 0.058
+   says 0 to 25%: 5 problems, mean 10%, really good 100%
+   says 25 to 50%: 7 problems, mean 37%, really good 29%
+   says 50 to 75%: 45 problems, mean 63%, really good 58%
+   says 75 to 100%: 535 problems, mean 89%, really good 97%
+new kinds: in doubt 63%; good choices 69.3%; distance warns of a bad choice (0.5 = chance) 0.582; low confidence warns 0.592; Brier 0.238
+   says 0 to 25%: 34 problems, mean 14%, really good 97%
+   says 25 to 50%: 28 problems, mean 35%, really good 61%
+   says 50 to 75%: 202 problems, mean 60%, really good 45%
+   says 75 to 100%: 576 problems, mean 86%, really good 77%
+uncorrelated     branch first 25  learned 25  learned with doubt 25  perfect choice 25  in doubt 3%, says 92%, good 100%
+weak             branch first 37  learned 41  learned with doubt 41  perfect choice 37  in doubt 0%, says 84%, good 95%
+strong           branch first 313  learned 269  learned with doubt 269  perfect choice 173  in doubt 1%, says 86%, good 89%
+subset sum       branch first 251  learned 199  learned with doubt 197  perfect choice 141  in doubt 8%, says 82%, good 88%
+similar weights  branch first 590  learned 755  learned with doubt 590  perfect choice 137  in doubt 100%, says 91%, good 61%
+inverse strong   branch first 243  learned 240  learned with doubt 234  perfect choice 152  in doubt 7%, says 78%, good 85%
+almost strong    branch first 156  learned 160  learned with doubt 162  perfect choice 91  in doubt 7%, says 77%, good 82%
+profit in threes branch first 1585  learned 1120  learned with doubt 1370  perfect choice 453  in doubt 33%, says 76%, good 74%
+few types        branch first 3614  learned 2893  learned with doubt 3614  perfect choice 99  in doubt 100%, says 57%, good 38%
+heavy tail       branch first 165  learned 146  learned with doubt 162  perfect choice 77  in doubt 99%, says 73%, good 83%

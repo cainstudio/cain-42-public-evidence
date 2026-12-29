@@ -1,0 +1,161 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "designed-schedules-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Designed schedules beat simple rules; a learned chooser does not",
+ "category": "evolution",
+ "related": [
+  "five-tests-no-compounding-2026-12-29"
+ ],
+ "question": "Can software decide well which exact method to run, and for how long?",
+ "result": "Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems.",
+ "raw_results": [
+  "choose/exam-rows-0.jsonl",
+  "choose/exam-rows-1.jsonl",
+  "choose/exam-rows-2.jsonl",
+  "choose/exam-rows-3.jsonl",
+  "choose/exam-rows-4.jsonl",
+  "invent/exam-rows-0.jsonl",
+  "invent/exam-rows-1.jsonl",
+  "invent/exam-rows-2.jsonl",
+  "invent/exam-rows-3.jsonl",
+  "invent/exam-rows-4.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I recheck.py"
+ ],
+ "claims": [
+  {
+   "claim": "stopping and switching helps",
+   "file": "recheck.txt",
+   "contains": "T1 switches / learned: 0.77 (0.66 to 0.88)"
+  },
+  {
+   "claim": "the chooser is not better than a fixed rule",
+   "file": "recheck.txt",
+   "contains": "T2 switches / static: 1.04 (0.94 to 1.15)"
+  },
+  {
+   "claim": "varied experience not shown",
+   "file": "recheck.txt",
+   "contains": "T3 varied / switches: 0.93 (0.82 to 1.05)"
+  },
+  {
+   "claim": "too sure of itself",
+   "file": "recheck.txt",
+   "contains": "T4 confidence minus good: +0.151 (+0.103 to +0.201)"
+  },
+  {
+   "claim": "important inputs not shown",
+   "file": "choose/explain.txt",
+   "contains": "T5 rank agreement of 'looks important' with 'changes the choice': +0.45, one-sided p 0.111: not shown"
+  },
+  {
+   "claim": "designed schedule against the fixed rule",
+   "file": "recheck.txt",
+   "contains": "T1 evolved / fixed rule: 0.920 (0.882 to 0.956)"
+  },
+  {
+   "claim": "against the greedy schedule",
+   "file": "recheck.txt",
+   "contains": "T2 evolved / greedy schedule: 0.858 (0.825 to 0.891)"
+  },
+  {
+   "claim": "against random design",
+   "file": "recheck.txt",
+   "contains": "T3 evolved / random design: 0.927 (0.897 to 0.956)"
+  },
+  {
+   "claim": "against the best two-way rule",
+   "file": "recheck.txt",
+   "contains": "T4 evolved / best two-way rule: 0.906 (0.867 to 0.943)"
+  },
+  {
+   "claim": "310 groups",
+   "file": "recheck.txt",
+   "contains": "1184 problems in 310 groups"
+  },
+  {
+   "claim": "problems made and solved again",
+   "file": "really-solved.txt",
+   "contains": "made again: 4960 problems, equal 4960; solved again 248 with all five methods, different answer or cost 0"
+  }
+ ],
+ "negative_findings": [
+  "The learned chooser was not better than a simple fixed rule.",
+  "Its confidence was 15 points too high on new kinds of problems.",
+  "More varied experience was not shown to help.",
+  "Inputs that look important were not shown to be the ones that matter.",
+  "On two of eight kinds the fixed rule was slightly better than the designed schedules."
+ ],
+ "limitations": [
+  "One type of problem, five methods, own problems.",
+  "Cost is counted steps, not a stopwatch.",
+  "The effort of designing is not counted.",
+  "Known ideas; no claim of novelty.",
+  "The program that evolved the schedules is not in the folder.",
+  "One test failed at the freeze of the second plan; the fault was in the test.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "Not evidence of recursive self-improvement."
+ ],
+ "experiments": [
+  {
+   "id": "switch-late-choice",
+   "category": "evolution",
+   "question": "Does stopping a late choice make a learned chooser cheaper on new kinds?",
+   "outcome": "SUPPORTED",
+   "result": "0.77 [0.66, 0.88]",
+   "file": "choose/exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "chooser-fixed-rule",
+   "category": "evolution",
+   "question": "Is the learned chooser cheaper than a simple fixed rule?",
+   "outcome": "NOT_SHOWN",
+   "result": "1.04 [0.94, 1.16]",
+   "file": "choose/exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "varied-experience",
+   "category": "evolution",
+   "question": "Does more varied experience help on new kinds?",
+   "outcome": "NOT_SHOWN",
+   "result": "0.93 [0.82, 1.05]",
+   "file": "choose/exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "confidence-new-kinds",
+   "category": "evolution",
+   "question": "Does the chooser's confidence match the facts on new kinds?",
+   "outcome": "CONTRADICTED",
+   "result": "+0.151 [+0.105, +0.201], too sure",
+   "file": "choose/exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "important-inputs",
+   "category": "evolution",
+   "question": "Do inputs that look important drive the choice?",
+   "outcome": "NOT_SHOWN",
+   "result": "rank agreement +0.45, p 0.11",
+   "file": "choose/exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "designed-schedules",
+   "category": "evolution",
+   "question": "Are evolved schedules cheaper than four rivals on new kinds?",
+   "outcome": "SUPPORTED",
+   "result": "0.92 [0.88, 0.96], 0.86 [0.83, 0.89], 0.93 [0.90, 0.96], 0.91 [0.87, 0.94]",
+   "file": "invent/exam-rows-0.jsonl",
+   "exploratory": false
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+- One of four tests failed at the freeze and the run was started anyway (commands were chained without a stop). Cause: the test loaded another folder's `second.py`. Only the import line of `test_invent.py` was changed, before any exam row was looked at; all four tests then pass. The design program, the second count and the plan are unchanged.

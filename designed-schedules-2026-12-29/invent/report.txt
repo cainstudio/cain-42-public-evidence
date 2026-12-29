@@ -1,0 +1,24 @@
+1184 problems, 8 kinds, typical cost in microseconds on them | on the training problems
+evolved                       171 |     199   runs 162 to 181
+random design                 185 |     219   runs 180 to 189
+fixed rule                    186 |     243
+greedy schedule               200 |     247
+best two-way rule             189 |     228
+all in turn                   559 |     604
+learned chooser, switches     224 | 
+perfect choice                112 | 
+T1 'evolved' / 'fixed rule': 0.920 (0.881 to 0.959) BETTER
+T2 'evolved' / 'greedy schedule': 0.858 (0.825 to 0.892) BETTER
+T3 'evolved' / 'random design': 0.927 (0.897 to 0.956) BETTER
+T4 'evolved' / 'best two-way rule': 0.906 (0.867 to 0.944) BETTER
+s 'greedy schedule' / 'fixed rule': 1.072 (1.043 to 1.102)
+s 'evolved' / 'learned chooser, switches': 0.766 (0.678 to 0.858)
+s 'evolved' / 'all in turn': 0.307 (0.291 to 0.324)
+value steps of weight evolved: 251  fixed rule: 245  greedy schedule: 287  random design: 275  best two-way rule: 247  learned chooser, switches: 853  perfect choice: 179
+two sizes             evolved: 96  fixed rule: 121  greedy schedule: 113  random design: 95  best two-way rule: 123  learned chooser, switches: 115  perfect choice: 58
+square                evolved: 54  fixed rule: 56  greedy schedule: 60  random design: 58  best two-way rule: 56  learned chooser, switches: 64  perfect choice: 42
+root                  evolved: 647  fixed rule: 876  greedy schedule: 884  random design: 773  best two-way rule: 877  learned chooser, switches: 592  perfect choice: 308
+odd bonus             evolved: 282  fixed rule: 306  greedy schedule: 341  random design: 314  best two-way rule: 306  learned chooser, switches: 448  perfect choice: 176
+strong, tiny noise    evolved: 279  fixed rule: 310  greedy schedule: 322  random design: 300  best two-way rule: 310  learned chooser, switches: 289  perfect choice: 171
+rare treasures        evolved: 27  fixed rule: 26  greedy schedule: 27  random design: 26  best two-way rule: 27  learned chooser, switches: 26  perfect choice: 26
+valley                evolved: 151  fixed rule: 153  greedy schedule: 170  random design: 157  best two-way rule: 161  learned chooser, switches: 194  perfect choice: 95

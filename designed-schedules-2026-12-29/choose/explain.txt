@@ -1,0 +1,12 @@
+436 problems of known kinds, 886 training problems
+input                        looks important | choices changed, cost factor when replaced | the same, sham (value of a sister problem)
+size                         0.56 |   9.6% 1.14 |   0.0% 1.00
+different items              0.11 |   6.9% 1.06 |   0.5% 1.00
+total profit                 0.28 |   5.5% 1.05 |   0.2% 1.00
+capacity                     0.26 |   4.6% 1.05 |   0.0% 1.00
+spread of value per weight   0.16 |   4.6% 1.11 |   0.0% 1.00
+capacity share               0.12 |   3.9% 1.05 |   0.2% 1.00
+different values per weight  0.27 |   3.7% 1.12 |   0.0% 1.00
+profit follows weight        0.17 |   1.4% 1.01 |   0.0% 1.00
+spread of weights            0.03 |   0.9% 0.99 |   0.9% 1.00
+T5 rank agreement of 'looks important' with 'changes the choice': +0.45, one-sided p 0.111: not shown

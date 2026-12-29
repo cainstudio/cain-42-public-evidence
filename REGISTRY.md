@@ -12,6 +12,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
 | [Five planned tests: CAIN's improvements do not compound](five-tests-no-compounding-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems. |
+| [Designed schedules beat simple rules; a learned chooser does not](designed-schedules-2026-12-29) | 2026-12-29 | evolution | REPRODUCIBLE | Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems. |
 | [Watching is not enough: causal methods against known answers](causal-methods-known-truth-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction). |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
@@ -68,6 +69,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Are four generations equal to one long run within 0.05? | evolution | **SUPPORTED** | +0.020 [-0.006, +0.046] | [rows.jsonl](five-tests-no-compounding-2026-12-29/policy-search/rows.jsonl) |
 | Is CAIN's policy search better than racing? | evolution | **CONTRADICTED** | -0.254 [-0.293, -0.216] | [rows.jsonl](five-tests-no-compounding-2026-12-29/policy-search/rows.jsonl) |
 | Does evolution beat both its start and random search? | evolution | **NOT SHOWN** | against the start +0.025 [-0.005, +0.055], against random +0.064 [+0.027, +0.101] | [rows.jsonl](five-tests-no-compounding-2026-12-29/policy-search/rows.jsonl) |
+| Does stopping a late choice make a learned chooser cheaper on new kinds? | evolution | **SUPPORTED** | 0.77 [0.66, 0.88] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
+| Is the learned chooser cheaper than a simple fixed rule? | evolution | **NOT SHOWN** | 1.04 [0.94, 1.16] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
+| Does more varied experience help on new kinds? | evolution | **NOT SHOWN** | 0.93 [0.82, 1.05] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
+| Does the chooser's confidence match the facts on new kinds? | evolution | **CONTRADICTED** | +0.151 [+0.105, +0.201], too sure | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
+| Do inputs that look important drive the choice? | evolution | **NOT SHOWN** | rank agreement +0.45, p 0.11 | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
+| Are evolved schedules cheaper than four rivals on new kinds? | evolution | **SUPPORTED** | 0.92 [0.88, 0.96], 0.86 [0.83, 0.89], 0.93 [0.90, 0.96], 0.91 [0.87, 0.94] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/invent/exam-rows-0.jsonl) |
 | Does an experiment make fewer false causal claims than prediction? | benchmark | **SUPPORTED** | -61.5 points [-63.4, -59.6] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Does an experiment find more true causes than PC? | benchmark | **SUPPORTED** | +48.3 points [+41.6, +55.1] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Do hidden causes make PC worse? | benchmark | **SUPPORTED** | +19.2 points [+3.7, +35.6] false claims | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
@@ -129,18 +136,18 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 16 |
+| CONTRADICTED | 17 |
 | DESCRIPTIVE | 5 |
 | INVALID | 2 |
-| NOT SHOWN | 32 |
-| SUPPORTED | 43 |
+| NOT SHOWN | 35 |
+| SUPPORTED | 45 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 10 |
 | closed loop | 12 |
-| evolution | 33 |
+| evolution | 39 |
 | first order | 4 |
 | generations | 6 |
 | governance | 2 |
@@ -152,14 +159,14 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 15 |
+| REPRODUCIBLE | 16 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
 | benchmark | 2 |
 | closed_loop | 2 |
-| evolution | 3 |
+| evolution | 4 |
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |
