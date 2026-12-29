@@ -206,5 +206,5 @@ This covers only the commits audited then, not this repository.
 The scores of the first three tables come from a repeat run in December 2026 that gave the same values as the first run.
 
 ## Use
-Copyright FIRME AI Corporation. All rights reserved. You may download these files and run the check to verify the results.
-No licence to any CAIN-42 source code or method is granted.
+Copyright 2026 FIRME AI Corporation. The files in this repository are licensed under the [Apache License 2.0](LICENSE).
+The [NOTICE](NOTICE) names what is not covered: the external auditor's reports, and CAIN-42 software that is not in this repository.
