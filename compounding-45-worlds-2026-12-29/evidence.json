@@ -1,0 +1,127 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "compounding-45-worlds-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Knowledge built on earlier knowledge beats knowledge handed over once, in 45 simulated worlds",
+ "category": "first_order",
+ "related": [
+  "five-tests-no-compounding-2026-12-29"
+ ],
+ "question": "With an equal count of computing steps, is knowledge gained with earlier knowledge worth more than knowledge handed over once?",
+ "result": "Yes in these simulated worlds: all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]; a control for the schedule of attempts, added afterwards, holds. Gains shrink from round to round. Not second-order improvement.",
+ "raw_results": [
+  "worlds.csv",
+  "control.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "better than one hand-over at half time",
+   "file": "check.txt",
+   "contains": "OK   T1 growing minus half                      +3.17 points [+0.72, +5.60] {'2x4': 3.5, '3x3': 6.2, '4x2': -0.2} better/equal/worse 29 5 11"
+  },
+  {
+   "claim": "solves more learning problems",
+   "file": "check.txt",
+   "contains": "OK   T5 growing minus half, learning problems  +14.19 points [+12.11, +16.27] {'2x4': 16.3, '3x3': 14.5, '4x2': 11.8} better/equal/worse 45 0 0"
+  },
+  {
+   "claim": "holds with the same six rounds, exam",
+   "file": "check.txt",
+   "contains": "OK   K1 growing minus handed over once, exam      +3.67 points [+1.37, +6.06] {'2x4': 0.7, '3x3': 6.2, '4x2': 4.2} better/equal/worse 28 8 9"
+  },
+  {
+   "claim": "holds with the same six rounds, learning",
+   "file": "check.txt",
+   "contains": "OK   K2 growing minus handed over once, learning +17.64 points [+15.46, +19.83] {'2x4': 20.1, '3x3': 15.6, '4x2': 17.3} better/equal/worse 45 0 0"
+  }
+ ],
+ "negative_findings": [
+  "The planned tests mixed knowledge with the schedule of attempts; a control had to be added after the result.",
+  "New solutions per round shrink after the second round: growth does not speed up.",
+  "In worlds with two 4-bit numbers growing knowledge was not ahead of the half-time hand-over on the exam (-0.2 points).",
+  "Earlier versions of the experiment did not compound."
+ ],
+ "limitations": [
+  "Made-up logic problems, built so that they share parts.",
+  "Compounding means here that later knowledge builds usefully on earlier knowledge; more than the sum of parts was not measured.",
+  "Equal counted steps, not equal time: growing knowledge used 4 to 34% more processor time in three measured worlds; a control for that is running.",
+  "The deciding win is small and its interval includes gains below the planned useful size.",
+  "The search programs are not published; the check covers the arithmetic only.",
+  "The order plan before results is shown only by our own records; no public registration.",
+  "The control was added after the result, on the same worlds.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "The way of learning never changed: not second-order improvement, not recursive self-improvement."
+ ],
+ "experiments": [
+  {
+   "id": "compound-t1",
+   "category": "first_order",
+   "question": "Does growing knowledge beat one hand-over at half time on new problems?",
+   "outcome": "SUPPORTED",
+   "result": "+3.2 points [+0.7, +5.6]",
+   "file": "worlds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "compound-t2",
+   "category": "first_order",
+   "question": "Does it beat one early hand-over?",
+   "outcome": "SUPPORTED",
+   "result": "+4.6 points [+2.1, +7.1]",
+   "file": "worlds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "compound-t3",
+   "category": "first_order",
+   "question": "Does it beat no hand-over while learning?",
+   "outcome": "SUPPORTED",
+   "result": "+8.9 points [+6.4, +11.5]",
+   "file": "worlds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "compound-t4",
+   "category": "first_order",
+   "question": "Does it beat a memory of random circuits?",
+   "outcome": "SUPPORTED",
+   "result": "+26.3 points [+23.4, +29.3]",
+   "file": "worlds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "compound-t5",
+   "category": "first_order",
+   "question": "Does it solve more learning problems than one hand-over at half time?",
+   "outcome": "SUPPORTED",
+   "result": "+14.2 points [+12.1, +16.3]",
+   "file": "worlds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "compound-k1",
+   "category": "first_order",
+   "question": "Control: does it still win on new problems when the rival has the same six rounds?",
+   "outcome": "SUPPORTED",
+   "result": "+3.7 points [+1.4, +6.1]",
+   "file": "control.csv",
+   "exploratory": true
+  },
+  {
+   "id": "compound-k2",
+   "category": "first_order",
+   "question": "Control: does it still solve more learning problems?",
+   "outcome": "SUPPORTED",
+   "result": "+17.6 points [+15.5, +19.8]",
+   "file": "control.csv",
+   "exploratory": true
+  }
+ ]
+}

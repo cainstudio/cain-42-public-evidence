@@ -14,6 +14,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Five planned tests: CAIN's improvements do not compound](five-tests-no-compounding-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems. |
 | [Foreseeing collapses from small failures, in simulated networks](failure-cascades-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software. |
 | [Designed schedules beat simple rules; a learned chooser does not](designed-schedules-2026-12-29) | 2026-12-29 | evolution | REPRODUCIBLE | Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems. |
+| [Knowledge built on earlier knowledge beats knowledge handed over once, in 45 simulated worlds](compounding-45-worlds-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]; a control for the schedule of attempts, added afterwards, holds. Gains shrink from round to round. Not second-order improvement. |
 | [Watching is not enough: causal methods against known answers](causal-methods-known-truth-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction). |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
@@ -81,6 +82,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the chooser's confidence match the facts on new kinds? | evolution | **CONTRADICTED** | +0.151 [+0.105, +0.201], too sure | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
 | Do inputs that look important drive the choice? | evolution | **NOT SHOWN** | rank agreement +0.45, p 0.11 | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
 | Are evolved schedules cheaper than four rivals on new kinds? | evolution | **SUPPORTED** | 0.92 [0.88, 0.96], 0.86 [0.83, 0.89], 0.93 [0.90, 0.96], 0.91 [0.87, 0.94] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/invent/exam-rows-0.jsonl) |
+| Does growing knowledge beat one hand-over at half time on new problems? | first order | **SUPPORTED** | +3.2 points [+0.7, +5.6] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
+| Does it beat one early hand-over? | first order | **SUPPORTED** | +4.6 points [+2.1, +7.1] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
+| Does it beat no hand-over while learning? | first order | **SUPPORTED** | +8.9 points [+6.4, +11.5] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
+| Does it beat a memory of random circuits? | first order | **SUPPORTED** | +26.3 points [+23.4, +29.3] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
+| Does it solve more learning problems than one hand-over at half time? | first order | **SUPPORTED** | +14.2 points [+12.1, +16.3] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
+| Control: does it still win on new problems when the rival has the same six rounds? | first order, exploratory | **SUPPORTED** | +3.7 points [+1.4, +6.1] | [control.csv](compounding-45-worlds-2026-12-29/control.csv) |
+| Control: does it still solve more learning problems? | first order, exploratory | **SUPPORTED** | +17.6 points [+15.5, +19.8] | [control.csv](compounding-45-worlds-2026-12-29/control.csv) |
 | Does an experiment make fewer false causal claims than prediction? | benchmark | **SUPPORTED** | -61.5 points [-63.4, -59.6] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Does an experiment find more true causes than PC? | benchmark | **SUPPORTED** | +48.3 points [+41.6, +55.1] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Do hidden causes make PC worse? | benchmark | **SUPPORTED** | +19.2 points [+3.7, +35.6] false claims | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
@@ -146,7 +154,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | DESCRIPTIVE | 5 |
 | INVALID | 2 |
 | NOT SHOWN | 36 |
-| SUPPORTED | 49 |
+| SUPPORTED | 56 |
 
 | Kind | Experiments |
 |---|---|
@@ -154,7 +162,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 12 |
 | evolution | 39 |
-| first order | 9 |
+| first order | 16 |
 | generations | 6 |
 | governance | 2 |
 | negative | 15 |
@@ -165,7 +173,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 17 |
+| REPRODUCIBLE | 18 |
 
 | Kind | Packages |
 |---|---|
@@ -173,7 +181,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 2 |
 | closed_loop | 2 |
 | evolution | 4 |
-| first_order | 2 |
+| first_order | 3 |
 | generations | 1 |
 | governance | 1 |
 | negative | 5 |

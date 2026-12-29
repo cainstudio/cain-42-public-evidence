@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: knowledge that builds on knowledge
+[Five planned tests in 45 simulated worlds](compounding-45-worlds-2026-12-29): knowledge built on earlier knowledge **beat knowledge handed over once**, with an equal count of computing steps, by a small 3.2 points of 100 on new problems. A control added afterwards shows that the schedule of attempts does not explain it. **The gains shrink from round to round,** and the way of learning never changed: second-order self-improvement is not established. Our earlier search engines still [do not compound](five-tests-no-compounding-2026-12-29).
+
 ## New on 29 December 2026: foreseeing a collapse from small failures
 [Five planned tests in 160 simulated networks](failure-cascades-2026-12-29): software that had only seen small failures foresaw large ones better than simple rules and named how failures spread in 141 of 160. **Its plan for protecting parts was not shown to be better than a simple one,** and in each kind of network one simple rule still beats it. Simulation only.
 
