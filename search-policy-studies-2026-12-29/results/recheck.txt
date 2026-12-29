@@ -1,0 +1,30 @@
+1. Does choosing help? 280 runs, equal compute
+  blind-population: new tasks +0.216 (+0.186 to +0.247), training +0.210
+  diverse-all: new tasks +0.097 (+0.067 to +0.127), training +0.331
+  diverse-population: new tasks +0.172 (+0.146 to +0.198), training +0.467
+  lineage-all: new tasks +0.095 (+0.064 to +0.125), training +0.352
+  lineage-population: new tasks +0.185 (+0.164 to +0.205), training +0.479
+  select-all: new tasks +0.099 (+0.062 to +0.137), training +0.401
+  select-population: new tasks +0.138 (+0.109 to +0.168), training +0.453
+  T1 population settings only: +0.064 (+0.039 to +0.090)
+  T2 archive with credit: +0.021 (-0.003 to +0.044)
+  T3 more than the sum: +0.051 (-0.004 to +0.106)
+  T4 choosing - taking every change: -0.078 (-0.115 to -0.041)
+  T5 credit alone: +0.005 (-0.015 to +0.025)
+  not planned: control - fusion: +0.032 (-0.001 to +0.065)
+2. Random settings without search: 120 drawn, 120 better than the start
+  random settings: +0.341 (+0.318 to +0.365)
+  blind-population: +0.312 (+0.272 to +0.352)
+  lineage-population: +0.260 (+0.225 to +0.296)
+  select-population: +0.220 (+0.176 to +0.264)
+  cycle 1: +0.198, random settings above it: 88%
+3. Four generations, 12 chains, exploratory
+  checked: +0.183 (+0.103 to +0.262)
+  flat, more candidates: +0.077 (+0.019 to +0.135)
+  flat, more tasks: +0.226 (+0.168 to +0.284)
+  none: +0.119 (+0.056 to +0.182)
+  raw: +0.223 (+0.156 to +0.291)
+  inheriting - one long run on as many tasks: -0.003 (-0.094 to +0.089)
+4. Packing, second program, new streams
+  sees bins - sum of squares: +0.200 (+0.068 to +0.331)
+  from sum of squares - sum of squares: +0.259 (+0.171 to +0.347)

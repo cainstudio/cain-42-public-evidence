@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
 | [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
@@ -19,6 +20,14 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Is it better to change only the population settings? | evolution | **SUPPORTED** | +0.064 [+0.039, +0.090] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Does an archive with credit help? | evolution | **NOT SHOWN** | +0.021 [-0.003, +0.044] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Are both ideas together more than their sum? | evolution | **NOT SHOWN** | +0.051 [-0.004, +0.106] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Does choosing by score beat accepting every change? | negative | **CONTRADICTED** | -0.078 [-0.115, -0.041] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Does the credit rule itself help? | evolution | **NOT SHOWN** | +0.005 [-0.015, +0.025] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Do evolved policies beat random settings? | negative, exploratory | **CONTRADICTED** | evolved +0.220 to +0.312, random settings +0.341 | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Are four generations better than one long run? | generations, exploratory | **NOT SHOWN** | -0.003 [-0.094, +0.089] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Do formulas that see the bins beat sum of squares at home? | first order | **SUPPORTED** | +0.20 [+0.07, +0.33] points of waste, second program | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Does 16 times the compute help at home? | evolution | **SUPPORTED** | +1.41 points [+1.26, +1.56], 60 of 60 tasks | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Does a doubling bring less later? | evolution | **SUPPORTED** | +0.33 points [+0.25, +0.41] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Is the best result better than best fit in foreign worlds? | transfer | **CONTRADICTED** | -11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5 | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
@@ -77,22 +86,22 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 9 |
+| CONTRADICTED | 11 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 19 |
-| SUPPORTED | 21 |
+| NOT SHOWN | 23 |
+| SUPPORTED | 23 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 3 |
 | closed loop | 1 |
-| evolution | 22 |
-| first order | 3 |
-| generations | 5 |
+| evolution | 26 |
+| first order | 4 |
+| generations | 6 |
 | governance | 2 |
-| negative | 3 |
+| negative | 5 |
 | second order | 7 |
 | transfer | 8 |
 
@@ -100,7 +109,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 6 |
+| REPRODUCIBLE | 7 |
 
 | Kind | Packages |
 |---|---|
@@ -109,6 +118,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |
+| negative | 1 |
 | second_order | 3 |
 
 Outside replications: **0**

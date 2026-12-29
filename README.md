@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: our evolved search policies lose to random settings
+[280 runs with the plan fixed first](search-policy-studies-2026-12-29): choosing policies by score did **worse** than accepting every random change, and 120 of 120 random settings beat our starting policy. This weakens what an earlier public result of ours means; the page says how.
+
 ## New on 28 December 2026: 3,584 generations, counted and checked
 [Every generation we could identify](generation-history-2026-12-28), with its parent, fingerprint and result, and a check program that needs nothing but Python.
 **477 of 3,024 scored generations improved on tasks kept aside; 111 of them improved again after inheriting an improvement. The improvements do not compound:** after the first one, the next is about nine times less likely.
