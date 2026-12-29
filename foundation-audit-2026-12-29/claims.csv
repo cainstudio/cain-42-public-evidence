@@ -15,8 +15,8 @@ C13,NOT ESTABLISHED,yes,none
 C14,NOT SHOWN,yes,"long program, ended without a difference"
 C15,SUPPORTED,yes,"long program, ended without a difference"
 C16,CONTRADICTED,yes,"long program, ended without a difference"
-C17,SUPPORTED,yes,"long program, not finished"
-C18,NOT SHOWN,yes,"long program, not finished"
+C17,SUPPORTED,yes,"long program, ended without a difference"
+C18,NOT SHOWN,yes,"long program, ended without a difference"
 C19,SUPPORTED,yes,ran without an error
 C20,SUPPORTED,yes,ran without an error
 C21,PARTLY,yes,ran without an error

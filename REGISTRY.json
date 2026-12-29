@@ -895,8 +895,7 @@
    "limitations": [
     "Internal check by an AI session of the same project, not an independent one.",
     "The notes on private parts cannot be checked from outside.",
-    "E180 and the CRYPTON generations were not recalculated.",
-    "One of three long check programs is not finished."
+    "E180 and the CRYPTON generations were not recalculated."
    ],
    "negative_findings": [
     "No RSI-X line improved five times in a row.",
@@ -930,7 +929,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "af65a54760725daee5ad7a95b55b79dd3e1a2bc9fcec87f7d68d0c61f29765ac",
+   "manifest_sha256": "7fa8f04561e7e6a60e3247068c9a8c7dce713f475163da3fb8ea3f1f13a52974",
    "outside_replications": 0
   },
   {

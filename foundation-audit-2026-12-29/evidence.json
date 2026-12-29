@@ -50,8 +50,7 @@
  "limitations": [
   "Internal check by an AI session of the same project, not an independent one.",
   "The notes on private parts cannot be checked from outside.",
-  "E180 and the CRYPTON generations were not recalculated.",
-  "One of three long check programs is not finished."
+  "E180 and the CRYPTON generations were not recalculated."
  ],
  "experiments": [
   {
