@@ -1,0 +1,14 @@
+312 bugs
+  random                                   250
+  suspicious lines first                   249
+  vote                                     256
+  one random question                      265
+  one chosen question                      298
+  chosen question, person sometimes wrong  280
+T2 vote - suspicious lines first: better 12, worse 5; mean over functions +2.2 (-1.6 to +6.1)
+T3 one chosen question - one random question: better 37, worse 4; mean over functions +10.6 (+3.1 to +18.0)
+T4 chosen question, person sometimes wrong - suspicious lines first: better 42, worse 11; mean over functions +9.9 (+1.6 to +18.3)
+wrong fixes that pass (first one): 63 ; there the passing edits agree with each other, so no question helps: 0
+a question is possible in 106 ; without question correct 43 ; right answer 92 ; person sometimes wrong 74
+vote: biggest group has more than half of the passing edits in 32 of these; vote correct there 19
+first fix correct by kind of bug: {'bool': '13 of 21', 'cmp': '39 of 53', 'const': '34 of 37', 'name': '69 of 78', 'not': '50 of 67', 'op': '44 of 56'}

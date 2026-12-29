@@ -7,6 +7,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
+| [One good question repairs more code; equations found in simulation do not win on real El Nino records](repair-questions-and-real-forecasts-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. One chosen question raises correct repairs from 80% to 95.5%; a vote does not help. Found equations beat similar past states on simulated systems, but win nothing at 6 months on real El Nino records. |
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
@@ -45,6 +46,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Are four generations better than one long run? | generations, exploratory | **NOT SHOWN** | -0.003 [-0.094, +0.089] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Do formulas that see the bins beat sum of squares on streams of 2,000 items? | first order | **SUPPORTED** | +0.20 [+0.07, +0.33] points of waste, second program | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Do these formulas still beat the known rules on streams of 5,000 items? | negative | **CONTRADICTED** | they lose to sum of squares by 0.34 and 0.56 points, to SS' by 0.33 and 0.75 | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
+| Does a chosen question give more correct repairs than a random one? | closed loop | **SUPPORTED** | +10.6 [+4.2, +17.6] points | [rows-0.jsonl](repair-questions-and-real-forecasts-2026-12-29/repair/rows-0.jsonl) |
+| Does a vote among passing edits help? | negative | **NOT SHOWN** | +2.2 [-1.0, +6.1] points | [rows-1.jsonl](repair-questions-and-real-forecasts-2026-12-29/repair/rows-1.jsonl) |
+| Do found equations beat similar past states from unusual starts? | closed loop | **SUPPORTED** | -0.675 [-1.239, -0.152]; simulation | [rows-0.jsonl](repair-questions-and-real-forecasts-2026-12-29/dynamics/rows-0.jsonl) |
+| Do they beat a simple rule on real El Nino records? | negative | **NOT SHOWN** | -0.003 [-0.161, +0.144] degrees | [rows.jsonl](repair-questions-and-real-forecasts-2026-12-29/elnino/rows.jsonl) |
 | Do earlier formulas waste bins for ever on some stream? | negative, exploratory | **SUPPORTED** | 51 cases accepted by Lean: 50 of 60 formulas and best fit | [index.json](packing-proofs-lean-2026-12-29/index.json) |
 | Does looking ahead pack better than best fit? | closed loop | **SUPPORTED** | -0.90 [-1.21, -0.59] points, second set -0.97 [-1.32, -0.61] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Does choosing again beat choosing once? | closed loop | **NOT SHOWN** | -0.60 [-1.11, -0.09], but second set -0.27 [-0.76, +0.23] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
@@ -119,19 +124,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 14 |
 | DESCRIPTIVE | 5 |
 | INVALID | 2 |
-| NOT SHOWN | 28 |
-| SUPPORTED | 38 |
+| NOT SHOWN | 30 |
+| SUPPORTED | 40 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 10 |
-| closed loop | 10 |
+| closed loop | 12 |
 | evolution | 26 |
 | first order | 4 |
 | generations | 6 |
 | governance | 2 |
-| negative | 13 |
+| negative | 15 |
 | second order | 7 |
 | transfer | 8 |
 
@@ -139,7 +144,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 13 |
+| REPRODUCIBLE | 14 |
 
 | Kind | Packages |
 |---|---|
@@ -150,7 +155,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |
-| negative | 3 |
+| negative | 4 |
 | second_order | 3 |
 
 Outside replications: **0**

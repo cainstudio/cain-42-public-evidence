@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: one good question, and a test on real records
+[A program repairs broken code](repair-questions-and-real-forecasts-2026-12-29): one repair in five passes all tests and is still wrong, but **one well-chosen question raises correct repairs from 80% to 95.5%**. Another program finds the equations of unfamiliar simulated systems and notices its bad predictions. **On real El Nino records it did not win.**
+
 ## New on 29 December 2026: when should an exam stop?
 [Two studies on recorded scores](when-to-stop-an-exam-2026-12-29): a stopping rule that learns the noise as it goes beat tuned simple rules on 24 new runs. **In three of six situations, never changing anything was still better.** Without learning, the same idea was no better than two simple limits. This is a decision rule, not self-improvement.
 

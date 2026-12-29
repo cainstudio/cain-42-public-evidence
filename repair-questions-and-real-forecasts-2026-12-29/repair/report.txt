@@ -1,0 +1,13 @@
+312 bugs in 26 functions; edits per bug, median 93.5 ; edits that pass the tests, median 2.0 ; groups of different behaviour, median 1.0
+  random                                   correct  250 of 312 (80.1%)
+  suspicious lines first                   correct  249 of 312 (79.8%)
+  vote                                     correct  256 of 312 (82.1%)
+  one random question                      correct  265 of 312 (84.9%)
+  one chosen question                      correct  298 of 312 (95.5%)
+  chosen question, person sometimes wrong  correct  280 of 312 (89.7%)
+  edits tried until one passes, mean: random 48.3, suspicious lines first 26.2
+  passing edits disagree, so a question is worth asking: 106 of 312
+T1 share of the edits tried in points, suspicious first - random                             -12.4 (-15.7 to -9.1) yes
+T2 share correct in points, vote - suspicious first                                          +2.2 (-1.0 to +6.1) not shown
+T3 share correct in points, chosen - random question                                         +10.6 (+4.2 to +17.6) yes
+T4 share correct in points, chosen question to a person who is sometimes wrong - no question +9.9 (+2.9 to +18.3) yes

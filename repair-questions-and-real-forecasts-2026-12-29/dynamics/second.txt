@@ -1,0 +1,10 @@
+140 systems 140 different
+usual start: found - similar past -0.202 (-0.397 to -0.007); better in 12 of 14 kinds; {'lotka': -0.18, 'lorenz': -0.53, 'vdp': 0.21, 'holling': -0.22, 'logistic': -0.02, 'compete': -0.35, 'rossler': -0.4, 'nerve': 0.47, 'toggle': -0.42, 'spring': -0.36, 'sir': -0.28, 'enzyme': -0.37, 'pendulum': -0.25, 'brussel': -0.12}
+unusual start: found - similar past -0.675 (-1.332 to -0.018); better in 11 of 14 kinds; {'lotka': -0.68, 'lorenz': -1.44, 'vdp': 0.88, 'holling': -0.06, 'logistic': -0.03, 'compete': -1.27, 'rossler': -1.65, 'nerve': 0.11, 'toggle': -0.72, 'spring': -2.67, 'sir': -0.73, 'enzyme': -0.94, 'pendulum': 0.15, 'brussel': -0.41}
+half with least doubt: mean error 0.026, bad 3; other half: 0.846, bad 162
+right form possible bad 16 of 480 ; warning quality 0.984
+right form not possible bad 149 of 360 ; warning quality 0.88
+lotka largest error of the simulation 1.9e-11
+vdp largest error of the simulation 8.7e-10
+rossler largest error of the simulation 2.1e-08
+lorenz largest error of the simulation 4.7e-07

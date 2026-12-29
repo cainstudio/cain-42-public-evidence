@@ -1,0 +1,8 @@
+140 systems of 14 kinds; mean error (1 = as large as the usual variation, limit 3)
+  right form possible      usual start    found 0.020  all terms 0.025  linear 0.455  similar past 0.333  stays as it is 1.650
+  right form possible      unusual start  found 0.113  all terms 0.181  linear 1.011  similar past 1.289  stays as it is 2.274
+  right form not possible  usual start    found 0.344  all terms 0.346  linear 0.501  similar past 0.399  stays as it is 1.483
+  right form not possible  unusual start  found 1.515  all terms 1.530  linear 1.787  similar past 1.522  stays as it is 2.158
+Y1 usual start: found equations - similar past                 -0.202 (-0.341 to -0.023) yes
+Y2 unusual start: found equations - similar past               -0.675 (-1.239 to -0.152) yes
+Y3 doubt warns of a bad prediction (0.5 = chance, 1 = always)  0.926 (0.856 to 0.975) yes ; bad predictions 165 of 840
