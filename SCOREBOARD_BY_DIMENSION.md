@@ -192,7 +192,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | first_order | 39 | 7 | 2 | 0 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
-| negative | 1 | 21 | 8 | 1 | 1 |
+| negative | 1 | 21 | 10 | 1 | 1 |
 | second_order | 3 | 11 | 0 | 1 | 1 |
 | transfer | 2 | 4 | 2 | 1 | 0 |
 | verification | 4 | 1 | 0 | 3 | 0 |

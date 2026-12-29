@@ -7,6 +7,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
+| [Whom to believe when sources copy each other: the usual methods are enough](textbook-is-enough-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Hardly: a strong usual method comes within 0.019 and 0.015 points per fact of the limit, below our own threshold of 0.05. Our earlier method was worse by 0.05. Made-up facts that fit the strong method; nothing is said about real sources. |
 | [Our methods against strong rivals: three first looks](strong-rivals-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | A textbook method solves 86.4 and 87.1 of 100 of our circuit problems, our best 54.2 and 53.7. Five generations are not shown to beat one run with the same work. Our planner is not better than textbook ways of dealing with change. |
 | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
 | [Does our AI critic find planted errors, and does it leave good work alone?](self-critic-test-2026-12-29) | 2026-12-29 | verification | REPRODUCIBLE | No advantage shown: two AI critics and a fixed program each found all 24 planted errors in 80 made-up studies and rejected none of 56 good ones. Too easy to tell them apart; free text was not tested. |
@@ -60,6 +61,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do two abilities together give more than the sum of their gains, in points? | first order | **SUPPORTED** | +10.8 points [+7.5, +14.1] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
 | Also on a scale without floor and ceiling? | first order | **SUPPORTED** | +0.48 log odds [+0.28, +0.69] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
 | Are both together better than the better single ability? | first order | **SUPPORTED** | +10.4 points [+7.8, +13.1] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
+| Is there at least 0.05 points of room above a strong usual method? | negative, exploratory | **CONTRADICTED** | +0.019 (+0.009 to +0.030) and +0.015 (+0.007 to +0.023) points per fact | [rows_strong_test12.csv.gz](textbook-is-enough-2026-12-29/rows_strong_test12.csv.gz) |
+| Does our earlier method beat a strong usual one? | negative, exploratory | **CONTRADICTED** | -0.050 (-0.066 to -0.033) and -0.051 (-0.067 to -0.036) points per fact | [rows_strong_test12.csv.gz](textbook-is-enough-2026-12-29/rows_strong_test12.csv.gz) |
 | Does our best method solve more circuit problems than a textbook method? | negative, exploratory | **CONTRADICTED** | 86.4 against 54.2 and 87.1 against 53.7 of 100, textbook method better in 90 of 90 worlds | [textbook.csv](strong-rivals-2026-12-29/textbook.csv) |
 | Do five generations make smaller circuits than one run with the same work? | negative, exploratory | **NOT SHOWN** | mean 328.7 against 330.3 gates, three seeds | [generations.csv](strong-rivals-2026-12-29/generations.csv) |
 | Is there room for better planning when the chances are known? | first order, exploratory | **NOT SHOWN** | textbook look-ahead reaches 99.3% of the possible money | [planning_known.csv](strong-rivals-2026-12-29/planning_known.csv) |
@@ -248,7 +251,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 22 |
+| CONTRADICTED | 24 |
 | DESCRIPTIVE | 10 |
 | INVALID | 2 |
 | NOT SHOWN | 69 |
@@ -263,7 +266,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first order | 48 |
 | generations | 11 |
 | governance | 3 |
-| negative | 32 |
+| negative | 34 |
 | second order | 16 |
 | transfer | 9 |
 | verification | 8 |
@@ -272,7 +275,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 33 |
+| REPRODUCIBLE | 34 |
 
 | Kind | Packages |
 |---|---|
@@ -283,7 +286,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 7 |
 | generations | 2 |
 | governance | 2 |
-| negative | 11 |
+| negative | 12 |
 | second_order | 5 |
 | verification | 3 |
 

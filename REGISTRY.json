@@ -201,6 +201,55 @@
    "outside_replications": 0
   },
   {
+   "folder": "textbook-is-enough-2026-12-29",
+   "id": "textbook-is-enough-2026-12-29",
+   "initiative": "Directive 108",
+   "title": "Whom to believe when sources copy each other: the usual methods are enough",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Hardly: a strong usual method comes within 0.019 and 0.015 points per fact of the limit, below our own threshold of 0.05. Our earlier method was worse by 0.05. Made-up facts that fit the strong method; nothing is said about real sources.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up facts and sources; the strong method has the same form as the world and was given two of its settings.",
+    "Exploratory; an earlier look at 10 worlds had pointed the same way.",
+    "All checks come from sessions of the same AI model; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Our own earlier method was worse than a strong usual method.",
+    "An earlier look had overstated the room, because its rivals were too weak."
+   ],
+   "related": [
+    "memory-of-sources-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "sources-room",
+     "category": "negative",
+     "question": "Is there at least 0.05 points of room above a strong usual method?",
+     "outcome": "CONTRADICTED",
+     "result": "+0.019 (+0.009 to +0.030) and +0.015 (+0.007 to +0.023) points per fact",
+     "file": "rows_strong_test12.csv.gz",
+     "exploratory": true
+    },
+    {
+     "id": "sources-own-method",
+     "category": "negative",
+     "question": "Does our earlier method beat a strong usual one?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.050 (-0.066 to -0.033) and -0.051 (-0.067 to -0.036) points per fact",
+     "file": "rows_strong_test12.csv.gz",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "170dddf8a3c4889a6e5788f5ad52666917dc5c73c0973889f8217013cba4cc11",
+   "outside_replications": 0
+  },
+  {
    "folder": "strong-rivals-2026-12-29",
    "id": "strong-rivals-2026-12-29",
    "initiative": "Directives 80, 81 and 88",
@@ -904,7 +953,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "1a6c81eb722e1024c0b0bc47edad06a209d9f06dbfd826290bc9e5799884dccd",
+   "manifest_sha256": "98488b908bc637123185768caa51c394fdc0579842cbc4d2a32b4af2476b1559",
    "outside_replications": 0
   },
   {

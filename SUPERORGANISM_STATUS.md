@@ -65,6 +65,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - With 86% good candidates, accepting everything without an exam was better; that rival was missing in the plan. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
 - The forecast that fast learning is worse than slow learning was wrong. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
 - Building on knowledge without choosing it brought nothing: -0.3 points [-2.6, +1.9]. ([two-abilities-2026-12-29](two-abilities-2026-12-29))
+- Our own earlier method was worse than a strong usual method. ([textbook-is-enough-2026-12-29](textbook-is-enough-2026-12-29))
+- An earlier look had overstated the room, because its rivals were too weak. ([textbook-is-enough-2026-12-29](textbook-is-enough-2026-12-29))
 - A decision diagram solves more of our circuit problems than our best method in 90 of 90 worlds. ([strong-rivals-2026-12-29](strong-rivals-2026-12-29))
 - Five generations are not shown to beat one run with the same work. ([strong-rivals-2026-12-29](strong-rivals-2026-12-29))
 - With known chances a textbook look-ahead leaves almost no room for better planning. ([strong-rivals-2026-12-29](strong-rivals-2026-12-29))

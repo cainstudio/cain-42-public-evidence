@@ -1,0 +1,81 @@
+{
+ "id": "textbook-is-enough-2026-12-29",
+ "initiative": "Directive 108",
+ "title": "Whom to believe when sources copy each other: the usual methods are enough",
+ "category": "negative",
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Is there room for a method of our own when sources copy each other, report late and share popular errors?",
+ "result": "Hardly: a strong usual method comes within 0.019 and 0.015 points per fact of the limit, below our own threshold of 0.05. Our earlier method was worse by 0.05. Made-up facts that fit the strong method; nothing is said about real sources.",
+ "raw_results": [
+  "rows_strong_test12.csv.gz",
+  "rows_strong_test30.csv.gz",
+  "rows_strong_tune12.csv.gz",
+  "rows_strong_tune30.csv.gz"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "room, few statements",
+   "file": "check.txt",
+   "contains": "limit minus strong usual method: +0.019 (+0.009 to +0.030), upper end below 0.05"
+  },
+  {
+   "claim": "room, more statements",
+   "file": "check.txt",
+   "contains": "limit minus strong usual method: +0.015 (+0.007 to +0.023), upper end below 0.05"
+  },
+  {
+   "claim": "our method worse, few statements",
+   "file": "check.txt",
+   "contains": "our earlier delay method minus strong usual method: -0.050 (-0.066 to -0.033)"
+  },
+  {
+   "claim": "our method worse, more statements",
+   "file": "check.txt",
+   "contains": "our earlier delay method minus strong usual method: -0.051 (-0.067 to -0.036)"
+  },
+  {
+   "claim": "the rule",
+   "file": "check.txt",
+   "contains": "RULE: met in both, the textbook is enough here"
+  }
+ ],
+ "negative_findings": [
+  "Our own earlier method was worse than a strong usual method.",
+  "An earlier look had overstated the room, because its rivals were too weak."
+ ],
+ "limitations": [
+  "Made-up facts and sources; the strong method has the same form as the world and was given two of its settings.",
+  "Exploratory; an earlier look at 10 worlds had pointed the same way.",
+  "All checks come from sessions of the same AI model; nobody outside has repeated it."
+ ],
+ "related": [
+  "memory-of-sources-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "sources-room",
+   "category": "negative",
+   "question": "Is there at least 0.05 points of room above a strong usual method?",
+   "outcome": "CONTRADICTED",
+   "result": "+0.019 (+0.009 to +0.030) and +0.015 (+0.007 to +0.023) points per fact",
+   "file": "rows_strong_test12.csv.gz",
+   "exploratory": true
+  },
+  {
+   "id": "sources-own-method",
+   "category": "negative",
+   "question": "Does our earlier method beat a strong usual one?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.050 (-0.066 to -0.033) and -0.051 (-0.067 to -0.036) points per fact",
+   "file": "rows_strong_test12.csv.gz",
+   "exploratory": true
+  }
+ ]
+}
