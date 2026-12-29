@@ -868,6 +868,68 @@
    "outside_replications": 0
   },
   {
+   "folder": "five-generation-trials-2026-12-29",
+   "id": "five-generation-trials-2026-12-29",
+   "initiative": "Directive 78",
+   "title": "Five generations in a row (Directive 78): closed without a test, verdict E",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "No. The five-generation test was not run; six trial chains had one to three steps up, never five, and one plain search with far less computing did as well or better. Verdict E: not enough evidence.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Trials, not a planned test; the setting was changed after the first trials.",
+    "Six chains on small made-up tasks.",
+    "Unequal computing: the fixed lines used about twice the processor time.",
+    "The engine is private; the check covers the arithmetic only.",
+    "Rows of the first setting and of two dropped worlds are not included.",
+    "Checked inside the same project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "No chain had five steps up in a row.",
+    "The solver did not beat a textbook method or one plain search.",
+    "No sign that replacing the top level by its own product helps."
+   ],
+   "related": [
+    "rsix-levels-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "d78-five-steps",
+     "category": "generations",
+     "question": "Does the solver improve five times in a row?",
+     "outcome": "NOT_SHOWN",
+     "result": "one to three steps up in six trial chains",
+     "file": "chains.csv",
+     "exploratory": true
+    },
+    {
+     "id": "d78-plain-search",
+     "category": "negative",
+     "question": "Do five generations beat one plain search?",
+     "outcome": "NOT_SHOWN",
+     "result": "plain search 0.602 after 1,000 scores; chains ended between 0.51 and 0.61",
+     "file": "plain_search.csv",
+     "exploratory": true
+    },
+    {
+     "id": "d78-improver",
+     "category": "second_order",
+     "question": "Does a fixed top level find an improver better than guessing?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.023 (standard error 0.0099) over six chains; second session +0.013 (0.0095)",
+     "file": "improver_retest.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "2d2699fa7139667861e186a73eff8ee1cd5b64f3b7aa40a053a15bf77bad3f14",
+   "outside_replications": 0
+  },
+  {
    "folder": "failure-cascades-2026-12-29",
    "id": "failure-cascades-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

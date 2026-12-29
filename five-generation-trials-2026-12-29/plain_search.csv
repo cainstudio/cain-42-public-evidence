@@ -1,0 +1,19 @@
+kind_of_search,chain,best_after_300,best_after_1000,best_after_4000,textbook_solver
+guessing,0,0.6,0.6,0.608,0.609
+guessing,1,0.605,0.605,0.592,0.609
+guessing,2,0.55,0.585,0.606,0.61
+guessing,3,0.6,0.611,0.607,0.608
+guessing,4,0.596,0.605,0.612,0.611
+guessing,5,0.549,0.599,0.598,0.607
+"guessing, then small changes",0,0.611,0.608,0.612,0.609
+"guessing, then small changes",1,0.557,0.587,0.599,0.609
+"guessing, then small changes",2,0.608,0.598,0.605,0.61
+"guessing, then small changes",3,0.602,0.597,0.611,0.608
+"guessing, then small changes",4,0.601,0.573,0.598,0.611
+"guessing, then small changes",5,0.569,0.609,0.612,0.607
+textbook evolution,0,0.594,0.612,0.607,0.609
+textbook evolution,1,0.549,0.595,0.614,0.609
+textbook evolution,2,0.612,0.609,0.613,0.61
+textbook evolution,3,0.599,0.61,0.602,0.608
+textbook evolution,4,0.608,0.614,0.612,0.611
+textbook evolution,5,0.607,0.615,0.607,0.607
