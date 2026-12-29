@@ -187,6 +187,6 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | negative | 1 | 18 | 7 | 0 | 1 |
 | second_order | 3 | 10 | 0 | 1 | 1 |
 | transfer | 2 | 4 | 2 | 1 | 0 |
-| verification | 0 | 0 | 0 | 1 | 0 |
+| verification | 0 | 0 | 0 | 3 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.
