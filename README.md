@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: when should an exam stop?
+[Two studies on recorded scores](when-to-stop-an-exam-2026-12-29): a stopping rule that learns the noise as it goes beat tuned simple rules on 24 new runs. **In three of six situations, never changing anything was still better.** Without learning, the same idea was no better than two simple limits. This is a decision rule, not self-improvement.
+
 ## New on 29 December 2026: a program that tests its own ideas
 [Three small tests](hypotheses-proofs-tracing-2026-12-29): a program that tries to refute its own hypotheses made fewer false findings than plain reporting, but **one strict search did better**. Another program wrote 93 proofs that Lean accepts, all of old mathematics. A third found 35 numbers on our own pages without a saved report.
 

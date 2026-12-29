@@ -1,0 +1,4 @@
+fusion1: value of information - fixed: +0.0032, standard error 0.0002, better in 39 of 40 seeds
+fusion1: value of information - limits: -0.0002, standard error 0.0002, better in 18 of 40 seeds
+pilot2: value of information - fixed: +0.0051, standard error 0.0002, better in 12 of 12 seeds
+pilot2: value of information - limits: -0.0007, standard error 0.0002, better in 4 of 12 seeds

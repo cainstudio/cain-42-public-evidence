@@ -1,0 +1,38 @@
+Second program, own exams, six worlds:
+  learning - not learning +0.0031 (standard error 0.0002), better in 24 of 24
+  learning - limits +0.0032 (standard error 0.0004), better in 21 of 24
+  learning - never +0.0154 (standard error 0.0020), better in 23 of 24
+  as it is     learning +0.0034 not learning +0.0034 limits +0.0030
+  noise x1.5   learning -0.0014 not learning -0.0030 limits -0.0015
+  noise x3     learning -0.0015 not learning -0.0071 limits -0.0087
+  noise x0.4   learning +0.0130 not learning +0.0127 limits +0.0108
+  gains -0.15  learning -0.0017 not learning -0.0027 limits -0.0048
+  gains +0.15  learning +0.0806 not learning +0.0707 limits +0.0742
+First program, one world left out:
+  without as it is     learning - not learning: +0.0040 (standard error 0.0002), better in 24 of 24
+  without noise x1.5   learning - not learning: +0.0039 (standard error 0.0002), better in 24 of 24
+  without noise x3     learning - not learning: +0.0029 (standard error 0.0002), better in 24 of 24
+  without noise x0.4   learning - not learning: +0.0041 (standard error 0.0002), better in 24 of 24
+  without gains -0.15  learning - not learning: +0.0039 (standard error 0.0002), better in 24 of 24
+  without gains +0.15  learning - not learning: +0.0019 (standard error 0.0003), better in 23 of 24
+  without as it is     learning - limits: +0.0043 (standard error 0.0005), better in 23 of 24
+  without noise x1.5   learning - limits: +0.0044 (standard error 0.0003), better in 23 of 24
+  without noise x3     learning - limits: +0.0029 (standard error 0.0003), better in 23 of 24
+  without noise x0.4   learning - limits: +0.0041 (standard error 0.0005), better in 23 of 24
+  without gains -0.15  learning - limits: +0.0039 (standard error 0.0004), better in 23 of 24
+  without gains +0.15  learning - limits: +0.0029 (standard error 0.0005), better in 23 of 24
+  without as it is     learning - never: +0.0181 (standard error 0.0020), better in 24 of 24
+  without noise x1.5   learning - never: +0.0191 (standard error 0.0022), better in 24 of 24
+  without noise x3     learning - never: +0.0191 (standard error 0.0023), better in 24 of 24
+  without noise x0.4   learning - never: +0.0162 (standard error 0.0019), better in 24 of 24
+  without gains -0.15  learning - never: +0.0192 (standard error 0.0024), better in 24 of 24
+  without gains +0.15  learning - never: +0.0024 (standard error 0.0010), better in 14 of 24
+Always accept (no exam) against learning:
+  as it is     always accept -0.0443; learning - always accept +0.0482 (standard error 0.0070), better in 24 of 24
+  noise x1.5   always accept -0.0443; learning - always accept +0.0429 (standard error 0.0078), better in 23 of 24
+  noise x3     always accept -0.0443; learning - always accept +0.0428 (standard error 0.0083), better in 17 of 24
+  noise x0.4   always accept -0.0443; learning - always accept +0.0573 (standard error 0.0065), better in 24 of 24
+  gains -0.15  always accept -0.1943; learning - always accept +0.1925 (standard error 0.0084), better in 24 of 24
+  gains +0.15  always accept +0.1057; learning - always accept -0.0234 (standard error 0.0022), better in 0 of 24
+  all six: +0.0600 (standard error 0.0065), better in 24 of 24
+candidates per seed: [43, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44]

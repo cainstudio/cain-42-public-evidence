@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) |
-| Its result | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
+| Newest experiment | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) |
+| Its result | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -57,6 +57,10 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- Stopping by the value of information was no better than two simple tuned limits, and worse when the noise doubled. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
+- The learning rule lost to never changing anything in three of six situations. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
+- With 86% good candidates, accepting everything without an exam was better; that rival was missing in the plan. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
+- The forecast that fast learning is worse than slow learning was wrong. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
 - The rule is worse than best fit on 902 of 4,851 uniform ranges of sizes, by up to 2.3 points. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - That it loses nothing against a memory of all training streams was not shown. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))

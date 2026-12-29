@@ -1,0 +1,118 @@
+
+fusion1: 2800 decisions, 40 seeds; 26% of the candidates are truly better; noise of one task 0.76, spread of true gains 0.17
+ price 0.0001   knowing the truth for nothing: +0.0266
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   CAIN exam: 16 tasks, 2 SE    net +0.0025  tasks  16.0  accepted 4%  wrong decisions 24%
+   fixed exam, tuned            net +0.0143  tasks  48.0  accepted 22%  wrong decisions 13%
+   two limits, tuned            net +0.0164  tasks  40.9  accepted 20%  wrong decisions 12%
+   value of information         net +0.0157  tasks  21.1  accepted 20%  wrong decisions 14%
+      value of information - fixed exam, tuned: +0.0013 (97.5% interval +0.0010 to +0.0016)
+      value of information - two limits, tuned: -0.0008 (97.5% interval -0.0012 to -0.0004)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0132 (97.5% interval +0.0113 to +0.0152)
+ price 0.0003   knowing the truth for nothing: +0.0266
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   CAIN exam: 16 tasks, 2 SE    net -0.0007  tasks  16.0  accepted 4%  wrong decisions 24%
+   fixed exam, tuned            net +0.0066  tasks  24.0  accepted 19%  wrong decisions 18%
+   two limits, tuned            net +0.0096  tasks  16.0  accepted 14%  wrong decisions 17%
+   value of information         net +0.0094  tasks  12.1  accepted 16%  wrong decisions 18%
+      value of information - fixed exam, tuned: +0.0028 (97.5% interval +0.0023 to +0.0032)
+      value of information - two limits, tuned: -0.0002 (97.5% interval -0.0007 to +0.0002)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0101 (97.5% interval +0.0087 to +0.0116)
+ price 0.0006   knowing the truth for nothing: +0.0266
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   CAIN exam: 16 tasks, 2 SE    net -0.0055  tasks  16.0  accepted 4%  wrong decisions 24%
+   fixed exam, tuned            net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   two limits, tuned            net +0.0040  tasks  10.0  accepted 10%  wrong decisions 20%
+   value of information         net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+      value of information - fixed exam, tuned: +0.0000 (97.5% interval +0.0000 to +0.0000)
+      value of information - two limits, tuned: -0.0040 (97.5% interval -0.0061 to -0.0020)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0055 (97.5% interval +0.0041 to +0.0068)
+
+fusion1, noise doubled (changed on purpose): 2800 decisions, 40 seeds; 26% of the candidates are truly better; noise of one task 1.52, spread of true gains 0.17
+ price 0.0001   knowing the truth for nothing: +0.0266
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   CAIN exam: 16 tasks, 2 SE    net -0.0048  tasks  16.0  accepted 4%  wrong decisions 28%
+   fixed exam, tuned            net +0.0020  tasks  48.0  accepted 16%  wrong decisions 22%
+   two limits, tuned            net +0.0032  tasks  50.6  accepted 20%  wrong decisions 21%
+   value of information         net -0.0018  tasks  18.5  accepted 15%  wrong decisions 25%
+      value of information - fixed exam, tuned: -0.0039 (97.5% interval -0.0049 to -0.0029)
+      value of information - two limits, tuned: -0.0050 (97.5% interval -0.0062 to -0.0039)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0030 (97.5% interval +0.0013 to +0.0048)
+ price 0.0003   knowing the truth for nothing: +0.0266
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   CAIN exam: 16 tasks, 2 SE    net -0.0080  tasks  16.0  accepted 4%  wrong decisions 28%
+   fixed exam, tuned            net -0.0091  tasks  24.0  accepted 13%  wrong decisions 27%
+   two limits, tuned            net -0.0058  tasks  16.8  accepted 15%  wrong decisions 26%
+   value of information         net -0.0096  tasks   9.6  accepted 12%  wrong decisions 29%
+      value of information - fixed exam, tuned: -0.0006 (97.5% interval -0.0016 to +0.0004)
+      value of information - two limits, tuned: -0.0038 (97.5% interval -0.0049 to -0.0028)
+      value of information - CAIN exam: 16 tasks, 2 SE: -0.0016 (97.5% interval -0.0029 to -0.0004)
+ price 0.0006   knowing the truth for nothing: +0.0266
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   CAIN exam: 16 tasks, 2 SE    net -0.0128  tasks  16.0  accepted 4%  wrong decisions 28%
+   fixed exam, tuned            net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+   two limits, tuned            net -0.0166  tasks  10.2  accepted 14%  wrong decisions 31%
+   value of information         net +0.0000  tasks   0.0  accepted 0%  wrong decisions 26%
+      value of information - fixed exam, tuned: +0.0000 (97.5% interval +0.0000 to +0.0000)
+      value of information - two limits, tuned: +0.0166 (97.5% interval +0.0131 to +0.0202)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0128 (97.5% interval +0.0117 to +0.0140)
+ stated certainty after 16 tasks (stated / observed): 0.08/0.08, 0.29/0.34, 0.49/0.54, 0.69/0.69, 0.87/0.79 ; Brier 0.140 against base rate 0.192
+
+pilot2: 1560 decisions, 12 seeds; 9% of the candidates are truly better; noise of one task 0.84, spread of true gains 0.17
+ price 0.0001   knowing the truth for nothing: +0.0071
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   CAIN exam: 16 tasks, 2 SE    net -0.0018  tasks  16.0  accepted 1%  wrong decisions 9%
+   fixed exam, tuned            net -0.0019  tasks  48.0  accepted 8%  wrong decisions 7%
+   two limits, tuned            net +0.0012  tasks  29.3  accepted 7%  wrong decisions 5%
+   value of information         net +0.0008  tasks  15.4  accepted 8%  wrong decisions 7%
+      value of information - fixed exam, tuned: +0.0027 (97.5% interval +0.0023 to +0.0031)
+      value of information - two limits, tuned: -0.0004 (97.5% interval -0.0008 to -0.0001)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0026 (97.5% interval +0.0015 to +0.0038)
+ price 0.0003   knowing the truth for nothing: +0.0071
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   CAIN exam: 16 tasks, 2 SE    net -0.0050  tasks  16.0  accepted 1%  wrong decisions 9%
+   fixed exam, tuned            net -0.0076  tasks  24.0  accepted 8%  wrong decisions 9%
+   two limits, tuned            net -0.0019  tasks  12.2  accepted 5%  wrong decisions 7%
+   value of information         net -0.0026  tasks   9.3  accepted 6%  wrong decisions 8%
+      value of information - fixed exam, tuned: +0.0050 (97.5% interval +0.0046 to +0.0053)
+      value of information - two limits, tuned: -0.0008 (97.5% interval -0.0013 to -0.0003)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0023 (97.5% interval +0.0014 to +0.0033)
+ price 0.0006   knowing the truth for nothing: +0.0071
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   CAIN exam: 16 tasks, 2 SE    net -0.0098  tasks  16.0  accepted 1%  wrong decisions 9%
+   fixed exam, tuned            net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   two limits, tuned            net -0.0045  tasks   7.4  accepted 4%  wrong decisions 8%
+   value of information         net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+      value of information - fixed exam, tuned: +0.0000 (97.5% interval +0.0000 to +0.0000)
+      value of information - two limits, tuned: +0.0045 (97.5% interval +0.0037 to +0.0055)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0098 (97.5% interval +0.0094 to +0.0102)
+
+pilot2, noise doubled (changed on purpose): 1560 decisions, 12 seeds; 9% of the candidates are truly better; noise of one task 1.68, spread of true gains 0.17
+ price 0.0001   knowing the truth for nothing: +0.0071
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   CAIN exam: 16 tasks, 2 SE    net -0.0083  tasks  16.0  accepted 4%  wrong decisions 11%
+   fixed exam, tuned            net -0.0092  tasks  48.0  accepted 8%  wrong decisions 11%
+   two limits, tuned            net -0.0113  tasks  42.2  accepted 10%  wrong decisions 11%
+   value of information         net -0.0137  tasks  14.1  accepted 9%  wrong decisions 13%
+      value of information - fixed exam, tuned: -0.0045 (97.5% interval -0.0053 to -0.0036)
+      value of information - two limits, tuned: -0.0024 (97.5% interval -0.0031 to -0.0017)
+      value of information - CAIN exam: 16 tasks, 2 SE: -0.0054 (97.5% interval -0.0064 to -0.0044)
+ price 0.0003   knowing the truth for nothing: +0.0071
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   CAIN exam: 16 tasks, 2 SE    net -0.0115  tasks  16.0  accepted 4%  wrong decisions 11%
+   fixed exam, tuned            net -0.0174  tasks  24.0  accepted 8%  wrong decisions 14%
+   two limits, tuned            net -0.0180  tasks  14.1  accepted 10%  wrong decisions 14%
+   value of information         net -0.0190  tasks   8.2  accepted 9%  wrong decisions 15%
+      value of information - fixed exam, tuned: -0.0016 (97.5% interval -0.0027 to -0.0005)
+      value of information - two limits, tuned: -0.0010 (97.5% interval -0.0018 to -0.0001)
+      value of information - CAIN exam: 16 tasks, 2 SE: -0.0075 (97.5% interval -0.0087 to -0.0064)
+ price 0.0006   knowing the truth for nothing: +0.0071
+   never change                 net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   CAIN exam: 16 tasks, 2 SE    net -0.0163  tasks  16.0  accepted 4%  wrong decisions 11%
+   fixed exam, tuned            net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+   two limits, tuned            net -0.0310  tasks   8.5  accepted 12%  wrong decisions 18%
+   value of information         net +0.0000  tasks   0.0  accepted 0%  wrong decisions 9%
+      value of information - fixed exam, tuned: +0.0000 (97.5% interval +0.0000 to +0.0000)
+      value of information - two limits, tuned: +0.0310 (97.5% interval +0.0281 to +0.0348)
+      value of information - CAIN exam: 16 tasks, 2 SE: +0.0163 (97.5% interval +0.0154 to +0.0172)
+ stated certainty after 16 tasks (stated / observed): 0.07/0.03, 0.29/0.16, 0.49/0.33, 0.69/0.41, 0.86/0.46 ; Brier 0.075 against base rate 0.079
