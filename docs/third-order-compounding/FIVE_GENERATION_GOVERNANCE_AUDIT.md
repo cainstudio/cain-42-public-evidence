@@ -54,6 +54,6 @@ A pilot with one seed; its numbers are [on the front page](../../README.md#five-
 Not supported: "five generations of improvement", "fully closed loop", "five generations of second-order or third-order improvement".
 
 ## What you can and cannot check
-The ledger, the exam rows and the engine are private, so nobody outside can repeat this check from here. An outside AI auditor examined the same run in Scan 13: [its signed report](../../audit-scan-13/ATTESTATION_R1_GOVERNED_LOOP_PR11.txt), verdict QUALIFIED. Where we stand on second and third order: [third-order page](../../THIRD_ORDER.md).
+The ledger, the exam rows and the engine are private, so nobody outside can repeat this check from here. An outside AI auditor examined the same run in Scan 13: [its signed report](../../audit-scan-13/ATTESTATION_R1_GOVERNED_LOOP_PR11.txt), verdict QUALIFIED. File counts and fingerprints of the evidence: [inventory](EVIDENCE_INVENTORY.md). Where we stand on second and third order: [third-order page](../../THIRD_ORDER.md).
 
 **Status:** AGI not established. Recursive self-improvement experimental. Independent scientific replications: 0.
