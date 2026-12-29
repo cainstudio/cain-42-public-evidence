@@ -113,6 +113,21 @@ Needs Python 3.8 or newer and nothing else:
 
 It computes the numbers below again from the score tables in `data/`. It checks the arithmetic. It cannot show that the private engine really produced the scores.
 
+### What the other checks need
+Most packages need only Python 3.10 or newer. These need more:
+
+| Package | Also needed |
+|---|---|
+| [scaling](scaling-study-2026-12-28), [improver lines](improver-lines-2026-12-28), [feedback](feedback-study-2026-12-28) and [archive](archive-study-2026-12-28) studies | numpy, scipy and the C compiler gcc |
+| [when to stop an exam](when-to-stop-an-exam-2026-12-29) | numpy, scipy |
+| [small switch and learning](small-switch-and-learning-2026-12-29) | gcc |
+| [hypotheses, proofs, tracing](hypotheses-proofs-tracing-2026-12-29) | gcc; Lean for the proofs |
+| [packing proofs](packing-proofs-lean-2026-12-29) | bash, Lean |
+| [designed schedules](designed-schedules-2026-12-29), only with `--solve` | a C compiler |
+| [adoption rule](adoption-rule) | pytest |
+
+On Debian or Ubuntu: `apt install gcc libc6-dev`, then `pip install numpy scipy pytest`. The commands are in the [registry](REGISTRY.md).
+
 ## Results
 Differences in solution quality, where 1 is the best possible, with 95% intervals. All tasks are synthetic and were made by CAIN.
 
