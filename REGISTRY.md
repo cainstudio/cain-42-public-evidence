@@ -15,7 +15,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
 | [Five planned tests: CAIN's improvements do not compound](five-tests-no-compounding-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems. |
-| [Five generations in a row (Directive 78): closed without a test, verdict E](five-generation-trials-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | No. The five-generation test was not run; six trial chains had one to three steps up, never five, and one plain search with far less computing did as well or better. Verdict E: not enough evidence. |
+| [Five generations in a row (Directive 78): closed without a test, verdict E](five-generation-trials-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | No. The five-generation test was not run; six trial chains had one to three steps up, never five, and on average one plain search with far less computing did better. Verdict E: not enough evidence. |
 | [Foreseeing collapses from small failures, in simulated networks](failure-cascades-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software. |
 | [Designed schedules beat simple rules; a learned chooser does not](designed-schedules-2026-12-29) | 2026-12-29 | evolution | REPRODUCIBLE | Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems. |
 | [Knowledge built on earlier knowledge beats knowledge handed over once, in 45 simulated worlds](compounding-45-worlds-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | With an equal count of steps all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]. Against a rival with 35% more computing the exam win is gone: 0.0 points [-2.5, +2.6]; more learning problems were still solved. The exam win is not separated from processor time. Not second-order improvement. |
@@ -90,6 +90,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the solver improve five times in a row? | generations, exploratory | **NOT SHOWN** | one to three steps up in six trial chains | [chains.csv](five-generation-trials-2026-12-29/chains.csv) |
 | Do five generations beat one plain search? | negative, exploratory | **NOT SHOWN** | plain search 0.602 after 1,000 scores; chains ended between 0.51 and 0.61 | [plain_search.csv](five-generation-trials-2026-12-29/plain_search.csv) |
 | Does a fixed top level find an improver better than guessing? | second order, exploratory | **NOT SHOWN** | +0.023 (standard error 0.0099) over six chains; second session +0.013 (0.0095) | [improver_retest.csv](five-generation-trials-2026-12-29/improver_retest.csv) |
+| Does the improver change at all in the first setting? | negative, exploratory | **NOT SHOWN** | replaced in 0 of 10 generations, two chains | [first_setting.csv](five-generation-trials-2026-12-29/first_setting.csv) |
 | Does the software foresee damage better than the best simple rule? | first order | **SUPPORTED** | -0.126 [-0.156, -0.096] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
 | Does it foresee the point of collapse better? | first order | **SUPPORTED** | -2.5 parts [-3.6, -1.4] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
 | Is its protection plan better than a simple plan? | first order | **NOT SHOWN** | -0.006 [-0.014, +0.001] | [exam-rows-0.jsonl](failure-cascades-2026-12-29/exam-rows-0.jsonl) |
@@ -178,7 +179,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 18 |
 | DESCRIPTIVE | 6 |
 | INVALID | 2 |
-| NOT SHOWN | 47 |
+| NOT SHOWN | 48 |
 | SUPPORTED | 63 |
 
 | Kind | Experiments |
@@ -190,7 +191,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first order | 21 |
 | generations | 11 |
 | governance | 2 |
-| negative | 16 |
+| negative | 17 |
 | second order | 15 |
 | transfer | 9 |
 

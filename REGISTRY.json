@@ -139,7 +139,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "f47521e7a677ea7c8f5275e8996c40cdbf3a8c23003a8f74aa9da242c0ec0c23",
+   "manifest_sha256": "efda495f24fbf94b1fc1aa0c3f78ff85dfc4249824e18c33b4a7ce1aaeccc0b8",
    "outside_replications": 0
   },
   {
@@ -875,7 +875,7 @@
    "category": "negative",
    "date": "2026-12-29",
    "status": "REPRODUCIBLE",
-   "result": "No. The five-generation test was not run; six trial chains had one to three steps up, never five, and one plain search with far less computing did as well or better. Verdict E: not enough evidence.",
+   "result": "No. The five-generation test was not run; six trial chains had one to three steps up, never five, and on average one plain search with far less computing did better. Verdict E: not enough evidence.",
    "source_revision": null,
    "reproduce": [
     "python3 -I check.py"
@@ -883,10 +883,10 @@
    "limitations": [
     "Trials, not a planned test; the setting was changed after the first trials.",
     "Six chains on small made-up tasks.",
-    "Unequal computing: the fixed lines used about twice the processor time.",
     "The engine is private; the check covers the arithmetic only.",
-    "Rows of the first setting and of two dropped worlds are not included.",
-    "Checked inside the same project; nobody outside has repeated it."
+    "Checked inside the same project; nobody outside has repeated it.",
+    "Unequal processor time: the fixed lines used about twice as much. In five later chains the self-replacing lines did not search less, counted in tests.",
+    "Rows of two dropped worlds and of the second session's three chains in the first setting are not included."
    ],
    "negative_findings": [
     "No chain had five steps up in a row.",
@@ -924,9 +924,18 @@
      "result": "+0.023 (standard error 0.0099) over six chains; second session +0.013 (0.0095)",
      "file": "improver_retest.csv",
      "exploratory": true
+    },
+    {
+     "id": "d78-first-setting",
+     "category": "negative",
+     "question": "Does the improver change at all in the first setting?",
+     "outcome": "NOT_SHOWN",
+     "result": "replaced in 0 of 10 generations, two chains",
+     "file": "first_setting.csv",
+     "exploratory": true
     }
    ],
-   "manifest_sha256": "2d2699fa7139667861e186a73eff8ee1cd5b64f3b7aa40a053a15bf77bad3f14",
+   "manifest_sha256": "134d144bcc6039109b252e2a4823f3d0da28c90a3550704e6aadd9508c16bd56",
    "outside_replications": 0
   },
   {
@@ -1222,7 +1231,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "b0e6dcaf39ef37b38b33a5eb6b9a4f7e3b6f053d5b32f9bb8fce7ae294189c3e",
+   "manifest_sha256": "f87c79b11610fed448b5c1fc58b962c76310344d90352f74b0e862a74a5be4c0",
    "outside_replications": 0
   },
   {
