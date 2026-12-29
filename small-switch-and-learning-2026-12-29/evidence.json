@@ -1,0 +1,139 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "small-switch-and-learning-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "A one-line packing rule found by search beats best fit, also on unseen kinds of streams",
+ "category": "closed_loop",
+ "related": [
+  "look-ahead-packing-2026-12-29"
+ ],
+ "question": "Can a search find one cheap rule that keeps the gain of the expensive look-ahead loop?",
+ "result": "Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined.",
+ "raw_results": [
+  "compact/exam-0.jsonl",
+  "compact/exam-1.jsonl",
+  "compact/exam-2.jsonl",
+  "lifelong/exam-rows-0.jsonl",
+  "lifelong/exam-rows-1.jsonl",
+  "lifelong/exam-rows-2.jsonl",
+  "paradigm/rows.json"
+ ],
+ "reproduce": [
+  "python3 -I compact/compact.py check",
+  "python3 -I compact/second.py sum",
+  "python3 -I lifelong/second.py"
+ ],
+ "claims": [
+  {
+   "claim": "better than best fit on familiar kinds",
+   "file": "compact/report.txt",
+   "contains": "D1 compact - best fit, home                 -1.33 (-1.59 to -1.07)"
+  },
+  {
+   "claim": "better on unseen kinds",
+   "file": "compact/report.txt",
+   "contains": "D2 compact - best fit, away                 -0.97 (-1.25 to -0.69)"
+  },
+  {
+   "claim": "no loss against the memory, not shown",
+   "file": "compact/report.txt",
+   "contains": "D4 compact - memory, home                   -0.08 (-0.28 to +0.13)"
+  },
+  {
+   "claim": "worse on 902 ranges",
+   "file": "compact/break.txt",
+   "contains": "uniform sizes from a to b, all 4851 ranges: mean -0.86; better 1752, same 2197, worse 902, worse by 1 or more 132"
+  },
+  {
+   "claim": "the plain learner forgets",
+   "file": "lifelong/report.txt",
+   "contains": "F1 forgetting of plain, earlier worlds                    +0.585 (+0.485 to +0.687) above 0"
+  },
+  {
+   "claim": "ten kept examples help",
+   "file": "lifelong/report.txt",
+   "contains": "F2 keep 10 - plain                                        -0.312 (-0.384 to -0.243) below 0"
+  },
+  {
+   "claim": "fused forecast not shown better",
+   "file": "forecasts/second.txt",
+   "contains": "60 minutes: fused - last value 0.02  held fixed / self-correcting 66.3 80.0"
+  },
+  {
+   "claim": "six damaged proofs refused",
+   "file": "safety/check.txt",
+   "contains": "original accepted: 6 statements"
+  },
+  {
+   "claim": "the brain-inspired memory is worse than running sums",
+   "file": "paradigm/report.txt",
+   "contains": "P2 hyperdimensional - running sums                  +0.909 (+0.760 to +1.065) above 0"
+  }
+ ],
+ "negative_findings": [
+  "The rule is worse than best fit on 902 of 4,851 uniform ranges of sizes, by up to 2.3 points.",
+  "That it loses nothing against a memory of all training streams was not shown.",
+  "A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won.",
+  "Our simple hyperdimensional memory always chose best fit and was 0.909 points worse than an ordinary regression.",
+  "The same regression also beat the learner that keeps ten examples (0.112 against 0.251, described comparison)."
+ ],
+ "limitations": [
+  "Simulated streams of 5,000 whole sizes, bins of 100.",
+  "Both packing rules are known, and so is choosing by features; no claim of novelty.",
+  "The learning rule SS* was not tested.",
+  "The Lean theorems are about small models, not about the real permission gate or programs.",
+  "The raw server records of the forecasting test are not published.",
+  "Written by an outside AI agent; not recursive self-improvement; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "switch-familiar",
+   "category": "closed_loop",
+   "question": "Does the found rule beat best fit on familiar kinds?",
+   "outcome": "SUPPORTED",
+   "result": "-1.33 [-1.59, -1.07] points",
+   "file": "compact/exam-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "switch-unseen",
+   "category": "closed_loop",
+   "question": "Does it carry over to unseen kinds?",
+   "outcome": "SUPPORTED",
+   "result": "-0.97 [-1.25, -0.69] points",
+   "file": "compact/exam-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "switch-memory",
+   "category": "negative",
+   "question": "No loss against the full memory?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.08 [-0.28, +0.13]",
+   "file": "compact/exam-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lifelong-replay",
+   "category": "closed_loop",
+   "question": "Do ten kept examples per world prevent forgetting?",
+   "outcome": "SUPPORTED",
+   "result": "-0.312 [-0.384, -0.243] points",
+   "file": "lifelong/exam-rows-0.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "hyperdimensional-memory",
+   "category": "negative",
+   "question": "Is a brain-inspired memory better than an ordinary regression on this task?",
+   "outcome": "CONTRADICTED",
+   "result": "+0.909 [+0.760, +1.065] points of loss",
+   "file": "paradigm/rows.json",
+   "exploratory": false
+  }
+ ]
+}

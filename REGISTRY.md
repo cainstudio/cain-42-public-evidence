@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
@@ -23,6 +24,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Does the found rule beat best fit on familiar kinds? | closed loop | **SUPPORTED** | -1.33 [-1.59, -1.07] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
+| Does it carry over to unseen kinds? | closed loop | **SUPPORTED** | -0.97 [-1.25, -0.69] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
+| No loss against the full memory? | negative | **NOT SHOWN** | -0.08 [-0.28, +0.13] | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
+| Do ten kept examples per world prevent forgetting? | closed loop | **SUPPORTED** | -0.312 [-0.384, -0.243] points | [exam-rows-0.jsonl](small-switch-and-learning-2026-12-29/lifelong/exam-rows-0.jsonl) |
+| Is a brain-inspired memory better than an ordinary regression on this task? | negative | **CONTRADICTED** | +0.909 [+0.760, +1.065] points of loss | [rows.json](small-switch-and-learning-2026-12-29/paradigm/rows.json) |
 | Is it better to change only the population settings? | evolution | **SUPPORTED** | +0.064 [+0.039, +0.090] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Does an archive with credit help? | evolution | **NOT SHOWN** | +0.021 [-0.003, +0.044] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Are both ideas together more than their sum? | evolution | **NOT SHOWN** | +0.051 [-0.004, +0.106] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
@@ -99,22 +105,22 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 12 |
+| CONTRADICTED | 13 |
 | DESCRIPTIVE | 4 |
 | INVALID | 2 |
-| NOT SHOWN | 26 |
-| SUPPORTED | 29 |
+| NOT SHOWN | 27 |
+| SUPPORTED | 32 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 6 |
-| closed loop | 4 |
+| closed loop | 7 |
 | evolution | 26 |
 | first order | 4 |
 | generations | 6 |
 | governance | 2 |
-| negative | 9 |
+| negative | 11 |
 | second order | 7 |
 | transfer | 8 |
 
@@ -122,13 +128,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 10 |
+| REPRODUCIBLE | 11 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
 | benchmark | 1 |
-| closed_loop | 1 |
+| closed_loop | 2 |
 | evolution | 3 |
 | first_order | 1 |
 | generations | 1 |

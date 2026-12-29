@@ -1,0 +1,7 @@
+uniform sizes from a to b, all 4851 ranges: mean -0.86; better 1752, same 2197, worse 902, worse by 1 or more 132
+  best: [(-8.2, 24, 58), (-8.2, 25, 57), (-8.2, 26, 58), (-8.1, 25, 59)] 
+  worst: [(1.9, 17, 85), (1.9, 31, 68), (2.0, 37, 61), (2.0, 27, 74), (2.1, 35, 62), (2.2, 24, 75), (2.3, 34, 63), (2.3, 18, 81)]
+  best: [] 
+  worst: []
+home, 20,000 items instead of 5,000 (each stream run through four times, shuffled): {'best fit': 5.7, 'sum of squares': 6.53, 'switch': 4.48}  switch - best fit (-1.224330848591664, -1.7847327879653996, -0.6639289092179285)
+away, 20,000 items instead of 5,000 (each stream run through four times, shuffled): {'best fit': 5.08, 'sum of squares': 4.71, 'switch': 4.26}  switch - best fit (-0.8176414807074938, -1.349920731625217, -0.28536222978977044)

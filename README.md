@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: a one-line rule that packs better
+[A program tried 4,026 simple rules](small-switch-and-learning-2026-12-29) and found one that beats best fit on new streams (4.53% waste instead of 5.86%) and on four kinds it had never seen (5.41% instead of 6.39%), just as quickly. It combines two known methods, and there are streams where it is worse. The same page reports a forecasting test on real data that we did **not** win.
+
 ## New on 29 December 2026: repeat one of our results yourself
 [A small package that needs only Python](look-ahead-packing-2026-12-29): choose your own streams and see whether our packing loop still beats best fit. It did on two sets of 96 streams, at about eight times the work; a cheap version did not. **Nobody outside the project has repeated it yet.** [Send us a failure too](look-ahead-packing-2026-12-29/REPORT_FORM.md).
 Also new: [a proof against our own work](packing-proofs-lean-2026-12-29), 50 of 60 earlier formulas waste bins for ever on some stream, and [why logs do not show causes](causal-methods-known-truth-2026-12-29).

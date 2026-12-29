@@ -1,0 +1,3 @@
+again: {'hyperdimensional': 1.021, 'hyperdimensional, corrected': 0.231, 'running sums': 0.112, 'five nearest': 0.109, 'keep 10': 0.251, 'one fixed rule': 1.021}  P1 0.0  P2 0.909
+running sums solved another way: 0.112  choices that differ in loss: 0 of 480
+likeness of the codes of two different streams: mean 0.70, smallest 0.45 (unrelated would be 0)

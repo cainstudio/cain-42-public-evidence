@@ -1,0 +1,39 @@
+
+HORIZON 10 minutes, 2880 forecasts (described only)
+  last value         error 1.436
+  mean of 6 hours    error 3.084
+  yesterday          error 3.872
+  halfway            error 2.018
+  linear             error 1.449
+  fused              error 1.316
+  80% ranges, fixed            held 67.2%  score 9.47
+  80% ranges, self-correcting  held 80.1%  score 8.80
+W1 fused - last value                                -0.120 (-0.163 to -0.078) better
+W2 fused - last value (best part, seen afterwards)   -0.120 (-0.163 to -0.078) better
+W3 self-correcting - fixed ranges                    -0.670 (-1.190 to -0.199) better
+
+HORIZON 60 minutes, 2880 forecasts (planned tests)
+  last value         error 1.743
+  mean of 6 hours    error 2.679
+  yesterday          error 2.745
+  halfway            error 2.033
+  linear             error 1.933
+  fused              error 1.763
+  80% ranges, fixed            held 66.3%  score 12.00
+  80% ranges, self-correcting  held 80.0%  score 11.81
+W1 fused - last value                                +0.020 (-0.067 to +0.105) not shown
+W2 fused - last value (best part, seen afterwards)   +0.020 (-0.066 to +0.108) not shown
+W3 self-correcting - fixed ranges                    -0.199 (-1.001 to +0.637) not shown
+
+HORIZON 360 minutes, 2880 forecasts (described only)
+  last value         error 1.509
+  mean of 6 hours    error 1.456
+  yesterday          error 1.350
+  halfway            error 1.396
+  linear             error 1.270
+  fused              error 1.297
+  80% ranges, fixed            held 66.2%  score 7.37
+  80% ranges, self-correcting  held 74.3%  score 7.08
+W1 fused - last value                                -0.212 (-0.373 to -0.056) better
+W2 fused - linear (best part, seen afterwards)       +0.027 (-0.067 to +0.112) not shown
+W3 self-correcting - fixed ranges                    -0.287 (-1.878 to +0.924) not shown

@@ -1,0 +1,9 @@
+home: SS' 16.85 best fit 5.86 sum of squares 7.02 compact 4.53
+   compact - SS'  -12.31 (-17.37 to -7.25)   best fit - SS'  -10.98 (-16.14 to -5.83)
+away: SS' 11.26 best fit 6.39 sum of squares 6.38 compact 5.41
+   compact - SS'  -5.85 (-9.44 to -2.26)   best fit - SS'  -4.88 (-8.51 to -1.24)
+   triangle: SS' 3.90, compact 3.02
+   two humps: SS' 11.20, compact 8.30
+   many tiny items: SS' 0.03, compact 0.03
+   near a third: SS' 29.93, compact 10.31
+SS' against the other session's own Python version: 0 of 12 streams different

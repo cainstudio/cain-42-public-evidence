@@ -1,0 +1,16 @@
+LOSS above the best of four rules    all      triangle     two humps    tiny items  near a third
+hyperdimensional                  1.021         2.246         1.269         0.007         0.563
+hyperdimensional, corrected       0.231         0.293         0.264         0.007         0.360
+running sums                      0.112         0.130         0.107         0.007         0.206
+five nearest                      0.109         0.125         0.116         0.006         0.188
+keep 10                           0.251         0.129         0.437         0.008         0.430
+one fixed rule                    1.021         2.246         1.269         0.007         0.563
+
+PLANNED
+P1 hyperdimensional - one fixed rule                +0.000 (+0.000 to +0.000) not shown
+P2 hyperdimensional - running sums                  +0.909 (+0.760 to +1.065) above 0
+
+DESCRIBED ONLY
+hyperdimensional, corrected - running sums          +0.119 (+0.053 to +0.194) above 0
+five nearest - running sums                         -0.003 (-0.062 to +0.053) not shown
+keep 10 - running sums                              +0.139 (+0.070 to +0.212) above 0

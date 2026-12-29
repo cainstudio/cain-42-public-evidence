@@ -1,0 +1,2 @@
+packing results made again with other code: 96 of 96 equal
+F1 +0.585  F2 -0.312  F3 -0.679  (fixed rule 0; 144 courses)
