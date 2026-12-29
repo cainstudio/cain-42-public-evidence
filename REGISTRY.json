@@ -1215,6 +1215,129 @@
    "outside_replications": 0
   },
   {
+   "folder": "finding-causes-exam-2026-12-29",
+   "id": "finding-causes-exam-2026-12-29",
+   "initiative": "Directive 92",
+   "title": "Can a program find causes by choosing its own experiments?",
+   "category": "first_order",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Textbook choice of experiments beats chance and a fixed order. A learned choice is not shown to beat the textbook. When one other mechanism changes, plain correlations predict better than causes. Generational compounding is not established.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Simulation, five yes/no variables, one author.",
+    "Published methods, no novelty.",
+    "The engine is not public: results can be counted again, the exam cannot be run again from this folder.",
+    "Internal checks only, no independent replication."
+   ],
+   "negative_findings": [
+    "C3: a learned rule for choosing experiments is not shown to beat the textbook rule.",
+    "C6: when one other mechanism changes, correlations predict better than causes; also when nothing or the target changes.",
+    "Requiring direct confirmation lowers the true causes found from 45% to 16%."
+   ],
+   "related": [
+    "causal-methods-known-truth-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "c1",
+     "category": "first_order",
+     "question": "Does choosing experiments by expected information find causes sooner than chance?",
+     "outcome": "SUPPORTED",
+     "result": "error -0.0133 (-0.0193 to -0.0072), 400 worlds",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c2",
+     "category": "first_order",
+     "question": "Does it find causes sooner than a fixed order?",
+     "outcome": "SUPPORTED",
+     "result": "error -0.0115 (-0.0172 to -0.0058), 400 worlds",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c3",
+     "category": "second_order",
+     "question": "Can a learned rule for choosing experiments beat the textbook rule?",
+     "outcome": "NOT_SHOWN",
+     "result": "error +0.0048 (-0.0012 to +0.0108), 400 worlds",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c4",
+     "category": "verification",
+     "question": "Are causal claims reliable when a cause is hidden, if a direct experiment confirms them?",
+     "outcome": "SUPPORTED",
+     "result": "0 false of 315 claims, at most 1.7%",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c5",
+     "category": "first_order",
+     "question": "What-if questions: does the right assumption about noise beat the wrong one?",
+     "outcome": "SUPPORTED",
+     "result": "error -0.0132 (-0.0141 to -0.0124), 400 worlds; nearly a check",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c6",
+     "category": "negative",
+     "question": "When one other mechanism changes, do causes predict better than all correlations?",
+     "outcome": "CONTRADICTED",
+     "result": "error +0.0124 (+0.0084 to +0.0164), 423 worlds",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c7",
+     "category": "first_order",
+     "question": "Eight steps ahead with one variable held: does a step model beat a fair average?",
+     "outcome": "SUPPORTED",
+     "result": "error -0.0128 (-0.0148 to -0.0109), 600 worlds; nearly a check",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c8",
+     "category": "first_order",
+     "question": "Do inherited arrows help more than inheriting only how common arrows are?",
+     "outcome": "SUPPORTED",
+     "result": "error -0.0460 (-0.0537 to -0.0384), 60 lines",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c9",
+     "category": "first_order",
+     "question": "Does doubt keep the cost of false inheritance under 0.02?",
+     "outcome": "SUPPORTED",
+     "result": "error +0.0050 (-0.0018 to +0.0118), 60 lines",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    },
+    {
+     "id": "c10",
+     "category": "first_order",
+     "question": "Does more data still help from generation 2 to 5? (Not better learning)",
+     "outcome": "SUPPORTED",
+     "result": "error -0.0132 (-0.0206 to -0.0058), 60 lines",
+     "file": "rows.tar.xz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "dca99a292b12c539fc3f08889fa6e0f6e9ebae67ded2ce38950c2cbebb21e260",
+   "outside_replications": 0
+  },
+  {
    "folder": "failure-cascades-2026-12-29",
    "id": "failure-cascades-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

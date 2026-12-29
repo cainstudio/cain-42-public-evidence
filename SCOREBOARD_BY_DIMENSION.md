@@ -8,7 +8,7 @@ Built from the evidence registry; newest package 2026-12-29. Built by [a program
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
 | Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 10 not shown, 3 contradicted |
-| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 3 supported, 10 not shown, 1 described, 1 invalid test |
+| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 3 supported, 11 not shown, 1 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 2 supported, 1 not shown |
 | Transfer to unseen tasks | **MIXED** | 3 supported, 4 not shown, 2 contradicted, 1 described |
@@ -70,6 +70,7 @@ Built from the evidence registry; newest package 2026-12-29. Built by [a program
 | Does that carry over to a wording it never saw? | **not shown**, exploratory | 0.000 in 40 of 40 campaigns | 40 campaigns | [open](second-order-audit-2026-12-29) |
 | Is the G5 search policy better than that of G0 at equal compute? | **not shown**, exploratory | -0.0016 [-0.0388, +0.0370], 10 episodes | 10 episodes | [open](rsix-levels-2026-12-29) |
 | Does a fixed top level find an improver better than guessing? | **not shown**, exploratory | +0.023 (standard error 0.0099) over six chains; second session +0.013 (0.0095) | 6 chains, and 6 more | [open](five-generation-trials-2026-12-29) |
+| Can a learned rule for choosing experiments beat the textbook rule? | **not shown** | error +0.0048 (-0.0012 to +0.0108), 400 worlds | 400 worlds | [open](finding-causes-exam-2026-12-29) |
 | Improved improver better than the first one, twelve lines? | **not shown** | +0.147 points [+0.015, +0.280], p = 0.127 after correction | 12 lines | [open](improver-lines-2026-12-28) |
 | Better than an improver changed at random? | **not shown** | +0.095 points [+0.001, +0.190], p = 0.146 after correction | 12 lines | [open](improver-lines-2026-12-28) |
 | Does inherited knowledge raise the number of improvement cycles? (Stage 13, planned) | **not shown** | difference 0.0, p = 0.54; final score +0.001 [-0.004, +0.005] | size not in the registry | [open](generation-history-2026-12-28) |
@@ -188,12 +189,12 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | benchmark | 8 | 0 | 2 | 0 | 0 |
 | closed_loop | 9 | 1 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
-| first_order | 21 | 3 | 0 | 0 | 0 |
+| first_order | 28 | 3 | 0 | 0 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
-| negative | 1 | 21 | 7 | 0 | 1 |
-| second_order | 3 | 10 | 0 | 1 | 1 |
+| negative | 1 | 21 | 8 | 0 | 1 |
+| second_order | 3 | 11 | 0 | 1 | 1 |
 | transfer | 2 | 4 | 2 | 1 | 0 |
-| verification | 2 | 0 | 0 | 3 | 0 |
+| verification | 3 | 0 | 0 | 3 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.
