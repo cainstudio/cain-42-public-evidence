@@ -20,6 +20,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Five generations in a row (Directive 78): closed without a test, verdict E](five-generation-trials-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | No. The five-generation test was not run; six trial chains had one to three steps up, never five, and on average one plain search with far less computing did better. Verdict E: not enough evidence. |
 | [Foreseeing collapses from small failures, in simulated networks](failure-cascades-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software. |
 | [Designed schedules beat simple rules; a learned chooser does not](designed-schedules-2026-12-29) | 2026-12-29 | evolution | REPRODUCIBLE | Partly. A learned chooser only equalled a simple fixed rule and was much too sure of itself on new kinds of problems. Schedules designed by evolution were 7 to 14% cheaper than four rivals on eight other new kinds of knapsack problems. |
+| [Coordinating, remembering, inheriting: four tests, mostly without the gain we hoped for](coordination-and-memory-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Methods help each other when they hand solutions on. An adapting coordinator, a memory of earlier problems and four generations are not shown to beat a good single method, a mixed-up memory and one long run. |
 | [Knowledge built on earlier knowledge beats knowledge handed over once, in 45 simulated worlds](compounding-45-worlds-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | With an equal count of steps all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]. Against a rival with 35% more computing the exam win is gone: 0.0 points [-2.5, +2.6]; more learning problems were still solved. The exam win is not separated from processor time. Not second-order improvement. |
 | [Watching is not enough: causal methods against known answers](causal-methods-known-truth-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction). |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
@@ -109,6 +110,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the chooser's confidence match the facts on new kinds? | evolution | **CONTRADICTED** | +0.151 [+0.105, +0.201], too sure | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
 | Do inputs that look important drive the choice? | evolution | **NOT SHOWN** | rank agreement +0.45, p 0.11 | [exam-rows-0.jsonl](designed-schedules-2026-12-29/choose/exam-rows-0.jsonl) |
 | Are evolved schedules cheaper than four rivals on new kinds? | evolution | **SUPPORTED** | 0.92 [0.88, 0.96], 0.86 [0.83, 0.89], 0.93 [0.90, 0.96], 0.91 [0.87, 0.94] | [exam-rows-0.jsonl](designed-schedules-2026-12-29/invent/exam-rows-0.jsonl) |
+| Does an adapting coordinator beat the best single search method? | negative | **NOT SHOWN** | -0.039 (-0.131 to +0.052), minus = better | [coordination.csv](coordination-and-memory-2026-12-29/coordination.csv) |
+| Does an adapting coordinator beat a learned fixed plan? | negative | **NOT SHOWN** | -0.025 (-0.091 to +0.042) | [coordination.csv](coordination-and-memory-2026-12-29/coordination.csv) |
+| Does the coordinator beat plain rotation? | first order | **SUPPORTED** | -0.152 (-0.246 to -0.058) | [coordination.csv](coordination-and-memory-2026-12-29/coordination.csv) |
+| Do search methods help each other by handing solutions on? | first order | **SUPPORTED** | -0.208 (-0.344 to -0.073) | [coordination.csv](coordination-and-memory-2026-12-29/coordination.csv) |
+| Does a learned fixed plan beat the best single search method? | negative | **NOT SHOWN** | -0.015 (-0.098 to +0.068) | [coordination.csv](coordination-and-memory-2026-12-29/coordination.csv) |
+| Does a memory of earlier problems beat the method that was best on average? | negative | **NOT SHOWN** | +0.013 (-0.072 to +0.097) | [memory.csv](coordination-and-memory-2026-12-29/memory.csv) |
+| Does the content of the memory matter? | negative | **NOT SHOWN** | +0.003 (-0.079 to +0.085) | [memory.csv](coordination-and-memory-2026-12-29/memory.csv) |
+| Do lessons from other kinds of problems help? | negative | **NOT SHOWN** | -0.005 (-0.085 to +0.075) | [memory.csv](coordination-and-memory-2026-12-29/memory.csv) |
+| Do four generations that inherit beat one long run with the same tasks? | negative, exploratory | **NOT SHOWN** | -0.003, standard error 0.042, 12 chains | [inheriting.csv](coordination-and-memory-2026-12-29/inheriting.csv) |
+| Does the training score predict the gain on new tasks? | verification, exploratory | **DESCRIPTIVE** | +0.370 in training, +0.047 on new tasks; exam 14 of 14 accepted changes really better, 20 of 34 refused ones too | [exams.csv](coordination-and-memory-2026-12-29/exams.csv) |
 | Does growing knowledge beat one hand-over at half time on new problems? | first order | **SUPPORTED** | +3.2 points [+0.7, +5.6] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
 | Does it beat one early hand-over? | first order | **SUPPORTED** | +4.6 points [+2.1, +7.1] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
 | Does it beat no hand-over while learning? | first order | **SUPPORTED** | +8.9 points [+6.4, +11.5] | [worlds.csv](compounding-45-worlds-2026-12-29/worlds.csv) |
@@ -184,10 +195,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 19 |
-| DESCRIPTIVE | 6 |
+| DESCRIPTIVE | 7 |
 | INVALID | 2 |
-| NOT SHOWN | 51 |
-| SUPPORTED | 64 |
+| NOT SHOWN | 58 |
+| SUPPORTED | 66 |
 
 | Kind | Experiments |
 |---|---|
@@ -195,18 +206,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 12 |
 | evolution | 39 |
-| first order | 22 |
+| first order | 24 |
 | generations | 11 |
 | governance | 3 |
-| negative | 20 |
+| negative | 27 |
 | second order | 15 |
 | transfer | 9 |
+| verification | 1 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 23 |
+| REPRODUCIBLE | 24 |
 
 | Kind | Packages |
 |---|---|
@@ -217,7 +229,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 4 |
 | generations | 2 |
 | governance | 2 |
-| negative | 7 |
+| negative | 8 |
 | second_order | 5 |
 
 Outside replications: **0**
