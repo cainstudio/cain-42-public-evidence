@@ -1040,6 +1040,47 @@
    "outside_replications": 0
   },
   {
+   "folder": "forecasts-against-outcomes-2026-12-29",
+   "id": "forecasts-against-outcomes-2026-12-29",
+   "initiative": "Directive 100",
+   "title": "Does the AI agent know how sure it can be of its own hypotheses?",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "54 forecasts: 70% on average, 70% came true. Made-up problems: 73% against 84%. Real records: 51% against 0 of 9, far too sure of winning.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I count.py"
+   ],
+   "limitations": [
+    "Exploratory: the outcomes were known when the count was made.",
+    "Only three experiments with real records, with little data; not won does not mean wrong.",
+    "The forecasts are from the outside AI agent, not from an engine of CAIN-42.",
+    "Outcomes were read by hand; a second session of the same project got the same 54. Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "None of nine planned tests on real records was won, at an average forecast of 51%.",
+    "The good average over all tests hides this."
+   ],
+   "related": [
+    "which-answers-to-check-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "forecasts-54",
+     "category": "negative",
+     "question": "Do the agent's forecasts agree with the outcomes of 54 planned tests?",
+     "outcome": "DESCRIPTIVE",
+     "result": "made-up problems 73% against 84% come true; real records 51% against 0 of 9",
+     "file": "forecasts.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "59ccca53c0de7f1fc7f5818d3088eb30a759bc3ea62c27afe391fd6659d06430",
+   "outside_replications": 0
+  },
+  {
    "folder": "five-tests-no-compounding-2026-12-29",
    "id": "five-tests-no-compounding-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

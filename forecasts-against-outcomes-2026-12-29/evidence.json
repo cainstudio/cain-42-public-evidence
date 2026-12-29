@@ -1,0 +1,65 @@
+{
+ "id": "forecasts-against-outcomes-2026-12-29",
+ "initiative": "Directive 100",
+ "title": "Does the AI agent know how sure it can be of its own hypotheses?",
+ "category": "negative",
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Do the probabilities written into our plans agree with the outcomes of the tests?",
+ "result": "54 forecasts: 70% on average, 70% came true. Made-up problems: 73% against 84%. Real records: 51% against 0 of 9, far too sure of winning.",
+ "raw_results": [
+  "forecasts.csv"
+ ],
+ "reproduce": [
+  "python3 -I count.py"
+ ],
+ "claims": [
+  {
+   "claim": "all tests",
+   "file": "count.txt",
+   "contains": "all: 54 tests in 16 experiments, average forecast 0.70, came true 38 = 0.70, Brier 0.138 (0.084 to 0.208), usual share 0.228"
+  },
+  {
+   "claim": "made-up problems",
+   "file": "count.txt",
+   "contains": "made-up problems: 45 tests in 13 experiments, average forecast 0.73, came true 38 = 0.84, Brier 0.104 (0.063 to 0.151), usual share 0.163"
+  },
+  {
+   "claim": "real records",
+   "file": "count.txt",
+   "contains": "real records: 9 tests in 3 experiments, average forecast 0.51, came true 0 = 0.00, Brier 0.309 (0.097 to 0.484), usual share 0.555"
+  },
+  {
+   "claim": "doubtful case",
+   "file": "count.txt",
+   "contains": "real records and the repair study: 13 tests in 4 experiments, average forecast 0.56, came true 3 = 0.23, Brier 0.234 (0.078 to 0.415), usual share 0.443"
+  }
+ ],
+ "negative_findings": [
+  "None of nine planned tests on real records was won, at an average forecast of 51%.",
+  "The good average over all tests hides this."
+ ],
+ "limitations": [
+  "Exploratory: the outcomes were known when the count was made.",
+  "Only three experiments with real records, with little data; not won does not mean wrong.",
+  "The forecasts are from the outside AI agent, not from an engine of CAIN-42.",
+  "Outcomes were read by hand; a second session of the same project got the same 54. Nobody outside has repeated it."
+ ],
+ "related": [
+  "which-answers-to-check-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "forecasts-54",
+   "category": "negative",
+   "question": "Do the agent's forecasts agree with the outcomes of 54 planned tests?",
+   "outcome": "DESCRIPTIVE",
+   "result": "made-up problems 73% against 84% come true; real records 51% against 0 of 9",
+   "file": "forecasts.csv",
+   "exploratory": true
+  }
+ ]
+}

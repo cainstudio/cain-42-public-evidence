@@ -108,6 +108,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - No person approved a generation in the lines that have a record. ([foundation-audit-2026-12-29](foundation-audit-2026-12-29))
 - The rows of steps 4 and 5 of the governed run are missing. ([foundation-audit-2026-12-29](foundation-audit-2026-12-29))
 - Six of 23 public claims have no check program. ([foundation-audit-2026-12-29](foundation-audit-2026-12-29))
+- None of nine planned tests on real records was won, at an average forecast of 51%. ([forecasts-against-outcomes-2026-12-29](forecasts-against-outcomes-2026-12-29))
+- The good average over all tests hides this. ([forecasts-against-outcomes-2026-12-29](forecasts-against-outcomes-2026-12-29))
 - G2 lost to its predecessor G1 on 560 new tasks. ([five-tests-no-compounding-2026-12-29](five-tests-no-compounding-2026-12-29))
 - The known rule sum of squares beat G2 in 554 of 560 tasks. ([five-tests-no-compounding-2026-12-29](five-tests-no-compounding-2026-12-29))
 - All four gates of the compounding study failed. ([five-tests-no-compounding-2026-12-29](five-tests-no-compounding-2026-12-29))
