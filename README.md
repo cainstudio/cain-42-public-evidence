@@ -28,6 +28,9 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 29 December 2026: knowledge that builds on knowledge
 [Five planned tests in 45 simulated worlds](compounding-45-worlds-2026-12-29): knowledge built on earlier knowledge **beat knowledge handed over once**, with an equal count of computing steps, by a small 3.2 points of 100 on new problems. The schedule of attempts does not explain it. **But a rival with 35% more computing did just as well (0.0 points, -2.5 to +2.6), so this win is not separated from processor time.** **The gains shrink from round to round,** and the way of learning never changed: second-order self-improvement is not established. Our earlier search engines still [do not compound](five-tests-no-compounding-2026-12-29).
 
+## New on 29 December 2026: the five-generation test was stopped
+[Directive 78 closed with verdict E, not enough evidence](five-generation-trials-2026-12-29). In six trial chains the system got better one to three times, **never five times in a row, and one plain search with far less computing did as well or better.** The planned test was not run, because this design could not have answered yes.
+
 ## New on 29 December 2026: two abilities together
 [A planned test in 45 new simulated worlds](two-abilities-2026-12-29): building on knowledge and choosing knowledge together solved **10.8 points of 100 more than the sum of their separate gains** (7.5 to 14.1). It is an expected interaction: building without choosing brought nothing. First order only.
 

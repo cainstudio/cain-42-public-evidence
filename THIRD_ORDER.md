@@ -1,5 +1,5 @@
 # Third-order compounding intelligence: the question, and where we stand
-**Third-order improvement: NOT ESTABLISHED. No test built for it has been run yet.** State: 29 December 2026. This page describes a goal and the little evidence there is.
+**Third-order improvement: NOT ESTABLISHED. No planned test built for it has been run yet; [small trials](five-generation-trials-2026-12-29/README.md) showed no sign of it.** State: 29 December 2026. This page describes a goal and the little evidence there is.
 
 ## Three orders of improvement
 | Order | What gets better | Example in our simulated worlds |
