@@ -1,0 +1,143 @@
+{
+ "source_revision": null,
+ "related": [
+  "parent-rule-recheck-2026-12-28"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "id": "search-policy-studies-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Our evolved search policies lose to random settings",
+ "category": "negative",
+ "date": "2026-12-29",
+ "question": "Does choosing search policies by their score find better ones than accepting every random change?",
+ "result": "No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy.",
+ "status": "REPRODUCIBLE",
+ "raw_results": [
+  "results/rows.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I recheck.py"
+ ],
+ "claims": [
+  {
+   "claim": "choosing did harm",
+   "file": "results/recheck.txt",
+   "contains": "T4 choosing - taking every change: -0.078 (-0.115 to -0.041)"
+  },
+  {
+   "claim": "random settings beat the start",
+   "file": "results/recheck.txt",
+   "contains": "120 drawn, 120 better than the start"
+  },
+  {
+   "claim": "cycle 1 against random settings",
+   "file": "results/recheck.txt",
+   "contains": "random settings above it: 88%"
+  },
+  {
+   "claim": "the combination did not beat the control",
+   "file": "results/recheck.txt",
+   "contains": "control - fusion: +0.032 (-0.001 to +0.065)"
+  },
+  {
+   "claim": "generations level with one long run",
+   "file": "results/recheck.txt",
+   "contains": "as many tasks: -0.003 (-0.094 to +0.089)"
+  },
+  {
+   "claim": "packing",
+   "file": "results/recheck.txt",
+   "contains": "sees bins - sum of squares: +0.200 (+0.068 to +0.331)"
+  }
+ ],
+ "negative_findings": [
+  "Choosing by score did worse than accepting every random change.",
+  "Random settings without any search did better than the evolved policies.",
+  "The archive with credit had no useful effect.",
+  "Four generations were not better than one long run.",
+  "The gain of the published cycle 1 is smaller than that of 88% of random settings."
+ ],
+ "limitations": [
+  "Own small tasks; no language model; no outside benchmark.",
+  "The random-settings comparison was made after the result and is exploratory; its interval counts policies, not tasks.",
+  "The searches cannot be repeated from this package; the numbers can be recalculated.",
+  "The packing formulas are not in the package.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "Not evidence of recursive self-improvement."
+ ],
+ "experiments": [
+  {
+   "id": "policy-scope",
+   "category": "evolution",
+   "question": "Is it better to change only the population settings?",
+   "outcome": "SUPPORTED",
+   "result": "+0.064 [+0.039, +0.090]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "policy-archive-credit",
+   "category": "evolution",
+   "question": "Does an archive with credit help?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.021 [-0.003, +0.044]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "policy-fusion-interaction",
+   "category": "evolution",
+   "question": "Are both ideas together more than their sum?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.051 [-0.004, +0.106]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "policy-choice-against-blind",
+   "category": "negative",
+   "question": "Does choosing by score beat accepting every change?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.078 [-0.115, -0.041]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "policy-credit-alone",
+   "category": "evolution",
+   "question": "Does the credit rule itself help?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.005 [-0.015, +0.025]",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "policy-random-settings",
+   "category": "negative",
+   "question": "Do evolved policies beat random settings?",
+   "outcome": "CONTRADICTED",
+   "result": "evolved +0.220 to +0.312, random settings +0.341",
+   "file": "results/rows.jsonl",
+   "exploratory": true
+  },
+  {
+   "id": "policy-generations",
+   "category": "generations",
+   "question": "Are four generations better than one long run?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.003 [-0.094, +0.089]",
+   "file": "results/rows.jsonl",
+   "exploratory": true
+  },
+  {
+   "id": "packing-sees-bins",
+   "category": "first_order",
+   "question": "Do formulas that see the bins beat sum of squares at home?",
+   "outcome": "SUPPORTED",
+   "result": "+0.20 [+0.07, +0.33] points of waste, second program",
+   "file": "results/rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}

@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) |
-| Its result | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
+| Newest experiment | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) |
+| Its result | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -57,6 +57,11 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- Choosing by score did worse than accepting every random change. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
+- Random settings without any search did better than the evolved policies. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
+- The archive with credit had no useful effect. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
+- Four generations were not better than one long run. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
+- The gain of the published cycle 1 is smaller than that of 88% of random settings. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - The best programs were worse than best fit in the foreign worlds, on all 60 tasks on average. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
 - 25 of 120 winners collapsed in at least one foreign world, even with the most compute. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
 - Eight separate searches were worse than one long search. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
