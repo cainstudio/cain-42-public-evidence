@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: a program that tests its own ideas
+[Three small tests](hypotheses-proofs-tracing-2026-12-29): a program that tries to refute its own hypotheses made fewer false findings than plain reporting, but **one strict search did better**. Another program wrote 93 proofs that Lean accepts, all of old mathematics. A third found 35 numbers on our own pages without a saved report.
+
 ## New on 29 December 2026: a one-line rule that packs better
 [A program tried 4,026 simple rules](small-switch-and-learning-2026-12-29) and found one that beats best fit on new streams (4.53% waste instead of 5.86%) and on four kinds it had never seen (5.41% instead of 6.39%), just as quickly. It combines two known methods, and there are streams where it is worse. The same page reports a forecasting test on real data that we did **not** win.
 

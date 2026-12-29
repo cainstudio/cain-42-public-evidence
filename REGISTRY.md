@@ -8,6 +8,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
+| [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
 | [Watching is not enough: causal methods against known answers](causal-methods-known-truth-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction). |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
@@ -44,6 +45,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does it need true information about its stream? | closed loop | **SUPPORTED** | -0.54 [-0.94, -0.15], second set -0.49 [-0.83, -0.15] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Is random mixing of two rules better than best fit? | negative | **NOT SHOWN** | +0.31 [-0.38, +1.00] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Does a cheap version beat best fit? | negative | **NOT SHOWN** | -0.15 [-0.31, +0.01] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
+| Does refuting on new data lower the share of false findings? | closed loop | **SUPPORTED** | -7.6 [-10.7, -4.3] points | [rows.jsonl](hypotheses-proofs-tracing-2026-12-29/science/rows.jsonl) |
+| Does it give more true findings than a strict search? | negative | **CONTRADICTED** | -0.98 [-1.17, -0.79] per investigation | [rows.jsonl](hypotheses-proofs-tracing-2026-12-29/science/rows.jsonl) |
+| Does Lean accept the generated proofs? | closed loop, exploratory | **SUPPORTED** | 93 of 93; old mathematics | [found.json](hypotheses-proofs-tracing-2026-12-29/conjecture/found.json) |
+| Does tracing find planted errors on result pages? | closed loop, exploratory | **DESCRIPTIVE** | 1,731 of 2,000 found | [plant.txt](hypotheses-proofs-tracing-2026-12-29/trace/plant.txt) |
 | Does an experiment make fewer false causal claims than prediction? | benchmark | **SUPPORTED** | -61.5 points [-63.4, -59.6] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Does an experiment find more true causes than PC? | benchmark | **SUPPORTED** | +48.3 points [+41.6, +55.1] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Do hidden causes make PC worse? | benchmark | **SUPPORTED** | +19.2 points [+3.7, +35.6] false claims | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
@@ -105,22 +110,22 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 13 |
-| DESCRIPTIVE | 4 |
+| CONTRADICTED | 14 |
+| DESCRIPTIVE | 5 |
 | INVALID | 2 |
 | NOT SHOWN | 27 |
-| SUPPORTED | 32 |
+| SUPPORTED | 34 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 6 |
-| closed loop | 7 |
+| closed loop | 10 |
 | evolution | 26 |
 | first order | 4 |
 | generations | 6 |
 | governance | 2 |
-| negative | 11 |
+| negative | 12 |
 | second order | 7 |
 | transfer | 8 |
 
@@ -128,7 +133,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 11 |
+| REPRODUCIBLE | 12 |
 
 | Kind | Packages |
 |---|---|
@@ -139,7 +144,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 1 |
 | generations | 1 |
 | governance | 1 |
-| negative | 2 |
+| negative | 3 |
 | second_order | 3 |
 
 Outside replications: **0**

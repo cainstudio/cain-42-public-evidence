@@ -1,0 +1,12 @@
+300 investigations
+                          findings   false  share false   true per investigation
+search and report             2564     459        17.9%                     7.02
+strict search                 1540      81         5.3%                     4.86
+try to refute                 1300     134        10.3%                     3.89
+
+PLANNED
+S1 share of false findings in points, refute - report         -7.59 (-10.66 to -4.32) below 0
+S2 true findings per investigation, refute - strict           -0.98 (-1.17 to -0.79) below 0
+
+DESCRIBED ONLY
+share of false findings in points, refute - strict            +5.05 (+1.88 to +8.18) above 0
