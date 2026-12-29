@@ -1,0 +1,11 @@
+part,exists,own tests passed,own tests failed or not started,connected to the governed loop,public,note
+RSI-X,yes,not counted,,no,no,permission checks cover only a part of it; a larger protection is in review
+MCPGate core,yes,137,1,yes,no,the one test cannot run on this computer
+FALSEWORK open core,yes,33,0,yes,yes,
+PROOFLOOP open core,yes,36,0,yes,yes,
+KEYSTONE open core,yes,3,0,yes,no,very few tests
+LSD,yes,,,no,no,no test suite; one experiment ran again with the same finding but about 1% different counts
+HEARTFORGE,yes,54,0,no,no,training was not repeated
+CRYPTON,yes,7,0,no,no,toy ciphers only
+AETHER-33 core,yes,19,0,no,no,
+ClawX,yes,2054,44,no,no,most failures: libraries or files missing on this computer; two are not explained
