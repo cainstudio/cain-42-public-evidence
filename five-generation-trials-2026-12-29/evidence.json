@@ -12,12 +12,14 @@
   "rsix-levels-2026-12-29"
  ],
  "question": "Can this design answer whether a system improves itself five times in a row?",
- "result": "No. The five-generation test was not run; six trial chains had one to three steps up, never five, and one plain search with far less computing did as well or better. Verdict E: not enough evidence.",
+ "result": "No. The five-generation test was not run; six trial chains had one to three steps up, never five, and on average one plain search with far less computing did better. Verdict E: not enough evidence.",
  "raw_results": [
   "chains.csv",
   "plain_search.csv",
   "improver_retest.csv",
-  "improver_retest_second_session.csv"
+  "improver_retest_second_session.csv",
+  "first_setting.csv",
+  "search_computing.csv"
  ],
  "reproduce": [
   "python3 -I check.py"
@@ -42,6 +44,16 @@
    "claim": "the same, second session",
    "file": "check.txt",
    "contains": "mean +0.013, standard error over six chains 0.0095"
+  },
+  {
+   "claim": "first setting: the improver was never replaced",
+   "file": "check.txt",
+   "contains": "improver replaced in 0 of 10 generations"
+  },
+  {
+   "claim": "self-replacing lines did not search less",
+   "file": "check.txt",
+   "contains": "tests in the search of the top level 1.14 1.25 1.09 1.24 1.06"
   }
  ],
  "negative_findings": [
@@ -52,10 +64,10 @@
  "limitations": [
   "Trials, not a planned test; the setting was changed after the first trials.",
   "Six chains on small made-up tasks.",
-  "Unequal computing: the fixed lines used about twice the processor time.",
   "The engine is private; the check covers the arithmetic only.",
-  "Rows of the first setting and of two dropped worlds are not included.",
-  "Checked inside the same project; nobody outside has repeated it."
+  "Checked inside the same project; nobody outside has repeated it.",
+  "Unequal processor time: the fixed lines used about twice as much. In five later chains the self-replacing lines did not search less, counted in tests.",
+  "Rows of two dropped worlds and of the second session's three chains in the first setting are not included."
  ],
  "experiments": [
   {
@@ -83,6 +95,15 @@
    "outcome": "NOT_SHOWN",
    "result": "+0.023 (standard error 0.0099) over six chains; second session +0.013 (0.0095)",
    "file": "improver_retest.csv",
+   "exploratory": true
+  },
+  {
+   "id": "d78-first-setting",
+   "category": "negative",
+   "question": "Does the improver change at all in the first setting?",
+   "outcome": "NOT_SHOWN",
+   "result": "replaced in 0 of 10 generations, two chains",
+   "file": "first_setting.csv",
    "exploratory": true
   }
  ]

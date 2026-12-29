@@ -3,7 +3,7 @@
 
 **The question was:** can a system improve itself five times in a row, and does the part that makes the improvements get better too?
 
-**What the trials showed: with this design, "yes" could not be reached.** One plain search with far less computing solved the tasks as well as, or better than, all five generations.
+**What the trials showed: with this design, "yes" could not be reached.** On average, one plain search with far less computing did better than five generations.
 
 ## The three levels
 | Level | What it does |
@@ -21,13 +21,28 @@
 | Better than one plain search? | **No.** A plain search reached on average 0.590 after 300 scores and 0.602 after 1,000. One generation used 44,860. |
 | Did the improver get better? | Yes, from a weak start (0.429 to 0.486, self-replacing). But that is only the level of guessing. |
 | Can an improver beat guessing? | In 3 of the 6 lines with a **fixed** top level: +0.049, +0.035 and +0.049 on 120 fresh pairs each. Over all six lines this is **not shown**: +0.023, standard error 0.0099; a second session's retest gave +0.013, standard error 0.0095. |
-| Did replacing the top level by its own product help? | **No sign of it.** None of these six lines clearly beat guessing. But the fixed lines used about twice the processor time (212 against 94 seconds), so computing explains the difference equally well. |
+| Did replacing the top level by its own product help? | **No sign of it.** None of these six lines clearly beat guessing. The fixed lines used about twice the processor time (212 against 94 seconds). More search is probably not the reason, see "Correction". |
 
 Both retests use the same six chains. They are not two confirmations.
 
+## Correction, 29 December 2026
+An earlier version of this page said that more computing explains the advantage of the fixed lines equally well. We have now counted the work in five later chains of the same setting. In the search for a better improver, the self-replacing lines used **1.06 to 1.25 times as many** tests as the fixed lines, and still only 0.36 to 0.81 times the processor time: their tests are cheaper. So a lack of search does not explain it there. The fixed lines did run more final checks of new candidates, because they found more of them. Whether replacing the top level does harm is still open; a planned test is being prepared. The scores of the later chains are not looked at yet, so none are given here.
+
+## The first setting: the improver never changed
+| Line, 2 chains | Solver after generation 1 | after generation 5 |
+|---|---|---|
+| self-replacing | 0.511, 0.538 | 0.599, 0.606 |
+| fixed top level | 0.603, 0.350 | 0.603, 0.578 |
+| improver drawn by chance | 0.592, 0.600 | 0.614, 0.606 |
+| only the solver changes | 0.598, 0.610 | 0.609, 0.610 |
+| hand-made improver | 0.606, 0.615 | 0.609, 0.615 |
+| one plain search, computing of all five | - | 0.602, 0.607 |
+
+The improver was replaced in 0 of 10 generations of the self-replacing line. Simpler lines were already near 0.6 after one generation. That is why the setting was changed.
+
 ## What else was tried
 - Two earlier made-up worlds were dropped: one was too noisy; in the other, guessing did as well as nearly every search.
-- In the third world a first setting was tried on five chains. The improver was never replaced (0 of 10 and 0 of 15 attempts). Those rows are not in this folder.
+- The first setting also ran on three chains of the second session: the improver was replaced in 0 of 15 generations. Those rows are not in this folder.
 - The rule allowed three settings. The third was not used: finding a better improver costs thousands of scores, while the solver needs about 1,000 in total.
 
 ## Limits
@@ -38,4 +53,4 @@ Both retests use the same six chains. They are not two confirmations.
 - Independent replications: 0. Second and third order: not established by these trials. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
 
 ## Check it
-`python3 -I check.py` recalculates the numbers from four tables: `chains.csv`, `plain_search.csv`, `improver_retest.csv`, `improver_retest_second_session.csv`.
+`python3 -I check.py` recalculates the numbers from six tables: `first_setting.csv`, `search_computing.csv`, `chains.csv`, `plain_search.csv`, `improver_retest.csv`, `improver_retest_second_session.csv`.
