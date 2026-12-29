@@ -18,3 +18,6 @@ c = next(x["gain"] for x in S if x["arm"] == "cycle 1"); print(f"  cycle 1: {c:+
 G = of("generations"); assert len({x["compute"] for x in G}) == 1; e = {a: [x["gain"][-1] for x in sorted((x for x in G if x["arm"] == a), key=lambda x: x["chain"])] for a in {x["arm"] for x in G}}; print("3. Four generations, 12 chains, exploratory"); [print(f"  {a}: {show(v)}") for a, v in sorted(e.items())]
 print("  inheriting - one long run on as many tasks:", show([a - b for a, b in zip(e["raw"], e["flat, more tasks"])]))
 print("4. Packing, second program, new streams"); P = of("packing check"); t = lambda k: [St.fmean(x[k] for x in P if x["task"] == i) for i in range(30)]; [print(f"  {k} - sum of squares: {show([a - b for a, b in zip(t(k), t('sum of squares'))])}") for k in ("sees bins", "from sum of squares")]
+print("5. Packing by length of the stream, points of waste gained by the formulas (below 0: they lose)"); Q = of("packing length")
+for n in (2000, 5000):
+    for w in ("weibull", "uniform"): [print(f"  {n} items, {w}, over {k}: {show([c[k] - c['sees bins'] for c in sorted((c for c in Q if c['items'] == n and c['home'] == w), key=lambda c: c['task'])])}") for k in ("sum of squares", "SS'")]

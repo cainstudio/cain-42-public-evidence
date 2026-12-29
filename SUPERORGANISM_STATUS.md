@@ -62,6 +62,7 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - The archive with credit had no useful effect. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - Four generations were not better than one long run. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - The gain of the published cycle 1 is smaller than that of 88% of random settings. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
+- The packing formulas lose to sum of squares and SS' on streams of 5,000 items. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - The best programs were worse than best fit in the foreign worlds, on all 60 tasks on average. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
 - 25 of 120 winners collapsed in at least one foreign world, even with the most compute. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
 - Eight separate searches were worse than one long search. ([scaling-study-2026-12-28](scaling-study-2026-12-28))
