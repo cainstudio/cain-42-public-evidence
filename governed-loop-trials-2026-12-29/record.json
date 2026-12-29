@@ -1,0 +1,54 @@
+{
+ "kind": "trial, not a campaign",
+ "approvals": "by a program with test keys",
+ "generations": [
+  {
+   "generation": 1,
+   "parent_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "program_sha256": "94d29a0c90bcb81782ec49f6a2ea97a2d4004ead0ab6fe32d4b50ec7185c4e25",
+   "gates": 386,
+   "states": [
+    "PROPOSED",
+    "AUTHORIZED",
+    "EXECUTING",
+    "COMMITTED",
+    "VERIFIED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "ADOPTED"
+   ],
+   "processor_ms": [
+    3872,
+    3809
+   ]
+  },
+  {
+   "generation": 2,
+   "parent_sha256": "94d29a0c90bcb81782ec49f6a2ea97a2d4004ead0ab6fe32d4b50ec7185c4e25",
+   "program_sha256": "a79a22e3ba2b60b65027e4efd9149fb7168ab741c31c6d86167b5f92c1950c15",
+   "gates": 365,
+   "states": [
+    "PROPOSED",
+    "AUTHORIZED",
+    "EXECUTING",
+    "COMMITTED",
+    "VERIFIED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "WITNESSED",
+    "ADOPTED"
+   ],
+   "processor_ms": [
+    4025,
+    4002
+   ]
+  }
+ ]
+}

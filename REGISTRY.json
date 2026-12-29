@@ -838,6 +838,48 @@
    "outside_replications": 0
   },
   {
+   "folder": "governed-loop-trials-2026-12-29",
+   "id": "governed-loop-trials-2026-12-29",
+   "initiative": "Directives 79 to 90",
+   "title": "The governed loop runs with a real task: two trial generations",
+   "category": "governance",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Yes, for two trial generations on one computer: 386, then 365 gates, no wrong circuit. This is no self-improvement: the search method stays the same.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "A trial with two generations, not a planned test.",
+    "A program with test keys gave the approvals, not a person.",
+    "The steps in record.json are our own record; the check covers the circuits only.",
+    "The engine and the loop are private.",
+    "The latest security repairs have not been attacked again yet.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "No advantage of several generations over one long run was shown for this search."
+   ],
+   "related": [
+    "strong-rivals-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "governed-loop-real-task",
+     "category": "governance",
+     "question": "Does the governed loop carry a real search through all its steps?",
+     "outcome": "SUPPORTED",
+     "result": "two trial generations adopted, 386 and 365 gates, no wrong circuit",
+     "file": "record.json",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "0e6e5ee6cfbbd77046163e269056f5f3ae94a328b92bfd67bed7436f4fe3eff6",
+   "outside_replications": 0
+  },
+  {
    "folder": "five-tests-no-compounding-2026-12-29",
    "id": "five-tests-no-compounding-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

@@ -1,0 +1,58 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": true,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "governed-loop-trials-2026-12-29",
+ "initiative": "Directives 79 to 90",
+ "title": "The governed loop runs with a real task: two trial generations",
+ "category": "governance",
+ "related": [
+  "strong-rivals-2026-12-29"
+ ],
+ "question": "Can a real search run so that every generation is proposed, permitted, run, checked and only then adopted?",
+ "result": "Yes, for two trial generations on one computer: 386, then 365 gates, no wrong circuit. This is no self-improvement: the search method stays the same.",
+ "raw_results": [
+  "generation_1.json",
+  "generation_2.json",
+  "record.json"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "generation 1",
+   "file": "check.txt",
+   "contains": "generation 1: 12 circuits, 386 gates, wrong circuits: 0"
+  },
+  {
+   "claim": "generation 2",
+   "file": "check.txt",
+   "contains": "generation 2: 12 circuits, 365 gates, wrong circuits: 0"
+  }
+ ],
+ "negative_findings": [
+  "No advantage of several generations over one long run was shown for this search."
+ ],
+ "limitations": [
+  "A trial with two generations, not a planned test.",
+  "A program with test keys gave the approvals, not a person.",
+  "The steps in record.json are our own record; the check covers the circuits only.",
+  "The engine and the loop are private.",
+  "The latest security repairs have not been attacked again yet.",
+  "Nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "governed-loop-real-task",
+   "category": "governance",
+   "question": "Does the governed loop carry a real search through all its steps?",
+   "outcome": "SUPPORTED",
+   "result": "two trial generations adopted, 386 and 365 gates, no wrong circuit",
+   "file": "record.json",
+   "exploratory": true
+  }
+ ]
+}
