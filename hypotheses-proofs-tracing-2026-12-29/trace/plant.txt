@@ -1,0 +1,6 @@
+12 pages, 334 numbers, traced 294 (88%)
+planted errors, 0 decimals: 242 of 248 found (98%)
+planted errors, 1 decimals: 106 of 143 found (74%)
+planted errors, 2 decimals: 467 of 572 found (82%)
+planted errors, 3 decimals: 916 of 1037 found (88%)
+planted errors, all: 1731 of 2000 found (87%)

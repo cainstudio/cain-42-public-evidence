@@ -1,0 +1,102 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "hypotheses-proofs-tracing-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "A program that tests its own hypotheses: better than plain reporting, worse than one strict search",
+ "category": "negative",
+ "related": [
+  "small-switch-and-learning-2026-12-29"
+ ],
+ "question": "Can a program write hypotheses and proofs and check them itself?",
+ "result": "Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics.",
+ "raw_results": [
+  "science/rows.jsonl",
+  "science/pool-0.jsonl",
+  "science/pool-1.jsonl",
+  "science/pool-2.jsonl",
+  "conjecture/found.json",
+  "trace/plant.txt"
+ ],
+ "reproduce": [
+  "python3 -I science/science.py report",
+  "python3 -I science/second.py",
+  "python3 -I conjecture/conjecture.py run"
+ ],
+ "claims": [
+  {
+   "claim": "fewer false findings than plain reporting",
+   "file": "science/report.txt",
+   "contains": "S1 share of false findings in points, refute - report         -7.59 (-10.66 to -4.32) below 0"
+  },
+  {
+   "claim": "fewer true findings than a strict search",
+   "file": "science/report.txt",
+   "contains": "S2 true findings per investigation, refute - strict           -0.98 (-1.17 to -0.79) below 0"
+  },
+  {
+   "claim": "proofs accepted by Lean",
+   "file": "conjecture/report.txt",
+   "contains": "Lean: exit 0, errors 0, theorems with standard axioms only 93 of 93, compiler trusted: False"
+  },
+  {
+   "claim": "planted errors found",
+   "file": "trace/plant.txt",
+   "contains": "planted errors, all: 1731 of 2000 found (87%)"
+  }
+ ],
+ "negative_findings": [
+  "Trying to refute on new data gave 0.98 fewer true findings per investigation than one strict search, and a larger share of false ones.",
+  "98 of its 134 false findings came from a flaw of our design: the general rule was not tested again.",
+  "None of the 527 number patterns was false, so the search for counterexamples had nothing to do; the forecast was wrong.",
+  "35 numbers on two of our own pages had no saved report in their folder."
+ ],
+ "limitations": [
+  "Simulated streams from one pool; investigations are not fully independent.",
+  "The form of the sentences and the proof idea come from an outside AI agent.",
+  "All proven statements are old mathematics; that plan was not committed before the run.",
+  "Tracing finds copying errors only; the 12 traced pages are not all public.",
+  "Not recursive self-improvement; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "refute-against-report",
+   "category": "closed_loop",
+   "question": "Does refuting on new data lower the share of false findings?",
+   "outcome": "SUPPORTED",
+   "result": "-7.6 [-10.7, -4.3] points",
+   "file": "science/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "refute-against-strict",
+   "category": "negative",
+   "question": "Does it give more true findings than a strict search?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.98 [-1.17, -0.79] per investigation",
+   "file": "science/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "generated-proofs",
+   "category": "closed_loop",
+   "question": "Does Lean accept the generated proofs?",
+   "outcome": "SUPPORTED",
+   "result": "93 of 93; old mathematics",
+   "file": "conjecture/found.json",
+   "exploratory": true
+  },
+  {
+   "id": "number-tracing",
+   "category": "closed_loop",
+   "question": "Does tracing find planted errors on result pages?",
+   "outcome": "DESCRIPTIVE",
+   "result": "1,731 of 2,000 found",
+   "file": "trace/plant.txt",
+   "exploratory": true
+  }
+ ]
+}

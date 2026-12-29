@@ -1,0 +1,11 @@
+one large investigation: 10 written down, 8 survived the attempt to refute them
+  KEPT    sum of squares beats careful fit when share of commonest size is at most 0.056: -2.31 points on 1037 new streams; true in the 6,000 others: True
+  KEPT    sum of squares beats best fit when share of commonest size is at most 0.056: -2.09 points on 1037 new streams; true in the 6,000 others: True
+  KEPT    sum of squares beats careful fit when different sizes is above 49: -1.79 points on 910 new streams; true in the 6,000 others: True
+  KEPT    sum of squares beats best fit when different sizes is above 25: -1.42 points on 2098 new streams; true in the 6,000 others: True
+  KEPT    worst fit beats sum of squares when share of commonest size is above 0.244: -7.75 points on 300 new streams; true in the 6,000 others: True
+  KEPT    worst fit beats sum of squares when different sizes is at most 14: -5.67 points on 599 new streams; true in the 6,000 others: True
+  KEPT    careful fit beats best fit when spread is at most 3.6227: -0.09 points on 278 new streams; true in the 6,000 others: True
+  KEPT    worst fit beats sum of squares when spread is at most 3.6227: -3.01 points on 278 new streams; true in the 6,000 others: True
+  REFUTED careful fit beats best fit when share over 33 is at most 0.08: -0.03 points on 347 new streams; true in the 6,000 others: True
+  REFUTED careful fit beats best fit when share over 50 is at most 0.104: -0.04 points on 1522 new streams; true in the 6,000 others: True

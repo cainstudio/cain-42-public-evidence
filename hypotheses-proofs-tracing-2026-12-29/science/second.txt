@@ -1,0 +1,6 @@
+truth decided differently: 0
+overall waste of the four rules in the 6,000 other streams: [7.61, 13.991, 8.671, 7.961]
+search and report: 2564 findings, false 17.9%, true per investigation 7.02; {'true': 2105, 'not an exception: A is better overall too': 60, 'false under the condition': 399}
+strict search: 1540 findings, false 5.3%, true per investigation 4.86; {'true': 1459, 'not an exception: A is better overall too': 29, 'false under the condition': 52}
+try to refute: 1300 findings, false 10.3%, true per investigation 3.89; {'true': 1166, 'not an exception: A is better overall too': 98, 'false under the condition': 36}
+packing results made again with other code: 80 of 80 equal
