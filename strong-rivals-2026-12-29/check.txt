@@ -1,0 +1,50 @@
+1. Textbook method against ours, new problems solved, of 100
+two-abilities-2026-12-29: 45 worlds, diagram 86.4, ours 54.2, diagram better in 45
+   layout 2x4: 98.2 against 78.2
+   layout 3x3: 78.8 against 40.0
+   layout 4x2: 82.3 against 44.3
+compounding-45-worlds-2026-12-29: 45 worlds, diagram 87.1, ours 53.7, diagram better in 45
+   layout 2x4: 98.2 against 77.3
+   layout 3x3: 81.2 against 42.2
+   layout 4x2: 82.0 against 41.7
+2. Gates in twelve circuits, fewer is better
+nine generations: 386 365 345 336 326 321 318 315 314
+seed 11: five generations 332, one run with the same work 339
+seed 12: five generations 326, one run with the same work 328
+seed 13: five generations 328, one run with the same work 324
+generations better in 2 of 3, mean 328.7 against 330.3
+3. Planning, chances known, 60 projects, share of the possible money
+   best possible: 100.0
+   best fixed list: 90.7
+   established rule: 92.7
+   established rule, learning during the project: 94.0
+   one step look-ahead over that rule (rollout): 99.3
+4. Planning, chances learned, 70 projects, share of the possible money
+   same: knows the chances: 100.0
+   same: told the old chances: 100.0
+   same: 5 past projects, each job by itself: 96.1
+   same: 5 past projects, finds conditions: 98.1
+   same: 30 past projects, each job by itself: 97.5
+   same: 30 past projects, finds conditions: 99.1
+   same: simple rule, 30 past projects: 95.3
+   changed: knows the change: 100.0
+   changed: told the old chances: 96.7
+   changed: 5 past projects, each job by itself: 87.6
+   changed: 5 past projects, finds conditions: 90.3
+   changed: 30 past projects, each job by itself: 88.9
+   changed: 30 past projects, finds conditions: 92.9
+   changed: simple rule, 30 past projects: 79.4
+5. Twelve projects in a row, 58 development worlds, share of the possible money, five kinds of world count equally
+   older projects count less: 98.0
+   published change detection: 98.0
+   learns from everything: 98.0
+   older observations of a job count less: 98.0
+   ours: notices slower or faster: 97.8
+   always cautious: 97.8
+   ours, also for single jobs: 97.6
+   keeps the old knowledge: 97.5
+   last projects only: 97.4
+   last observations of a job only: 96.9
+   mixes five windows: 96.8
+   two changes: ours 85.1, published change detection 96.5
+   there and back: ours 95.5, published change detection 96.6

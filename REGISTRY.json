@@ -143,6 +143,80 @@
    "outside_replications": 0
   },
   {
+   "folder": "strong-rivals-2026-12-29",
+   "id": "strong-rivals-2026-12-29",
+   "initiative": "Directives 80, 81 and 88",
+   "title": "Our methods against strong rivals: three first looks",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "A textbook method solves 86.4 and 87.1 of 100 of our circuit problems, our best 54.2 and 53.7. Five generations are not shown to beat one run with the same work. Our planner is not better than textbook ways of dealing with change.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Nothing here was planned beforehand; all of it is exploratory.",
+    "Made-up problems of our own.",
+    "The counted steps of the decision diagram leave out its bookkeeping.",
+    "Generations: three seeds only.",
+    "Generations and planning have not been checked by a second session.",
+    "The programs are not published; the check covers the arithmetic only.",
+    "Checked inside the same project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "A decision diagram solves more of our circuit problems than our best method in 90 of 90 worlds.",
+    "Five generations are not shown to beat one run with the same work.",
+    "With known chances a textbook look-ahead leaves almost no room for better planning.",
+    "Our planner that notices change is not better than tuned textbook methods, and clearly worse when the world changes twice."
+   ],
+   "related": [
+    "two-abilities-2026-12-29",
+    "compounding-45-worlds-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "rivals-textbook",
+     "category": "negative",
+     "question": "Does our best method solve more circuit problems than a textbook method?",
+     "outcome": "CONTRADICTED",
+     "result": "86.4 against 54.2 and 87.1 against 53.7 of 100, textbook method better in 90 of 90 worlds",
+     "file": "textbook.csv",
+     "exploratory": true
+    },
+    {
+     "id": "rivals-generations",
+     "category": "negative",
+     "question": "Do five generations make smaller circuits than one run with the same work?",
+     "outcome": "NOT_SHOWN",
+     "result": "mean 328.7 against 330.3 gates, three seeds",
+     "file": "generations.csv",
+     "exploratory": true
+    },
+    {
+     "id": "rivals-planning-room",
+     "category": "first_order",
+     "question": "Is there room for better planning when the chances are known?",
+     "outcome": "NOT_SHOWN",
+     "result": "textbook look-ahead reaches 99.3% of the possible money",
+     "file": "planning_known.csv",
+     "exploratory": true
+    },
+    {
+     "id": "rivals-planner",
+     "category": "negative",
+     "question": "Is our planner that notices change better than textbook methods over twelve projects?",
+     "outcome": "NOT_SHOWN",
+     "result": "97.8% against 98.0% of the possible money, 58 development worlds",
+     "file": "planning_series.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "b9f6fbac32204bd4f12e04bdaff9e4b94b63dd35262928f694800ce1f1c0f91a",
+   "outside_replications": 0
+  },
+  {
    "folder": "small-switch-and-learning-2026-12-29",
    "id": "small-switch-and-learning-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

@@ -1,0 +1,28 @@
+way,seed,work in units of one generation,gates in all twelve circuits
+nine generations,5,1,386
+nine generations,5,2,365
+nine generations,5,3,345
+nine generations,5,4,336
+nine generations,5,5,326
+nine generations,5,6,321
+nine generations,5,7,318
+nine generations,5,8,315
+nine generations,5,9,314
+five generations,11,1,378
+five generations,11,2,363
+five generations,11,3,350
+five generations,11,4,338
+five generations,11,5,332
+one run with the work of five,11,5,339
+five generations,12,1,371
+five generations,12,2,349
+five generations,12,3,337
+five generations,12,4,329
+five generations,12,5,326
+one run with the work of five,12,5,328
+five generations,13,1,381
+five generations,13,2,363
+five generations,13,3,352
+five generations,13,4,334
+five generations,13,5,328
+one run with the work of five,13,5,324
