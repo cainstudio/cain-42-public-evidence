@@ -16,7 +16,7 @@ Numbers are cost ratios with 98.75% intervals; below 1 is cheaper. Test 2 was ma
 ## Limits
 - One type of problem, five methods. Cost is **counted steps** times a fixed time per step, not a stopwatch; it assumes that a stopped method can go on later. The effort of designing (3,000 trials per design) and of looking at a problem is not counted.
 - Problems that no method solved within 50 ms are left out for every rival: 321 of 3,680 in test 1, 96 of 1,280 in test 2.
-- Schedules of solvers and choosing by nearest neighbours are known ideas. **No claim of novelty**; no full literature search was done. The greedy rival is our own version of a published method (Streeter and Golovin).
+- Schedules of solvers and choosing by nearest neighbours are known ideas. **No claim of novelty:** evolving such schedules has been known since at least 1999 ([Stenz and Wolf](https://cdn.aaai.org/FLAIRS/1999/FLAIRS99-062.pdf), for theorem provers); ours is a variant for another kind of problem. No full literature search was done. The greedy rival is our own version of a published method (Streeter and Golovin).
 - An AI agent wrote the programs, the plans and the new kinds of problems. CAIN-42 has no language model inside.
 - **This is not self-improvement:** the designer does not change itself.
 - The finished designs are here; the program that evolved them is not, so the search itself cannot be repeated from this folder. The frozen lists name it and a few other files that are not here.
