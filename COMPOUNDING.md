@@ -1,7 +1,7 @@
 # CAIN-42 Compounding Intelligence: Evidence Center
 What we mean by compounding, what the experiments show, and where to check it. Written 29 December 2026.
 
-**In 45 simulated worlds, knowledge built on earlier knowledge beat knowledge handed over once, with an equal count of computing steps. Second-order self-improvement: not established.**
+**In 45 simulated worlds, knowledge built on earlier knowledge beat knowledge handed over once, with an equal count of computing steps. A rival with 35% more computing did just as well on new problems. Second-order self-improvement: not established.**
 
 ## Eight different claims
 | | Claim | Status | Evidence |
@@ -9,13 +9,13 @@ What we mean by compounding, what the experiments show, and where to check it. W
 | A | Capabilities can be combined | shown on synthetic tasks | [five-generation run](https://github.com/cainstudio/cainstudio/blob/main/SCIENTISTS.md#one-closed-loop-step-by-step) |
 | B | Single improvements help | **shown**: 477 of 3,024 scored generations improved on tasks kept aside | [generation history](generation-history-2026-12-28/README.md) |
 | C | Two abilities together give more than the sum of their gains | **not established**; planned test running | no result yet |
-| D | Knowledge builds on knowledge (**CAIN-74-C001**) | **supported in one kind of simulated world**, internal | [45 worlds](compounding-45-worlds-2026-12-29/README.md) |
+| D | Knowledge builds on knowledge (**CAIN-74-C001**) | **partly supported** in one kind of simulated world, internal; not separated from processor time on new problems | [45 worlds](compounding-45-worlds-2026-12-29/README.md) |
 | E | Ways of improving can be selected or changed | narrow results, good and bad | [B5 to B7](rule-search-2026-12-18/README.md), [five tests](five-tests-no-compounding-2026-12-29/README.md) |
 | F | Second-order: a changed improver beats the original on unseen problems at equal computing | **not established in general**; one step supported in one small test (E172), not in others | [second-order evidence](SECOND_ORDER.md) |
 | G | Gains compound over generations | **not established, evidence against**: chance of a further improvement falls from 48% to 5% | [generation history](generation-history-2026-12-28/README.md) |
 | H | Others have repeated it | **0 independent replications** | open call below |
 
-**D and G do not contradict each other.** D asks whether stored knowledge helps later learning more when it is passed on after every round. G asks whether a system keeps producing new improvements. It has not, so far.
+**D was weakened on 29 December 2026** by its second control: building on knowledge was worth as much as 35% more computing, not more. **D and G do not contradict each other.** D asks whether stored knowledge helps later learning more when it is passed on after every round. G asks whether a system keeps producing new improvements. It has not, so far.
 
 ## The 45-world test
 | | |
@@ -24,7 +24,7 @@ What we mean by compounding, what the experiments show, and where to check it. W
 | Problems | logic circuits; 150 learning and 40 exam problems in each of 45 worlds |
 | Plan | [locked before the first world](compounding-45-worlds-2026-12-29/PLAN.md); proof of the order is only our own records |
 | Main result | **53.7 against 50.6 of 100 exam problems, +3.2** (99% interval 0.7 to 5.6); 29 worlds better, 5 equal, 11 worse |
-| Computing | same counted number of gate evaluations. **Processor time was not equal:** in three measured worlds growing knowledge used 4 to 34% more than its closest rival. A second control gives that rival 35% more computing; it is still running |
+| Computing | same counted number of gate evaluations. **Processor time was not equal:** in three measured worlds growing knowledge used 4 to 34% more than its closest rival. **With 35% more computing the rival does just as well on new problems: 0.0 points (-2.5 to +2.6).** Growing knowledge still solves 9.2 points more learning problems |
 | Control, added after the result | rivals got the same six rounds: **+3.7** (1.4 to 6.1). The growing knowledge explains the win, not the schedule |
 | Limits | small gain; not equally clear in every layout; new solutions per round shrink from the third round on; one kind of problem, built so that problems share parts |
 | Data | [all scores, control and check program](compounding-45-worlds-2026-12-29/README.md) |

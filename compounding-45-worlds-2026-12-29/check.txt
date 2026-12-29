@@ -11,5 +11,9 @@ OK   K1 growing minus handed over once, exam      +3.67 points [+1.37, +6.06] {'
 OK   K2 growing minus handed over once, learning +17.64 points [+15.46, +19.83] {'2x4': 20.1, '3x3': 15.6, '4x2': 17.3} better/equal/worse 45 0 0
 OK   K3 growing minus nothing handed over, exam     +11.33 points [+8.48, +14.22] {'2x4': 8.5, '3x3': 12.5, '4x2': 13.0} better/equal/worse 40 3 2
 OK   K4 growing minus nothing handed over, learning +37.14 points [+34.98, +39.30] {'2x4': 52.4, '3x3': 28.7, '4x2': 30.4} better/equal/worse 45 0 0
+Control for processor time: one hand-over at half time with 35% more computing
+OK   H1 growing minus the rival with more computing, exam      -0.00 points [-2.49, +2.56] {'2x4': -1.5, '3x3': 2.5, '4x2': -1.0} better/equal/worse 16 12 17 NOT above zero
+OK   H2 growing minus the rival with more computing, learning  +9.19 points [+6.85, +11.52] {'2x4': 9.5, '3x3': 10.1, '4x2': 7.9} better/equal/worse 41 0 4 
+processor seconds in 6 worlds: growing 194, the rival with more computing 243
 growing, learning problems solved after each round: [12.6, 38.1, 56.7, 69.2, 77.5, 83.2]
 All numbers follow from the table.

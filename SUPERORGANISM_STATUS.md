@@ -106,6 +106,7 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - More varied experience was not shown to help. ([designed-schedules-2026-12-29](designed-schedules-2026-12-29))
 - Inputs that look important were not shown to be the ones that matter. ([designed-schedules-2026-12-29](designed-schedules-2026-12-29))
 - On two of eight kinds the fixed rule was slightly better than the designed schedules. ([designed-schedules-2026-12-29](designed-schedules-2026-12-29))
+- A rival with 35% more computing did as well on new problems: 0.0 points [-2.5, +2.6]. ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
 - The planned tests mixed knowledge with the schedule of attempts; a control had to be added after the result. ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
 - New solutions per round shrink after the second round: growth does not speed up. ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
 - In worlds with two 4-bit numbers growing knowledge was not ahead of the half-time hand-over on the exam (-0.2 points). ([compounding-45-worlds-2026-12-29](compounding-45-worlds-2026-12-29))
