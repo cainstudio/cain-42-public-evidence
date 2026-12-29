@@ -1,0 +1,18 @@
+rows 28000 repeated 0 | moves without permit 0 refused 264489
+known kind 1000 worlds, 14 ways
+A1 +0.0158 (+0.0103 to +0.0212) worlds 1000: SUPPORTED
+A2 -0.1501 (-0.1608 to -0.1393) worlds 1000: SUPPORTED
+A3 +0.4817 (+0.4634 to +0.5000) worlds 1000: SUPPORTED
+A4 +0.1131 (+0.0962 to +0.1300) worlds 1000: SUPPORTED
+A5 +0.0247 (+0.0164 to +0.0330) worlds 1000: SUPPORTED
+A6 +0.0130 (-0.0137 to +0.0398) worlds 1000: NOT SHOWN
+A7 +0.0444 (+0.0259 to +0.0628) worlds 347: SUPPORTED
+other kind 1000 worlds, 14 ways
+A1 +0.0382 (+0.0311 to +0.0452) worlds 1000: SUPPORTED
+A2 -0.0688 (-0.0787 to -0.0589) worlds 1000: SUPPORTED
+A3 +0.2036 (+0.1844 to +0.2227) worlds 1000: SUPPORTED
+A4 +0.0462 (+0.0309 to +0.0615) worlds 1000: SUPPORTED
+A5 +0.0200 (+0.0094 to +0.0307) worlds 1000: SUPPORTED
+A6 +0.0320 (+0.0021 to +0.0618) worlds 1000: SUPPORTED
+A7 -0.0108 (-0.0327 to +0.0111) worlds 318: NOT SHOWN
+Repeat: worlds 0-59 and 940-999, same source, -O3 -march=native: all 3360 rows equal except processor time. With -O2 59 rows differ slightly (rounding), so outsiders need not get the same digits.

@@ -22,7 +22,7 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
-## New on 29 December 2026: all results on one scoreboard, and eight new packages
+## New on 29 December 2026: all results on one scoreboard, and new packages
 - **[Scoreboard by dimension](SCOREBOARD_BY_DIMENSION.md):** what is supported, not shown and contradicted, for twelve questions from capability to governance. There is no total score, so a good row cannot hide a bad one.
 - **[The governed loop runs with a real task](governed-loop-trials-2026-12-29):** two trial generations were proposed, permitted, run, checked and only then adopted: 386, then 365 gates, no wrong circuit. **This shows that the parts work together, not self-improvement.** A program gave the permissions, not a person.
 - **[What stands behind our five-generation claims](foundation-audit-2026-12-29):** an internal audit. RSI-X has never improved five times in a row; its best line has 3 of 5 steps. One small separate study improved six times, by choosing from changes that people had written.
@@ -33,6 +33,9 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **[Which answers are worth checking?](which-answers-to-check-2026-12-29)** Choosing checks well helped for flights and not for stocks, so none of three claims is supported.
 - **[Does the AI agent know how sure it can be?](forecasts-against-outcomes-2026-12-29)** 54 forecasts from our plans against their outcomes, exploratory: good on made-up problems, far too sure about tests on real records (none of 9 was won).
 - **[Does our AI critic find planted errors?](self-critic-test-2026-12-29)** Yes, all 24 in 80 made-up studies, and it rejected no good one. But a simple fixed program did the same, so no advantage of the AI critic is shown.
+- **[Which part of an acting agent helps?](agent-in-a-grid-world-2026-12-29)** In a made-up grid world, planning again after every step helped most, a textbook idea. Three agents that share were not shown to beat one with the same experience in the normal worlds, and barely did in the harder ones.
+- **[Does it pay to see which advisers err together?](advisers-with-common-errors-2026-12-29)** Yes, a little: 0.02 and 0.01 points per question over the best usual method. The advisers are programs, not people.
+- **[A queue of jobs with unknown running times](job-queue-unknown-times-2026-12-29):** our elaborate rule lost, by a little, to a simple textbook rule that needs a fifth of the processor time.
 - **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
 
 *Still running, no result yet:* trials on whether the top level should stay fixed or be replaced by its own product.
@@ -125,6 +128,7 @@ Most packages need only Python 3.10 or newer. These need more:
 |---|---|
 | [scaling](scaling-study-2026-12-28), [improver lines](improver-lines-2026-12-28), [feedback](feedback-study-2026-12-28) and [archive](archive-study-2026-12-28) studies | numpy, scipy and the C compiler gcc |
 | [when to stop an exam](when-to-stop-an-exam-2026-12-29) | numpy, scipy |
+| the second counts and new rows of [the acting agent](agent-in-a-grid-world-2026-12-29), [the advisers](advisers-with-common-errors-2026-12-29) and [the job queue](job-queue-unknown-times-2026-12-29) | numpy, scipy; gcc for the first and third |
 | [small switch and learning](small-switch-and-learning-2026-12-29) | gcc |
 | [hypotheses, proofs, tracing](hypotheses-proofs-tracing-2026-12-29) | gcc; Lean for the proofs |
 | [packing proofs](packing-proofs-lean-2026-12-29) | bash, Lean |

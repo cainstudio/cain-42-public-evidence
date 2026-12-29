@@ -1,0 +1,82 @@
+4 files as locked before the seed was drawn
+48000 raw rows in 4 files, unchanged
+
+KNOWN KIND: share of value delivered in time
+C1 learned times minus times as the sender says them                                     +0.0004 (-0.0029 to +0.0037) n 1000 NOT SHOWN
+C2 also learns how fast each machine is                                                  -0.0004 (-0.0036 to +0.0028) n 1000 NOT SHOWN
+C3 weighs the chance to be in time, minus the textbook rule                              +0.0058 (+0.0028 to +0.0088) n 1000 SUPPORTED
+C4 keeps the big machine free for big jobs                                               +0.0024 (-0.0006 to +0.0054) n 1000 NOT SHOWN
+C5 may swap a running job for a better one, minus the same rule without                  +0.0460 (+0.0417 to +0.0504) n 1000 SUPPORTED
+C6 the elaborate way (chance, big machine, swaps) minus the textbook rule with swaps     -0.0039 (-0.0063 to -0.0016) n 1000 CONTRADICTED
+  beside, without a verdict of the plan:
+  learner that uses stopped jobs minus one that sees finished jobs only: value           -0.0010 (-0.0034 to +0.0014) n 1000 NOT SHOWN
+  the same with swaps                                                                    +0.0008 (-0.0014 to +0.0030) n 1000 NOT SHOWN
+  the same: how often the 80% range holds, all started jobs                              +0.0182 (+0.0141 to +0.0223) n 1000 SUPPORTED
+  share of machine time wasted: with swaps minus without (less = better)                 +0.1205 (+0.1132 to +0.1279) n 1000 CONTRADICTED
+  processor time, seconds (the simulation is in both): elaborate minus textbook with swaps (less = better) +0.0046 (+0.0044 to +0.0047) n 1000 CONTRADICTED
+  processor time, seconds: textbook with swaps minus first come (less = better)          +0.0009 (+0.0009 to +0.0009) n 1000 CONTRADICTED
+  full knowledge minus textbook with swaps                                               +0.0442 (+0.0415 to +0.0469) n 1000 SUPPORTED
+  chance                         value 0.436 wasted 0.59 machine time 907 time to finish 40.4 whole run 0.17 ms 80% range holds 0.83
+  first come                     value 0.330 wasted 0.66 machine time 901 time to finish 39.2 whole run 0.13 ms 80% range holds 0.83
+  earliest deadline              value 0.440 wasted 0.67 machine time 899 time to finish 26.1 whole run 0.13 ms 80% range holds 0.83
+  shortest as said               value 0.680 wasted 0.53 machine time 899 time to finish 20.0 whole run 0.21 ms 80% range holds 0.83
+  first come, stops late         value 0.556 wasted 0.26 machine time 628 time to finish 9.5 whole run 0.09 ms 80% range holds 0.84
+  earliest deadline, stops late  value 0.730 wasted 0.31 machine time 660 time to finish 7.1 whole run 0.11 ms 80% range holds 0.83
+  value per time as said         value 0.761 wasted 0.22 machine time 639 time to finish 6.6 whole run 0.13 ms 80% range holds 0.84
+  value per time learned         value 0.767 wasted 0.23 machine time 640 time to finish 6.6 whole run 0.13 ms 80% range holds 0.84
+  textbook ATC as said           value 0.771 wasted 0.25 machine time 651 time to finish 6.9 whole run 0.17 ms 80% range holds 0.84
+  textbook ATC learned           value 0.772 wasted 0.23 machine time 647 time to finish 6.8 whole run 0.15 ms 80% range holds 0.83
+  S2 learns machines too         value 0.772 wasted 0.24 machine time 649 time to finish 6.9 whole run 0.15 ms 80% range holds 0.84
+  S3 weighs the chance           value 0.777 wasted 0.24 machine time 650 time to finish 6.8 whole run 0.47 ms 80% range holds 0.84
+  S4 keeps big machine free      value 0.780 wasted 0.24 machine time 651 time to finish 6.9 whole run 0.48 ms 80% range holds 0.84
+  S5 stops the hopeless          value 0.823 wasted 0.36 machine time 683 time to finish 5.8 whole run 5.55 ms 80% range holds 0.84
+  ATC, cautious times            value 0.777 wasted 0.24 machine time 649 time to finish 6.8 whole run 0.15 ms 80% range holds 0.84
+  ATC, gives up slow jobs        value 0.771 wasted 0.24 machine time 649 time to finish 6.9 whole run 0.25 ms 80% range holds 0.84
+  ATC, keeps big free, gives up  value 0.779 wasted 0.24 machine time 650 time to finish 6.8 whole run 0.26 ms 80% range holds 0.84
+  ATC, switches jobs             value 0.818 wasted 0.36 machine time 686 time to finish 6.1 whole run 1.01 ms 80% range holds 0.83
+  ATC, all of it                 value 0.827 wasted 0.35 machine time 683 time to finish 5.9 whole run 0.99 ms 80% range holds 0.83
+  ATC, finished only             value 0.773 wasted 0.24 machine time 649 time to finish 6.8 whole run 0.14 ms 80% range holds 0.81
+  all of it, finished only       value 0.826 wasted 0.33 machine time 681 time to finish 5.8 whole run 0.97 ms 80% range holds 0.81
+  told the times                 value 0.820 wasted 0.05 machine time 608 time to finish 7.1 whole run 0.15 ms 80% range holds 0.85
+  told the times, swaps          value 0.864 wasted 0.26 machine time 643 time to finish 5.9 whole run 0.99 ms 80% range holds 0.84
+  full plan                      value 0.871 wasted 0.24 machine time 633 time to finish 5.5 whole run 0.46 ms 80% range holds 0.83
+
+OTHER KIND, settings unchanged: share of value delivered in time
+C1 learned times minus times as the sender says them                                     -0.0051 (-0.0087 to -0.0015) n 1000 CONTRADICTED
+C2 also learns how fast each machine is                                                  +0.0009 (-0.0027 to +0.0045) n 1000 NOT SHOWN
+C3 weighs the chance to be in time, minus the textbook rule                              +0.0096 (+0.0062 to +0.0131) n 1000 SUPPORTED
+C4 keeps the big machine free for big jobs                                               +0.0031 (+0.0002 to +0.0061) n 1000 SUPPORTED
+C5 may swap a running job for a better one, minus the same rule without                  +0.0414 (+0.0370 to +0.0458) n 1000 SUPPORTED
+C6 the elaborate way (chance, big machine, swaps) minus the textbook rule with swaps     -0.0027 (-0.0054 to +0.0000) n 1000 NOT SHOWN
+  beside, without a verdict of the plan:
+  learner that uses stopped jobs minus one that sees finished jobs only: value           -0.0032 (-0.0061 to -0.0003) n 1000 CONTRADICTED
+  the same with swaps                                                                    +0.0047 (+0.0019 to +0.0075) n 1000 SUPPORTED
+  the same: how often the 80% range holds, all started jobs                              +0.0361 (+0.0318 to +0.0405) n 1000 SUPPORTED
+  share of machine time wasted: with swaps minus without (less = better)                 +0.0795 (+0.0721 to +0.0870) n 1000 CONTRADICTED
+  processor time, seconds (the simulation is in both): elaborate minus textbook with swaps (less = better) +0.0058 (+0.0057 to +0.0060) n 1000 CONTRADICTED
+  processor time, seconds: textbook with swaps minus first come (less = better)          +0.0012 (+0.0011 to +0.0012) n 1000 CONTRADICTED
+  full knowledge minus textbook with swaps                                               +0.0705 (+0.0673 to +0.0738) n 1000 SUPPORTED
+  chance                         value 0.316 wasted 0.75 machine time 1051 time to finish 64.0 whole run 0.19 ms 80% range holds 0.78
+  first come                     value 0.226 wasted 0.80 machine time 1043 time to finish 64.4 whole run 0.15 ms 80% range holds 0.78
+  earliest deadline              value 0.297 wasted 0.82 machine time 1030 time to finish 43.2 whole run 0.15 ms 80% range holds 0.78
+  shortest as said               value 0.556 wasted 0.71 machine time 1025 time to finish 31.3 whole run 0.30 ms 80% range holds 0.78
+  first come, stops late         value 0.415 wasted 0.38 machine time 565 time to finish 10.7 whole run 0.09 ms 80% range holds 0.79
+  earliest deadline, stops late  value 0.613 wasted 0.43 machine time 597 time to finish 7.2 whole run 0.13 ms 80% range holds 0.78
+  value per time as said         value 0.674 wasted 0.33 machine time 580 time to finish 6.6 whole run 0.15 ms 80% range holds 0.79
+  value per time learned         value 0.678 wasted 0.33 machine time 580 time to finish 6.6 whole run 0.14 ms 80% range holds 0.79
+  textbook ATC as said           value 0.685 wasted 0.36 machine time 591 time to finish 6.9 whole run 0.20 ms 80% range holds 0.79
+  textbook ATC learned           value 0.680 wasted 0.34 machine time 587 time to finish 6.9 whole run 0.18 ms 80% range holds 0.78
+  S2 learns machines too         value 0.681 wasted 0.34 machine time 588 time to finish 6.9 whole run 0.18 ms 80% range holds 0.79
+  S3 weighs the chance           value 0.690 wasted 0.35 machine time 591 time to finish 6.8 whole run 0.66 ms 80% range holds 0.79
+  S4 keeps big machine free      value 0.694 wasted 0.35 machine time 593 time to finish 6.8 whole run 0.66 ms 80% range holds 0.79
+  S5 stops the hopeless          value 0.731 wasted 0.42 machine time 608 time to finish 5.8 whole run 7.05 ms 80% range holds 0.79
+  ATC, cautious times            value 0.690 wasted 0.35 machine time 589 time to finish 6.8 whole run 0.17 ms 80% range holds 0.79
+  ATC, gives up slow jobs        value 0.681 wasted 0.34 machine time 588 time to finish 6.9 whole run 0.27 ms 80% range holds 0.79
+  ATC, keeps big free, gives up  value 0.691 wasted 0.35 machine time 590 time to finish 6.8 whole run 0.28 ms 80% range holds 0.79
+  ATC, switches jobs             value 0.722 wasted 0.42 machine time 607 time to finish 6.0 whole run 1.24 ms 80% range holds 0.79
+  ATC, all of it                 value 0.733 wasted 0.41 machine time 607 time to finish 5.9 whole run 1.24 ms 80% range holds 0.78
+  ATC, finished only             value 0.683 wasted 0.34 machine time 589 time to finish 6.8 whole run 0.17 ms 80% range holds 0.74
+  all of it, finished only       value 0.729 wasted 0.40 machine time 606 time to finish 6.0 whole run 1.23 ms 80% range holds 0.75
+  told the times                 value 0.760 wasted 0.09 machine time 537 time to finish 7.3 whole run 0.17 ms 80% range holds 0.81
+  told the times, swaps          value 0.800 wasted 0.26 machine time 556 time to finish 6.0 whole run 1.15 ms 80% range holds 0.82
+  full plan                      value 0.804 wasted 0.24 machine time 548 time to finish 5.5 whole run 0.48 ms 80% range holds 0.81

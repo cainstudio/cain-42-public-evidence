@@ -17,6 +17,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
 | [Missions that survive crashes: nothing irreversible twice, at the price of asking a person](missions-that-survive-crashes-2026-12-29) | 2026-12-29 | verification | REPRODUCIBLE | Yes in simulation: 0 of 20,000 missions with planned faults, and no false finish. It asked a person in 43.9% of them. The usual way, saving progress, repeated something irreversible in 36.8%. |
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
+| [A queue of jobs with unknown running times: our elaborate rule lost to a simple one](job-queue-unknown-times-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. The textbook rule that may swap running jobs did slightly better (0.827 against 0.823 of the value in time) with about a fifth of the processor time. Swapping itself helped (+0.046 and +0.041) but wastes more machine time. Simulation only. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
 | [The governed loop runs with a real task: two trial generations](governed-loop-trials-2026-12-29) | 2026-12-29 | governance, exploratory | REPRODUCIBLE | Yes, for two trial generations on one computer: 386, then 365 gates, no wrong circuit. This is no self-improvement: the search method stays the same. |
 | [What stands behind our five-generation claims: an internal audit](foundation-audit-2026-12-29) | 2026-12-29 | verification, exploratory | PARTIAL | RSI-X never improved five times in a row (at most 3 of 5). One small separate study, E181, did so six times by choosing from ready-made changes. Second-order improvement and compounding are not established. |
@@ -29,6 +30,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Coordinating, remembering, inheriting: four tests, mostly without the gain we hoped for](coordination-and-memory-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Methods help each other when they hand solutions on. An adapting coordinator, a memory of earlier problems and four generations are not shown to beat a good single method, a mixed-up memory and one long run. |
 | [Knowledge built on earlier knowledge beats knowledge handed over once, in 45 simulated worlds](compounding-45-worlds-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | With an equal count of steps all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]. Against a rival with 35% more computing the exam win is gone: 0.0 points [-2.5, +2.6]; more learning problems were still solved. The exam win is not separated from processor time. Not second-order improvement. |
 | [Watching is not enough: causal methods against known answers](causal-methods-known-truth-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction). |
+| [One agent that senses, plans, acts and learns: which part helps?](agent-in-a-grid-world-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Planning again after every step helped most (+0.48 and +0.20 points per mission), learning the ground less (+0.11 and +0.05). Three rovers that share were not shown to beat one rover with the same experience in the known kind of world. Textbook methods, simulation only. |
+| [Seven advisers of unequal quality: does it pay to see who errs together?](advisers-with-common-errors-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes, by a small margin: +0.019 and +0.013 points per question over the best usual method, in made-up worlds that contain such common errors. Also using stated sureness made it worse. No people and no language model took part. |
 | [What does more compute buy?](scaling-study-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | More compute helped on all 60 tasks at home, by less each time. The results did not carry over: worse than a simple rule in foreign worlds. |
 | [Whose rule for choosing parents finds better formulas?](parent-rule-recheck-2026-12-28) | 2026-12-28 | evolution | REPRODUCIBLE | QUALIFIED: better than four such rules on one packing task chosen by CAIN; simple greedy search did as well. Rules only, not the whole systems, no language model. |
 | [Does the improver itself get better? Twelve lines](improver-lines-2026-12-28) | 2026-12-28 | second order | REPRODUCIBLE | Not shown: small gains that could be chance after correction; doubling the compute helped more than four times as much. |
@@ -96,6 +99,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does it need true information about its stream? | closed loop | **SUPPORTED** | -0.54 [-0.94, -0.15], second set -0.49 [-0.83, -0.15] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Is random mixing of two rules better than best fit? | negative | **NOT SHOWN** | +0.31 [-0.38, +1.00] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
 | Does a cheap version beat best fit? | negative | **NOT SHOWN** | -0.15 [-0.31, +0.01] | [rows.jsonl](look-ahead-packing-2026-12-29/original/rows.jsonl) |
+| Do learned running times beat the times senders state? | first order | **NOT SHOWN** | +0.000 in the known kind; -0.005 in the other kind, contradicted there | [rows-0.txt.gz](job-queue-unknown-times-2026-12-29/rows-0.txt.gz) |
+| Does learning the speed of each machine help? | first order | **NOT SHOWN** | -0.000 and +0.001 of the value in time | [rows-0.txt.gz](job-queue-unknown-times-2026-12-29/rows-0.txt.gz) |
+| Does weighing the chance to be in time beat the textbook rule? | first order | **SUPPORTED** | +0.006 and +0.010 of the value in time, too small to matter by the plan | [rows-0.txt.gz](job-queue-unknown-times-2026-12-29/rows-0.txt.gz) |
+| Does keeping the big machine free help? | first order | **NOT SHOWN** | +0.002 in the known kind; +0.003 in the other kind, supported there but too small to matter | [rows-0.txt.gz](job-queue-unknown-times-2026-12-29/rows-0.txt.gz) |
+| Does swapping a running job for a better one help? | first order | **SUPPORTED** | +0.046 and +0.041 of the value in time, with more machine time wasted | [rows-0.txt.gz](job-queue-unknown-times-2026-12-29/rows-0.txt.gz) |
+| Does our elaborate rule beat the textbook rule with swaps? | first order | **CONTRADICTED** | -0.004 (-0.006 to -0.002) in the known kind; -0.003 (-0.005 to 0.000) in the other, not shown | [rows-0.txt.gz](job-queue-unknown-times-2026-12-29/rows-0.txt.gz) |
 | Does refuting on new data lower the share of false findings? | closed loop | **SUPPORTED** | -7.6 [-10.7, -4.3] points | [rows.jsonl](hypotheses-proofs-tracing-2026-12-29/science/rows.jsonl) |
 | Does it give more true findings than a strict search? | negative | **CONTRADICTED** | -0.98 [-1.17, -0.79] per investigation | [rows.jsonl](hypotheses-proofs-tracing-2026-12-29/science/rows.jsonl) |
 | Does Lean accept the generated proofs? | closed loop, exploratory | **SUPPORTED** | 93 of 93; old mathematics | [found.json](hypotheses-proofs-tracing-2026-12-29/conjecture/found.json) |
@@ -158,6 +167,20 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does an experiment make fewer false causal claims than prediction? | benchmark | **SUPPORTED** | -61.5 points [-63.4, -59.6] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Does an experiment find more true causes than PC? | benchmark | **SUPPORTED** | +48.3 points [+41.6, +55.1] | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
 | Do hidden causes make PC worse? | benchmark | **SUPPORTED** | +19.2 points [+3.7, +35.6] false claims | [rows.jsonl](causal-methods-known-truth-2026-12-29/rows.jsonl) |
+| Does learning which sensor to trust find the position more often? | closed loop | **SUPPORTED** | +0.016 and +0.038 of the readings | [rows-0.txt.gz](agent-in-a-grid-world-2026-12-29/rows-0.txt.gz) |
+| Does learning each kind of ground make outcomes less surprising? | closed loop | **SUPPORTED** | surprise -0.150 and -0.069, less is better | [rows-0.txt.gz](agent-in-a-grid-world-2026-12-29/rows-0.txt.gz) |
+| Does planning again after every step beat one plan? | closed loop | **SUPPORTED** | +0.482 and +0.204 points per mission | [rows-0.txt.gz](agent-in-a-grid-world-2026-12-29/rows-0.txt.gz) |
+| Does learning the ground raise the score? | closed loop | **SUPPORTED** | +0.113 and +0.046 points per mission | [rows-0.txt.gz](agent-in-a-grid-world-2026-12-29/rows-0.txt.gz) |
+| Do three rovers that share beat three alone? | closed loop | **SUPPORTED** | +0.025 and +0.020 points per mission | [rows-0.txt.gz](agent-in-a-grid-world-2026-12-29/rows-0.txt.gz) |
+| Do three rovers that share beat one rover with all their missions? | closed loop | **NOT SHOWN** | +0.013 (-0.014 to +0.040) in the known kind; +0.032 (+0.002 to +0.062) in the harder kind, supported there, barely | [rows-0.txt.gz](agent-in-a-grid-world-2026-12-29/rows-0.txt.gz) |
+| Does checking who said it help when one member lies? | closed loop | **NOT SHOWN** | supported in the known kind, +0.044; not shown in the harder kind, -0.011 (-0.033 to +0.011) | [rows-0.txt.gz](agent-in-a-grid-world-2026-12-29/rows-0.txt.gz) |
+| Does going to the proven expert beat the best adviser so far? | first order | **SUPPORTED** | +0.095 and +0.057 points per question | [rows-264007877.txt.gz](advisers-with-common-errors-2026-12-29/rows-264007877.txt.gz) |
+| Do the best few advisers beat the one expert? | first order | **SUPPORTED** | +0.055 and +0.034 points per question | [rows-264007877.txt.gz](advisers-with-common-errors-2026-12-29/rows-264007877.txt.gz) |
+| Does paying only for useful advice beat the best few? | first order | **SUPPORTED** | +0.024 and +0.017 points per question | [rows-264007877.txt.gz](advisers-with-common-errors-2026-12-29/rows-264007877.txt.gz) |
+| Does seeing common errors beat the best usual method? | first order | **SUPPORTED** | +0.019 and +0.013 points per question | [rows-264007877.txt.gz](advisers-with-common-errors-2026-12-29/rows-264007877.txt.gz) |
+| Does seeing common errors beat textbook weighting? | first order | **SUPPORTED** | +0.127 and +0.159 points per question, a weaker rival | [rows-264007877.txt.gz](advisers-with-common-errors-2026-12-29/rows-264007877.txt.gz) |
+| Do settings found by a program beat settings made by hand? | first order | **SUPPORTED** | +0.019 and +0.023 points per question | [rows-264007877.txt.gz](advisers-with-common-errors-2026-12-29/rows-264007877.txt.gz) |
+| Do sureness and common errors together beat corrected sureness alone? | first order | **SUPPORTED** | +0.085 and +0.086 points per question; still worse than common errors alone | [rows-264007877.txt.gz](advisers-with-common-errors-2026-12-29/rows-264007877.txt.gz) |
 | Does 16 times the compute help at home? | evolution | **SUPPORTED** | +1.41 points [+1.26, +1.56], 60 of 60 tasks | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Does a doubling bring less later? | evolution | **SUPPORTED** | +0.33 points [+0.25, +0.41] | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
 | Is the best result better than best fit in foreign worlds? | transfer | **CONTRADICTED** | -11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5 | [rows.jsonl](scaling-study-2026-12-28/results/rows.jsonl) |
@@ -220,19 +243,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 20 |
+| CONTRADICTED | 21 |
 | DESCRIPTIVE | 10 |
 | INVALID | 2 |
-| NOT SHOWN | 63 |
-| SUPPORTED | 77 |
+| NOT SHOWN | 68 |
+| SUPPORTED | 91 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 10 |
-| closed loop | 12 |
+| closed loop | 19 |
 | evolution | 39 |
-| first order | 31 |
+| first order | 44 |
 | generations | 11 |
 | governance | 3 |
 | negative | 32 |
@@ -244,18 +267,18 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 29 |
+| REPRODUCIBLE | 32 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
 | benchmark | 2 |
-| closed_loop | 2 |
+| closed_loop | 3 |
 | evolution | 4 |
-| first_order | 5 |
+| first_order | 6 |
 | generations | 2 |
 | governance | 2 |
-| negative | 10 |
+| negative | 11 |
 | second_order | 5 |
 | verification | 3 |
 

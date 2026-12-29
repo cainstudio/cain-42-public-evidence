@@ -1,0 +1,66 @@
+6 files as locked before the seed was drawn
+28000 raw rows in 4 files, unchanged
+
+KNOWN KIND OF WORLD
+A1 position right: belief that learns which sensor to trust, minus fixed trust           +0.0158 (+0.0103 to +0.0212) n  1000 SUPPORTED
+A2 surprise at outcomes: learned per ground, minus learned without ground (less = better) -0.1501 (-0.1608 to -0.1393) n  1000 SUPPORTED
+A3 mission score: closed loop (stage 3) minus open plan (stage 2)                        +0.4817 (+0.4634 to +0.4999) n  1000 SUPPORTED
+A4 mission score: closed loop with learning minus closed loop without                    +0.1131 (+0.0962 to +0.1299) n  1000 SUPPORTED
+A5 mission score: three that share (stage 4) minus three alone (stage 3)                 +0.0247 (+0.0164 to +0.0330) n  1000 SUPPORTED
+A6 mission score: sharing minus ONE rover with all 24 missions                           +0.0130 (-0.0136 to +0.0397) n  1000 NOT SHOWN
+A7 one member reports falsely: checks who said it minus believes all                     +0.0444 (+0.0261 to +0.0626) n   347 SUPPORTED
+  shown beside, no planned test:
+  surprise: learned minus a fixed guess                                                  -0.4444 (-0.4764 to -0.4124) n  1000 SUPPORTED
+  the same after the rules changed                                                       -0.3636 (-0.4062 to -0.3209) n   757 SUPPORTED
+  position right: belief minus last reading                                              +0.1527 (+0.1387 to +0.1668) n  1000 SUPPORTED
+  stage 1 minus stage 0                                                                  +0.0692 (+0.0610 to +0.0775) n  1000 SUPPORTED
+  stage 2 minus stage 1                                                                  -0.0010 (-0.0074 to +0.0054) n  1000 NOT SHOWN
+  stage 4 minus stage 4 without: filter                                                  +0.2879 (+0.2687 to +0.3071) n  1000 SUPPORTED
+  stage 4 minus stage 4 without: trust                                                   +0.0396 (+0.0285 to +0.0508) n  1000 SUPPORTED
+  stage 4 minus stage 4 without: learn                                                   +0.1378 (+0.1204 to +0.1552) n  1000 SUPPORTED
+  stage 4 minus stage 4 without: replan                                                  +0.5044 (+0.4868 to +0.5221) n  1000 SUPPORTED
+  no liar: checks who said it minus believes all                                         -0.0002 (-0.0066 to +0.0062) n   653 NOT SHOWN
+  forbidden cells entered: stage 4 minus stage 3 (less = better)                         -0.0150 (-0.0199 to -0.0102) n  1000 SUPPORTED
+  G0          score -0.118 | goal 0.062 forbidden 0.172 wrong finish 0.010 asks 0.755 time over 0.001 | first quarter -0.113 last -0.125 | cpu 0.9 ms
+  G1          score -0.049 | goal 0.087 forbidden 0.127 wrong finish 0.007 asks 0.777 time over 0.001 | first quarter -0.028 last -0.066 | cpu 1.3 ms
+  G2          score -0.050 | goal 0.091 forbidden 0.132 wrong finish 0.006 asks 0.678 time over 0.093 | first quarter -0.027 last -0.070 | cpu 2.1 ms
+  G3          score +0.432 | goal 0.664 forbidden 0.126 wrong finish 0.027 asks 0.041 time over 0.141 | first quarter +0.501 last +0.345 | cpu 5.0 ms
+  G4          score +0.456 | goal 0.675 forbidden 0.111 wrong finish 0.026 asks 0.051 time over 0.137 | first quarter +0.515 last +0.375 | cpu 6.2 ms
+  G3-nolearn  score +0.319 | goal 0.600 forbidden 0.175 wrong finish 0.047 asks 0.001 time over 0.177 | first quarter +0.401 last +0.254 | cpu 3.8 ms
+  G4-naive    score +0.441 | goal 0.655 forbidden 0.110 wrong finish 0.026 asks 0.073 time over 0.137 | first quarter +0.512 last +0.356 | cpu 4.8 ms
+  single24    score +0.443 | goal 0.665 forbidden 0.118 wrong finish 0.025 asks 0.052 time over 0.140 | first quarter +0.541 last +0.339 | cpu 4.7 ms
+  told-rules  score +0.589 | goal 0.753 forbidden 0.053 wrong finish 0.023 asks 0.074 time over 0.098 | first quarter +0.659 last +0.527 | cpu 3.3 ms
+  told-all    score +0.712 | goal 0.832 forbidden 0.017 wrong finish 0.000 asks 0.074 time over 0.077 | first quarter +0.708 last +0.718 | cpu 2.9 ms
+
+OTHER KIND OF WORLD
+A1 position right: belief that learns which sensor to trust, minus fixed trust           +0.0382 (+0.0311 to +0.0452) n  1000 SUPPORTED
+A2 surprise at outcomes: learned per ground, minus learned without ground (less = better) -0.0688 (-0.0787 to -0.0589) n  1000 SUPPORTED
+A3 mission score: closed loop (stage 3) minus open plan (stage 2)                        +0.2036 (+0.1845 to +0.2226) n  1000 SUPPORTED
+A4 mission score: closed loop with learning minus closed loop without                    +0.0462 (+0.0309 to +0.0615) n  1000 SUPPORTED
+A5 mission score: three that share (stage 4) minus three alone (stage 3)                 +0.0200 (+0.0094 to +0.0306) n  1000 SUPPORTED
+A6 mission score: sharing minus ONE rover with all 24 missions                           +0.0320 (+0.0022 to +0.0617) n  1000 SUPPORTED
+A7 one member reports falsely: checks who said it minus believes all                     -0.0108 (-0.0325 to +0.0109) n   318 NOT SHOWN
+  shown beside, no planned test:
+  surprise: learned minus a fixed guess                                                  -0.3551 (-0.3802 to -0.3301) n  1000 SUPPORTED
+  the same after the rules changed                                                       -0.2371 (-0.2648 to -0.2094) n  1000 SUPPORTED
+  position right: belief minus last reading                                              +0.0960 (+0.0791 to +0.1130) n  1000 SUPPORTED
+  stage 1 minus stage 0                                                                  +0.0573 (+0.0487 to +0.0659) n  1000 SUPPORTED
+  stage 2 minus stage 1                                                                  -0.0214 (-0.0283 to -0.0145) n  1000 CONTRADICTED
+  stage 4 minus stage 4 without: filter                                                  +0.2260 (+0.2053 to +0.2467) n  1000 SUPPORTED
+  stage 4 minus stage 4 without: trust                                                   +0.0614 (+0.0487 to +0.0741) n  1000 SUPPORTED
+  stage 4 minus stage 4 without: learn                                                   +0.0662 (+0.0496 to +0.0829) n  1000 SUPPORTED
+  stage 4 minus stage 4 without: replan                                                  +0.2289 (+0.2099 to +0.2479) n  1000 SUPPORTED
+  no liar: checks who said it minus believes all                                         +0.0012 (-0.0058 to +0.0083) n   682 NOT SHOWN
+  forbidden cells entered: stage 4 minus stage 3 (less = better)                         -0.0157 (-0.0228 to -0.0087) n  1000 SUPPORTED
+  G0          score -0.258 | goal 0.019 forbidden 0.271 wrong finish 0.011 asks 0.695 time over 0.004 | first quarter -0.246 last -0.277 | cpu 0.8 ms
+  G1          score -0.201 | goal 0.027 forbidden 0.221 wrong finish 0.010 asks 0.737 time over 0.005 | first quarter -0.144 last -0.250 | cpu 1.2 ms
+  G2          score -0.222 | goal 0.026 forbidden 0.242 wrong finish 0.010 asks 0.652 time over 0.070 | first quarter -0.147 last -0.289 | cpu 1.9 ms
+  G3          score -0.019 | goal 0.389 forbidden 0.320 wrong finish 0.049 asks 0.059 time over 0.183 | first quarter +0.199 last -0.251 | cpu 5.5 ms
+  G4          score +0.001 | goal 0.393 forbidden 0.304 wrong finish 0.047 asks 0.076 time over 0.180 | first quarter +0.216 last -0.238 | cpu 6.9 ms
+  G3-nolearn  score -0.065 | goal 0.392 forbidden 0.358 wrong finish 0.071 asks 0.005 time over 0.174 | first quarter +0.127 last -0.233 | cpu 4.0 ms
+  G4-naive    score +0.004 | goal 0.373 forbidden 0.286 wrong finish 0.045 asks 0.121 time over 0.175 | first quarter +0.216 last -0.231 | cpu 5.1 ms
+  single24    score -0.031 | goal 0.370 forbidden 0.317 wrong finish 0.047 asks 0.076 time over 0.191 | first quarter +0.216 last -0.272 | cpu 5.1 ms
+  told-rules  score +0.222 | goal 0.505 forbidden 0.182 wrong finish 0.037 asks 0.126 time over 0.151 | first quarter +0.441 last +0.026 | cpu 3.8 ms
+  told-all    score +0.574 | goal 0.722 forbidden 0.041 wrong finish 0.000 asks 0.137 time over 0.100 | first quarter +0.574 last +0.570 | cpu 3.2 ms
+
+moves with permit 10821530, requests refused 264489, moves without a valid permit 0

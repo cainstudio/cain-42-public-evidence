@@ -1,0 +1,20 @@
+known kind 1000 worlds, 24 ways
+C1 +0.0004 (-0.0029 to +0.0037): NOT SHOWN, too small to matter
+C2 -0.0004 (-0.0036 to +0.0028): NOT SHOWN, too small to matter
+C3 +0.0058 (+0.0028 to +0.0088): SUPPORTED, too small to matter
+C4 +0.0024 (-0.0006 to +0.0054): NOT SHOWN, too small to matter
+C5 +0.0460 (+0.0417 to +0.0504): SUPPORTED
+C6 -0.0039 (-0.0063 to -0.0016): CONTRADICTED, too small to matter
+  beside: full plan minus textbook with swaps +0.0442 (+0.0415 to +0.0469): SUPPORTED
+  beside: wasted share, swaps minus without +0.1205 (+0.1132 to +0.1279)
+  means: {'ATC, all of it': 0.827, 'ATC, cautious times': 0.777, 'ATC, finished only': 0.773, 'ATC, gives up slow jobs': 0.771, 'ATC, keeps big free, gives up': 0.779, 'ATC, switches jobs': 0.818, 'S2 learns machines too': 0.772, 'S3 weighs the chance': 0.777, 'S4 keeps big machine free': 0.78, 'S5 stops the hopeless': 0.823, 'all of it, finished only': 0.826, 'chance': 0.436, 'earliest deadline': 0.44, 'earliest deadline, stops late': 0.73, 'first come': 0.33, 'first come, stops late': 0.556, 'full plan': 0.871, 'shortest as said': 0.68, 'textbook ATC as said': 0.771, 'textbook ATC learned': 0.772, 'told the times': 0.82, 'told the times, swaps': 0.864, 'value per time as said': 0.761, 'value per time learned': 0.767}
+other kind 1000 worlds, 24 ways
+C1 -0.0051 (-0.0087 to -0.0015): CONTRADICTED, too small to matter
+C2 +0.0009 (-0.0027 to +0.0045): NOT SHOWN, too small to matter
+C3 +0.0096 (+0.0062 to +0.0131): SUPPORTED, too small to matter
+C4 +0.0031 (+0.0002 to +0.0061): SUPPORTED, too small to matter
+C5 +0.0414 (+0.0370 to +0.0458): SUPPORTED
+C6 -0.0027 (-0.0054 to +0.0000): NOT SHOWN, too small to matter
+  beside: full plan minus textbook with swaps +0.0705 (+0.0673 to +0.0738): SUPPORTED
+  beside: wasted share, swaps minus without +0.0795 (+0.0721 to +0.0870)
+  means: {'ATC, all of it': 0.733, 'ATC, cautious times': 0.69, 'ATC, finished only': 0.683, 'ATC, gives up slow jobs': 0.681, 'ATC, keeps big free, gives up': 0.691, 'ATC, switches jobs': 0.722, 'S2 learns machines too': 0.681, 'S3 weighs the chance': 0.69, 'S4 keeps big machine free': 0.694, 'S5 stops the hopeless': 0.731, 'all of it, finished only': 0.729, 'chance': 0.316, 'earliest deadline': 0.297, 'earliest deadline, stops late': 0.613, 'first come': 0.226, 'first come, stops late': 0.415, 'full plan': 0.804, 'shortest as said': 0.556, 'textbook ATC as said': 0.685, 'textbook ATC learned': 0.68, 'told the times': 0.76, 'told the times, swaps': 0.8, 'value per time as said': 0.674, 'value per time learned': 0.678}

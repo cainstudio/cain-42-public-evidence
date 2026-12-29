@@ -1,0 +1,119 @@
+{
+ "id": "job-queue-unknown-times-2026-12-29",
+ "initiative": "Directive 107",
+ "title": "A queue of jobs with unknown running times: our elaborate rule lost to a simple one",
+ "category": "negative",
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "Does an elaborate rule that learns running times and weighs chances beat a textbook rule for a queue of jobs with deadlines?",
+ "result": "No. The textbook rule that may swap running jobs did slightly better (0.827 against 0.823 of the value in time) with about a fifth of the processor time. Swapping itself helped (+0.046 and +0.041) but wastes more machine time. Simulation only.",
+ "raw_results": [
+  "rows-0.txt.gz",
+  "rows-1.txt.gz",
+  "rows-2.txt.gz",
+  "rows-3.txt.gz"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "elaborate rule lost, known kind",
+   "file": "check.txt",
+   "contains": "-0.0039 (-0.0063 to -0.0016) n 1000 CONTRADICTED"
+  },
+  {
+   "claim": "elaborate rule, other kind",
+   "file": "check.txt",
+   "contains": "-0.0027 (-0.0054 to +0.0000) n 1000 NOT SHOWN"
+  },
+  {
+   "claim": "swapping, known kind",
+   "file": "check.txt",
+   "contains": "+0.0460 (+0.0417 to +0.0504) n 1000 SUPPORTED"
+  },
+  {
+   "claim": "swapping, other kind",
+   "file": "check.txt",
+   "contains": "+0.0414 (+0.0370 to +0.0458) n 1000 SUPPORTED"
+  },
+  {
+   "claim": "swapping wastes machine time",
+   "file": "check.txt",
+   "contains": "+0.1205 (+0.1132 to +0.1279) n 1000 CONTRADICTED"
+  }
+ ],
+ "negative_findings": [
+  "Our elaborate rule was slightly worse than the textbook rule with swaps in the known kind and not better in the other.",
+  "Learning the running times or the speed of the machines did not deliver more value.",
+  "Swapping running jobs wastes more machine time."
+ ],
+ "limitations": [
+  "Made-up world, written by the same AI session as the methods; nothing here speaks about real use.",
+  "Processor times were measured on a busy computer and include the simulation.",
+  "Other compilers or computers may give slightly different digits.",
+  "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+ ],
+ "related": [
+  "advisers-with-common-errors-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "queue-learned-times",
+   "category": "first_order",
+   "question": "Do learned running times beat the times senders state?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.000 in the known kind; -0.005 in the other kind, contradicted there",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "queue-machine-speed",
+   "category": "first_order",
+   "question": "Does learning the speed of each machine help?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.000 and +0.001 of the value in time",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "queue-weighs-chance",
+   "category": "first_order",
+   "question": "Does weighing the chance to be in time beat the textbook rule?",
+   "outcome": "SUPPORTED",
+   "result": "+0.006 and +0.010 of the value in time, too small to matter by the plan",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "queue-big-machine",
+   "category": "first_order",
+   "question": "Does keeping the big machine free help?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.002 in the known kind; +0.003 in the other kind, supported there but too small to matter",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "queue-swaps",
+   "category": "first_order",
+   "question": "Does swapping a running job for a better one help?",
+   "outcome": "SUPPORTED",
+   "result": "+0.046 and +0.041 of the value in time, with more machine time wasted",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "queue-elaborate-rule",
+   "category": "first_order",
+   "question": "Does our elaborate rule beat the textbook rule with swaps?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.004 (-0.006 to -0.002) in the known kind; -0.003 (-0.005 to 0.000) in the other, not shown",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  }
+ ]
+}

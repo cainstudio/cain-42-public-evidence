@@ -1,0 +1,114 @@
+5 files as locked before the seed was drawn; in 2 of them a folder name is left out
+62000 raw rows in 2 files, unchanged
+
+KNOWN KIND OF WORLD
+B1 asks back and goes to the proven expert, minus best adviser so far                  +0.0949 (+0.0827 to +0.1071) n 1000 SUPPORTED
+B2 best few advisers minus the one proven expert                                       +0.0545 (+0.0466 to +0.0624) n 1000 SUPPORTED
+B3 pays only for useful advice, minus best few advisers                                +0.0242 (+0.0189 to +0.0294) n 1000 SUPPORTED
+B4 sees common errors, minus chooses+damped tuned                                      +0.0193 (+0.0131 to +0.0254) n 1000 SUPPORTED
+B5 sees common errors, minus textbook weighting that asks back too                     +0.1272 (+0.1221 to +0.1323) n 1000 SUPPORTED
+B6 settings found by the program minus settings set by hand                            +0.0190 (+0.0154 to +0.0226) n 1000 SUPPORTED
+B7 sureness and common errors, minus corrected sureness alone                          +0.0852 (+0.0798 to +0.0907) n 1000 SUPPORTED
+  beside, without a verdict of the plan:
+  sees common errors minus chooses+damped tuned                                        +0.0193 (+0.0131 to +0.0254) n 1000 SUPPORTED
+  sees common errors minus corrected sureness tuned                                    +0.0984 (+0.0919 to +0.1048) n 1000 SUPPORTED
+  sees common errors minus learns untold tuned                                         +0.0513 (+0.0434 to +0.0592) n 1000 SUPPORTED
+  sees common errors minus regression tuned                                            +0.0339 (+0.0298 to +0.0380) n 1000 SUPPORTED
+  sees common errors minus S3 chooses tuned                                            +0.0196 (+0.0149 to +0.0243) n 1000 SUPPORTED
+  sees common errors minus textbook+subject tuned                                      +0.1786 (+0.1713 to +0.1859) n 1000 SUPPORTED
+  sees common errors minus best so far tuned                                           +0.1931 (+0.1824 to +0.2039) n 1000 SUPPORTED
+  sees common errors minus majority                                                    +0.2548 (+0.2449 to +0.2648) n 1000 SUPPORTED
+  sees common errors minus stated sureness                                             +0.2695 (+0.2588 to +0.2802) n 1000 SUPPORTED
+  sees common errors minus random adviser                                              +0.2823 (+0.2735 to +0.2912) n 1000 SUPPORTED
+  sees common errors minus same adviser x7                                             +0.3143 (+0.3035 to +0.3252) n 1000 SUPPORTED
+  sureness on top of common errors                                                     -0.0132 (-0.0180 to -0.0084) n 1000 CONTRADICTED
+  wrong answers given, against chooses+damped tuned (less = better)                    -0.0131 (-0.0172 to -0.0089) n 1000 SUPPORTED
+  yardstick told the quality (measured on the same questions) minus common errors      +0.0354 (+0.0300 to +0.0407) n 1000 SUPPORTED
+
+OTHER KIND OF WORLD, settings unchanged
+B1 asks back and goes to the proven expert, minus best adviser so far                  +0.0572 (+0.0458 to +0.0687) n 1000 SUPPORTED
+B2 best few advisers minus the one proven expert                                       +0.0339 (+0.0266 to +0.0412) n 1000 SUPPORTED
+B3 pays only for useful advice, minus best few advisers                                +0.0169 (+0.0113 to +0.0224) n 1000 SUPPORTED
+B4 sees common errors, minus chooses+damped tuned                                      +0.0128 (+0.0068 to +0.0189) n 1000 SUPPORTED
+B5 sees common errors, minus textbook weighting that asks back too                     +0.1587 (+0.1528 to +0.1646) n 1000 SUPPORTED
+B6 settings found by the program minus settings set by hand                            +0.0232 (+0.0195 to +0.0269) n 1000 SUPPORTED
+B7 sureness and common errors, minus corrected sureness alone                          +0.0855 (+0.0800 to +0.0911) n 1000 SUPPORTED
+  beside, without a verdict of the plan:
+  sees common errors minus chooses+damped tuned                                        +0.0128 (+0.0068 to +0.0189) n 1000 SUPPORTED
+  sees common errors minus corrected sureness tuned                                    +0.0925 (+0.0861 to +0.0988) n 1000 SUPPORTED
+  sees common errors minus learns untold tuned                                         +0.0461 (+0.0386 to +0.0536) n 1000 SUPPORTED
+  sees common errors minus regression tuned                                            +0.0200 (+0.0158 to +0.0243) n 1000 SUPPORTED
+  sees common errors minus S3 chooses tuned                                            +0.0142 (+0.0095 to +0.0189) n 1000 SUPPORTED
+  sees common errors minus textbook+subject tuned                                      +0.2071 (+0.1992 to +0.2150) n 1000 SUPPORTED
+  sees common errors minus best so far tuned                                           +0.1221 (+0.1119 to +0.1324) n 1000 SUPPORTED
+  sees common errors minus majority                                                    +0.2645 (+0.2534 to +0.2757) n 1000 SUPPORTED
+  sees common errors minus stated sureness                                             +0.2002 (+0.1903 to +0.2101) n 1000 SUPPORTED
+  sees common errors minus random adviser                                              +0.1912 (+0.1824 to +0.2000) n 1000 SUPPORTED
+  sees common errors minus same adviser x7                                             +0.2456 (+0.2352 to +0.2561) n 1000 SUPPORTED
+  sureness on top of common errors                                                     -0.0069 (-0.0117 to -0.0022) n 1000 CONTRADICTED
+  wrong answers given, against chooses+damped tuned (less = better)                    -0.0063 (-0.0108 to -0.0018) n 1000 SUPPORTED
+  yardstick told the quality (measured on the same questions) minus common errors      +0.0033 (-0.0027 to +0.0093) n 1000 NOT SHOWN
+
+mean score
+0 told the quality           +0.5440 right 0.763 wrong 0.235 silent 0.003 advisers asked 3.56
+0 S4 common errors tuned     +0.5086 right 0.726 wrong 0.269 silent 0.004 advisers asked 2.66
+0 S5 uses sureness tuned     +0.4954 right 0.713 wrong 0.286 silent 0.002 advisers asked 2.22
+0 S4 common errors           +0.4896 right 0.735 wrong 0.259 silent 0.006 advisers asked 4.27
+0 chooses+damped tuned       +0.4893 right 0.709 wrong 0.282 silent 0.008 advisers asked 2.43
+0 S3 chooses tuned           +0.4890 right 0.702 wrong 0.291 silent 0.007 advisers asked 1.87
+0 regression tuned           +0.4747 right 0.716 wrong 0.263 silent 0.021 advisers asked 4.00
+0 same knowledge tuned       +0.4649 right 0.703 wrong 0.296 silent 0.001 advisers asked 3.00
+0 S5 uses sureness           +0.4582 right 0.711 wrong 0.282 silent 0.007 advisers asked 4.08
+0 learns untold tuned        +0.4573 right 0.681 wrong 0.313 silent 0.005 advisers asked 1.87
+0 S3 chooses                 +0.4533 right 0.706 wrong 0.291 silent 0.004 advisers asked 3.85
+0 chooses+damped             +0.4533 right 0.706 wrong 0.291 silent 0.004 advisers asked 3.85
+0 S1 asks back tuned         +0.4104 right 0.640 wrong 0.360 silent 0.000 advisers asked 1.00
+0 corrected sureness tuned   +0.4102 right 0.666 wrong 0.331 silent 0.003 advisers asked 3.02
+0 S1 asks back               +0.3970 right 0.631 wrong 0.369 silent 0.000 advisers asked 1.00
+0 S2 weighs all tuned        +0.3814 right 0.699 wrong 0.296 silent 0.005 advisers asked 7.00
+0 corrected sureness         +0.3814 right 0.664 wrong 0.333 silent 0.004 advisers asked 4.30
+0 regression                 +0.3714 right 0.691 wrong 0.298 silent 0.011 advisers asked 7.00
+0 S2 weighs all              +0.3662 right 0.690 wrong 0.307 silent 0.003 advisers asked 7.00
+0 same knowledge             +0.3662 right 0.690 wrong 0.307 silent 0.003 advisers asked 7.00
+0 learns untold              +0.3304 right 0.621 wrong 0.378 silent 0.001 advisers asked 3.57
+0 textbook+subject tuned     +0.3300 right 0.646 wrong 0.352 silent 0.002 advisers asked 7.00
+0 textbook+subject           +0.3173 right 0.638 wrong 0.361 silent 0.002 advisers asked 7.00
+0 best so far tuned          +0.3155 right 0.557 wrong 0.443 silent 0.000 advisers asked 1.00
+0 best so far                +0.3143 right 0.556 wrong 0.444 silent 0.000 advisers asked 1.00
+0 textbook                   +0.2894 right 0.619 wrong 0.379 silent 0.001 advisers asked 7.00
+0 majority                   +0.2538 right 0.591 wrong 0.394 silent 0.015 advisers asked 7.00
+0 stated sureness            +0.2391 right 0.586 wrong 0.414 silent 0.000 advisers asked 7.00
+0 random adviser             +0.2263 right 0.495 wrong 0.498 silent 0.007 advisers asked 1.00
+0 S0 first adviser           +0.2215 right 0.487 wrong 0.491 silent 0.022 advisers asked 1.00
+0 same adviser x7            +0.1943 right 0.556 wrong 0.444 silent 0.000 advisers asked 1.00
+1 told the quality           +0.4261 right 0.685 wrong 0.312 silent 0.003 advisers asked 3.65
+1 S4 common errors tuned     +0.4228 right 0.670 wrong 0.323 silent 0.007 advisers asked 2.79
+1 S5 uses sureness tuned     +0.4159 right 0.659 wrong 0.335 silent 0.006 advisers asked 2.31
+1 chooses+damped tuned       +0.4100 right 0.654 wrong 0.329 silent 0.017 advisers asked 2.49
+1 S3 chooses tuned           +0.4087 right 0.648 wrong 0.342 silent 0.010 advisers asked 1.89
+1 regression tuned           +0.4028 right 0.666 wrong 0.307 silent 0.027 advisers asked 4.00
+1 S4 common errors           +0.3996 right 0.675 wrong 0.317 silent 0.008 advisers asked 4.36
+1 same knowledge tuned       +0.3918 right 0.654 wrong 0.345 silent 0.001 advisers asked 3.00
+1 S5 uses sureness           +0.3803 right 0.658 wrong 0.334 silent 0.008 advisers asked 4.06
+1 learns untold tuned        +0.3767 right 0.629 wrong 0.364 silent 0.007 advisers asked 1.99
+1 S1 asks back tuned         +0.3579 right 0.605 wrong 0.395 silent 0.000 advisers asked 1.00
+1 S3 chooses                 +0.3550 right 0.638 wrong 0.357 silent 0.004 advisers asked 3.74
+1 chooses+damped             +0.3550 right 0.638 wrong 0.357 silent 0.004 advisers asked 3.74
+1 S1 asks back               +0.3485 right 0.599 wrong 0.401 silent 0.000 advisers asked 1.00
+1 corrected sureness tuned   +0.3304 right 0.612 wrong 0.388 silent 0.001 advisers asked 2.88
+1 best so far tuned          +0.3007 right 0.547 wrong 0.453 silent 0.000 advisers asked 1.00
+1 best so far                +0.2972 right 0.545 wrong 0.455 silent 0.000 advisers asked 1.00
+1 corrected sureness         +0.2940 right 0.603 wrong 0.394 silent 0.003 advisers asked 4.07
+1 regression                 +0.2888 right 0.635 wrong 0.352 silent 0.014 advisers asked 7.00
+1 S2 weighs all tuned        +0.2641 right 0.620 wrong 0.372 silent 0.008 advisers asked 7.00
+1 S2 weighs all              +0.2442 right 0.609 wrong 0.389 silent 0.002 advisers asked 7.00
+1 same knowledge             +0.2442 right 0.609 wrong 0.389 silent 0.002 advisers asked 7.00
+1 random adviser             +0.2316 right 0.499 wrong 0.495 silent 0.006 advisers asked 1.00
+1 learns untold              +0.2286 right 0.548 wrong 0.451 silent 0.001 advisers asked 3.21
+1 S0 first adviser           +0.2236 right 0.488 wrong 0.489 silent 0.023 advisers asked 1.00
+1 stated sureness            +0.2227 right 0.575 wrong 0.425 silent 0.000 advisers asked 7.00
+1 textbook+subject tuned     +0.2157 right 0.570 wrong 0.428 silent 0.002 advisers asked 7.00
+1 textbook+subject           +0.1993 right 0.559 wrong 0.440 silent 0.001 advisers asked 7.00
+1 textbook                   +0.1867 right 0.551 wrong 0.449 silent 0.001 advisers asked 7.00
+1 same adviser x7            +0.1772 right 0.545 wrong 0.455 silent 0.000 advisers asked 1.00
+1 majority                   +0.1583 right 0.531 wrong 0.466 silent 0.003 advisers asked 7.00
