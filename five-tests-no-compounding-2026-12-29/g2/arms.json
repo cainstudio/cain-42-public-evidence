@@ -1,0 +1,20 @@
+{
+ "all_tasks": [
+  "G2",
+  "greedy",
+  "archive (G1)"
+ ],
+ "first_tasks": [
+  "fresh only",
+  "meta",
+  "clan",
+  "shinka",
+  "openevolve",
+  "openevolve cells",
+  "dgm",
+  "dgm rescaled"
+ ],
+ "tasks": 560,
+ "first": 150,
+ "useful": 0.15
+}

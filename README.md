@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: our improvements do not compound
+[Five planned tests](five-tests-no-compounding-2026-12-29): the newest version of our search, G2, beat greedy search but **lost to the version before it**; all four gates of the compounding study failed; CAIN's search for its own settings **lost to a known method and to random search**. What did work: learned building blocks help new searches on other problems, and from a good start evolution beats random search.
+
 ## New on 29 December 2026: one good question, and a test on real records
 [A program repairs broken code](repair-questions-and-real-forecasts-2026-12-29): one repair in five passes all tests and is still wrong, but **one well-chosen question raises correct repairs from 80% to 95.5%**. Another program finds the equations of unfamiliar simulated systems and notices its bad predictions. **On real El Nino records it did not win.**
 

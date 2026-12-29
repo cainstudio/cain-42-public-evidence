@@ -1,0 +1,60 @@
+== 1. G2: points of waste, minus = G2 better, mean of two kinds of items
+G2 - greedy: -0.274 (-0.362 to -0.189); above 0 in 210, below 0 in 349, of 560
+G2 - archive (G1): +0.095 (+0.020 to +0.174); above 0 in 300, below 0 in 260, of 560
+G2 - fresh only: -0.273 (-0.417 to -0.125); above 0 in 59, below 0 in 91, of 150
+G2 - meta: -0.100 (-0.265 to +0.060); above 0 in 66, below 0 in 84, of 150
+G2 - clan: -0.399 (-0.555 to -0.241); above 0 in 46, below 0 in 104, of 150
+G2 - shinka: -0.547 (-0.713 to -0.378); above 0 in 45, below 0 in 104, of 150
+G2 - openevolve: -0.745 (-0.884 to -0.594); above 0 in 35, below 0 in 115, of 150
+G2 - openevolve cells: -0.761 (-0.906 to -0.616); above 0 in 27, below 0 in 123, of 150
+G2 - dgm: -0.704 (-0.847 to -0.557); above 0 in 35, below 0 in 115, of 150
+G2 - dgm rescaled: -0.767 (-0.910 to -0.620); above 0 in 32, below 0 in 118, of 150
+G2 - best fit: -1.258 (-1.316 to -1.199); above 0 in 12, below 0 in 547, of 560
+G2 - sum of squares: +1.369 (+1.312 to +1.426); above 0 in 554, below 0 in 6, of 560
+greedy - archive (G1): +0.369 (+0.281 to +0.452); above 0 in 371, below 0 in 189, of 560
+mean waste %: {'sum of squares': 1.8, 'archive (G1)': 3.074, 'G2': 3.169, 'greedy': 3.443, 'best fit': 4.427}
+== 2. Compounding study: points of waste, plus = better
+gate 1: gain in cycles 7 to 9: +0.008 (-0.002 to +0.020); above 0 in 7, below 0 in 2, of 40
+gate 1: that minus half the gain in cycles 4 to 6: -0.013 (-0.035 to +0.008); above 0 in 11, below 0 in 12, of 40
+gate 2: against one long search: +0.107 (+0.064 to +0.155); above 0 in 32, below 0 in 6, of 40
+gate 2: against a plain search with fresh examples: +0.008 (-0.012 to +0.028); above 0 in 20, below 0 in 18, of 40
+gate 3: against a fixed improver: +0.003 (-0.019 to +0.025); above 0 in 20, below 0 in 19, of 40
+gate 3: against the first improver put back: +0.000 (+0.000 to +0.000); above 0 in 0, below 0 in 0, of 40
+beside: against random changes of the improver: +0.005 (-0.021 to +0.030); above 0 in 19, below 0 in 19, of 40
+beside: against shuffled memory: +0.003 (-0.018 to +0.024); above 0 in 25, below 0 in 15, of 40
+gate 3: way of searching, generation 1 against the first: +0.131 (+0.069 to +0.191); above 0 in 28, below 0 in 12, of 40
+gate 3: way of searching, generation 2 against generation 1: +0.021 (-0.001 to +0.045); above 0 in 7, below 0 in 1, of 40
+beside: generation 1 against the first, only lines whose improver did not change: +0.151 (+0.087 to +0.212); above 0 in 26, below 0 in 9, of 35
+lines that ever adopted a new improver: 6 of 40; compute spent on its exams: 35%
+gate 4: finished formula against best fit, foreign worlds: -11.955 (-22.040 to -4.132); above 0 in 0, below 0 in 36, of 40
+gate 4: new search with against without knowledge, foreign packing: +0.615 (+0.468 to +0.752); above 0 in 38, below 0 in 2, of 40
+gate 4: the same, covering: +1.872 (+0.931 to +2.761); above 0 in 32, below 0 in 8, of 40
+beside: real against shuffled knowledge, foreign packing: +0.434 (+0.292 to +0.575); above 0 in 36, below 0 in 4, of 40
+mean waste % by cycle: [4.254, 1.427, 1.339, 1.319, 1.294, 1.276, 1.276, 1.278, 1.272, 1.268]
+== 3. Exam test 1: gain over the original policy
+T1 exam1 - exam2: +0.030 (+0.015 to +0.046); above 0 in 36, below 0 in 11, of 96
+T2 raw - flat: +0.020 (-0.006 to +0.046); above 0 in 55, below 0 in 41, of 96
+exam1 - raw: -0.025 (-0.050 to +0.001); above 0 in 41, below 0 in 55, of 96
+exam2: +0.152 (+0.131 to +0.171); above 0 in 82, below 0 in 1, of 96
+exam1: +0.182 (+0.163 to +0.199); above 0 in 90, below 0 in 2, of 96
+raw: +0.207 (+0.186 to +0.226); above 0 in 94, below 0 in 2, of 96
+flat: +0.187 (+0.168 to +0.205); above 0 in 94, below 0 in 2, of 96
+exam2: accepted 106 of 384; worse on the final tasks 3, worse by more than 0.05 0; steps [0.076, 0.031, 0.029, 0.016]
+exam1: accepted 156 of 384; worse on the final tasks 12, worse by more than 0.05 2; steps [0.088, 0.045, 0.027, 0.021]
+raw: accepted 384 of 384; worse on the final tasks 124, worse by more than 0.05 56; steps [0.114, 0.033, 0.03, 0.03]
+== 4. Outside test 1: gain over the original policy
+main cain - racing: -0.254 (-0.292 to -0.218); above 0 in 1, below 0 in 47, of 48
+cain - random: -0.215 (-0.256 to -0.172); above 0 in 2, below 0 in 46, of 48
+racing - random: +0.040 (-0.000 to +0.080); above 0 in 33, below 0 in 15, of 48
+racing: +0.440 (+0.411 to +0.468); above 0 in 48, below 0 in 0, of 48
+random: +0.400 (+0.369 to +0.433); above 0 in 48, below 0 in 0, of 48
+cain: +0.186 (+0.155 to +0.216); above 0 in 45, below 0 in 3, of 48
+== 5. Sound start test 1: gain over the old start
+main evolve - stay: +0.025 (-0.003 to +0.053); above 0 in 28, below 0 in 18, of 48
+main evolve - random: +0.064 (+0.028 to +0.098); above 0 in 34, below 0 in 13, of 48
+evolve - blind: +0.142 (+0.111 to +0.173); above 0 in 45, below 0 in 3, of 48
+random - stay: -0.039 (-0.062 to -0.015); above 0 in 7, below 0 in 27, of 48
+evolve: +0.384 (+0.362 to +0.405); above 0 in 48, below 0 in 0, of 48
+stay: +0.358 (+0.340 to +0.376); above 0 in 48, below 0 in 0, of 48
+random: +0.320 (+0.295 to +0.344); above 0 in 48, below 0 in 0, of 48
+blind: +0.242 (+0.209 to +0.271); above 0 in 46, below 0 in 2, of 48

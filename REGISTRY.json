@@ -557,6 +557,110 @@
    "outside_replications": 0
   },
   {
+   "folder": "five-tests-no-compounding-2026-12-29",
+   "id": "five-tests-no-compounding-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "Five planned tests: CAIN's improvements do not compound",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I recheck.py"
+   ],
+   "limitations": [
+    "Own tasks and engines; no outside benchmark.",
+    "The searches cannot be repeated from this package; the numbers can be recalculated.",
+    "Racing is a short own version, not the irace program.",
+    "Parent rules of other systems were tested, not those systems.",
+    "The comparisons with sum of squares and best fit were not planned.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "Not evidence of recursive self-improvement."
+   ],
+   "negative_findings": [
+    "G2 lost to its predecessor G1 on 560 new tasks.",
+    "The known rule sum of squares beat G2 in 554 of 560 tasks.",
+    "All four gates of the compounding study failed.",
+    "Evolving the improver used 35% of the compute and did not help.",
+    "Four generations were not better than one long run.",
+    "CAIN's search for its settings lost to racing and to random search.",
+    "From a good start evolution was not shown better than keeping the start."
+   ],
+   "related": [
+    "search-policy-studies-2026-12-29",
+    "parent-rule-recheck-2026-12-28"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "g2-greedy",
+     "category": "evolution",
+     "question": "Is G2 better than greedy?",
+     "outcome": "SUPPORTED",
+     "result": "-0.274 [-0.359, -0.186] points of waste",
+     "file": "g2/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "g2-g1",
+     "category": "evolution",
+     "question": "Is G2 better than its predecessor G1?",
+     "outcome": "CONTRADICTED",
+     "result": "+0.095 [+0.016, +0.175] points of waste",
+     "file": "g2/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "compounding-four-gates",
+     "category": "evolution",
+     "question": "Do two generations of an evolving search policy compound?",
+     "outcome": "NOT_SHOWN",
+     "result": "all four planned gates failed",
+     "file": "compounding/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "milder-exam",
+     "category": "evolution",
+     "question": "Is a milder exam for accepting changes better?",
+     "outcome": "SUPPORTED",
+     "result": "+0.030 [+0.015, +0.046]",
+     "file": "policy-search/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "generations-one-run",
+     "category": "evolution",
+     "question": "Are four generations equal to one long run within 0.05?",
+     "outcome": "SUPPORTED",
+     "result": "+0.020 [-0.006, +0.046]",
+     "file": "policy-search/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "cain-racing",
+     "category": "evolution",
+     "question": "Is CAIN's policy search better than racing?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.254 [-0.293, -0.216]",
+     "file": "policy-search/rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "evolution-good-start",
+     "category": "evolution",
+     "question": "Does evolution beat both its start and random search?",
+     "outcome": "NOT_SHOWN",
+     "result": "against the start +0.025 [-0.005, +0.055], against random +0.064 [+0.027, +0.101]",
+     "file": "policy-search/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "02cda09af4127b93d79079982078cf0927c4740d3396debf5a7e4a9d0785a66d",
+   "outside_replications": 0
+  },
+  {
    "folder": "causal-methods-known-truth-2026-12-29",
    "id": "causal-methods-known-truth-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",
