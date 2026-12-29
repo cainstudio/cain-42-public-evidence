@@ -1,0 +1,134 @@
+{
+ "id": "agent-in-a-grid-world-2026-12-29",
+ "initiative": "Directive 105",
+ "title": "One agent that senses, plans, acts and learns: which part helps?",
+ "category": "closed_loop",
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "In a made-up grid world, which parts of a sensing, planning, acting and learning agent raise its score?",
+ "result": "Planning again after every step helped most (+0.48 and +0.20 points per mission), learning the ground less (+0.11 and +0.05). Three rovers that share were not shown to beat one rover with the same experience in the known kind of world. Textbook methods, simulation only.",
+ "raw_results": [
+  "rows-0.txt.gz",
+  "rows-1.txt.gz",
+  "rows-2.txt.gz",
+  "rows-3.txt.gz"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "feedback, known kind",
+   "file": "check.txt",
+   "contains": "A3 mission score: closed loop (stage 3) minus open plan (stage 2)                        +0.4817"
+  },
+  {
+   "claim": "feedback, other kind",
+   "file": "check.txt",
+   "contains": "A3 mission score: closed loop (stage 3) minus open plan (stage 2)                        +0.2036"
+  },
+  {
+   "claim": "learning, known kind",
+   "file": "check.txt",
+   "contains": "+0.1131 (+0.0962 to +0.1299)"
+  },
+  {
+   "claim": "learning, other kind",
+   "file": "check.txt",
+   "contains": "+0.0462 (+0.0309 to +0.0615)"
+  },
+  {
+   "claim": "sharing against one rover, known kind",
+   "file": "check.txt",
+   "contains": "+0.0130 (-0.0136 to +0.0397) n  1000 NOT SHOWN"
+  },
+  {
+   "claim": "no move without a permit",
+   "file": "check.txt",
+   "contains": "moves with permit 10821530, requests refused 264489, moves without a valid permit 0"
+  }
+ ],
+ "negative_findings": [
+  "Better forecasts without planning again brought nothing, and cost points in the harder kind.",
+  "Three rovers that share were not shown to beat one rover with all missions in the known kind of world, and did so barely in the harder kind.",
+  "Checking a lying member was not shown to help in the harder kind of world.",
+  "In the harder kind of world the agent enters a forbidden cell in 30% of the missions."
+ ],
+ "limitations": [
+  "Made-up world, written by the same AI session as the methods; nothing here speaks about real use.",
+  "The permission step is a small test version in the same process as the agent, not MCPGate.",
+  "Other compilers or computers may give slightly different digits.",
+  "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+ ],
+ "related": [
+  "missions-that-survive-crashes-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "agent-sensor-trust",
+   "category": "closed_loop",
+   "question": "Does learning which sensor to trust find the position more often?",
+   "outcome": "SUPPORTED",
+   "result": "+0.016 and +0.038 of the readings",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "agent-learned-ground",
+   "category": "closed_loop",
+   "question": "Does learning each kind of ground make outcomes less surprising?",
+   "outcome": "SUPPORTED",
+   "result": "surprise -0.150 and -0.069, less is better",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "agent-feedback",
+   "category": "closed_loop",
+   "question": "Does planning again after every step beat one plan?",
+   "outcome": "SUPPORTED",
+   "result": "+0.482 and +0.204 points per mission",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "agent-learning",
+   "category": "closed_loop",
+   "question": "Does learning the ground raise the score?",
+   "outcome": "SUPPORTED",
+   "result": "+0.113 and +0.046 points per mission",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "agent-sharing",
+   "category": "closed_loop",
+   "question": "Do three rovers that share beat three alone?",
+   "outcome": "SUPPORTED",
+   "result": "+0.025 and +0.020 points per mission",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "agent-sharing-same-experience",
+   "category": "closed_loop",
+   "question": "Do three rovers that share beat one rover with all their missions?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.013 (-0.014 to +0.040) in the known kind; +0.032 (+0.002 to +0.062) in the harder kind, supported there, barely",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "agent-lying-member",
+   "category": "closed_loop",
+   "question": "Does checking who said it help when one member lies?",
+   "outcome": "NOT_SHOWN",
+   "result": "supported in the known kind, +0.044; not shown in the harder kind, -0.011 (-0.033 to +0.011)",
+   "file": "rows-0.txt.gz",
+   "exploratory": false
+  }
+ ]
+}

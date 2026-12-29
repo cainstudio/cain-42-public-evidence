@@ -1,0 +1,38 @@
+known kind 1000 worlds
+B1 +0.0949 (+0.0827 to +0.1071) worlds 1000: SUPPORTED
+B2 +0.0545 (+0.0466 to +0.0624) worlds 1000: SUPPORTED
+B3 +0.0242 (+0.0189 to +0.0294) worlds 1000: SUPPORTED
+B4 +0.0193 (+0.0131 to +0.0254) worlds 1000: SUPPORTED
+B5 +0.1272 (+0.1220 to +0.1324) worlds 1000: SUPPORTED
+B6 +0.0190 (+0.0154 to +0.0226) worlds 1000: SUPPORTED
+B7 +0.0852 (+0.0797 to +0.0907) worlds 1000: SUPPORTED
+  beside: S4 minus S1 asks back tuned +0.0982 (+0.0905 to +0.1060) worlds 1000: SUPPORTED
+  beside: S4 minus S2 weighs all tuned +0.1272 (+0.1220 to +0.1324) worlds 1000: SUPPORTED
+  beside: S4 minus S3 chooses tuned +0.0196 (+0.0149 to +0.0243) worlds 1000: SUPPORTED
+  beside: S4 minus S5 uses sureness tuned +0.0132 (+0.0084 to +0.0180) worlds 1000: SUPPORTED
+  beside: S4 minus best so far tuned +0.1931 (+0.1824 to +0.2039) worlds 1000: SUPPORTED
+  beside: S4 minus chooses+damped tuned +0.0193 (+0.0131 to +0.0254) worlds 1000: SUPPORTED
+  beside: S4 minus corrected sureness tuned +0.0984 (+0.0919 to +0.1049) worlds 1000: SUPPORTED
+  beside: S4 minus learns untold tuned +0.0513 (+0.0433 to +0.0592) worlds 1000: SUPPORTED
+  beside: S4 minus regression tuned +0.0339 (+0.0298 to +0.0380) worlds 1000: SUPPORTED
+  beside: S4 minus same knowledge tuned +0.0437 (+0.0383 to +0.0491) worlds 1000: SUPPORTED
+  beside: S4 minus textbook+subject tuned +0.1786 (+0.1713 to +0.1859) worlds 1000: SUPPORTED
+other kind 1000 worlds
+B1 +0.0572 (+0.0457 to +0.0687) worlds 1000: SUPPORTED
+B2 +0.0339 (+0.0266 to +0.0412) worlds 1000: SUPPORTED
+B3 +0.0169 (+0.0113 to +0.0224) worlds 1000: SUPPORTED
+B4 +0.0128 (+0.0068 to +0.0189) worlds 1000: SUPPORTED
+B5 +0.1587 (+0.1528 to +0.1646) worlds 1000: SUPPORTED
+B6 +0.0232 (+0.0195 to +0.0269) worlds 1000: SUPPORTED
+B7 +0.0855 (+0.0799 to +0.0911) worlds 1000: SUPPORTED
+  beside: S4 minus S1 asks back tuned +0.0649 (+0.0581 to +0.0717) worlds 1000: SUPPORTED
+  beside: S4 minus S2 weighs all tuned +0.1587 (+0.1528 to +0.1646) worlds 1000: SUPPORTED
+  beside: S4 minus S3 chooses tuned +0.0142 (+0.0095 to +0.0189) worlds 1000: SUPPORTED
+  beside: S4 minus S5 uses sureness tuned +0.0069 (+0.0022 to +0.0117) worlds 1000: SUPPORTED, too small to matter
+  beside: S4 minus best so far tuned +0.1221 (+0.1119 to +0.1324) worlds 1000: SUPPORTED
+  beside: S4 minus chooses+damped tuned +0.0128 (+0.0068 to +0.0189) worlds 1000: SUPPORTED
+  beside: S4 minus corrected sureness tuned +0.0925 (+0.0861 to +0.0988) worlds 1000: SUPPORTED
+  beside: S4 minus learns untold tuned +0.0461 (+0.0385 to +0.0536) worlds 1000: SUPPORTED
+  beside: S4 minus regression tuned +0.0200 (+0.0158 to +0.0243) worlds 1000: SUPPORTED
+  beside: S4 minus same knowledge tuned +0.0310 (+0.0255 to +0.0366) worlds 1000: SUPPORTED
+  beside: S4 minus textbook+subject tuned +0.2071 (+0.1992 to +0.2150) worlds 1000: SUPPORTED

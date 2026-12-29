@@ -1,0 +1,121 @@
+{
+ "id": "advisers-with-common-errors-2026-12-29",
+ "initiative": "Directive 106",
+ "title": "Seven advisers of unequal quality: does it pay to see who errs together?",
+ "category": "first_order",
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "Does counting less an adviser who usually errs together with another one beat the usual ways of joining advice?",
+ "result": "Yes, by a small margin: +0.019 and +0.013 points per question over the best usual method, in made-up worlds that contain such common errors. Also using stated sureness made it worse. No people and no language model took part.",
+ "raw_results": [
+  "rows-264007877.txt.gz",
+  "rows-469504658.txt.gz"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "main test, known kind",
+   "file": "check.txt",
+   "contains": "+0.0193 (+0.0131 to +0.0254) n 1000 SUPPORTED"
+  },
+  {
+   "claim": "main test, other kind",
+   "file": "check.txt",
+   "contains": "+0.0128 (+0.0068 to +0.0189) n 1000 SUPPORTED"
+  },
+  {
+   "claim": "sureness made it worse, known kind",
+   "file": "check.txt",
+   "contains": "-0.0132 (-0.0180 to -0.0084) n 1000 CONTRADICTED"
+  },
+  {
+   "claim": "sureness made it worse, other kind",
+   "file": "check.txt",
+   "contains": "-0.0069 (-0.0117 to -0.0022) n 1000 CONTRADICTED"
+  }
+ ],
+ "negative_findings": [
+  "Also using how sure the advisers say they are was worse than leaving it out.",
+  "The lead over the best usual method is small."
+ ],
+ "limitations": [
+  "Made-up world, written by the same AI session as the methods; nothing here speaks about real use.",
+  "The world contains exactly the fault the method looks for.",
+  "The advisers are programs; nothing here speaks about people working with AI.",
+  "In two published files a folder name is left out, so they do not fit their locked hashes.",
+  "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+ ],
+ "related": [
+  "which-answers-to-check-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "advisers-proven-expert",
+   "category": "first_order",
+   "question": "Does going to the proven expert beat the best adviser so far?",
+   "outcome": "SUPPORTED",
+   "result": "+0.095 and +0.057 points per question",
+   "file": "rows-264007877.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "advisers-best-few",
+   "category": "first_order",
+   "question": "Do the best few advisers beat the one expert?",
+   "outcome": "SUPPORTED",
+   "result": "+0.055 and +0.034 points per question",
+   "file": "rows-264007877.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "advisers-pay-as-needed",
+   "category": "first_order",
+   "question": "Does paying only for useful advice beat the best few?",
+   "outcome": "SUPPORTED",
+   "result": "+0.024 and +0.017 points per question",
+   "file": "rows-264007877.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "advisers-common-errors",
+   "category": "first_order",
+   "question": "Does seeing common errors beat the best usual method?",
+   "outcome": "SUPPORTED",
+   "result": "+0.019 and +0.013 points per question",
+   "file": "rows-264007877.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "advisers-common-errors-textbook",
+   "category": "first_order",
+   "question": "Does seeing common errors beat textbook weighting?",
+   "outcome": "SUPPORTED",
+   "result": "+0.127 and +0.159 points per question, a weaker rival",
+   "file": "rows-264007877.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "advisers-found-settings",
+   "category": "first_order",
+   "question": "Do settings found by a program beat settings made by hand?",
+   "outcome": "SUPPORTED",
+   "result": "+0.019 and +0.023 points per question",
+   "file": "rows-264007877.txt.gz",
+   "exploratory": false
+  },
+  {
+   "id": "advisers-sureness",
+   "category": "first_order",
+   "question": "Do sureness and common errors together beat corrected sureness alone?",
+   "outcome": "SUPPORTED",
+   "result": "+0.085 and +0.086 points per question; still worse than common errors alone",
+   "file": "rows-264007877.txt.gz",
+   "exploratory": false
+  }
+ ]
+}

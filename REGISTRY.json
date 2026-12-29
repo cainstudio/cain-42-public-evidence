@@ -921,6 +921,93 @@
    "outside_replications": 0
   },
   {
+   "folder": "job-queue-unknown-times-2026-12-29",
+   "id": "job-queue-unknown-times-2026-12-29",
+   "initiative": "Directive 107",
+   "title": "A queue of jobs with unknown running times: our elaborate rule lost to a simple one",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "No. The textbook rule that may swap running jobs did slightly better (0.827 against 0.823 of the value in time) with about a fifth of the processor time. Swapping itself helped (+0.046 and +0.041) but wastes more machine time. Simulation only.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up world, written by the same AI session as the methods; nothing here speaks about real use.",
+    "Processor times were measured on a busy computer and include the simulation.",
+    "Other compilers or computers may give slightly different digits.",
+    "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Our elaborate rule was slightly worse than the textbook rule with swaps in the known kind and not better in the other.",
+    "Learning the running times or the speed of the machines did not deliver more value.",
+    "Swapping running jobs wastes more machine time."
+   ],
+   "related": [
+    "advisers-with-common-errors-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "queue-learned-times",
+     "category": "first_order",
+     "question": "Do learned running times beat the times senders state?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.000 in the known kind; -0.005 in the other kind, contradicted there",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "queue-machine-speed",
+     "category": "first_order",
+     "question": "Does learning the speed of each machine help?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.000 and +0.001 of the value in time",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "queue-weighs-chance",
+     "category": "first_order",
+     "question": "Does weighing the chance to be in time beat the textbook rule?",
+     "outcome": "SUPPORTED",
+     "result": "+0.006 and +0.010 of the value in time, too small to matter by the plan",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "queue-big-machine",
+     "category": "first_order",
+     "question": "Does keeping the big machine free help?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.002 in the known kind; +0.003 in the other kind, supported there but too small to matter",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "queue-swaps",
+     "category": "first_order",
+     "question": "Does swapping a running job for a better one help?",
+     "outcome": "SUPPORTED",
+     "result": "+0.046 and +0.041 of the value in time, with more machine time wasted",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "queue-elaborate-rule",
+     "category": "first_order",
+     "question": "Does our elaborate rule beat the textbook rule with swaps?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.004 (-0.006 to -0.002) in the known kind; -0.003 (-0.005 to 0.000) in the other, not shown",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "e13db36e14a389b1f81aee6c083b33e9af4625b90739e1ccaa7d9ba24c74d6f8",
+   "outside_replications": 0
+  },
+  {
    "folder": "hypotheses-proofs-tracing-2026-12-29",
    "id": "hypotheses-proofs-tracing-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",
@@ -1908,6 +1995,199 @@
     }
    ],
    "manifest_sha256": "761ff431aed741ff780aaedde989ea30445980aae964ea749abe640f9ff11a58",
+   "outside_replications": 0
+  },
+  {
+   "folder": "agent-in-a-grid-world-2026-12-29",
+   "id": "agent-in-a-grid-world-2026-12-29",
+   "initiative": "Directive 105",
+   "title": "One agent that senses, plans, acts and learns: which part helps?",
+   "category": "closed_loop",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Planning again after every step helped most (+0.48 and +0.20 points per mission), learning the ground less (+0.11 and +0.05). Three rovers that share were not shown to beat one rover with the same experience in the known kind of world. Textbook methods, simulation only.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up world, written by the same AI session as the methods; nothing here speaks about real use.",
+    "The permission step is a small test version in the same process as the agent, not MCPGate.",
+    "Other compilers or computers may give slightly different digits.",
+    "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Better forecasts without planning again brought nothing, and cost points in the harder kind.",
+    "Three rovers that share were not shown to beat one rover with all missions in the known kind of world, and did so barely in the harder kind.",
+    "Checking a lying member was not shown to help in the harder kind of world.",
+    "In the harder kind of world the agent enters a forbidden cell in 30% of the missions."
+   ],
+   "related": [
+    "missions-that-survive-crashes-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "agent-sensor-trust",
+     "category": "closed_loop",
+     "question": "Does learning which sensor to trust find the position more often?",
+     "outcome": "SUPPORTED",
+     "result": "+0.016 and +0.038 of the readings",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "agent-learned-ground",
+     "category": "closed_loop",
+     "question": "Does learning each kind of ground make outcomes less surprising?",
+     "outcome": "SUPPORTED",
+     "result": "surprise -0.150 and -0.069, less is better",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "agent-feedback",
+     "category": "closed_loop",
+     "question": "Does planning again after every step beat one plan?",
+     "outcome": "SUPPORTED",
+     "result": "+0.482 and +0.204 points per mission",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "agent-learning",
+     "category": "closed_loop",
+     "question": "Does learning the ground raise the score?",
+     "outcome": "SUPPORTED",
+     "result": "+0.113 and +0.046 points per mission",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "agent-sharing",
+     "category": "closed_loop",
+     "question": "Do three rovers that share beat three alone?",
+     "outcome": "SUPPORTED",
+     "result": "+0.025 and +0.020 points per mission",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "agent-sharing-same-experience",
+     "category": "closed_loop",
+     "question": "Do three rovers that share beat one rover with all their missions?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.013 (-0.014 to +0.040) in the known kind; +0.032 (+0.002 to +0.062) in the harder kind, supported there, barely",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "agent-lying-member",
+     "category": "closed_loop",
+     "question": "Does checking who said it help when one member lies?",
+     "outcome": "NOT_SHOWN",
+     "result": "supported in the known kind, +0.044; not shown in the harder kind, -0.011 (-0.033 to +0.011)",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "27f55e20e410e1ce17ebe85c48bab5d26ef2f6e2754ae02ba665337a936e408e",
+   "outside_replications": 0
+  },
+  {
+   "folder": "advisers-with-common-errors-2026-12-29",
+   "id": "advisers-with-common-errors-2026-12-29",
+   "initiative": "Directive 106",
+   "title": "Seven advisers of unequal quality: does it pay to see who errs together?",
+   "category": "first_order",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Yes, by a small margin: +0.019 and +0.013 points per question over the best usual method, in made-up worlds that contain such common errors. Also using stated sureness made it worse. No people and no language model took part.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up world, written by the same AI session as the methods; nothing here speaks about real use.",
+    "The world contains exactly the fault the method looks for.",
+    "The advisers are programs; nothing here speaks about people working with AI.",
+    "In two published files a folder name is left out, so they do not fit their locked hashes.",
+    "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Also using how sure the advisers say they are was worse than leaving it out.",
+    "The lead over the best usual method is small."
+   ],
+   "related": [
+    "which-answers-to-check-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "advisers-proven-expert",
+     "category": "first_order",
+     "question": "Does going to the proven expert beat the best adviser so far?",
+     "outcome": "SUPPORTED",
+     "result": "+0.095 and +0.057 points per question",
+     "file": "rows-264007877.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "advisers-best-few",
+     "category": "first_order",
+     "question": "Do the best few advisers beat the one expert?",
+     "outcome": "SUPPORTED",
+     "result": "+0.055 and +0.034 points per question",
+     "file": "rows-264007877.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "advisers-pay-as-needed",
+     "category": "first_order",
+     "question": "Does paying only for useful advice beat the best few?",
+     "outcome": "SUPPORTED",
+     "result": "+0.024 and +0.017 points per question",
+     "file": "rows-264007877.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "advisers-common-errors",
+     "category": "first_order",
+     "question": "Does seeing common errors beat the best usual method?",
+     "outcome": "SUPPORTED",
+     "result": "+0.019 and +0.013 points per question",
+     "file": "rows-264007877.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "advisers-common-errors-textbook",
+     "category": "first_order",
+     "question": "Does seeing common errors beat textbook weighting?",
+     "outcome": "SUPPORTED",
+     "result": "+0.127 and +0.159 points per question, a weaker rival",
+     "file": "rows-264007877.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "advisers-found-settings",
+     "category": "first_order",
+     "question": "Do settings found by a program beat settings made by hand?",
+     "outcome": "SUPPORTED",
+     "result": "+0.019 and +0.023 points per question",
+     "file": "rows-264007877.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "advisers-sureness",
+     "category": "first_order",
+     "question": "Do sureness and common errors together beat corrected sureness alone?",
+     "outcome": "SUPPORTED",
+     "result": "+0.085 and +0.086 points per question; still worse than common errors alone",
+     "file": "rows-264007877.txt.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "96bc8bfb125d6ad91763bd021ee0938a9e2d8e09854f1eebde38a92297f191be",
    "outside_replications": 0
   },
   {

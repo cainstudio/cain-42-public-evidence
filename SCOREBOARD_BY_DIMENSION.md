@@ -187,9 +187,9 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
 | benchmark | 8 | 0 | 2 | 0 | 0 |
-| closed_loop | 9 | 1 | 0 | 2 | 0 |
+| closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
-| first_order | 28 | 3 | 0 | 0 | 0 |
+| first_order | 37 | 6 | 1 | 0 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 21 | 8 | 1 | 1 |
