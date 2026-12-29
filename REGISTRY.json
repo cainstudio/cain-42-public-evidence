@@ -2,6 +2,79 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "small-switch-and-learning-2026-12-29",
+   "id": "small-switch-and-learning-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "A one-line packing rule found by search beats best fit, also on unseen kinds of streams",
+   "category": "closed_loop",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I compact/compact.py check",
+    "python3 -I compact/second.py sum",
+    "python3 -I lifelong/second.py"
+   ],
+   "limitations": [
+    "Simulated streams of 5,000 whole sizes, bins of 100.",
+    "Both packing rules are known, and so is choosing by features; no claim of novelty.",
+    "The learning rule SS* was not tested.",
+    "The Lean theorems are about small models, not about the real permission gate or programs.",
+    "The raw server records of the forecasting test are not published.",
+    "Written by an outside AI agent; not recursive self-improvement; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The rule is worse than best fit on 902 of 4,851 uniform ranges of sizes, by up to 2.3 points.",
+    "That it loses nothing against a memory of all training streams was not shown.",
+    "A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won."
+   ],
+   "related": [
+    "look-ahead-packing-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "switch-familiar",
+     "category": "closed_loop",
+     "question": "Does the found rule beat best fit on familiar kinds?",
+     "outcome": "SUPPORTED",
+     "result": "-1.33 [-1.59, -1.07] points",
+     "file": "compact/exam-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "switch-unseen",
+     "category": "closed_loop",
+     "question": "Does it carry over to unseen kinds?",
+     "outcome": "SUPPORTED",
+     "result": "-0.97 [-1.25, -0.69] points",
+     "file": "compact/exam-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "switch-memory",
+     "category": "negative",
+     "question": "No loss against the full memory?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.08 [-0.28, +0.13]",
+     "file": "compact/exam-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "lifelong-replay",
+     "category": "closed_loop",
+     "question": "Do ten kept examples per world prevent forgetting?",
+     "outcome": "SUPPORTED",
+     "result": "-0.312 [-0.384, -0.243] points",
+     "file": "lifelong/exam-rows-0.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "76346a00c989dbd3689b36d0d5b7091de44c0c2632479238aa417ef4a06e84e9",
+   "outside_replications": 0
+  },
+  {
    "folder": "search-policy-studies-2026-12-29",
    "id": "search-policy-studies-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

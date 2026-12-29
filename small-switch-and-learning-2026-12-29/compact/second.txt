@@ -1,0 +1,3 @@
+streams 384 different from the exam: 0
+compact - best fit, home: -1.331, better 142, same 44, worse 6, of 192
+compact - best fit, away: -0.972, better 97, same 76, worse 19, of 192

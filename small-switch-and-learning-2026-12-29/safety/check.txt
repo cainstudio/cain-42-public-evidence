@@ -1,0 +1,7 @@
+original accepted: 6 statements
+refused: bins may be overfilled (room not checked)
+refused: an item disappears
+refused: the agent runs without a permit
+refused: a permit is not used up
+refused: a used permit may be granted again
+refused: a proof left open with sorry

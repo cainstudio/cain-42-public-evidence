@@ -1,0 +1,2 @@
+tried 4026 switches in 654 s; training: best fit 5.61, best simple 4.27, best 4.12; second set: best fit 6.09, chosen 4.82
+rule: sum of squares if share of commonest size <= 0.1 and open bins <= 625, else best fit

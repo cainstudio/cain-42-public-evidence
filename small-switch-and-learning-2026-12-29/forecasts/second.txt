@@ -1,0 +1,4 @@
+processor outcomes equal to the server's own text report: 2160 of 2160; last values 2160 of 2160
+10 minutes: fused - last value -0.12  held fixed / self-correcting 67.2 80.1
+60 minutes: fused - last value 0.02  held fixed / self-correcting 66.3 80.0
+360 minutes: fused - last value -0.212  held fixed / self-correcting 66.2 74.3
