@@ -1,0 +1,280 @@
+{
+ "title": "Does recursion compound? Two generations of an evolving search policy, packing formulas",
+ "frozen_at": "2026-12-28T15:01:56Z",
+ "repository": "cain-42-public-evidence, local branch compounding/recursive-search-2026-12-28, not pushed",
+ "base_commit": "e86220c1a18b469f471a32c7c2b40fe0bd6651ae",
+ "question": "Can generation 1 improve the way of searching so that generation 2 improves it further, at equal compute, without inherited solutions?",
+ "run": {
+  "lines": 40,
+  "workers": 5,
+  "seed_base": 81000000,
+  "cycles": 9,
+  "budget": 1500000,
+  "train": 4,
+  "trial_units": 2000,
+  "children": 1,
+  "screen_tasks": 8,
+  "select_top": 32,
+  "select_instances": 16,
+  "verified_per_cycle": 4,
+  "verified_kept": 30,
+  "abroad_top": 40,
+  "abroad_instances": 2,
+  "library_max": 8,
+  "programs_max": 5,
+  "fresh_units": 4000,
+  "sealed_instances": 20,
+  "sealed_items": 2000,
+  "generations": [
+   4,
+   8
+  ],
+  "mechanism_units": 8000,
+  "primary": [
+   "recursive",
+   "fixed_improver",
+   "fixed_no_memory",
+   "reset_improver",
+   "original_proposer",
+   "random_improver",
+   "shuffled_memory",
+   "flat"
+  ],
+  "secondary_lines": 20,
+  "improver_tasks": 36,
+  "memory_tasks": 24,
+  "memory_units": 1000,
+  "home_tasks": 240,
+  "general_tasks": 72,
+  "mechanism_arms": [
+   "recursive",
+   "reset_improver",
+   "original_proposer",
+   "random_improver"
+  ],
+  "trial": false,
+  "mechanism_repeats": 4,
+  "improver": {
+   "subtree": 1.0,
+   "point": 1.0,
+   "constant": 1.0,
+   "grow": 1.0,
+   "shrink": 1.0,
+   "cross": 1.0,
+   "call": 1.0,
+   "moves": [],
+   "number": 0.2,
+   "depth": 3.0,
+   "sigma": 0.5,
+   "steps": 1.0,
+   "late": 0.0,
+   "credit": 1.0,
+   "press": 1.0,
+   "elite": 0.2,
+   "sizes": 4.0,
+   "earlies": 5.0,
+   "stop": 1.0,
+   "ask": 5.0,
+   "largest": 16.0,
+   "holes": 3.0,
+   "m_step": 0.9,
+   "m_count": 3.0,
+   "m_move": 0.3,
+   "m_learn": 0.25
+  },
+  "size_limit": 64
+ },
+ "files": {
+  "engine.py": "f757d7f01552167b047652ce18a21034b59bb22f778794e172ad0d72fecf63a8",
+  "pack.c": "50c6353f4b8c95af2850bc8e08e468a551dcf4880732602af87977af595bb319",
+  "run.py": "0b3d708e2b83b51824124dd608ec47cfa300465d88be1f805bb664b80a2ae984",
+  "gates.py": "105fdd41a15c5724f366e7fc366e782c7c69432916675f2a207145eb38f6aa03",
+  "recheck.py": "7a3faa00e2987e87c8b6adf699791a3c0ea6f64b9040edc5566cd696865f63dd",
+  "../../adoption-rule/champion_policy.py": "7a110976eb4e0ef2effbfe2b93c8a05ba722f0a598037b8dd8a4c18379da48b8",
+  "../../adoption-rule/paired_exam.py": "1a92541e422b7cd2be38ff7b806a3a7741338de80a80bd1716e80e5829606001",
+  "report.py": "8858a467f7ce52e846c2281770ab4253279552a9061c98887ddc8dd747ae51dc"
+ },
+ "tasks": {
+  "text": "A task is role/world/name; instance i is drawn with random.Random(f'{task}/{i}') by WORLDS in engine.py",
+  "home": "Weibull(45,3) clipped 1..100, bin 100",
+  "third group (exams of memory and general program, partly of the policy)": [
+   "uniform",
+   "triangle",
+   "skewed"
+  ],
+  "foreign, opened only after the last decision": [
+   "weibull, larger bins",
+   "uniform, smaller bins",
+   "two sizes",
+   "many small",
+   "four sizes",
+   "growing items",
+   "covering"
+  ],
+  "roles": "search, validation and sealed items never overlap (checked by checksum of the items while running); sealed and foreign tasks cannot be created before the last decision",
+  "sealed home and foreign": "20 instances of 2000 items per world and line, the same for all arms of a line"
+ },
+ "seeds": {
+  "lines": "81000000 to 81000039; every random number follows from line, arm and purpose",
+  "rule": "all lines are run and reported; none is replaced"
+ },
+ "arms": [
+  "recursive",
+  "fixed_improver",
+  "reset_improver",
+  "original_proposer",
+  "random_improver",
+  "shuffled_memory",
+  "corrupted_memory",
+  "evolving_no_memory",
+  "fixed_no_memory",
+  "ungated_memory",
+  "no_primitives",
+  "no_length_rule",
+  "flat",
+  "flat2x"
+ ],
+ "arms_explained": {
+  "primary, all lines": [
+   "recursive",
+   "fixed_improver",
+   "fixed_no_memory",
+   "reset_improver",
+   "original_proposer",
+   "random_improver",
+   "shuffled_memory",
+   "flat"
+  ],
+  "secondary, first lines only": [
+   "corrupted_memory",
+   "evolving_no_memory",
+   "ungated_memory",
+   "no_primitives",
+   "no_length_rule"
+  ],
+  "secondary_lines": 20,
+  "definition": {
+   "recursive": {},
+   "fixed_improver": {
+    "evolve": false
+   },
+   "reset_improver": {
+    "reset": true
+   },
+   "original_proposer": {
+    "old_proposer": true
+   },
+   "random_improver": {
+    "blind": true
+   },
+   "shuffled_memory": {
+    "memory": "shuffled"
+   },
+   "corrupted_memory": {
+    "memory": "corrupted"
+   },
+   "evolving_no_memory": {
+    "memory": "none"
+   },
+   "fixed_no_memory": {
+    "evolve": false,
+    "memory": "none"
+   },
+   "ungated_memory": {
+    "memory": "ungated"
+   },
+   "no_primitives": {
+    "primitives": false
+   },
+   "no_length_rule": {
+    "length_rule": false
+   },
+   "flat": "one search, rows at B and 2B"
+  }
+ },
+ "compute": {
+  "unit": "one formula on one instance of 1,000 items",
+  "budget_per_line_and_arm": 1500000,
+  "flat2x": 3000000,
+  "rule": "search, screening, exams and selection are paid from one counter that refuses to pass the limit; sealed scoring, mechanism test and fresh starts are measurement after the end, equal for everything compared"
+ },
+ "adoption": {
+  "policy": "champion-policy-v2.1, file unchanged (checksum in files)",
+  "score": "percentage points of waste, so the smallest useful gain 0.01 is a hundredth of a point",
+  "added around it": [
+   "values that are not finite are refused before the exam",
+   "search against validation overlap is refused (v2.1 checks only validation against sealed)",
+   "a crash in an exam stops the run instead of counting as a refusal"
+  ]
+ },
+ "gates": {
+  "program": "gates.py (checksum in files) is the exact definition",
+  "1 sustained improvement": "gain of the last three cycles > 0; last third minus half the middle third > 0; champion of generation 2 better than of generation 1",
+  "2 equal compute": "recursive better than flat and than fixed_no_memory, both with budget B",
+  "3 second order": "recursive better than fixed_improver; M1 better than M0 and M2 better than M1 from an empty start; better than reset_improver; M2 better than the M2 proposed M0's way. M0, M1 and M2 are compared on the mean of all eleven sealed worlds; guard 3f: in the seven worlds never used for learning, M1 against M0 and M2 against M1 may not lose more than 0.10 points",
+  "4 transfer": "general program against best fit, new search with against without knowledge in foreign packing worlds and in covering: lower limits above -0.1 points; every foreign world alone above -0.25",
+  "rule": "PASS: the lower limit of the 95% interval is above the bar (gates 2 and 3 main comparisons also Holm-corrected p < .05). SHOWN, BUT SMALLER THAN USEFUL: the lower limit is above 0 but the upper limit is below 0.10 points; this is not a pass. FAIL: the lower limit is not above 0 and the interval excludes the smallest useful gain of 0.10 points; for 'not worse than' parts it lies wholly below the bar. INCONCLUSIVE: anything between. A gate is PASS only if all its parts are PASS, FAIL if any part is FAIL, otherwise the worst of its parts (INCONCLUSIVE before SHOWN, BUT SMALLER). Verdict A needs PASS in all four gates.",
+  "margins": "0.1 points is about a tenth of the gain that checked memory brought in the feedback study (+1.10); 0.25 allows for the larger spread of a single world. LINK (-0.0141, a share of the optimum, another engine) and P3 (-11.38 points) are on different scales, are not used for the margin, and LINK is not tested again.",
+  "standing still": "The general program starts as best fit, so 4a can pass without any gain. The report prints in how many lines it is still best fit.",
+  "verdicts": {
+   "A": "COMPOUNDING DEMONSTRATED",
+   "B": "PARTIAL COMPOUNDING EVIDENCE",
+   "C": "COMPOUNDING NOT DEMONSTRATED",
+   "D": "EXPERIMENT INCOMPLETE"
+  },
+  "smallest gain of practical interest": "0.10 points for gates 2 and 3; a smaller significant gain is reported as such"
+ },
+ "statistics": {
+  "unit": "line",
+  "interval": "95% percentile bootstrap over lines, 10,000 draws, fixed seed",
+  "test": "two-sided signed-rank, exact without ties",
+  "multiple comparisons": "Holm over gates 2 and 3; Holm over eight mechanism tests for verdict B; all other comparisons are labelled uncorrected",
+  "missing data": "none allowed: a missing or broken row makes the verdict D. A crashed line is run again unchanged only if the cause lies outside the programs (power, memory); this is reported",
+  "exclusions": "none",
+  "stopping": "fixed number of lines, no look at results before all are finished",
+  "power": {
+   "source": "measured and calculated by the reviewing session on trial seeds before the freeze; the 7-world entry was calculated by the writing session",
+   "spread_per_search_points": 0.65,
+   "trial length": "A known difference (new fixed policy against the December default) was measured on new seeds: 1,000 units +0.08 (se 0.08), 1,500 -0.07 (0.06), 2,000 +0.20 (0.09), 4,000 +0.26 (0.18); at 20,000 units +0.16 (0.14). Agreement of short trials with 40,000 units could not be determined: 11 random changes differ by less than the noise at every length. 2,000 is chosen as the shortest length that saw the difference; the choice is itself uncertain.",
+   "policy exam, 36 tasks, probability that a truly better policy is adopted": {
+    "0.05": 0.13,
+    "0.1": 0.26,
+    "0.2": 0.64,
+    "0.3": 0.91
+   },
+   "mechanism test, 40 lines, 4 repeats, mean of 11 worlds": {
+    "0.10": 0.77,
+    "0.20": 1.0
+   },
+   "assumed, not measured": "true spread between lines 0.15 points",
+   "lines": "40, about 12 hours on five processes as estimated from full-size trial lines; 60 would take about half as long again; 60 would give 0.92 instead of 0.77 at 0.10 points",
+   "consequence": "Average policy gains of 0.10 points and less will probably not be seen. Such a part is then INCONCLUSIVE (too small to see), which is not evidence of no effect; the gate still does not pass.",
+   "for information, no gate uses it: 7 worlds unknown to the policy, approximate": {
+    "0.10": 0.65,
+    "0.20": 0.99
+   },
+   "policy exam in words": "a true gain of 0.1 is adopted about 1 time in 4, 0.2 about 2 times in 3"
+  }
+ },
+ "before_the_plan": {
+  "trial seeds": "60,000,000 to 69,999,999 only; none of the plan's seeds was used",
+  "tuning of the fixed policy": "tuning_1.json, tuning_2.json, tuning_3.json, home world only",
+  "trial.json": "settings of the trial runs",
+  "disclosure": "Two short trial calls (line 60,500,000, budgets 60,000 and 45,000, 28 December 2026, about 14:20) scored foreign worlds by mistake; the first printed seven fresh-start pairs. The checking session opened foreign worlds twice on the same day before it knew the stand-ins: about 14:20 random, not searched, programs in all eleven worlds to compare two packers (seed 65,000,001), and about 14:37 one small trial (fixed_improver, line 66,100,000, budget 76,000) whose programs were scored abroad. No setting, margin or gate was chosen from any of these scores. After the 14:37 look, and before any run with the plan's seeds, gates.py was changed: outcomes INCONCLUSIVE and SHOWN, BUT SMALLER THAN USEFUL; the improver comparison 3b, 3c and 3e moved from the seven unseen worlds to the mean of all eleven, with guard 3f added for the seven. The reason was the power calculation, not the scores seen. Since then trial runs use stand-ins for foreign worlds. The four foreign worlds of the scaling study were known to us from that study."
+ },
+ "limits": [
+  "one sealed home result has a spread of about 1 point, so gates 2 and 3 on home see only larger effects",
+  "whether short trials rank policies like long searches could not be answered",
+  "small gains: see statistics.power.consequence",
+  "the fixed policy was tuned on 20 pairs per variant; its advantage over the December default was 0.56 points there and 0.16 (se 0.14) on new seeds",
+  "one toy problem, one computer, no language model, not the CAIN-42 engine",
+  "gates, checker and engine were written by different sessions of the same project; this is no outside check",
+  "the ways of changing (m_*) have no exam of their own"
+ ],
+ "machine": {
+  "python": "3.14.4",
+  "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "system": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "workers": 5
+ }
+}

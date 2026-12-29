@@ -1,0 +1,181 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "five-tests-no-compounding-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Five planned tests: CAIN's improvements do not compound",
+ "category": "negative",
+ "related": [
+  "search-policy-studies-2026-12-29",
+  "parent-rule-recheck-2026-12-28"
+ ],
+ "question": "Does CAIN-42 get better at getting better?",
+ "result": "No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems.",
+ "raw_results": [
+  "g2/rows.jsonl",
+  "g2/known-rules.jsonl",
+  "compounding/rows.jsonl",
+  "policy-search/rows.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I recheck.py"
+ ],
+ "claims": [
+  {
+   "claim": "G2 beats greedy",
+   "file": "recheck.txt",
+   "contains": "G2 - greedy: -0.274 (-0.362 to -0.189); above 0 in 210, below 0 in 349, of 560"
+  },
+  {
+   "claim": "G2 loses to G1",
+   "file": "recheck.txt",
+   "contains": "G2 - archive (G1): +0.095 (+0.020 to +0.174); above 0 in 300, below 0 in 260, of 560"
+  },
+  {
+   "claim": "a known rule beats G2",
+   "file": "recheck.txt",
+   "contains": "G2 - sum of squares: +1.369 (+1.312 to +1.426); above 0 in 554, below 0 in 6, of 560"
+  },
+  {
+   "claim": "no gain at the end",
+   "file": "recheck.txt",
+   "contains": "gate 1: gain in cycles 7 to 9: +0.008 (-0.002 to +0.020); above 0 in 7, below 0 in 2, of 40"
+  },
+  {
+   "claim": "a plain search with fresh examples does as well",
+   "file": "recheck.txt",
+   "contains": "gate 2: against a plain search with fresh examples: +0.008 (-0.012 to +0.028); above 0 in 20, below 0 in 18, of 40"
+  },
+  {
+   "claim": "evolving the improver does not help",
+   "file": "recheck.txt",
+   "contains": "gate 3: against a fixed improver: +0.003 (-0.019 to +0.025); above 0 in 20, below 0 in 19, of 40"
+  },
+  {
+   "claim": "the finished formula does badly elsewhere",
+   "file": "recheck.txt",
+   "contains": "gate 4: finished formula against best fit, foreign worlds: -11.955 (-22.040 to -4.132); above 0 in 0, below 0 in 36, of 40"
+  },
+  {
+   "claim": "learned knowledge helps new searches",
+   "file": "recheck.txt",
+   "contains": "gate 4: new search with against without knowledge, foreign packing: +0.615 (+0.468 to +0.752); above 0 in 38, below 0 in 2, of 40"
+  },
+  {
+   "claim": "the milder exam is better",
+   "file": "recheck.txt",
+   "contains": "T1 exam1 - exam2: +0.030 (+0.015 to +0.046); above 0 in 36, below 0 in 11, of 96"
+  },
+  {
+   "claim": "generations equal one long run",
+   "file": "recheck.txt",
+   "contains": "T2 raw - flat: +0.020 (-0.006 to +0.046); above 0 in 55, below 0 in 41, of 96"
+  },
+  {
+   "claim": "CAIN loses to racing",
+   "file": "recheck.txt",
+   "contains": "main cain - racing: -0.254 (-0.292 to -0.218); above 0 in 1, below 0 in 47, of 48"
+  },
+  {
+   "claim": "CAIN loses to random search",
+   "file": "recheck.txt",
+   "contains": "cain - random: -0.215 (-0.256 to -0.172); above 0 in 2, below 0 in 46, of 48"
+  },
+  {
+   "claim": "evolution beats random from a good start",
+   "file": "recheck.txt",
+   "contains": "main evolve - random: +0.064 (+0.028 to +0.098); above 0 in 34, below 0 in 13, of 48"
+  },
+  {
+   "claim": "evolution not shown better than its start",
+   "file": "recheck.txt",
+   "contains": "main evolve - stay: +0.025 (-0.003 to +0.053); above 0 in 28, below 0 in 18, of 48"
+  }
+ ],
+ "negative_findings": [
+  "G2 lost to its predecessor G1 on 560 new tasks.",
+  "The known rule sum of squares beat G2 in 554 of 560 tasks.",
+  "All four gates of the compounding study failed.",
+  "Evolving the improver used 35% of the compute and did not help.",
+  "Four generations were not better than one long run.",
+  "CAIN's search for its settings lost to racing and to random search.",
+  "From a good start evolution was not shown better than keeping the start."
+ ],
+ "limitations": [
+  "Own tasks and engines; no outside benchmark.",
+  "The searches cannot be repeated from this package; the numbers can be recalculated.",
+  "Racing is a short own version, not the irace program.",
+  "Parent rules of other systems were tested, not those systems.",
+  "The comparisons with sum of squares and best fit were not planned.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "Not evidence of recursive self-improvement."
+ ],
+ "experiments": [
+  {
+   "id": "g2-greedy",
+   "category": "evolution",
+   "question": "Is G2 better than greedy?",
+   "outcome": "SUPPORTED",
+   "result": "-0.274 [-0.359, -0.186] points of waste",
+   "file": "g2/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "g2-g1",
+   "category": "evolution",
+   "question": "Is G2 better than its predecessor G1?",
+   "outcome": "CONTRADICTED",
+   "result": "+0.095 [+0.016, +0.175] points of waste",
+   "file": "g2/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "compounding-four-gates",
+   "category": "evolution",
+   "question": "Do two generations of an evolving search policy compound?",
+   "outcome": "NOT_SHOWN",
+   "result": "all four planned gates failed",
+   "file": "compounding/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "milder-exam",
+   "category": "evolution",
+   "question": "Is a milder exam for accepting changes better?",
+   "outcome": "SUPPORTED",
+   "result": "+0.030 [+0.015, +0.046]",
+   "file": "policy-search/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "generations-one-run",
+   "category": "evolution",
+   "question": "Are four generations equal to one long run within 0.05?",
+   "outcome": "SUPPORTED",
+   "result": "+0.020 [-0.006, +0.046]",
+   "file": "policy-search/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "cain-racing",
+   "category": "evolution",
+   "question": "Is CAIN's policy search better than racing?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.254 [-0.293, -0.216]",
+   "file": "policy-search/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "evolution-good-start",
+   "category": "evolution",
+   "question": "Does evolution beat both its start and random search?",
+   "outcome": "NOT_SHOWN",
+   "result": "against the start +0.025 [-0.005, +0.055], against random +0.064 [+0.027, +0.101]",
+   "file": "policy-search/rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}
