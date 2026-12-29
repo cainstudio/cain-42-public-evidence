@@ -285,6 +285,82 @@
    "outside_replications": 0
   },
   {
+   "folder": "repair-questions-and-real-forecasts-2026-12-29",
+   "id": "repair-questions-and-real-forecasts-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "One good question repairs more code; equations found in simulation do not win on real El Nino records",
+   "category": "negative",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Mixed. One chosen question raises correct repairs from 80% to 95.5%; a vote does not help. Found equations beat similar past states on simulated systems, but win nothing at 6 months on real El Nino records.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I repair/repair.py report",
+    "python3 -I repair/second.py count",
+    "python3 -I dynamics/dynamics.py report",
+    "python3 -I elnino/elnino.py report",
+    "python3 -I elnino/second.py"
+   ],
+   "limitations": [
+    "Planted single edits in small functions; no person took part in the question test.",
+    "Simulated systems are textbook kinds with all variables seen and 1% noise.",
+    "One real system with few El Ninos in the test years; not compared with forecast centres.",
+    "Known methods; plans and programs were written by an outside AI agent.",
+    "Not recursive self-improvement; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "One repair in five passed all tests and was wrong.",
+    "A vote among the passing edits was not shown to help: +2.2 points, -1.0 to +6.1.",
+    "Wrong answers to the question spoiled a correct repair in 11 of 312 cases.",
+    "On real El Nino records none of three planned tests was won; at 9 months the found equations were worse than simple rules on average.",
+    "A limit on clock time made one correct repair look wrong on a busy server; found by our own repeat."
+   ],
+   "related": [
+    "hypotheses-proofs-tracing-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "repair-chosen-question",
+     "category": "closed_loop",
+     "question": "Does a chosen question give more correct repairs than a random one?",
+     "outcome": "SUPPORTED",
+     "result": "+10.6 [+4.2, +17.6] points",
+     "file": "repair/rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "repair-vote",
+     "category": "negative",
+     "question": "Does a vote among passing edits help?",
+     "outcome": "NOT_SHOWN",
+     "result": "+2.2 [-1.0, +6.1] points",
+     "file": "repair/rows-1.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "equations-simulated",
+     "category": "closed_loop",
+     "question": "Do found equations beat similar past states from unusual starts?",
+     "outcome": "SUPPORTED",
+     "result": "-0.675 [-1.239, -0.152]; simulation",
+     "file": "dynamics/rows-0.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "el-nino-six-months",
+     "category": "negative",
+     "question": "Do they beat a simple rule on real El Nino records?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.003 [-0.161, +0.144] degrees",
+     "file": "elnino/rows.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "9a16bd52b0d1d7b64897a5f46407c3d5e7ba9340d33ffce0f3d397e9096aa88f",
+   "outside_replications": 0
+  },
+  {
    "folder": "packing-proofs-lean-2026-12-29",
    "id": "packing-proofs-lean-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",

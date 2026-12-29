@@ -1,0 +1,7 @@
+learned on 300 months to 2004; dT/dt = +0.003 -0.017*T +0.082*W +0.002*T*T +0.040*T*W -0.005*W*W; dW/dt = +0.049 -0.204*T +0.009*W -0.055*T*T +0.056*T*W -0.010*W*W
+  3 months ahead, 255 forecasts, mean error in degrees: found 0.395  straight line 0.404  similar past 0.431  fades away 0.469  stays as it is 0.505  average 0.687
+  6 months ahead, 252 forecasts, mean error in degrees: found 0.662  straight line 0.674  similar past 0.673  fades away 0.666  stays as it is 0.805  average 0.692
+  9 months ahead, 249 forecasts, mean error in degrees: found 0.809  straight line 0.796  similar past 0.759  fades away 0.699  stays as it is 0.935  average 0.699
+R1 6 months: found - fades away                              -0.003 (-0.161 to +0.144) not shown
+R2 6 months: found - similar past                            -0.011 (-0.086 to +0.073) not shown
+R3 6 months: doubt warns of an error above 0.75 degrees      0.431 (0.350 to 0.539) not shown

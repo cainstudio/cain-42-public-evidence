@@ -1,0 +1,9 @@
+"""second count: own intervals over kinds; doubt; and four systems solved again with a smaller step to test the simulation itself"""
+import glob, json, math, os, statistics as st, sys
+sys.dont_write_bytecode = True; H = os.path.dirname(os.path.abspath(__file__)); X = [json.loads(l) for p in glob.glob(H + "/rows-*.jsonl") for l in open(p)]; print(len(X), "systems", len({(x["system"], x["draw"]) for x in X}), "different")
+for new in (False, True):
+    K = {}; [K.setdefault(x["system"], []).append(t["found"] - t["similar past"]) for x in X for t in x["tests"] if t["new"] == new]; m = [st.mean(v) for v in K.values()]; se = st.stdev(m) / len(m) ** .5; print("unusual start:" if new else "usual start:", f"found - similar past {st.mean(m):+.3f} ({st.mean(m) - 2.73 * se:+.3f} to {st.mean(m) + 2.73 * se:+.3f}); better in {sum(v < 0 for v in m)} of {len(m)} kinds;", {k: round(st.mean(v), 2) for k, v in K.items()})
+V = [(t["doubt"], t["found"]) for x in X for t in x["tests"]]; q = sorted(V)[len(V) // 2][0]; print(f"half with least doubt: mean error {st.mean(e for d, e in V if d < q):.3f}, bad {sum(e > .5 for d, e in V if d < q)}; other half: {st.mean(e for d, e in V if d >= q):.3f}, bad {sum(e > .5 for d, e in V if d >= q)}")
+for lib in (True, False): Z = [(t["doubt"], t["found"] > .5) for x in X if x["inside"] == lib for t in x["tests"]]; a = [d for d, b in Z if b]; b = [d for d, b in Z if not b]; print("right form possible" if lib else "right form not possible", "bad", len(a), "of", len(Z), "; warning quality", round(sum((x > y) + .5 * (x == y) for x in a for y in b) / len(a) / len(b), 3) if a and b else "-")
+sys.path.insert(0, H); import dynamics as D, random
+for n in ("lotka", "vdp", "rossler", "lorenz"): f = D.F[n][1](random.Random(1)); s = [.5] * len(D.F[n][2]); a = D.walk(f, s, D.F[n][3], 50); b = D.walk(f, s, D.F[n][3], 50, 80); print(n, "largest error of the simulation", f"{max(abs(p - q) for u, v in zip(a, b) for p, q in zip(u, v)):.1e}")
