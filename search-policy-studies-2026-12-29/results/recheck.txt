@@ -28,3 +28,12 @@
 4. Packing, second program, new streams
   sees bins - sum of squares: +0.200 (+0.068 to +0.331)
   from sum of squares - sum of squares: +0.259 (+0.171 to +0.347)
+5. Packing by length of the stream, points of waste gained by the formulas (below 0: they lose)
+  2000 items, weibull, over sum of squares: +0.130 (+0.040 to +0.219)
+  2000 items, weibull, over SS': +0.096 (-0.009 to +0.201)
+  2000 items, uniform, over sum of squares: +0.288 (+0.064 to +0.511)
+  2000 items, uniform, over SS': -0.039 (-0.275 to +0.198)
+  5000 items, weibull, over sum of squares: -0.341 (-0.477 to -0.204)
+  5000 items, weibull, over SS': -0.332 (-0.466 to -0.199)
+  5000 items, uniform, over sum of squares: -0.558 (-0.860 to -0.257)
+  5000 items, uniform, over SS': -0.745 (-1.044 to -0.446)
