@@ -22,9 +22,10 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
-## New on 29 December 2026: all results on one scoreboard, and three new packages
+## New on 29 December 2026: all results on one scoreboard, and four new packages
 - **[Scoreboard by dimension](SCOREBOARD_BY_DIMENSION.md):** what is supported, not shown and contradicted, for twelve questions from capability to governance. There is no total score, so a good row cannot hide a bad one.
 - **[The governed loop runs with a real task](governed-loop-trials-2026-12-29):** two trial generations were proposed, permitted, run, checked and only then adopted: 386, then 365 gates, no wrong circuit. **This shows that the parts work together, not self-improvement.** A program gave the permissions, not a person.
+- **[What stands behind our five-generation claims](foundation-audit-2026-12-29):** an internal audit. RSI-X has never improved five times in a row; its best line has 3 of 5 steps. One small separate study improved six times, by choosing from changes that people had written.
 - **[Our methods against strong rivals](strong-rivals-2026-12-29):** exploratory, internal, mostly negative. A textbook method solves about 87 of 100 of our circuit problems, our best method 54. Five generations showed no advantage over one long run.
 - **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
 

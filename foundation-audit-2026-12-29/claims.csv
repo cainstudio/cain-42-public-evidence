@@ -1,0 +1,24 @@
+number,what the registry says,evidence link exists,check program
+C01,SUPPORTED,yes,ran without an error
+C02,SUPPORTED,yes,ran without an error
+C03,SUPPORTED,yes,ran without an error
+C04,CONTRADICTED,yes,ran without an error
+C05,NOT SHOWN,yes,ran without an error
+C06,CONTRADICTED,yes,ran without an error
+C07,SUPPORTED,yes,ran without an error
+C08,NOT SHOWN,yes,none
+C09,PARTLY,yes,none
+C10,NOT DONE,yes,none
+C11,NOT TRUE TODAY,yes,none
+C12,RESEARCH GOAL,yes,none
+C13,NOT ESTABLISHED,yes,none
+C14,NOT SHOWN,yes,"long program, ended without a difference"
+C15,SUPPORTED,yes,"long program, ended without a difference"
+C16,CONTRADICTED,yes,"long program, ended without a difference"
+C17,SUPPORTED,yes,"long program, not finished"
+C18,NOT SHOWN,yes,"long program, not finished"
+C19,SUPPORTED,yes,ran without an error
+C20,SUPPORTED,yes,ran without an error
+C21,PARTLY,yes,ran without an error
+C22,NOT ESTABLISHED,yes,ran without an error
+C23,SUPPORTED,yes,ran without an error

@@ -1,0 +1,76 @@
+{
+ "id": "foundation-audit-2026-12-29",
+ "title": "What stands behind our five-generation claims: an internal audit",
+ "date": "2026-12-29",
+ "initiative": "Directives 81 to 91",
+ "category": "verification",
+ "status": "PARTIAL",
+ "exploratory": true,
+ "question": "Which lines of generations really improved step by step, and which parts exist and run?",
+ "result": "RSI-X never improved five times in a row (at most 3 of 5). One small separate study, E181, did so six times by choosing from ready-made changes. Second-order improvement and compounding are not established.",
+ "source_revision": null,
+ "outside_checks": [],
+ "related": [
+  "five-generation-trials-2026-12-29",
+  "governed-loop-trials-2026-12-29",
+  "strong-rivals-2026-12-29"
+ ],
+ "raw_results": [
+  "lines.csv",
+  "parts.csv",
+  "claims.csv",
+  "e181_steps.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "E181 steps",
+   "file": "check.txt",
+   "contains": "E181: 3 chains, 18 steps, clearly better than the parent: 18"
+  },
+  {
+   "claim": "governed run of RSI-X",
+   "file": "check.txt",
+   "contains": "RSI-X, governed run: 3 of 5"
+  },
+  {
+   "claim": "claims by outcome",
+   "file": "check.txt",
+   "contains": "SUPPORTED 9"
+  }
+ ],
+ "negative_findings": [
+  "No RSI-X line improved five times in a row.",
+  "No person approved a generation in the lines that have a record.",
+  "The rows of steps 4 and 5 of the governed run are missing.",
+  "Six of 23 public claims have no check program."
+ ],
+ "limitations": [
+  "Internal check by an AI session of the same project, not an independent one.",
+  "The notes on private parts cannot be checked from outside.",
+  "E180 and the CRYPTON generations were not recalculated.",
+  "One of three long check programs is not finished."
+ ],
+ "experiments": [
+  {
+   "id": "foundation-e181",
+   "category": "verification",
+   "question": "Do the 18 published steps of E181 follow from its rows?",
+   "outcome": "DESCRIPTIVE",
+   "result": "all 18 recalculated, no difference; six ready-made changes, 91% of the gain in the first three generations",
+   "file": "e181_steps.csv",
+   "exploratory": true
+  },
+  {
+   "id": "foundation-lines",
+   "category": "verification",
+   "question": "Has the main system improved five times in a row?",
+   "outcome": "DESCRIPTIVE",
+   "result": "no: 3 of 5, 2 of 5 and 2 of 5 in three lines",
+   "file": "lines.csv",
+   "exploratory": true
+  }
+ ]
+}

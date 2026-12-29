@@ -1,0 +1,19 @@
+chain,generation,tasks,gain over parent,campaign interval low,campaign interval high,change (written by people)
+main,1,576,0.174213,0.1525,0.1959,halving
+main,2,576,0.029604,0.0174,0.0418,neg_scope
+main,3,576,0.045926,0.0395,0.0524,lexicon
+main,4,576,0.005423,0.0033,0.0076,shrink
+main,5,576,0.007428,0.0045,0.0104,retraction
+main,6,576,0.011987,0.0079,0.0161,provenance
+rep1,1,576,0.165671,0.1525,0.1788,halving
+rep1,2,576,0.015730,0.0063,0.0251,lexicon
+rep1,3,576,0.052773,0.0362,0.0693,neg_scope
+rep1,4,576,0.006445,0.0036,0.0093,shrink
+rep1,5,576,0.006611,0.0035,0.0097,provenance
+rep1,6,576,0.009773,0.0060,0.0135,retraction
+rep2,1,576,0.063664,0.0563,0.0711,lexicon
+rep2,2,576,0.117907,0.1030,0.1328,halving
+rep2,3,576,0.069749,0.0510,0.0885,neg_scope
+rep2,4,576,0.005853,0.0039,0.0078,shrink
+rep2,5,576,0.005012,0.0032,0.0068,provenance
+rep2,6,576,0.011770,0.0080,0.0156,retraction

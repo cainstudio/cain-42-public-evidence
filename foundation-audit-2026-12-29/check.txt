@@ -1,0 +1,19 @@
+E181: 3 chains, 18 steps, clearly better than the parent: 18; sums 0.275, 0.257, 0.274; share of the first three: 91%
+RSI-X, governed run: 3 of 5, permission: a program
+RSI-X, pilot: 2 of 5, permission: no record
+RSI-X levels, copy of the governed run: 2 of 5, permission: a program
+E181, small separate study, three chains: 6 of 6, permission: no record
+Directive 78 trials, six chains: 1 to 3 of 5, permission: a program with test keys
+Governed loop with a real task: 2 of 2, permission: a program with test keys
+RSI-X: not counted passed, connected: no
+MCPGate core: 137 passed, connected: yes
+FALSEWORK open core: 33 passed, connected: yes
+PROOFLOOP open core: 36 passed, connected: yes
+KEYSTONE open core: 3 passed, connected: yes
+LSD: none passed, connected: no
+HEARTFORGE: 54 passed, connected: no
+CRYPTON: 7 passed, connected: no
+AETHER-33 core: 19 passed, connected: no
+ClawX: 2054 passed, connected: no
+claims: CONTRADICTED 3, NOT DONE 1, NOT ESTABLISHED 2, NOT SHOWN 4, NOT TRUE TODAY 1, PARTLY 2, RESEARCH GOAL 1, SUPPORTED 9
+check programs: long program, ended without a difference 3, long program, not finished 2, none 6, ran without an error 12
