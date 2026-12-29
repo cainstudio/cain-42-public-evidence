@@ -1,0 +1,4 @@
+# Note of the maker before the key is given out, 29 December 2026
+Three answer files checked by 52b76f: hashes as reported, 80 packages each, every verdict accept or reject; frozen files and packages unchanged.
+**Method, decided by C1 at 21:05 UTC (METHOD_DECISION.md); the maker agrees that it keeps the letter of the rule:** packages were read in groups and no program gave a verdict.
+**To be named in the result, more strongly than there:** the helper programs do more than arithmetic. They also print the tasks that stand in both lists, rows repeated in both tables, and the hashes. For "exam used for learning", "counted twice", "wrong unit" and "wrong identity" that is most of the work of finding the error. C1 and C1b are therefore an AI with a calculator made for this format, not an AI that only reads. A win or a tie against C2 must be described that way. The decision was made by C1, who is one of those tested.

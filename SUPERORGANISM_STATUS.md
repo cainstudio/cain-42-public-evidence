@@ -74,6 +74,7 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - Our simple hyperdimensional memory always chose best fit and was 0.909 points worse than an ordinary regression. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - The same regression also beat the learner that keeps ten examples (0.112 against 0.251, described comparison). ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
+- The AI critic did not beat a fixed program; no study separated them. ([self-critic-test-2026-12-29](self-critic-test-2026-12-29))
 - E172: on a wording the search never saw, the better process brought exactly nothing. ([second-order-audit-2026-12-29](second-order-audit-2026-12-29))
 - E179: three generations were required, two were reached; compounding not established. ([second-order-audit-2026-12-29](second-order-audit-2026-12-29))
 - E170: from a stronger start no better process was found. ([second-order-audit-2026-12-29](second-order-audit-2026-12-29))

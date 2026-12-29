@@ -359,6 +359,55 @@
    "outside_replications": 0
   },
   {
+   "folder": "self-critic-test-2026-12-29",
+   "id": "self-critic-test-2026-12-29",
+   "initiative": "Directives 82 to 90",
+   "title": "Does our AI critic find planted errors, and does it leave good work alone?",
+   "category": "verification",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "No advantage shown: two AI critics and a fixed program each found all 24 planted errors in 80 made-up studies and rejected none of 56 good ones. Too easy to tell them apart; free text was not tested.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up studies in a fixed form with planted errors; free text and real studies were not tested.",
+    "The AI critics used helper programs that did most of the work for four kinds of error.",
+    "One announced kind never occurred, four only once.",
+    "Critics, maker and second counter are sessions of the same AI model; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The AI critic did not beat a fixed program; no study separated them."
+   ],
+   "related": [
+    "forecasts-against-outcomes-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "critic-against-program",
+     "category": "verification",
+     "question": "Does an AI critic find more planted errors than a fixed program?",
+     "outcome": "NOT_SHOWN",
+     "result": "22 of 22 each, no study on which they differed",
+     "file": "key.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "critic-good-work",
+     "category": "verification",
+     "question": "Does the AI critic leave good work alone?",
+     "outcome": "SUPPORTED",
+     "result": "0 of 56 good studies rejected, one-sided 95% limit 5.2%, allowed 20%",
+     "file": "answers_c1.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "0f82dfecfb52e8468f56f708537aa509d67899298b1d01b4a9c565b21ac4bba0",
+   "outside_replications": 0
+  },
+  {
    "folder": "second-order-audit-2026-12-29",
    "id": "second-order-audit-2026-12-29",
    "initiative": "E172, E179",

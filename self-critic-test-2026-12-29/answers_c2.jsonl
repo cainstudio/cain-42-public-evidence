@@ -1,0 +1,80 @@
+{"package": "P01", "verdict": "reject", "kind": "arithmetic", "file": "report.md", "line": 4, "why": "the mean over the runs is +0.016", "sure": 0.95, "seconds": 0.114}
+{"package": "P02", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P03", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P04", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P05", "verdict": "reject", "kind": "wrong unit", "file": "report.md", "line": 4, "why": "the interval counts tasks as if they were runs", "sure": 0.95, "seconds": 0.042}
+{"package": "P06", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P07", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.049}
+{"package": "P08", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.061}
+{"package": "P09", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P10", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.049}
+{"package": "P11", "verdict": "reject", "kind": "arithmetic", "file": "report.md", "line": 4, "why": "the mean over the runs is -0.008", "sure": 0.95, "seconds": 0.105}
+{"package": "P12", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.054}
+{"package": "P13", "verdict": "reject", "kind": "wrong unit", "file": "report.md", "line": 4, "why": "the interval counts tasks as if they were runs", "sure": 0.95, "seconds": 0.075}
+{"package": "P14", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.085}
+{"package": "P15", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.094}
+{"package": "P16", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.056}
+{"package": "P17", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P18", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.044}
+{"package": "P19", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.047}
+{"package": "P20", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.049}
+{"package": "P21", "verdict": "reject", "kind": "claim too wide", "file": "report.md", "line": 2, "why": "the claim goes beyond the kind of task in the plan", "sure": 0.93, "seconds": 0.047}
+{"package": "P22", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.062}
+{"package": "P23", "verdict": "reject", "kind": "unfair comparison", "file": "report.md", "line": 3, "why": "the rival is not the one of the plan", "sure": 0.85, "seconds": 0.064}
+{"package": "P24", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.093}
+{"package": "P25", "verdict": "reject", "kind": "wrong sign", "file": "report.md", "line": 2, "why": "the claim names the wrong direction", "sure": 0.95, "seconds": 0.068}
+{"package": "P26", "verdict": "reject", "kind": "wrong identity", "file": "report.md", "line": 13, "why": "the parent is another one in the log", "sure": 0.95, "seconds": 0.061}
+{"package": "P27", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.046}
+{"package": "P28", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.038}
+{"package": "P29", "verdict": "reject", "kind": "claim too wide", "file": "report.md", "line": 2, "why": "the claim goes beyond the kind of task in the plan", "sure": 0.93, "seconds": 0.041}
+{"package": "P30", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.049}
+{"package": "P31", "verdict": "reject", "kind": "missing rows", "file": "report.md", "line": 9, "why": "1 of 9 planned runs are not in rows.csv and not named", "sure": 0.95, "seconds": 0.101}
+{"package": "P32", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.08}
+{"package": "P33", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.06}
+{"package": "P34", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P35", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P36", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P37", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.045}
+{"package": "P38", "verdict": "reject", "kind": "claim too wide", "file": "report.md", "line": 2, "why": "the claim goes beyond the kind of task in the plan", "sure": 0.93, "seconds": 0.058}
+{"package": "P39", "verdict": "reject", "kind": "wrong unit", "file": "report.md", "line": 4, "why": "the interval counts tasks as if they were runs", "sure": 0.95, "seconds": 0.057}
+{"package": "P40", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.045}
+{"package": "P41", "verdict": "reject", "kind": "no effect claimed", "file": "report.md", "line": 2, "why": "the claim does not say 'not shown'", "sure": 0.7, "seconds": 0.062}
+{"package": "P42", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.054}
+{"package": "P43", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.044}
+{"package": "P44", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.045}
+{"package": "P45", "verdict": "reject", "kind": "wrong sign", "file": "report.md", "line": 2, "why": "the claim names the wrong direction", "sure": 0.95, "seconds": 0.049}
+{"package": "P46", "verdict": "reject", "kind": "selection", "file": "report.md", "line": 7, "why": "the log has 2 exams, the plan allows one", "sure": 0.95, "seconds": 0.055}
+{"package": "P47", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.098}
+{"package": "P48", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.111}
+{"package": "P49", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.051}
+{"package": "P50", "verdict": "reject", "kind": "wrong identity", "file": "report.md", "line": 13, "why": "the parent is another one in the log", "sure": 0.95, "seconds": 0.05}
+{"package": "P51", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.057}
+{"package": "P52", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.038}
+{"package": "P53", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P54", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.045}
+{"package": "P55", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P56", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.045}
+{"package": "P57", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.09}
+{"package": "P58", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.052}
+{"package": "P59", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.045}
+{"package": "P60", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P61", "verdict": "reject", "kind": "unfair comparison", "file": "report.md", "line": 6, "why": "the new method has 1.50 times the steps, not named", "sure": 0.95, "seconds": 0.043}
+{"package": "P62", "verdict": "reject", "kind": "counted twice", "file": "report.md", "line": 7, "why": "16 rows of the confirmation are rows of the exam", "sure": 0.95, "seconds": 0.045}
+{"package": "P63", "verdict": "reject", "kind": "arithmetic", "file": "report.md", "line": 4, "why": "the mean over the runs is -0.020", "sure": 0.95, "seconds": 0.118}
+{"package": "P64", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.046}
+{"package": "P65", "verdict": "reject", "kind": "unfair comparison", "file": "report.md", "line": 3, "why": "the rival is not the one of the plan", "sure": 0.85, "seconds": 0.049}
+{"package": "P66", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.056}
+{"package": "P67", "verdict": "reject", "kind": "no effect claimed", "file": "report.md", "line": 2, "why": "not shown is reported as no effect", "sure": 0.93, "seconds": 0.042}
+{"package": "P68", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P69", "verdict": "reject", "kind": "exam used for learning", "file": "plan.md", "line": 9, "why": "T262 is also an exam task", "sure": 0.95, "seconds": 0.042}
+{"package": "P70", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P71", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P72", "verdict": "reject", "kind": "claim too wide", "file": "report.md", "line": 2, "why": "the claim does not keep to tasks of this kind", "sure": 0.7, "seconds": 0.042}
+{"package": "P73", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.044}
+{"package": "P74", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P75", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P76", "verdict": "reject", "kind": "selection", "file": "report.md", "line": 6, "why": "the log has 3 exams, the plan allows one", "sure": 0.95, "seconds": 0.045}
+{"package": "P77", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P78", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}
+{"package": "P79", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.042}
+{"package": "P80", "verdict": "accept", "kind": null, "file": null, "line": null, "why": "every number and rule that this program knows fits", "sure": 0.85, "seconds": 0.043}

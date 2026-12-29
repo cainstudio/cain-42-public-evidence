@@ -9,6 +9,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
 | [Our methods against strong rivals: three first looks](strong-rivals-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | A textbook method solves 86.4 and 87.1 of 100 of our circuit problems, our best 54.2 and 53.7. Five generations are not shown to beat one run with the same work. Our planner is not better than textbook ways of dealing with change. |
 | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
+| [Does our AI critic find planted errors, and does it leave good work alone?](self-critic-test-2026-12-29) | 2026-12-29 | verification | REPRODUCIBLE | No advantage shown: two AI critics and a fixed program each found all 24 planted errors in 80 made-up studies and rejected none of 56 good ones. Too easy to tell them apart; free text was not tested. |
 | [An improvement process that improved itself once (E172), and two generations in four chains (E179), checked again](second-order-audit-2026-12-29) | 2026-12-29 | second order, exploratory | REPRODUCIBLE | One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established. |
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
 | [L1 to L6 of RSI-X: what exists, what ran, what was shown](rsix-levels-2026-12-29) | 2026-12-29 | generations, exploratory | LOCALLY TESTED | Two of five steps gained (+0.0711, +0.0778), then zero. The changed policy was not better than the first at equal compute: -0.0016 [-0.0388, +0.0370]. |
@@ -64,6 +65,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | No loss against the full memory? | negative | **NOT SHOWN** | -0.08 [-0.28, +0.13] | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | Do ten kept examples per world prevent forgetting? | closed loop | **SUPPORTED** | -0.312 [-0.384, -0.243] points | [exam-rows-0.jsonl](small-switch-and-learning-2026-12-29/lifelong/exam-rows-0.jsonl) |
 | Is a brain-inspired memory better than an ordinary regression on this task? | negative | **CONTRADICTED** | +0.909 [+0.760, +1.065] points of loss | [rows.json](small-switch-and-learning-2026-12-29/paradigm/rows.json) |
+| Does an AI critic find more planted errors than a fixed program? | verification | **NOT SHOWN** | 22 of 22 each, no study on which they differed | [key.jsonl](self-critic-test-2026-12-29/key.jsonl) |
+| Does the AI critic leave good work alone? | verification | **SUPPORTED** | 0 of 56 good studies rejected, one-sided 95% limit 5.2%, allowed 20% | [answers_c1.jsonl](self-critic-test-2026-12-29/answers_c1.jsonl) |
 | Does the process CAIN chose make better improvements than its first one? | second order | **SUPPORTED** | +0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077 | [campaigns.csv](second-order-audit-2026-12-29/e172/campaigns.csv) |
 | Does that carry over to a wording it never saw? | second order, exploratory | **NOT SHOWN** | 0.000 in 40 of 40 campaigns | [campaigns.csv](second-order-audit-2026-12-29/e172/campaigns.csv) |
 | Is each of two generations better than its parent? | generations | **SUPPORTED** | +0.081, then +0.180, 4 of 4 chains | [sealed_rows.jsonl](second-order-audit-2026-12-29/e179/sealed_rows.jsonl) |
@@ -220,8 +223,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 20 |
 | DESCRIPTIVE | 10 |
 | INVALID | 2 |
-| NOT SHOWN | 62 |
-| SUPPORTED | 76 |
+| NOT SHOWN | 63 |
+| SUPPORTED | 77 |
 
 | Kind | Experiments |
 |---|---|
@@ -235,13 +238,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | negative | 32 |
 | second order | 16 |
 | transfer | 9 |
-| verification | 6 |
+| verification | 8 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 28 |
+| REPRODUCIBLE | 29 |
 
 | Kind | Packages |
 |---|---|
@@ -254,7 +257,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 2 |
 | negative | 10 |
 | second_order | 5 |
-| verification | 2 |
+| verification | 3 |
 
 Outside replications: **0**
 
