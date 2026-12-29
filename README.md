@@ -19,6 +19,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: foreseeing a collapse from small failures
+[Five planned tests in 160 simulated networks](failure-cascades-2026-12-29): software that had only seen small failures foresaw large ones better than simple rules and named how failures spread in 141 of 160. **Its plan for protecting parts was not shown to be better than a simple one,** and in each kind of network one simple rule still beats it. Simulation only.
+
 ## New on 29 December 2026: software that designs a better schedule
 [Two planned tests](designed-schedules-2026-12-29): five exact methods solve the same problem; which should run first, and for how long? A learned chooser **only equalled a simple rule** and was much too sure of itself on new kinds of problems. Schedules designed by evolution then **beat four rivals by 7 to 14%** on eight other new kinds. One type of problem, a small gain, a known idea; not self-improvement.
 
