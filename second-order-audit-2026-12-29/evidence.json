@@ -16,11 +16,14 @@
  "result": "One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established.",
  "raw_results": [
   "e172/campaigns.csv",
-  "e179/sealed_rows.jsonl"
+  "e179/sealed_rows.jsonl",
+  "one_generation/campaigns.csv",
+  "one_generation/programs.csv"
  ],
  "reproduce": [
   "python3 -I recalc_e172.py",
-  "python3 -I recalc_e179.py"
+  "python3 -I recalc_e179.py",
+  "python3 -I recalc_one_generation.py"
  ],
  "claims": [
   {
@@ -47,6 +50,11 @@
    "claim": "E179 verdict",
    "file": "recalc_e179.txt",
    "contains": "VERDICT by the rule fixed before the run: COMPOUNDING NOT ESTABLISHED (needs 3 generations in the main chain and in 2 of 3 repeats; all reached 2)"
+  },
+  {
+   "claim": "E179: one generation with half the computing is worse than two",
+   "file": "recalc_one_generation.txt",
+   "contains": "worse in 6 of 6 lines"
   }
  ],
  "negative_findings": [
@@ -60,7 +68,8 @@
   "The start of E172 was weak: people had already found a better process.",
   "The four chains share programs and task maker: repeats, not independent replications.",
   "Checked inside the same project; nobody outside has repeated it.",
-  "The engine is private."
+  "The engine is private.",
+  "The one-generation control had half the computing, so generations and computing are not separated."
  ],
  "experiments": [
   {
@@ -98,6 +107,15 @@
    "result": "every chain stopped after two",
    "file": "e179/sealed_rows.jsonl",
    "exploratory": false
+  },
+  {
+   "id": "e179-one-generation",
+   "category": "generations",
+   "question": "Does a single generation with half the computing find as much as two?",
+   "outcome": "CONTRADICTED",
+   "result": "worse in 6 of 6 lines, -0.06 to -0.10",
+   "file": "one_generation/campaigns.csv",
+   "exploratory": true
   }
  ]
 }

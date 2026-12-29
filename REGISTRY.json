@@ -82,6 +82,67 @@
    "outside_replications": 0
   },
   {
+   "folder": "two-abilities-2026-12-29",
+   "id": "two-abilities-2026-12-29",
+   "initiative": "FRONTIER-FUSION-1",
+   "title": "Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds",
+   "category": "first_order",
+   "date": "2026-12-29",
+   "status": "REPRODUCIBLE",
+   "result": "Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up logic problems, built so that they share parts.",
+    "An expected interaction: a store helps only if the right things are found in it.",
+    "Processor time was not equal: both abilities together used 6% more than choosing alone (six worlds measured); not tested with equal time.",
+    "The search programs are not published; the check covers the arithmetic only.",
+    "The order plan before results is shown only by our own records.",
+    "Checked inside the same project; nobody outside has repeated it.",
+    "The way of learning never changed: not second-order improvement."
+   ],
+   "negative_findings": [
+    "Building on knowledge without choosing it brought nothing: -0.3 points [-2.6, +1.9]."
+   ],
+   "related": [
+    "compounding-45-worlds-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "abilities-i1",
+     "category": "first_order",
+     "question": "Do two abilities together give more than the sum of their gains, in points?",
+     "outcome": "SUPPORTED",
+     "result": "+10.8 points [+7.5, +14.1]",
+     "file": "worlds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "abilities-i2",
+     "category": "first_order",
+     "question": "Also on a scale without floor and ceiling?",
+     "outcome": "SUPPORTED",
+     "result": "+0.48 log odds [+0.28, +0.69]",
+     "file": "worlds.csv",
+     "exploratory": false
+    },
+    {
+     "id": "abilities-i3",
+     "category": "first_order",
+     "question": "Are both together better than the better single ability?",
+     "outcome": "SUPPORTED",
+     "result": "+10.4 points [+7.8, +13.1]",
+     "file": "worlds.csv",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "f47521e7a677ea7c8f5275e8996c40cdbf3a8c23003a8f74aa9da242c0ec0c23",
+   "outside_replications": 0
+  },
+  {
    "folder": "small-switch-and-learning-2026-12-29",
    "id": "small-switch-and-learning-2026-12-29",
    "initiative": "FRONTIER-FUSION-1",
@@ -177,7 +238,8 @@
    "source_revision": null,
    "reproduce": [
     "python3 -I recalc_e172.py",
-    "python3 -I recalc_e179.py"
+    "python3 -I recalc_e179.py",
+    "python3 -I recalc_one_generation.py"
    ],
    "limitations": [
     "A small world made by the same team; eight ready-made changes, none written by CAIN.",
@@ -185,7 +247,8 @@
     "The start of E172 was weak: people had already found a better process.",
     "The four chains share programs and task maker: repeats, not independent replications.",
     "Checked inside the same project; nobody outside has repeated it.",
-    "The engine is private."
+    "The engine is private.",
+    "The one-generation control had half the computing, so generations and computing are not separated."
    ],
    "negative_findings": [
     "E172: on a wording the search never saw, the better process brought exactly nothing.",
@@ -233,9 +296,18 @@
      "result": "every chain stopped after two",
      "file": "e179/sealed_rows.jsonl",
      "exploratory": false
+    },
+    {
+     "id": "e179-one-generation",
+     "category": "generations",
+     "question": "Does a single generation with half the computing find as much as two?",
+     "outcome": "CONTRADICTED",
+     "result": "worse in 6 of 6 lines, -0.06 to -0.10",
+     "file": "one_generation/campaigns.csv",
+     "exploratory": true
     }
    ],
-   "manifest_sha256": "b308287a1322561f0ccbd5d1f7d3a96b3672fa47e5049b1634e8fd616ba40c60",
+   "manifest_sha256": "5c507f5bad0e8356325be63cec76d5b8918f9a511dad2e6df24d3a66a554dd8a",
    "outside_replications": 0
   },
   {

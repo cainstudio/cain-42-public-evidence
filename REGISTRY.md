@@ -5,6 +5,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
+| [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
 | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
 | [An improvement process that improved itself once (E172), and two generations in four chains (E179), checked again](second-order-audit-2026-12-29) | 2026-12-29 | second order, exploratory | REPRODUCIBLE | One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established. |
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
@@ -39,6 +40,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does learning the noise help the rule? | benchmark | **SUPPORTED** | +0.0034 [+0.0030, +0.0039] | [learn_cells.json](when-to-stop-an-exam-2026-12-29/learn_cells.json) |
 | Does the learning rule beat two tuned limits? | benchmark | **SUPPORTED** | +0.0037 [+0.0027, +0.0046] | [learn_cells.json](when-to-stop-an-exam-2026-12-29/learn_cells.json) |
 | Does it beat never changing anything, on average? | benchmark | **SUPPORTED** | +0.0157 [+0.0112, +0.0203]; worse in three of six situations | [learn_cells.json](when-to-stop-an-exam-2026-12-29/learn_cells.json) |
+| Do two abilities together give more than the sum of their gains, in points? | first order | **SUPPORTED** | +10.8 points [+7.5, +14.1] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
+| Also on a scale without floor and ceiling? | first order | **SUPPORTED** | +0.48 log odds [+0.28, +0.69] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
+| Are both together better than the better single ability? | first order | **SUPPORTED** | +10.4 points [+7.8, +13.1] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
 | Does the found rule beat best fit on familiar kinds? | closed loop | **SUPPORTED** | -1.33 [-1.59, -1.07] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | Does it carry over to unseen kinds? | closed loop | **SUPPORTED** | -0.97 [-1.25, -0.69] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | No loss against the full memory? | negative | **NOT SHOWN** | -0.08 [-0.28, +0.13] | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
@@ -48,6 +52,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does that carry over to a wording it never saw? | second order, exploratory | **NOT SHOWN** | 0.000 in 40 of 40 campaigns | [campaigns.csv](second-order-audit-2026-12-29/e172/campaigns.csv) |
 | Is each of two generations better than its parent? | generations | **SUPPORTED** | +0.081, then +0.180, 4 of 4 chains | [sealed_rows.jsonl](second-order-audit-2026-12-29/e179/sealed_rows.jsonl) |
 | Do gains build up over three generations, as the plan required? | generations | **NOT SHOWN** | every chain stopped after two | [sealed_rows.jsonl](second-order-audit-2026-12-29/e179/sealed_rows.jsonl) |
+| Does a single generation with half the computing find as much as two? | generations, exploratory | **CONTRADICTED** | worse in 6 of 6 lines, -0.06 to -0.10 | [campaigns.csv](second-order-audit-2026-12-29/one_generation/campaigns.csv) |
 | Is it better to change only the population settings? | evolution | **SUPPORTED** | +0.064 [+0.039, +0.090] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Does an archive with credit help? | evolution | **NOT SHOWN** | +0.021 [-0.003, +0.044] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
 | Are both ideas together more than their sum? | evolution | **NOT SHOWN** | +0.051 [-0.004, +0.106] | [rows.jsonl](search-policy-studies-2026-12-29/results/rows.jsonl) |
@@ -166,11 +171,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 17 |
+| CONTRADICTED | 18 |
 | DESCRIPTIVE | 6 |
 | INVALID | 2 |
 | NOT SHOWN | 44 |
-| SUPPORTED | 60 |
+| SUPPORTED | 63 |
 
 | Kind | Experiments |
 |---|---|
@@ -178,8 +183,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 12 |
 | evolution | 39 |
-| first order | 18 |
-| generations | 9 |
+| first order | 21 |
+| generations | 10 |
 | governance | 2 |
 | negative | 15 |
 | second order | 14 |
@@ -189,7 +194,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 19 |
+| REPRODUCIBLE | 20 |
 
 | Kind | Packages |
 |---|---|
@@ -197,7 +202,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 2 |
 | closed_loop | 2 |
 | evolution | 4 |
-| first_order | 3 |
+| first_order | 4 |
 | generations | 2 |
 | governance | 1 |
 | negative | 5 |
