@@ -27,6 +27,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **[The governed loop runs with a real task](governed-loop-trials-2026-12-29):** two trial generations were proposed, permitted, run, checked and only then adopted: 386, then 365 gates, no wrong circuit. **This shows that the parts work together, not self-improvement.** A program gave the permissions, not a person.
 - **[What stands behind our five-generation claims](foundation-audit-2026-12-29):** an internal audit. RSI-X has never improved five times in a row; its best line has 3 of 5 steps. One small separate study improved six times, by choosing from changes that people had written.
 - **[Our methods against strong rivals](strong-rivals-2026-12-29):** exploratory, internal, mostly negative. A textbook method solves about 87 of 100 of our circuit problems, our best method 54. Five generations showed no advantage over one long run.
+- **[Coordinating, remembering, inheriting](coordination-and-memory-2026-12-29):** four tests, mostly negative. Each has its question, result and limits on the page.
 - **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
 
 *Still running, no result yet:* trials on whether the top level should stay fixed or be replaced by its own product.
