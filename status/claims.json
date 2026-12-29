@@ -215,7 +215,7 @@
    "check": [
     "python3 -I second-order-audit-2026-12-29/recalc_e179.py"
    ],
-   "limit": "4 of 4 chains; the plan required three generations, so compounding is not established; same improvement process throughout"
+   "limit": "4 of 4 chains; the plan required three generations, so compounding is not established; same improvement process throughout; run again with identical rows; one generation with half the computing was worse in 6 of 6 new lines, computing not separated"
   },
   {
    "id": "C21",
@@ -238,6 +238,17 @@
     "python3 -I second-order-audit-2026-12-29/recalc_e172.py"
    ],
    "limit": "no step beyond the first has been shown"
+  },
+  {
+   "id": "C23",
+   "claim": "Two abilities together give more than the sum of their gains",
+   "level": "EXPERIMENTALLY DEMONSTRATED",
+   "outcome": "SUPPORTED",
+   "evidence": "two-abilities-2026-12-29/README.md",
+   "check": [
+    "python3 -I two-abilities-2026-12-29/check.py"
+   ],
+   "limit": "+10.8 points of 100 [+7.5, +14.1] in one kind of simulated world; expected, because building on knowledge alone brought nothing; first order only"
   }
  ]
 }

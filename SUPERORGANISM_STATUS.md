@@ -61,6 +61,7 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - The learning rule lost to never changing anything in three of six situations. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
 - With 86% good candidates, accepting everything without an exam was better; that rival was missing in the plan. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
 - The forecast that fast learning is worse than slow learning was wrong. ([when-to-stop-an-exam-2026-12-29](when-to-stop-an-exam-2026-12-29))
+- Building on knowledge without choosing it brought nothing: -0.3 points [-2.6, +1.9]. ([two-abilities-2026-12-29](two-abilities-2026-12-29))
 - The rule is worse than best fit on 902 of 4,851 uniform ranges of sizes, by up to 2.3 points. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - That it loses nothing against a memory of all training streams was not shown. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))
 - A mix of simple forecasts was not shown better than the last value one hour ahead on real server records; none of three planned tests was won. ([small-switch-and-learning-2026-12-29](small-switch-and-learning-2026-12-29))

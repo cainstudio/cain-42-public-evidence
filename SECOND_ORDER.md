@@ -43,7 +43,7 @@ Differences are on the scale of each test and cannot be compared with each other
 ## Tests of "gains build up"
 | Test | Result | Reading |
 |---|---|---|
-| [**E179**](second-order-audit-2026-12-29/README.md#e179-two-generations-in-four-chains) | two generations in a row better than their parent, in 4 of 4 chains: **+0.081**, then **+0.180** | its own rule asked for three: **compounding not established**. The improvement process never changed, so it is not a second-order test |
+| [**E179**](second-order-audit-2026-12-29/README.md#e179-two-generations-in-four-chains) | two generations in a row better than their parent, in 4 of 4 chains: **+0.081**, then **+0.180** | its own rule asked for three: **compounding not established**. The improvement process never changed, so it is not a second-order test. Run again: all 4,608 rows identical. One generation with half the computing was worse in 6 of 6 new lines |
 | [**45 worlds**](compounding-45-worlds-2026-12-29/README.md) | knowledge passed on after every round beat one hand-over: **+3.2 points of 100** [+0.7, +5.6] | partly supported in one kind of simulated world; a rival with 35% more computing did just as well (0.0 [-2.5, +2.6]); gains shrink from round to round |
 | [**E181**](https://github.com/cainstudio/cain-42-study-e181-compounding-chains) | **six generations in a row** better than their parent, in 3 of 3 chains, +0.26 to +0.28 in total | supported by its own plan; about 90% of the gain comes in generations 1 to 3; it adds the same kind of ready-made changes as E179, one at a time |
 | [E187](https://github.com/cainstudio/cain-42-study-e187-strengthened-learner) | five steps in a row, from 3% to 25% and 27% of tasks; frozen search with the same total computing 6 to 7% | supported, partly expected from how tasks were built; the three proposed improvements of the learner **failed** |
@@ -63,6 +63,7 @@ A test in which both the way of learning and the improver may change is being pr
 git clone https://github.com/cainstudio/cain-42-public-evidence && cd cain-42-public-evidence
 python3 -I second-order-audit-2026-12-29/recalc_e172.py
 python3 -I second-order-audit-2026-12-29/recalc_e179.py
+python3 -I second-order-audit-2026-12-29/recalc_one_generation.py
 (cd compounding-45-worlds-2026-12-29 && python3 -I check.py)
 (cd rule-search-2026-12-18 && python3 -I recheck.py)
 ```

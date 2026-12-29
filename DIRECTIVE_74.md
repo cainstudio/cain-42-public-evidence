@@ -20,7 +20,7 @@ Report of 29 December 2026. It adds no new scientific result; it puts the existi
 | [Five tests](five-tests-no-compounding-2026-12-29/README.md) | 48 to 560 units | parent and simple methods | equal in the planned tests | intervals | public, partly shortened | own engines |
 | [Twelve lines](improver-lines-2026-12-28/README.md) | 12 lines | first improver | equal | corrected p | public, with programs | few lines |
 | [L3, B5, B6, B7](rule-search-2026-12-18/README.md) | 8 seeds | tuning, chance, no improver | **not equal** | exact test, unplanned | public with this page | removed rule found again |
-| Two abilities against their sum | 45 new worlds | each alone, neither | same count | 99% intervals | running | no result yet |
+| [Two abilities against their sum](two-abilities-2026-12-29/README.md) | 45 new worlds, 40 exam problems each | each alone, neither | same count | 99% intervals | public | expected interaction, own problems |
 
 ## Statements we corrected
 | Before | Now |

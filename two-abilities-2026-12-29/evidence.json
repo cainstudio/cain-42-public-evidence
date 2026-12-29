@@ -1,0 +1,80 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "two-abilities-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds",
+ "category": "first_order",
+ "related": [
+  "compounding-45-worlds-2026-12-29"
+ ],
+ "question": "Do two abilities together give more than the sum of their separate gains?",
+ "result": "Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only.",
+ "raw_results": [
+  "worlds.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "more than the sum, in points",
+   "file": "check.txt",
+   "contains": "I1 more than the sum, points     +10.78 [+7.52, +14.06]"
+  },
+  {
+   "claim": "more than the sum, on the second scale",
+   "file": "check.txt",
+   "contains": "I2 more than the sum, log odds    +0.48 [+0.28, +0.69]"
+  },
+  {
+   "claim": "better than the better single ability",
+   "file": "check.txt",
+   "contains": "I3 both minus B alone, points    +10.44 [+7.83, +13.06]"
+  }
+ ],
+ "negative_findings": [
+  "Building on knowledge without choosing it brought nothing: -0.3 points [-2.6, +1.9]."
+ ],
+ "limitations": [
+  "Made-up logic problems, built so that they share parts.",
+  "An expected interaction: a store helps only if the right things are found in it.",
+  "Processor time was not equal: both abilities together used 6% more than choosing alone (six worlds measured); not tested with equal time.",
+  "The search programs are not published; the check covers the arithmetic only.",
+  "The order plan before results is shown only by our own records.",
+  "Checked inside the same project; nobody outside has repeated it.",
+  "The way of learning never changed: not second-order improvement."
+ ],
+ "experiments": [
+  {
+   "id": "abilities-i1",
+   "category": "first_order",
+   "question": "Do two abilities together give more than the sum of their gains, in points?",
+   "outcome": "SUPPORTED",
+   "result": "+10.8 points [+7.5, +14.1]",
+   "file": "worlds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "abilities-i2",
+   "category": "first_order",
+   "question": "Also on a scale without floor and ceiling?",
+   "outcome": "SUPPORTED",
+   "result": "+0.48 log odds [+0.28, +0.69]",
+   "file": "worlds.csv",
+   "exploratory": false
+  },
+  {
+   "id": "abilities-i3",
+   "category": "first_order",
+   "question": "Are both together better than the better single ability?",
+   "outcome": "SUPPORTED",
+   "result": "+10.4 points [+7.8, +13.1]",
+   "file": "worlds.csv",
+   "exploratory": false
+  }
+ ]
+}

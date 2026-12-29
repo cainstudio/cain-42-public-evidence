@@ -8,7 +8,7 @@ What we mean by compounding, what the experiments show, and where to check it. W
 |---|---|---|---|
 | A | Capabilities can be combined | shown on synthetic tasks | [five-generation run](https://github.com/cainstudio/cainstudio/blob/main/SCIENTISTS.md#one-closed-loop-step-by-step) |
 | B | Single improvements help | **shown**: 477 of 3,024 scored generations improved on tasks kept aside | [generation history](generation-history-2026-12-28/README.md) |
-| C | Two abilities together give more than the sum of their gains | **not established**; planned test running | no result yet |
+| C | Two abilities together give more than the sum of their gains | **shown in one kind of simulated world**, internal: +10.8 points of 100 more than the sum (7.5 to 14.1). Expected: one ability needs the other | [two abilities](two-abilities-2026-12-29/README.md) |
 | D | Knowledge builds on knowledge (**CAIN-74-C001**) | **partly supported** in one kind of simulated world, internal; not separated from processor time on new problems | [45 worlds](compounding-45-worlds-2026-12-29/README.md) |
 | E | Ways of improving can be selected or changed | narrow results, good and bad | [B5 to B7](rule-search-2026-12-18/README.md), [five tests](five-tests-no-compounding-2026-12-29/README.md) |
 | F | Second-order: a changed improver beats the original on unseen problems at equal computing | **not established in general**; one step supported in one small test (E172), not in others | [second-order evidence](SECOND_ORDER.md) |
@@ -35,7 +35,7 @@ What we mean by compounding, what the experiments show, and where to check it. W
 | Search strategy | **partly**: G2 beat greedy search but lost to G1, the version before it | [five tests](five-tests-no-compounding-2026-12-29/README.md) |
 | Producing candidates | **yes, narrowly**: B6 found a known rule in 8 of 8 seeds; computing was not equal | [B5 to B7](rule-search-2026-12-18/README.md) |
 | Examining candidates | **yes** in one test: a milder exam beat the strict one, +0.030 (0.015 to 0.046) | [five tests](five-tests-no-compounding-2026-12-29/README.md) |
-| Combining capabilities | no result yet | |
+| Combining capabilities | **yes, as expected**, in one kind of simulated world: +10.8 points more than the sum (7.5 to 14.1) | [two abilities](two-abilities-2026-12-29/README.md) |
 | Dividing resources | **no**: the search for its own settings lost to racing and to random search | [five tests](five-tests-no-compounding-2026-12-29/README.md) |
 | The whole improvement process | **yes, one step** (E172): +0.067 (0.059 to 0.076), nothing on an unseen wording | [audit](second-order-audit-2026-12-29/README.md) |
 | The improver itself | **not shown**: +0.147 points, p = 0.127 after correction | [twelve lines](improver-lines-2026-12-28/README.md) |

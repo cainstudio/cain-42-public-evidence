@@ -40,14 +40,31 @@ Each generation starts from the program of its parent and looks for further chan
 | Was computing equal? | Every search had the same limit. Child and parent took the same exam |
 | Are the four chains independent replications? | **No.** Same programs, same maker of tasks, same team; only the random numbers differ. They are repeats |
 | Did the improving get better? | **Not tested.** The improvement process was the same fixed setting in every generation |
-| Why did generation 2 gain more? | Probably the order of search. Its one change, `halving`, brings +0.158 even on the very first program; a filter hid it from generation 1. This is a known method, not an invention |
+| Why did generation 2 gain more? | Partly the order of search. Its one change, `halving`, brings +0.158 even on the very first program; a filter hid it from generation 1. This is a known method, not an invention |
 | People involved? | Yes: tasks, the eight changes and the rules were designed by the team |
 
-**Being checked now:** all four chains are run again from their published secret numbers, and [a control fixed before its run](PLAN_ONE_GENERATION.md) asks whether a single generation without the filter finds the same program with half the computing. This page will be updated, whatever comes out.
+### Run again, 29 December 2026
+All four chains were run again from their published secret numbers, with the unchanged programs on our own computer. **Every one of the 4,608 rows came out identical,** and so did the course of the search. This shows that the results can be reproduced; it is not a replication by others.
+
+### Did it need two generations?
+We suspected that generation 2 only repaired the filter of generation 1. [A control, fixed before its run](PLAN_ONE_GENERATION.md), tested that in six new lines: a single generation without the filter against the usual two.
+
+| Line | One generation minus two | 95% interval | Campaigns better / worse |
+|---|---|---|---|
+| 0 | -0.062 | -0.073 to -0.050 | 0 / 16 |
+| 1 | -0.081 | -0.102 to -0.061 | 0 / 16 |
+| 2 | -0.098 | -0.114 to -0.082 | 0 / 16 |
+| 3 | -0.068 | -0.076 to -0.059 | 0 / 16 |
+| 4 | -0.064 | -0.074 to -0.054 | 0 / 16 |
+| 5 | -0.064 | -0.073 to -0.055 | 0 / 16 |
+
+**By the reading fixed before: "Going through two generations mattered in E179." Our suspicion was wrong.** The single generation found `halving` at once, but only one more change; two generations found seven in every line.
+**Not separated:** the single generation had half the computing (1,152 test runs per episode against two times 1,152). Whether one long search with the full amount does as well is open. The control was written after E179's results were known, so it is exploratory. The verdict on compounding stays: **not established.**
 
 ## Check it
 ```
 python3 -I recalc_e172.py
 python3 -I recalc_e179.py
+python3 -I recalc_one_generation.py
 ```
 E172 is calculated here from means per campaign and wording; all rows are in the [original bundle](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24). The rows of E179 are in this folder and in its [original bundle](https://github.com/cainstudio/cain-42-e175-199-evidence/tree/HEAD/bundles/e179-compounding-generations-2026-11-24). Both bundles bring their own check program. The engine is private. Intervals are 95%, over campaigns.
