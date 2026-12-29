@@ -48,7 +48,7 @@ I followed the evidence link of every claim in version `b047c987` of this reposi
 | research goal | 1 |
 
 - For 12 claims, the check program ran without an error.
-- Five depend on three long programs. Two of these ended without a difference; the third is not finished.
+- Five depend on three long programs. All three ended without a difference; the third finished after this page was first published.
 - Six claims have **no check program**.
 
 ## 4. Weak points
