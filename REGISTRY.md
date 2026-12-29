@@ -15,6 +15,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
 | [A packing loop that looks ahead beats best fit; a cheap version is not shown to](look-ahead-packing-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better. |
 | [A program that tests its own hypotheses: better than plain reporting, worse than one strict search](hypotheses-proofs-tracing-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Mixed. Refuting on new data: 10.3% false findings against 17.9% for plain reporting, but a strict search had 5.3% and more true ones. 93 of 93 generated proofs accepted by Lean, all old mathematics. |
+| [The governed loop runs with a real task: two trial generations](governed-loop-trials-2026-12-29) | 2026-12-29 | governance, exploratory | REPRODUCIBLE | Yes, for two trial generations on one computer: 386, then 365 gates, no wrong circuit. This is no self-improvement: the search method stays the same. |
 | [Five planned tests: CAIN's improvements do not compound](five-tests-no-compounding-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. All four gates of the compounding study failed, G2 lost to its predecessor G1, and CAIN's policy search lost to racing and random search. Single steps helped, and learned knowledge carried over to new problems. |
 | [Five generations in a row (Directive 78): closed without a test, verdict E](five-generation-trials-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | No. The five-generation test was not run; six trial chains had one to three steps up, never five, and on average one plain search with far less computing did better. Verdict E: not enough evidence. |
 | [Foreseeing collapses from small failures, in simulated networks](failure-cascades-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Better than simple rules in 160 new simulated networks, but not precisely: four of five planned tests won. A plan for protecting parts was not shown to be better than a simple one, and in each kind of network one simple rule beats the software. |
@@ -85,6 +86,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does it give more true findings than a strict search? | negative | **CONTRADICTED** | -0.98 [-1.17, -0.79] per investigation | [rows.jsonl](hypotheses-proofs-tracing-2026-12-29/science/rows.jsonl) |
 | Does Lean accept the generated proofs? | closed loop, exploratory | **SUPPORTED** | 93 of 93; old mathematics | [found.json](hypotheses-proofs-tracing-2026-12-29/conjecture/found.json) |
 | Does tracing find planted errors on result pages? | closed loop, exploratory | **DESCRIPTIVE** | 1,731 of 2,000 found | [plant.txt](hypotheses-proofs-tracing-2026-12-29/trace/plant.txt) |
+| Does the governed loop carry a real search through all its steps? | governance, exploratory | **SUPPORTED** | two trial generations adopted, 386 and 365 gates, no wrong circuit | [record.json](governed-loop-trials-2026-12-29/record.json) |
 | Is G2 better than greedy? | evolution | **SUPPORTED** | -0.274 [-0.359, -0.186] points of waste | [rows.jsonl](five-tests-no-compounding-2026-12-29/g2/rows.jsonl) |
 | Is G2 better than its predecessor G1? | evolution | **CONTRADICTED** | +0.095 [+0.016, +0.175] points of waste | [rows.jsonl](five-tests-no-compounding-2026-12-29/g2/rows.jsonl) |
 | Do two generations of an evolving search policy compound? | evolution | **NOT SHOWN** | all four planned gates failed | [rows.jsonl](five-tests-no-compounding-2026-12-29/compounding/rows.jsonl) |
@@ -185,7 +187,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | DESCRIPTIVE | 6 |
 | INVALID | 2 |
 | NOT SHOWN | 51 |
-| SUPPORTED | 63 |
+| SUPPORTED | 64 |
 
 | Kind | Experiments |
 |---|---|
@@ -195,7 +197,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | evolution | 39 |
 | first order | 22 |
 | generations | 11 |
-| governance | 2 |
+| governance | 3 |
 | negative | 20 |
 | second order | 15 |
 | transfer | 9 |
@@ -204,7 +206,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 22 |
+| REPRODUCIBLE | 23 |
 
 | Kind | Packages |
 |---|---|
@@ -214,7 +216,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | evolution | 4 |
 | first_order | 4 |
 | generations | 2 |
-| governance | 1 |
+| governance | 2 |
 | negative | 7 |
 | second_order | 5 |
 

@@ -1,0 +1,3 @@
+generation 1: 12 circuits, 386 gates, wrong circuits: 0, recorded steps: 12, last: ADOPTED
+generation 2: 12 circuits, 365 gates, wrong circuits: 0, recorded steps: 12, last: ADOPTED
+gates saved by generation 2: 21

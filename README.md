@@ -22,6 +22,14 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 29 December 2026: all results on one scoreboard, and three new packages
+- **[Scoreboard by dimension](SCOREBOARD_BY_DIMENSION.md):** what is supported, not shown and contradicted, for twelve questions from capability to governance. There is no total score, so a good row cannot hide a bad one.
+- **[The governed loop runs with a real task](governed-loop-trials-2026-12-29):** two trial generations were proposed, permitted, run, checked and only then adopted: 386, then 365 gates, no wrong circuit. **This shows that the parts work together, not self-improvement.** A program gave the permissions, not a person.
+- **[Our methods against strong rivals](strong-rivals-2026-12-29):** exploratory, internal, mostly negative. A textbook method solves about 87 of 100 of our circuit problems, our best method 54. Five generations showed no advantage over one long run.
+- **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
+
+*Still running, no result yet:* trials on whether the top level should stay fixed or be replaced by its own product.
+
 ## New on 29 December 2026: the second-order evidence on one page
 [Our tests of "getting better at getting better"](SECOND_ORDER.md), wins and losses. The strongest win: [CAIN's search changed its own improvement process](second-order-audit-2026-12-29/README.md), and the new process made better improvements in 39 of 40 new campaigns, by +0.067 on a scale from 0 to 1. **On a wording it had never seen it gained exactly nothing,** and a chain of better and better improvers has not been shown.
 
@@ -29,7 +37,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 [Five planned tests in 45 simulated worlds](compounding-45-worlds-2026-12-29): knowledge built on earlier knowledge **beat knowledge handed over once**, with an equal count of computing steps, by a small 3.2 points of 100 on new problems. The schedule of attempts does not explain it. **But a rival with 35% more computing did just as well (0.0 points, -2.5 to +2.6), so this win is not separated from processor time.** **The gains shrink from round to round,** and the way of learning never changed: second-order self-improvement is not established. Our earlier search engines still [do not compound](five-tests-no-compounding-2026-12-29).
 
 ## New on 29 December 2026: the five-generation test was stopped
-[Directive 78 closed with verdict E, not enough evidence](five-generation-trials-2026-12-29). In six trial chains the system got better one to three times, **never five times in a row, and one plain search with far less computing did as well or better.** The planned test was not run, because this design could not have answered yes.
+[Directive 78 closed with verdict E, not enough evidence](five-generation-trials-2026-12-29). In six trial chains the system got better one to three times, **never five times in a row, and on average, one plain search with far less computing did better.** The planned test was not run, because this design could not have answered yes.
 
 ## New on 29 December 2026: two abilities together
 [A planned test in 45 new simulated worlds](two-abilities-2026-12-29): building on knowledge and choosing knowledge together solved **10.8 points of 100 more than the sum of their separate gains** (7.5 to 14.1). It is an expected interaction: building without choosing brought nothing. First order only.
