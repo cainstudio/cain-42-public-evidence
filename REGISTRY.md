@@ -6,6 +6,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|---|---|---|
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
+| [Our methods against strong rivals: three first looks](strong-rivals-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | A textbook method solves 86.4 and 87.1 of 100 of our circuit problems, our best 54.2 and 53.7. Five generations are not shown to beat one run with the same work. Our planner is not better than textbook ways of dealing with change. |
 | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
 | [An improvement process that improved itself once (E172), and two generations in four chains (E179), checked again](second-order-audit-2026-12-29) | 2026-12-29 | second order, exploratory | REPRODUCIBLE | One step, yes: the process CAIN chose beat its first process by +0.067 [+0.059, +0.076] and again in a repeat, but gained nothing on a wording it had never seen. Two generations in a row were better in 4 of 4 chains; by the rule fixed beforehand compounding is not established. |
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
@@ -44,6 +45,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do two abilities together give more than the sum of their gains, in points? | first order | **SUPPORTED** | +10.8 points [+7.5, +14.1] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
 | Also on a scale without floor and ceiling? | first order | **SUPPORTED** | +0.48 log odds [+0.28, +0.69] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
 | Are both together better than the better single ability? | first order | **SUPPORTED** | +10.4 points [+7.8, +13.1] | [worlds.csv](two-abilities-2026-12-29/worlds.csv) |
+| Does our best method solve more circuit problems than a textbook method? | negative, exploratory | **CONTRADICTED** | 86.4 against 54.2 and 87.1 against 53.7 of 100, textbook method better in 90 of 90 worlds | [textbook.csv](strong-rivals-2026-12-29/textbook.csv) |
+| Do five generations make smaller circuits than one run with the same work? | negative, exploratory | **NOT SHOWN** | mean 328.7 against 330.3 gates, three seeds | [generations.csv](strong-rivals-2026-12-29/generations.csv) |
+| Is there room for better planning when the chances are known? | first order, exploratory | **NOT SHOWN** | textbook look-ahead reaches 99.3% of the possible money | [planning_known.csv](strong-rivals-2026-12-29/planning_known.csv) |
+| Is our planner that notices change better than textbook methods over twelve projects? | negative, exploratory | **NOT SHOWN** | 97.8% against 98.0% of the possible money, 58 development worlds | [planning_series.csv](strong-rivals-2026-12-29/planning_series.csv) |
 | Does the found rule beat best fit on familiar kinds? | closed loop | **SUPPORTED** | -1.33 [-1.59, -1.07] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | Does it carry over to unseen kinds? | closed loop | **SUPPORTED** | -0.97 [-1.25, -0.69] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | No loss against the full memory? | negative | **NOT SHOWN** | -0.08 [-0.28, +0.13] | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
@@ -176,10 +181,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 18 |
+| CONTRADICTED | 19 |
 | DESCRIPTIVE | 6 |
 | INVALID | 2 |
-| NOT SHOWN | 48 |
+| NOT SHOWN | 51 |
 | SUPPORTED | 63 |
 
 | Kind | Experiments |
@@ -188,10 +193,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 12 |
 | evolution | 39 |
-| first order | 21 |
+| first order | 22 |
 | generations | 11 |
 | governance | 2 |
-| negative | 17 |
+| negative | 20 |
 | second order | 15 |
 | transfer | 9 |
 
@@ -199,7 +204,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 21 |
+| REPRODUCIBLE | 22 |
 
 | Kind | Packages |
 |---|---|
@@ -210,7 +215,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 4 |
 | generations | 2 |
 | governance | 1 |
-| negative | 6 |
+| negative | 7 |
 | second_order | 5 |
 
 Outside replications: **0**
