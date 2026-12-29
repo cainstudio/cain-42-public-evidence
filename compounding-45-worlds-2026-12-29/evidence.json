@@ -12,10 +12,11 @@
   "five-tests-no-compounding-2026-12-29"
  ],
  "question": "With an equal count of computing steps, is knowledge gained with earlier knowledge worth more than knowledge handed over once?",
- "result": "Yes in these simulated worlds: all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]; a control for the schedule of attempts, added afterwards, holds. Gains shrink from round to round. Not second-order improvement.",
+ "result": "With an equal count of steps all five planned tests won, the deciding one by a small +3.2 points [+0.7, +5.6]. Against a rival with 35% more computing the exam win is gone: 0.0 points [-2.5, +2.6]; more learning problems were still solved. The exam win is not separated from processor time. Not second-order improvement.",
  "raw_results": [
   "worlds.csv",
-  "control.csv"
+  "control.csv",
+  "control_time.csv"
  ],
  "reproduce": [
   "python3 -I check.py"
@@ -43,6 +44,7 @@
   }
  ],
  "negative_findings": [
+  "A rival with 35% more computing did as well on new problems: 0.0 points [-2.5, +2.6].",
   "The planned tests mixed knowledge with the schedule of attempts; a control had to be added after the result.",
   "New solutions per round shrink after the second round: growth does not speed up.",
   "In worlds with two 4-bit numbers growing knowledge was not ahead of the half-time hand-over on the exam (-0.2 points).",
@@ -51,7 +53,7 @@
  "limitations": [
   "Made-up logic problems, built so that they share parts.",
   "Compounding means here that later knowledge builds usefully on earlier knowledge; more than the sum of parts was not measured.",
-  "Equal counted steps, not equal time: growing knowledge used 4 to 34% more processor time in three measured worlds; a control for that is running.",
+  "Equal counted steps, not equal time: growing knowledge used 4 to 34% more processor time in three measured worlds, and the exam win is not separated from that.",
   "The deciding win is small and its interval includes gains below the planned useful size.",
   "The search programs are not published; the check covers the arithmetic only.",
   "The order plan before results is shown only by our own records; no public registration.",
@@ -121,6 +123,24 @@
    "outcome": "SUPPORTED",
    "result": "+17.6 points [+15.5, +19.8]",
    "file": "control.csv",
+   "exploratory": true
+  },
+  {
+   "id": "compound-h1",
+   "category": "first_order",
+   "question": "Control: does it still win on new problems when the rival has 35% more computing?",
+   "outcome": "NOT_SHOWN",
+   "result": "0.0 points [-2.5, +2.6]",
+   "file": "control_time.csv",
+   "exploratory": true
+  },
+  {
+   "id": "compound-h2",
+   "category": "first_order",
+   "question": "Control: does it still solve more learning problems than that rival?",
+   "outcome": "SUPPORTED",
+   "result": "+9.2 points [+6.9, +11.5]",
+   "file": "control_time.csv",
    "exploratory": true
   }
  ]

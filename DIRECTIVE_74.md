@@ -7,9 +7,9 @@ Report of 29 December 2026. It adds no new scientific result; it puts the existi
 | **Claim** | In 45 simulated worlds, knowledge built on earlier knowledge beat knowledge handed over once, with an equal count of computing steps. |
 | **Compounding means here** | later knowledge builds usefully on earlier knowledge |
 | **It does not mean** | gains that grow, parts that give more than their sum, better ways of improving, or progress over generations |
-| **Status** | SUPPORTED IN ONE KIND OF SIMULATED WORLD, internal; 0 independent replications |
+| **Status** | PARTLY SUPPORTED IN ONE KIND OF SIMULATED WORLD, internal; 0 independent replications |
 | **Evidence** | [plan, all scores, control, check program](compounding-45-worlds-2026-12-29/README.md) |
-| **Open** | processor time was 4 to 34% higher in three measured worlds; a control with 35% more computing for the rival is running |
+| **Weakened by** | our second control: a rival with 35% more computing did just as well on new problems, 0.0 points of 100 (-2.5 to +2.6). The win there is not separated from processor time |
 | **Would refute it** | a repeat with new worlds where one hand-over does as well, or an error in the scores |
 
 ## Inventory

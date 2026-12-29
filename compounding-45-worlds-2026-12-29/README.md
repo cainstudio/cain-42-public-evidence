@@ -1,7 +1,9 @@
 # Does knowledge compound? 45 simulated worlds
 29 December 2026. **Internal test on made-up problems. Not recursive self-improvement, not second-order improvement, not AGI.** Nobody outside has repeated it.
 
-**In 45 simulated worlds, knowledge built on earlier knowledge beat knowledge handed over once, with an equal count of computing steps. Second-order self-improvement: not established.**
+**In 45 simulated worlds, knowledge built on earlier knowledge beat knowledge handed over once by 3.2 points of 100, with an equal count of computing steps. But a rival with 35% more computing did exactly as well on the new problems, so this win is not separated from processor time. Second-order self-improvement: not established.**
+
+*Changed on 29 December 2026, 17:00 UTC: the result of the second control was added. It weakens the claim. [How to read it](CONTROL_TIME_RULE.md) was fixed before its scores were seen.*
 
 **What the word means here:** later knowledge builds usefully on earlier knowledge. It does not mean that gains grow, or that parts together give more than their sum; the test has no arms for that. In fact knowledge keeps paying, by less each time: the first hand-over adds 5.8 exam points over none, all further ones together 3.2.
 
@@ -33,8 +35,17 @@ Growing knowledge came with six rounds, and every round starts again with short 
 
 **The control holds:** K1 and K2 are above zero, so the growing knowledge and not the schedule explains the win. With six rounds the rivals did slightly worse on average than with their own schedule (described, not tested). K1's interval also includes gains below the useful 2.5 points.
 
+## Second control: more computing for the rival
+Equal steps are not quite equal time: in three worlds growing knowledge used 1.34, 1.11 and 1.04 times the processor time of the half-time hand-over. So the rival got 35% more computing, for learning and for the exam. In the six worlds where both were timed it then used 25% more processor time than growing knowledge.
+
+| Growing knowledge against | Solved more, in points of 100 | 99% interval | Worlds better / equal / worse |
+|---|---|---|---|
+| **H1** half time, 35% more computing, exam | **0.0** (53.7 against 53.7) | -2.5 to +2.6 | 16 / 12 / 17 |
+| **H2** the same, learning problems | +9.2 | 6.9 to 11.5 | 41 / 0 / 4 |
+
+**The exam win is gone.** On new problems, building on knowledge was worth as much as 35% more computing, not more. It still solved more learning problems. By the rule fixed beforehand: the exam win is not separated from processor time.
+
 ## Limits
-- **Equal steps are not quite equal time.** The count does not price everything. Measured in three worlds, growing knowledge used 1.34, 1.11 and 1.04 times the processor time of the half-time hand-over. A second control, a rival with 35% more computing, is running; until it is here, a part of the small exam win could come from that time.
 - **The deciding win is small.** T1's interval includes gains below the 2.5 points that the plan called useful.
 - **Not in every kind of world:** T1 is +6.2 for three 3-bit numbers, +3.5 for four 2-bit numbers and -0.2 for two 4-bit numbers. In the control K1 is +6.2, +0.7 and +4.2 in the same order, so the win is not equally clear in every kind of world, and which one is weakest is not settled. This split was not a planned test. (In the tables 2x4 means four 2-bit numbers.)
 - **Growth does not speed up.** Newly solved learning problems per round: 12.6, 25.4, 18.6, 12.6, 8.3, 5.6 of 150. "Compounding" means here only that later knowledge builds usefully on earlier knowledge.
@@ -45,5 +56,5 @@ Growing knowledge came with six rounds, and every round starts again with short 
 - Learning cost exceeded the pot by at most 0.02%, in the last search of a run.
 
 ## Check it
-`python3 -I check.py` calculates every number again from [the scores of all 45 worlds](worlds.csv) and [those of the control](control.csv). It checks the arithmetic; it cannot show how the scores came about. The search programs are not published.
+`python3 -I check.py` calculates every number again from [the scores of all 45 worlds](worlds.csv) and those of the [first](control.csv) and [second](control_time.csv) control. It checks the arithmetic; it cannot show how the scores came about. The search programs are not published.
 Sealed record of the test (SHA-256): 4ac79063e631b8f4e14c17449da208ae6fda4ff16cdfe209561e4199f8e7349f

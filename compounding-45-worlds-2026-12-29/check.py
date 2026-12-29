@@ -18,5 +18,13 @@ for t, arm, what, said in (("K1", "handed over once", "exam", .0367), ("K2", "ha
     m = st.fmean(map(st.fmean, G.values())); s = math.sqrt(sum(st.variance(v) / len(v) for v in G.values())) / len(G)
     B = sorted(st.fmean(st.fmean(r.choices(v, k=len(v))) for v in G.values()) for _ in range(10000)); lo, hi = min(B[50], m - 2.5758 * s), max(B[9949], m + 2.5758 * s); ok = abs(m - said) < 6e-5 and lo > 0; bad += not ok; V = [y for v in G.values() for y in v]
     print("OK  " if ok else "FAIL", t, f"growing minus {arm}, {what:8}", f"{100*m:+6.2f} points [{100*lo:+.2f}, {100*hi:+.2f}]", {k: round(100 * st.fmean(v), 1) for k, v in sorted(G.items())}, "better/equal/worse", sum(y > 0 for y in V), sum(y == 0 for y in V), sum(y < 0 for y in V))
+print("Control for processor time: one hand-over at half time with 35% more computing"); Q = {x["world"]: x for x in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "control_time.csv")))}; bad += len(Q) != 45
+for t, what, said, above in (("H1", "exam", 0, False), ("H2", "learning", .0919, True)):
+    n = 40 if what == "exam" else 150; G = {}
+    for x in R: G.setdefault(x["layout"], []).append((int(x[E + "growing"] if what == "exam" else x["learning solved of 150, growing, round 6"]) - int(Q[x["world"]][f"{what} solved of {n}: half time, 35% more computing"])) / n)
+    m = st.fmean(map(st.fmean, G.values())); s = math.sqrt(sum(st.variance(v) / len(v) for v in G.values())) / len(G)
+    B = sorted(st.fmean(st.fmean(r.choices(v, k=len(v))) for v in G.values()) for _ in range(10000)); lo, hi = min(B[50], m - 2.5758 * s), max(B[9949], m + 2.5758 * s); ok = abs(m - said) < 6e-5 and (lo > 0) == above; bad += not ok; V = [y for v in G.values() for y in v]
+    print("OK  " if ok else "FAIL", t, f"growing minus the rival with more computing, {what:8}", f"{100*m:+6.2f} points [{100*lo:+.2f}, {100*hi:+.2f}]", {k: round(100 * st.fmean(v), 1) for k, v in sorted(G.items())}, "better/equal/worse", sum(y > 0 for y in V), sum(y == 0 for y in V), sum(y < 0 for y in V), "" if above else "NOT above zero")
+M = [(float(q["processor seconds: growing (measured in six worlds)"]), float(q["processor seconds: half time, 35% more"])) for q in Q.values() if q["processor seconds: growing (measured in six worlds)"]]; print(f"processor seconds in {len(M)} worlds: growing {sum(a for a, _ in M):.0f}, the rival with more computing {sum(b for _, b in M):.0f}")
 print("growing, learning problems solved after each round:", [round(st.fmean(int(x[f"learning solved of 150, growing, round {i}"]) for x in R), 1) for i in range(1, 7)])
 print("All numbers follow from the table." if not bad else f"{bad} do NOT follow."); sys.exit(bool(bad))

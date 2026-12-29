@@ -221,12 +221,12 @@
    "id": "C21",
    "claim": "Knowledge built on earlier knowledge beats knowledge handed over once (CAIN-74-C001)",
    "level": "EXPERIMENTALLY DEMONSTRATED",
-   "outcome": "SUPPORTED",
+   "outcome": "PARTLY",
    "evidence": "compounding-45-worlds-2026-12-29/README.md",
    "check": [
     "python3 -I compounding-45-worlds-2026-12-29/check.py"
    ],
-   "limit": "+3.2 points of 100 [+0.7, +5.6] in one kind of simulated world; gains shrink from round to round"
+   "limit": "+3.2 points of 100 [+0.7, +5.6] at equal counted steps, but 0.0 [-2.5, +2.6] against a rival with 35% more computing: not separated from processor time; one kind of simulated world"
   },
   {
    "id": "C22",
