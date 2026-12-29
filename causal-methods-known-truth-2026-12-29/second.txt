@@ -1,0 +1,5 @@
+own second count: 200 worlds, 200 different
+  correlation: 2554 claims, 1549 wrong (60.6%), 1005 of 1049 true pairs found (95.8%)
+  prediction: 2340 claims, 1464 wrong (62.6%), 876 of 1049 true pairs found (83.5%)
+  PC: 658 claims, 222 wrong (33.7%), 436 of 1049 true pairs found (41.6%)
+  coin: 953 claims, 10 wrong (1.0%), 943 of 1049 true pairs found (89.9%)

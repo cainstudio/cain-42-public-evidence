@@ -1,0 +1,80 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "causal-methods-known-truth-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Watching is not enough: causal methods against known answers",
+ "category": "benchmark",
+ "related": [
+  "look-ahead-packing-2026-12-29"
+ ],
+ "question": "Which of our tools can tell causes from mere connections?",
+ "result": "Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction).",
+ "raw_results": [
+  "rows.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I truth.py report",
+  "python3 -I test_truth.py"
+ ],
+ "claims": [
+  {
+   "claim": "coin",
+   "file": "second.txt",
+   "contains": "coin: 953 claims, 10 wrong (1.0%)"
+  },
+  {
+   "claim": "PC",
+   "file": "second.txt",
+   "contains": "PC: 658 claims, 222 wrong (33.7%)"
+  },
+  {
+   "claim": "prediction",
+   "file": "second.txt",
+   "contains": "prediction: 2340 claims, 1464 wrong (62.6%)"
+  }
+ ],
+ "negative_findings": [
+  "All three methods that only watch make many false causal claims.",
+  "The coin still missed about one true pair in ten."
+ ],
+ "limitations": [
+  "Textbook knowledge; small made-up worlds.",
+  "Correlation is a weak opponent by design.",
+  "Own short version of PC, not compared with an established one.",
+  "CAIN-42 has no causal engine; an outside AI agent wrote this.",
+  "Run only inside the project."
+ ],
+ "experiments": [
+  {
+   "id": "causes-coin-against-prediction",
+   "category": "benchmark",
+   "question": "Does an experiment make fewer false causal claims than prediction?",
+   "outcome": "SUPPORTED",
+   "result": "-61.5 points [-63.4, -59.6]",
+   "file": "rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "causes-coin-against-pc",
+   "category": "benchmark",
+   "question": "Does an experiment find more true causes than PC?",
+   "outcome": "SUPPORTED",
+   "result": "+48.3 points [+41.6, +55.1]",
+   "file": "rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "causes-hidden",
+   "category": "benchmark",
+   "question": "Do hidden causes make PC worse?",
+   "outcome": "SUPPORTED",
+   "result": "+19.2 points [+3.7, +35.6] false claims",
+   "file": "rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}

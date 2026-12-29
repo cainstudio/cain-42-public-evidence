@@ -1,0 +1,11 @@
+200 worlds
+kind                             correlation              prediction                      PC                    coin
+linear, no hidden        57.3% /  99.6%         58.2% /  78.6%         16.8% /  40.2%          0.4% /  92.6%    
+linear, hidden           64.2% /  97.7%         66.0% /  88.0%         35.4% /  49.4%          1.2% /  91.9%    
+bent, no hidden          57.5% /  93.4%         58.4% /  81.9%         27.4% /  35.0%          0.5% /  90.1%    
+bent, hidden             62.6% /  92.4%         65.4% /  85.5%         46.2% /  41.3%          2.1% /  85.1%    
+first number: false share of the claims; second: true pairs found
+K1 worst false share of coin 2.1%: YES
+K2 PC false share, hidden - no hidden +19.2 points (+3.7 to +35.6) YES
+K3 found, coin - PC +48.3 points (+41.6 to +55.1) YES
+K4 false share, coin - prediction -61.5 points (-63.4 to -59.6) YES

@@ -1,0 +1,4 @@
+look ahead - best fit (best fixed rule on average)            -0.88 (-1.08 to -0.68)  better on 81, worse on 6
+look ahead - best fixed rule of each stream, known afterwards +0.49 (+0.18 to +0.80)  better on 26, worse on 52
+look ahead - best fit, steady streams                         -0.92 (-1.27 to -0.58)  better on 37, worse on 4
+look ahead - best fit, changing streams                       -0.84 (-1.05 to -0.63)  better on 44, worse on 2

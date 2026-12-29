@@ -1,0 +1,57 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": true,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "packing-proofs-lean-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever",
+ "category": "negative",
+ "related": [
+  "search-policy-studies-2026-12-29"
+ ],
+ "question": "Can we prove a weakness of our own packing formulas?",
+ "result": "Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics.",
+ "raw_results": [
+  "check.txt",
+  "index.json"
+ ],
+ "reproduce": [
+  "bash check.sh"
+ ],
+ "claims": [
+  {
+   "claim": "all cases accepted",
+   "file": "check.txt",
+   "contains": "102 statements rest on standard axioms only (102 expected)"
+  },
+  {
+   "claim": "a false theorem is refused",
+   "file": "check.txt",
+   "contains": "false theorem refused"
+  }
+ ],
+ "negative_findings": [
+  "50 of 60 earlier formulas have a proven endless loss on some stream.",
+  "For 10 formulas no such stream was found, which proves nothing."
+ ],
+ "limitations": [
+  "That each table equals the formula program was measured in Python, not proven.",
+  "The formulas are not in the package.",
+  "Built streams, not average ones.",
+  "Not new mathematics.",
+  "Nobody outside the project has read the proofs."
+ ],
+ "experiments": [
+  {
+   "id": "proof-endless-waste",
+   "category": "negative",
+   "question": "Do earlier formulas waste bins for ever on some stream?",
+   "outcome": "SUPPORTED",
+   "result": "51 cases accepted by Lean: 50 of 60 formulas and best fit",
+   "file": "index.json",
+   "exploratory": true
+  }
+ ]
+}

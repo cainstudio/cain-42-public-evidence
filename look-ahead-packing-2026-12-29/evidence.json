@@ -1,0 +1,109 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "look-ahead-packing-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "A packing loop that looks ahead beats best fit; a cheap version is not shown to",
+ "category": "closed_loop",
+ "related": [
+  "causal-methods-known-truth-2026-12-29"
+ ],
+ "question": "Why does a loop that tries four known rules ahead pack better than one fixed rule?",
+ "result": "It beat best fit on two sets of 96 streams (-0.90 and -0.97 points) with about eight times the packing work. True information matters; the cheap version is not shown better.",
+ "raw_results": [
+  "original/rows.jsonl",
+  "original/second-streams.txt",
+  "closed_loop/rows-0.jsonl",
+  "closed_loop/rows-1.jsonl",
+  "closed_loop/rows-2.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I verify.py",
+  "python3 -I reproduce.py same",
+  "python3 -I reproduce.py new 31415"
+ ],
+ "claims": [
+  {
+   "claim": "better than best fit",
+   "file": "original/report.txt",
+   "contains": "C0 look ahead - best fit     -0.90 (-1.21 to -0.59)  YES"
+  },
+  {
+   "claim": "again on other streams",
+   "file": "original/second-streams.txt",
+   "contains": "C0 look ahead - best fit     -0.97 (-1.32 to -0.61)  YES"
+  },
+  {
+   "claim": "adapting, not shown the second time",
+   "file": "original/second-streams.txt",
+   "contains": "C1 look ahead - once         -0.27 (-0.76 to +0.23)  not shown"
+  },
+  {
+   "claim": "cheap version not shown",
+   "file": "original/report.txt",
+   "contains": "C4 cheap - best fit          -0.15 (-0.31 to +0.01)  not shown"
+  }
+ ],
+ "negative_findings": [
+  "The cheap version is not shown better than best fit, twice.",
+  "That choosing again beats choosing once was shown on the first set and not on the second.",
+  "Random mixing of two rules is not shown better than best fit."
+ ],
+ "limitations": [
+  "One simulated task; streams from one generator.",
+  "About eight times the packing work of a fixed rule, not equal compute.",
+  "Choosing among known rules by simulation is an old idea.",
+  "Written by an outside AI agent; not a capability of CAIN's software and not recursive self-improvement.",
+  "Run only inside the project; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "lookahead-best-fit",
+   "category": "closed_loop",
+   "question": "Does looking ahead pack better than best fit?",
+   "outcome": "SUPPORTED",
+   "result": "-0.90 [-1.21, -0.59] points, second set -0.97 [-1.32, -0.61]",
+   "file": "original/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lookahead-adapting",
+   "category": "closed_loop",
+   "question": "Does choosing again beat choosing once?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.60 [-1.11, -0.09], but second set -0.27 [-0.76, +0.23]",
+   "file": "original/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lookahead-true-information",
+   "category": "closed_loop",
+   "question": "Does it need true information about its stream?",
+   "outcome": "SUPPORTED",
+   "result": "-0.54 [-0.94, -0.15], second set -0.49 [-0.83, -0.15]",
+   "file": "original/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lookahead-mix",
+   "category": "negative",
+   "question": "Is random mixing of two rules better than best fit?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.31 [-0.38, +1.00]",
+   "file": "original/rows.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "lookahead-cheap",
+   "category": "negative",
+   "question": "Does a cheap version beat best fit?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.15 [-0.31, +0.01]",
+   "file": "original/rows.jsonl",
+   "exploratory": false
+  }
+ ]
+}

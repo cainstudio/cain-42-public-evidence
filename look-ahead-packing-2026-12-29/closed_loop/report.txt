@@ -1,0 +1,14 @@
+96 streams; bins above the least possible number, in percent
+  best fit         all   6.73   steady   7.85   changing   5.61
+  worst fit        all  14.76   steady  15.20   changing  14.32
+  sum of squares   all   7.72   steady   9.23   changing   6.21
+  careful fit      all   7.78   steady   8.70   changing   6.85
+  random           all   7.85   steady   8.81   changing   6.88
+  look back        all   6.13   steady   7.24   changing   5.01
+  look ahead       all   5.85   steady   6.93   changing   4.77
+difference, negative = first is better
+L1 look ahead - sum of squares (98.3%)                      -1.87  (-3.22 to -0.52)
+L2 look ahead - random (98.3%)                              -2.00  (-2.43 to -1.56)
+L3 look ahead - look back (98.3%)                           -0.28  (-0.38 to -0.17)
+forecast of new bins in the next block: mean error 7.8 bins; same number as in the last block: 9.1
+choices of look ahead: {'best fit': 1021, 'worst fit': 3, 'sum of squares': 863, 'careful fit': 33}
