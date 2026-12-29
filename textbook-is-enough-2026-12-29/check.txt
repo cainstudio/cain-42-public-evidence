@@ -1,0 +1,26 @@
+programs and rule as fixed before the count
+few statements: tuned on 50 worlds, counted on 120 others, 40 facts each
+  vote                               damping 0.8  threshold 0.5    points +0.193  wrong 0.107  best guess 0.651  Brier 0.217
+  newest                             damping 0.3  threshold 0.4    points +0.000  wrong 0.000  best guess 0.588  Brier 0.313
+  learned weights                    damping 0.3  threshold 0.85   points -0.075  wrong 0.300  best guess 0.585  Brier 0.342
+  time and copies, earlier textbook  damping 0.6  threshold 0.5    points +0.391  wrong 0.162  best guess 0.771  Brier 0.156
+  our earlier delay method           damping 0.8  threshold 0.6    points +0.473  wrong 0.121  best guess 0.795  Brier 0.136
+  strong usual method                damping 1.3  threshold 0.85   points +0.522  wrong 0.082  best guess 0.820  Brier 0.130
+  limit that can be reached          damping 0.8  threshold 0.6    points +0.541  wrong 0.092  best guess 0.826  Brier 0.122
+  told each copied statement         damping 0.6  threshold 0.5    points +0.493  wrong 0.102  best guess 0.811  Brier 0.153
+  limit minus strong usual method: +0.019 (+0.009 to +0.030), upper end below 0.05
+  strong usual method minus earlier textbook: +0.131 (+0.108 to +0.154)
+  our earlier delay method minus strong usual method: -0.050 (-0.066 to -0.033)
+more statements: tuned on 50 worlds, counted on 120 others, 40 facts each
+  vote                               damping 1.3  threshold 0.6    points +0.399  wrong 0.090  best guess 0.754  Brier 0.164
+  newest                             damping 0.3  threshold 0.4    points +0.000  wrong 0.000  best guess 0.609  Brier 0.320
+  learned weights                    damping 0.3  threshold 0.85   points +0.173  wrong 0.229  best guess 0.678  Brier 0.267
+  time and copies, earlier textbook  damping 0.6  threshold 0.667  points +0.569  wrong 0.097  best guess 0.843  Brier 0.115
+  our earlier delay method           damping 1    threshold 0.75   points +0.685  wrong 0.070  best guess 0.879  Brier 0.086
+  strong usual method                damping 1    threshold 0.667  points +0.736  wrong 0.062  best guess 0.897  Brier 0.070
+  limit that can be reached          damping 1    threshold 0.667  points +0.751  wrong 0.055  best guess 0.902  Brier 0.068
+  told each copied statement         damping 1.3  threshold 0.85   points +0.697  wrong 0.052  best guess 0.885  Brier 0.085
+  limit minus strong usual method: +0.015 (+0.007 to +0.023), upper end below 0.05
+  strong usual method minus earlier textbook: +0.167 (+0.140 to +0.194)
+  our earlier delay method minus strong usual method: -0.051 (-0.067 to -0.036)
+RULE: met in both, the textbook is enough here

@@ -31,7 +31,7 @@ Ten sources report on 8 new facts in each of five rounds. Some copy each other, 
 
 ## Limits
 - One made-up world, written by the same AI session as the methods.
-- In the first run the record also beat a textbook method that keeps only the quality of each source (+0.076). That is a weak rival. A stronger usual method was tested later, in a run of its own that will be published separately; the memory was not tried together with it.
+- In the first run the record also beat a textbook method that keeps only the quality of each source (+0.076). That is a weak rival. A stronger usual method was tested later, in [a run of its own](../textbook-is-enough-2026-12-29); the memory was not tried together with it.
 - Small trials that are not in this package showed no gain with 40 facts per round. In small trials with sources that were exchanged midway, an earlier version of the check did not prevent all of the harm.
 - The control run was asked for by a second AI session, which then counted both runs from the raw rows with its own program and repeated six series; all agreed. Both sessions run on the same AI model, so this is an internal check. That session had seen the first results before it counted.
 
