@@ -18,7 +18,7 @@ Run of 25 December 2026, commit `e09e37a` (private). Checked on 29 December from
 
 **Result.** All five steps lead back to G0 without a gap: 3 solvers and 5 states of search knowledge, each with the right parent. Three steps improved the solver. **No step meets all requirements of Directive 79.** Common gaps: a program approved, no signed proof of execution, no isolation, no controls.
 
-How checked: `check5.py` (hashes, 53 events, 16 approval signatures, 22 witness entries; 10 of 10 planted changes found), `gains.py`, and `verification/replay_adaptive.py` of version 934bc463, which repeated all five searches (`replay_G1_G5.txt`). The replay uses the project's own code, so it shows that nothing was changed, not that the code is right.
+How checked: a separate program looked at hashes, 53 events, 16 approval signatures and 22 witness entries, and found 10 of 10 planted changes. All five searches were repeated with the project's own code, so this shows that nothing was changed, not that the code is right.
 
 ## Certificate for every later generation (same questions, no exceptions)
 A generation counts as **certified** only if a program that did not produce it answers yes to all:
