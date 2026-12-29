@@ -1,0 +1,55 @@
+
+as it is: 33% of the candidates truly better; knowing the truth +0.0214
+   never change                         net +0.0000  tasks   0.0  accepted 0%
+   fixed exam, tuned                    net -0.0002  tasks  24.0  accepted 16%
+   two limits, tuned                    net +0.0027  tasks  21.7  accepted 17%
+   value of information, not learning   net +0.0032  tasks  14.3  accepted 19%
+   value of information, learning       net +0.0038  tasks  14.0  accepted 20%
+   side arm: learns fast                net +0.0036  tasks  13.5  accepted 21%
+
+noise x1.5: 33% of the candidates truly better; knowing the truth +0.0214
+   never change                         net +0.0000  tasks   0.0  accepted 0%
+   fixed exam, tuned                    net -0.0048  tasks  24.0  accepted 16%
+   two limits, tuned                    net -0.0021  tasks  22.3  accepted 17%
+   value of information, not learning   net -0.0029  tasks  12.5  accepted 15%
+   value of information, learning       net -0.0015  tasks   8.5  accepted 11%
+   side arm: learns fast                net -0.0013  tasks  10.1  accepted 13%
+
+noise x3: 33% of the candidates truly better; knowing the truth +0.0214
+   never change                         net +0.0000  tasks   0.0  accepted 0%
+   fixed exam, tuned                    net -0.0109  tasks  24.0  accepted 17%
+   two limits, tuned                    net -0.0093  tasks  22.7  accepted 18%
+   value of information, not learning   net -0.0078  tasks   8.4  accepted 8%
+   value of information, learning       net -0.0015  tasks   1.9  accepted 2%
+   side arm: learns fast                net -0.0031  tasks   4.9  accepted 4%
+
+noise x0.4: 33% of the candidates truly better; knowing the truth +0.0214
+   never change                         net +0.0000  tasks   0.0  accepted 0%
+   fixed exam, tuned                    net +0.0088  tasks  24.0  accepted 21%
+   two limits, tuned                    net +0.0109  tasks  19.8  accepted 22%
+   value of information, not learning   net +0.0126  tasks  16.0  accepted 27%
+   value of information, learning       net +0.0130  tasks  15.9  accepted 28%
+   side arm: learns fast                net +0.0132  tasks  13.8  accepted 29%
+
+gains -0.15: 3% of the candidates truly better; knowing the truth +0.0016
+   never change                         net +0.0000  tasks   0.0  accepted 0%
+   fixed exam, tuned                    net -0.0080  tasks  24.0  accepted 2%
+   two limits, tuned                    net -0.0048  tasks  14.7  accepted 3%
+   value of information, not learning   net -0.0029  tasks   8.2  accepted 2%
+   value of information, learning       net -0.0018  tasks   4.6  accepted 1%
+   side arm: learns fast                net -0.0016  tasks   4.2  accepted 1%
+
+gains +0.15: 86% of the candidates truly better; knowing the truth +0.1146
+   never change                         net +0.0000  tasks   0.0  accepted 0%
+   fixed exam, tuned                    net +0.0682  tasks  24.0  accepted 50%
+   two limits, tuned                    net +0.0742  tasks  27.7  accepted 55%
+   value of information, not learning   net +0.0713  tasks  15.1  accepted 53%
+   value of information, learning       net +0.0823  tasks  16.8  accepted 62%
+   side arm: learns fast                net +0.0916  tasks  17.2  accepted 73%
+
+L1: learning - value of information, not learning: +0.0034 (98.3% interval +0.0030 to +0.0039), better in 24 of 24 seeds
+L2: learning - two limits, tuned: +0.0037 (98.3% interval +0.0027 to +0.0046), better in 23 of 24 seeds
+L3: learning - never change: +0.0157 (98.3% interval +0.0112 to +0.0203), better in 24 of 24 seeds
+unchanged world: learning - two limits, tuned: +0.0011 (95.0% interval +0.0005 to +0.0016), better in 16 of 24 seeds
+unchanged world: learning - value of information, not learning: +0.0006 (95.0% interval +0.0002 to +0.0010), better in 17 of 24 seeds
+all six: learning - fixed exam, tuned: +0.0068 (95.0% interval +0.0060 to +0.0076), better in 24 of 24 seeds

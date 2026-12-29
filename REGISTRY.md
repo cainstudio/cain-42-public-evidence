@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [A one-line packing rule found by search beats best fit, also on unseen kinds of streams](small-switch-and-learning-2026-12-29) | 2026-12-29 | closed loop | REPRODUCIBLE | Yes on simulated streams: -1.33 points against best fit on familiar kinds and -0.97 on four unseen kinds, at the cost of best fit. Worse on 902 of 4,851 uniform ranges. Known methods combined. |
 | [Our evolved search policies lose to random settings](search-policy-studies-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | No. Choosing did worse than accepting every change (-0.078, -0.115 to -0.041), and 120 of 120 random settings beat the starting policy. |
 | [Proven: 50 of 60 earlier CAIN packing formulas waste bins for ever](packing-proofs-lean-2026-12-29) | 2026-12-29 | negative, exploratory | REPRODUCIBLE | Yes. For 50 of 60 earlier formulas and best fit, Lean accepts a proof of endless waste of 2% to 20% on built streams. Not new mathematics. |
@@ -25,6 +26,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Does stopping by the value of information beat a fixed exam? | benchmark | **SUPPORTED** | +0.0028 [+0.0023, +0.0032] | [cells.json](when-to-stop-an-exam-2026-12-29/cells.json) |
+| Does it beat two simple tuned limits? | negative | **NOT SHOWN** | -0.0002 [-0.0007, +0.0002] | [cells.json](when-to-stop-an-exam-2026-12-29/cells.json) |
+| Does learning the noise help the rule? | benchmark | **SUPPORTED** | +0.0034 [+0.0030, +0.0039] | [learn_cells.json](when-to-stop-an-exam-2026-12-29/learn_cells.json) |
+| Does the learning rule beat two tuned limits? | benchmark | **SUPPORTED** | +0.0037 [+0.0027, +0.0046] | [learn_cells.json](when-to-stop-an-exam-2026-12-29/learn_cells.json) |
+| Does it beat never changing anything, on average? | benchmark | **SUPPORTED** | +0.0157 [+0.0112, +0.0203]; worse in three of six situations | [learn_cells.json](when-to-stop-an-exam-2026-12-29/learn_cells.json) |
 | Does the found rule beat best fit on familiar kinds? | closed loop | **SUPPORTED** | -1.33 [-1.59, -1.07] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | Does it carry over to unseen kinds? | closed loop | **SUPPORTED** | -0.97 [-1.25, -0.69] points | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
 | No loss against the full memory? | negative | **NOT SHOWN** | -0.08 [-0.28, +0.13] | [exam-0.jsonl](small-switch-and-learning-2026-12-29/compact/exam-0.jsonl) |
@@ -113,19 +119,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 14 |
 | DESCRIPTIVE | 5 |
 | INVALID | 2 |
-| NOT SHOWN | 27 |
-| SUPPORTED | 34 |
+| NOT SHOWN | 28 |
+| SUPPORTED | 38 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 6 |
+| benchmark | 10 |
 | closed loop | 10 |
 | evolution | 26 |
 | first order | 4 |
 | generations | 6 |
 | governance | 2 |
-| negative | 12 |
+| negative | 13 |
 | second order | 7 |
 | transfer | 8 |
 
@@ -133,12 +139,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 1 |
 | PARTIAL | 3 |
-| REPRODUCIBLE | 12 |
+| REPRODUCIBLE | 13 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 1 |
+| benchmark | 2 |
 | closed_loop | 2 |
 | evolution | 3 |
 | first_order | 1 |

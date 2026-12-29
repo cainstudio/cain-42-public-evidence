@@ -1,0 +1,137 @@
+{
+ "source_revision": null,
+ "outside_checks": [],
+ "exploratory": false,
+ "date": "2026-12-29",
+ "status": "REPRODUCIBLE",
+ "id": "when-to-stop-an-exam-2026-12-29",
+ "initiative": "FRONTIER-FUSION-1",
+ "title": "When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere",
+ "category": "benchmark",
+ "related": [],
+ "question": "When does more testing of a new program no longer pay?",
+ "result": "Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits.",
+ "raw_results": [
+  "records/pilot1.json.gz",
+  "records/pilot2.json.gz",
+  "records/fusion1.json.gz",
+  "cells.json",
+  "learn_cells.json",
+  "new/9101.json",
+  "new/9102.json",
+  "new/9103.json",
+  "new/9104.json",
+  "new/9105.json",
+  "new/9106.json",
+  "new/9107.json",
+  "new/9108.json",
+  "new/9109.json",
+  "new/9110.json",
+  "new/9111.json",
+  "new/9112.json",
+  "new/9113.json",
+  "new/9114.json",
+  "new/9115.json",
+  "new/9116.json",
+  "new/9117.json",
+  "new/9118.json",
+  "new/9119.json",
+  "new/9120.json",
+  "new/9121.json",
+  "new/9122.json",
+  "new/9123.json",
+  "new/9124.json"
+ ],
+ "reproduce": [
+  "python3 voi.py test",
+  "python3 learn.py test",
+  "python3 second.py",
+  "python3 second_learn.py 0 4"
+ ],
+ "claims": [
+  {
+   "claim": "better than a tuned fixed exam",
+   "file": "report.txt",
+   "contains": "value of information - fixed exam, tuned: +0.0028 (97.5% interval +0.0023 to +0.0032)"
+  },
+  {
+   "claim": "no better than two tuned limits",
+   "file": "report.txt",
+   "contains": "value of information - two limits, tuned: -0.0002 (97.5% interval -0.0007 to +0.0002)"
+  },
+  {
+   "claim": "learning better than not learning",
+   "file": "learn_report.txt",
+   "contains": "L1: learning - value of information, not learning: +0.0034 (98.3% interval +0.0030 to +0.0039), better in 24 of 24 seeds"
+  },
+  {
+   "claim": "learning better than two limits",
+   "file": "learn_report.txt",
+   "contains": "L2: learning - two limits, tuned: +0.0037 (98.3% interval +0.0027 to +0.0046), better in 23 of 24 seeds"
+  },
+  {
+   "claim": "learning better than never changing",
+   "file": "learn_report.txt",
+   "contains": "L3: learning - never change: +0.0157 (98.3% interval +0.0112 to +0.0203), better in 24 of 24 seeds"
+  }
+ ],
+ "negative_findings": [
+  "Stopping by the value of information was no better than two simple tuned limits, and worse when the noise doubled.",
+  "The learning rule lost to never changing anything in three of six situations.",
+  "With 86% good candidates, accepting everything without an exam was better; that rival was missing in the plan.",
+  "The forecast that fast learning is worse than slow learning was wrong."
+ ],
+ "limitations": [
+  "Five of six situations are artificial changes of the same 24 runs; sudden changes not tested.",
+  "Only score differences are public; the search programs are private.",
+  "Textbook methods chosen by an outside AI agent, not by CAIN; nothing was adopted.",
+  "Not self-improvement; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "exam-voi-against-fixed",
+   "category": "benchmark",
+   "question": "Does stopping by the value of information beat a fixed exam?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0028 [+0.0023, +0.0032]",
+   "file": "cells.json",
+   "exploratory": false
+  },
+  {
+   "id": "exam-voi-against-limits",
+   "category": "negative",
+   "question": "Does it beat two simple tuned limits?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.0002 [-0.0007, +0.0002]",
+   "file": "cells.json",
+   "exploratory": false
+  },
+  {
+   "id": "exam-learning-against-static",
+   "category": "benchmark",
+   "question": "Does learning the noise help the rule?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0034 [+0.0030, +0.0039]",
+   "file": "learn_cells.json",
+   "exploratory": false
+  },
+  {
+   "id": "exam-learning-against-limits",
+   "category": "benchmark",
+   "question": "Does the learning rule beat two tuned limits?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0037 [+0.0027, +0.0046]",
+   "file": "learn_cells.json",
+   "exploratory": false
+  },
+  {
+   "id": "exam-learning-against-never",
+   "category": "benchmark",
+   "question": "Does it beat never changing anything, on average?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0157 [+0.0112, +0.0203]; worse in three of six situations",
+   "file": "learn_cells.json",
+   "exploratory": false
+  }
+ ]
+}
