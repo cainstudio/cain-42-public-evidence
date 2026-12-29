@@ -58,8 +58,8 @@
   },
   {
    "finding": "RSI-X levels L1 to L6 not run",
-   "state": "NOT RUN",
-   "known": "no record of a run found",
+   "state": "PARTIAL",
+   "known": "one internal run on 29 December: two of five generations gained; L3 to L6 not shown; not yet seen by the auditor ([package](rsix-levels-2026-12-29))",
    "id": "F10"
   },
   {

@@ -49,7 +49,7 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 | F07 | RSI-X policy history inconsistent | PARTIAL | generations G0 to G10 are bound together in the published copy; the old campaign was not run again |
 | F08 | Superorganism checksums differ | OPEN | 65 files matched in version 7; scan 12 reports two bundles that failed |
 | F09 | Engines withheld | DISCLOSED | three engines and 439 bundles are private; not tested by the auditor |
-| F10 | RSI-X levels L1 to L6 not run | NOT RUN | no record of a run found |
+| F10 | RSI-X levels L1 to L6 not run | PARTIAL | one internal run on 29 December: two of five generations gained; L3 to L6 not shown; not yet seen by the auditor ([package](rsix-levels-2026-12-29)) |
 | F11 | Quorum Audit: one person approving twice counted as two; NaN allowed | PARTIAL | fixed in our own tests, merged with [pull request 1](https://github.com/cainstudio/cain42-quorum-audit/pull/1); found by us; names are still believed as given |
 | F12 | Governed Memory: removed, reordered or changed entries not noticed | PARTIAL | fixed in our own tests, merged with [pull request 1](https://github.com/cainstudio/cain42-governed-memory/pull/1); found by us; nothing is signed |
 | F13 | PROOFLOOP: another command after the fix accepted as proof | PARTIAL | fixed in our own tests, merged with [pull request 1](https://github.com/cainstudio/cain42-proofloop/pull/1); found by us; bundles are not signed |
@@ -75,6 +75,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Four generations were not better than one long run. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - The gain of the published cycle 1 is smaller than that of 88% of random settings. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
 - The packing formulas lose to sum of squares and SS' on streams of 5,000 items. ([search-policy-studies-2026-12-29](search-policy-studies-2026-12-29))
+- G3, G4 and G5 added nothing. ([rsix-levels-2026-12-29](rsix-levels-2026-12-29))
+- The changed search policy was not better. ([rsix-levels-2026-12-29](rsix-levels-2026-12-29))
+- G4 without inheritance scored as high as the full loop. ([rsix-levels-2026-12-29](rsix-levels-2026-12-29))
 - One repair in five passed all tests and was wrong. ([repair-questions-and-real-forecasts-2026-12-29](repair-questions-and-real-forecasts-2026-12-29))
 - A vote among the passing edits was not shown to help: +2.2 points, -1.0 to +6.1. ([repair-questions-and-real-forecasts-2026-12-29](repair-questions-and-real-forecasts-2026-12-29))
 - Wrong answers to the question spoiled a correct repair in 11 of 312 cases. ([repair-questions-and-real-forecasts-2026-12-29](repair-questions-and-real-forecasts-2026-12-29))
