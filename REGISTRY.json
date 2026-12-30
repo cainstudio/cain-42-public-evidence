@@ -415,7 +415,7 @@
    "category": "negative",
    "date": "2026-12-30",
    "status": "REPRODUCIBLE",
-   "result": "Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033). Planned, internal.",
+   "result": "Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal.",
    "source_revision": null,
    "reproduce": [
     "python3 -I check.py",
@@ -429,7 +429,7 @@
     "Nobody outside has repeated it."
    ],
    "negative_findings": [
-    "Inheriting the improver's own settings did not help.",
+    "Inheriting the improver's own settings was not shown to help.",
     "Five generations were not shown better than one long search.",
     "An agent built by hand was as good before tuning as five generations at the end."
    ],
@@ -453,7 +453,7 @@
      "category": "benchmark",
      "question": "Does inheriting the agent beat starting anew in each generation?",
      "outcome": "SUPPORTED",
-     "result": "+0.021 (+0.008 to +0.033); processor time not equal",
+     "result": "+0.021 (+0.008 to +0.033); 1.7 times the processor time",
      "file": "rows.txt.gz",
      "exploratory": false
     },
@@ -471,12 +471,12 @@
      "category": "benchmark",
      "question": "Do five generations beat random settings with successive halving?",
      "outcome": "SUPPORTED",
-     "result": "+0.016 (+0.009 to +0.024); processor time not equal",
+     "result": "+0.016 (+0.009 to +0.024); 1.16 times the processor time",
      "file": "rows.txt.gz",
      "exploratory": false
     }
    ],
-   "manifest_sha256": "05f7cf88dcec65d47444e1d29833ba54a8e3df74d32e13eba8f258a97689e2ac",
+   "manifest_sha256": "178718ebe34ec5f2b7370455ac974cd8093b860cca9e3ddfe488c71c765defdf",
    "outside_replications": 0
   },
   {

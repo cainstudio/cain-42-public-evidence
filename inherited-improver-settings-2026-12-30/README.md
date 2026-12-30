@@ -1,7 +1,7 @@
 # Does a program get better at getting better when it inherits its own way of improving? Not shown here
 30 December 2026. Internal test; plan, programs and forecasts were locked before the seed was drawn.
 
-**Inheriting the improver's own settings did not help, and five generations ended level with one long search of the same length. Inheriting the agent did beat starting anew each time.** The world had little room left to improve, so this is a weak test of the first two questions.
+**Inheriting the improver's own settings was not shown to help, and five generations ended level with one long search of the same length. Inheriting the agent did beat starting anew each time, at the same number of runs but with 1.7 times the processor time.** The world had little room left to improve, so this is a weak test of the first two questions.
 
 A program tunes the settings of a rover that senses, plans, acts and learns in [a made-up grid world](../agent-in-a-grid-world-2026-12-29). Seven ways of tuning, each with at most 4,800 runs of a world, failed tries included. 48 chains for each way; the final agents were examined on 100 new worlds of each kind. Points per mission; intervals 98.75%.
 
@@ -27,7 +27,7 @@ A program tunes the settings of a rover that senses, plans, acts and learns in [
 - **An agent built by hand was as good before any tuning** (0.456) as five generations were at the end.
 - **Five improvements in a row did occur, and prove nothing here:** in 2 of 48 chains of the plain generations, in 4 of 48 with an inherited improver, and also in 4 of 48 without inheriting it. Counted after the exam, without a test for each step: [steps.txt](steps.txt).
 - **What the improver could change about itself:** three numbers, namely how large its steps are, how often it flips a switch, and how many worlds it tries a change on first. It did not write programs.
-- **Processor time was not equal,** only the limit of runs: on average 19.6 seconds for five generations, 20.4 for one long search, 16.9 for random settings, 11.4 for new starts, 16.3 and 16.9 for the two ways of B3. So the two supported tests also had more processor time on their side. The long search used 4,767 runs on average, the others of the four tests 4,800.
+- **Processor time was not equal,** only the limit of runs: on average 19.6 seconds for five generations, 20.4 for one long search, 16.9 for random settings, 11.4 for new starts, 16.3 and 16.9 for the two ways of B3. So the winners of the two supported tests also had more processor time: 1.7 times for B2, 1.16 times for B4. **Neither shows an advantage at equal time.** The long search used 4,767 runs on average, the others of the four tests 4,800.
 
 ## How it was run
 - All 48 chains ended; none broke off or was repeated.

@@ -23,7 +23,7 @@ This repository holds results that anyone can check, failures included. The engi
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
 ## New on 30 December 2026: does it help to inherit the way of improving? Not shown
-**A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) did not help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time: +0.021 (+0.008 to +0.033). No CAIN-42 engine took part.
+**A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) was not shown to help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time, +0.021 (+0.008 to +0.033), but with 1.7 times the processor time. No CAIN-42 engine took part.
 
 ## New on 30 December 2026: mathematics, new algorithms and proofs
 **We know of no new mathematics found by any program or session of ours.** [Directive 139, answered from the evidence](DIRECTIVE_139.md), no gate complete. The proof checker Lean accepted our proofs of known kinds of statements, and searches found a few useful variants of known methods. Getting better at finding them was tried and not shown.

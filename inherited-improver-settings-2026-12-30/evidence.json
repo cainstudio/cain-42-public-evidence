@@ -8,7 +8,7 @@
  "exploratory": false,
  "source_revision": null,
  "question": "Does inheriting the improver's settings help, and do five generations beat one long search with the same number of runs?",
- "result": "Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033). Planned, internal.",
+ "result": "Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal.",
  "raw_results": ["rows.txt.gz"],
  "reproduce": ["python3 -I check.py", "python3 -I steps.py"],
  "claims": [
@@ -18,14 +18,14 @@
   {"claim": "B4 supported", "file": "check.txt", "contains": "generations minus random (same kind): +0.0164 (+0.0090 to +0.0237, 98.75%)"},
   {"claim": "the second count agrees", "file": "second_count.txt", "contains": "B3 -0.0032 (-0.0124 to +0.0060): NOT SHOWN"}
  ],
- "negative_findings": ["Inheriting the improver's own settings did not help.", "Five generations were not shown better than one long search.", "An agent built by hand was as good before tuning as five generations at the end."],
+ "negative_findings": ["Inheriting the improver's own settings was not shown to help.", "Five generations were not shown better than one long search.", "An agent built by hand was as good before tuning as five generations at the end."],
  "limitations": ["One small simulation with little room to improve; the first planned test cannot be decided in it.", "Equal limit of runs, not equal processor time.", "The improver could change three numbers only.", "No CAIN-42 engine took part.", "Nobody outside has repeated it."],
  "related": ["agent-in-a-grid-world-2026-12-29", "improvements-per-line-2026-12-30"],
  "outside_checks": [],
  "experiments": [
   {"id": "generations-against-one-long-search-grid", "category": "benchmark", "question": "Do five generations beat one long search with the same limit of runs?", "outcome": "NOT_SHOWN", "result": "+0.002 (-0.007 to +0.012)", "file": "rows.txt.gz", "exploratory": false},
-  {"id": "inherit-agent-against-restart-grid", "category": "benchmark", "question": "Does inheriting the agent beat starting anew in each generation?", "outcome": "SUPPORTED", "result": "+0.021 (+0.008 to +0.033); processor time not equal", "file": "rows.txt.gz", "exploratory": false},
+  {"id": "inherit-agent-against-restart-grid", "category": "benchmark", "question": "Does inheriting the agent beat starting anew in each generation?", "outcome": "SUPPORTED", "result": "+0.021 (+0.008 to +0.033); 1.7 times the processor time", "file": "rows.txt.gz", "exploratory": false},
   {"id": "inherit-improver-settings-grid", "category": "benchmark", "question": "Does inheriting the improver's settings help (second order)?", "outcome": "NOT_SHOWN", "result": "-0.003 (-0.012 to +0.006)", "file": "rows.txt.gz", "exploratory": false},
-  {"id": "generations-against-random-grid", "category": "benchmark", "question": "Do five generations beat random settings with successive halving?", "outcome": "SUPPORTED", "result": "+0.016 (+0.009 to +0.024); processor time not equal", "file": "rows.txt.gz", "exploratory": false}
+  {"id": "generations-against-random-grid", "category": "benchmark", "question": "Do five generations beat random settings with successive halving?", "outcome": "SUPPORTED", "result": "+0.016 (+0.009 to +0.024); 1.16 times the processor time", "file": "rows.txt.gz", "exploratory": false}
  ]
 }
