@@ -10,7 +10,7 @@ On the synthetic task in `study/` (inherited-step-size-2026-12-30), the pre-regi
 - "Second order vs no search" is SUPPORTED.
 - "First order vs no search" is SUPPORTED.
 
-Primary source artifacts: `study/PLAN.json`, `study/PLAN.sha256`, `study/result.json`, `study/result_rows.jsonl`, `study/check.py`, `study/compounding_benchmark.py`, `study/five_gen_interfaces.py`.
+Primary source artifacts (canonical, single-copy in this repo): `../inherited-step-size-2026-12-30/` (`PLAN.json`, `PLAN.sha256`, `result.json`, `result_rows.jsonl`, `check.py`, `compounding_benchmark.py`, `five_gen_interfaces.py`).
 
 ## 2. Class E criteria (must all hold)
 - [ ] Replicator is unaffiliated with FIRME AI CORPORATION / CAIN-42 team (self-declared + documented).
@@ -23,9 +23,9 @@ Primary source artifacts: `study/PLAN.json`, `study/PLAN.sha256`, `study/result.
 
 ## 3. What the replicator does
 ### Option A — Independent rerun with fresh seeds (minimum)
-1. Verify kit integrity: `cd study && sha256sum -c SHA256SUMS` (or equivalent).
+1. Verify kit integrity: `cd ../inherited-step-size-2026-12-30 && sha256sum -c SHA256SUMS` (or equivalent).
 2. Record environment: OS, CPU, Python version (`python3 --version`), commit hash of this kit.
-3. Run the original check: `cd study && python3 check.py` (must exit 0).
+3. Run the original check: `cd ../inherited-step-size-2026-12-30 && python3 check.py` (must exit 0). (Or run `bash RUN.sh` from this folder.)
 4. Run a fresh-seed reproduction (new seeds, not 12 original): use the study's runner to generate >= 12 fresh-seed rows per condition (Scan 18 used 96 fresh-seed lines as confirmation; replicator chooses N >= 12, pre-declare N and seeds).
 5. Save raw outputs: `result_rows_fresh.jsonl`, `result_fresh.json`, stdout/stderr logs.
 6. Evaluate the pre-registered criteria (Section 4).
