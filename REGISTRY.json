@@ -549,7 +549,7 @@
    "category": "benchmark",
    "date": "2026-12-30",
    "status": "REPRODUCIBLE",
-   "result": "76 of 80 simulated systems foretold well at usual starts; in 23 of these the equations were not the true ones. No test of significance.",
+   "result": "76 of 80 simulated systems foretold well at usual starts; in 23 of these the equations were not exactly the true ones, in 11 by a sizeable error. No test of significance.",
    "source_revision": null,
    "reproduce": [
     "python3 -I check.py"
@@ -577,7 +577,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "43c08ce2fe6c4d4c0c8dad95bfcec5a87e44477f08fea235f52020362f28071a",
+   "manifest_sha256": "598ddbfc64ff1b72e96d0f66efc28db073b3101f77c7b58449717e3898b7e1f5",
    "outside_replications": 0
   },
   {

@@ -1,5 +1,5 @@
 # Predicting well is not the same as having found the law (30 December 2026)
-**A program that finds equations foretold 76 of 80 made-up systems well from usual starting points. In 23 of these 76 its equations were not exactly the true ones; many of the errors are small.** Exploratory; the plan was written before the run.
+**A program that finds equations foretold 76 of 80 made-up systems well from usual starting points. In 23 of these 76 its equations were not exactly the true ones; in 11 the error was sizeable** (a true term missing, or a false number above 5% of the largest in its equation). Exploratory; the plan was written before the run.
 
 The 140 systems are those of [a test published on 29 December](../repair-questions-and-real-forecasts-2026-12-29/dynamics/RESULT.md), made again from the same seeds. All 840 errors came out equal. New is only that the equations were kept and compared with the true ones.
 

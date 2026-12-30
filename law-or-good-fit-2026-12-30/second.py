@@ -11,6 +11,7 @@ for r in R:
     n = N[len(r["law"])]; F = [{n[i] for i, v in enumerate(c) if v != 0} for c in r["law"]]; G = [set(s.split()) for s in W[r["system"]]]; ok = F == G
     C["law"] += ok; C["well and wrong"] += use < .1 and not ok; D[r["system"]][ok].append(odd)
     if ok: continue
+    lost = any(g - f for f, g in zip(F, G)); large = any(abs(v) > .05 * max(map(abs, c)) for c, f, g in zip(r["law"], F, G) for x, v in zip(n, c) if x in f - g); C["well, and a term lost or a false one above 5%"] += use < .1 and (lost or large)
     C["wrong, nothing dropped at all (cut 0)"] += r["cut"] == 0
     big = max([abs(v) / max(map(abs, c)) for c, f, g in zip(r["law"], F, G) for x, v in zip(n, c) if x in f - g] or [0]); C["wrong, largest false number above 5% of the largest number in its equation"] += big > .05; C["same and predicts well"] += big > .05 and use < .1
     C["wrong, a true term lost"] += any(g - f for f, g in zip(F, G))
