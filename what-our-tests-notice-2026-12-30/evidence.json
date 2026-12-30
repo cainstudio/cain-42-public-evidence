@@ -1,0 +1,83 @@
+{
+ "id": "what-our-tests-notice-2026-12-30",
+ "initiative": "Directive 113",
+ "title": "What do our own tests notice?",
+ "category": "verification",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "If a small error is planted in our own programs, does any existing test notice it?",
+ "result": "In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired.",
+ "raw_results": [
+  "planted_before.csv",
+  "planted_after.csv",
+  "libraries.csv",
+  "malformed_before.txt",
+  "malformed_after.txt"
+ ],
+ "reproduce": [
+  "python3 -I check.py",
+  "python3 -I malformed.py here"
+ ],
+ "claims": [
+  {
+   "claim": "evidence checker before",
+   "file": "check.txt",
+   "contains": "tests before: planted 172, noticed 108 (63%)"
+  },
+  {
+   "claim": "evidence checker after",
+   "file": "check.txt",
+   "contains": "67 tests: planted 209, noticed 208 (99%)"
+  },
+  {
+   "claim": "nine other libraries",
+   "file": "check.txt",
+   "contains": "nine other libraries: planted 734, noticed 473 (64%)"
+  },
+  {
+   "claim": "malformed packages before",
+   "file": "check.txt",
+   "contains": "checker before: 360 in all, refused 144, accepted 157, checker stopped 59"
+  },
+  {
+   "claim": "malformed packages after",
+   "file": "check.txt",
+   "contains": "checker repaired: 360 in all, refused 355, accepted 5, checker stopped 0"
+  }
+ ],
+ "negative_findings": [
+  "Our existing tests missed about a third of the planted errors.",
+  "The public evidence checker accepted malformed packages and could be stopped by them.",
+  "A text in a package could forge an extra row in the registry; no published package had done this."
+ ],
+ "limitations": [
+  "The new tests were written after seeing the missed errors, so 99% shows closed gaps, not strength against unknown errors.",
+  "Some unnoticed changes alter nothing that matters; they were not sorted out.",
+  "The nine libraries are not named, so their part cannot be repeated from here.",
+  "All checks come from sessions on AI models of the same family; nobody outside has repeated it."
+ ],
+ "related": [],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "planted-errors-own-tests",
+   "category": "verification",
+   "question": "Do our existing tests notice small planted errors?",
+   "outcome": "CONTRADICTED",
+   "result": "581 of 906 noticed (64%)",
+   "file": "planted_before.csv",
+   "exploratory": true
+  },
+  {
+   "id": "evidence-checker-malformed",
+   "category": "verification",
+   "question": "Does the repaired checker name malformed packages instead of stopping or accepting them?",
+   "outcome": "SUPPORTED",
+   "result": "refused 355 of 360, before 144; stopped 0, before 59",
+   "file": "malformed_after.txt",
+   "exploratory": true
+  }
+ ]
+}

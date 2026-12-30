@@ -8,7 +8,7 @@
 It finds: missing, changed and unlisted files, names that lead nowhere, claims without a file, a status without what it needs, unknown commits,
 the same raw results in two packages, keys and private paths. It cannot find: invented results that are consistent, or a wrong description.
 """
-import hashlib, json, re, subprocess, sys
+import hashlib, json, re, subprocess, sys, unicodedata
 from pathlib import Path
 
 STATUS = ("NOT_ESTABLISHED", "FAILED", "PARTIAL", "IMPLEMENTED", "LOCALLY_TESTED", "REPRODUCIBLE", "INDEPENDENTLY_VERIFIED", "EXTERNALLY_REPLICATED")
@@ -18,6 +18,10 @@ SECRET = re.compile(rb"-----BEGIN [A-Z ]*PRIVATE KEY-----|\b(gh[pousr]_[A-Za-z0-
 OUTCOME = ("SUPPORTED", "NOT_SHOWN", "CONTRADICTED", "INVALID", "DESCRIPTIVE")   # of one experiment; NOT_SHOWN is not the same as CONTRADICTED
 SKIP = {"SHA256SUMS"}
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+
+seen = lambda c: c.isalnum() and not re.search("FILLER|BLANK", unicodedata.name(c, ""))      # some letters show nothing
+text = lambda x: isinstance(x, str) and any(map(seen, x))                   # spaces or invisible characters alone are no text
+plain = lambda x: not any(c == "|" or unicodedata.category(c) in ("Cc", "Cf", "Zl", "Zp", "Cs", "Co", "Cn") for c in x)      # nothing that ends a table cell or a line, or hides or turns text
 
 def inside(folder, name):
     p = folder / str(name)
@@ -29,17 +33,35 @@ def content(folder):
 def seal(folder):
     (folder / "SHA256SUMS").write_text("".join(f"{sha(p)}  {p.relative_to(folder).as_posix()}\n" for p in content(folder)))
 
+def kinds(e):
+    """a value of the wrong kind is named and the package refused; it must never stop the check of the others"""
+    r = e["source_revision"]
+    bad = [f"must be text: {k}" for k in ("id", "initiative", "title", "category", "date", "question", "result", "status") if not isinstance(e[k], str)]
+    bad += [f"must be a list of texts: {k}" for k in ("raw_results", "reproduce", "negative_findings", "limitations", "related") if not isinstance(e[k], list) or not all(map(text, e[k]))]
+    bad += [f"must be a list: {k}" for k in ("claims", "outside_checks", "experiments") if not isinstance(e[k], list)]
+    if not isinstance(e["exploratory"], bool): bad.append("must be true or false: exploratory")
+    if r is not None and not (isinstance(r, dict) and isinstance(r.get("commit", ""), (str, type(None)))): bad.append("must be null or a record with a commit: source_revision")
+    return bad
+
 def check(folder):
+    """whatever a package holds, it gets a verdict, and the others are still checked"""
+    try: return check_one(folder)
+    except (ValueError, OSError, RecursionError) as x: return None, [f"cannot be checked: {type(x).__name__}"]
+
+def check_one(folder):
     bad = []; say = bad.append
     try: e = json.loads((folder / "evidence.json").read_text())
     except (OSError, ValueError): return None, ["evidence.json: missing or unreadable"]
     if not isinstance(e, dict) or set(e) != FIELDS: return None, [f"evidence.json: fields differ: {sorted(set(e) ^ FIELDS) if isinstance(e, dict) else 'not an object'}"]
+    if kinds(e): return None, kinds(e)
+    json.dumps(e, ensure_ascii=False).encode()                               # half characters cannot be written into the registry: refused here
     if e["status"] not in STATUS: return None, ["unknown status"]
     if e["category"] not in CATEGORY: say("unknown category")
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{4,79}", str(e["id"])): say("malformed id")
     if not re.fullmatch(r"\d{4}-\d\d-\d\d", str(e["date"])): say("malformed date")
-    for k in ("question", "result", "title"):
-        if not str(e[k]).strip(): say(f"empty: {k}")
+    for k in ("question", "result", "title", "initiative"):
+        if not text(e[k]): say(f"empty: {k}")
+        elif not plain(e[k]): say(f"characters that could forge or hide a line of the registry: {k}")
     if not e["limitations"]: say("no limitations given")
     if not e["negative_findings"]: say("negative findings: write what failed, or 'none observed'")
     listed = {}                                                              # --- the files and their list
@@ -61,13 +83,13 @@ def check(folder):
         if not inside(folder, n): say(f"raw result missing: {n}")
         elif not (folder / n).stat().st_size: say(f"raw result empty: {n}")
     for c in e["claims"]:
-        if not isinstance(c, dict) or set(c) != {"claim", "file", "contains"}: say("malformed claim"); continue
+        if not isinstance(c, dict) or set(c) != {"claim", "file", "contains"} or not all(isinstance(v, str) for v in c.values()) or not text(c["claim"]): say("malformed claim"); continue
         if not inside(folder, c["file"]): say(f"claim points to a missing file: {c['file']}")
         elif not str(c["contains"]).strip() or c["contains"] not in (folder / c["file"]).read_text(errors="replace"): say(f"claim not found in {c['file']}: {c['contains']!r}")
-    names = [x.get("id") for x in e["experiments"] if isinstance(x, dict)]
+    names = [str(x.get("id")) for x in e["experiments"] if isinstance(x, dict)]
     if not names or len(names) != len(set(names)): say("experiments: at least one, every id once")
     for x in e["experiments"]:
-        if not isinstance(x, dict) or set(x) != {"id", "category", "question", "outcome", "result", "file", "exploratory"} or x["category"] not in CATEGORY or x["outcome"] not in OUTCOME or not str(x["result"]).strip(): say(f"malformed experiment: {x.get('id') if isinstance(x, dict) else x}"); continue
+        if not isinstance(x, dict) or set(x) != {"id", "category", "question", "outcome", "result", "file", "exploratory"} or x["category"] not in CATEGORY or x["outcome"] not in OUTCOME or not all(text(x[k]) and plain(x[k]) for k in ("id", "question", "result", "file")) or not isinstance(x["exploratory"], bool): say(f"malformed experiment: {x.get('id') if isinstance(x, dict) else x}"); continue
         if x["file"] not in e["raw_results"]: say(f"experiment without its raw result: {x['id']}")
     r = e["source_revision"]
     if r and r.get("commit") and r.get("public") and r.get("local"):         # a commit of this same repository
@@ -78,10 +100,11 @@ def check(folder):
     for c in e["reproduce"]:
         m = re.search(r"python3?\s+(?:-\w+\s+)*([\w./-]+\.py)", c)
         if m and not (inside(folder, m[1]) or inside(folder.parent, m[1])): say(f"command names a missing program: {m[1]}")
-    outside = [x for x in e["outside_checks"] if isinstance(x, dict) and x.get("same_project") is False and str(x.get("by", "")).strip() and inside(folder, x.get("report", ""))]
+    outside = [x for x in e["outside_checks"] if isinstance(x, dict) and x.get("same_project") is False and all(text(x.get(k)) for k in ("by", "kind")) and inside(folder, x.get("report", ""))]
     if len(outside) != len(e["outside_checks"]): say("an outside check needs: by, kind, report (a file here), same_project false")
     if e["status"] == "INDEPENDENTLY_VERIFIED" and not outside: say("INDEPENDENTLY_VERIFIED without an outside report")
     if e["status"] == "EXTERNALLY_REPLICATED" and not any(x.get("kind") == "replication" for x in outside): say("EXTERNALLY_REPLICATED without an outside replication report")
+    if not all(isinstance(x, dict) and isinstance(x.get("id"), str) for x in e["experiments"]): return None, bad      # nothing to compare with the other packages
     return e, bad
 
 def check_all(root):
