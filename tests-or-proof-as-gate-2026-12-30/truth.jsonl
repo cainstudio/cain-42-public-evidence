@@ -1,0 +1,854 @@
+{"task": "main174b-0", "arms": ["random"], "prog": [["sar", 0, 5], ["or", 20, 2]], "wrong": [256, 0]}
+{"task": "main174b-0", "arms": ["edges", "million", "corner", "once"], "prog": [["lts", 8, 0], ["lts", 0, 20], ["sub", 20, 21]], "wrong": [0, 0]}
+{"task": "main174b-0", "arms": ["learn"], "prog": [["lts", 8, 0], ["lts", 0, 1], ["sub", 20, 21]], "wrong": [0, 0]}
+{"task": "main174b-3", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["and", 12, 14]], "wrong": [0, 0]}
+{"task": "main174b-6", "arms": ["random", "edges", "once"], "prog": [["and", 8, 0], ["sar", 4, 19], ["shl", 4, 20]], "wrong": [0, 0]}
+{"task": "main174b-6", "arms": ["million", "learn", "corner"], "prog": [["and", 2, 0], ["sar", 15, 19], ["and", 20, 5]], "wrong": [0, 0]}
+{"task": "main174b-9", "arms": ["random", "edges", "million", "learn", "corner"], "prog": [["xor", 3, 0], ["add", 27, 2], ["and", 0, 28], ["and", 29, 23], ["or", 30, 10], ["and", 11, 31], ["xor", 11, 3], ["and", 33, 12], ["add", 32, 34]], "wrong": [0, 0]}
+{"task": "main174b-9", "arms": ["once"], "prog": [["sub", 0, 21], ["and", 0, 27], ["and", 23, 28], ["or", 29, 18], ["and", 30, 21], ["xor", 14, 11], ["and", 32, 12], ["xor", 31, 33]], "wrong": [0, 0]}
+{"task": "main174b-12", "arms": ["random"], "prog": [["or", 0, 28], ["xor", 32, 3], ["xor", 12, 32], ["and", 13, 34], ["or", 35, 33]], "wrong": [1, 29784]}
+{"task": "main174b-12", "arms": ["edges"], "prog": [["eq", 8, 0], ["sub", 1, 32], ["or", 0, 33], ["or", 34, 19], ["sub", 33, 35], ["and", 12, 36], ["xor", 3, 12], ["and", 38, 13], ["xor", 37, 39]], "wrong": [0, 0]}
+{"task": "main174b-12", "arms": ["million", "corner"], "prog": [["eq", 8, 0], ["sub", 6, 32], ["or", 33, 0], ["or", 34, 19], ["sub", 1, 35], ["and", 36, 12], ["sub", 3, 12], ["and", 38, 13], ["add", 39, 37]], "wrong": [0, 0]}
+{"task": "main174b-12", "arms": ["learn"], "prog": [["eq", 0, 8], ["shr", 19, 32], ["or", 33, 0], ["sub", 6, 34], ["and", 35, 12], ["xor", 3, 12], ["and", 37, 13], ["or", 36, 38]], "wrong": [0, 0]}
+{"task": "main174b-12", "arms": ["once"], "prog": [["eq", 0, 8], ["sub", 1, 32], ["or", 0, 33], ["or", 34, 19], ["sub", 33, 35], ["and", 12, 36], ["xor", 3, 12], ["and", 38, 13], ["xor", 37, 39]], "wrong": [0, 0]}
+{"task": "main174b-15", "arms": ["random"], "prog": [["lts", 0, 11], ["sar", 11, 24], ["xor", 24, 25]], "wrong": [49, 1]}
+{"task": "main174b-15", "arms": ["edges", "million", "corner"], "prog": [["lts", 0, 2], ["sar", 11, 24], ["sub", 25, 24]], "wrong": [0, 0]}
+{"task": "main174b-15", "arms": ["learn"], "prog": [["lts", 1, 0], ["sub", 24, 14], ["and", 10, 25], ["shl", 11, 25], ["xor", 26, 27]], "wrong": [0, 0]}
+{"task": "main174b-15", "arms": ["once"], "prog": [["lts", 0, 2], ["sar", 11, 24], ["xor", 24, 25]], "wrong": [0, 0]}
+{"task": "main174b-18", "arms": ["random"], "prog": [["and", 5, 19]], "wrong": [1024, 0]}
+{"task": "main174b-18", "arms": ["edges"], "prog": [["ltu", 8, 0], ["sub", 14, 20], ["and", 19, 21]], "wrong": [0, 0]}
+{"task": "main174b-18", "arms": ["million", "corner"], "prog": [["ltu", 8, 0], ["shl", 10, 20], ["xor", 10, 21], ["and", 22, 15]], "wrong": [0, 0]}
+{"task": "main174b-18", "arms": ["learn", "once"], "prog": [["ltu", 8, 0], ["sub", 14, 20], ["and", 21, 19]], "wrong": [0, 0]}
+{"task": "main174b-21", "arms": ["random"], "prog": [["add", 0, 8], ["lts", 20, 2], ["sub", 21, 20], ["sub", 1, 21], ["and", 22, 23], ["or", 23, 20], ["add", 24, 25], ["add", 26, 9], ["sar", 27, 10], ["shl", 28, 10]], "wrong": [1, 4294967123]}
+{"task": "main174b-21", "arms": ["edges"], "prog": [["add", 0, 12], ["lts", 20, 1], ["sub", 1, 21], ["xor", 20, 22], ["add", 14, 23], ["shr", 24, 10], ["shl", 25, 10]], "wrong": [8388607, 2147483731]}
+{"task": "main174b-21", "arms": ["million"], "prog": [["add", 0, 8], ["ltu", 20, 0], ["and", 3, 21], ["or", 22, 20], ["lts", 23, 1], ["sub", 1, 23], ["sub", 1, 24], ["and", 25, 26], ["xor", 26, 3], ["and", 23, 28], ["or", 27, 29], ["add", 30, 9], ["shr", 31, 10], ["shl", 32, 10]], "wrong": [0, 0]}
+{"task": "main174b-21", "arms": ["learn"], "prog": [["add", 8, 0], ["ltu", 20, 4], ["or", 20, 21], ["lts", 22, 1], ["sub", 1, 22], ["sub", 21, 23], ["and", 24, 25], ["xor", 25, 3], ["and", 22, 27], ["or", 28, 26], ["add", 29, 9], ["shr", 30, 10], ["shl", 31, 10]], "wrong": [0, 0]}
+{"task": "main174b-21", "arms": ["corner"], "prog": [["add", 8, 0], ["ltu", 20, 4], ["xor", 20, 21], ["lts", 22, 21], ["sub", 1, 22], ["sub", 21, 23], ["shr", 7, 25], ["and", 26, 20], ["and", 24, 25], ["add", 27, 28], ["add", 29, 9], ["sar", 30, 10], ["shl", 31, 10]], "wrong": [0, 0]}
+{"task": "main174b-21", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 20, 5], ["lts", 20, 21], ["sub", 21, 20], ["sub", 1, 22], ["and", 23, 24], ["xor", 24, 20], ["and", 26, 20], ["xor", 27, 25], ["add", 9, 28], ["sar", 29, 10], ["shl", 30, 10]], "wrong": [0, 0]}
+{"task": "main174b-24", "arms": ["random", "edges"], "prog": [["ltu", 0, 8], ["sub", 1, 28], ["and", 0, 29], ["xor", 26, 29], ["and", 31, 8], ["or", 30, 32], ["and", 33, 9], ["and", 10, 18], ["or", 35, 34], ["sub", 1, 36]], "wrong": [0, 0]}
+{"task": "main174b-24", "arms": ["million", "learn", "corner"], "prog": [["ltu", 0, 8], ["sub", 6, 28], ["and", 0, 29], ["shr", 26, 29], ["and", 8, 31], ["xor", 30, 32], ["and", 9, 33], ["and", 18, 10], ["xor", 35, 34], ["sub", 12, 36], ["sub", 37, 12]], "wrong": [0, 0]}
+{"task": "main174b-24", "arms": ["once"], "prog": [["ltu", 0, 13], ["sub", 1, 28], ["and", 0, 29], ["sar", 7, 29], ["and", 8, 31], ["xor", 30, 32], ["and", 33, 9], ["and", 18, 10], ["add", 35, 34], ["sub", 1, 36]], "wrong": [0, 0]}
+{"task": "main174b-27", "arms": ["random"], "prog": [["and", 8, 0], ["and", 17, 15], ["xor", 29, 28], ["lts", 30, 2], ["sub", 1, 30], ["sub", 1, 31], ["and", 32, 33], ["xor", 33, 30], ["and", 30, 35], ["xor", 34, 36], ["add", 37, 12]], "wrong": [0, 0]}
+{"task": "main174b-27", "arms": ["edges"], "prog": [["and", 8, 0], ["and", 15, 17], ["xor", 28, 29], ["shr", 30, 5], ["sub", 6, 30], ["sub", 6, 31], ["and", 32, 33], ["sar", 33, 5], ["and", 30, 35], ["xor", 34, 36], ["add", 12, 37]], "wrong": [0, 0]}
+{"task": "main174b-27", "arms": ["million", "corner"], "prog": [["and", 0, 8], ["xor", 8, 3], ["and", 29, 9], ["or", 30, 28], ["lts", 31, 1], ["sub", 1, 31], ["sub", 1, 32], ["and", 33, 34], ["sub", 3, 34], ["and", 31, 36], ["or", 35, 37], ["add", 12, 38]], "wrong": [0, 0]}
+{"task": "main174b-27", "arms": ["learn"], "prog": [["and", 0, 8], ["and", 15, 17], ["xor", 29, 28], ["lts", 28, 17], ["sub", 1, 30], ["sub", 1, 31], ["and", 32, 33], ["xor", 33, 30], ["and", 35, 30], ["xor", 34, 36], ["add", 12, 37]], "wrong": [0, 0]}
+{"task": "main174b-27", "arms": ["once"], "prog": [["and", 8, 0], ["and", 17, 15], ["xor", 29, 28], ["lts", 30, 29], ["sub", 1, 30], ["sub", 1, 31], ["and", 32, 33], ["xor", 30, 33], ["and", 30, 35], ["xor", 36, 34], ["add", 12, 37]], "wrong": [0, 0]}
+{"task": "main174b-30", "arms": ["random"], "prog": [["sar", 5, 7]], "wrong": [1, 2147483648]}
+{"task": "main174b-30", "arms": ["edges", "million", "corner"], "prog": [["xor", 0, 3], ["add", 12, 2], ["and", 0, 13], ["lts", 14, 1], ["sub", 1, 15], ["and", 16, 8], ["sub", 16, 17]], "wrong": [0, 0]}
+{"task": "main174b-30", "arms": ["learn"], "prog": [["xor", 3, 0], ["add", 12, 2], ["and", 0, 13], ["sar", 14, 10], ["and", 15, 8], ["sub", 15, 16]], "wrong": [0, 0]}
+{"task": "main174b-30", "arms": ["once"], "prog": [["xor", 3, 0], ["add", 12, 2], ["and", 13, 0], ["sar", 14, 10], ["and", 15, 8], ["sub", 15, 16]], "wrong": [0, 0]}
+{"task": "main174b-33", "arms": ["random"], "prog": [["lts", 0, 15], ["sub", 1, 32], ["and", 15, 33], ["shr", 0, 33], ["add", 34, 35], ["and", 11, 36], ["and", 12, 25], ["add", 13, 37], ["or", 39, 38]], "wrong": [2, 185]}
+{"task": "main174b-33", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 1, 32], ["and", 8, 33], ["shl", 0, 34], ["xor", 35, 34], ["eq", 9, 35], ["sub", 6, 37], ["and", 38, 10], ["xor", 11, 38], ["and", 36, 40], ["add", 39, 41], ["and", 42, 11], ["and", 12, 19], ["add", 43, 13], ["xor", 44, 45]], "wrong": [0, 0]}
+{"task": "main174b-33", "arms": ["million", "corner"], "prog": [["lts", 0, 8], ["sub", 1, 32], ["and", 8, 33], ["or", 33, 0], ["add", 35, 34], ["eq", 9, 35], ["sub", 32, 37], ["and", 10, 38], ["shr", 36, 38], ["and", 40, 36], ["xor", 41, 39], ["and", 42, 11], ["and", 19, 12], ["add", 43, 44], ["add", 13, 45]], "wrong": [0, 0]}
+{"task": "main174b-33", "arms": ["learn"], "prog": [["lts", 0, 8], ["sub", 1, 32], ["and", 33, 8], ["add", 34, 3], ["and", 35, 0], ["or", 34, 36], ["eq", 37, 9], ["sub", 1, 38], ["and", 10, 39], ["shr", 37, 39], ["add", 41, 40], ["and", 11, 42], ["and", 12, 19], ["add", 43, 13], ["xor", 45, 44]], "wrong": [0, 0]}
+{"task": "main174b-33", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 32], ["and", 8, 33], ["shl", 0, 33], ["xor", 34, 35], ["eq", 35, 9], ["sub", 32, 37], ["and", 10, 38], ["xor", 3, 38], ["and", 40, 36], ["add", 39, 41], ["and", 42, 11], ["and", 12, 25], ["add", 43, 13], ["add", 45, 44]], "wrong": [0, 0]}
+{"task": "main174b-36", "arms": ["random"], "prog": [["lts", 0, 4], ["sub", 1, 16], ["sub", 3, 17], ["or", 0, 17], ["sub", 18, 19], ["add", 2, 20], ["and", 21, 19], ["ltu", 22, 9], ["sub", 6, 23], ["and", 22, 24], ["shl", 20, 24], ["and", 9, 26], ["xor", 27, 25]], "wrong": [31872, 3]}
+{"task": "main174b-36", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 1, 16], ["sub", 3, 17], ["or", 0, 17], ["sub", 18, 19], ["add", 2, 20], ["and", 21, 19], ["ltu", 22, 9], ["sub", 6, 23], ["and", 22, 24], ["shl", 20, 24], ["and", 9, 26], ["xor", 27, 25]], "wrong": [0, 0]}
+{"task": "main174b-36", "arms": ["million", "corner"], "prog": [["lts", 0, 8], ["sub", 1, 16], ["xor", 17, 3], ["or", 0, 17], ["sub", 18, 19], ["add", 20, 2], ["and", 19, 21], ["ltu", 22, 9], ["sub", 1, 23], ["and", 24, 22], ["xor", 3, 24], ["and", 9, 26], ["add", 25, 27]], "wrong": [0, 0]}
+{"task": "main174b-36", "arms": ["learn"], "prog": [["lts", 0, 10], ["sub", 6, 16], ["and", 14, 17], ["xor", 3, 17], ["and", 19, 0], ["sub", 20, 18], ["sub", 3, 21], ["add", 22, 2], ["and", 21, 23], ["lts", 24, 9], ["sub", 1, 25], ["and", 24, 26], ["shl", 22, 26], ["and", 9, 28], ["add", 27, 29]], "wrong": [0, 0]}
+{"task": "main174b-36", "arms": ["once"], "prog": [["lts", 0, 10], ["sub", 6, 16], ["xor", 17, 3], ["and", 0, 18], ["xor", 3, 19], ["add", 20, 2], ["and", 21, 0], ["lts", 22, 13], ["sub", 17, 23], ["and", 24, 22], ["shr", 18, 24], ["and", 9, 26], ["or", 25, 27]], "wrong": [0, 0]}
+{"task": "main174b-39", "arms": ["random"], "prog": [["or", 2, 9]], "wrong": [1, 0]}
+{"task": "main174b-39", "arms": ["edges"], "prog": [["ltu", 0, 2], ["xor", 16, 13]], "wrong": [0, 0]}
+{"task": "main174b-39", "arms": ["million", "corner"], "prog": [["ltu", 0, 2], ["xor", 16, 2], ["xor", 17, 9]], "wrong": [0, 0]}
+{"task": "main174b-39", "arms": ["learn"], "prog": [["ltu", 0, 2], ["sub", 1, 16], ["xor", 17, 12], ["lts", 18, 11], ["add", 9, 19]], "wrong": [0, 0]}
+{"task": "main174b-39", "arms": ["once"], "prog": [["ltu", 0, 4], ["add", 10, 16], ["and", 0, 16], ["eq", 10, 17], ["add", 19, 18], ["xor", 1, 20], ["add", 21, 9]], "wrong": [0, 0]}
+{"task": "main174b-42", "arms": ["random"], "prog": [["shl", 21, 1]], "wrong": [1, 0]}
+{"task": "main174b-42", "arms": ["edges"], "prog": [["ltu", 0, 2], ["xor", 24, 21]], "wrong": [0, 0]}
+{"task": "main174b-42", "arms": ["million", "corner"], "prog": [["ltu", 1, 0], ["or", 11, 24]], "wrong": [0, 0]}
+{"task": "main174b-42", "arms": ["learn"], "prog": [["ltu", 0, 2], ["sub", 1, 24], ["or", 3, 25], ["lts", 26, 25], ["xor", 11, 27]], "wrong": [0, 0]}
+{"task": "main174b-42", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 13, 0], ["ltu", 8, 24], ["or", 26, 25], ["or", 1, 27], ["xor", 28, 11], ["or", 29, 4]], "wrong": [0, 0]}
+{"task": "main174b-45", "arms": ["random", "edges", "once"], "prog": [["ltu", 3, 3]], "wrong": [0, 0]}
+{"task": "main174b-45", "arms": ["million", "corner"], "prog": [["ltu", 8, 11]], "wrong": [0, 0]}
+{"task": "main174b-45", "arms": ["learn"], "prog": [["ltu", 7, 11]], "wrong": [0, 0]}
+{"task": "main174b-48", "arms": ["random"], "prog": [["add", 0, 10], ["sar", 28, 11], ["shl", 29, 11], ["add", 30, 12]], "wrong": [145, 2540303870]}
+{"task": "main174b-48", "arms": ["edges", "million", "corner"], "prog": [["eq", 8, 0], ["sub", 1, 28], ["and", 9, 29], ["xor", 3, 29], ["and", 0, 31], ["xor", 30, 32], ["add", 10, 33], ["shr", 34, 11], ["shl", 35, 11], ["add", 12, 36], ["ltu", 37, 36], ["sub", 1, 38], ["xor", 39, 3], ["and", 40, 37]], "wrong": [0, 0]}
+{"task": "main174b-48", "arms": ["learn"], "prog": [["eq", 8, 0], ["sub", 1, 28], ["and", 9, 29], ["xor", 3, 29], ["and", 0, 31], ["xor", 30, 32], ["add", 33, 10], ["shr", 34, 11], ["shl", 35, 11], ["add", 12, 36], ["ltu", 37, 36], ["sub", 1, 38], ["xor", 39, 3], ["and", 40, 37]], "wrong": [0, 0]}
+{"task": "main174b-48", "arms": ["once"], "prog": [["eq", 8, 0], ["sub", 1, 28], ["and", 9, 29], ["shl", 0, 29], ["or", 30, 31], ["add", 32, 10], ["sar", 33, 11], ["shl", 34, 11], ["add", 35, 12], ["ltu", 36, 33], ["sub", 28, 37], ["sub", 3, 38], ["and", 36, 39]], "wrong": [0, 0]}
+{"task": "main174b-51", "arms": ["random"], "prog": [["sar", 0, 5], ["and", 20, 8], ["sar", 0, 21], ["add", 21, 22], ["xor", 23, 10], ["and", 24, 23]], "wrong": [10240, 0]}
+{"task": "main174b-51", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 1, 20], ["and", 8, 21], ["shr", 0, 21], ["add", 23, 22], ["xor", 3, 10], ["and", 24, 25]], "wrong": [0, 0]}
+{"task": "main174b-51", "arms": ["million", "corner", "once"], "prog": [["lts", 0, 12], ["sub", 1, 20], ["and", 11, 21], ["or", 0, 21], ["add", 23, 22], ["xor", 23, 10], ["and", 25, 24]], "wrong": [0, 0]}
+{"task": "main174b-51", "arms": ["learn"], "prog": [["lts", 0, 12], ["sub", 1, 20], ["and", 11, 21], ["shr", 0, 21], ["add", 23, 22], ["sub", 7, 10], ["and", 25, 24]], "wrong": [0, 0]}
+{"task": "main174b-54", "arms": ["random", "edges", "once"], "prog": [["and", 12, 0], ["xor", 32, 13]], "wrong": [0, 0]}
+{"task": "main174b-54", "arms": ["million", "learn", "corner"], "prog": [["and", 12, 0], ["xor", 32, 31], ["sub", 2, 33], ["and", 13, 34]], "wrong": [0, 0]}
+{"task": "main174b-57", "arms": ["random", "edges", "million", "learn", "corner"], "prog": [["ltu", 0, 12], ["sub", 1, 23], ["and", 24, 0], ["shr", 17, 24], ["or", 26, 25], ["add", 9, 27], ["and", 18, 28], ["sub", 11, 10], ["or", 30, 29]], "wrong": [0, 0]}
+{"task": "main174b-57", "arms": ["once"], "prog": [["ltu", 0, 12], ["sub", 6, 23], ["and", 24, 0], ["shl", 12, 24], ["or", 26, 25], ["add", 27, 9], ["and", 18, 28], ["sub", 11, 10], ["or", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-60", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["or", 13, 15], ["sub", 10, 28]], "wrong": [0, 0]}
+{"task": "main174b-63", "arms": ["random", "edges", "once"], "prog": [["shl", 25, 6]], "wrong": [0, 0]}
+{"task": "main174b-63", "arms": ["million", "learn", "corner"], "prog": [["add", 12, 2]], "wrong": [0, 0]}
+{"task": "main174b-66", "arms": ["random"], "prog": [["and", 10, 7]], "wrong": [31619, 0]}
+{"task": "main174b-66", "arms": ["edges"], "prog": [["shr", 0, 5], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["xor", 3, 22], ["and", 0, 24], ["xor", 23, 25], ["ltu", 26, 17], ["sub", 1, 27], ["and", 28, 26], ["shl", 10, 28], ["xor", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-66", "arms": ["million", "corner"], "prog": [["lts", 0, 2], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["xor", 22, 0], ["and", 24, 0], ["add", 25, 23], ["ltu", 26, 10], ["sub", 1, 27], ["and", 28, 26], ["xor", 3, 28], ["and", 30, 10], ["add", 31, 29]], "wrong": [0, 0]}
+{"task": "main174b-66", "arms": ["learn"], "prog": [["ltu", 10, 0], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["shr", 3, 22], ["and", 24, 0], ["or", 25, 23], ["ltu", 26, 17], ["sub", 1, 27], ["and", 26, 28], ["shr", 3, 28], ["and", 10, 30], ["add", 29, 31]], "wrong": [0, 0]}
+{"task": "main174b-66", "arms": ["once"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["xor", 3, 22], ["and", 24, 0], ["xor", 25, 23], ["ltu", 26, 10], ["sub", 1, 27], ["and", 28, 26], ["shr", 10, 28], ["add", 30, 29]], "wrong": [0, 0]}
+{"task": "main174b-69", "arms": ["random"], "prog": [["ltu", 14, 16]], "wrong": [1, 0]}
+{"task": "main174b-69", "arms": ["edges", "million", "learn", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-72", "arms": ["random"], "prog": [["add", 14, 0], ["and", 28, 19], ["or", 23, 29], ["sub", 8, 30], ["and", 31, 30]], "wrong": [2097152, 1025]}
+{"task": "main174b-72", "arms": ["edges"], "prog": [["add", 8, 0], ["and", 28, 19], ["or", 23, 29], ["sub", 8, 30], ["and", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-72", "arms": ["million", "learn", "corner"], "prog": [["add", 0, 8], ["and", 20, 28], ["or", 29, 23], ["sub", 8, 30], ["and", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-72", "arms": ["once"], "prog": [["add", 8, 0], ["and", 28, 10], ["or", 22, 29], ["sub", 14, 30], ["and", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-75", "arms": ["random", "edges", "once"], "prog": [["xor", 4, 11]], "wrong": [0, 0]}
+{"task": "main174b-75", "arms": ["million", "learn", "corner"], "prog": [["or", 11, 4]], "wrong": [0, 0]}
+{"task": "main174b-78", "arms": ["random", "edges", "once"], "prog": [["sub", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-78", "arms": ["million", "corner"], "prog": [["ltu", 17, 3]], "wrong": [0, 0]}
+{"task": "main174b-78", "arms": ["learn"], "prog": [["lts", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-81", "arms": ["random"], "prog": [["lts", 12, 0], ["sub", 6, 20], ["shr", 10, 21], ["or", 9, 22]], "wrong": [127, 0]}
+{"task": "main174b-81", "arms": ["edges"], "prog": [["lts", 0, 1], ["sub", 1, 20], ["shr", 16, 21], ["sub", 1, 22], ["and", 23, 10]], "wrong": [0, 0]}
+{"task": "main174b-81", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["sub", 1, 20], ["and", 21, 10], ["or", 22, 9]], "wrong": [0, 0]}
+{"task": "main174b-81", "arms": ["learn"], "prog": [["lts", 0, 1], ["sub", 20, 2], ["sar", 10, 21], ["or", 9, 22]], "wrong": [0, 0]}
+{"task": "main174b-81", "arms": ["once"], "prog": [["lts", 3, 0], ["sub", 20, 2], ["and", 10, 21], ["or", 9, 22]], "wrong": [0, 0]}
+{"task": "main174b-84", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["sub", 10, 12]], "wrong": [0, 0]}
+{"task": "main174b-87", "arms": ["random"], "prog": [["sar", 0, 7], ["xor", 16, 6], ["and", 17, 10], ["shr", 0, 17], ["or", 19, 18], ["and", 20, 9], ["xor", 21, 20]], "wrong": [56064, 0]}
+{"task": "main174b-87", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 1, 16], ["and", 17, 8], ["shr", 3, 17], ["and", 19, 0], ["xor", 20, 18], ["and", 21, 9], ["xor", 21, 22]], "wrong": [0, 0]}
+{"task": "main174b-87", "arms": ["million", "corner"], "prog": [["lts", 0, 11], ["sub", 1, 16], ["and", 10, 17], ["xor", 17, 15], ["and", 19, 0], ["xor", 18, 20], ["and", 9, 21], ["xor", 22, 21]], "wrong": [0, 0]}
+{"task": "main174b-87", "arms": ["learn"], "prog": [["lts", 0, 11], ["sub", 1, 16], ["and", 8, 17], ["or", 0, 17], ["add", 18, 19], ["and", 20, 9], ["xor", 21, 20]], "wrong": [0, 0]}
+{"task": "main174b-87", "arms": ["once"], "prog": [["lts", 0, 11], ["sub", 1, 16], ["and", 17, 8], ["or", 0, 17], ["add", 18, 19], ["and", 20, 9], ["xor", 20, 21]], "wrong": [0, 0]}
+{"task": "main174b-90", "arms": ["random"], "prog": [["sar", 0, 7], ["sar", 8, 12], ["add", 2, 13]], "wrong": [1, 0]}
+{"task": "main174b-90", "arms": ["edges"], "prog": [["lts", 1, 0], ["lts", 0, 12], ["sub", 12, 13], ["xor", 14, 8], ["and", 15, 9]], "wrong": [0, 0]}
+{"task": "main174b-90", "arms": ["million", "corner"], "prog": [["ltu", 1, 0], ["lts", 0, 12], ["sub", 1, 13], ["shr", 8, 14], ["xor", 15, 12]], "wrong": [0, 0]}
+{"task": "main174b-90", "arms": ["learn"], "prog": [["lts", 3, 0], ["lts", 0, 12], ["sub", 12, 13], ["sub", 7, 14], ["and", 9, 15], ["xor", 16, 2]], "wrong": [0, 0]}
+{"task": "main174b-90", "arms": ["once"], "prog": [["ltu", 1, 0], ["lts", 0, 12], ["sub", 1, 13], ["shr", 8, 14], ["or", 15, 12]], "wrong": [0, 0]}
+{"task": "main174b-93", "arms": ["random", "edges", "once"], "prog": [["add", 8, 0], ["shr", 27, 4], ["shl", 28, 4], ["add", 29, 9], ["ltu", 30, 29], ["sub", 1, 31], ["or", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-93", "arms": ["million", "learn", "corner"], "prog": [["add", 0, 8], ["shr", 27, 4], ["shl", 28, 4], ["add", 29, 9], ["ltu", 30, 29], ["sub", 1, 31], ["or", 32, 30]], "wrong": [0, 0]}
+{"task": "main174b-96", "arms": ["random", "learn"], "prog": [["sar", 0, 3], ["or", 16, 2]], "wrong": [0, 0]}
+{"task": "main174b-96", "arms": ["edges"], "prog": [["sar", 0, 7], ["or", 16, 2]], "wrong": [0, 0]}
+{"task": "main174b-96", "arms": ["million", "corner", "once"], "prog": [["sar", 0, 14], ["or", 16, 2]], "wrong": [0, 0]}
+{"task": "main174b-99", "arms": ["random"], "prog": [["sub", 4, 0], ["and", 0, 28], ["add", 29, 22], ["sar", 30, 12], ["shl", 31, 12]], "wrong": [4194302, 2049]}
+{"task": "main174b-99", "arms": ["edges"], "prog": [["xor", 3, 0], ["add", 2, 28], ["and", 0, 29], ["add", 22, 30], ["sar", 31, 12], ["shl", 32, 12]], "wrong": [0, 0]}
+{"task": "main174b-99", "arms": ["million", "learn", "corner"], "prog": [["xor", 3, 0], ["add", 28, 2], ["and", 29, 0], ["add", 22, 30], ["sar", 31, 12], ["shl", 32, 12]], "wrong": [0, 0]}
+{"task": "main174b-99", "arms": ["once"], "prog": [["sub", 3, 0], ["add", 28, 2], ["and", 29, 0], ["add", 22, 30], ["sar", 31, 12], ["shl", 32, 12]], "wrong": [0, 0]}
+{"task": "main174b-102", "arms": ["random", "edges"], "prog": [["add", 8, 0], ["lts", 32, 8], ["sub", 1, 33], ["and", 8, 34], ["shl", 32, 34], ["or", 36, 35], ["and", 37, 20], ["and", 22, 11], ["add", 39, 38], ["and", 12, 40], ["sub", 3, 12], ["and", 13, 42], ["or", 41, 43]], "wrong": [0, 0]}
+{"task": "main174b-102", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["lts", 32, 8], ["sub", 1, 33], ["and", 8, 34], ["shl", 32, 35], ["or", 35, 36], ["and", 20, 37], ["and", 11, 22], ["or", 39, 38], ["and", 40, 12], ["xor", 3, 12], ["and", 42, 13], ["or", 43, 41]], "wrong": [0, 0]}
+{"task": "main174b-102", "arms": ["learn"], "prog": [["add", 8, 0], ["lts", 32, 8], ["sub", 1, 33], ["and", 8, 34], ["shl", 32, 35], ["or", 35, 36], ["and", 37, 10], ["and", 11, 22], ["or", 39, 38], ["and", 40, 12], ["xor", 3, 12], ["and", 42, 13], ["or", 43, 41]], "wrong": [0, 0]}
+{"task": "main174b-102", "arms": ["once"], "prog": [["add", 8, 0], ["lts", 32, 8], ["sub", 1, 33], ["and", 34, 31], ["shl", 32, 34], ["or", 36, 35], ["and", 37, 20], ["and", 22, 11], ["add", 39, 38], ["and", 40, 12], ["sub", 5, 12], ["and", 13, 42], ["or", 41, 43]], "wrong": [0, 0]}
+{"task": "main174b-105", "arms": ["random", "edges", "once"], "prog": [["shr", 4, 2]], "wrong": [0, 0]}
+{"task": "main174b-105", "arms": ["million", "learn", "corner"], "prog": [["ltu", 1, 7]], "wrong": [0, 0]}
+{"task": "main174b-108", "arms": ["random", "edges", "once"], "prog": [["and", 0, 8], ["and", 15, 9], ["or", 27, 28], ["add", 29, 2], ["add", 30, 4], ["shr", 31, 4], ["shl", 32, 4]], "wrong": [0, 0]}
+{"task": "main174b-108", "arms": ["million", "learn", "corner"], "prog": [["and", 8, 0], ["and", 15, 9], ["or", 28, 27], ["add", 29, 2], ["add", 30, 4], ["shr", 31, 4], ["shl", 32, 4]], "wrong": [0, 0]}
+{"task": "main174b-111", "arms": ["random"], "prog": [["lts", 0, 2], ["sub", 6, 24], ["and", 8, 25], ["or", 25, 0], ["add", 26, 27], ["and", 28, 9], ["xor", 10, 9], ["and", 30, 10], ["or", 31, 29], ["add", 11, 32], ["lts", 33, 15], ["sub", 24, 34], ["xor", 35, 33], ["or", 36, 2]], "wrong": [4479, 1]}
+{"task": "main174b-111", "arms": ["edges"], "prog": [["lts", 0, 13], ["sub", 6, 24], ["and", 8, 25], ["or", 25, 0], ["add", 26, 27], ["and", 28, 9], ["xor", 10, 9], ["and", 30, 10], ["or", 31, 29], ["add", 11, 32], ["lts", 33, 15], ["sub", 24, 34], ["xor", 35, 33], ["or", 36, 2]], "wrong": [0, 0]}
+{"task": "main174b-111", "arms": ["million", "corner"], "prog": [["lts", 0, 12], ["sub", 1, 24], ["and", 12, 25], ["shl", 0, 25], ["add", 26, 27], ["and", 9, 28], ["xor", 7, 9], ["and", 10, 30], ["or", 29, 31], ["add", 32, 11], ["lts", 33, 26], ["sub", 24, 34], ["xor", 33, 35], ["or", 2, 36]], "wrong": [0, 0]}
+{"task": "main174b-111", "arms": ["learn"], "prog": [["lts", 0, 12], ["sub", 1, 24], ["and", 12, 25], ["sub", 3, 25], ["and", 0, 27], ["add", 28, 26], ["and", 9, 29], ["xor", 9, 10], ["and", 31, 10], ["or", 32, 30], ["add", 11, 33], ["lts", 34, 24], ["sub", 24, 34], ["sub", 1, 35], ["and", 36, 37], ["xor", 37, 34], ["and", 39, 34], ["add", 40, 38]], "wrong": [0, 0]}
+{"task": "main174b-111", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 24], ["and", 25, 8], ["shr", 3, 26], ["and", 0, 27], ["or", 28, 26], ["and", 9, 29], ["sub", 25, 15], ["and", 10, 31], ["xor", 32, 30], ["add", 33, 11], ["lts", 32, 30], ["sub", 24, 35], ["xor", 36, 34], ["or", 2, 37]], "wrong": [0, 0]}
+{"task": "main174b-114", "arms": ["random"], "prog": [["and", 0, 10], ["xor", 0, 28], ["lts", 29, 20], ["sub", 1, 30], ["and", 31, 11], ["shl", 29, 31], ["or", 32, 33]], "wrong": [29696, 1024]}
+{"task": "main174b-114", "arms": ["edges"], "prog": [["and", 10, 0], ["xor", 28, 0], ["lts", 29, 11], ["sub", 6, 30], ["and", 11, 31], ["shl", 29, 31], ["or", 33, 32]], "wrong": [0, 0]}
+{"task": "main174b-114", "arms": ["million", "corner"], "prog": [["and", 0, 10], ["xor", 0, 28], ["lts", 29, 11], ["sub", 1, 30], ["and", 11, 31], ["shl", 29, 31], ["add", 32, 33]], "wrong": [0, 0]}
+{"task": "main174b-114", "arms": ["learn"], "prog": [["and", 10, 0], ["sub", 0, 28], ["lts", 29, 11], ["sub", 1, 30], ["and", 31, 11], ["shr", 29, 31], ["or", 32, 33]], "wrong": [0, 0]}
+{"task": "main174b-114", "arms": ["once"], "prog": [["and", 10, 0], ["sub", 0, 28], ["lts", 29, 22], ["sub", 6, 30], ["and", 31, 11], ["shl", 29, 31], ["add", 32, 33]], "wrong": [0, 0]}
+{"task": "main174b-117", "arms": ["random", "edges", "once"], "prog": [["sar", 12, 6]], "wrong": [0, 0]}
+{"task": "main174b-117", "arms": ["million", "learn", "corner"], "prog": [["sub", 12, 1]], "wrong": [0, 0]}
+{"task": "main174b-120", "arms": ["random"], "prog": [["add", 8, 0], ["sar", 24, 19], ["shl", 25, 9], ["lts", 26, 25], ["sub", 2, 26], ["sub", 1, 27], ["and", 28, 29], ["shr", 26, 29], ["xor", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-120", "arms": ["edges"], "prog": [["add", 0, 8], ["shr", 24, 19], ["shl", 25, 19], ["shr", 26, 22], ["sub", 1, 27], ["add", 26, 28], ["xor", 28, 29]], "wrong": [0, 0]}
+{"task": "main174b-120", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["shr", 24, 9], ["shl", 25, 19], ["lts", 26, 25], ["sub", 26, 27], ["sub", 1, 27], ["xor", 28, 29]], "wrong": [0, 0]}
+{"task": "main174b-120", "arms": ["learn"], "prog": [["add", 0, 8], ["shr", 24, 19], ["shl", 25, 9], ["lts", 26, 25], ["sub", 1, 26], ["sub", 1, 27], ["and", 29, 28], ["shl", 26, 29], ["or", 30, 31]], "wrong": [0, 0]}
+{"task": "main174b-120", "arms": ["once"], "prog": [["add", 0, 8], ["sar", 24, 19], ["shl", 25, 9], ["lts", 26, 25], ["sub", 2, 26], ["sub", 1, 27], ["and", 28, 29], ["shr", 26, 29], ["xor", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-123", "arms": ["random", "edges", "once"], "prog": [["lts", 6, 5]], "wrong": [0, 0]}
+{"task": "main174b-123", "arms": ["million", "learn", "corner"], "prog": [["lts", 15, 11]], "wrong": [0, 0]}
+{"task": "main174b-126", "arms": ["random", "edges"], "prog": [["shr", 2, 7]], "wrong": [0, 0]}
+{"task": "main174b-126", "arms": ["million", "corner"], "prog": [["eq", 18, 4]], "wrong": [0, 0]}
+{"task": "main174b-126", "arms": ["learn"], "prog": [["lts", 5, 6]], "wrong": [0, 0]}
+{"task": "main174b-126", "arms": ["once"], "prog": [["sub", 7, 7]], "wrong": [0, 0]}
+{"task": "main174b-129", "arms": ["random", "edges", "once"], "prog": [["and", 0, 13], ["xor", 3, 8], ["and", 29, 9], ["and", 10, 28], ["sub", 28, 31], ["or", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-129", "arms": ["million", "learn", "corner"], "prog": [["and", 0, 8], ["and", 15, 9], ["xor", 29, 28], ["and", 21, 30]], "wrong": [0, 0]}
+{"task": "main174b-132", "arms": ["random"], "prog": [["lts", 6, 9]], "wrong": [1, 2147483648]}
+{"task": "main174b-132", "arms": ["edges", "million", "corner"], "prog": [["add", 0, 3], ["lts", 12, 0], ["lts", 0, 12], ["sub", 13, 14]], "wrong": [0, 0]}
+{"task": "main174b-132", "arms": ["learn"], "prog": [["xor", 0, 3], ["add", 2, 12], ["and", 13, 0], ["or", 2, 14], ["lts", 1, 15], ["lts", 15, 16], ["sub", 16, 17]], "wrong": [0, 0]}
+{"task": "main174b-132", "arms": ["once"], "prog": [["lts", 6, 0], ["lts", 12, 2], ["sub", 12, 13]], "wrong": [0, 0]}
+{"task": "main174b-135", "arms": ["random", "edges", "once"], "prog": [["lts", 15, 1]], "wrong": [0, 0]}
+{"task": "main174b-135", "arms": ["million", "learn", "corner"], "prog": [["and", 15, 4]], "wrong": [0, 0]}
+{"task": "main174b-138", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["sub", 1, 0], ["and", 12, 0]], "wrong": [0, 0]}
+{"task": "main174b-141", "arms": ["random"], "prog": [["sar", 4, 15]], "wrong": [2048, 0]}
+{"task": "main174b-141", "arms": ["edges", "million", "corner"], "prog": [["sub", 8, 0], ["sub", 9, 19], ["and", 20, 19], ["lts", 16, 21], ["lts", 21, 22], ["sub", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-141", "arms": ["learn"], "prog": [["sub", 0, 8], ["add", 9, 19], ["xor", 19, 3], ["add", 2, 21], ["and", 22, 20], ["lts", 10, 23], ["lts", 23, 1], ["sub", 24, 25]], "wrong": [0, 0]}
+{"task": "main174b-141", "arms": ["once"], "prog": [["sub", 0, 11], ["add", 19, 13], ["xor", 12, 19], ["and", 20, 21], ["lts", 12, 22], ["lts", 22, 8], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-144", "arms": ["random"], "prog": [["lts", 21, 0], ["shl", 27, 11], ["xor", 28, 12]], "wrong": [78, 0]}
+{"task": "main174b-144", "arms": ["edges"], "prog": [["add", 0, 8], ["lts", 8, 27], ["shl", 28, 11], ["add", 29, 12]], "wrong": [0, 0]}
+{"task": "main174b-144", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["lts", 8, 27], ["shl", 28, 11], ["or", 12, 29]], "wrong": [0, 0]}
+{"task": "main174b-144", "arms": ["learn"], "prog": [["add", 0, 8], ["lts", 8, 27], ["shl", 28, 11], ["or", 29, 12]], "wrong": [0, 0]}
+{"task": "main174b-144", "arms": ["once"], "prog": [["add", 0, 8], ["lts", 8, 27], ["shl", 28, 11], ["xor", 12, 29]], "wrong": [0, 0]}
+{"task": "main174b-147", "arms": ["random", "learn"], "prog": [["sar", 0, 12], ["and", 19, 8], ["sub", 19, 20]], "wrong": [0, 0]}
+{"task": "main174b-147", "arms": ["edges"], "prog": [["lts", 0, 1], ["sub", 1, 19], ["and", 20, 8], ["xor", 21, 20]], "wrong": [0, 0]}
+{"task": "main174b-147", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["sub", 1, 19], ["and", 8, 20], ["xor", 20, 21]], "wrong": [0, 0]}
+{"task": "main174b-147", "arms": ["once"], "prog": [["sar", 0, 7], ["and", 8, 19], ["xor", 19, 20]], "wrong": [0, 0]}
+{"task": "main174b-150", "arms": ["random", "edges", "once"], "prog": [["sub", 1, 0], ["and", 0, 20]], "wrong": [0, 0]}
+{"task": "main174b-150", "arms": ["million", "corner"], "prog": [["xor", 3, 0], ["add", 2, 20], ["and", 21, 0]], "wrong": [0, 0]}
+{"task": "main174b-150", "arms": ["learn"], "prog": [["xor", 0, 3], ["add", 20, 2], ["and", 0, 21]], "wrong": [0, 0]}
+{"task": "main174b-153", "arms": ["random"], "prog": [["sar", 0, 8], ["sar", 10, 20], ["and", 9, 20], ["xor", 21, 22]], "wrong": [62336, 0]}
+{"task": "main174b-153", "arms": ["edges", "million", "corner"], "prog": [["and", 8, 0], ["sub", 0, 20], ["lts", 21, 9], ["sub", 1, 22], ["and", 9, 23], ["shl", 21, 23], ["or", 24, 25], ["lts", 26, 10], ["sub", 1, 27], ["and", 28, 26], ["xor", 28, 3], ["and", 30, 10], ["xor", 29, 31]], "wrong": [0, 0]}
+{"task": "main174b-153", "arms": ["learn"], "prog": [["and", 8, 0], ["sub", 0, 20], ["lts", 21, 9], ["sub", 1, 22], ["and", 9, 23], ["shl", 21, 23], ["xor", 25, 24], ["lts", 21, 10], ["sub", 6, 27], ["and", 26, 28], ["shr", 10, 28], ["or", 30, 29]], "wrong": [0, 0]}
+{"task": "main174b-153", "arms": ["once"], "prog": [["and", 0, 8], ["xor", 0, 20], ["lts", 21, 9], ["sub", 6, 22], ["and", 23, 9], ["shl", 21, 23], ["xor", 25, 24], ["lts", 21, 10], ["sub", 6, 27], ["and", 28, 26], ["shr", 7, 28], ["and", 30, 10], ["xor", 29, 31]], "wrong": [0, 0]}
+{"task": "main174b-156", "arms": ["random", "edges", "once"], "prog": [["and", 19, 9]], "wrong": [0, 0]}
+{"task": "main174b-156", "arms": ["million", "learn", "corner"], "prog": [["and", 9, 19]], "wrong": [0, 0]}
+{"task": "main174b-159", "arms": ["random", "edges", "once"], "prog": [["sub", 4, 2]], "wrong": [0, 0]}
+{"task": "main174b-159", "arms": ["million", "learn", "corner"], "prog": [["add", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-162", "arms": ["random"], "prog": [["add", 0, 8], ["xor", 20, 7], ["add", 21, 2], ["and", 20, 22], ["lts", 23, 17], ["sub", 6, 24], ["and", 23, 25], ["sar", 10, 25], ["xor", 26, 27]], "wrong": [161777, 2147422238]}
+{"task": "main174b-162", "arms": ["edges"], "prog": [["add", 0, 8], ["ltu", 20, 0], ["xor", 3, 21], ["sub", 22, 20], ["add", 23, 2], ["and", 24, 20], ["add", 21, 25]], "wrong": [262140, 4126]}
+{"task": "main174b-162", "arms": ["million"], "prog": [["add", 0, 8], ["ltu", 20, 0], ["sub", 1, 21], ["and", 3, 22], ["xor", 3, 22], ["and", 20, 24], ["or", 25, 23], ["xor", 26, 3], ["add", 27, 2], ["and", 26, 28], ["sar", 29, 23], ["or", 30, 29], ["ltu", 31, 10], ["sub", 1, 32], ["and", 31, 33], ["xor", 3, 33], ["and", 10, 35], ["or", 34, 36]], "wrong": [0, 0]}
+{"task": "main174b-162", "arms": ["learn"], "prog": [["add", 0, 8], ["ltu", 20, 8], ["or", 21, 20], ["sub", 3, 22], ["add", 23, 2], ["and", 24, 22], ["ltu", 25, 10], ["sub", 1, 26], ["and", 27, 25], ["sar", 10, 27], ["xor", 29, 28]], "wrong": [0, 0]}
+{"task": "main174b-162", "arms": ["corner"], "prog": [["add", 0, 8], ["ltu", 20, 0], ["or", 20, 21], ["xor", 3, 22], ["add", 23, 2], ["and", 22, 24], ["ltu", 25, 10], ["sub", 1, 26], ["and", 27, 25], ["shl", 3, 27], ["and", 29, 10], ["or", 30, 28]], "wrong": [0, 0]}
+{"task": "main174b-162", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 20, 0], ["or", 21, 20], ["xor", 3, 22], ["add", 23, 2], ["and", 22, 24], ["ltu", 25, 10], ["sub", 1, 26], ["and", 25, 27], ["shr", 10, 27], ["or", 29, 28]], "wrong": [0, 0]}
+{"task": "main174b-165", "arms": ["random"], "prog": [["add", 8, 0], ["sar", 19, 4], ["shl", 20, 4], ["lts", 21, 11], ["sub", 1, 21], ["sub", 1, 22], ["and", 24, 23], ["shl", 21, 24], ["xor", 26, 25], ["lts", 27, 9], ["sub", 6, 28], ["and", 29, 27], ["sar", 29, 7], ["and", 9, 31], ["xor", 32, 30], ["add", 33, 10]], "wrong": [4, 2147483645]}
+{"task": "main174b-165", "arms": ["edges", "million", "corner"], "prog": [["add", 8, 0], ["sar", 19, 4], ["shl", 20, 4], ["lts", 21, 11], ["sub", 1, 21], ["sub", 1, 22], ["and", 24, 23], ["shl", 21, 24], ["xor", 26, 25], ["ltu", 27, 9], ["sub", 1, 28], ["and", 29, 27], ["sar", 7, 29], ["and", 9, 31], ["xor", 32, 30], ["add", 33, 10]], "wrong": [0, 0]}
+{"task": "main174b-165", "arms": ["learn"], "prog": [["add", 8, 0], ["shr", 19, 4], ["shl", 20, 4], ["lts", 19, 8], ["sub", 1, 21], ["sub", 1, 22], ["and", 24, 23], ["xor", 21, 24], ["and", 26, 21], ["add", 27, 25], ["lts", 26, 9], ["sub", 1, 29], ["and", 30, 28], ["sar", 9, 30], ["or", 31, 32], ["add", 10, 33]], "wrong": [0, 0]}
+{"task": "main174b-165", "arms": ["once"], "prog": [["add", 8, 0], ["sar", 19, 4], ["shl", 20, 4], ["lts", 21, 1], ["sub", 1, 21], ["sub", 1, 22], ["and", 23, 24], ["xor", 24, 21], ["and", 21, 26], ["add", 25, 27], ["lts", 26, 9], ["sub", 1, 29], ["and", 30, 28], ["shr", 9, 30], ["add", 32, 31], ["add", 33, 10]], "wrong": [0, 0]}
+{"task": "main174b-168", "arms": ["random"], "prog": [["and", 18, 8], ["and", 20, 22], ["or", 25, 24]], "wrong": [13711, 0]}
+{"task": "main174b-168", "arms": ["edges", "million", "corner"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 24], ["and", 25, 26], ["xor", 26, 3], ["and", 0, 28], ["or", 29, 27], ["ltu", 30, 8], ["sub", 1, 31], ["and", 30, 32], ["shr", 8, 32], ["add", 33, 34], ["and", 10, 35], ["sub", 3, 10], ["and", 37, 11], ["add", 38, 36]], "wrong": [0, 0]}
+{"task": "main174b-168", "arms": ["learn"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 24], ["and", 26, 25], ["xor", 0, 26], ["and", 28, 0], ["add", 27, 29], ["ltu", 30, 8], ["sub", 1, 31], ["and", 30, 32], ["xor", 32, 7], ["and", 34, 8], ["xor", 35, 33], ["and", 36, 10], ["xor", 3, 10], ["and", 11, 38], ["or", 39, 37]], "wrong": [0, 0]}
+{"task": "main174b-168", "arms": ["once"], "prog": [["shr", 0, 3], ["sub", 1, 0], ["sub", 1, 24], ["and", 25, 26], ["xor", 26, 3], ["and", 28, 0], ["add", 27, 29], ["ltu", 30, 8], ["sub", 1, 31], ["and", 32, 30], ["xor", 32, 18], ["and", 34, 8], ["xor", 33, 35], ["and", 10, 36], ["xor", 10, 3], ["and", 11, 38], ["add", 39, 37]], "wrong": [0, 0]}
+{"task": "main174b-171", "arms": ["random"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 25, 0], ["shl", 8, 25], ["or", 27, 26], ["add", 28, 9], ["sub", 1, 29], ["lts", 27, 28], ["sub", 1, 31], ["and", 29, 32], ["xor", 30, 32], ["and", 30, 34], ["add", 33, 35]], "wrong": [247, 0]}
+{"task": "main174b-171", "arms": ["edges"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 25, 0], ["shl", 8, 25], ["or", 27, 26], ["add", 28, 9], ["sub", 1, 29], ["lts", 24, 29], ["sub", 1, 31], ["and", 29, 32], ["xor", 30, 32], ["and", 30, 34], ["add", 33, 35]], "wrong": [1, 29364]}
+{"task": "main174b-171", "arms": ["million"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 0, 25], ["shr", 8, 25], ["and", 8, 27], ["or", 28, 26], ["add", 29, 9], ["lts", 30, 23], ["sub", 1, 30], ["sub", 1, 31], ["and", 33, 32], ["shr", 30, 33], ["and", 35, 30], ["or", 36, 34]], "wrong": [1, 29364]}
+{"task": "main174b-171", "arms": ["learn"], "prog": [["ltu", 0, 8], ["sub", 1, 24], ["and", 0, 25], ["xor", 3, 25], ["and", 27, 8], ["add", 26, 28], ["add", 9, 29], ["lts", 30, 1], ["sub", 1, 30], ["sub", 1, 31], ["and", 33, 32], ["xor", 3, 33], ["and", 30, 35], ["add", 36, 34], ["eq", 10, 37], ["sub", 1, 38], ["and", 39, 11], ["shr", 3, 39], ["and", 41, 37], ["or", 42, 40]], "wrong": [0, 0]}
+{"task": "main174b-171", "arms": ["corner"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 25, 0], ["xor", 3, 25], ["and", 27, 8], ["add", 26, 28], ["add", 9, 29], ["lts", 30, 9], ["sub", 1, 30], ["sub", 1, 31], ["and", 32, 33], ["xor", 30, 33], ["and", 30, 35], ["xor", 34, 36], ["eq", 10, 30], ["sub", 1, 38], ["and", 39, 11], ["xor", 39, 3], ["and", 41, 37], ["xor", 40, 42]], "wrong": [0, 0]}
+{"task": "main174b-171", "arms": ["once"], "prog": [["ltu", 0, 8], ["sub", 1, 24], ["and", 0, 25], ["sub", 3, 25], ["and", 27, 8], ["add", 26, 28], ["add", 29, 9], ["lts", 30, 20], ["sub", 1, 30], ["sub", 1, 31], ["and", 33, 32], ["xor", 3, 33], ["and", 30, 35], ["xor", 36, 34], ["eq", 37, 10], ["sub", 1, 38], ["and", 39, 11], ["shr", 37, 39], ["xor", 41, 40]], "wrong": [0, 0]}
+{"task": "main174b-174", "arms": ["random"], "prog": [["and", 17, 16]], "wrong": [1, 2147483648]}
+{"task": "main174b-174", "arms": ["edges"], "prog": [["lts", 6, 0], ["sub", 6, 20], ["shr", 9, 21], ["and", 16, 17], ["xor", 23, 22]], "wrong": [0, 0]}
+{"task": "main174b-174", "arms": ["million", "corner"], "prog": [["lts", 6, 0], ["sub", 6, 20], ["shr", 9, 21], ["and", 16, 17], ["xor", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-174", "arms": ["learn", "once"], "prog": [["lts", 6, 0], ["sub", 20, 2], ["and", 9, 21], ["and", 16, 10], ["or", 23, 22]], "wrong": [0, 0]}
+{"task": "main174b-177", "arms": ["random"], "prog": [["and", 19, 5]], "wrong": [0, 0]}
+{"task": "main174b-177", "arms": ["edges", "once"], "prog": [["shr", 2, 6]], "wrong": [0, 0]}
+{"task": "main174b-177", "arms": ["million", "corner"], "prog": [["add", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-177", "arms": ["learn"], "prog": [["sar", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-180", "arms": ["random"], "prog": [["ltu", 8, 7]], "wrong": [1, 0]}
+{"task": "main174b-180", "arms": ["edges", "million", "learn", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-183", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["add", 11, 4]], "wrong": [0, 0]}
+{"task": "main174b-186", "arms": ["random"], "prog": [["shl", 2, 9]], "wrong": [2, 0]}
+{"task": "main174b-186", "arms": ["edges", "million", "corner"], "prog": [["and", 7, 0], ["lts", 1, 16], ["shl", 17, 9]], "wrong": [0, 0]}
+{"task": "main174b-186", "arms": ["learn"], "prog": [["and", 7, 0], ["ltu", 1, 16], ["shl", 17, 9]], "wrong": [0, 0]}
+{"task": "main174b-186", "arms": ["once"], "prog": [["and", 0, 7], ["lts", 1, 16], ["shl", 17, 9]], "wrong": [0, 0]}
+{"task": "main174b-189", "arms": ["random"], "prog": [["sar", 0, 3], ["sar", 10, 16], ["and", 16, 9], ["add", 17, 18]], "wrong": [1, 0]}
+{"task": "main174b-189", "arms": ["edges"], "prog": [["ltu", 1, 0], ["lts", 0, 16], ["or", 8, 16], ["sub", 1, 17], ["sar", 18, 19], ["and", 9, 19], ["xor", 21, 20]], "wrong": [0, 0]}
+{"task": "main174b-189", "arms": ["million", "corner"], "prog": [["lts", 3, 0], ["lts", 0, 16], ["sub", 16, 17], ["or", 8, 18], ["sub", 1, 16], ["and", 20, 19], ["and", 9, 19], ["or", 22, 21]], "wrong": [0, 0]}
+{"task": "main174b-189", "arms": ["learn"], "prog": [["ltu", 1, 0], ["xor", 8, 16], ["sar", 0, 7], ["sar", 17, 18], ["and", 18, 9], ["xor", 20, 19]], "wrong": [0, 0]}
+{"task": "main174b-189", "arms": ["once"], "prog": [["lts", 1, 0], ["lts", 0, 1], ["or", 16, 8], ["sub", 1, 17], ["sar", 18, 19], ["and", 9, 19], ["xor", 20, 21]], "wrong": [0, 0]}
+{"task": "main174b-192", "arms": ["random", "edges", "once"], "prog": [["xor", 11, 9], ["and", 19, 28], ["and", 12, 24], ["add", 30, 29]], "wrong": [0, 0]}
+{"task": "main174b-192", "arms": ["million", "learn", "corner"], "prog": [["xor", 9, 11], ["and", 28, 19], ["and", 24, 25], ["or", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-195", "arms": ["random"], "prog": [["lts", 5, 0], ["shl", 25, 12]], "wrong": [75, 0]}
+{"task": "main174b-195", "arms": ["edges"], "prog": [["xor", 7, 0], ["lts", 17, 25], ["shl", 26, 12]], "wrong": [36, 2147483605]}
+{"task": "main174b-195", "arms": ["million"], "prog": [["add", 13, 0], ["lts", 8, 25], ["shl", 26, 12]], "wrong": [1, 2147483604]}
+{"task": "main174b-195", "arms": ["learn"], "prog": [["add", 8, 0], ["lts", 25, 8], ["ltu", 26, 2], ["shl", 27, 12]], "wrong": [0, 0]}
+{"task": "main174b-195", "arms": ["corner"], "prog": [["add", 0, 8], ["lts", 14, 25], ["shl", 26, 12]], "wrong": [0, 0]}
+{"task": "main174b-195", "arms": ["once"], "prog": [["add", 8, 0], ["lts", 14, 25], ["shl", 26, 12]], "wrong": [0, 0]}
+{"task": "main174b-198", "arms": ["random"], "prog": [["lts", 0, 1], ["add", 12, 9], ["sub", 1, 20], ["or", 21, 22], ["and", 23, 10], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-198", "arms": ["edges"], "prog": [["sar", 0, 7], ["add", 15, 11], ["or", 21, 20], ["and", 10, 22], ["sub", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-198", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["add", 15, 8], ["sub", 1, 20], ["or", 22, 21], ["and", 10, 23], ["xor", 24, 23]], "wrong": [0, 0]}
+{"task": "main174b-198", "arms": ["learn"], "prog": [["add", 9, 12], ["sar", 0, 7], ["or", 20, 21], ["and", 10, 22], ["xor", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-198", "arms": ["once"], "prog": [["shr", 0, 3], ["add", 11, 9], ["sub", 1, 20], ["or", 22, 21], ["and", 23, 10], ["xor", 24, 23]], "wrong": [0, 0]}
+{"task": "main174b-201", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["and", 12, 12]], "wrong": [0, 0]}
+{"task": "main174b-204", "arms": ["random"], "prog": [["add", 2, 1]], "wrong": [1, 0]}
+{"task": "main174b-204", "arms": ["edges", "million", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-204", "arms": ["learn"], "prog": [["ltu", 0, 2], ["lts", 16, 2]], "wrong": [0, 0]}
+{"task": "main174b-207", "arms": ["random", "edges"], "prog": [["sub", 1, 2]], "wrong": [0, 0]}
+{"task": "main174b-207", "arms": ["million", "learn", "corner"], "prog": [["or", 3, 29]], "wrong": [0, 0]}
+{"task": "main174b-207", "arms": ["once"], "prog": [["or", 24, 7]], "wrong": [0, 0]}
+{"task": "main174b-210", "arms": ["random"], "prog": [["eq", 4, 1]], "wrong": [92, 2]}
+{"task": "main174b-210", "arms": ["edges", "million", "corner"], "prog": [["ltu", 0, 8], ["xor", 0, 3], ["add", 12, 13], ["and", 0, 14], ["and", 15, 2], ["sub", 15, 16]], "wrong": [0, 0]}
+{"task": "main174b-210", "arms": ["learn"], "prog": [["ltu", 0, 8], ["xor", 0, 3], ["add", 13, 12], ["and", 0, 14], ["and", 12, 15], ["xor", 16, 15]], "wrong": [0, 0]}
+{"task": "main174b-210", "arms": ["once"], "prog": [["ltu", 0, 8], ["sub", 0, 3], ["sub", 12, 13], ["and", 14, 0], ["and", 13, 15]], "wrong": [0, 0]}
+{"task": "main174b-213", "arms": ["random"], "prog": [["sub", 1, 14]], "wrong": [240, 0]}
+{"task": "main174b-213", "arms": ["edges"], "prog": [["ltu", 0, 8], ["sub", 1, 24], ["and", 25, 0], ["shl", 8, 25], ["or", 26, 27], ["and", 11, 28], ["sub", 28, 29]], "wrong": [0, 0]}
+{"task": "main174b-213", "arms": ["million", "corner"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 0, 25], ["shl", 8, 25], ["xor", 26, 27], ["and", 28, 11], ["xor", 28, 29]], "wrong": [0, 0]}
+{"task": "main174b-213", "arms": ["learn"], "prog": [["ltu", 0, 8], ["sub", 1, 24], ["and", 0, 25], ["xor", 25, 3], ["and", 27, 8], ["add", 26, 28], ["and", 11, 29], ["sub", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-213", "arms": ["once"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["sub", 3, 25], ["and", 12, 26], ["and", 25, 0], ["add", 28, 27], ["and", 11, 29], ["xor", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-216", "arms": ["random"], "prog": [["eq", 7, 5]], "wrong": [1, 2147483648]}
+{"task": "main174b-216", "arms": ["edges", "million", "corner"], "prog": [["xor", 0, 3], ["add", 12, 2], ["and", 13, 0], ["lts", 14, 1], ["sub", 1, 15], ["and", 16, 8], ["sub", 16, 17]], "wrong": [0, 0]}
+{"task": "main174b-216", "arms": ["learn"], "prog": [["add", 3, 0], ["lts", 0, 12], ["sub", 1, 13], ["and", 14, 8], ["xor", 14, 15]], "wrong": [0, 0]}
+{"task": "main174b-216", "arms": ["once"], "prog": [["lts", 6, 0], ["sub", 12, 2], ["and", 8, 13], ["sub", 13, 14]], "wrong": [0, 0]}
+{"task": "main174b-219", "arms": ["random"], "prog": [["lts", 6, 7]], "wrong": [1, 0]}
+{"task": "main174b-219", "arms": ["edges", "million", "learn", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-222", "arms": ["random"], "prog": [["lts", 0, 15], ["sub", 1, 0], ["sub", 1, 20], ["and", 21, 22], ["sub", 3, 22], ["and", 0, 24], ["xor", 23, 25]], "wrong": [272, 0]}
+{"task": "main174b-222", "arms": ["edges", "once"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["xor", 22, 3], ["and", 0, 24], ["xor", 25, 23], ["lts", 26, 8], ["sub", 1, 27], ["and", 28, 8], ["xor", 28, 3], ["and", 26, 30], ["add", 31, 29]], "wrong": [0, 0]}
+{"task": "main174b-222", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 20], ["and", 21, 22], ["xor", 3, 22], ["and", 24, 0], ["or", 23, 25], ["lts", 26, 8], ["sub", 1, 27], ["and", 8, 28], ["xor", 28, 3], ["and", 26, 30], ["or", 31, 29]], "wrong": [0, 0]}
+{"task": "main174b-222", "arms": ["learn"], "prog": [["lts", 0, 14], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["xor", 22, 3], ["and", 24, 0], ["or", 25, 23], ["lts", 26, 8], ["sub", 1, 27], ["and", 28, 8], ["xor", 28, 26], ["and", 30, 26], ["or", 31, 29]], "wrong": [0, 0]}
+{"task": "main174b-225", "arms": ["random", "edges", "million", "corner", "once"], "prog": [["sub", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-225", "arms": ["learn"], "prog": [["lts", 1, 8]], "wrong": [0, 0]}
+{"task": "main174b-228", "arms": ["random"], "prog": [["lts", 0, 21], ["sub", 1, 31], ["and", 8, 32], ["sar", 11, 32], ["or", 33, 34]], "wrong": [36468, 0]}
+{"task": "main174b-228", "arms": ["edges", "million", "corner"], "prog": [["lts", 0, 8], ["sub", 1, 31], ["and", 32, 8], ["xor", 32, 3], ["and", 0, 34], ["add", 9, 35], ["shr", 36, 10], ["shl", 37, 10], ["ltu", 38, 22], ["sub", 32, 39], ["and", 40, 38], ["shr", 21, 40], ["and", 11, 42], ["or", 43, 41], ["xor", 33, 44]], "wrong": [0, 0]}
+{"task": "main174b-228", "arms": ["learn"], "prog": [["lts", 0, 14], ["sub", 1, 31], ["and", 32, 15], ["xor", 3, 32], ["and", 34, 0], ["xor", 35, 33], ["add", 36, 9], ["shr", 37, 10], ["shl", 38, 10], ["ltu", 39, 11], ["sub", 32, 40], ["and", 39, 41], ["sub", 34, 41], ["and", 43, 11], ["or", 44, 42]], "wrong": [0, 0]}
+{"task": "main174b-228", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 31], ["and", 32, 8], ["xor", 32, 3], ["and", 0, 34], ["or", 35, 33], ["add", 36, 9], ["shr", 37, 10], ["shl", 38, 10], ["ltu", 39, 11], ["sub", 1, 40], ["and", 39, 41], ["sub", 3, 41], ["and", 11, 43], ["or", 44, 42]], "wrong": [0, 0]}
+{"task": "main174b-231", "arms": ["random", "edges"], "prog": [["and", 9, 0], ["sub", 3, 9], ["and", 33, 10], ["or", 34, 32], ["add", 13, 35], ["ltu", 33, 35], ["sub", 1, 37], ["or", 38, 36]], "wrong": [0, 0]}
+{"task": "main174b-231", "arms": ["million", "learn", "corner"], "prog": [["and", 9, 0], ["xor", 3, 9], ["and", 10, 33], ["xor", 32, 34], ["add", 13, 35], ["ltu", 31, 35], ["sub", 1, 37], ["or", 36, 38]], "wrong": [0, 0]}
+{"task": "main174b-231", "arms": ["once"], "prog": [["and", 9, 0], ["and", 19, 21], ["add", 33, 32], ["add", 34, 13], ["ltu", 7, 32], ["sub", 1, 36], ["or", 37, 35]], "wrong": [0, 0]}
+{"task": "main174b-234", "arms": ["random", "edges", "once"], "prog": [["and", 9, 3]], "wrong": [0, 0]}
+{"task": "main174b-234", "arms": ["million", "learn", "corner"], "prog": [["and", 7, 9]], "wrong": [0, 0]}
+{"task": "main174b-237", "arms": ["random", "edges", "once"], "prog": [["or", 20, 18]], "wrong": [0, 0]}
+{"task": "main174b-237", "arms": ["million", "learn", "corner"], "prog": [["or", 18, 7]], "wrong": [0, 0]}
+{"task": "main174b-1", "arms": ["random"], "prog": [["add", 8, 0], ["ltu", 32, 15], ["sub", 1, 33], ["or", 32, 34], ["and", 35, 18], ["xor", 36, 35], ["and", 12, 37], ["xor", 12, 3], ["and", 39, 13], ["or", 40, 38]], "wrong": [1, 4294967295]}
+{"task": "main174b-1", "arms": ["edges"], "prog": [["add", 8, 0], ["ltu", 32, 0], ["sub", 1, 33], ["or", 32, 34], ["and", 35, 18], ["xor", 36, 35], ["and", 12, 37], ["xor", 12, 3], ["and", 39, 13], ["or", 40, 38]], "wrong": [0, 0]}
+{"task": "main174b-1", "arms": ["million", "corner"], "prog": [["add", 0, 8], ["ltu", 32, 0], ["sub", 1, 33], ["or", 32, 34], ["and", 20, 35], ["sub", 35, 36], ["and", 12, 37], ["xor", 12, 3], ["and", 13, 39], ["or", 38, 40]], "wrong": [0, 0]}
+{"task": "main174b-1", "arms": ["learn"], "prog": [["add", 0, 8], ["ltu", 32, 0], ["sub", 1, 33], ["or", 32, 34], ["and", 9, 35], ["xor", 36, 35], ["and", 37, 12], ["xor", 12, 3], ["and", 13, 39], ["add", 40, 38]], "wrong": [0, 0]}
+{"task": "main174b-1", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 32, 0], ["sub", 1, 33], ["or", 34, 32], ["and", 35, 9], ["xor", 36, 35], ["and", 12, 37], ["xor", 3, 12], ["and", 39, 13], ["xor", 38, 40]], "wrong": [0, 0]}
+{"task": "main174b-4", "arms": ["random"], "prog": [["ltu", 2, 9]], "wrong": [2, 0]}
+{"task": "main174b-4", "arms": ["edges"], "prog": [["xor", 0, 3], ["add", 2, 20], ["and", 21, 0], ["lts", 1, 22], ["lts", 22, 17], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-4", "arms": ["million", "corner"], "prog": [["xor", 0, 3], ["add", 2, 20], ["and", 0, 21], ["lts", 1, 22], ["lts", 22, 1], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-4", "arms": ["learn"], "prog": [["xor", 3, 0], ["add", 2, 20], ["and", 0, 21], ["lts", 1, 22], ["lts", 22, 23], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-4", "arms": ["once"], "prog": [["xor", 0, 3], ["add", 20, 2], ["and", 0, 21], ["lts", 1, 22], ["lts", 22, 17], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-7", "arms": ["random", "edges", "once"], "prog": [["lts", 0, 8], ["sub", 1, 24], ["and", 25, 8], ["sub", 3, 25], ["and", 0, 27], ["add", 28, 26], ["and", 9, 29], ["xor", 9, 3], ["and", 31, 10], ["or", 32, 30]], "wrong": [0, 0]}
+{"task": "main174b-7", "arms": ["million", "learn", "corner"], "prog": [["lts", 0, 8], ["sub", 1, 24], ["and", 25, 13], ["xor", 25, 9], ["and", 0, 27], ["or", 26, 28], ["and", 9, 29], ["xor", 3, 9], ["and", 31, 10], ["or", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-10", "arms": ["random"], "prog": [["add", 15, 2]], "wrong": [8388607, 512]}
+{"task": "main174b-10", "arms": ["edges"], "prog": [["xor", 0, 3], ["add", 20, 2], ["and", 21, 0], ["ltu", 8, 22], ["sub", 6, 23], ["and", 10, 24], ["or", 9, 25]], "wrong": [0, 0]}
+{"task": "main174b-10", "arms": ["million", "corner"], "prog": [["xor", 3, 0], ["add", 20, 2], ["and", 21, 0], ["ltu", 8, 22], ["sub", 6, 23], ["and", 24, 10], ["or", 9, 25]], "wrong": [0, 0]}
+{"task": "main174b-10", "arms": ["learn"], "prog": [["xor", 0, 3], ["add", 2, 20], ["and", 0, 21], ["ltu", 22, 11], ["sub", 23, 2], ["and", 24, 10], ["or", 9, 25]], "wrong": [0, 0]}
+{"task": "main174b-10", "arms": ["once"], "prog": [["sub", 1, 0], ["and", 0, 20], ["ltu", 21, 8], ["shr", 6, 22], ["sar", 23, 18], ["and", 24, 17], ["or", 25, 9]], "wrong": [0, 0]}
+{"task": "main174b-13", "arms": ["random"], "prog": [["sar", 0, 5], ["xor", 9, 0], ["and", 16, 17], ["xor", 18, 0]], "wrong": [207, 0]}
+{"task": "main174b-13", "arms": ["edges"], "prog": [["lts", 0, 9], ["sub", 1, 16], ["and", 17, 9], ["shr", 0, 17], ["or", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-13", "arms": ["million", "corner"], "prog": [["lts", 0, 9], ["sub", 1, 16], ["and", 17, 9], ["shr", 0, 17], ["or", 19, 18]], "wrong": [0, 0]}
+{"task": "main174b-13", "arms": ["learn"], "prog": [["lts", 0, 9], ["sub", 1, 16], ["and", 17, 9], ["shr", 3, 17], ["and", 0, 19], ["or", 18, 20]], "wrong": [0, 0]}
+{"task": "main174b-13", "arms": ["once"], "prog": [["lts", 0, 9], ["sub", 6, 16], ["and", 9, 17], ["shr", 0, 17], ["or", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-16", "arms": ["random", "edges", "once"], "prog": [["and", 8, 1]], "wrong": [0, 0]}
+{"task": "main174b-16", "arms": ["million", "learn", "corner"], "prog": [["sub", 7, 7]], "wrong": [0, 0]}
+{"task": "main174b-19", "arms": ["random"], "prog": [["shr", 0, 8], ["sub", 6, 28], ["xor", 0, 29], ["xor", 28, 30], ["add", 31, 8], ["shr", 32, 9], ["shl", 33, 9], ["and", 34, 11], ["sub", 3, 11], ["and", 36, 12], ["or", 35, 37]], "wrong": [2097662, 2147483393]}
+{"task": "main174b-19", "arms": ["edges"], "prog": [["lts", 0, 15], ["sub", 1, 28], ["xor", 29, 0], ["add", 13, 30], ["sar", 31, 9], ["shl", 32, 25], ["lts", 33, 26], ["sub", 1, 34], ["and", 10, 35], ["or", 33, 36], ["and", 37, 11], ["sub", 3, 11], ["and", 39, 12], ["add", 38, 40]], "wrong": [2097152, 768]}
+{"task": "main174b-19", "arms": ["million", "once"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 28], ["and", 29, 30], ["xor", 3, 30], ["and", 0, 32], ["xor", 31, 33], ["add", 8, 34], ["shr", 35, 9], ["shl", 36, 9], ["lts", 37, 10], ["sub", 1, 38], ["and", 39, 10], ["or", 37, 40], ["and", 11, 41], ["xor", 11, 3], ["and", 12, 43], ["add", 42, 44]], "wrong": [0, 0]}
+{"task": "main174b-19", "arms": ["learn"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 28], ["and", 29, 30], ["xor", 30, 3], ["and", 0, 32], ["or", 33, 31], ["add", 8, 34], ["shr", 35, 9], ["shl", 36, 9], ["lts", 37, 32], ["sub", 1, 38], ["and", 10, 39], ["xor", 40, 37], ["and", 11, 41], ["xor", 11, 3], ["and", 12, 43], ["or", 44, 42]], "wrong": [0, 0]}
+{"task": "main174b-19", "arms": ["corner"], "prog": [["shr", 0, 8], ["or", 0, 28], ["sub", 1, 28], ["xor", 29, 30], ["or", 28, 31], ["add", 32, 8], ["shr", 33, 9], ["shl", 34, 25], ["lts", 35, 31], ["sub", 1, 36], ["and", 37, 10], ["xor", 38, 35], ["and", 11, 39], ["xor", 3, 11], ["and", 12, 41], ["xor", 42, 40]], "wrong": [0, 0]}
+{"task": "main174b-22", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["sub", 1, 2]], "wrong": [0, 0]}
+{"task": "main174b-25", "arms": ["random"], "prog": [["sar", 4, 18]], "wrong": [1, 0]}
+{"task": "main174b-25", "arms": ["edges", "million", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-25", "arms": ["learn"], "prog": [["ltu", 0, 2], ["shr", 16, 28], ["sar", 29, 13]], "wrong": [0, 0]}
+{"task": "main174b-28", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["or", 11, 11]], "wrong": [0, 0]}
+{"task": "main174b-31", "arms": ["random"], "prog": [["or", 9, 14]], "wrong": [199, 0]}
+{"task": "main174b-31", "arms": ["edges"], "prog": [["ltu", 0, 9], ["sub", 1, 16], ["and", 17, 0], ["shr", 9, 17], ["add", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-31", "arms": ["million", "corner"], "prog": [["ltu", 0, 13], ["sub", 1, 16], ["and", 17, 0], ["shr", 9, 17], ["add", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-31", "arms": ["learn"], "prog": [["ltu", 0, 9], ["sub", 1, 16], ["and", 0, 17], ["xor", 17, 3], ["and", 9, 19], ["xor", 20, 18], ["add", 1, 21]], "wrong": [0, 0]}
+{"task": "main174b-31", "arms": ["once"], "prog": [["ltu", 0, 9], ["sub", 1, 16], ["and", 17, 0], ["xor", 3, 17], ["and", 19, 9], ["or", 18, 20]], "wrong": [0, 0]}
+{"task": "main174b-34", "arms": ["random"], "prog": [["lts", 11, 0], ["shl", 16, 9]], "wrong": [510, 1]}
+{"task": "main174b-34", "arms": ["edges", "million", "learn", "corner", "once"], "prog": [["lts", 1, 0], ["shl", 16, 9]], "wrong": [0, 0]}
+{"task": "main174b-37", "arms": ["random", "edges", "once"], "prog": [["xor", 7, 0], ["add", 2, 20], ["and", 0, 21], ["and", 22, 8], ["xor", 8, 3], ["and", 9, 24], ["add", 25, 23], ["add", 10, 26]], "wrong": [0, 0]}
+{"task": "main174b-37", "arms": ["million", "learn", "corner"], "prog": [["xor", 0, 7], ["add", 2, 20], ["and", 0, 21], ["and", 8, 22], ["xor", 8, 3], ["and", 9, 24], ["add", 25, 23], ["add", 10, 26]], "wrong": [0, 0]}
+{"task": "main174b-40", "arms": ["random"], "prog": [["add", 8, 0], ["sub", 1, 0], ["and", 21, 20], ["add", 22, 10]], "wrong": [0, 0]}
+{"task": "main174b-40", "arms": ["edges", "once"], "prog": [["add", 8, 0], ["sub", 3, 0], ["add", 2, 21], ["and", 22, 20], ["add", 10, 23]], "wrong": [0, 0]}
+{"task": "main174b-40", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["xor", 0, 3], ["add", 2, 21], ["and", 22, 20], ["add", 10, 23]], "wrong": [0, 0]}
+{"task": "main174b-40", "arms": ["learn"], "prog": [["add", 8, 0], ["sub", 13, 0], ["add", 8, 21], ["and", 22, 20], ["add", 23, 10]], "wrong": [0, 0]}
+{"task": "main174b-43", "arms": ["random", "million", "corner"], "prog": [["xor", 10, 1]], "wrong": [0, 0]}
+{"task": "main174b-43", "arms": ["edges", "once"], "prog": [["or", 10, 10]], "wrong": [0, 0]}
+{"task": "main174b-43", "arms": ["learn"], "prog": [["and", 3, 10]], "wrong": [0, 0]}
+{"task": "main174b-46", "arms": ["random"], "prog": [["sar", 0, 5], ["add", 11, 12], ["or", 25, 24]], "wrong": [1, 0]}
+{"task": "main174b-46", "arms": ["edges"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 24, 25], ["add", 11, 8], ["or", 27, 26]], "wrong": [0, 0]}
+{"task": "main174b-46", "arms": ["million", "corner", "once"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 24, 25], ["add", 11, 8], ["or", 26, 27]], "wrong": [0, 0]}
+{"task": "main174b-46", "arms": ["learn"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 24, 25], ["add", 8, 11], ["or", 27, 26]], "wrong": [0, 0]}
+{"task": "main174b-49", "arms": ["random"], "prog": [["sar", 0, 20], ["and", 24, 13], ["or", 9, 25], ["add", 26, 10]], "wrong": [1, 0]}
+{"task": "main174b-49", "arms": ["edges"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 24, 25], ["and", 26, 8], ["or", 27, 16], ["add", 28, 10]], "wrong": [0, 0]}
+{"task": "main174b-49", "arms": ["million", "corner"], "prog": [["lts", 3, 0], ["lts", 0, 24], ["sub", 24, 25], ["and", 8, 26], ["xor", 27, 16], ["add", 10, 28]], "wrong": [0, 0]}
+{"task": "main174b-49", "arms": ["learn"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 24, 25], ["and", 26, 8], ["add", 16, 27], ["add", 10, 28]], "wrong": [0, 0]}
+{"task": "main174b-49", "arms": ["once"], "prog": [["lts", 3, 0], ["lts", 0, 24], ["sub", 24, 25], ["and", 26, 8], ["or", 27, 16], ["add", 10, 28]], "wrong": [0, 0]}
+{"task": "main174b-52", "arms": ["random"], "prog": [["lts", 14, 0], ["and", 10, 9], ["xor", 17, 10], ["sub", 18, 16], ["sar", 18, 19]], "wrong": [127, 0]}
+{"task": "main174b-52", "arms": ["edges"], "prog": [["lts", 0, 1], ["sub", 16, 2], ["and", 15, 8], ["shr", 18, 17]], "wrong": [0, 0]}
+{"task": "main174b-52", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["and", 10, 9], ["sub", 17, 10], ["sub", 1, 18], ["sub", 1, 16], ["and", 19, 20]], "wrong": [0, 0]}
+{"task": "main174b-52", "arms": ["learn"], "prog": [["lts", 0, 1], ["shl", 16, 8], ["sub", 16, 17], ["and", 18, 8]], "wrong": [0, 0]}
+{"task": "main174b-52", "arms": ["once"], "prog": [["sar", 0, 9], ["shl", 16, 10], ["and", 17, 8]], "wrong": [0, 0]}
+{"task": "main174b-55", "arms": ["random"], "prog": [["add", 8, 0], ["add", 20, 5], ["sar", 21, 9], ["shl", 22, 9], ["lts", 21, 22], ["sub", 1, 24], ["add", 23, 25], ["xor", 26, 25]], "wrong": [43531, 2147440150]}
+{"task": "main174b-55", "arms": ["edges"], "prog": [["add", 8, 0], ["ltu", 13, 0], ["sub", 1, 21], ["or", 20, 22], ["add", 5, 23], ["shr", 24, 9], ["shl", 25, 9], ["lts", 26, 22], ["sub", 1, 26], ["sub", 21, 27], ["and", 29, 28], ["xor", 3, 29], ["and", 26, 31], ["or", 30, 32], ["lts", 33, 10], ["sub", 28, 34], ["and", 10, 35], ["add", 33, 36]], "wrong": [32, 2147440150]}
+{"task": "main174b-55", "arms": ["million"], "prog": [["add", 8, 0], ["ltu", 20, 0], ["sub", 1, 21], ["or", 22, 20], ["add", 5, 23], ["shr", 24, 9], ["shl", 25, 9], ["lts", 20, 10], ["sub", 1, 26], ["sub", 22, 27], ["and", 28, 29], ["shl", 26, 29], ["add", 30, 31], ["ltu", 26, 4], ["sub", 26, 33], ["and", 34, 10], ["or", 32, 35]], "wrong": [32, 2147440150]}
+{"task": "main174b-55", "arms": ["learn"], "prog": [["add", 0, 8], ["add", 20, 5], ["shr", 21, 9], ["shl", 22, 9], ["lts", 20, 8], ["sub", 1, 23], ["sub", 1, 24], ["and", 25, 26], ["xor", 16, 26], ["and", 28, 23], ["or", 29, 27], ["lts", 30, 10], ["sub", 25, 31], ["and", 10, 32], ["shl", 30, 32], ["or", 34, 33]], "wrong": [0, 0]}
+{"task": "main174b-55", "arms": ["corner"], "prog": [["add", 8, 0], ["lts", 20, 8], ["sub", 6, 21], ["add", 20, 5], ["shl", 3, 9], ["and", 24, 22], ["xor", 23, 22], ["and", 24, 26], ["sub", 27, 25], ["lts", 28, 4], ["sub", 1, 29], ["and", 30, 10], ["shl", 28, 30], ["xor", 32, 31]], "wrong": [0, 0]}
+{"task": "main174b-55", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 20, 0], ["sub", 1, 21], ["add", 20, 5], ["sar", 23, 9], ["shl", 24, 9], ["lts", 25, 22], ["sub", 1, 25], ["sub", 22, 26], ["and", 27, 28], ["xor", 3, 28], ["and", 25, 30], ["add", 29, 31], ["lts", 32, 9], ["sub", 22, 33], ["and", 34, 10], ["xor", 3, 34], ["and", 36, 32], ["add", 35, 37]], "wrong": [0, 0]}
+{"task": "main174b-58", "arms": ["random"], "prog": [["sar", 0, 9], ["or", 8, 24], ["and", 9, 25], ["sub", 25, 26]], "wrong": [0, 0]}
+{"task": "main174b-58", "arms": ["edges"], "prog": [["lts", 0, 1], ["sub", 1, 24], ["or", 25, 8], ["and", 9, 26], ["xor", 26, 27]], "wrong": [0, 0]}
+{"task": "main174b-58", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["sub", 1, 24], ["or", 12, 25], ["and", 9, 26], ["sub", 26, 27]], "wrong": [0, 0]}
+{"task": "main174b-58", "arms": ["learn"], "prog": [["sar", 0, 3], ["or", 24, 8], ["xor", 25, 9], ["and", 25, 26]], "wrong": [0, 0]}
+{"task": "main174b-58", "arms": ["once"], "prog": [["lts", 0, 1], ["sub", 1, 24], ["or", 8, 25], ["and", 26, 9], ["xor", 26, 27]], "wrong": [0, 0]}
+{"task": "main174b-61", "arms": ["random", "million", "learn", "corner", "once"], "prog": [["sub", 3, 12], ["and", 13, 32]], "wrong": [0, 0]}
+{"task": "main174b-61", "arms": ["edges"], "prog": [["sub", 3, 12], ["and", 32, 13]], "wrong": [0, 0]}
+{"task": "main174b-64", "arms": ["random"], "prog": [["add", 8, 0], ["xor", 3, 24], ["add", 25, 2], ["and", 26, 24], ["and", 26, 11], ["shr", 27, 28]], "wrong": [8, 119208989]}
+{"task": "main174b-64", "arms": ["edges"], "prog": [["add", 0, 8], ["xor", 24, 3], ["add", 2, 25], ["and", 24, 26], ["and", 24, 11], ["sar", 27, 28]], "wrong": [8, 119208989]}
+{"task": "main174b-64", "arms": ["million"], "prog": [["add", 0, 8], ["xor", 3, 24], ["add", 2, 25], ["and", 24, 26], ["and", 11, 24], ["sar", 27, 28]], "wrong": [8, 119208989]}
+{"task": "main174b-64", "arms": ["learn"], "prog": [["add", 0, 8], ["ltu", 24, 0], ["or", 25, 24], ["eq", 26, 9], ["or", 26, 27], ["xor", 3, 28], ["add", 2, 29], ["and", 26, 30], ["and", 11, 28], ["sar", 31, 32]], "wrong": [0, 0]}
+{"task": "main174b-64", "arms": ["corner"], "prog": [["add", 8, 0], ["ltu", 24, 0], ["or", 25, 24], ["eq", 26, 9], ["shr", 26, 27], ["xor", 3, 28], ["add", 2, 29], ["and", 30, 28], ["and", 11, 28], ["shr", 31, 32]], "wrong": [0, 0]}
+{"task": "main174b-64", "arms": ["once"], "prog": [["add", 8, 0], ["ltu", 24, 0], ["xor", 24, 3], ["sub", 24, 25], ["eq", 27, 9], ["xor", 26, 28], ["add", 29, 2], ["and", 27, 30], ["and", 11, 31], ["xor", 31, 32]], "wrong": [0, 0]}
+{"task": "main174b-67", "arms": ["random"], "prog": [["ltu", 0, 7], ["sub", 1, 24], ["shl", 9, 25], ["and", 10, 26], ["xor", 10, 3], ["and", 11, 28], ["xor", 27, 29]], "wrong": [1, 2147483647]}
+{"task": "main174b-67", "arms": ["edges"], "prog": [["ltu", 0, 6], ["sub", 1, 24], ["shl", 9, 25], ["and", 10, 26], ["xor", 10, 3], ["and", 11, 28], ["xor", 27, 29]], "wrong": [0, 0]}
+{"task": "main174b-67", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["sub", 1, 24], ["and", 9, 25], ["and", 10, 26], ["and", 22, 20], ["xor", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-67", "arms": ["learn"], "prog": [["lts", 0, 1], ["sub", 24, 2], ["shl", 11, 25], ["and", 26, 9], ["and", 22, 20], ["or", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-67", "arms": ["once"], "prog": [["shr", 0, 7], ["sub", 6, 24], ["and", 25, 9], ["and", 26, 10], ["and", 20, 22], ["xor", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-70", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["add", 8, 0], ["shr", 29, 9], ["shl", 30, 9], ["ltu", 31, 13], ["sub", 1, 32], ["and", 33, 31], ["sub", 3, 33], ["and", 13, 35], ["xor", 36, 34]], "wrong": [0, 0]}
+{"task": "main174b-73", "arms": ["random", "edges", "once"], "prog": [["or", 9, 2]], "wrong": [0, 0]}
+{"task": "main174b-73", "arms": ["million", "learn", "corner"], "prog": [["shl", 9, 1]], "wrong": [0, 0]}
+{"task": "main174b-76", "arms": ["random"], "prog": [["and", 10, 0], ["and", 11, 5], ["and", 29, 13], ["or", 38, 36], ["or", 39, 37]], "wrong": [1, 3668172843]}
+{"task": "main174b-76", "arms": ["edges"], "prog": [["eq", 8, 0], ["add", 36, 10], ["and", 37, 0], ["and", 12, 11], ["or", 39, 38], ["and", 13, 29], ["or", 41, 40]], "wrong": [0, 0]}
+{"task": "main174b-76", "arms": ["million", "corner"], "prog": [["eq", 0, 8], ["shl", 0, 36], ["and", 10, 37], ["xor", 11, 38], ["and", 12, 39], ["and", 29, 13], ["or", 40, 41]], "wrong": [0, 0]}
+{"task": "main174b-76", "arms": ["learn"], "prog": [["eq", 8, 0], ["sub", 0, 36], ["and", 10, 37], ["xor", 38, 14], ["xor", 31, 12], ["or", 40, 39]], "wrong": [0, 0]}
+{"task": "main174b-76", "arms": ["once"], "prog": [["eq", 8, 0], ["xor", 36, 12], ["and", 0, 37], ["and", 10, 38], ["and", 11, 37], ["add", 39, 40], ["and", 29, 13], ["add", 41, 42]], "wrong": [0, 0]}
+{"task": "main174b-79", "arms": ["random", "edges"], "prog": [["add", 0, 8], ["shr", 40, 9], ["shl", 41, 9]], "wrong": [0, 0]}
+{"task": "main174b-79", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["sar", 40, 9], ["shl", 41, 9]], "wrong": [0, 0]}
+{"task": "main174b-79", "arms": ["learn"], "prog": [["add", 8, 0], ["shr", 40, 9], ["shl", 41, 9]], "wrong": [0, 0]}
+{"task": "main174b-79", "arms": ["once"], "prog": [["add", 0, 8], ["sar", 40, 9], ["shl", 41, 9]], "wrong": [0, 0]}
+{"task": "main174b-82", "arms": ["random", "edges", "once"], "prog": [["and", 16, 18]], "wrong": [0, 0]}
+{"task": "main174b-82", "arms": ["million", "learn", "corner"], "prog": [["and", 18, 16]], "wrong": [0, 0]}
+{"task": "main174b-85", "arms": ["random"], "prog": [["lts", 0, 25], ["sub", 6, 36], ["or", 37, 0], ["and", 38, 31], ["and", 32, 34], ["or", 39, 40]], "wrong": [2984, 141]}
+{"task": "main174b-85", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 1, 36], ["or", 37, 0], ["eq", 9, 38], ["sub", 38, 39], ["or", 40, 38], ["and", 31, 41], ["and", 32, 34], ["add", 43, 42]], "wrong": [0, 0]}
+{"task": "main174b-85", "arms": ["million", "corner"], "prog": [["lts", 0, 16], ["sub", 1, 36], ["or", 37, 0], ["eq", 38, 9], ["sub", 38, 39], ["or", 38, 40], ["and", 41, 31], ["xor", 3, 13], ["and", 43, 14], ["xor", 44, 42]], "wrong": [0, 0]}
+{"task": "main174b-85", "arms": ["learn"], "prog": [["lts", 0, 15], ["add", 3, 36], ["and", 37, 0], ["sub", 38, 36], ["eq", 39, 9], ["sub", 36, 40], ["shr", 41, 22], ["or", 39, 42], ["and", 43, 11], ["and", 34, 32], ["or", 45, 44]], "wrong": [0, 0]}
+{"task": "main174b-85", "arms": ["once"], "prog": [["lts", 0, 8], ["add", 3, 36], ["and", 37, 0], ["sub", 38, 36], ["eq", 9, 39], ["sub", 38, 40], ["or", 39, 41], ["and", 31, 42], ["and", 32, 34], ["add", 44, 43]], "wrong": [0, 0]}
+{"task": "main174b-88", "arms": ["random"], "prog": [["ltu", 0, 20], ["sub", 1, 32], ["and", 0, 33], ["shr", 10, 33], ["add", 35, 34]], "wrong": [14330, 0]}
+{"task": "main174b-88", "arms": ["edges"], "prog": [["eq", 8, 0], ["ltu", 0, 20], ["sub", 32, 33], ["and", 34, 0], ["xor", 34, 7], ["and", 10, 36], ["xor", 35, 37], ["lts", 38, 11], ["sub", 1, 39], ["and", 11, 40], ["sub", 3, 40], ["and", 38, 42], ["xor", 43, 41]], "wrong": [0, 0]}
+{"task": "main174b-88", "arms": ["million", "corner"], "prog": [["eq", 8, 0], ["ltu", 0, 20], ["sub", 32, 33], ["and", 0, 34], ["sar", 10, 34], ["xor", 36, 35], ["ltu", 37, 11], ["sub", 1, 38], ["and", 39, 11], ["shl", 3, 39], ["and", 37, 41], ["or", 42, 40]], "wrong": [0, 0]}
+{"task": "main174b-88", "arms": ["learn"], "prog": [["eq", 8, 0], ["ltu", 0, 20], ["sub", 32, 33], ["and", 0, 34], ["xor", 3, 34], ["and", 36, 10], ["or", 35, 37], ["ltu", 38, 11], ["sub", 1, 39], ["and", 11, 40], ["shl", 3, 40], ["and", 38, 42], ["add", 41, 43]], "wrong": [0, 0]}
+{"task": "main174b-88", "arms": ["once"], "prog": [["eq", 8, 0], ["ltu", 0, 20], ["sub", 32, 33], ["and", 34, 0], ["xor", 3, 34], ["and", 10, 36], ["add", 37, 35], ["ltu", 38, 11], ["sub", 1, 39], ["and", 40, 11], ["sar", 38, 40], ["add", 42, 41]], "wrong": [0, 0]}
+{"task": "main174b-91", "arms": ["random", "learn"], "prog": [["sar", 0, 3], ["and", 12, 9]], "wrong": [0, 0]}
+{"task": "main174b-91", "arms": ["edges", "million", "corner", "once"], "prog": [["lts", 0, 1], ["sub", 1, 12], ["and", 9, 13]], "wrong": [0, 0]}
+{"task": "main174b-94", "arms": ["random", "edges", "once"], "prog": [["xor", 0, 3], ["add", 20, 2], ["and", 21, 0], ["and", 22, 10], ["sub", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-94", "arms": ["million", "corner"], "prog": [["xor", 3, 0], ["add", 20, 2], ["and", 21, 0], ["and", 22, 10], ["xor", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-94", "arms": ["learn"], "prog": [["xor", 3, 0], ["add", 20, 2], ["and", 21, 0], ["and", 22, 10], ["xor", 23, 22]], "wrong": [0, 0]}
+{"task": "main174b-97", "arms": ["random"], "prog": [["lts", 4, 0], ["sub", 1, 24], ["shr", 3, 25], ["and", 8, 26], ["add", 27, 9]], "wrong": [3, 0]}
+{"task": "main174b-97", "arms": ["edges", "million", "corner"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 24, 25], ["and", 26, 8], ["add", 27, 9]], "wrong": [0, 0]}
+{"task": "main174b-97", "arms": ["learn"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 25, 14], ["shr", 8, 26], ["or", 27, 24], ["add", 9, 28]], "wrong": [0, 0]}
+{"task": "main174b-97", "arms": ["once"], "prog": [["lts", 1, 0], ["lts", 0, 24], ["sub", 24, 25], ["and", 8, 26], ["add", 9, 27]], "wrong": [0, 0]}
+{"task": "main174b-100", "arms": ["random", "edges", "once"], "prog": [["xor", 14, 14]], "wrong": [0, 0]}
+{"task": "main174b-100", "arms": ["million", "learn", "corner"], "prog": [["lts", 1, 1]], "wrong": [0, 0]}
+{"task": "main174b-103", "arms": ["random"], "prog": [["shr", 0, 3], ["sub", 0, 24], ["sub", 1, 24], ["xor", 25, 26], ["and", 27, 11], ["xor", 28, 27]], "wrong": [96768, 0]}
+{"task": "main174b-103", "arms": ["edges", "million", "corner"], "prog": [["lts", 0, 4], ["sub", 1, 0], ["sub", 1, 24], ["and", 25, 26], ["shr", 3, 26], ["and", 0, 28], ["or", 27, 29], ["lts", 30, 8], ["sub", 1, 31], ["and", 32, 8], ["sub", 3, 32], ["and", 34, 30], ["add", 35, 33], ["and", 36, 11], ["xor", 36, 37]], "wrong": [0, 0]}
+{"task": "main174b-103", "arms": ["learn"], "prog": [["lts", 0, 8], ["sub", 1, 0], ["sub", 1, 24], ["and", 25, 26], ["xor", 26, 3], ["and", 0, 28], ["xor", 27, 29], ["lts", 30, 8], ["sub", 1, 31], ["and", 8, 32], ["xor", 3, 32], ["and", 34, 30], ["xor", 35, 33], ["and", 36, 11], ["xor", 36, 37]], "wrong": [0, 0]}
+{"task": "main174b-103", "arms": ["once"], "prog": [["lts", 0, 21], ["sub", 1, 0], ["sub", 1, 24], ["and", 25, 26], ["xor", 26, 3], ["and", 28, 0], ["or", 29, 27], ["lts", 30, 8], ["sub", 1, 31], ["and", 12, 32], ["or", 32, 30], ["add", 33, 34], ["and", 11, 35], ["xor", 35, 36]], "wrong": [0, 0]}
+{"task": "main174b-106", "arms": ["random"], "prog": [["sar", 0, 7], ["or", 2, 20]], "wrong": [0, 0]}
+{"task": "main174b-106", "arms": ["edges"], "prog": [["lts", 0, 1], ["xor", 20, 2], ["sub", 21, 20]], "wrong": [0, 0]}
+{"task": "main174b-106", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["ltu", 20, 2], ["sub", 21, 20]], "wrong": [0, 0]}
+{"task": "main174b-106", "arms": ["learn"], "prog": [["sar", 0, 3], ["or", 2, 20]], "wrong": [0, 0]}
+{"task": "main174b-106", "arms": ["once"], "prog": [["ltu", 0, 6], ["lts", 0, 1], ["sub", 20, 21]], "wrong": [0, 0]}
+{"task": "main174b-109", "arms": ["random", "edges"], "prog": [["and", 8, 0], ["and", 16, 9], ["add", 33, 32], ["xor", 34, 20], ["shr", 35, 11], ["shl", 36, 11]], "wrong": [0, 0]}
+{"task": "main174b-109", "arms": ["million", "learn", "corner", "once"], "prog": [["and", 0, 14], ["and", 16, 9], ["add", 32, 33], ["xor", 34, 20], ["shr", 35, 11], ["shl", 36, 27]], "wrong": [0, 0]}
+{"task": "main174b-112", "arms": ["random"], "prog": [["lts", 0, 12], ["sub", 1, 20], ["and", 11, 21], ["shr", 0, 21], ["xor", 23, 22], ["add", 24, 9], ["shr", 25, 3], ["add", 25, 2], ["sar", 27, 2], ["shl", 28, 2], ["sub", 1, 26], ["and", 30, 10], ["xor", 30, 3], ["and", 29, 32], ["xor", 31, 33]], "wrong": [2, 174128027]}
+{"task": "main174b-112", "arms": ["edges", "million"], "prog": [["lts", 0, 11], ["sub", 1, 20], ["and", 11, 21], ["shr", 0, 21], ["xor", 23, 22], ["add", 24, 9], ["shr", 25, 3], ["add", 25, 2], ["sar", 27, 2], ["shl", 28, 2], ["sub", 1, 26], ["and", 30, 10], ["xor", 30, 3], ["and", 29, 32], ["xor", 31, 33]], "wrong": [1, 1158810696]}
+{"task": "main174b-112", "arms": ["learn"], "prog": [["lts", 0, 8], ["sub", 1, 20], ["and", 8, 21], ["sub", 3, 21], ["and", 23, 0], ["xor", 24, 22], ["add", 25, 9], ["add", 2, 26], ["xor", 2, 7], ["lts", 27, 24], ["sub", 1, 29], ["and", 30, 10], ["shl", 27, 30], ["and", 28, 32], ["add", 31, 33]], "wrong": [0, 0]}
+{"task": "main174b-112", "arms": ["corner"], "prog": [["lts", 0, 8], ["sub", 1, 20], ["and", 21, 8], ["sub", 3, 21], ["and", 23, 0], ["xor", 24, 22], ["add", 25, 9], ["add", 2, 26], ["xor", 2, 7], ["lts", 27, 24], ["sub", 1, 29], ["and", 30, 10], ["shl", 27, 30], ["and", 28, 32], ["add", 31, 33]], "wrong": [0, 0]}
+{"task": "main174b-112", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 20], ["and", 21, 11], ["shr", 0, 21], ["xor", 23, 22], ["add", 9, 24], ["add", 25, 2], ["xor", 2, 3], ["lts", 26, 20], ["sub", 1, 28], ["and", 10, 29], ["shl", 26, 29], ["and", 27, 31], ["or", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-115", "arms": ["random", "edges"], "prog": [["shr", 11, 6]], "wrong": [51396, 18443]}
+{"task": "main174b-115", "arms": ["million"], "prog": [["add", 0, 8], ["ltu", 23, 0], ["sub", 1, 24], ["eq", 3, 25], ["and", 23, 7], ["or", 27, 26], ["eq", 28, 9], ["shr", 1, 29], ["and", 10, 30], ["xor", 30, 3], ["and", 28, 32], ["or", 31, 33], ["xor", 34, 3], ["add", 35, 2], ["and", 34, 36], ["lts", 37, 11], ["sub", 1, 38], ["and", 11, 39], ["xor", 39, 3], ["and", 37, 41], ["or", 40, 42]], "wrong": [0, 0]}
+{"task": "main174b-115", "arms": ["learn", "corner"], "prog": [["add", 8, 0], ["ltu", 23, 8], ["shl", 3, 24], ["sub", 25, 23], ["add", 26, 2], ["and", 27, 23], ["lts", 28, 21], ["sub", 6, 29], ["and", 30, 11], ["sar", 28, 30], ["or", 32, 31]], "wrong": [0, 0]}
+{"task": "main174b-115", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 23, 8], ["add", 24, 3], ["and", 23, 25], ["sub", 24, 26], ["and", 26, 27], ["lts", 28, 21], ["sub", 6, 29], ["and", 11, 30], ["sar", 28, 30], ["add", 31, 32]], "wrong": [0, 0]}
+{"task": "main174b-118", "arms": ["random"], "prog": [["and", 9, 2]], "wrong": [1, 0]}
+{"task": "main174b-118", "arms": ["edges", "million", "learn", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-121", "arms": ["random", "edges", "once"], "prog": [["or", 5, 3]], "wrong": [0, 0]}
+{"task": "main174b-121", "arms": ["million", "learn", "corner"], "prog": [["or", 3, 4]], "wrong": [0, 0]}
+{"task": "main174b-124", "arms": ["random"], "prog": [["shl", 2, 12]], "wrong": [58, 0]}
+{"task": "main174b-124", "arms": ["edges"], "prog": [["ltu", 14, 0], ["or", 28, 0], ["xor", 3, 29], ["add", 30, 2], ["and", 29, 31], ["add", 11, 32], ["sar", 33, 12], ["shl", 34, 12]], "wrong": [0, 0]}
+{"task": "main174b-124", "arms": ["million", "corner"], "prog": [["ltu", 13, 0], ["or", 28, 0], ["sub", 3, 29], ["add", 30, 2], ["and", 31, 29], ["add", 11, 32], ["shr", 33, 12], ["shl", 34, 12]], "wrong": [0, 0]}
+{"task": "main174b-124", "arms": ["learn"], "prog": [["ltu", 0, 8], ["sub", 1, 28], ["and", 0, 29], ["ltu", 29, 3], ["sub", 31, 30], ["xor", 3, 32], ["add", 2, 33], ["and", 34, 32], ["add", 35, 11], ["sar", 36, 12], ["shl", 37, 12]], "wrong": [0, 0]}
+{"task": "main174b-124", "arms": ["once"], "prog": [["ltu", 0, 8], ["eq", 1, 28], ["or", 29, 0], ["xor", 3, 30], ["add", 31, 2], ["and", 32, 30], ["add", 33, 11], ["sar", 34, 12], ["shl", 35, 12]], "wrong": [0, 0]}
+{"task": "main174b-127", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["sar", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-130", "arms": ["random", "edges"], "prog": [["and", 14, 0], ["add", 16, 4], ["sub", 6, 17], ["and", 18, 17]], "wrong": [0, 0]}
+{"task": "main174b-130", "arms": ["million"], "prog": [["and", 14, 0], ["xor", 16, 8], ["xor", 10, 17], ["add", 18, 2], ["and", 19, 17]], "wrong": [0, 0]}
+{"task": "main174b-130", "arms": ["learn", "corner"], "prog": [["xor", 0, 8], ["or", 16, 9], ["xor", 17, 3], ["add", 18, 2], ["and", 17, 19]], "wrong": [0, 0]}
+{"task": "main174b-130", "arms": ["once"], "prog": [["add", 0, 8], ["or", 16, 9], ["xor", 17, 3], ["add", 18, 2], ["and", 17, 19]], "wrong": [0, 0]}
+{"task": "main174b-133", "arms": ["random", "edges", "once"], "prog": [["and", 0, 8], ["and", 9, 16], ["or", 32, 31], ["lts", 33, 32], ["sub", 1, 34], ["and", 35, 12], ["shr", 33, 35], ["add", 37, 36], ["add", 38, 13], ["sar", 39, 4], ["shl", 40, 4]], "wrong": [0, 0]}
+{"task": "main174b-133", "arms": ["million", "learn", "corner"], "prog": [["and", 0, 8], ["and", 16, 9], ["or", 32, 31], ["sar", 31, 22], ["and", 34, 12], ["shr", 33, 34], ["xor", 35, 36], ["add", 37, 13], ["sar", 38, 4], ["shl", 39, 4]], "wrong": [0, 0]}
+{"task": "main174b-136", "arms": ["random"], "prog": [["sub", 12, 0], ["add", 2, 20], ["and", 21, 0]], "wrong": [512, 2147483648]}
+{"task": "main174b-136", "arms": ["edges", "million", "corner"], "prog": [["xor", 3, 0], ["add", 20, 11], ["and", 0, 21], ["ltu", 22, 6], ["sub", 1, 23], ["and", 24, 22], ["shr", 14, 24], ["or", 25, 26], ["and", 26, 10], ["xor", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-136", "arms": ["learn"], "prog": [["sub", 3, 0], ["add", 20, 11], ["and", 21, 0], ["ltu", 22, 14], ["sub", 1, 23], ["and", 22, 24], ["shl", 14, 24], ["xor", 25, 26], ["and", 27, 10], ["xor", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-136", "arms": ["once"], "prog": [["sub", 3, 0], ["add", 11, 20], ["and", 0, 21], ["ltu", 22, 14], ["sub", 1, 23], ["and", 22, 24], ["sub", 3, 24], ["and", 26, 9], ["or", 25, 27], ["and", 10, 27], ["xor", 29, 28]], "wrong": [0, 0]}
+{"task": "main174b-139", "arms": ["random"], "prog": [["ltu", 2, 3]], "wrong": [2, 0]}
+{"task": "main174b-139", "arms": ["edges"], "prog": [["and", 0, 7], ["ltu", 1, 12], ["lts", 0, 12], ["sub", 13, 14], ["and", 8, 15], ["xor", 13, 16]], "wrong": [0, 0]}
+{"task": "main174b-139", "arms": ["million", "corner"], "prog": [["and", 7, 0], ["lts", 1, 12], ["lts", 0, 12], ["sub", 13, 14], ["and", 15, 8], ["xor", 16, 13]], "wrong": [0, 0]}
+{"task": "main174b-139", "arms": ["learn"], "prog": [["and", 7, 0], ["lts", 1, 12], ["lts", 0, 1], ["sub", 13, 14], ["and", 8, 15], ["xor", 16, 13]], "wrong": [0, 0]}
+{"task": "main174b-139", "arms": ["once"], "prog": [["ltu", 9, 0], ["and", 0, 7], ["ltu", 1, 13], ["sub", 14, 12], ["and", 15, 8], ["add", 16, 14]], "wrong": [0, 0]}
+{"task": "main174b-142", "arms": ["random"], "prog": [["lts", 0, 13], ["sub", 1, 20], ["add", 0, 21], ["xor", 21, 22], ["lts", 23, 10], ["sub", 6, 24], ["and", 23, 25], ["sar", 10, 25], ["add", 27, 26]], "wrong": [31149, 0]}
+{"task": "main174b-142", "arms": ["edges", "million", "corner"], "prog": [["lts", 0, 4], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["sar", 21, 3], ["and", 24, 0], ["or", 25, 23], ["lts", 26, 8], ["sub", 1, 27], ["and", 8, 28], ["shl", 26, 28], ["or", 29, 30], ["lts", 26, 10], ["sub", 6, 32], ["and", 31, 33], ["shl", 3, 33], ["and", 10, 35], ["xor", 36, 34]], "wrong": [0, 0]}
+{"task": "main174b-142", "arms": ["learn", "once"], "prog": [["lts", 0, 11], ["sub", 1, 0], ["sub", 1, 20], ["and", 21, 22], ["xor", 22, 3], ["and", 0, 24], ["or", 25, 23], ["lts", 26, 8], ["sub", 1, 27], ["and", 28, 8], ["xor", 28, 3], ["and", 26, 30], ["or", 29, 31], ["ltu", 32, 10], ["sub", 1, 33], ["and", 32, 34], ["xor", 34, 3], ["and", 10, 36], ["or", 35, 37]], "wrong": [0, 0]}
+{"task": "main174b-145", "arms": ["random", "once"], "prog": [["ltu", 17, 3]], "wrong": [0, 0]}
+{"task": "main174b-145", "arms": ["edges"], "prog": [["lts", 13, 1]], "wrong": [0, 0]}
+{"task": "main174b-145", "arms": ["million", "learn", "corner"], "prog": [["ltu", 1, 15]], "wrong": [0, 0]}
+{"task": "main174b-148", "arms": ["random", "edges", "once"], "prog": [["xor", 31, 34], ["sar", 40, 15], ["shl", 41, 15]], "wrong": [0, 0]}
+{"task": "main174b-148", "arms": ["million", "learn", "corner"], "prog": [["add", 14, 31], ["shr", 40, 15], ["shl", 41, 15]], "wrong": [0, 0]}
+{"task": "main174b-151", "arms": ["random", "edges", "once"], "prog": [["lts", 1, 8]], "wrong": [0, 0]}
+{"task": "main174b-151", "arms": ["million", "learn", "corner"], "prog": [["lts", 13, 1]], "wrong": [0, 0]}
+{"task": "main174b-154", "arms": ["random"], "prog": [["sar", 0, 7], ["or", 2, 19]], "wrong": [128, 0]}
+{"task": "main174b-154", "arms": ["edges", "million", "corner", "once"], "prog": [["lts", 8, 0], ["lts", 0, 19], ["sub", 19, 20]], "wrong": [0, 0]}
+{"task": "main174b-154", "arms": ["learn"], "prog": [["lts", 8, 0], ["shr", 0, 3], ["sub", 19, 20]], "wrong": [0, 0]}
+{"task": "main174b-157", "arms": ["random"], "prog": [["shl", 12, 12]], "wrong": [128, 0]}
+{"task": "main174b-157", "arms": ["edges", "million", "corner"], "prog": [["ltu", 0, 13], ["shr", 12, 28], ["shl", 29, 12]], "wrong": [0, 0]}
+{"task": "main174b-157", "arms": ["learn"], "prog": [["and", 0, 8], ["eq", 28, 0], ["shr", 19, 29]], "wrong": [0, 0]}
+{"task": "main174b-157", "arms": ["once"], "prog": [["ltu", 0, 13], ["shr", 19, 28]], "wrong": [0, 0]}
+{"task": "main174b-160", "arms": ["random", "edges", "once"], "prog": [["sub", 8, 0], ["and", 0, 16], ["add", 9, 17]], "wrong": [0, 0]}
+{"task": "main174b-160", "arms": ["million", "learn", "corner"], "prog": [["sub", 8, 0], ["and", 0, 16], ["add", 17, 9]], "wrong": [0, 0]}
+{"task": "main174b-163", "arms": ["random", "edges"], "prog": [["sub", 3, 0], ["add", 16, 2], ["and", 17, 0], ["add", 8, 18], ["sar", 19, 9], ["shl", 20, 9]], "wrong": [0, 0]}
+{"task": "main174b-163", "arms": ["million", "corner"], "prog": [["sub", 3, 0], ["add", 16, 2], ["and", 17, 0], ["add", 8, 18], ["shl", 7, 9], ["and", 20, 19]], "wrong": [0, 0]}
+{"task": "main174b-163", "arms": ["learn"], "prog": [["sub", 3, 0], ["add", 2, 16], ["and", 0, 17], ["add", 18, 8], ["sar", 19, 9], ["shl", 20, 9]], "wrong": [0, 0]}
+{"task": "main174b-163", "arms": ["once"], "prog": [["sub", 3, 0], ["add", 16, 2], ["and", 17, 0], ["add", 18, 8], ["sar", 19, 9], ["shl", 20, 9]], "wrong": [0, 0]}
+{"task": "main174b-166", "arms": ["random"], "prog": [["eq", 5, 5]], "wrong": [4094, 2147481601]}
+{"task": "main174b-166", "arms": ["edges"], "prog": [["sub", 5, 0], ["sub", 17, 20], ["shl", 20, 0], ["or", 21, 22], ["sub", 16, 7], ["lts", 23, 24], ["lts", 24, 23], ["sub", 25, 26]], "wrong": [256213, 10496042]}
+{"task": "main174b-166", "arms": ["million"], "prog": [["lts", 0, 5], ["sub", 1, 0], ["sub", 1, 20], ["and", 21, 22], ["sar", 0, 22], ["sub", 24, 19], ["add", 25, 23], ["lts", 23, 26], ["lts", 26, 23], ["sub", 27, 28]], "wrong": [4073, 2147481601]}
+{"task": "main174b-166", "arms": ["learn"], "prog": [["lts", 0, 2], ["sub", 1, 0], ["sub", 1, 20], ["and", 22, 21], ["xor", 3, 22], ["and", 0, 24], ["or", 23, 25], ["and", 26, 7], ["add", 9, 27], ["lts", 22, 28], ["lts", 28, 22], ["sub", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-166", "arms": ["corner"], "prog": [["lts", 0, 16], ["sub", 1, 0], ["sub", 1, 20], ["and", 21, 22], ["xor", 22, 3], ["and", 0, 24], ["xor", 23, 25], ["add", 9, 26], ["lts", 26, 27], ["lts", 28, 2], ["sub", 28, 29]], "wrong": [0, 0]}
+{"task": "main174b-166", "arms": ["once"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 20], ["and", 21, 22], ["xor", 3, 22], ["and", 24, 0], ["or", 25, 23], ["and", 7, 26], ["add", 9, 27], ["lts", 22, 28], ["lts", 28, 24], ["sub", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-169", "arms": ["random", "edges", "once"], "prog": [["and", 0, 32], ["or", 40, 8], ["and", 41, 22], ["xor", 14, 15], ["or", 42, 43]], "wrong": [0, 0]}
+{"task": "main174b-169", "arms": ["million", "learn", "corner"], "prog": [["and", 21, 0], ["and", 40, 14], ["xor", 34, 38], ["or", 42, 41]], "wrong": [0, 0]}
+{"task": "main174b-172", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["sub", 1, 2]], "wrong": [0, 0]}
+{"task": "main174b-175", "arms": ["random"], "prog": [["sub", 22, 3]], "wrong": [0, 0]}
+{"task": "main174b-175", "arms": ["edges"], "prog": [["and", 7, 11]], "wrong": [0, 0]}
+{"task": "main174b-175", "arms": ["million", "corner"], "prog": [["shl", 11, 1]], "wrong": [0, 0]}
+{"task": "main174b-175", "arms": ["learn"], "prog": [["and", 11, 3]], "wrong": [0, 0]}
+{"task": "main174b-175", "arms": ["once"], "prog": [["and", 11, 21]], "wrong": [0, 0]}
+{"task": "main174b-178", "arms": ["random"], "prog": [["add", 15, 0], ["sar", 32, 12], ["shl", 33, 12], ["and", 10, 34], ["and", 23, 22], ["or", 35, 36], ["add", 37, 27], ["or", 2, 38]], "wrong": [524288, 7681]}
+{"task": "main174b-178", "arms": ["edges"], "prog": [["add", 8, 0], ["sar", 32, 12], ["shl", 33, 12], ["and", 10, 34], ["and", 23, 22], ["or", 35, 36], ["add", 37, 27], ["or", 2, 38]], "wrong": [0, 0]}
+{"task": "main174b-178", "arms": ["million", "learn", "corner"], "prog": [["add", 8, 0], ["shr", 32, 9], ["shl", 33, 9], ["and", 10, 34], ["and", 22, 24], ["add", 36, 35], ["add", 12, 37]], "wrong": [0, 0]}
+{"task": "main174b-178", "arms": ["once"], "prog": [["add", 8, 0], ["shr", 32, 9], ["shl", 33, 9], ["and", 10, 34], ["and", 24, 22], ["xor", 35, 36], ["add", 37, 12]], "wrong": [0, 0]}
+{"task": "main174b-181", "arms": ["random"], "prog": [["lts", 14, 2]], "wrong": [1, 2147481975]}
+{"task": "main174b-181", "arms": ["edges"], "prog": [["or", 2, 2]], "wrong": [1, 2147481975]}
+{"task": "main174b-181", "arms": ["million"], "prog": [["lts", 3, 18]], "wrong": [1, 2147481975]}
+{"task": "main174b-181", "arms": ["learn"], "prog": [["add", 0, 8], ["sub", 1, 20], ["and", 20, 21], ["lts", 6, 22], ["lts", 22, 1], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-181", "arms": ["corner"], "prog": [["add", 8, 0], ["sub", 1, 20], ["and", 20, 21], ["lts", 19, 22], ["lts", 22, 13], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-181", "arms": ["once"], "prog": [["add", 8, 0], ["sub", 13, 0], ["and", 21, 20], ["ltu", 22, 7], ["lts", 22, 15], ["sub", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-184", "arms": ["random"], "prog": [["xor", 0, 3], ["add", 24, 2], ["and", 25, 0], ["add", 26, 10], ["add", 27, 11]], "wrong": [1, 687276921]}
+{"task": "main174b-184", "arms": ["edges"], "prog": [["eq", 0, 8], ["shr", 0, 24], ["sub", 24, 25], ["and", 26, 25], ["add", 27, 10], ["add", 11, 28]], "wrong": [0, 0]}
+{"task": "main174b-184", "arms": ["million", "corner"], "prog": [["eq", 0, 8], ["shr", 0, 24], ["sub", 24, 25], ["and", 26, 25], ["add", 10, 27], ["add", 11, 28]], "wrong": [0, 0]}
+{"task": "main174b-184", "arms": ["learn"], "prog": [["eq", 0, 8], ["sub", 1, 24], ["and", 25, 9], ["add", 26, 0], ["sub", 24, 27], ["and", 28, 27], ["add", 10, 29], ["add", 30, 11]], "wrong": [0, 0]}
+{"task": "main174b-184", "arms": ["once"], "prog": [["eq", 0, 8], ["shr", 0, 24], ["sub", 24, 25], ["and", 26, 25], ["add", 27, 10], ["add", 28, 11]], "wrong": [0, 0]}
+{"task": "main174b-187", "arms": ["random", "edges", "once"], "prog": [["sub", 1, 0], ["and", 0, 20]], "wrong": [0, 0]}
+{"task": "main174b-187", "arms": ["million", "corner"], "prog": [["xor", 0, 3], ["add", 2, 20], ["and", 21, 0]], "wrong": [0, 0]}
+{"task": "main174b-187", "arms": ["learn"], "prog": [["xor", 0, 3], ["add", 20, 2], ["and", 21, 0]], "wrong": [0, 0]}
+{"task": "main174b-190", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["and", 17, 9]], "wrong": [0, 0]}
+{"task": "main174b-193", "arms": ["random"], "prog": [["sub", 2, 26]], "wrong": [128, 0]}
+{"task": "main174b-193", "arms": ["edges", "million", "corner"], "prog": [["ltu", 0, 24], ["shr", 24, 27], ["and", 28, 23]], "wrong": [0, 0]}
+{"task": "main174b-193", "arms": ["learn"], "prog": [["ltu", 0, 24], ["shr", 24, 27], ["and", 28, 12], ["xor", 29, 28]], "wrong": [0, 0]}
+{"task": "main174b-193", "arms": ["once"], "prog": [["ltu", 0, 24], ["sar", 13, 27], ["and", 28, 24]], "wrong": [0, 0]}
+{"task": "main174b-196", "arms": ["random", "edges", "once"], "prog": [["shl", 1, 7]], "wrong": [0, 0]}
+{"task": "main174b-196", "arms": ["million", "learn", "corner"], "prog": [["shl", 1, 11]], "wrong": [0, 0]}
+{"task": "main174b-199", "arms": ["random", "edges", "once"], "prog": [["lts", 0, 8], ["or", 24, 0], ["xor", 3, 25], ["add", 26, 2], ["and", 27, 25], ["and", 28, 9], ["and", 10, 17], ["or", 29, 30], ["add", 31, 11]], "wrong": [0, 0]}
+{"task": "main174b-199", "arms": ["million", "learn", "corner"], "prog": [["lts", 0, 8], ["or", 0, 24], ["xor", 3, 25], ["add", 26, 2], ["and", 0, 27], ["and", 28, 9], ["and", 10, 17], ["xor", 29, 30], ["add", 11, 31]], "wrong": [0, 0]}
+{"task": "main174b-202", "arms": ["random", "edges", "once"], "prog": [["and", 3, 12]], "wrong": [0, 0]}
+{"task": "main174b-202", "arms": ["million", "learn", "corner"], "prog": [["or", 2, 12]], "wrong": [0, 0]}
+{"task": "main174b-205", "arms": ["random", "edges", "once"], "prog": [["or", 11, 10]], "wrong": [0, 0]}
+{"task": "main174b-205", "arms": ["million", "learn", "corner"], "prog": [["or", 10, 11]], "wrong": [0, 0]}
+{"task": "main174b-208", "arms": ["random"], "prog": [["lts", 0, 10], ["shr", 5, 32], ["and", 33, 24], ["and", 29, 28], ["or", 35, 34]], "wrong": [38322, 36]}
+{"task": "main174b-208", "arms": ["edges"], "prog": [["lts", 0, 14], ["sub", 1, 32], ["shr", 7, 33], ["and", 0, 34], ["ltu", 35, 17], ["sub", 33, 36], ["and", 37, 35], ["shr", 29, 37], ["or", 39, 38], ["and", 40, 10], ["and", 28, 30], ["or", 41, 42]], "wrong": [0, 0]}
+{"task": "main174b-208", "arms": ["million", "corner"], "prog": [["lts", 0, 8], ["sub", 6, 32], ["shr", 3, 33], ["and", 34, 0], ["lts", 35, 17], ["sub", 33, 36], ["and", 35, 37], ["shr", 29, 37], ["or", 39, 38], ["and", 40, 10], ["and", 30, 28], ["xor", 41, 42]], "wrong": [0, 0]}
+{"task": "main174b-208", "arms": ["learn"], "prog": [["lts", 0, 8], ["sub", 1, 32], ["xor", 33, 3], ["and", 0, 34], ["ltu", 35, 9], ["sub", 33, 36], ["and", 37, 35], ["shr", 3, 37], ["add", 5, 39], ["xor", 40, 38], ["and", 41, 10], ["xor", 42, 28], ["and", 43, 12], ["and", 13, 28], ["or", 44, 45]], "wrong": [0, 0]}
+{"task": "main174b-208", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 32], ["xor", 3, 33], ["and", 34, 0], ["add", 35, 1], ["ltu", 36, 9], ["sub", 33, 37], ["and", 36, 38], ["shr", 3, 38], ["and", 9, 40], ["or", 39, 41], ["and", 10, 42], ["add", 43, 28], ["and", 44, 12], ["and", 13, 44], ["or", 46, 45]], "wrong": [0, 0]}
+{"task": "main174b-211", "arms": ["random"], "prog": [["sub", 1, 0], ["and", 0, 23], ["add", 5, 24], ["sar", 25, 8], ["shl", 26, 8]], "wrong": [0, 0]}
+{"task": "main174b-211", "arms": ["edges"], "prog": [["xor", 3, 0], ["add", 2, 23], ["and", 0, 24], ["add", 25, 5], ["shr", 26, 8], ["shl", 27, 8]], "wrong": [0, 0]}
+{"task": "main174b-211", "arms": ["million", "corner"], "prog": [["sub", 1, 0], ["and", 0, 23], ["add", 24, 5], ["sar", 25, 8], ["shl", 26, 8]], "wrong": [0, 0]}
+{"task": "main174b-211", "arms": ["learn"], "prog": [["sub", 3, 0], ["add", 2, 23], ["and", 0, 24], ["add", 25, 5], ["sub", 1, 25], ["and", 26, 27]], "wrong": [0, 0]}
+{"task": "main174b-211", "arms": ["once"], "prog": [["sub", 3, 0], ["add", 2, 23], ["and", 0, 24], ["add", 25, 5], ["sub", 1, 25], ["and", 27, 26]], "wrong": [0, 0]}
+{"task": "main174b-214", "arms": ["random", "edges"], "prog": [["and", 10, 0], ["and", 24, 11], ["or", 40, 41], ["and", 42, 12], ["and", 30, 32], ["add", 44, 43]], "wrong": [0, 0]}
+{"task": "main174b-214", "arms": ["million", "learn", "corner"], "prog": [["and", 0, 10], ["and", 11, 24], ["add", 41, 40], ["and", 29, 42], ["xor", 3, 12], ["and", 44, 13], ["xor", 43, 45]], "wrong": [0, 0]}
+{"task": "main174b-214", "arms": ["once"], "prog": [["and", 0, 23], ["and", 11, 24], ["or", 40, 41], ["and", 29, 42], ["and", 30, 32], ["add", 44, 43]], "wrong": [0, 0]}
+{"task": "main174b-217", "arms": ["random"], "prog": [["shr", 0, 5], ["sub", 1, 36], ["shr", 0, 37], ["or", 38, 9], ["add", 5, 39], ["and", 40, 25], ["and", 12, 26], ["xor", 42, 41]], "wrong": [4225975, 512]}
+{"task": "main174b-217", "arms": ["edges"], "prog": [["lts", 0, 15], ["sub", 1, 36], ["sub", 3, 37], ["and", 0, 38], ["xor", 36, 39], ["add", 9, 40], ["shr", 41, 10], ["shl", 42, 10], ["and", 43, 11], ["and", 26, 12], ["xor", 44, 45]], "wrong": [0, 0]}
+{"task": "main174b-217", "arms": ["million", "corner"], "prog": [["lts", 0, 15], ["sub", 1, 36], ["xor", 37, 3], ["and", 0, 38], ["add", 39, 36], ["add", 40, 9], ["sar", 41, 10], ["shl", 42, 10], ["and", 11, 43], ["and", 26, 12], ["xor", 45, 44]], "wrong": [0, 0]}
+{"task": "main174b-217", "arms": ["learn"], "prog": [["lts", 0, 15], ["sub", 1, 36], ["xor", 37, 3], ["and", 38, 0], ["add", 36, 39], ["add", 40, 9], ["sar", 41, 10], ["shl", 42, 10], ["and", 11, 43], ["and", 12, 26], ["xor", 44, 45]], "wrong": [0, 0]}
+{"task": "main174b-217", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 36], ["sub", 3, 37], ["and", 0, 38], ["xor", 36, 39], ["add", 9, 40], ["shr", 41, 10], ["shl", 42, 10], ["and", 43, 11], ["and", 26, 12], ["xor", 45, 44]], "wrong": [0, 0]}
+{"task": "main174b-220", "arms": ["random", "edges"], "prog": [["and", 0, 8], ["and", 9, 13], ["or", 21, 20], ["sub", 1, 22], ["and", 21, 23]], "wrong": [0, 0]}
+{"task": "main174b-220", "arms": ["million", "learn", "corner"], "prog": [["and", 0, 8], ["and", 19, 9], ["or", 20, 21], ["xor", 22, 3], ["add", 2, 23], ["and", 24, 21]], "wrong": [0, 0]}
+{"task": "main174b-220", "arms": ["once"], "prog": [["and", 8, 0], ["and", 9, 19], ["or", 20, 21], ["sub", 6, 22], ["and", 21, 23]], "wrong": [0, 0]}
+{"task": "main174b-223", "arms": ["random"], "prog": [["xor", 3, 0], ["add", 19, 2], ["and", 20, 0], ["lts", 21, 5], ["sub", 1, 22], ["and", 23, 10], ["and", 18, 21], ["or", 25, 24]], "wrong": [1, 2147483648]}
+{"task": "main174b-223", "arms": ["edges"], "prog": [["sub", 3, 0], ["add", 19, 2], ["and", 20, 0], ["lts", 21, 17], ["sub", 1, 22], ["and", 23, 10], ["shr", 21, 24], ["or", 24, 25]], "wrong": [0, 0]}
+{"task": "main174b-223", "arms": ["million", "corner"], "prog": [["sub", 3, 0], ["add", 19, 2], ["and", 0, 20], ["lts", 21, 10], ["sub", 1, 22], ["and", 10, 23], ["xor", 23, 3], ["and", 25, 21], ["or", 24, 26]], "wrong": [0, 0]}
+{"task": "main174b-223", "arms": ["learn"], "prog": [["xor", 3, 0], ["add", 19, 2], ["and", 0, 20], ["lts", 21, 10], ["sub", 1, 22], ["and", 23, 10], ["xor", 23, 3], ["and", 25, 21], ["or", 26, 24]], "wrong": [0, 0]}
+{"task": "main174b-223", "arms": ["once"], "prog": [["sub", 1, 0], ["and", 0, 19], ["lts", 20, 10], ["sub", 1, 21], ["and", 22, 10], ["xor", 19, 22], ["and", 24, 20], ["xor", 23, 25]], "wrong": [0, 0]}
+{"task": "main174b-226", "arms": ["random"], "prog": [["add", 0, 8], ["lts", 16, 2], ["sub", 1, 16], ["sub", 1, 17], ["and", 19, 18], ["xor", 16, 19], ["and", 21, 16], ["add", 22, 20], ["add", 23, 9]], "wrong": [14315, 2147469520]}
+{"task": "main174b-226", "arms": ["edges"], "prog": [["add", 0, 8], ["ltu", 16, 0], ["sub", 1, 17], ["or", 16, 18], ["sar", 19, 5], ["sub", 18, 19], ["and", 21, 20], ["shr", 3, 20], ["and", 23, 19], ["or", 24, 22], ["add", 25, 9]], "wrong": [375, 2147469520]}
+{"task": "main174b-226", "arms": ["million"], "prog": [["add", 8, 0], ["ltu", 16, 0], ["sub", 1, 17], ["or", 18, 16], ["lts", 19, 1], ["sub", 1, 19], ["sub", 1, 20], ["and", 22, 21], ["sub", 3, 22], ["and", 24, 19], ["add", 25, 23], ["add", 9, 26]], "wrong": [375, 2147469520]}
+{"task": "main174b-226", "arms": ["learn"], "prog": [["add", 8, 0], ["ltu", 16, 0], ["sub", 1, 17], ["or", 16, 18], ["lts", 19, 17], ["sub", 1, 19], ["sub", 1, 20], ["and", 22, 21], ["xor", 3, 22], ["and", 16, 24], ["add", 23, 25], ["add", 26, 9], ["and", 27, 3], ["lts", 28, 2], ["sub", 1, 28], ["sub", 1, 29], ["and", 31, 30], ["sub", 3, 31], ["and", 28, 33], ["or", 34, 32]], "wrong": [0, 0]}
+{"task": "main174b-226", "arms": ["corner"], "prog": [["add", 0, 8], ["ltu", 16, 0], ["sub", 1, 17], ["or", 18, 16], ["lts", 19, 9], ["sub", 1, 19], ["sub", 1, 20], ["and", 22, 21], ["xor", 19, 22], ["and", 24, 16], ["xor", 25, 23], ["add", 9, 26], ["lts", 27, 9], ["sub", 1, 27], ["sub", 1, 28], ["and", 30, 29], ["xor", 3, 30], ["and", 27, 32], ["add", 31, 33]], "wrong": [0, 0]}
+{"task": "main174b-226", "arms": ["once"], "prog": [["add", 8, 0], ["ltu", 16, 0], ["sub", 1, 17], ["or", 18, 16], ["lts", 19, 17], ["sub", 1, 19], ["sub", 1, 20], ["and", 21, 22], ["xor", 22, 3], ["and", 16, 24], ["or", 25, 23], ["add", 26, 9], ["lts", 27, 15], ["sub", 1, 27], ["sub", 1, 28], ["and", 29, 30], ["sub", 3, 30], ["and", 32, 27], ["or", 33, 31]], "wrong": [0, 0]}
+{"task": "main174b-229", "arms": ["random"], "prog": [["and", 24, 0], ["lts", 28, 14], ["shr", 23, 29], ["and", 30, 28], ["shl", 31, 29], ["sub", 3, 10], ["and", 33, 11], ["or", 34, 32], ["add", 35, 12]], "wrong": [0, 0]}
+{"task": "main174b-229", "arms": ["edges"], "prog": [["and", 0, 8], ["shr", 28, 3], ["sub", 29, 28], ["sub", 1, 29], ["and", 31, 30], ["and", 22, 32], ["sub", 11, 10], ["or", 34, 33], ["add", 35, 12]], "wrong": [0, 0]}
+{"task": "main174b-229", "arms": ["million", "corner"], "prog": [["add", 0, 0], ["shr", 0, 3], ["sub", 1, 29], ["and", 30, 28], ["and", 31, 19], ["xor", 10, 11], ["xor", 33, 32], ["add", 12, 34]], "wrong": [0, 0]}
+{"task": "main174b-229", "arms": ["learn"], "prog": [["add", 0, 0], ["lts", 0, 4], ["sub", 1, 29], ["and", 30, 28], ["and", 31, 11], ["sub", 11, 10], ["or", 32, 33], ["add", 12, 34]], "wrong": [0, 0]}
+{"task": "main174b-229", "arms": ["once"], "prog": [["and", 0, 27], ["shr", 28, 7], ["shl", 28, 29], ["and", 10, 30], ["sub", 11, 10], ["add", 32, 31], ["add", 33, 12]], "wrong": [0, 0]}
+{"task": "main174b-232", "arms": ["random"], "prog": [["lts", 0, 4], ["sub", 1, 19], ["or", 20, 14], ["and", 10, 21], ["xor", 22, 21]], "wrong": [8, 0]}
+{"task": "main174b-232", "arms": ["edges"], "prog": [["add", 8, 0], ["lts", 19, 1], ["sub", 1, 20], ["or", 14, 21], ["and", 21, 10], ["xor", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-232", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["lts", 19, 1], ["sub", 1, 20], ["or", 21, 14], ["and", 10, 21], ["sub", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-232", "arms": ["learn"], "prog": [["add", 8, 0], ["lts", 19, 1], ["sub", 1, 20], ["or", 9, 21], ["and", 22, 10], ["xor", 23, 22]], "wrong": [0, 0]}
+{"task": "main174b-232", "arms": ["once"], "prog": [["add", 8, 0], ["sar", 19, 15], ["or", 9, 20], ["and", 21, 10], ["sub", 21, 22]], "wrong": [0, 0]}
+{"task": "main174b-235", "arms": ["random"], "prog": [["or", 2, 2]], "wrong": [2, 0]}
+{"task": "main174b-235", "arms": ["edges"], "prog": [["and", 7, 0], ["lts", 1, 12], ["lts", 0, 13], ["sub", 13, 14], ["and", 8, 15], ["or", 13, 16]], "wrong": [0, 0]}
+{"task": "main174b-235", "arms": ["million", "corner"], "prog": [["and", 0, 7], ["lts", 6, 0], ["lts", 12, 2], ["sub", 13, 14], ["and", 8, 15]], "wrong": [0, 0]}
+{"task": "main174b-235", "arms": ["learn"], "prog": [["and", 0, 7], ["lts", 1, 12], ["lts", 0, 13], ["sub", 13, 14], ["and", 8, 15], ["or", 16, 14]], "wrong": [0, 0]}
+{"task": "main174b-235", "arms": ["once"], "prog": [["xor", 3, 0], ["add", 2, 12], ["and", 13, 0], ["ltu", 12, 13], ["sar", 14, 7], ["and", 16, 8], ["or", 17, 15]], "wrong": [0, 0]}
+{"task": "main174b-238", "arms": ["random", "once"], "prog": [["sar", 11, 14]], "wrong": [0, 0]}
+{"task": "main174b-238", "arms": ["edges"], "prog": [["or", 1, 11]], "wrong": [0, 0]}
+{"task": "main174b-238", "arms": ["million", "learn", "corner"], "prog": [["and", 20, 11]], "wrong": [0, 0]}
+{"task": "main174b-2", "arms": ["random"], "prog": [["lts", 0, 10], ["sub", 1, 16], ["and", 8, 17], ["shr", 9, 17], ["or", 19, 18]], "wrong": [14603, 71]}
+{"task": "main174b-2", "arms": ["edges"], "prog": [["lts", 0, 10], ["sub", 1, 16], ["and", 17, 10], ["shr", 0, 17], ["or", 19, 18], ["ltu", 20, 13], ["sub", 17, 21], ["and", 22, 20], ["shr", 9, 22], ["or", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-2", "arms": ["million", "corner"], "prog": [["lts", 0, 8], ["sub", 1, 16], ["and", 17, 8], ["xor", 17, 3], ["and", 0, 19], ["or", 20, 18], ["ltu", 20, 9], ["sub", 17, 22], ["and", 21, 23], ["shr", 9, 23], ["or", 25, 24]], "wrong": [0, 0]}
+{"task": "main174b-2", "arms": ["learn"], "prog": [["lts", 0, 8], ["sub", 1, 16], ["and", 17, 8], ["xor", 3, 17], ["and", 19, 0], ["add", 20, 18], ["lts", 21, 9], ["sub", 1, 22], ["and", 21, 23], ["xor", 23, 3], ["and", 25, 9], ["or", 26, 24]], "wrong": [0, 0]}
+{"task": "main174b-2", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 16], ["and", 17, 8], ["sub", 3, 17], ["and", 19, 0], ["add", 18, 20], ["lts", 20, 9], ["sub", 1, 22], ["and", 23, 21], ["shl", 9, 23], ["or", 24, 25]], "wrong": [0, 0]}
+{"task": "main174b-5", "arms": ["random", "edges", "once"], "prog": [["or", 11, 1]], "wrong": [0, 0]}
+{"task": "main174b-5", "arms": ["million", "learn", "corner"], "prog": [["shr", 11, 1]], "wrong": [0, 0]}
+{"task": "main174b-8", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["sub", 3, 12], ["and", 13, 32]], "wrong": [0, 0]}
+{"task": "main174b-11", "arms": ["random", "edges", "once"], "prog": [["xor", 0, 3], ["add", 20, 2], ["and", 21, 0], ["and", 22, 10], ["sub", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-11", "arms": ["million", "learn", "corner"], "prog": [["xor", 3, 0], ["add", 2, 20], ["and", 0, 21], ["and", 10, 22], ["xor", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-14", "arms": ["random", "edges", "once"], "prog": [["eq", 9, 9]], "wrong": [0, 0]}
+{"task": "main174b-14", "arms": ["million", "learn", "corner"], "prog": [["shr", 4, 2]], "wrong": [0, 0]}
+{"task": "main174b-17", "arms": ["random"], "prog": [["xor", 3, 0], ["add", 2, 28], ["and", 29, 0]], "wrong": [65535, 65536]}
+{"task": "main174b-17", "arms": ["edges"], "prog": [["xor", 0, 3], ["add", 28, 2], ["and", 0, 29], ["ltu", 30, 12], ["sub", 1, 31], ["and", 30, 32], ["shr", 12, 32], ["add", 34, 33]], "wrong": [0, 0]}
+{"task": "main174b-17", "arms": ["million", "corner"], "prog": [["sub", 3, 0], ["add", 2, 28], ["and", 29, 0], ["ltu", 30, 26], ["sub", 1, 31], ["and", 32, 30], ["shl", 28, 32], ["and", 34, 12], ["xor", 33, 35]], "wrong": [0, 0]}
+{"task": "main174b-17", "arms": ["learn"], "prog": [["add", 3, 0], ["xor", 0, 28], ["and", 0, 29], ["ltu", 30, 12], ["sub", 1, 31], ["and", 30, 32], ["shl", 7, 32], ["and", 12, 34], ["or", 35, 33]], "wrong": [0, 0]}
+{"task": "main174b-17", "arms": ["once"], "prog": [["xor", 0, 3], ["add", 28, 2], ["and", 29, 0], ["ltu", 30, 12], ["sub", 1, 31], ["and", 32, 30], ["shr", 12, 32], ["add", 33, 34]], "wrong": [0, 0]}
+{"task": "main174b-20", "arms": ["random"], "prog": [["xor", 0, 3], ["add", 24, 2], ["and", 25, 0], ["and", 26, 10], ["and", 20, 22], ["xor", 28, 27]], "wrong": [1, 64471]}
+{"task": "main174b-20", "arms": ["edges"], "prog": [["eq", 8, 0], ["add", 0, 24], ["xor", 25, 3], ["add", 2, 26], ["and", 27, 10], ["and", 25, 28], ["and", 22, 20], ["or", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-20", "arms": ["million", "corner"], "prog": [["eq", 0, 8], ["add", 0, 24], ["xor", 25, 3], ["add", 26, 2], ["and", 27, 10], ["and", 25, 28], ["and", 22, 20], ["or", 30, 29]], "wrong": [0, 0]}
+{"task": "main174b-20", "arms": ["learn"], "prog": [["eq", 8, 0], ["sub", 1, 24], ["xor", 25, 0], ["xor", 3, 26], ["add", 2, 27], ["and", 10, 28], ["and", 29, 26], ["xor", 3, 10], ["and", 11, 31], ["xor", 32, 30]], "wrong": [0, 0]}
+{"task": "main174b-20", "arms": ["once"], "prog": [["eq", 0, 8], ["add", 0, 24], ["sub", 3, 0], ["add", 26, 2], ["and", 10, 27], ["and", 28, 25], ["and", 20, 22], ["xor", 29, 30]], "wrong": [0, 0]}
+{"task": "main174b-23", "arms": ["random"], "prog": [["lts", 5, 0], ["sub", 1, 16], ["sar", 9, 17], ["add", 18, 16]], "wrong": [32, 0]}
+{"task": "main174b-23", "arms": ["edges", "learn"], "prog": [["lts", 1, 0], ["lts", 0, 16], ["sub", 16, 17], ["and", 18, 9]], "wrong": [0, 0]}
+{"task": "main174b-23", "arms": ["million", "corner"], "prog": [["lts", 3, 0], ["lts", 0, 2], ["sub", 16, 17], ["and", 18, 9]], "wrong": [0, 0]}
+{"task": "main174b-23", "arms": ["once"], "prog": [["lts", 1, 0], ["lts", 0, 16], ["sub", 16, 17], ["and", 9, 18]], "wrong": [0, 0]}
+{"task": "main174b-26", "arms": ["random"], "prog": [["add", 10, 0], ["add", 5, 24], ["sar", 25, 11], ["shl", 26, 11], ["ltu", 25, 26], ["sub", 1, 27], ["sub", 1, 28], ["and", 30, 29], ["shl", 27, 30], ["xor", 32, 31]], "wrong": [217, 209]}
+{"task": "main174b-26", "arms": ["edges", "million", "corner"], "prog": [["eq", 0, 8], ["sub", 1, 24], ["and", 25, 15], ["sar", 0, 26], ["add", 26, 27], ["add", 10, 28], ["ltu", 29, 28], ["sub", 1, 30], ["xor", 3, 31], ["add", 29, 5], ["sar", 33, 11], ["shl", 34, 11], ["lts", 29, 10], ["sub", 1, 35], ["sub", 1, 36], ["and", 37, 38], ["xor", 38, 32], ["and", 35, 40], ["add", 39, 41]], "wrong": [0, 0]}
+{"task": "main174b-26", "arms": ["learn", "once"], "prog": [["eq", 0, 8], ["sub", 1, 24], ["and", 9, 25], ["sub", 3, 25], ["and", 27, 0], ["or", 26, 28], ["add", 10, 29], ["ltu", 20, 28], ["sub", 1, 31], ["or", 32, 30], ["add", 33, 5], ["sar", 34, 11], ["shl", 35, 11], ["lts", 36, 1], ["sub", 1, 36], ["sub", 32, 37], ["and", 38, 39], ["sub", 27, 39], ["and", 36, 41], ["or", 40, 42]], "wrong": [0, 0]}
+{"task": "main174b-29", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["and", 8, 0], ["or", 20, 9], ["sub", 3, 21], ["add", 2, 22], ["and", 23, 21]], "wrong": [0, 0]}
+{"task": "main174b-32", "arms": ["random"], "prog": [["shr", 0, 5], ["sub", 1, 24], ["and", 8, 25], ["shr", 0, 25], ["ltu", 27, 9], ["sub", 25, 28], ["and", 27, 29], ["shr", 9, 29], ["xor", 30, 31], ["or", 26, 32]], "wrong": [43965, 0]}
+{"task": "main174b-32", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 1, 24], ["and", 8, 25], ["xor", 25, 3], ["and", 0, 27], ["add", 26, 28], ["ltu", 28, 9], ["sub", 1, 30], ["and", 31, 29], ["xor", 3, 31], ["and", 9, 33], ["or", 34, 32], ["eq", 10, 32], ["sub", 1, 36], ["and", 37, 11], ["sar", 35, 37], ["add", 38, 39]], "wrong": [0, 0]}
+{"task": "main174b-32", "arms": ["million", "corner"], "prog": [["lts", 0, 8], ["sub", 1, 24], ["and", 8, 25], ["shr", 3, 25], ["and", 0, 27], ["xor", 26, 28], ["lts", 28, 9], ["sub", 1, 30], ["and", 29, 31], ["shr", 9, 31], ["xor", 33, 32], ["eq", 34, 10], ["sub", 24, 35], ["and", 11, 36], ["sub", 3, 36], ["and", 34, 38], ["add", 37, 39]], "wrong": [0, 0]}
+{"task": "main174b-32", "arms": ["learn"], "prog": [["lts", 0, 8], ["sub", 1, 24], ["and", 8, 25], ["sub", 3, 25], ["and", 0, 27], ["add", 26, 28], ["ltu", 29, 9], ["sub", 6, 30], ["and", 31, 29], ["shl", 3, 31], ["and", 33, 9], ["or", 34, 32], ["eq", 10, 29], ["sub", 1, 36], ["and", 11, 37], ["shr", 3, 37], ["and", 35, 39], ["or", 38, 40]], "wrong": [0, 0]}
+{"task": "main174b-32", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 24], ["and", 8, 25], ["xor", 3, 25], ["and", 27, 0], ["xor", 28, 26], ["lts", 29, 9], ["sub", 1, 30], ["and", 29, 31], ["xor", 31, 3], ["and", 33, 9], ["xor", 32, 34], ["eq", 29, 10], ["sub", 1, 36], ["and", 11, 37], ["xor", 37, 3], ["and", 39, 35], ["add", 38, 40]], "wrong": [0, 0]}
+{"task": "main174b-35", "arms": ["random"], "prog": [["ltu", 8, 9]], "wrong": [3, 0]}
+{"task": "main174b-35", "arms": ["edges"], "prog": [["ltu", 0, 8], ["sub", 3, 0], ["add", 21, 20], ["ltu", 12, 0], ["and", 0, 22], ["or", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-35", "arms": ["million", "corner", "once"], "prog": [["ltu", 8, 0], ["or", 0, 20], ["xor", 3, 21], ["add", 22, 2], ["and", 21, 23]], "wrong": [0, 0]}
+{"task": "main174b-35", "arms": ["learn"], "prog": [["ltu", 0, 11], ["sub", 1, 20], ["and", 0, 21], ["sub", 21, 3], ["add", 22, 23], ["add", 21, 22], ["and", 22, 25], ["sub", 24, 26]], "wrong": [0, 0]}
+{"task": "main174b-38", "arms": ["random"], "prog": [["add", 0, 8], ["and", 9, 36], ["or", 37, 10], ["and", 38, 13], ["xor", 14, 13], ["and", 14, 40], ["add", 41, 39]], "wrong": [128, 4294967093]}
+{"task": "main174b-38", "arms": ["edges"], "prog": [["add", 0, 8], ["ltu", 36, 25], ["sub", 1, 37], ["or", 38, 36], ["and", 9, 39], ["or", 40, 10], ["and", 41, 13], ["xor", 13, 14], ["and", 14, 43], ["add", 44, 42]], "wrong": [0, 0]}
+{"task": "main174b-38", "arms": ["million", "corner"], "prog": [["add", 0, 8], ["ltu", 36, 9], ["sub", 1, 37], ["or", 36, 38], ["and", 29, 39], ["or", 40, 22], ["and", 41, 13], ["xor", 3, 13], ["and", 14, 43], ["or", 42, 44]], "wrong": [0, 0]}
+{"task": "main174b-38", "arms": ["learn"], "prog": [["add", 0, 8], ["ltu", 36, 18], ["sub", 1, 37], ["or", 38, 36], ["and", 39, 14], ["or", 21, 40], ["and", 41, 13], ["sub", 3, 13], ["and", 43, 14], ["add", 44, 42]], "wrong": [0, 0]}
+{"task": "main174b-38", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 36, 0], ["sub", 1, 37], ["or", 38, 36], ["and", 9, 39], ["xor", 22, 40], ["and", 41, 13], ["xor", 13, 3], ["and", 14, 43], ["or", 42, 44]], "wrong": [0, 0]}
+{"task": "main174b-41", "arms": ["random"], "prog": [["sub", 3, 0], ["add", 2, 23], ["and", 24, 0], ["lts", 4, 25], ["shl", 26, 10], ["add", 27, 11]], "wrong": [2097151, 2048]}
+{"task": "main174b-41", "arms": ["edges"], "prog": [["xor", 3, 0], ["add", 23, 2], ["and", 24, 0], ["sub", 25, 8], ["add", 9, 26], ["sar", 27, 10], ["shl", 28, 10], ["add", 11, 29]], "wrong": [0, 0]}
+{"task": "main174b-41", "arms": ["million", "corner"], "prog": [["xor", 0, 3], ["add", 23, 2], ["and", 24, 0], ["sub", 25, 8], ["add", 9, 26], ["sar", 27, 10], ["shl", 28, 10], ["add", 29, 11]], "wrong": [0, 0]}
+{"task": "main174b-41", "arms": ["learn"], "prog": [["xor", 3, 0], ["add", 2, 23], ["and", 24, 0], ["sub", 25, 4], ["add", 26, 15], ["sar", 27, 10], ["shl", 28, 10], ["add", 29, 11]], "wrong": [0, 0]}
+{"task": "main174b-41", "arms": ["once"], "prog": [["xor", 3, 0], ["add", 23, 2], ["and", 24, 0], ["sub", 25, 4], ["add", 15, 26], ["shr", 27, 10], ["shl", 28, 10], ["add", 11, 29]], "wrong": [0, 0]}
+{"task": "main174b-44", "arms": ["random"], "prog": [["shr", 12, 1]], "wrong": [0, 0]}
+{"task": "main174b-44", "arms": ["edges", "once"], "prog": [["add", 12, 1]], "wrong": [0, 0]}
+{"task": "main174b-44", "arms": ["million", "corner"], "prog": [["or", 12, 2]], "wrong": [0, 0]}
+{"task": "main174b-44", "arms": ["learn"], "prog": [["and", 3, 12]], "wrong": [0, 0]}
+{"task": "main174b-47", "arms": ["random"], "prog": [["add", 11, 12]], "wrong": [197, 0]}
+{"task": "main174b-47", "arms": ["edges"], "prog": [["eq", 0, 9], ["ltu", 0, 11], ["sub", 28, 29], ["and", 0, 30], ["shr", 11, 30], ["xor", 31, 32], ["add", 12, 33]], "wrong": [0, 0]}
+{"task": "main174b-47", "arms": ["million", "corner"], "prog": [["eq", 0, 9], ["ltu", 0, 22], ["sub", 28, 29], ["and", 30, 0], ["shr", 11, 30], ["add", 32, 31], ["add", 12, 33]], "wrong": [0, 0]}
+{"task": "main174b-47", "arms": ["learn"], "prog": [["eq", 0, 9], ["sub", 1, 28], ["xor", 29, 0], ["ltu", 30, 11], ["sub", 1, 31], ["and", 30, 32], ["sub", 7, 32], ["and", 11, 34], ["xor", 33, 35], ["add", 12, 36]], "wrong": [0, 0]}
+{"task": "main174b-47", "arms": ["once"], "prog": [["eq", 0, 9], ["ltu", 0, 11], ["sub", 28, 29], ["and", 30, 0], ["shr", 3, 30], ["and", 32, 11], ["add", 31, 33], ["add", 34, 12]], "wrong": [0, 0]}
+{"task": "main174b-50", "arms": ["random"], "prog": [["sar", 0, 9], ["or", 24, 2]], "wrong": [173, 2147483475]}
+{"task": "main174b-50", "arms": ["edges"], "prog": [["add", 16, 0], ["lts", 24, 16], ["sub", 1, 25], ["or", 26, 2]], "wrong": [111, 2147483475]}
+{"task": "main174b-50", "arms": ["million"], "prog": [["add", 0, 5], ["lts", 24, 5], ["sub", 1, 25], ["or", 2, 26]], "wrong": [142, 2147483475]}
+{"task": "main174b-50", "arms": ["learn"], "prog": [["add", 0, 8], ["lts", 24, 8], ["sub", 1, 25], ["or", 26, 2]], "wrong": [0, 0]}
+{"task": "main174b-50", "arms": ["corner"], "prog": [["add", 8, 0], ["lts", 24, 8], ["sub", 1, 25], ["or", 2, 26]], "wrong": [0, 0]}
+{"task": "main174b-50", "arms": ["once"], "prog": [["add", 0, 8], ["or", 0, 24], ["sar", 25, 3], ["or", 26, 2]], "wrong": [0, 0]}
+{"task": "main174b-53", "arms": ["random", "edges", "once"], "prog": [["add", 2, 28]], "wrong": [0, 0]}
+{"task": "main174b-53", "arms": ["million", "learn", "corner"], "prog": [["or", 13, 16]], "wrong": [0, 0]}
+{"task": "main174b-56", "arms": ["random"], "prog": [["add", 10, 25]], "wrong": [2097152, 0]}
+{"task": "main174b-56", "arms": ["edges"], "prog": [["sub", 3, 0], ["add", 28, 2], ["and", 29, 0], ["add", 30, 10], ["sar", 31, 11], ["shl", 32, 11], ["or", 12, 33]], "wrong": [0, 0]}
+{"task": "main174b-56", "arms": ["million", "corner"], "prog": [["sub", 3, 0], ["add", 28, 2], ["and", 0, 29], ["add", 30, 10], ["shr", 31, 11], ["shl", 32, 11], ["add", 33, 12]], "wrong": [0, 0]}
+{"task": "main174b-56", "arms": ["learn", "once"], "prog": [["sub", 3, 0], ["add", 2, 28], ["and", 0, 29], ["add", 10, 30], ["shr", 31, 11], ["shl", 32, 11], ["or", 33, 12]], "wrong": [0, 0]}
+{"task": "main174b-59", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["sub", 1, 30], ["or", 27, 32]], "wrong": [0, 0]}
+{"task": "main174b-62", "arms": ["random"], "prog": [["add", 0, 8], ["ltu", 23, 0], ["sub", 1, 24], ["sar", 23, 25], ["and", 26, 11], ["sub", 26, 27]], "wrong": [14665511, 0]}
+{"task": "main174b-62", "arms": ["edges"], "prog": [["add", 8, 0], ["ltu", 23, 0], ["sub", 1, 24], ["add", 9, 23], ["shr", 26, 25], ["and", 11, 27], ["xor", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-62", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["ltu", 23, 0], ["sub", 1, 24], ["add", 9, 23], ["shr", 26, 25], ["and", 11, 27], ["sub", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-62", "arms": ["learn"], "prog": [["add", 0, 12], ["ltu", 23, 0], ["sub", 1, 24], ["or", 25, 23], ["add", 4, 26], ["and", 11, 27], ["xor", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-62", "arms": ["once"], "prog": [["add", 8, 0], ["ltu", 23, 0], ["sub", 1, 24], ["or", 25, 23], ["add", 9, 26], ["and", 11, 27], ["xor", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-65", "arms": ["random"], "prog": [["lts", 0, 18], ["sub", 1, 28], ["and", 29, 8], ["or", 0, 29], ["add", 31, 30], ["or", 30, 32]], "wrong": [11394, 0]}
+{"task": "main174b-65", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 1, 28], ["and", 8, 29], ["xor", 3, 29], ["and", 31, 0], ["or", 32, 30]], "wrong": [0, 0]}
+{"task": "main174b-65", "arms": ["million", "corner"], "prog": [["lts", 0, 8], ["sub", 1, 28], ["and", 8, 29], ["xor", 3, 29], ["and", 0, 31], ["add", 32, 30]], "wrong": [0, 0]}
+{"task": "main174b-65", "arms": ["learn"], "prog": [["lts", 0, 13], ["sub", 1, 28], ["and", 8, 29], ["shr", 0, 29], ["or", 30, 31]], "wrong": [0, 0]}
+{"task": "main174b-65", "arms": ["once"], "prog": [["lts", 0, 8], ["sub", 1, 28], ["and", 8, 29], ["xor", 29, 3], ["and", 0, 31], ["or", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-68", "arms": ["random"], "prog": [["lts", 2, 0], ["sub", 1, 16], ["xor", 0, 17], ["sub", 17, 18]], "wrong": [3, 1]}
+{"task": "main174b-68", "arms": ["edges"], "prog": [["lts", 0, 1], ["sub", 1, 16], ["xor", 0, 17], ["sub", 18, 17], ["eq", 8, 19], ["sub", 1, 20], ["sar", 19, 21], ["and", 15, 21], ["or", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-68", "arms": ["million", "corner"], "prog": [["lts", 0, 1], ["sub", 1, 16], ["xor", 17, 0], ["sub", 18, 17], ["eq", 8, 19], ["sub", 1, 20], ["sar", 19, 21], ["and", 21, 15], ["add", 23, 22]], "wrong": [0, 0]}
+{"task": "main174b-68", "arms": ["learn"], "prog": [["lts", 1, 0], ["sub", 6, 16], ["xor", 17, 0], ["sub", 17, 18], ["eq", 19, 8], ["sub", 1, 20], ["sub", 3, 21], ["and", 19, 22], ["and", 15, 21], ["add", 23, 24]], "wrong": [0, 0]}
+{"task": "main174b-68", "arms": ["once"], "prog": [["lts", 0, 2], ["sub", 1, 16], ["xor", 17, 0], ["add", 16, 18], ["eq", 19, 8], ["sub", 1, 20], ["and", 9, 21], ["shr", 19, 21], ["sub", 23, 22]], "wrong": [0, 0]}
+{"task": "main174b-71", "arms": ["random"], "prog": [["lts", 2, 10]], "wrong": [1, 0]}
+{"task": "main174b-71", "arms": ["edges", "million", "learn", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-74", "arms": ["random"], "prog": [["add", 0, 12], ["sar", 24, 9], ["shl", 25, 9], ["ltu", 7, 24], ["sub", 1, 26], ["sub", 1, 27], ["and", 28, 29], ["shl", 26, 29], ["xor", 31, 30]], "wrong": [2097152, 0]}
+{"task": "main174b-74", "arms": ["edges"], "prog": [["add", 8, 0], ["sar", 24, 9], ["shl", 25, 9], ["lts", 26, 2], ["sub", 1, 26], ["sub", 1, 27], ["and", 28, 29], ["shl", 26, 29], ["or", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-74", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["sar", 24, 9], ["shl", 25, 9], ["ltu", 26, 25], ["sub", 6, 27], ["add", 26, 28], ["xor", 28, 29]], "wrong": [0, 0]}
+{"task": "main174b-74", "arms": ["learn"], "prog": [["add", 0, 8], ["sar", 24, 9], ["shl", 25, 9], ["ltu", 23, 25], ["sub", 1, 26], ["sub", 1, 27], ["and", 29, 28], ["shl", 26, 29], ["xor", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-74", "arms": ["once"], "prog": [["add", 8, 0], ["sar", 24, 9], ["shl", 25, 9], ["ltu", 23, 25], ["sub", 1, 26], ["sub", 1, 27], ["and", 29, 28], ["shl", 26, 29], ["or", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-77", "arms": ["random"], "prog": [["or", 17, 17]], "wrong": [1, 0]}
+{"task": "main174b-77", "arms": ["edges", "million", "corner"], "prog": [["ltu", 1, 0], ["add", 20, 10]], "wrong": [0, 0]}
+{"task": "main174b-77", "arms": ["learn", "once"], "prog": [["ltu", 1, 0], ["add", 10, 20]], "wrong": [0, 0]}
+{"task": "main174b-80", "arms": ["random"], "prog": [["and", 8, 13]], "wrong": [7764, 0]}
+{"task": "main174b-80", "arms": ["edges"], "prog": [["ltu", 0, 13], ["sub", 1, 28], ["and", 0, 29], ["shr", 8, 29], ["or", 30, 31]], "wrong": [0, 0]}
+{"task": "main174b-80", "arms": ["million", "corner"], "prog": [["ltu", 0, 13], ["sub", 1, 28], ["and", 29, 0], ["shr", 7, 29], ["and", 31, 8], ["add", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-80", "arms": ["learn"], "prog": [["ltu", 0, 13], ["sub", 1, 28], ["and", 0, 29], ["shr", 8, 29], ["or", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-80", "arms": ["once"], "prog": [["ltu", 0, 8], ["sub", 1, 28], ["and", 0, 29], ["shr", 3, 29], ["and", 31, 8], ["add", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-83", "arms": ["random", "edges", "once"], "prog": [["or", 10, 10]], "wrong": [0, 0]}
+{"task": "main174b-83", "arms": ["million", "learn", "corner"], "prog": [["and", 10, 17]], "wrong": [0, 0]}
+{"task": "main174b-86", "arms": ["random", "edges", "once"], "prog": [["ltu", 19, 6]], "wrong": [0, 0]}
+{"task": "main174b-86", "arms": ["million", "learn", "corner"], "prog": [["add", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-89", "arms": ["random"], "prog": [["sub", 3, 8], ["and", 0, 28], ["lts", 29, 28], ["sub", 1, 30], ["xor", 29, 31], ["add", 30, 32]], "wrong": [128, 4294967168]}
+{"task": "main174b-89", "arms": ["edges"], "prog": [["sub", 3, 8], ["and", 28, 0], ["lts", 29, 13], ["sub", 1, 30], ["xor", 29, 31], ["add", 30, 32]], "wrong": [0, 0]}
+{"task": "main174b-89", "arms": ["million", "learn", "corner"], "prog": [["and", 0, 8], ["xor", 28, 0], ["lts", 29, 22], ["sub", 1, 29], ["sub", 1, 30], ["and", 32, 31], ["shl", 29, 32], ["add", 34, 33]], "wrong": [0, 0]}
+{"task": "main174b-89", "arms": ["once"], "prog": [["xor", 8, 3], ["and", 0, 28], ["sar", 29, 3], ["add", 30, 29], ["xor", 31, 30]], "wrong": [0, 0]}
+{"task": "main174b-92", "arms": ["random"], "prog": [["shl", 6, 14]], "wrong": [8388606, 512]}
+{"task": "main174b-92", "arms": ["edges", "learn"], "prog": [["xor", 3, 0], ["add", 2, 16], ["and", 0, 17], ["xor", 7, 9], ["and", 19, 18]], "wrong": [0, 0]}
+{"task": "main174b-92", "arms": ["million", "corner"], "prog": [["xor", 0, 3], ["add", 16, 2], ["and", 17, 0], ["xor", 9, 7], ["and", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-92", "arms": ["once"], "prog": [["sub", 6, 0], ["xor", 7, 9], ["and", 17, 0], ["and", 16, 18]], "wrong": [0, 0]}
+{"task": "main174b-95", "arms": ["random", "edges", "once"], "prog": [["and", 7, 8]], "wrong": [0, 0]}
+{"task": "main174b-95", "arms": ["million", "learn", "corner"], "prog": [["and", 9, 8]], "wrong": [0, 0]}
+{"task": "main174b-98", "arms": ["random", "edges", "once"], "prog": [["lts", 8, 1]], "wrong": [0, 0]}
+{"task": "main174b-98", "arms": ["million", "learn", "corner"], "prog": [["lts", 10, 16]], "wrong": [0, 0]}
+{"task": "main174b-101", "arms": ["random"], "prog": [["lts", 0, 21], ["sub", 1, 23], ["and", 9, 0], ["xor", 25, 0], ["shl", 26, 24], ["add", 27, 11], ["and", 24, 15], ["add", 29, 28]], "wrong": [33990, 16]}
+{"task": "main174b-101", "arms": ["edges"], "prog": [["lts", 0, 12], ["sub", 1, 23], ["and", 24, 5], ["and", 9, 0], ["xor", 0, 26], ["sar", 27, 25], ["add", 28, 11], ["or", 29, 25]], "wrong": [0, 0]}
+{"task": "main174b-101", "arms": ["million", "corner"], "prog": [["lts", 0, 13], ["sub", 1, 23], ["and", 12, 24], ["shr", 0, 24], ["and", 9, 26], ["sub", 26, 27], ["add", 11, 28], ["or", 25, 29]], "wrong": [0, 0]}
+{"task": "main174b-101", "arms": ["learn"], "prog": [["lts", 0, 8], ["sub", 1, 23], ["and", 24, 15], ["shr", 0, 24], ["add", 25, 26], ["and", 27, 9], ["xor", 27, 28], ["add", 29, 11]], "wrong": [0, 0]}
+{"task": "main174b-101", "arms": ["once"], "prog": [["lts", 0, 12], ["sub", 1, 23], ["and", 24, 8], ["shr", 0, 24], ["or", 25, 26], ["and", 27, 9], ["sub", 27, 28], ["add", 29, 11]], "wrong": [0, 0]}
+{"task": "main174b-104", "arms": ["random", "edges", "once"], "prog": [["lts", 6, 7]], "wrong": [0, 0]}
+{"task": "main174b-104", "arms": ["million", "learn", "corner"], "prog": [["and", 12, 2]], "wrong": [0, 0]}
+{"task": "main174b-107", "arms": ["random"], "prog": [["add", 0, 8], ["shr", 28, 5], ["sub", 1, 29], ["and", 9, 30], ["shl", 28, 31], ["add", 31, 32], ["and", 33, 10], ["xor", 33, 34], ["and", 35, 22], ["and", 25, 24], ["add", 36, 37]], "wrong": [25856, 0]}
+{"task": "main174b-107", "arms": ["edges"], "prog": [["add", 8, 0], ["lts", 28, 9], ["sub", 1, 29], ["and", 9, 30], ["shl", 28, 30], ["xor", 32, 31], ["and", 33, 14], ["xor", 33, 34], ["and", 22, 35], ["and", 24, 12], ["or", 37, 36]], "wrong": [0, 0]}
+{"task": "main174b-107", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["lts", 28, 9], ["sub", 1, 29], ["and", 9, 30], ["shl", 28, 30], ["xor", 32, 31], ["and", 14, 33], ["xor", 33, 34], ["and", 22, 35], ["and", 12, 24], ["or", 37, 36]], "wrong": [0, 0]}
+{"task": "main174b-107", "arms": ["learn"], "prog": [["add", 8, 0], ["lts", 28, 9], ["sub", 1, 29], ["and", 30, 9], ["shl", 28, 31], ["add", 31, 32], ["and", 14, 33], ["xor", 33, 34], ["and", 35, 23], ["sub", 30, 22], ["and", 37, 12], ["add", 36, 38]], "wrong": [0, 0]}
+{"task": "main174b-107", "arms": ["once"], "prog": [["add", 0, 8], ["lts", 28, 9], ["sub", 6, 29], ["and", 17, 30], ["sar", 28, 30], ["add", 32, 31], ["and", 10, 33], ["xor", 34, 33], ["and", 35, 23], ["and", 12, 24], ["or", 37, 36]], "wrong": [0, 0]}
+{"task": "main174b-110", "arms": ["random"], "prog": [["sub", 3, 0], ["add", 20, 2], ["and", 21, 0], ["and", 22, 14], ["xor", 9, 3], ["and", 10, 24], ["or", 25, 23]], "wrong": [1, 2147483648]}
+{"task": "main174b-110", "arms": ["edges", "once"], "prog": [["xor", 3, 0], ["add", 2, 20], ["and", 0, 21], ["lts", 22, 17], ["sub", 22, 23], ["and", 24, 8], ["or", 22, 25], ["and", 26, 9], ["xor", 9, 3], ["and", 10, 28], ["or", 27, 29]], "wrong": [0, 0]}
+{"task": "main174b-110", "arms": ["million", "corner"], "prog": [["sub", 3, 0], ["add", 20, 2], ["and", 0, 21], ["lts", 22, 18], ["sub", 22, 23], ["and", 24, 8], ["or", 25, 22], ["and", 9, 26], ["sub", 3, 9], ["and", 10, 28], ["xor", 27, 29]], "wrong": [0, 0]}
+{"task": "main174b-110", "arms": ["learn"], "prog": [["xor", 3, 0], ["add", 20, 2], ["and", 0, 21], ["lts", 22, 1], ["sub", 22, 23], ["and", 24, 8], ["or", 25, 22], ["and", 9, 26], ["sub", 3, 9], ["and", 28, 10], ["or", 29, 27]], "wrong": [0, 0]}
+{"task": "main174b-113", "arms": ["random"], "prog": [["lts", 5, 0], ["sub", 1, 16], ["xor", 17, 0], ["sub", 17, 18]], "wrong": [33, 1]}
+{"task": "main174b-113", "arms": ["edges"], "prog": [["lts", 0, 2], ["sub", 1, 0], ["sub", 1, 16], ["and", 18, 17], ["xor", 0, 18], ["and", 20, 0], ["xor", 21, 19], ["eq", 22, 8], ["sub", 1, 23], ["sar", 22, 24], ["and", 15, 24], ["add", 26, 25]], "wrong": [0, 0]}
+{"task": "main174b-113", "arms": ["million", "corner"], "prog": [["lts", 0, 2], ["sub", 1, 0], ["sub", 1, 16], ["and", 18, 17], ["sub", 3, 18], ["and", 0, 20], ["or", 19, 21], ["eq", 22, 8], ["sub", 1, 23], ["sar", 22, 24], ["and", 24, 15], ["or", 26, 25]], "wrong": [0, 0]}
+{"task": "main174b-113", "arms": ["learn"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 16], ["and", 18, 17], ["xor", 0, 18], ["and", 20, 0], ["add", 21, 19], ["eq", 22, 8], ["add", 9, 22], ["sub", 1, 23], ["xor", 25, 3], ["and", 26, 24], ["add", 15, 27]], "wrong": [0, 0]}
+{"task": "main174b-113", "arms": ["once"], "prog": [["lts", 0, 1], ["sub", 1, 0], ["sub", 1, 16], ["and", 18, 17], ["xor", 18, 3], ["and", 0, 20], ["xor", 21, 19], ["eq", 22, 8], ["sub", 1, 23], ["and", 9, 24], ["shr", 22, 24], ["sub", 25, 26], ["sub", 1, 27]], "wrong": [0, 0]}
+{"task": "main174b-116", "arms": ["random"], "prog": [["add", 0, 13], ["sar", 24, 9], ["shl", 25, 9], ["and", 26, 10], ["and", 11, 20], ["and", 8, 20], ["xor", 28, 29], ["or", 27, 30]], "wrong": [1048576, 4033]}
+{"task": "main174b-116", "arms": ["edges"], "prog": [["add", 0, 8], ["sar", 24, 9], ["shl", 25, 9], ["and", 26, 10], ["and", 11, 20], ["and", 8, 20], ["xor", 28, 29], ["or", 27, 30]], "wrong": [0, 0]}
+{"task": "main174b-116", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["shr", 24, 9], ["shl", 25, 9], ["and", 10, 26], ["and", 20, 11], ["and", 20, 8], ["sub", 28, 29], ["or", 30, 27]], "wrong": [0, 0]}
+{"task": "main174b-116", "arms": ["learn"], "prog": [["add", 0, 8], ["and", 10, 24], ["and", 11, 20], ["or", 26, 25], ["and", 27, 8], ["sub", 27, 28]], "wrong": [0, 0]}
+{"task": "main174b-116", "arms": ["once"], "prog": [["add", 8, 0], ["sar", 24, 9], ["shl", 25, 9], ["and", 26, 10], ["and", 11, 20], ["and", 20, 8], ["sub", 28, 29], ["or", 30, 27]], "wrong": [0, 0]}
+{"task": "main174b-119", "arms": ["random", "edges", "once"], "prog": [["add", 9, 8]], "wrong": [0, 0]}
+{"task": "main174b-119", "arms": ["million", "learn", "corner"], "prog": [["add", 8, 9]], "wrong": [0, 0]}
+{"task": "main174b-122", "arms": ["random"], "prog": [["xor", 0, 3], ["add", 20, 2], ["and", 0, 21]], "wrong": [262143, 16384]}
+{"task": "main174b-122", "arms": ["edges"], "prog": [["xor", 3, 0], ["add", 2, 20], ["and", 0, 21], ["ltu", 22, 15], ["sub", 1, 23], ["and", 24, 22], ["sar", 9, 24], ["or", 25, 26]], "wrong": [0, 0]}
+{"task": "main174b-122", "arms": ["million", "corner"], "prog": [["sub", 3, 0], ["add", 2, 20], ["and", 21, 0], ["ltu", 22, 9], ["sub", 1, 23], ["and", 22, 24], ["sar", 9, 24], ["or", 26, 25]], "wrong": [0, 0]}
+{"task": "main174b-122", "arms": ["learn"], "prog": [["sub", 3, 0], ["add", 2, 20], ["and", 0, 21], ["ltu", 22, 9], ["sub", 1, 23], ["and", 22, 24], ["sar", 9, 24], ["add", 26, 25]], "wrong": [0, 0]}
+{"task": "main174b-122", "arms": ["once"], "prog": [["xor", 3, 0], ["add", 20, 2], ["and", 21, 0], ["ltu", 22, 9], ["sub", 1, 23], ["and", 22, 24], ["shl", 20, 24], ["and", 9, 26], ["add", 27, 25]], "wrong": [0, 0]}
+{"task": "main174b-125", "arms": ["random"], "prog": [["and", 24, 26]], "wrong": [32616, 0]}
+{"task": "main174b-125", "arms": ["edges"], "prog": [["add", 8, 0], ["and", 15, 27], ["ltu", 27, 12], ["sub", 29, 2], ["and", 16, 30], ["add", 28, 31], ["sub", 2, 32], ["and", 33, 32]], "wrong": [4, 32605]}
+{"task": "main174b-125", "arms": ["million"], "prog": [["add", 0, 8], ["shl", 7, 25], ["and", 28, 27], ["ltu", 27, 12], ["shr", 28, 30], ["xor", 3, 31], ["and", 12, 32], ["or", 33, 29], ["sub", 30, 34], ["and", 34, 35]], "wrong": [4, 32605]}
+{"task": "main174b-125", "arms": ["learn"], "prog": [["add", 8, 0], ["sar", 27, 25], ["shl", 28, 9], ["ltu", 29, 25], ["sar", 16, 30], ["xor", 31, 29], ["sub", 4, 32], ["and", 32, 33]], "wrong": [0, 0]}
+{"task": "main174b-125", "arms": ["corner"], "prog": [["add", 8, 0], ["shl", 7, 25], ["and", 27, 28], ["ltu", 29, 12], ["sub", 6, 30], ["xor", 11, 31], ["and", 22, 32], ["sub", 29, 33], ["sub", 30, 34], ["and", 35, 34]], "wrong": [0, 0]}
+{"task": "main174b-125", "arms": ["once"], "prog": [["add", 8, 0], ["and", 15, 27], ["ltu", 28, 12], ["shl", 16, 29], ["add", 28, 16], ["xor", 3, 31], ["add", 30, 32], ["and", 33, 31]], "wrong": [0, 0]}
+{"task": "main174b-128", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["add", 0, 8], ["and", 10, 31], ["and", 11, 22], ["or", 33, 32], ["and", 12, 34], ["xor", 34, 35]], "wrong": [0, 0]}
+{"task": "main174b-131", "arms": ["random", "edges", "once"], "prog": [["ltu", 2, 11]], "wrong": [0, 0]}
+{"task": "main174b-131", "arms": ["million", "learn", "corner"], "prog": [["ltu", 4, 11]], "wrong": [0, 0]}
+{"task": "main174b-134", "arms": ["random"], "prog": [["or", 12, 12]], "wrong": [1024, 0]}
+{"task": "main174b-134", "arms": ["edges"], "prog": [["add", 0, 8], ["shr", 28, 9], ["eq", 29, 1], ["add", 3, 30], ["and", 31, 12]], "wrong": [0, 0]}
+{"task": "main174b-134", "arms": ["million", "corner"], "prog": [["add", 0, 8], ["ltu", 28, 13], ["sar", 20, 29], ["sar", 12, 30]], "wrong": [0, 0]}
+{"task": "main174b-134", "arms": ["learn"], "prog": [["add", 8, 0], ["shr", 28, 9], ["shl", 29, 9], ["ltu", 12, 30], ["sub", 1, 31], ["xor", 32, 31], ["and", 33, 33], ["or", 30, 34], ["and", 35, 12], ["shl", 36, 30]], "wrong": [0, 0]}
+{"task": "main174b-134", "arms": ["once"], "prog": [["add", 8, 0], ["ltu", 28, 13], ["sub", 20, 29], ["sar", 12, 30]], "wrong": [0, 0]}
+{"task": "main174b-137", "arms": ["random"], "prog": [["sar", 0, 5], ["and", 32, 10], ["shr", 0, 32], ["or", 34, 33], ["add", 11, 35]], "wrong": [55676, 0]}
+{"task": "main174b-137", "arms": ["edges"], "prog": [["eq", 0, 8], ["sub", 1, 32], ["and", 9, 33], ["xor", 3, 33], ["and", 35, 0], ["add", 34, 36], ["lts", 37, 10], ["sub", 1, 38], ["and", 10, 39], ["xor", 39, 37], ["and", 37, 41], ["xor", 42, 40], ["add", 11, 43]], "wrong": [0, 0]}
+{"task": "main174b-137", "arms": ["million", "corner"], "prog": [["eq", 8, 0], ["sub", 1, 32], ["and", 33, 9], ["xor", 33, 3], ["and", 35, 0], ["add", 36, 34], ["lts", 37, 10], ["sub", 1, 38], ["and", 39, 10], ["xor", 37, 39], ["and", 41, 37], ["add", 40, 42], ["add", 43, 11]], "wrong": [0, 0]}
+{"task": "main174b-137", "arms": ["learn"], "prog": [["eq", 0, 8], ["sub", 1, 32], ["and", 33, 9], ["shr", 0, 33], ["and", 35, 0], ["add", 36, 34], ["lts", 37, 10], ["sub", 1, 38], ["and", 39, 10], ["xor", 39, 3], ["and", 41, 37], ["add", 40, 42], ["add", 11, 43]], "wrong": [0, 0]}
+{"task": "main174b-137", "arms": ["once"], "prog": [["eq", 0, 8], ["sub", 1, 32], ["and", 33, 9], ["xor", 3, 33], ["and", 35, 0], ["or", 34, 36], ["lts", 37, 10], ["sub", 1, 38], ["and", 39, 10], ["xor", 39, 3], ["and", 37, 41], ["xor", 42, 40], ["add", 11, 43]], "wrong": [0, 0]}
+{"task": "main174b-140", "arms": ["random", "edges", "once"], "prog": [["and", 23, 0], ["and", 24, 10], ["xor", 7, 10], ["and", 11, 26], ["or", 25, 27], ["sub", 6, 28]], "wrong": [0, 0]}
+{"task": "main174b-140", "arms": ["million", "learn", "corner"], "prog": [["and", 23, 0], ["and", 24, 10], ["xor", 10, 11], ["and", 11, 26], ["or", 27, 25], ["sub", 1, 28]], "wrong": [0, 0]}
+{"task": "main174b-143", "arms": ["random"], "prog": [["ltu", 22, 11]], "wrong": [1, 0]}
+{"task": "main174b-143", "arms": ["edges", "million", "corner"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-143", "arms": ["learn"], "prog": [["ltu", 0, 2], ["sub", 2, 24]], "wrong": [0, 0]}
+{"task": "main174b-143", "arms": ["once"], "prog": [["and", 2, 0], ["and", 24, 24], ["ltu", 25, 0], ["or", 26, 25]], "wrong": [0, 0]}
+{"task": "main174b-146", "arms": ["random", "learn", "once"], "prog": [["and", 24, 22]], "wrong": [0, 0]}
+{"task": "main174b-146", "arms": ["edges", "million", "corner"], "prog": [["and", 22, 23]], "wrong": [0, 0]}
+{"task": "main174b-149", "arms": ["random", "edges", "million", "corner"], "prog": [["sar", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-149", "arms": ["learn"], "prog": [["add", 2, 1]], "wrong": [0, 0]}
+{"task": "main174b-149", "arms": ["once"], "prog": [["eq", 3, 3]], "wrong": [0, 0]}
+{"task": "main174b-152", "arms": ["random"], "prog": [["add", 9, 10]], "wrong": [2, 0]}
+{"task": "main174b-152", "arms": ["edges"], "prog": [["xor", 3, 0], ["and", 7, 0], ["ltu", 16, 3], ["ltu", 17, 18], ["xor", 8, 18], ["sub", 1, 19], ["add", 20, 9], ["or", 21, 22]], "wrong": [0, 0]}
+{"task": "main174b-152", "arms": ["million", "corner"], "prog": [["and", 7, 0], ["ltu", 1, 0], ["lts", 16, 17], ["xor", 8, 17], ["sub", 1, 18], ["add", 9, 19], ["or", 20, 21]], "wrong": [0, 0]}
+{"task": "main174b-152", "arms": ["learn"], "prog": [["sub", 3, 0], ["add", 2, 16], ["and", 0, 17], ["lts", 1, 18], ["lts", 18, 12], ["or", 8, 19], ["add", 21, 9], ["sub", 1, 20], ["or", 23, 22]], "wrong": [0, 0]}
+{"task": "main174b-152", "arms": ["once"], "prog": [["and", 0, 7], ["lts", 1, 16], ["lts", 0, 16], ["ltu", 16, 18], ["sub", 1, 19], ["xor", 17, 8], ["add", 9, 21], ["or", 22, 20]], "wrong": [0, 0]}
+{"task": "main174b-155", "arms": ["random"], "prog": [["add", 0, 12], ["and", 28, 40], ["xor", 14, 15], ["and", 15, 42], ["xor", 43, 41]], "wrong": [0, 0]}
+{"task": "main174b-155", "arms": ["edges"], "prog": [["add", 0, 12], ["and", 40, 28], ["xor", 14, 3], ["and", 42, 15], ["xor", 43, 41]], "wrong": [0, 0]}
+{"task": "main174b-155", "arms": ["million", "corner"], "prog": [["add", 0, 12], ["and", 28, 40], ["xor", 14, 3], ["and", 15, 42], ["add", 43, 41]], "wrong": [0, 0]}
+{"task": "main174b-155", "arms": ["learn"], "prog": [["add", 0, 12], ["and", 28, 40], ["xor", 15, 14], ["and", 42, 15], ["xor", 41, 43]], "wrong": [0, 0]}
+{"task": "main174b-155", "arms": ["once"], "prog": [["add", 0, 12], ["and", 28, 40], ["xor", 15, 14], ["and", 42, 30], ["xor", 43, 41]], "wrong": [0, 0]}
+{"task": "main174b-158", "arms": ["random", "edges", "once"], "prog": [["lts", 1, 7]], "wrong": [0, 0]}
+{"task": "main174b-158", "arms": ["million", "learn", "corner"], "prog": [["lts", 1, 11]], "wrong": [0, 0]}
+{"task": "main174b-161", "arms": ["random"], "prog": [["lts", 2, 8]], "wrong": [2, 0]}
+{"task": "main174b-161", "arms": ["edges"], "prog": [["xor", 0, 3], ["and", 7, 0], ["lts", 16, 7], ["lts", 17, 2], ["sub", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-161", "arms": ["million", "corner"], "prog": [["xor", 0, 3], ["and", 0, 7], ["lts", 16, 7], ["lts", 17, 2], ["sub", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-161", "arms": ["learn"], "prog": [["xor", 0, 3], ["add", 16, 2], ["and", 0, 17], ["lts", 18, 1], ["lts", 1, 18], ["sub", 20, 19]], "wrong": [0, 0]}
+{"task": "main174b-161", "arms": ["once"], "prog": [["sub", 1, 0], ["and", 0, 16], ["lts", 1, 17], ["lts", 17, 18], ["sub", 18, 19]], "wrong": [0, 0]}
+{"task": "main174b-164", "arms": ["random"], "prog": [["sub", 2, 1]], "wrong": [1, 0]}
+{"task": "main174b-164", "arms": ["edges", "million", "learn", "corner", "once"], "prog": [["ltu", 1, 0]], "wrong": [0, 0]}
+{"task": "main174b-167", "arms": ["random"], "prog": [["and", 8, 0], ["xor", 8, 3], ["and", 33, 9], ["add", 34, 32], ["lts", 32, 4], ["sub", 1, 36], ["and", 10, 37], ["xor", 35, 37], ["and", 39, 35], ["xor", 38, 40], ["add", 13, 41]], "wrong": [262144, 0]}
+{"task": "main174b-167", "arms": ["edges"], "prog": [["and", 8, 0], ["xor", 8, 3], ["and", 33, 9], ["add", 34, 32], ["lts", 35, 4], ["sub", 1, 36], ["and", 10, 37], ["xor", 35, 37], ["and", 39, 35], ["xor", 38, 40], ["add", 13, 41]], "wrong": [0, 0]}
+{"task": "main174b-167", "arms": ["million", "corner"], "prog": [["and", 0, 8], ["xor", 3, 8], ["and", 9, 33], ["add", 32, 34], ["sar", 32, 33], ["and", 10, 36], ["xor", 35, 36], ["and", 38, 35], ["add", 37, 39], ["add", 13, 40]], "wrong": [0, 0]}
+{"task": "main174b-167", "arms": ["learn"], "prog": [["and", 0, 8], ["xor", 8, 9], ["and", 33, 9], ["or", 32, 34], ["sar", 35, 7], ["and", 10, 36], ["xor", 36, 3], ["and", 35, 38], ["or", 37, 39], ["add", 13, 40]], "wrong": [0, 0]}
+{"task": "main174b-167", "arms": ["once"], "prog": [["and", 0, 14], ["xor", 3, 8], ["and", 33, 9], ["or", 32, 34], ["sar", 35, 7], ["and", 36, 10], ["shl", 35, 36], ["add", 38, 37], ["add", 13, 39], ["and", 7, 40]], "wrong": [0, 0]}
+{"task": "main174b-170", "arms": ["random"], "prog": [["and", 13, 4]], "wrong": [51200, 4294916096]}
+{"task": "main174b-170", "arms": ["edges"], "prog": [["xor", 8, 0], ["ltu", 16, 15], ["shl", 2, 17]], "wrong": [42, 4294915840]}
+{"task": "main174b-170", "arms": ["million"], "prog": [["xor", 0, 5], ["ltu", 16, 15], ["sub", 17, 3]], "wrong": [42, 4294916032]}
+{"task": "main174b-170", "arms": ["learn"], "prog": [["and", 0, 8], ["xor", 16, 0], ["ltu", 17, 15], ["add", 2, 18]], "wrong": [0, 0]}
+{"task": "main174b-170", "arms": ["corner"], "prog": [["and", 0, 8], ["xor", 0, 16], ["ltu", 17, 15], ["sub", 18, 3]], "wrong": [0, 0]}
+{"task": "main174b-170", "arms": ["once"], "prog": [["and", 0, 8], ["sub", 0, 16], ["ltu", 17, 15], ["shl", 2, 18]], "wrong": [0, 0]}
+{"task": "main174b-173", "arms": ["random"], "prog": [["lts", 0, 12], ["add", 20, 10], ["or", 0, 21], ["xor", 3, 22], ["add", 23, 2], ["and", 22, 24]], "wrong": [8388630, 32]}
+{"task": "main174b-173", "arms": ["edges"], "prog": [["lts", 0, 5], ["add", 0, 10], ["or", 20, 21], ["xor", 3, 22], ["add", 23, 2], ["and", 24, 22]], "wrong": [0, 0]}
+{"task": "main174b-173", "arms": ["million", "corner"], "prog": [["lts", 0, 5], ["add", 0, 10], ["or", 21, 20], ["xor", 3, 22], ["add", 23, 2], ["and", 22, 24]], "wrong": [0, 0]}
+{"task": "main174b-173", "arms": ["learn"], "prog": [["lts", 0, 5], ["add", 10, 0], ["or", 20, 21], ["sub", 3, 22], ["add", 23, 2], ["and", 24, 22]], "wrong": [0, 0]}
+{"task": "main174b-173", "arms": ["once"], "prog": [["lts", 0, 5], ["add", 0, 10], ["or", 21, 20], ["sub", 3, 22], ["add", 2, 23], ["and", 22, 24]], "wrong": [0, 0]}
+{"task": "main174b-176", "arms": ["random"], "prog": [["lts", 9, 0], ["shl", 24, 11]], "wrong": [2058, 1]}
+{"task": "main174b-176", "arms": ["edges", "million", "corner"], "prog": [["add", 0, 8], ["sar", 24, 9], ["lts", 1, 25], ["shl", 26, 11]], "wrong": [0, 0]}
+{"task": "main174b-176", "arms": ["learn", "once"], "prog": [["add", 0, 8], ["lts", 8, 24], ["shl", 25, 11]], "wrong": [0, 0]}
+{"task": "main174b-179", "arms": ["random"], "prog": [["add", 12, 0], ["add", 24, 9], ["sub", 3, 24], ["add", 2, 26], ["and", 27, 25], ["add", 28, 11]], "wrong": [4213893, 871]}
+{"task": "main174b-179", "arms": ["edges"], "prog": [["add", 12, 0], ["ltu", 24, 0], ["sub", 1, 25], ["or", 24, 26], ["add", 15, 24], ["xor", 28, 27], ["and", 28, 29], ["add", 11, 30]], "wrong": [8389592, 870]}
+{"task": "main174b-179", "arms": ["million"], "prog": [["add", 8, 0], ["ltu", 24, 0], ["sub", 6, 25], ["sar", 24, 26], ["add", 9, 27], ["sub", 3, 27], ["add", 29, 2], ["and", 28, 30], ["add", 31, 11]], "wrong": [1024, 2147464040]}
+{"task": "main174b-179", "arms": ["learn"], "prog": [["add", 0, 8], ["ltu", 24, 0], ["sub", 1, 25], ["xor", 3, 26], ["and", 27, 24], ["add", 9, 28], ["sar", 29, 10], ["shl", 30, 10], ["sub", 25, 24], ["and", 31, 32], ["add", 11, 33], ["ltu", 34, 23], ["sub", 25, 35], ["or", 36, 34]], "wrong": [0, 0]}
+{"task": "main174b-179", "arms": ["corner"], "prog": [["add", 0, 8], ["ltu", 24, 0], ["shl", 3, 25], ["add", 24, 9], ["sar", 27, 10], ["shl", 28, 10], ["sub", 26, 29], ["add", 2, 30], ["and", 29, 31], ["add", 32, 11], ["ltu", 33, 6], ["sub", 25, 34], ["or", 35, 33]], "wrong": [0, 0]}
+{"task": "main174b-179", "arms": ["once"], "prog": [["add", 0, 8], ["ltu", 24, 0], ["sub", 1, 25], ["add", 9, 24], ["shr", 27, 10], ["shl", 28, 10], ["sub", 26, 29], ["and", 29, 30], ["add", 31, 11], ["ltu", 32, 23], ["sub", 25, 33], ["or", 34, 32]], "wrong": [0, 0]}
+{"task": "main174b-182", "arms": ["random", "edges"], "prog": [["xor", 3, 0], ["add", 2, 32], ["and", 33, 0], ["and", 34, 10], ["and", 11, 29], ["or", 36, 35], ["sub", 3, 12], ["and", 13, 38], ["or", 39, 37]], "wrong": [0, 0]}
+{"task": "main174b-182", "arms": ["million", "learn", "corner"], "prog": [["xor", 0, 7], ["add", 32, 2], ["and", 0, 33], ["and", 20, 34], ["and", 24, 27], ["add", 36, 35], ["xor", 12, 3], ["and", 13, 38], ["or", 39, 37]], "wrong": [0, 0]}
+{"task": "main174b-182", "arms": ["once"], "prog": [["xor", 3, 0], ["add", 32, 2], ["and", 0, 33], ["and", 34, 10], ["and", 29, 11], ["or", 36, 35], ["sub", 3, 12], ["and", 13, 38], ["or", 39, 37]], "wrong": [0, 0]}
+{"task": "main174b-185", "arms": ["random"], "prog": [["add", 8, 0], ["xor", 7, 28], ["add", 29, 2], ["and", 30, 28], ["and", 31, 9], ["and", 18, 10], ["add", 32, 33]], "wrong": [29, 4294967239]}
+{"task": "main174b-185", "arms": ["edges"], "prog": [["add", 8, 0], ["ltu", 28, 0], ["xor", 28, 3], ["add", 30, 2], ["and", 28, 31], ["and", 32, 20], ["and", 18, 10], ["or", 34, 29], ["or", 33, 35]], "wrong": [2490368, 967]}
+{"task": "main174b-185", "arms": ["million", "corner"], "prog": [["add", 8, 0], ["ltu", 28, 0], ["or", 29, 28], ["xor", 3, 30], ["add", 2, 31], ["and", 30, 32], ["and", 9, 33], ["and", 18, 10], ["add", 34, 35]], "wrong": [0, 0]}
+{"task": "main174b-185", "arms": ["learn"], "prog": [["add", 8, 0], ["ltu", 28, 0], ["or", 28, 29], ["xor", 3, 30], ["add", 2, 31], ["and", 32, 30], ["and", 9, 33], ["and", 10, 18], ["add", 34, 35]], "wrong": [0, 0]}
+{"task": "main174b-185", "arms": ["once"], "prog": [["add", 8, 0], ["ltu", 28, 0], ["or", 29, 28], ["sub", 3, 30], ["add", 31, 2], ["and", 30, 32], ["and", 9, 33], ["and", 18, 10], ["or", 35, 34]], "wrong": [0, 0]}
+{"task": "main174b-188", "arms": ["random"], "prog": [["add", 0, 8], ["add", 21, 9], ["add", 17, 22], ["sar", 23, 11], ["shl", 24, 11]], "wrong": [41924, 4294925369]}
+{"task": "main174b-188", "arms": ["edges", "million", "corner"], "prog": [["add", 0, 8], ["add", 14, 21], ["ltu", 22, 21], ["shl", 23, 11], ["sar", 22, 24], ["add", 25, 10], ["shr", 26, 11], ["shl", 27, 11]], "wrong": [0, 0]}
+{"task": "main174b-188", "arms": ["learn"], "prog": [["add", 0, 8], ["add", 21, 14], ["ltu", 22, 14], ["sub", 1, 23], ["or", 22, 24], ["add", 10, 25], ["shr", 26, 11], ["shl", 27, 11]], "wrong": [0, 0]}
+{"task": "main174b-188", "arms": ["once"], "prog": [["add", 8, 0], ["add", 9, 21], ["ltu", 22, 21], ["sub", 1, 23], ["sar", 22, 24], ["add", 25, 17], ["shr", 26, 11], ["shl", 27, 11]], "wrong": [0, 0]}
+{"task": "main174b-191", "arms": ["random"], "prog": [["lts", 0, 12], ["sub", 6, 20], ["add", 0, 21], ["xor", 0, 3], ["add", 23, 2], ["and", 24, 22], ["and", 9, 25], ["and", 16, 18], ["or", 26, 27]], "wrong": [1, 3013748715]}
+{"task": "main174b-191", "arms": ["edges"], "prog": [["lts", 0, 8], ["sub", 6, 20], ["add", 0, 21], ["xor", 0, 3], ["add", 23, 2], ["and", 24, 22], ["and", 9, 25], ["and", 16, 18], ["or", 26, 27]], "wrong": [0, 0]}
+{"task": "main174b-191", "arms": ["million", "corner"], "prog": [["lts", 0, 8], ["add", 0, 20], ["xor", 21, 7], ["add", 22, 2], ["and", 23, 0], ["and", 9, 24], ["and", 16, 18], ["add", 26, 25]], "wrong": [0, 0]}
+{"task": "main174b-191", "arms": ["learn"], "prog": [["lts", 0, 8], ["xor", 20, 7], ["sub", 21, 0], ["add", 22, 2], ["and", 23, 0], ["and", 9, 24], ["and", 16, 18], ["add", 25, 26]], "wrong": [0, 0]}
+{"task": "main174b-191", "arms": ["once"], "prog": [["lts", 0, 8], ["xor", 20, 3], ["sub", 21, 0], ["add", 2, 22], ["and", 0, 23], ["and", 24, 9], ["and", 16, 18], ["or", 25, 26]], "wrong": [0, 0]}
+{"task": "main174b-194", "arms": ["random"], "prog": [["xor", 3, 0], ["add", 2, 28], ["and", 29, 0]], "wrong": [65535, 65536]}
+{"task": "main174b-194", "arms": ["edges", "million", "corner"], "prog": [["sub", 3, 0], ["add", 2, 28], ["and", 29, 0], ["ltu", 30, 8], ["sub", 1, 31], ["and", 30, 32], ["sar", 12, 32], ["or", 34, 33]], "wrong": [0, 0]}
+{"task": "main174b-194", "arms": ["learn"], "prog": [["xor", 0, 3], ["add", 2, 28], ["and", 0, 29], ["ltu", 30, 12], ["sub", 1, 31], ["and", 32, 30], ["sub", 3, 32], ["and", 12, 34], ["xor", 33, 35]], "wrong": [0, 0]}
+{"task": "main174b-194", "arms": ["once"], "prog": [["xor", 3, 0], ["add", 2, 28], ["and", 29, 0], ["ltu", 30, 14], ["sub", 1, 31], ["and", 32, 30], ["shr", 12, 32], ["xor", 34, 33]], "wrong": [0, 0]}
+{"task": "main174b-197", "arms": ["random", "edges", "million", "learn", "corner", "once"], "prog": [["eq", 14, 14]], "wrong": [0, 0]}
+{"task": "main174b-200", "arms": ["random"], "prog": [["and", 0, 21], ["xor", 10, 7], ["and", 11, 37], ["or", 38, 36], ["add", 39, 12], ["and", 13, 40], ["xor", 13, 3], ["and", 14, 42], ["xor", 41, 43]], "wrong": [1, 2637651511]}
+{"task": "main174b-200", "arms": ["edges"], "prog": [["eq", 0, 8], ["sub", 1, 36], ["and", 37, 32], ["sub", 3, 37], ["and", 0, 39], ["add", 40, 38], ["and", 10, 41], ["xor", 25, 10], ["and", 43, 11], ["add", 42, 44], ["add", 45, 28], ["and", 13, 46], ["xor", 33, 13], ["and", 14, 48], ["add", 49, 47]], "wrong": [0, 0]}
+{"task": "main174b-200", "arms": ["million", "corner"], "prog": [["eq", 0, 8], ["sub", 1, 36], ["and", 9, 37], ["shr", 3, 37], ["and", 39, 0], ["or", 40, 38], ["and", 10, 41], ["xor", 25, 10], ["and", 11, 43], ["xor", 42, 44], ["add", 12, 45], ["and", 46, 13], ["xor", 33, 13], ["and", 48, 14], ["or", 49, 47]], "wrong": [0, 0]}
+{"task": "main174b-200", "arms": ["learn"], "prog": [["eq", 8, 0], ["sub", 1, 36], ["and", 37, 32], ["xor", 37, 10], ["and", 0, 39], ["xor", 38, 40], ["and", 10, 41], ["xor", 10, 11], ["and", 11, 43], ["add", 42, 44], ["add", 12, 45], ["and", 13, 46], ["xor", 13, 3], ["and", 14, 48], ["or", 49, 47]], "wrong": [0, 0]}
+{"task": "main174b-200", "arms": ["once"], "prog": [["eq", 0, 8], ["sub", 1, 36], ["and", 37, 19], ["shr", 0, 37], ["or", 38, 39], ["and", 40, 21], ["and", 24, 23], ["add", 41, 42], ["add", 27, 43], ["and", 44, 13], ["sub", 3, 13], ["and", 14, 46], ["add", 47, 45]], "wrong": [0, 0]}
+{"task": "main174b-203", "arms": ["random", "edges", "once"], "prog": [["and", 11, 7]], "wrong": [0, 0]}
+{"task": "main174b-203", "arms": ["million", "learn", "corner"], "prog": [["and", 11, 11]], "wrong": [0, 0]}
+{"task": "main174b-206", "arms": ["random"], "prog": [["and", 21, 20]], "wrong": [1, 0]}
+{"task": "main174b-206", "arms": ["edges", "once"], "prog": [["ltu", 1, 0], ["and", 20, 11], ["xor", 25, 24]], "wrong": [0, 0]}
+{"task": "main174b-206", "arms": ["million", "corner"], "prog": [["ltu", 1, 0], ["and", 11, 20], ["xor", 24, 25]], "wrong": [0, 0]}
+{"task": "main174b-206", "arms": ["learn"], "prog": [["ltu", 1, 0], ["and", 20, 11], ["or", 24, 25]], "wrong": [0, 0]}
+{"task": "main174b-209", "arms": ["random"], "prog": [["or", 13, 2]], "wrong": [173, 0]}
+{"task": "main174b-209", "arms": ["edges"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 0, 25], ["sar", 8, 25], ["xor", 27, 26]], "wrong": [0, 0]}
+{"task": "main174b-209", "arms": ["million", "corner"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 0, 25], ["xor", 25, 3], ["and", 8, 27], ["xor", 26, 28]], "wrong": [0, 0]}
+{"task": "main174b-209", "arms": ["learn"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 25, 0], ["sub", 3, 25], ["and", 27, 8], ["xor", 26, 28]], "wrong": [0, 0]}
+{"task": "main174b-209", "arms": ["once"], "prog": [["ltu", 0, 12], ["sub", 1, 24], ["and", 25, 0], ["shr", 8, 25], ["or", 27, 26]], "wrong": [0, 0]}
+{"task": "main174b-212", "arms": ["random", "edges", "once"], "prog": [["xor", 7, 0], ["add", 16, 2], ["and", 0, 17], ["add", 10, 18], ["sub", 9, 19], ["and", 19, 20]], "wrong": [0, 0]}
+{"task": "main174b-212", "arms": ["million", "learn", "corner"], "prog": [["xor", 0, 3], ["add", 16, 2], ["and", 17, 0], ["add", 11, 18], ["sub", 9, 19], ["and", 19, 20]], "wrong": [0, 0]}
+{"task": "main174b-215", "arms": ["random"], "prog": [["lts", 0, 10], ["or", 0, 28], ["xor", 29, 3], ["add", 30, 2], ["and", 29, 31]], "wrong": [0, 0]}
+{"task": "main174b-215", "arms": ["edges"], "prog": [["lts", 0, 10], ["or", 28, 0], ["xor", 29, 3], ["add", 30, 2], ["and", 29, 31]], "wrong": [0, 0]}
+{"task": "main174b-215", "arms": ["million", "corner"], "prog": [["lts", 0, 19], ["or", 28, 0], ["xor", 29, 3], ["add", 2, 30], ["and", 31, 29]], "wrong": [0, 0]}
+{"task": "main174b-215", "arms": ["learn"], "prog": [["lts", 0, 19], ["or", 28, 0], ["xor", 29, 3], ["add", 2, 30], ["and", 29, 31]], "wrong": [0, 0]}
+{"task": "main174b-215", "arms": ["once"], "prog": [["lts", 0, 19], ["or", 0, 28], ["xor", 3, 29], ["add", 2, 30], ["and", 31, 29]], "wrong": [0, 0]}
+{"task": "main174b-218", "arms": ["random"], "prog": [["eq", 2, 2]], "wrong": [2, 0]}
+{"task": "main174b-218", "arms": ["edges"], "prog": [["and", 7, 0], ["lts", 6, 0], ["lts", 8, 2], ["sub", 9, 10]], "wrong": [0, 0]}
+{"task": "main174b-218", "arms": ["million", "corner"], "prog": [["sub", 1, 0], ["and", 0, 8], ["lts", 1, 9], ["lts", 9, 1], ["sub", 10, 11]], "wrong": [0, 0]}
+{"task": "main174b-218", "arms": ["learn"], "prog": [["sub", 1, 0], ["and", 8, 0], ["lts", 1, 9], ["lts", 9, 10], ["sub", 10, 11]], "wrong": [0, 0]}
+{"task": "main174b-218", "arms": ["once"], "prog": [["sub", 3, 0], ["add", 2, 8], ["and", 0, 9], ["lts", 1, 10], ["lts", 10, 1], ["sub", 11, 12]], "wrong": [0, 0]}
+{"task": "main174b-221", "arms": ["random", "edges", "once"], "prog": [["or", 10, 11]], "wrong": [0, 0]}
+{"task": "main174b-221", "arms": ["million", "learn", "corner"], "prog": [["add", 11, 10]], "wrong": [0, 0]}
+{"task": "main174b-224", "arms": ["random", "edges", "once"], "prog": [["or", 2, 11]], "wrong": [0, 0]}
+{"task": "main174b-224", "arms": ["million", "learn", "corner"], "prog": [["sar", 11, 1]], "wrong": [0, 0]}
+{"task": "main174b-227", "arms": ["random", "edges", "once"], "prog": [["shl", 2, 12]], "wrong": [0, 0]}
+{"task": "main174b-227", "arms": ["million", "learn", "corner"], "prog": [["lts", 6, 8]], "wrong": [0, 0]}
+{"task": "main174b-230", "arms": ["random", "edges", "once"], "prog": [["ltu", 10, 5]], "wrong": [0, 0]}
+{"task": "main174b-230", "arms": ["million", "learn", "corner"], "prog": [["and", 9, 2]], "wrong": [0, 0]}
+{"task": "main174b-233", "arms": ["random"], "prog": [["shr", 1, 15]], "wrong": [1, 2147483648]}
+{"task": "main174b-233", "arms": ["edges", "million", "corner"], "prog": [["lts", 6, 0], ["sub", 16, 2], ["and", 9, 17]], "wrong": [0, 0]}
+{"task": "main174b-233", "arms": ["learn"], "prog": [["sub", 1, 0], ["or", 16, 0], ["lts", 9, 17], ["sub", 18, 2], ["and", 19, 9]], "wrong": [0, 0]}
+{"task": "main174b-233", "arms": ["once"], "prog": [["sub", 1, 0], ["and", 16, 0], ["sar", 17, 7], ["and", 18, 9]], "wrong": [0, 0]}
+{"task": "main174b-236", "arms": ["random", "edges", "once"], "prog": [["ltu", 20, 20]], "wrong": [0, 0]}
+{"task": "main174b-236", "arms": ["million", "learn", "corner"], "prog": [["ltu", 16, 16]], "wrong": [0, 0]}
+{"task": "main174b-239", "arms": ["random"], "prog": [["add", 0, 9], ["add", 29, 12], ["shr", 30, 13], ["shl", 31, 13]], "wrong": [6291688, 1813]}
+{"task": "main174b-239", "arms": ["edges"], "prog": [["add", 9, 0], ["ltu", 29, 0], ["sub", 1, 30], ["xor", 31, 29], ["add", 12, 32], ["sar", 33, 13], ["shl", 34, 13]], "wrong": [6291453, 1813]}
+{"task": "main174b-239", "arms": ["million"], "prog": [["add", 0, 9], ["ltu", 29, 0], ["sub", 1, 30], ["and", 29, 22], ["or", 32, 31], ["add", 12, 33], ["shr", 34, 13], ["shl", 35, 16]], "wrong": [0, 0]}
+{"task": "main174b-239", "arms": ["learn"], "prog": [["sub", 0, 8], ["add", 29, 9], ["ltu", 30, 0], ["sub", 1, 31], ["xor", 32, 30], ["add", 33, 12], ["shr", 34, 13], ["shl", 35, 13]], "wrong": [0, 0]}
+{"task": "main174b-239", "arms": ["corner"], "prog": [["add", 15, 0], ["ltu", 29, 15], ["sub", 1, 30], ["add", 29, 22], ["or", 32, 31], ["add", 33, 12], ["shr", 34, 16], ["shl", 35, 13]], "wrong": [0, 0]}
+{"task": "main174b-239", "arms": ["once"], "prog": [["sub", 0, 4], ["add", 29, 16], ["ltu", 30, 0], ["sub", 1, 31], ["or", 32, 30], ["add", 33, 12], ["sar", 34, 13], ["shl", 35, 13]], "wrong": [0, 0]}

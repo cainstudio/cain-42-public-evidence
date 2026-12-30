@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Do five joined generations build on each other?](five-generations-2026-12-30) |
-| Its result | Handing on the library: +35.1 against starting empty, +47.5 against plain search, +28.9 against one learner with all data. Improving the improver: -0.2 (-1.4 to +1.0). A made-up world in which growth was possible by construction. Planned, internal. |
+| Newest experiment | [Does handed-on experience make long missions go better?](experience-on-long-missions-2026-12-30) |
+| Its result | Yes, in this simulation: score 68.4 with the record of five generations against 59.8 with one generation, +8.7 (6.4 to 10.9). A record from another world did harm. Five generations are here the same as one long record; the rule for learning never changes. 300 worlds, planned, internal. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -66,6 +66,11 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A text in a package could forge an extra row in the registry; no published package had done this. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
 - Learning alone did harm in the harder kind. ([two-parts-together-2026-12-30](two-parts-together-2026-12-30))
 - For goals reached, more than the sum was not shown in the harder kind. ([two-parts-together-2026-12-30](two-parts-together-2026-12-30))
+- Five generations were slightly worse than one long run with the same search, proofs and learning. ([tests-or-proof-as-gate-2026-12-30](tests-or-proof-as-gate-2026-12-30))
+- Corner values and kept counterexamples replace each other: together 12.7 points less than the sum. ([tests-or-proof-as-gate-2026-12-30](tests-or-proof-as-gate-2026-12-30))
+- Counterexamples of other tasks were no better than textbook corner values. ([tests-or-proof-as-gate-2026-12-30](tests-or-proof-as-gate-2026-12-30))
+- A million more random inputs still let 12 of 240 wrong programs through. ([tests-or-proof-as-gate-2026-12-30](tests-or-proof-as-gate-2026-12-30))
+- A first run was withdrawn after a mistake of its author; its rows were not used. ([tests-or-proof-as-gate-2026-12-30](tests-or-proof-as-gate-2026-12-30))
 - On known kinds no difference was shown; on one unseen kind both were exactly equal. ([short-rule-on-unseen-kinds-2026-12-30](short-rule-on-unseen-kinds-2026-12-30))
 - The rule is worse than the usual one on 902 of 4,851 other ranges of sizes. ([short-rule-on-unseen-kinds-2026-12-30](short-rule-on-unseen-kinds-2026-12-30))
 - No room for a method of our own. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
@@ -121,6 +126,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A group of seven methods was not shown to beat one plain method; our first report of a gain had used a poor rival. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
 - Repairing bad values made forecasts worse on clean data and after a true lasting shift. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
 - Practising the weakest skill first cost up to 5.6 points; no rule beat equal shares beyond doubt. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
+- A record from another world did harm, and more of it did more harm. ([experience-on-long-missions-2026-12-30](experience-on-long-missions-2026-12-30))
+- Most of the gain came in the second generation; after five about one point was left to the upper limit. ([experience-on-long-missions-2026-12-30](experience-on-long-missions-2026-12-30))
+- With little or foreign experience the agent was too sure of itself: repeats were dangerous 4.5% and 7.1% of the time, against limits of 1% and 0.6%. ([experience-on-long-missions-2026-12-30](experience-on-long-missions-2026-12-30))
 - Letting the twin choose a structure was not shown to help over all systems. ([digital-twin-real-job-queues-2026-12-30](digital-twin-real-job-queues-2026-12-30))
 - With a part it does not know, the choosing twin forecasts worse than assuming that nothing changes. ([digital-twin-real-job-queues-2026-12-30](digital-twin-real-job-queues-2026-12-30))
 - The alarm says nothing about the size of errors among the known kinds; the 95% range of the choosing twin holds in 64%. ([digital-twin-real-job-queues-2026-12-30](digital-twin-real-job-queues-2026-12-30))

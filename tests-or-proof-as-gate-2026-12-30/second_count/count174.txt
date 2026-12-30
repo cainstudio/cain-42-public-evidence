@@ -1,0 +1,34 @@
+240 tasks 11 arms; t = 2.759
+random       wrong 129 | score  38.17 raw  80.04 | checks 0 refused 0 unknown 0 | check s per task 0.00 | wrong inputs, median 145
+edges        wrong  18 | score  67.06 raw  71.71 | checks 0 refused 0 unknown 0 | check s per task 0.00 | wrong inputs, median 243.0
+million      wrong  12 | score  67.66 raw  70.64 | checks 2144 refused 80 unknown 0 | check s per task 0.05 | wrong inputs, median 20.0
+proof        wrong   0 | score  55.73 raw  55.73 | checks 3376 refused 1856 unknown 0 | check s per task 0.37 | wrong inputs, median -
+forget       wrong   0 | score  66.11 raw  66.11 | checks 3082 refused 1217 unknown 0 | check s per task 0.33 | wrong inputs, median -
+learn        wrong   0 | score  69.49 raw  69.49 | checks 2532 refused 499 unknown 0 | check s per task 0.26 | wrong inputs, median -
+mixed        wrong   0 | score  69.41 raw  69.41 | checks 2528 refused 499 unknown 0 | check s per task 0.25 | wrong inputs, median -
+given        wrong   0 | score  70.15 raw  70.15 | checks 2286 refused 234 unknown 0 | check s per task 0.23 | wrong inputs, median -
+corner       wrong   0 | score  70.54 raw  70.54 | checks 2111 refused 43 unknown 0 | check s per task 0.22 | wrong inputs, median -
+cornerproof  wrong   0 | score  69.53 raw  69.53 | checks 2209 refused 183 unknown 0 | check s per task 0.23 | wrong inputs, median -
+once         wrong   0 | score  70.53 raw  70.53 | checks 2565 refused 534 unknown 0 | check s per task 0.28 | wrong inputs, median -
+PROVEN BUT WRONG: []
+1 edges against corner: only first wrong 18, only second 0, p = 7.6e-06, limit .00625: SUPPORTED
+2 million against corner: only first wrong 12, only second 0, p = 0.00049, limit .00625: SUPPORTED
+3 corner-million: +2.88 (+0.68 to +5.07) SUPPORTED, useful
+4 learn-proof: +13.76 (+10.11 to +17.41) SUPPORTED, useful
+5 learn-forget: +3.38 (+1.89 to +4.86) SUPPORTED, useful
+6 given-mixed, mean of generations 1-5: +2.31 (+1.34 to +3.28) SUPPORTED, useful
+7 learn-once: -1.05 (-1.89 to -0.21) CONTRADICTED
+8 corner-cornerproof: +1.01 (+0.03 to +2.00) SUPPORTED, useful
+described
+interaction (corner-cornerproof)-(learn-proof): -12.74 (-16.30 to -9.18) CONTRADICTED
+given-corner: -0.39 (-1.04 to +0.26) NOT SHOWN
+  raw saving by generation random        78.00  79.00  79.49  79.73  80.04
+  raw saving by generation edges         68.90  70.34  70.87  71.31  71.71
+  raw saving by generation million       36.46  59.64  68.07  69.99  70.64
+  raw saving by generation proof         26.11  43.60  51.07  53.66  55.73
+  raw saving by generation forget        30.55  50.76  60.34  64.30  66.11
+  raw saving by generation learn         30.55  53.38  63.91  68.39  69.49
+  raw saving by generation mixed         30.43  53.24  63.88  68.28  69.41
+  raw saving by generation given         34.02  57.10  66.34  69.19  70.15
+  raw saving by generation corner        36.15  59.58  68.01  69.82  70.54
+  raw saving by generation cornerproof   35.70  58.64  66.84  68.73  69.53

@@ -1,0 +1,135 @@
+{
+ "id": "experience-on-long-missions-2026-12-30",
+ "initiative": "Directives 178 and 179",
+ "title": "Does handed-on experience make long missions go better?",
+ "category": "benchmark",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "Does an agent that keeps a record of how each tool behaves finish more simulated missions, with fewer questions and fewer doubled actions, than the same agent without it?",
+ "result": "Yes, in this simulation: score 68.4 with the record of five generations against 59.8 with one generation, +8.7 (6.4 to 10.9). A record from another world did harm. Five generations are here the same as one long record; the rule for learning never changes. 300 worlds, planned, internal.",
+ "raw_results": [
+  "main.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I check.py",
+  "python3 run.py main NEW.jsonl 300 main178"
+ ],
+ "claims": [
+  {
+   "claim": "own generation only",
+   "file": "check.txt",
+   "contains": "Q1 inherit - wiped +8.65 (+6.41 to +10.89) SUPPORTED"
+  },
+  {
+   "claim": "average tool",
+   "file": "check.txt",
+   "contains": "Q2 inherit - average +12.39 (+9.99 to +14.79) SUPPORTED"
+  },
+  {
+   "claim": "fixed waiting time",
+   "file": "check.txt",
+   "contains": "Q3 inherit - fixed +12.05 (+9.86 to +14.24) SUPPORTED"
+  },
+  {
+   "claim": "not separated by tool",
+   "file": "check.txt",
+   "contains": "Q4 inherit - lump +14.80 (+12.25 to +17.35) SUPPORTED"
+  },
+  {
+   "claim": "another world's record",
+   "file": "check.txt",
+   "contains": "Q5 average - foreign +7.95 (+5.73 to +10.17) SUPPORTED"
+  },
+  {
+   "claim": "foretelling",
+   "file": "check.txt",
+   "contains": "Q6 error x 100: average - inherit +4.02 (+3.80 to +4.23) SUPPORTED"
+  },
+  {
+   "claim": "generations",
+   "file": "check.txt",
+   "contains": "60.7 65.6 66.7 67.5 68.4"
+  },
+  {
+   "claim": "count agrees",
+   "file": "check.txt",
+   "contains": "everything agrees"
+  }
+ ],
+ "negative_findings": [
+  "A record from another world did harm, and more of it did more harm.",
+  "Most of the gain came in the second generation; after five about one point was left to the upper limit.",
+  "With little or foreign experience the agent was too sure of itself: repeats were dangerous 4.5% and 7.1% of the time, against limits of 1% and 0.6%."
+ ],
+ "limitations": [
+  "Faults and tools are invented by us; the learned record assumes the right kind of delay.",
+  "Five generations are here the same as one long record of 200 missions; first order only.",
+  "Habits that change, tools that lie, damaged records and real software were not tested.",
+  "The development worlds had shown the direction before the lock; the plan was not public before the run.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "missions-that-survive-crashes-2026-12-29",
+  "longer-missions-2026-12-30",
+  "carried-library-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "experience-five-generations-against-one",
+   "category": "benchmark",
+   "question": "Does a record of five generations of missions beat the record of one?",
+   "outcome": "SUPPORTED",
+   "result": "+8.7 (+6.4 to +10.9) points of score",
+   "file": "main.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "experience-against-average-tool",
+   "category": "benchmark",
+   "question": "Does a record per tool beat knowing only the average tool?",
+   "outcome": "SUPPORTED",
+   "result": "+12.4 (+10.0 to +14.8)",
+   "file": "main.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "experience-against-fixed-wait",
+   "category": "benchmark",
+   "question": "Does a record per tool beat one fixed waiting time?",
+   "outcome": "SUPPORTED",
+   "result": "+12.1 (+9.9 to +14.2)",
+   "file": "main.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "experience-against-lump",
+   "category": "benchmark",
+   "question": "Does a record per tool beat a record not separated by tool?",
+   "outcome": "SUPPORTED",
+   "result": "+14.8 (+12.3 to +17.4)",
+   "file": "main.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "experience-from-another-world",
+   "category": "transfer",
+   "question": "Does a record from another world help against knowing only the average tool?",
+   "outcome": "CONTRADICTED",
+   "result": "-8.0 (-10.2 to -5.7); planned as average minus foreign, +8.0",
+   "file": "main.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "experience-foretelling-error",
+   "category": "benchmark",
+   "question": "Does the record foretell late effects better than the average tool does?",
+   "outcome": "SUPPORTED",
+   "result": "error x 100 lower by 4.0 (3.8 to 4.2)",
+   "file": "main.jsonl",
+   "exploratory": false
+  }
+ ]
+}
