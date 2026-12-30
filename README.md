@@ -25,7 +25,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 30 December 2026: does knowing which forecasting methods work carry over?
 [A test on 1,307 real series from seven public data sets](forecast-mixtures-2026-12-30), exploratory and on old data: weights learned on other data sets beat the usual average by about 4%, **but not simple fixed mixtures of the better methods** (-0.8, +0.5 and +0.3%, minus is better). Our first rivals were too weak, and the page says so.
 
-**[Five small tests of experience and group work](experience-on-real-series-2026-12-30)**, exploratory, mostly no gain: experience from one other data set helped in 26 of 42 cases and raised the error by up to 19% in the others; a group of methods was not shown to beat one plain method; no rule for the next skill beat equal shares.
+**[Five small tests of experience and group work](experience-on-real-series-2026-12-30)**, exploratory, mostly no gain: experience from one other data set helped in 26 of 42 cases and raised the error by up to 19% in the others; a group of methods was not shown to beat one plain method; no rule for the next skill beat equal shares beyond doubt.
 
 ## New on 29 December 2026: all results on one scoreboard, and new packages
 - **[Scoreboard by dimension](SCOREBOARD_BY_DIMENSION.md):** what is supported, not shown and contradicted, for twelve questions from capability to governance. There is no total score, so a good row cannot hide a bad one.

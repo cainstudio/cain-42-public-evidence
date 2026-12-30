@@ -8,7 +8,7 @@
  "exploratory": true,
  "source_revision": null,
  "question": "Do experience from another data set, a group of methods, a learned warning, a repair of bad values or a rule for the next skill bring a gain over simple rivals?",
- "result": "Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares. Repair helps with planted faults and does harm on clean data.",
+ "result": "Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data.",
  "raw_results": [
   "rows_pairs.csv",
   "rows_teachers.csv",
@@ -84,13 +84,15 @@
   }
  ],
  "negative_findings": [
-  "Experience from the most similar data set was the worst choice: up to 19.2% more error.",
+  "Experience from the most similar data set, by our measure, did worst in the table: up to 19.2% more error.",
   "A group of seven methods was not shown to beat one plain method; our first report of a gain had used a poor rival.",
   "Repairing bad values made forecasts worse on clean data and after a true lasting shift.",
-  "Practising the weakest skill first cost up to 5.6 points; no rule beat equal shares."
+  "Practising the weakest skill first cost up to 5.6 points; no rule beat equal shares beyond doubt."
  ],
  "limitations": [
   "Exploratory, seven old public data sets that also taught each other, many comparisons without correction.",
+  "The 40 sets of skills share the same pictures, so they are not independent.",
+  "In a second count that learned the weights in another way, 25 instead of 26 of the 42 cases helped.",
   "The faults were planted and are large; a strong rival is missing in that test.",
   "All checks come from sessions of AI models of the same family; nobody outside has repeated it."
  ],

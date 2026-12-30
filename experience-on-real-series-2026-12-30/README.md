@@ -1,7 +1,7 @@
 # Five small tests of experience and group work on real data: mostly no gain
 30 December 2026 (counted on 29 and 30 December). Exploratory internal tests on old public data, so these are **not forecasts of the future**.
 
-**Experience from another data set helped in 26 of 42 cases and did harm in the other 16, by up to 19%. Learning from the own past was better. A group of methods was not shown to beat one good method, and no rule for choosing the next skill beat equal shares.**
+**Experience from another data set helped in 26 of 42 cases and did harm in the other 16, by up to 19%. Learning from the own past was better. A group of methods was not shown to beat one good method, and no rule for choosing the next skill beat equal shares beyond doubt.**
 **Known methods, no AI model in the loop. The programs were built by an AI coding agent. First-order learning at most; this is not self-improvement and not general intelligence.**
 
 Tests 1 to 4 use seven usual forecasting methods on real series from seven public data sets, the same as in [the forecast mixtures](../forecast-mixtures-2026-12-30), where learning from several other sets is reported. The unit is the data set. Square brackets are 95% intervals. For errors, minus is better.
@@ -16,8 +16,9 @@ Weights for the seven methods are learned on one set and used on another. Rival:
 | the teacher that did best on the new set's own past, or none | -5.8% [-12.2, +0.7] | +0.1% |
 | **no teacher: learn on the own past** | **-7.4% [-12.7, -2.1]** | -2.2% |
 
-- **Similar did not mean helpful.** The most similar teacher was the worst choice.
+- **Similar by our measure did not mean helpful.** The most similar teacher did worst in this table, but with seven sets the interval is wide.
 - **A trial on the own past noticed 15 of the 16 harmful cases,** but also refused 11 of the 26 helpful ones.
+- **One case is on the edge.** A second count that learned the weights in another, exact way found 25 helpful and 17 harmful cases, the worst at +20.5%. The trial noticed 16 of the 17 and refused 10 of the 25.
 - Equal weights are a weak rival, because they include poor methods. So -7.4% is not a gain over a strong method.
 
 ## 2. A group of methods against one method
@@ -64,9 +65,10 @@ Eight yes/no questions about real handwritten digits share one budget of example
 - Exploratory: rules and rivals were not fixed in public beforehand, and many comparisons were made without a correction for their number.
 - Seven data sets are few, and they also taught each other. An interval that includes zero does not prove that there is no effect.
 - Half of all series, and the test file of the digits, were set aside and not used here.
+- The 40 sets of skills share the same pictures, so they are not independent, and the true intervals in test 5 are wider.
 - Skills that build on each other, other learners and other data could give other answers.
 - Known ideas: stacking, learning from other series (Montero-Manso and others 2020), curriculum learning. Nothing here is claimed as new.
-- `check.py` is a second count by the same AI session that wrote the programs. A second AI session read the results of tests 1 and 2 and corrected the second. All sessions run on AI models of the same family, so these are internal checks.
+- **Second count:** another AI session counted from the forecasts in `raw/` with a program of its own, which learns the weights in another way. It got -7.5% for the own past (here -7.4), -8.8% and -1.5% for the group (here -8.5 and -1.1), and the same two numbers for the warning. Every conclusion was the same. **It did not count** the most similar teacher, the copies, test 4 and test 5. That session had also corrected our first report on the group. All sessions run on AI models of the same family, so these are internal checks.
 
 Independent replications: 0. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
 
