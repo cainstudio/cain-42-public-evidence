@@ -1,0 +1,85 @@
+1000 generations, 1200 exam rows, 999999 of each measured again, part 0/5
+PROBLEM cycle2-101-shared-safe generation 3: practice measured (18, 885610)
+PROBLEM cycle2-115-shared-safe generation 4: practice measured (35, 698676)
+PROBLEM cycle2-54-shared-safe generation 2: practice measured (20, 913220)
+PROBLEM cycle2-6-shared-safe generation 4: practice measured (24, 778752)
+PROBLEM cycle2-61-shared-safe generation 2: practice measured (13, 972205)
+PROBLEM cycle2-61-shared-safe generation 3: practice measured (20, 880073)
+PROBLEM cycle2-67-shared-safe generation 3: practice measured (27, 758868)
+PROBLEM cycle2-115-shared-safe 5: parent measured 32, written 33
+PROBLEM cycle2-115-shared-safe 5: child measured 34, written [35, 35]
+PROBLEM cycle2-6-shared-safe 5: parent measured 26, written 27
+PROBLEM cycle2-6-shared-safe 5: child measured 27, written [28, 28]
+PROBLEM cycle2-101-shared-safe 4: parent measured 16, written 17
+PROBLEM cycle2-67-shared-safe 4: parent measured 28, written 29
+PROBLEM cycle2-67-shared-safe 4: child measured 37, written [38, 28]
+PROBLEM cycle2-107-shared-safe 4: parent measured 27, written 28
+FAILED: 46 problems
+1000 generations, 1200 exam rows, 999999 of each measured again, part 1/5
+PROBLEM cycle2-110-shared-safe generation 4: practice measured (34, 715708)
+PROBLEM cycle2-118-shared-safe generation 2: practice measured (15, 935817)
+PROBLEM cycle2-118-shared-safe generation 4: practice measured (23, 817741)
+PROBLEM cycle2-118-shared-safe generation 5: practice measured (30, 793474)
+PROBLEM cycle2-14-shared-safe generation 5: practice measured (30, 767497)
+PROBLEM cycle2-2-shared-safe generation 4: practice measured (25, 801045)
+PROBLEM cycle2-38-shared-safe generation 2: practice measured (12, 982303)
+PROBLEM cycle2-38-shared-safe generation 5: practice measured (17, 938438)
+PROBLEM cycle2-55-shared-safe generation 3: practice measured (23, 838516)
+PROBLEM cycle2-55-shared-safe generation 4: practice measured (28, 780574)
+PROBLEM cycle2-68-shared-safe generation 4: practice measured (34, 707809)
+PROBLEM cycle2-68-shared-safe generation 5: practice measured (37, 663194)
+PROBLEM cycle2-7-shared-safe generation 4: practice measured (21, 905660)
+PROBLEM cycle2-87-shared-safe generation 3: practice measured (18, 895939)
+PROBLEM cycle2-38-shared-safe 2: child measured 10, written [12, 10]
+FAILED: 52 problems
+1000 generations, 1200 exam rows, 999999 of each measured again, part 2/5
+PROBLEM cycle2-111-shared-safe generation 2: practice measured (23, 856705)
+PROBLEM cycle2-120-shared-safe generation 2: practice measured (21, 854254)
+PROBLEM cycle2-120-shared-safe generation 4: practice measured (25, 800710)
+PROBLEM cycle2-120-shared-safe generation 5: practice measured (31, 746140)
+PROBLEM cycle2-15-shared-safe generation 2: practice measured (14, 937766)
+PROBLEM cycle2-15-shared-safe generation 3: practice measured (21, 882497)
+PROBLEM cycle2-15-shared-safe generation 4: practice measured (20, 850329)
+PROBLEM cycle2-15-shared-safe generation 5: practice measured (28, 800323)
+PROBLEM cycle2-20-shared-safe generation 3: practice measured (21, 853387)
+PROBLEM cycle2-20-shared-safe generation 4: practice measured (18, 862371)
+PROBLEM cycle2-20-shared-safe generation 5: practice measured (23, 840039)
+PROBLEM cycle2-51-shared-safe generation 2: practice measured (15, 943024)
+PROBLEM cycle2-51-shared-safe generation 5: practice measured (34, 715918)
+PROBLEM cycle2-63-shared-safe generation 3: practice measured (22, 838526)
+PROBLEM cycle2-70-shared-safe generation 3: practice measured (14, 964863)
+FAILED: 82 problems
+1000 generations, 1200 exam rows, 999999 of each measured again, part 3/5
+PROBLEM cycle2-121-shared-safe generation 2: practice measured (18, 923239)
+PROBLEM cycle2-121-shared-safe generation 4: practice measured (19, 875761)
+PROBLEM cycle2-127-shared-safe generation 5: practice measured (23, 865779)
+PROBLEM cycle2-16-shared-safe generation 5: practice measured (30, 768160)
+PROBLEM cycle2-21-shared-safe generation 5: practice measured (44, 600681)
+PROBLEM cycle2-34-shared-safe generation 2: practice measured (20, 834034)
+PROBLEM cycle2-34-shared-safe generation 3: practice measured (28, 747360)
+PROBLEM cycle2-34-shared-safe generation 4: practice measured (32, 706706)
+PROBLEM cycle2-34-shared-safe generation 5: practice measured (42, 653654)
+PROBLEM cycle2-4-shared-safe generation 2: practice measured (23, 875156)
+PROBLEM cycle2-4-shared-safe generation 5: practice measured (32, 720281)
+PROBLEM cycle2-42-shared-safe generation 3: practice measured (22, 828902)
+PROBLEM cycle2-42-shared-safe generation 5: practice measured (35, 673332)
+PROBLEM cycle2-47-shared-safe generation 5: practice measured (22, 856840)
+PROBLEM cycle2-52-shared-safe generation 2: practice measured (17, 946133)
+FAILED: 88 problems
+1000 generations, 1200 exam rows, 999999 of each measured again, part 4/5
+PROBLEM cycle2-106-shared-safe generation 3: practice measured (23, 861061)
+PROBLEM cycle2-12-shared-safe generation 4: practice measured (35, 684952)
+PROBLEM cycle2-30-shared-safe generation 5: practice measured (29, 774308)
+PROBLEM cycle2-43-shared-safe generation 3: practice measured (23, 837049)
+PROBLEM cycle2-43-shared-safe generation 4: practice measured (35, 724885)
+PROBLEM cycle2-43-shared-safe generation 5: practice measured (41, 678951)
+PROBLEM cycle2-60-shared-safe generation 5: practice measured (35, 702023)
+PROBLEM cycle2-74-shared-safe generation 3: practice measured (29, 749509)
+PROBLEM cycle2-74-shared-safe generation 5: practice measured (37, 669748)
+PROBLEM cycle2-79-shared-safe generation 3: practice measured (22, 860422)
+PROBLEM cycle2-113-shared-safe 5: parent measured 29, written 30
+PROBLEM cycle2-12-shared-safe 5: parent measured 37, written 38
+PROBLEM cycle2-12-shared-safe 5: child measured 39, written [40, 39]
+PROBLEM cycle2-22-shared-safe 3: parent measured 16, written 17
+PROBLEM cycle2-22-shared-safe 3: child measured 22, written [23, 23]
+FAILED: 56 problems

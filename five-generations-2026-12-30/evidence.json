@@ -74,7 +74,8 @@
   "The exam program crashed after sealing and was repaired before any score existed.",
   "A test key, not a person, approved the runs.",
   "No CAIN-42 engine took part.",
-  "Nobody outside has repeated it."
+  "Nobody outside has repeated it.",
+  "In cycle 2 the repaired solver got an unplanned second try after a wrong answer; it could only help the repair, which lost anyway."
  ],
  "related": [
   "inherited-improver-settings-2026-12-30"

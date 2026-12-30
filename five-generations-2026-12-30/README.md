@@ -37,6 +37,7 @@ Controls, read first (95%): learning against no learning +48.3 (+44.2 to +52.3).
 ## Cycle 2: a repair that failed
 Planned after the numbers of cycle 1 were known; 100 new worlds. To protect the easy tasks, the first 20% of the same limit was searched without the library. Intervals 97.5%.
 - Easy tasks: -0.5 (-3.1 to +2.1), **not shown**. All tasks: **-3.7** (-6.4 to -1.0), **worse**. The repair was rejected, as forecast.
+- **Our mistake, found when a second session measured it again:** if the repaired solver's first answer failed the hidden examples, it got a second try with the library. The plan did not say so, and no other arm had this. It could only help the repair, which lost anyway, so the rejection stands. The program is left as it ran.
 - Cycle 1 held on these new worlds: learning against no learning +46.8 (+44.1 to +49.5, 95%); five gains in a row in 46 of 100.
 
 ## Cycle 3: a quarter of the operations
@@ -56,7 +57,7 @@ Planned after the numbers of cycle 1 were known; 100 new worlds. To protect the 
 - One made-up world, one kind of task. Tasks of another kind, real tasks, language models and third order: **not run.**
 - No CAIN-42 engine and none of its products took part.
 - World, learner, gate, exam, attacks and both counts were written by sessions of the same AI model. The second count, with a separately written program and without knowing the first, agrees for all three cycles.
-- A second session also measured cycle 1 completely again with its own world generator and its own search: 4,032 generations and 3,816 exam rows, no difference ([full_check.txt](verifier/full_check.txt)). Cycles 2 and 3 were only counted twice.
+- A second session also measured cycle 1 completely again with its own world generator and its own search: 4,032 generations and 3,816 exam rows, no difference ([full_check.txt](verifier/full_check.txt)). Cycles 2 and 3 were measured again too; all numbers were confirmed once the second try described under cycle 2 was built in. Refused proposals could not be checked, because their parts are not stored.
 - Verdict: **EXPERIMENTAL.** Recursive self-improvement is not shown.
 
 Independent replications: 0. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
