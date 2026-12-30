@@ -6,6 +6,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|---|---|---|
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
+| [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
@@ -61,6 +62,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the repaired checker name malformed packages instead of stopping or accepting them? | verification, exploratory | **SUPPORTED** | refused 355 of 360, before 144; stopped 0, before 59 | [malformed_after.txt](what-our-tests-notice-2026-12-30/malformed_after.txt) |
 | Is there room above known protections for a method of our own? | negative, exploratory | **CONTRADICTED** | a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms | [run1.txt](rule-through-translations-2026-12-30/run1.txt) |
 | Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
+| Do longer missions need a person more often? | verification, exploratory | **SUPPORTED** | -14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
+| Does length cost anything where every step can be checked? | verification, exploratory | **NOT SHOWN** | +0.5 points (-0.9 to +2.0), same number of faults at every length | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
+| How many questions would believing an ok spare? | verification, exploratory | **DESCRIPTIVE** | up to 4,239 of 5,220, wrong in 194 | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
 | Do first looks that were not the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 8 of 9 kept at least 81% of their size | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
@@ -283,10 +287,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 28 |
-| DESCRIPTIVE | 16 |
+| DESCRIPTIVE | 17 |
 | INVALID | 2 |
-| NOT SHOWN | 78 |
-| SUPPORTED | 98 |
+| NOT SHOWN | 79 |
+| SUPPORTED | 99 |
 
 | Kind | Experiments |
 |---|---|
@@ -300,13 +304,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | negative | 42 |
 | second order | 16 |
 | transfer | 10 |
-| verification | 13 |
+| verification | 16 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 41 |
+| REPRODUCIBLE | 42 |
 
 | Kind | Packages |
 |---|---|
@@ -319,7 +323,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 2 |
 | negative | 15 |
 | second_order | 5 |
-| verification | 5 |
+| verification | 6 |
 
 Outside replications: **0**
 
