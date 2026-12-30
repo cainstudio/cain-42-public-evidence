@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: does the system find goals and pursue them?
+**Not shown: no program of ours has ever found or set a goal.** [Directive 125, answered from the evidence](DIRECTIVE_125.md), no gate complete. What exists carries a given plan through crashes, in simulation. New look: [longer missions](longer-missions-2026-12-30) needed a person more often, because every step that nobody can check ends in a question.
+
 ## New on 30 December 2026: digital twins, and how far to trust our own first looks
 - **[A twin against 96 small real job systems](digital-twin-real-job-queues-2026-12-30)**, exploratory: the simplest simulated copy, started from the measured time, foretold changes best on average (found afterwards). Letting it guess the hidden structure was not shown to help. **When the real system had a part the twin did not know, the guess did harm;** an alarm noticed that in all 24 cases.
 - **[First looks against locked exams](first-looks-against-exams-2026-12-30)**, a count from our own records: eight of nine plain first looks kept at least 81% of their size, **but both that were picked as the best of 18 vanished.**

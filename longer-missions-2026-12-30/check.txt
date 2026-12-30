@@ -1,0 +1,51 @@
+20000 missions
+
+finished correctly without a person, % by number of steps
+                               4       5       6       7       8   last minus first (99%)
+start again                 37.7    36.6    35.1    34.2    35.1   -2.6 (-5.4 to +0.2)
+save progress               47.5    47.9    47.6    48.1    47.3   -0.2 (-3.1 to +2.7)
+check first                 73.7    70.5    67.3    63.6    60.1   -13.6 (-16.3 to -10.9)
+check first, with key       77.6    73.4    70.3    66.9    63.1   -14.5 (-17.1 to -11.9)
+repeat only if safe         63.0    58.4    55.9    52.8    50.4   -12.6 (-15.4 to -9.7)
+always ask                  46.7    44.0    41.5    39.4    36.7   -10.1 (-12.9 to -7.2)
+
+asks a person, % by number of steps
+                               4       5       6       7       8   last minus first (99%)
+start again                  0.0     0.0     0.0     0.0     0.0   +0.0 (+0.0 to +0.0)
+save progress                0.0     0.0     0.0     0.0     0.0   +0.0 (+0.0 to +0.0)
+check first                 18.0    23.0    25.9    29.9    33.7   +15.7 (+13.2 to +18.2)
+check first, with key       18.0    23.1    26.0    29.9    33.7   +15.7 (+13.2 to +18.2)
+repeat only if safe         37.0    41.6    44.1    47.2    49.6   +12.6 (+9.7 to +15.4)
+always ask                  53.3    56.0    58.5    60.6    63.3   +10.1 (+7.2 to +12.9)
+
+finished correctly, only missions where every step can be seen
+                               4       5       6       7       8   last minus first (99%)
+start again                 37.4    36.4    35.4    33.8    34.6   -2.8 (-6.0 to +0.4)
+save progress               47.2    48.3    48.0    48.3    47.2   +0.1 (-3.3 to +3.4)
+check first                 89.8    91.6    90.8    90.8    90.5   +0.7 (-1.3 to +2.7)
+check first, with key       94.6    95.4    94.9    95.5    95.1   +0.5 (-0.9 to +2.0)
+repeat only if safe         76.8    75.9    75.4    75.3    76.0   -0.8 (-3.6 to +2.1)
+always ask                  57.0    57.2    55.9    56.2    55.3   -1.7 (-5.0 to +1.6)
+
+asks a person, only missions where every step can be seen
+                               4       5       6       7       8   last minus first (99%)
+start again                  0.0     0.0     0.0     0.0     0.0   +0.0 (+0.0 to +0.0)
+save progress                0.0     0.0     0.0     0.0     0.0   +0.0 (+0.0 to +0.0)
+check first                  0.0     0.0     0.0     0.0     0.0   +0.0 (+0.0 to +0.0)
+check first, with key        0.1     0.1     0.1     0.0     0.0   -0.0 (-0.2 to +0.1)
+repeat only if safe         23.2    24.1    24.6    24.7    24.0   +0.8 (-2.1 to +3.6)
+always ask                  43.0    42.8    44.1    43.8    44.7   +1.7 (-1.6 to +5.0)
+
+finished correctly, % by number of planned faults
+                               1       2       3   last minus first (99%)
+start again                 54.9    29.1    17.0   -38.0 (-40.0 to -35.9)
+save progress               65.7    42.4    28.5   -37.1 (-39.3 to -34.9)
+check first                 70.2    66.7    62.6   -7.7 (-9.9 to -5.4)
+check first, with key       72.0    70.3    67.5   -4.5 (-6.7 to -2.3)
+repeat only if safe         63.6    54.7    46.8   -16.8 (-19.2 to -14.5)
+always ask                  53.4    38.5    28.8   -24.6 (-26.8 to -22.3)
+
+missions with an invisible step: 5220; of these asked: start again 0, save progress 0, check first 5220, check first, with key 5220, repeat only if safe 5220, always ask 5220
+trouble at the first call of the invisible steps: none 4045 (77.5%), false ok 194 (3.7%), sign 981 (18.8%)
+believing an ok there would spare up to 4239 questions and be wrong in 194 (4.6% of them)
+arithmetic, 5% invisible steps, one question for each: 4 steps 18.5%, 8 steps 33.7%, 40 steps 87.1%

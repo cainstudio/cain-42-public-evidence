@@ -1,0 +1,84 @@
+{
+ "id": "longer-missions-2026-12-30",
+ "initiative": "Directive 125",
+ "title": "What happens when a mission gets longer?",
+ "category": "verification",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Do longer simulated missions need a person more often, and why?",
+ "result": "From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us.",
+ "raw_results": [
+  "missions-by-length.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "fall with length",
+   "file": "check.txt",
+   "contains": "check first, with key       77.6    73.4    70.3    66.9    63.1   -14.5 (-17.1 to -11.9)"
+  },
+  {
+   "claim": "no fall where every step can be checked",
+   "file": "check.txt",
+   "contains": "check first, with key       94.6    95.4    94.9    95.5    95.1   +0.5 (-0.9 to +2.0)"
+  },
+  {
+   "claim": "an uncheckable step always ends in a question",
+   "file": "check.txt",
+   "contains": "missions with an invisible step: 5220;"
+  },
+  {
+   "claim": "price of believing an ok",
+   "file": "check.txt",
+   "contains": "spare up to 4239 questions and be wrong in 194"
+  }
+ ],
+ "negative_findings": [
+  "Longer missions finished less often without a person, by 14.5 points (check first, with key) and 12.6 (repeat only if safe).",
+  "The ways that check or ask stop with a question at every uncheckable step, though in 77.5% of these missions nothing had gone wrong there.",
+  "From 1 to 3 planned faults cost 4.5 points (check first, with key), 16.8 (repeat only if safe) and 24.6 (always ask)."
+ ],
+ "limitations": [
+  "Looked at afterwards, without a plan fixed before.",
+  "Simulated missions; faults, their shares and the 5% uncheckable steps chosen by us; faults did not grow with length.",
+  "Steps and uncheckable steps come from our unpublished generator; the check covers the counting only.",
+  "Two sessions of the same project agree; nobody outside has repeated it."
+ ],
+ "related": [
+  "missions-that-survive-crashes-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "mission-length",
+   "category": "verification",
+   "question": "Do longer missions need a person more often?",
+   "outcome": "SUPPORTED",
+   "result": "-14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps",
+   "file": "missions-by-length.csv",
+   "exploratory": true
+  },
+  {
+   "id": "mission-length-visible",
+   "category": "verification",
+   "question": "Does length cost anything where every step can be checked?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.5 points (-0.9 to +2.0), same number of faults at every length",
+   "file": "missions-by-length.csv",
+   "exploratory": true
+  },
+  {
+   "id": "mission-believe-ok",
+   "category": "verification",
+   "question": "How many questions would believing an ok spare?",
+   "outcome": "DESCRIPTIVE",
+   "result": "up to 4,239 of 5,220, wrong in 194",
+   "file": "missions-by-length.csv",
+   "exploratory": true
+  }
+ ]
+}

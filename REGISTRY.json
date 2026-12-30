@@ -100,6 +100,66 @@
    "outside_replications": 0
   },
   {
+   "folder": "longer-missions-2026-12-30",
+   "id": "longer-missions-2026-12-30",
+   "initiative": "Directive 125",
+   "title": "What happens when a mission gets longer?",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Looked at afterwards, without a plan fixed before.",
+    "Simulated missions; faults, their shares and the 5% uncheckable steps chosen by us; faults did not grow with length.",
+    "Steps and uncheckable steps come from our unpublished generator; the check covers the counting only.",
+    "Two sessions of the same project agree; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Longer missions finished less often without a person, by 14.5 points (check first, with key) and 12.6 (repeat only if safe).",
+    "The ways that check or ask stop with a question at every uncheckable step, though in 77.5% of these missions nothing had gone wrong there.",
+    "From 1 to 3 planned faults cost 4.5 points (check first, with key), 16.8 (repeat only if safe) and 24.6 (always ask)."
+   ],
+   "related": [
+    "missions-that-survive-crashes-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "mission-length",
+     "category": "verification",
+     "question": "Do longer missions need a person more often?",
+     "outcome": "SUPPORTED",
+     "result": "-14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps",
+     "file": "missions-by-length.csv",
+     "exploratory": true
+    },
+    {
+     "id": "mission-length-visible",
+     "category": "verification",
+     "question": "Does length cost anything where every step can be checked?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.5 points (-0.9 to +2.0), same number of faults at every length",
+     "file": "missions-by-length.csv",
+     "exploratory": true
+    },
+    {
+     "id": "mission-believe-ok",
+     "category": "verification",
+     "question": "How many questions would believing an ok spare?",
+     "outcome": "DESCRIPTIVE",
+     "result": "up to 4,239 of 5,220, wrong in 194",
+     "file": "missions-by-length.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "0e02ca958295884461cdc0febeb2eedbd04af586b3569dd6c33fb332caccb19f",
+   "outside_replications": 0
+  },
+  {
    "folder": "forecast-mixtures-2026-12-30",
    "id": "forecast-mixtures-2026-12-30",
    "initiative": "Directive 109",
