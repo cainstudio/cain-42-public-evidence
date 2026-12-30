@@ -8,7 +8,7 @@
  "exploratory": true,
  "source_revision": null,
  "question": "How often does a program that foretells well have the wrong equations?",
- "result": "76 of 80 simulated systems foretold well at usual starts; in 23 of these the equations were not the true ones. No test of significance.",
+ "result": "76 of 80 simulated systems foretold well at usual starts; in 23 of these the equations were not exactly the true ones, in 11 by a sizeable error. No test of significance.",
  "raw_results": ["laws-0.jsonl", "laws-1.jsonl", "laws-2.jsonl"],
  "reproduce": ["python3 -I check.py"],
  "claims": [

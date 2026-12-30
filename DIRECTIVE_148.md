@@ -9,7 +9,8 @@ A program of ours finds equations from data. We made [its published test](repair
 | True law can be written with the program's building blocks | 80 systems |
 |---|---|
 | foretells well from usual starting points | 76 |
-| **of these: the equations are not exactly the true ones** (many of these errors are small) | **23** |
+| **of these: the equations are not exactly the true ones** | **23** |
+| **of these 23, with an error that matters:** a true term missing, or a false number above 5% of the largest in its equation | **11** |
 | exactly the true terms in every equation | 53 |
 
 - **How they were wrong:** 25 of the 27 wrong ones had every true term and false ones besides. In 16 the program had chosen to drop nothing at all. Only 12 had a false number above 5% of the largest one in its equation, so many of these errors are small.
@@ -45,7 +46,7 @@ A program of ours finds equations from data. We made [its published test](repair
 | G1 recognises structure | PARTIAL | equations and causes in small made-up systems, from given building blocks |
 | G2 states laws and derives from them | PARTIAL | equations that foretell better than similar past cases, in simulation; the 93 proofs. The new look shows that good forecasts often came with wrong equations |
 | G3 explains by mechanisms | PARTIAL | causes found by experiments, in small made-up worlds; not judged by anyone outside |
-| G4 carries principles to another field | FAIL (not shown) | three planned tests between fields ([130](DIRECTIVE_130.md)): **0 wins and 20 losses;** 1 of 7 decided; 0 of 7. In our favour: building blocks learned on packing helped on covering, a related problem, but a search with fresh examples did as well |
+| G4 carries principles to another field | FAIL (not shown) | three planned tests between fields ([130](DIRECTIVE_130.md)): **0 wins and 20 losses;** 1 of 7 decided, in a run with a weakness that may have held our rule back; 0 of 7. In our favour: building blocks learned on packing helped on covering, a related problem, but a search with fresh examples did as well |
 | G5 gets better at finding principles | NOT RUN as asked | nearest: the learned rule for choosing experiments, not shown better than the textbook |
 | G6 formal proof | PARTIAL | Lean checked proofs about models and tables, not the real programs |
 | G7 controlled experiments | PARTIAL | planned tests with second counts by the same project |
