@@ -38,4 +38,4 @@ Independent replications: 0. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
 New rows: `gcc -O3 -march=native -o loop loop.c -lm; ./loop stages 748671351 0 1000 > rows.txt; python3 stages.py rows.txt`. We used gcc 15.2.0. With `-O2`, 59 of 3,360 rows differed by rounding, so other computers need not give the same digits.
 Permission step: `gcc -O2 -DLEN=5 -DGATEFILE='"gate.h"' test_gate.c -o test_gate; ./test_gate`, then `python3 mutants.py`.
 
-[PLAN.md](PLAN.md) is as locked. Codes such as f6865c name AI sessions; "not public" was true when the plan was locked. `loop.c` also holds a second test, a program that improves the agent. It has not been run yet, is not part of this result, and its plan is not here.
+[PLAN.md](PLAN.md) is as locked. Codes such as f6865c name AI sessions; "not public" was true when the plan was locked. `loop.c` also holds a second test, a program that improves the agent. It is not part of this result; it was run later and has [its own page](../inherited-improver-settings-2026-12-30).

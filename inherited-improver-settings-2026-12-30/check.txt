@@ -1,0 +1,22 @@
+4 files as locked before the seed was drawn
+2016 raw rows in 48 chains, unchanged
+whole chains: 48
+generations      -0.112 0.368 0.432 0.446 0.453 0.456 | other kind of world -0.261 -0.047 0.002 0.018 0.029 0.032 | runs 4800 cpu 19.6
+selfimproving    -0.112 0.268 0.400 0.431 0.441 0.448 | other kind of world -0.261 -0.129 -0.027 0.001 0.013 0.022 | runs 4800 cpu 16.3
+onelong          -0.112 0.360 0.428 0.445 0.449 0.453 | other kind of world -0.261 -0.041 0.012 0.025 0.031 0.032 | runs 4767 cpu 20.4
+random           -0.112 0.410 0.429 0.434 0.437 0.439 | other kind of world -0.261 -0.016 -0.001 0.009 0.010 0.013 | runs 4800 cpu 16.9
+restart          -0.112 0.327 0.413 0.427 0.432 0.435 | other kind of world -0.261 -0.059 -0.005 0.004 0.009 0.009 | runs 4800 cpu 11.4
+handbuilt_tuned  0.456 0.459 0.459 0.456 0.457 0.456 | other kind of world 0.006 0.034 0.041 0.038 0.037 0.039 | runs 4766 cpu 24.2
+notinherited     -0.112 0.268 0.419 0.437 0.445 0.452 | other kind of world -0.261 -0.129 -0.020 0.007 0.016 0.026 | runs 4800 cpu 16.9
+generations minus onelong (same kind): +0.0022 (-0.0073 to +0.0116, 98.75%) spread between chains 0.0252 NOT SHOWN
+generations minus onelong (other kind): +0.0002 (-0.0203 to +0.0208, 98.75%) spread between chains 0.0548 
+generations minus random (same kind): +0.0164 (+0.0090 to +0.0237, 98.75%) spread between chains 0.0196 SUPPORTED
+generations minus random (other kind): +0.0192 (+0.0030 to +0.0354, 98.75%) spread between chains 0.0433 
+generations minus restart (same kind): +0.0205 (+0.0080 to +0.0331, 98.75%) spread between chains 0.0336 SUPPORTED
+generations minus restart (other kind): +0.0229 (+0.0012 to +0.0446, 98.75%) spread between chains 0.0578 
+selfimproving minus notinherited (same kind): -0.0032 (-0.0124 to +0.0061, 98.75%) spread between chains 0.0246 NOT SHOWN
+selfimproving minus notinherited (other kind): -0.0044 (-0.0177 to +0.0089, 98.75%) spread between chains 0.0355 
+selfimproving minus generations (same kind): -0.0072 (-0.0186 to +0.0043, 98.75%) spread between chains 0.0305 NOT SHOWN
+selfimproving minus generations (other kind): -0.0100 (-0.0281 to +0.0081, 98.75%) spread between chains 0.0482 
+handbuilt_tuned minus generations (same kind): +0.0002 (-0.0085 to +0.0089, 98.75%) spread between chains 0.0232 NOT SHOWN
+handbuilt_tuned minus generations (other kind): +0.0067 (-0.0091 to +0.0225, 98.75%) spread between chains 0.0422

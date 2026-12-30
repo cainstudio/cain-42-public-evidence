@@ -408,6 +408,78 @@
    "outside_replications": 0
   },
   {
+   "folder": "inherited-improver-settings-2026-12-30",
+   "id": "inherited-improver-settings-2026-12-30",
+   "initiative": "Directive 105, part B",
+   "title": "Does a program get better at getting better when it inherits its own way of improving?",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py",
+    "python3 -I steps.py"
+   ],
+   "limitations": [
+    "One small simulation with little room to improve; the first planned test cannot be decided in it.",
+    "Equal limit of runs, not equal processor time.",
+    "The improver could change three numbers only.",
+    "No CAIN-42 engine took part.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Inheriting the improver's own settings was not shown to help.",
+    "Five generations were not shown better than one long search.",
+    "An agent built by hand was as good before tuning as five generations at the end."
+   ],
+   "related": [
+    "agent-in-a-grid-world-2026-12-29",
+    "improvements-per-line-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "generations-against-one-long-search-grid",
+     "category": "benchmark",
+     "question": "Do five generations beat one long search with the same limit of runs?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.002 (-0.007 to +0.012)",
+     "file": "rows.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "inherit-agent-against-restart-grid",
+     "category": "benchmark",
+     "question": "Does inheriting the agent beat starting anew in each generation?",
+     "outcome": "SUPPORTED",
+     "result": "+0.021 (+0.008 to +0.033); 1.7 times the processor time",
+     "file": "rows.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "inherit-improver-settings-grid",
+     "category": "benchmark",
+     "question": "Does inheriting the improver's settings help (second order)?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.003 (-0.012 to +0.006)",
+     "file": "rows.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "generations-against-random-grid",
+     "category": "benchmark",
+     "question": "Do five generations beat random settings with successive halving?",
+     "outcome": "SUPPORTED",
+     "result": "+0.016 (+0.009 to +0.024); 1.16 times the processor time",
+     "file": "rows.txt.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "178718ebe34ec5f2b7370455ac974cd8093b860cca9e3ddfe488c71c765defdf",
+   "outside_replications": 0
+  },
+  {
    "folder": "improvements-per-line-2026-12-30",
    "id": "improvements-per-line-2026-12-30",
    "initiative": "Directive 136",
@@ -3063,7 +3135,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "27f55e20e410e1ce17ebe85c48bab5d26ef2f6e2754ae02ba665337a936e408e",
+   "manifest_sha256": "7fd595cd7e7db5dd6eb76a13ca338f303da688d1b595eae666a5b9331961beb8",
    "outside_replications": 0
   },
   {
