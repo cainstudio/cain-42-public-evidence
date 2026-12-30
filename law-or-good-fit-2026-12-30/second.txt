@@ -1,0 +1,10 @@
+('well', True) 76
+law 53
+well and wrong 23
+wrong, nothing dropped at all (cut 0) 16
+wrong, largest false number above 5% of the largest number in its equation 12
+same and predicts well 10
+wrong, a true term lost 2
+('well', False) 17
+right law better at unusual starts in 6 of 7 kinds that have both
+mean of kinds, wrong - right +0.173; without rossler +0.073

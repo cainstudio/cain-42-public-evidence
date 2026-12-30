@@ -1,0 +1,1 @@
+OK: locked files unchanged, both counts equal the saved ones

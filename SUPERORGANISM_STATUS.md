@@ -83,6 +83,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Longer missions finished less often without a person, by 14.5 points (check first, with key) and 12.6 (repeat only if safe). ([longer-missions-2026-12-30](longer-missions-2026-12-30))
 - The ways that check or ask stop with a question at every uncheckable step, though in 77.5% of these missions nothing had gone wrong there. ([longer-missions-2026-12-30](longer-missions-2026-12-30))
 - From 1 to 3 planned faults cost 4.5 points (check first, with key), 16.8 (repeat only if safe) and 24.6 (always ask). ([longer-missions-2026-12-30](longer-missions-2026-12-30))
+- 23 of 76 good forecasts came from equations that were not the true ones. ([law-or-good-fit-2026-12-30](law-or-good-fit-2026-12-30))
+- 17 of 60 systems whose law is out of reach were still foretold well at usual starts. ([law-or-good-fit-2026-12-30](law-or-good-fit-2026-12-30))
 - Settings found by the program's own search were not usefully better than random search. ([joining-sources-made-up-scenes-2026-12-30](joining-sources-made-up-scenes-2026-12-30))
 - Correcting the clock and naming contradictions made the answers slightly worse in scenes without a planted contradiction. ([joining-sources-made-up-scenes-2026-12-30](joining-sources-made-up-scenes-2026-12-30))
 - In scenes that break the format the gain of stage 3 is not shown. ([joining-sources-made-up-scenes-2026-12-30](joining-sources-made-up-scenes-2026-12-30))
