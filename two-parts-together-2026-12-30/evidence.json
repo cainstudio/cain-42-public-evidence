@@ -1,0 +1,74 @@
+{
+ "id": "two-parts-together-2026-12-30",
+ "initiative": "Directive 122",
+ "title": "Do two parts together give more than the sum of their gains?",
+ "category": "benchmark",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Do learning the ground and planning again give more together than the sum of their single gains?",
+ "result": "Known kind: yes, +0.114 points per mission beyond the sum, for a reason built in. Harder kind: +0.068 in points, not shown for goals reached. Not at equal computing. Exploratory.",
+ "raw_results": [
+  "worlds.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "more than the sum, known kind",
+   "file": "check.txt",
+   "contains": "more than the sum                 +0.1141 (99% +0.0989 to +0.1294)"
+  },
+  {
+   "claim": "more than the sum in points, harder kind",
+   "file": "check.txt",
+   "contains": "more than the sum                 +0.0676 (99% +0.0533 to +0.0819)"
+  },
+  {
+   "claim": "not shown for goals, harder kind",
+   "file": "check.txt",
+   "contains": "goals, log odds: more than the sum +0.029 (99% -0.050 to +0.103)"
+  },
+  {
+   "claim": "learning alone does harm in the harder kind",
+   "file": "check.txt",
+   "contains": "learning alone                    -0.0214 (99% -0.0275 to -0.0153)"
+  }
+ ],
+ "negative_findings": [
+  "Learning alone did harm in the harder kind.",
+  "For goals reached, more than the sum was not shown in the harder kind."
+ ],
+ "limitations": [
+  "Looked at afterwards, without a plan fixed before; many comparisons, not corrected.",
+  "Not at equal computing: the pair uses about a third more processor time.",
+  "The reason for the interaction was built in; this is no new ability.",
+  "One small simulation; nobody outside has repeated it."
+ ],
+ "related": [
+  "agent-in-a-grid-world-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "pair-known",
+   "category": "benchmark",
+   "question": "Do both parts together give more than the sum, known kind?",
+   "outcome": "SUPPORTED",
+   "result": "+0.114 points per mission (+0.099 to +0.129), for a reason built in",
+   "file": "worlds.csv",
+   "exploratory": true
+  },
+  {
+   "id": "pair-harder-goals",
+   "category": "benchmark",
+   "question": "Do both parts together give more than the sum in goals reached, harder kind?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.029 log odds (-0.050 to +0.103); in points +0.068 (+0.053 to +0.082)",
+   "file": "worlds.csv",
+   "exploratory": true
+  }
+ ]
+}

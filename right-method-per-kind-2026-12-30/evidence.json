@@ -1,0 +1,69 @@
+{
+ "id": "right-method-per-kind-2026-12-30",
+ "initiative": "Directive 123",
+ "title": "How much could the right method for each kind of problem bring?",
+ "category": "benchmark",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Does choosing the arrangement of search methods by the kind of problem beat one good method for all?",
+ "result": "Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory.",
+ "raw_results": [
+  "arrangements.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "best arrangement per kind not shown better",
+   "file": "check.txt",
+   "contains": "any arrangement per kind, against tabu        -0.106   99% -0.226 to +0.044"
+  },
+  {
+   "claim": "right single method not shown better",
+   "file": "check.txt",
+   "contains": "right single method per kind, against tabu    -0.079   99% -0.199 to +0.025"
+  },
+  {
+   "claim": "organisations not shown better than the right single method",
+   "file": "check.txt",
+   "contains": "organisations only, against right single      +0.059   99% -0.089 to +0.212"
+  }
+ ],
+ "negative_findings": [
+  "No comparison in this look showed a gain.",
+  "Our first version called one row shown because it treated the choice as given; that was wrong."
+ ],
+ "limitations": [
+  "Looked at afterwards, on rows already used for other tests.",
+  "The choice was told the kind of problem for free.",
+  "One form of problem, classical search methods only.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "coordination-and-memory-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "arrangement-per-kind",
+   "category": "benchmark",
+   "question": "Does the best arrangement per kind beat one good method for all?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.106 (-0.226 to +0.044), minus is better",
+   "file": "arrangements.csv",
+   "exploratory": true
+  },
+  {
+   "id": "organisation-against-single",
+   "category": "benchmark",
+   "question": "Do organisations of several methods beat the right single method per kind?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.059 (-0.089 to +0.212), minus is better",
+   "file": "arrangements.csv",
+   "exploratory": true
+  }
+ ]
+}

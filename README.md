@@ -25,6 +25,14 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 30 December 2026: noticing change, adapting, reorganising
 **A system that reorganises itself and gets better at adapting is not shown.** [Directive 131, answered from the evidence](DIRECTIVE_131.md), no gate complete. Some changes are noticed well and recognising an old situation helps; in really new ones no advantage over refusing to answer was shown.
 
+## New on 30 December 2026: architecture, transfer, combining, organising, concepts
+**Five more directives answered from the evidence. None is demonstrated, and no gate that asks for improvement over generations is complete.**
+- **[118](DIRECTIVE_118.md), a better architecture of its own:** not shown. No test has let a system design new kinds of parts.
+- **[120](DIRECTIVE_120.md), carrying over to the unfamiliar:** sometimes helps, sometimes does clear harm.
+- **[122](DIRECTIVE_122.md), new abilities from combined parts:** not shown. New look: [two parts together](two-parts-together-2026-12-30) gave more than their sum in the known kind of world, for a reason built in; in the harder kind it depends on how one counts.
+- **[123](DIRECTIVE_123.md), parts that organise themselves:** not shown. New look: [the right method for each kind](right-method-per-kind-2026-12-30), no gain shown.
+- **[130](DIRECTIVE_130.md), forming concepts:** not shown. Stored parts help on similar problems, but a textbook method without learning solves more.
+
 ## New on 30 December 2026: working together, and what one liar does
 **Cooperation that improves over generations is not shown, and no program of ours has ever negotiated or formed a coalition** (searched by words). [Directive 126, answered from the evidence](DIRECTIVE_126.md), no gate complete. New look: [one liar among three simulated rovers](one-liar-in-a-team-2026-12-30) turned the gain of sharing into a loss in the known kind of world, unless the members checked who said what.
 
