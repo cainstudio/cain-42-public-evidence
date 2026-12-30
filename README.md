@@ -16,7 +16,7 @@
 CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks. In one small test its search also improved its own improvement process, by one step; lasting self-improvement has not been shown.
 This repository holds results that anyone can check, failures included. The engine source code is private and is not here.
 
-**Status:** recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. [Signed checks on record](#find-it): 3. Outside reproduction: Class D on record (KSR-81R, an older engine; signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared, raw output not public). Class E, independent scientific replication: open.
+**Status:** **AUDIT: [PASSED, Scan 23, 7 of 7](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-23-30-december-2026)** (30 December 2026, public-evidence scope, commissioned). recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. [Signed checks on record](#find-it): 3. Outside reproduction: Class D on record (KSR-81R, an older engine; signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared, raw output not public). Class E, independent scientific replication: open.
 
 ## Start here
 | You want to know | Page |
