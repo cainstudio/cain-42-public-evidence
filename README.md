@@ -22,8 +22,10 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
-## New on 30 December 2026: finding principles and laws
+## New on 30 December 2026: finding principles and laws, building models of the world
 **[Directive 148](DIRECTIVE_148.md): we know of no new principle or law found by any program of ours.** New look: [predicting well is not the same as having found the law](law-or-good-fit-2026-12-30). A program that finds equations foretold 76 of 80 simulated systems well from usual starting points; in 23 of these 76 its equations were not exactly the true ones, though many of the errors are small. A known method, textbook systems.
+
+**[Directive 149](DIRECTIVE_149.md), models of the world:** not shown. In [a new look](keep-several-models-2026-12-30) averaging several explanations beat choosing one, but was not shown better than always using the simplest.
 
 ## New on 30 December 2026: warnings and forecasts on new real records
 **Two planned tests on 13 public sources never used before. No advantage over the strongest simple ways was shown.** [Warnings chosen by chances](new-real-records-2026-12-30) cost +0.006 (-0.059 to +0.072) against always or never warning; the better first look did not come back. A learned mixture of forecasts had 1.1% more error (-2.0 to +4.2) than the best simple mixture. Learning from seven older data sets was better than from one.

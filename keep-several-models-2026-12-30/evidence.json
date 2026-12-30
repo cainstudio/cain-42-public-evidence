@@ -1,0 +1,66 @@
+{
+ "id": "keep-several-models-2026-12-30",
+ "initiative": "Directive 149",
+ "title": "Keep several models of a system, or choose one?",
+ "category": "benchmark",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Is it better to average several explanations of a system than to choose the one that fits best, also when the true one is missing?",
+ "result": "Averaging beat choosing by 0.060 to 0.112 in error. With the true reason missing, the plain average was still worse than the simplest model by 0.287. Known methods, 96 small systems, exploratory.",
+ "raw_results": [
+  "rows.jsonl",
+  "look.txt"
+ ],
+ "reproduce": [
+  "python3 -I look.py table rows.jsonl"
+ ],
+ "claims": [
+  {
+   "claim": "average by fit better than choosing",
+   "file": "look.txt",
+   "contains": "Q1 weighted - one, all 96: -0.060 (-0.087 to -0.032)"
+  },
+  {
+   "claim": "plain average worse than the simplest when the reason is missing",
+   "file": "look.txt",
+   "contains": "Q3 kinds - simplest, 24 pause: +0.287 (+0.207 to +0.367)"
+  }
+ ],
+ "negative_findings": [
+  "With the true reason missing, averaging was much worse than the simplest model.",
+  "Over all systems the plain average was not shown better than the simplest model.",
+  "Only 111 of 288 real values lay between the lowest and the highest forecast."
+ ],
+ "limitations": [
+  "Main averages were known before.",
+  "The limit of the alarm comes from the same systems.",
+  "Twelve comparisons, not corrected.",
+  "Internal check, nobody outside has repeated it."
+ ],
+ "related": [
+  "digital-twin-real-job-queues-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "average-or-choose",
+   "category": "benchmark",
+   "question": "Is an average by fit better than the best-fitting model?",
+   "outcome": "SUPPORTED",
+   "result": "-0.060 (-0.087 to -0.032), minus is better",
+   "file": "look.txt",
+   "exploratory": true
+  },
+  {
+   "id": "average-reason-missing",
+   "category": "negative",
+   "question": "Is the plain average better than the simplest model when the true reason is missing?",
+   "outcome": "CONTRADICTED",
+   "result": "+0.287 (+0.207 to +0.367), minus is better",
+   "file": "look.txt",
+   "exploratory": true
+  }
+ ]
+}
