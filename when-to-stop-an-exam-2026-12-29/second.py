@@ -1,4 +1,6 @@
 """Second check, plain Python without numpy: reads the records again, draws its own exams (other random generator), applies the two rules and the fixed exam at the main price."""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import gzip, json, math, random, statistics as St
 from collections import defaultdict
 S = json.load(open("SETTINGS.json")); P = S["prior"]; c = .0003; lo, hi, start, top, z = S["price"]["0.0003"]["bound"]; nf = S["price"]["0.0003"]["fixed"][0]; assert S["price"]["0.0003"]["fixed"][1] == "belief"
@@ -26,3 +28,5 @@ for folder in ("fusion1", "pilot2"):
                 for k, v in one(d).items(): T[seed][k].append(v)
     for o in ("fixed", "limits"):
         x = [St.mean(t["voi"]) - St.mean(t[o]) for t in T.values()]; print(f"{folder}: value of information - {o}: {St.mean(x):+.4f}, standard error {St.stdev(x) / math.sqrt(len(x)):.4f}, better in {sum(v > 0 for v in x)} of {len(x)} seeds")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "second.txt").read_text(): sys.exit("the output differs from second.txt")

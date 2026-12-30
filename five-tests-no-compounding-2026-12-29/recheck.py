@@ -1,4 +1,6 @@
 """python3 -I recheck.py      Calculates every number of README.md again from the raw rows (plain Python, no other packages, under a minute)."""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import json, math, os, random, statistics as st
 H = os.path.dirname(os.path.abspath(__file__)); rows = lambda f: [json.loads(l) for l in open(f"{H}/{f}")]
 def show(name, d, tail=.025, unit=""):
@@ -26,3 +28,5 @@ for a in ("exam2", "exam1", "raw", "flat"): show(a, [end("exam1", a, n) for n in
 for a in ("exam2", "exam1", "raw"): s = [y - x for n in N for v in [[0.] + Q["exam1", a, n]["gains"]] for ok, x, y in zip(Q["exam1", a, n]["accepted"], v, v[1:]) if ok]; print(f"{a}: accepted {len(s)} of 384; worse on the final tasks {sum(v < 0 for v in s)}, worse by more than 0.05 {sum(v < -.05 for v in s)}; steps", [round(st.fmean(([0.] + Q["exam1", a, n]["gains"])[i + 1] - ([0.] + Q["exam1", a, n]["gains"])[i] for n in N), 3) for i in range(4)])
 print("== 4. Outside test 1: gain over the original policy"); N = range(401, 449); pair("outside1", N, "cain", "racing", .025, "main "); pair("outside1", N, "cain", "random"); pair("outside1", N, "racing", "random"); [show(a, [end("outside1", a, n) for n in N]) for a in ("racing", "random", "cain")]
 print("== 5. Sound start test 1: gain over the old start"); N = range(501, 549); pair("sound1", N, "evolve", "stay", .0125, "main "); pair("sound1", N, "evolve", "random", .0125, "main "); pair("sound1", N, "evolve", "blind"); pair("sound1", N, "random", "stay"); [show(a, [end("sound1", a, n) for n in N]) for a in ("evolve", "stay", "random", "blind")]
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "recheck.txt").read_text(): sys.exit("the output differs from recheck.txt")

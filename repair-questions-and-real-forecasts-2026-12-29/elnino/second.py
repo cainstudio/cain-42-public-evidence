@@ -1,4 +1,6 @@
 """second count: own integration of the printed equations, own errors; 3 months ahead described; by phase"""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import json, math, os, re, statistics as st
 H = os.path.dirname(os.path.abspath(__file__)); R = [json.loads(l) for l in open(H + "/rows.jsonl")]; eq = json.load(open(H + "/model.json"))["equations"][0]
 T = {}; W = {}
@@ -18,3 +20,5 @@ for k in (3, 6, 9):
     Q = [x for x in R if x["lead"] == k]; E = lambda x, a: abs(x[a] - x["truth"]); B = {}
     for a in ("fades away", "similar past", "straight line"):
         B = {}; [B.setdefault(x["start"] // 200, []).append(E(x, "found") - E(x, a)) for x in Q]; n = sum(map(len, B.values())); m = sum(map(sum, B.values())) / n; g = len(B); se = math.sqrt(sum((sum(v) - m * len(v)) ** 2 for v in B.values()) * g / (g - 1)) / n; print(f"  {k} months, found - {a}: {m:+.3f} ({m - 2.63 * se:+.3f} to {m + 2.63 * se:+.3f}), blocks {g}, better in {sum(sum(v) < 0 for v in B.values())}")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "second.txt").read_text(): sys.exit("the output differs from second.txt")

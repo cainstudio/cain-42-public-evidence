@@ -1,4 +1,6 @@
 """Counts the tables again from the rows. Python 3 only: python3 -I check.py"""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import csv
 from pathlib import Path
 H = Path(__file__).resolve().parent; rd = lambda n: list(csv.DictReader(open(H / n, newline=""))); T7 = 2.447            # t value for seven sets
@@ -36,3 +38,5 @@ best = []
 for (b, r), v in K.items():
     if r != "equal shares": d = [(x - y) * 100 for x, y in zip(v, K[b, "equal shares"])]; m = mean(d); h = 1.96 * (sum((x - m) ** 2 for x in d) / 39 / 40) ** .5; print(f"  {b} examples, {r}: {m:+.2f} [{m-h:+.2f}, {m+h:+.2f}]"); r != "all known afterwards" and m - h > 0 and best.append((b, r))
 print("  rules better than equal shares beyond doubt:", best or "none")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "check.txt").read_text(): sys.exit("the output differs from check.txt")

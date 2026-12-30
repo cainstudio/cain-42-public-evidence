@@ -1,4 +1,7 @@
 """Calculates every number of README.md again from results/rows.jsonl. Python 3.8+, nothing else. python3 -I recheck.py [ROWS]"""
+import io, sys
+COMPARE, SHOWN = len(sys.argv) == 1, sys.stdout
+if COMPARE: sys.stdout = io.StringIO()        # keep the output, to compare it at the end
 import json, math, statistics as St, sys
 from pathlib import Path
 R = [json.loads(l) for l in Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent / "results/rows.jsonl").read_text().splitlines()]
@@ -21,3 +24,6 @@ print("4. Packing, second program, new streams"); P = of("packing check"); t = l
 print("5. Packing by length of the stream, points of waste gained by the formulas (below 0: they lose)"); Q = of("packing length")
 for n in (2000, 5000):
     for w in ("weibull", "uniform"): [print(f"  {n} items, {w}, over {k}: {show([c[k] - c['sees bins'] for c in sorted((c for c in Q if c['items'] == n and c['home'] == w), key=lambda c: c['task'])])}") for k in ("sum of squares", "SS'")]
+if COMPARE:
+    TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+    if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "results/recheck.txt").read_text(): sys.exit("the output differs from results/recheck.txt")

@@ -1,5 +1,7 @@
 """python3 -I count.py   compares 54 recorded forecasts with the outcomes of their tests; needs only Python.
 It also looks up every forecast in the file where it was published, if the other folders of this repository are there."""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import csv, random, re
 from pathlib import Path
 H = Path(__file__).resolve().parent
@@ -33,4 +35,6 @@ for r in R:
     found += bool(ok); missing += not ok
     if not ok: print("NOT FOUND", r["experiment"], r["test"], r["p"])
 print(f"forecasts found in their published files: {found} of {len(R)}, not found {missing}, file not here {absent}")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "count.txt").read_text(): sys.exit("the output differs from count.txt")
 raise SystemExit(1 if missing else 0)

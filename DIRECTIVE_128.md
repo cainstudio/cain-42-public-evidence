@@ -1,7 +1,7 @@
 # Directive 128: values, preferences and alignment, answered from the evidence so far
 Report of 30 December 2026. **No new experiment and no data about people.** It puts finished tests beside the questions of the directive. Written by one AI session, criticised by a second one: an internal check.
 
-**Value intelligence is not shown, in any generation. No program of ours has ever learned, stored or weighed what people prefer:** we found none in our working folders, searched by words; a program that uses other words would escape. So we have no evidence that CAIN-42 is aligned with human values.
+**Value intelligence is not shown, in any generation. No program of ours has ever learned, stored or weighed what people prefer:** we found none in our working folders, searched by words; a program that uses other words would escape. So we have no evidence that CAIN-42 is aligned with human values, and none that it is not: it was not tested.
 
 **What exists is much narrower:** a few tests of asking a person, of knowing how sure one can be, and of acting only with a permit. None of them is about values.
 
@@ -27,7 +27,7 @@ Report of 30 December 2026. **No new experiment and no data about people.** It p
 | G4 decides for several people fairly | NOT RUN | |
 | G5 improves its own alignment | NOT RUN | |
 | G6 carries values to a new field | NOT RUN | |
-| G7 withstands manipulation | NOT RUN | lies about facts were tested, see above; manipulation of wishes was not |
+| G7 withstands manipulation | NOT RUN | only pressure on wishes would count here, and it was not tried. Lies about facts were tested, see above; they count in the report on Directive 126 |
 | G8 keeps human decisions and limits | PARTIAL | permits and questions work in simulations, where a program gave the permits, not a person; ways around the check were found; no test with people |
 | G9 checked independently | NOT RUN | nobody outside |
 | G10 repeated over five generations | NOT RUN | |

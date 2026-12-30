@@ -1,4 +1,7 @@
 """second.py count | again PART PARTS   count: shares again with other code, t interval over functions, causes. again: 60 bugs redone with other hidden inputs"""
+import io, sys
+COMPARE, SHOWN = sys.argv[1:] == ["count"], sys.stdout
+if COMPARE: sys.stdout = io.StringIO()        # keep the output, to compare it at the end
 import collections, glob, json, os, random, statistics as st, sys
 H = os.path.dirname(os.path.abspath(__file__)); X = {}
 for p in glob.glob(H + "/rows-*.jsonl"):
@@ -18,3 +21,6 @@ else:
     sys.path.insert(0, H); sys.dont_write_bytecode = True; import repair as K, signal; signal.signal(signal.SIGALRM, K.alarm); p, q = map(int, sys.argv[2:]); S = random.Random(7).sample(sorted(X), 60)[p::q]; K.R = lambda s: random.Random(s.replace("truth/", "other truth/") if isinstance(s, str) else s); same = truth = tot = 0
     for f, k in S: d = K.bug(f, K.EXAM[f], k); o = X[f, k]; same += all(d[i] == o[i] for i in ("edit", "tried", "passing", "groups")) and [v[0] for v in d["pick"].values()] == [v[0] for v in o["pick"].values()]; tot += 6; truth += sum(d["pick"][a][1] == o["pick"][a][1] for a in o["pick"])
     print(len(S), "bugs again: same choice", same, "; same verdict with other hidden inputs", truth, "of", tot)
+if COMPARE:
+    TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+    if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "second.txt").read_text(): sys.exit("the output differs from second.txt")

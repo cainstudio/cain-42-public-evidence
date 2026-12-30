@@ -1,4 +1,6 @@
 """second count: truth and shares again with other code; why findings were false; a twentieth of the pool packed again"""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import collections, json, math, os, random, statistics as st, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, "../compact"); import compact as K
 src = open("../compact/second.py").read(); ns = {"collections": collections}; exec(src[src.index("def bf"):src.index("def pack(")], ns)
@@ -29,3 +31,5 @@ for s in random.Random(9).sample(sorted(P), 40):
             if lv + i < 100: c[lv + i] = c.get(lv + i, 0) + 1
         n += 1; bad += abs(100 * (bins / math.ceil(sum(x) / 100) - 1) - P[s][1][j]) > 2e-3
 print(f"packing results made again with other code: {n - bad} of {n} equal")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "second.txt").read_text(): sys.exit("the output differs from second.txt")

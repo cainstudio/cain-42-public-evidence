@@ -15,6 +15,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
 | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) | 2026-12-30 | first order | REPRODUCIBLE | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
+| [One published number is changed: do our own checks notice?](changed-numbers-do-our-checks-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 79 of 192 cases (41%). After 24 check programs were repaired or added, in 118 of the same 192 (61%). 72 changes still show nothing. |
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
@@ -95,6 +96,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | When an old condition returns, is it better than the known rule? | first order | **NOT SHOWN** | +0.038 (-0.015 to +0.091) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
 | Over all conditions, is it better than starting again after an alarm? | first order | **SUPPORTED** | +0.094 (+0.080 to +0.107) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
 | In really new conditions, is it better than refusing every question? | first order | **NOT SHOWN** | -0.018 (-0.054 to +0.018); clearly worse if a wrong answer costs 3 | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
+| Do a package's own checks notice one changed number? | verification, exploratory | **CONTRADICTED** | 79 of 192 (41%) before the repair | [before.jsonl](changed-numbers-do-our-checks-notice-2026-12-30/before.jsonl) |
+| Do the repaired check programs notice more of the same changes? | verification, exploratory | **SUPPORTED** | 118 of 192 (61%), before 79; 72 still show nothing | [after.jsonl](changed-numbers-do-our-checks-notice-2026-12-30/after.jsonl) |
 | Do 10 well chosen checks beat 10 random ones, in both worlds? | negative | **NOT SHOWN** | flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Do 20 well chosen checks beat a plain vote, in both worlds? | negative | **NOT SHOWN** | flights +12.85 (+12.21 to +13.49), stocks -0.07 (-0.63 to +0.48) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Does counting copies only once help, in both worlds? | negative | **NOT SHOWN** | flights +0.70 (+0.39 to +1.01), stocks -0.03 (-0.65 to +0.60) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
@@ -296,11 +299,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 29 |
+| CONTRADICTED | 30 |
 | DESCRIPTIVE | 17 |
 | INVALID | 2 |
 | NOT SHOWN | 82 |
-| SUPPORTED | 102 |
+| SUPPORTED | 103 |
 
 | Kind | Experiments |
 |---|---|
@@ -314,13 +317,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | negative | 42 |
 | second order | 16 |
 | transfer | 10 |
-| verification | 19 |
+| verification | 21 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 45 |
+| REPRODUCIBLE | 46 |
 
 | Kind | Packages |
 |---|---|
@@ -333,7 +336,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 2 |
 | negative | 15 |
 | second_order | 5 |
-| verification | 7 |
+| verification | 8 |
 
 Outside replications: **0**
 

@@ -515,7 +515,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "4fe51f614155b03d7e97c58e5a3c9016d29ff3dde5a30089aebb2871cea41ea4",
+   "manifest_sha256": "ee99f15c4575e95f20ceb5378549c261f3afadfc05bb6db3d3d2ff5b80e4410e",
    "outside_replications": 0
   },
   {
@@ -664,6 +664,58 @@
    "outside_replications": 0
   },
   {
+   "folder": "changed-numbers-do-our-checks-notice-2026-12-30",
+   "id": "changed-numbers-do-our-checks-notice-2026-12-30",
+   "initiative": "Directive 121",
+   "title": "One published number is changed: do our own checks notice?",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "In 79 of 192 cases (41%). After 24 check programs were repaired or added, in 118 of the same 192 (61%). 72 changes still show nothing.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "The repair was made after seeing what was missed, so it shows a closed gap, not strength against new errors.",
+    "One kind of change; 14 of 46 packages could not be tested.",
+    "Unnoticed changes were not sorted; some concern numbers no result uses.",
+    "A check inside a package cannot stop somebody who also changes the page, the stored output and the program.",
+    "Made and checked by sessions on AI models of one family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Before the repair our own check programs missed more than half of the changed numbers.",
+    "72 of 192 changes still show nothing after the repair.",
+    "The first version of the measuring program counted a time-out as an alarm; corrected before publication."
+   ],
+   "related": [
+    "what-our-tests-notice-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "changed-number-noticed",
+     "category": "verification",
+     "question": "Do a package's own checks notice one changed number?",
+     "outcome": "CONTRADICTED",
+     "result": "79 of 192 (41%) before the repair",
+     "file": "before.jsonl",
+     "exploratory": true
+    },
+    {
+     "id": "changed-number-after-repair",
+     "category": "verification",
+     "question": "Do the repaired check programs notice more of the same changes?",
+     "outcome": "SUPPORTED",
+     "result": "118 of 192 (61%), before 79; 72 still show nothing",
+     "file": "after.jsonl",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "e621a854818732a0885c0c25964d74e8fb48818c7fa9cdbb86d19cf6dc834bde",
+   "outside_replications": 0
+  },
+  {
    "folder": "which-answers-to-check-2026-12-29",
    "id": "which-answers-to-check-2026-12-29",
    "initiative": "Directive 51",
@@ -718,7 +770,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "417bf290637f42816cb9cca916aa1b79b423af4b227979e846c69a570c4a41ba",
+   "manifest_sha256": "dd4ded0612ecbb5118125eefc4e4d2caaa45edd393aacff56a5c689262270216",
    "outside_replications": 0
   },
   {
@@ -798,7 +850,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "9391de03886e0c2f77f5d75bc2c3651cc2eecffc6da4d5d40d9f96e90fae9df0",
+   "manifest_sha256": "29bac4df13f54d42b05aa5a6593078ff5ff065d89c259007dbc802fd44d5229d",
    "outside_replications": 0
   },
   {
@@ -859,7 +911,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "efda495f24fbf94b1fc1aa0c3f78ff85dfc4249824e18c33b4a7ce1aaeccc0b8",
+   "manifest_sha256": "65d3c9c7c09106b82205ecfa825e12bfe89ef4e9f31625429bba96376d6042bb",
    "outside_replications": 0
   },
   {
@@ -982,7 +1034,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "897133bbfee497c3a4bd52a0a0665d2c8d7612c161b44db7ff76052fc45cf116",
+   "manifest_sha256": "3dcf98625cb0ebb7ba5e601754854265641c206c3869764b8211f059a66f744c",
    "outside_replications": 0
   },
   {
@@ -1066,7 +1118,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "3ecc1ee341f7370a61b7d18140bd47cfe5118fc01fe3ac625fb9677b85c98beb",
+   "manifest_sha256": "57c916e911453c1c0939e943676d117eb41196e61ee975b3c97a2e696e392305",
    "outside_replications": 0
   },
   {
@@ -1199,7 +1251,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "5c507f5bad0e8356325be63cec76d5b8918f9a511dad2e6df24d3a66a554dd8a",
+   "manifest_sha256": "d17840c941fca463bd23fe990bccbd742810a8836cb0145300634ac10290da93",
    "outside_replications": 0
   },
   {
@@ -1318,7 +1370,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "b0f68bc711f572414ef9ffdcec13e3b07e772dddea5df0ebf66ca4f8c691373d",
+   "manifest_sha256": "6766d5b7665773e2dbe29ae02604e916071747ad3bd0f5f1e6d63038223ec59a",
    "outside_replications": 0
   },
   {
@@ -1380,7 +1432,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "f85de9a93d9212e6ab278991f18883a5e364313dd87ad717163cc0b056b4a4c2",
+   "manifest_sha256": "3033a027b3c067cb3a1995fe97a85a9786adcddff8d36858e9409f0ff6a31f27",
    "outside_replications": 0
   },
   {
@@ -1394,6 +1446,7 @@
    "result": "Mixed. One chosen question raises correct repairs from 80% to 95.5%; a vote does not help. Found equations beat similar past states on simulated systems, but win nothing at 6 months on real El Nino records.",
    "source_revision": null,
    "reproduce": [
+    "python3 -I check.py",
     "python3 -I repair/repair.py report",
     "python3 -I repair/second.py count",
     "python3 -I dynamics/dynamics.py report",
@@ -1456,7 +1509,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "9a16bd52b0d1d7b64897a5f46407c3d5e7ba9340d33ffce0f3d397e9096aa88f",
+   "manifest_sha256": "9de1b4eb22f561ba3c1d2e3ce557de5d0c23fed4f6382da4b5ba1ff42987a181",
    "outside_replications": 0
   },
   {
@@ -1547,7 +1600,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "3f0a5a7e73a60ef3ce7961aa7b7702999fe924688c3618f34da2c010e0ad3fda",
+   "manifest_sha256": "a1a62fd9722752ac0b96275401a151070c16cecddceae96c05bb2eafc86da39b",
    "outside_replications": 0
   },
   {
@@ -1856,7 +1909,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "6a744b8f3634958a290fb6e604d5b852cfc2f2ea4ba25edb7db36096b122b746",
+   "manifest_sha256": "a9f116aaaf0f2aaa5980fc9a3cc184580513b4dc4b981d48cefa272ca1a404f7",
    "outside_replications": 0
   },
   {
@@ -1992,7 +2045,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "59ccca53c0de7f1fc7f5818d3088eb30a759bc3ea62c27afe391fd6659d06430",
+   "manifest_sha256": "7153c6e3056068430181b0f261817fd9607053c7eafb3bfd1f0a0cb116c228b0",
    "outside_replications": 0
   },
   {
@@ -2096,7 +2149,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "02cda09af4127b93d79079982078cf0927c4740d3396debf5a7e4a9d0785a66d",
+   "manifest_sha256": "5a1f9268bc6806cecdf7bf1f343002238a4ede941e108733fa2a2ff0ebcc3afb",
    "outside_replications": 0
   },
   {
@@ -2372,7 +2425,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "5add137c1e21b8a339bbdc656493ba558e4fdeb76900df54586c3444d82b7a3f",
+   "manifest_sha256": "9f040346c066b13985f243461a953e4312ab506b50e3922763e778ee8599a76f",
    "outside_replications": 0
   },
   {
@@ -2591,7 +2644,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "4b0d2f457fec20c132563556dbd4de4aa07db6a2abd845743cbc0988b38a0b15",
+   "manifest_sha256": "f73de1815a1224e473d5bd1b8a8c1c3457e28d36b048d0d42c1918ed6c5879c4",
    "outside_replications": 0
   },
   {
@@ -2712,7 +2765,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "f87c79b11610fed448b5c1fc58b962c76310344d90352f74b0e862a74a5be4c0",
+   "manifest_sha256": "0d0d4374d511aa3e630a0797a892fca7c82fe190120dc7ed1e8e39d3ee0dd215",
    "outside_replications": 0
   },
   {
@@ -2726,6 +2779,7 @@
    "result": "Setting a variable by coin gave 1.0% false causal claims; watching alone gave 33.7% (PC), 60.6% (correlation) and 62.6% (prediction).",
    "source_revision": null,
    "reproduce": [
+    "python3 -I check.py",
     "python3 -I truth.py report",
     "python3 -I test_truth.py"
    ],
@@ -2773,7 +2827,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "761ff431aed741ff780aaedde989ea30445980aae964ea749abe640f9ff11a58",
+   "manifest_sha256": "5431b8bb4b1695e9a38310ad4c74c88ddbfaa67c1f9adaea7e4c9856b84b6ad6",
    "outside_replications": 0
   },
   {
@@ -3871,7 +3925,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "0934e83a91b8376dcf4621eca106254e52539ff8e483c8791d579dc05382d3f1",
+   "manifest_sha256": "44083586278a50b045112f9316931ea235321a5e2233e18cce1fd7b77f6ecfc2",
    "outside_replications": 0
   }
  ]
