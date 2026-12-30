@@ -41,7 +41,7 @@ The rows were sorted into familiar and new after the results were seen. In simul
 | G4 finds the causes of its own errors | NOT RUN | AI critics [found 22 of 22 planted errors](self-critic-test-2026-12-29) in studies of others, as a simple program did. That is another question |
 | G5 corrects itself on new tasks | PARTIAL | the [repair test](repair-questions-and-real-forecasts-2026-12-29) corrects the code of others, with single planted errors |
 | G6 chooses its strategy | FAIL (advantage not shown) | the [learned chooser](designed-schedules-2026-12-29/choose/RESULT.md) cost 1.04 (0.94 to 1.16) of a simple rule |
-| G7 more reliable decisions through it | PARTIAL | the first three rows of the second table, all on made-up problems |
+| G7 more reliable decisions through it | PARTIAL | the first three rows of the second table, all on made-up problems or real functions with planted errors |
 | G8 hands its self-knowledge on | NOT RUN | |
 | G9 gets better at knowing itself | NOT RUN | |
 | G10 repeated by outsiders | NOT RUN | |
