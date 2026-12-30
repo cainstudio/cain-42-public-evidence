@@ -1,0 +1,18 @@
+48 whole chains of 48 | 7 ways
+B1 +0.0022 (-0.0073 to +0.0116): NOT SHOWN
+   other kind of world, apart +0.0002 (-0.0203 to +0.0208)
+B2 +0.0205 (+0.0080 to +0.0331): SUPPORTED
+   other kind of world, apart +0.0229 (+0.0012 to +0.0446)
+B3 -0.0032 (-0.0124 to +0.0060): NOT SHOWN
+   other kind of world, apart -0.0044 (-0.0177 to +0.0089)
+B4 +0.0164 (+0.0090 to +0.0237): SUPPORTED
+   other kind of world, apart +0.0192 (+0.0030 to +0.0354)
+beside: long search, last fifth of the budget +0.0046 (-0.0015 to +0.0107)
+beside: self-changing minus generations -0.0072 (-0.0186 to +0.0043)
+generations      -0.112 +0.368 +0.432 +0.446 +0.453 +0.456 | other +0.032 | runs [np.float64(4800.0)] | cpu 19.6 | adopted 3.52
+handbuilt_tuned  +0.456 +0.459 +0.459 +0.456 +0.457 +0.456 | other +0.039 | runs [np.float64(4752.0), np.float64(4768.0), np.float64(4784.0)] | cpu 24.2 | adopted 0.0
+notinherited     -0.112 +0.268 +0.419 +0.437 +0.445 +0.452 | other +0.026 | runs [np.float64(4800.0)] | cpu 16.9 | adopted 3.67
+onelong          -0.112 +0.360 +0.428 +0.445 +0.449 +0.453 | other +0.032 | runs [np.float64(4752.0), np.float64(4768.0), np.float64(4784.0)] | cpu 20.4 | adopted 0.0
+random           -0.112 +0.410 +0.429 +0.434 +0.437 +0.439 | other +0.013 | runs [np.float64(4800.0)] | cpu 16.9 | adopted 0.0
+restart          -0.112 +0.327 +0.413 +0.427 +0.432 +0.435 | other +0.009 | runs [np.float64(4800.0)] | cpu 11.4 | adopted 2.1
+selfimproving    -0.112 +0.268 +0.400 +0.431 +0.441 +0.448 | other +0.022 | runs [np.float64(4800.0)] | cpu 16.3 | adopted 3.58

@@ -10,6 +10,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [How much could the right method for each kind of problem bring?](right-method-per-kind-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory. |
 | [Is sharing still worth it when one member lies?](one-liar-in-a-team-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie. |
 | [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
+| [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033). Planned, internal. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
@@ -77,6 +78,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do longer missions need a person more often? | verification, exploratory | **SUPPORTED** | -14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | Does length cost anything where every step can be checked? | verification, exploratory | **NOT SHOWN** | +0.5 points (-0.9 to +2.0), same number of faults at every length | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | How many questions would believing an ok spare? | verification, exploratory | **DESCRIPTIVE** | up to 4,239 of 5,220, wrong in 194 | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
+| Do five generations beat one long search with the same limit of runs? | benchmark | **NOT SHOWN** | +0.002 (-0.007 to +0.012) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
+| Does inheriting the agent beat starting anew in each generation? | benchmark | **SUPPORTED** | +0.021 (+0.008 to +0.033); processor time not equal | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
+| Does inheriting the improver's settings help (second order)? | benchmark | **NOT SHOWN** | -0.003 (-0.012 to +0.006) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
+| Do five generations beat random settings with successive halving? | benchmark | **SUPPORTED** | +0.016 (+0.009 to +0.024); processor time not equal | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Did a line of the main engine improve five times in a row? | benchmark, exploratory | **NOT SHOWN** | 0 of 396 lines; at most three improvements in one line | [lines.csv](improvements-per-line-2026-12-30/lines.csv) |
 | Did lines of the main engine end above their start? | benchmark, exploratory | **DESCRIPTIVE** | 365 of 396 ended above their start, none below; 29 adopted steps were worse than their parent | [lines.csv](improvements-per-line-2026-12-30/lines.csv) |
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
@@ -305,13 +310,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 30 |
 | DESCRIPTIVE | 18 |
 | INVALID | 2 |
-| NOT SHOWN | 83 |
-| SUPPORTED | 103 |
+| NOT SHOWN | 85 |
+| SUPPORTED | 105 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 16 |
+| benchmark | 20 |
 | closed loop | 19 |
 | evolution | 39 |
 | first order | 58 |
@@ -326,7 +331,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 47 |
+| REPRODUCIBLE | 48 |
 
 | Kind | Packages |
 |---|---|
@@ -337,7 +342,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |
-| negative | 15 |
+| negative | 16 |
 | second_order | 5 |
 | verification | 8 |
 

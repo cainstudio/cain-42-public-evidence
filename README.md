@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: does it help to inherit the way of improving? Not shown
+**A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) did not help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time: +0.021 (+0.008 to +0.033). No CAIN-42 engine took part.
+
 ## New on 30 December 2026: mathematics, new algorithms and proofs
 **We know of no new mathematics found by any program or session of ours.** [Directive 139, answered from the evidence](DIRECTIVE_139.md), no gate complete. The proof checker Lean accepted our proofs of known kinds of statements, and searches found a few useful variants of known methods. Getting better at finding them was tried and not shown.
 
@@ -195,6 +198,7 @@ Most packages need only Python 3.10 or newer. These need more:
 | [when to stop an exam](when-to-stop-an-exam-2026-12-29) | numpy, scipy |
 | new rows of [the memory of sources](memory-of-sources-2026-12-29) and [the usual methods](textbook-is-enough-2026-12-29) | numpy |
 | the second counts and new rows of [the acting agent](agent-in-a-grid-world-2026-12-29), [the advisers](advisers-with-common-errors-2026-12-29) and [the job queue](job-queue-unknown-times-2026-12-29) | numpy, scipy; gcc for the first and third |
+| the second count and new rows of [the inherited improver settings](inherited-improver-settings-2026-12-30) | numpy, scipy, gcc |
 | planting errors again in [what our tests notice](what-our-tests-notice-2026-12-30) | git, bubblewrap |
 | learning the weights again in [the forecast mixtures](forecast-mixtures-2026-12-30) | numpy |
 | new rows of [the changing conditions](changing-conditions-digits-2026-12-30) | numpy and the file `optdigits.tra` |
