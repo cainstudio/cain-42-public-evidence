@@ -35,6 +35,10 @@ These pages are written by [a program](status/build.py) from data files, and [an
 
 ## New on 30 December 2026: does it help to inherit the way of improving? Not shown
 **A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) was not shown to help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time, +0.021 (+0.008 to +0.033), but with 1.7 times the processor time. No CAIN-42 engine took part.
+## New on 30 December 2026: complex systems, and shortening knowledge
+- **[Directive 146](DIRECTIVE_146.md):** a system that understands and improves large connected systems is not shown. Our largest test had 50 connected parts, all simulated, and simple or known rules were hard to beat.
+- **[Directive 147](DIRECTIVE_147.md):** getting better at storing and passing on knowledge is not shown. In [a count made afterwards](short-rule-on-unseen-kinds-2026-12-30) one short rule did better than the full memory on kinds never seen.
+
 ## New on 30 December 2026: a family tree of programs, and noticing that one is wrong
 - **[Directive 144](DIRECTIVE_144.md):** programs that become better at evolving from generation to generation are not shown.
 - **[Directive 145](DIRECTIVE_145.md):** a system that keeps its picture of the world true by itself is not shown. Noticing an error worked in several small tests. Correcting on a wrong or unchecked reason did harm more than once.

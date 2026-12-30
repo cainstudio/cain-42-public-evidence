@@ -1,0 +1,21 @@
+compact - memory, 95% bootstrap over streams
+known kinds                  -0.08 (-0.24 to +0.08), 192 streams, first better 25, equal 134, worse 33
+unseen kinds                 -0.96 (-1.40 to -0.57), 192 streams, first better 55, equal 108, worse 29
+  triangle                   -0.18 (-0.43 to -0.01), 48 streams, first better 7, equal 39, worse 2
+  two humps                  -1.02 (-1.64 to -0.47), 48 streams, first better 16, equal 21, worse 11
+  many tiny items            +0.00 (+0.00 to +0.00), 48 streams, first better 0, equal 48, worse 0
+  near a third               -2.65 (-4.16 to -1.25), 48 streams, first better 32, equal 0, worse 16
+memory - best fit, 95% bootstrap over streams
+known kinds                  -1.26 (-1.50 to -1.00), 192 streams, first better 144, equal 30, worse 18
+unseen kinds                 -0.01 (-0.49 to +0.50), 192 streams, first better 88, equal 45, worse 59
+  triangle                   -2.22 (-2.73 to -1.75), 48 streams, first better 40, equal 0, worse 8
+  two humps                  -0.28 (-1.03 to +0.49), 48 streams, first better 26, equal 7, worse 15
+  many tiny items            -0.00 (-0.02 to +0.01), 48 streams, first better 6, equal 38, worse 4
+  near a third               +2.47 (+1.07 to +4.02), 48 streams, first better 16, equal 0, worse 32
+compact - best fit, 95% bootstrap over streams
+known kinds                  -1.33 (-1.53 to -1.14), 192 streams, first better 142, equal 44, worse 6
+unseen kinds                 -0.97 (-1.19 to -0.76), 192 streams, first better 97, equal 76, worse 19
+  triangle                   -2.40 (-2.86 to -1.94), 48 streams, first better 42, equal 0, worse 6
+  two humps                  -1.30 (-1.78 to -0.87), 48 streams, first better 33, equal 8, worse 7
+  many tiny items            -0.00 (-0.02 to +0.01), 48 streams, first better 6, equal 38, worse 4
+  near a third               -0.18 (-0.31 to -0.08), 48 streams, first better 16, equal 30, worse 2
