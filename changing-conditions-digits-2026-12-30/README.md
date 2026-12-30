@@ -27,7 +27,7 @@ The first and the fourth only repeat what our first looks had shown; they are no
 | **library that also looks** | **5.8%** | **+0.729** | +0.831 | +0.634 | -0.018 | -0.377 |
 | is told the condition | 4.3% | +0.741 | +0.836 | +0.896 | +0.172 | +0.099 |
 
-"Old returns" and "really new" count the first five batches after the change.
+"Old returns" and "really new" count the first five batches after the change. Left out of the table is an old condition with a small change: there the agent (+0.808) only equals the plain library (+0.806) and the alarm on errors (+0.798).
 
 ## What goes with these numbers
 - **It does not know well enough that it does not know.** In really new conditions it does no better than refusing every question. If a wrong answer costs 3 instead of 1, refusing is clearly better (-0.377, -0.465 to -0.288). The price of 1 was set by hand.
