@@ -1,201 +1,197 @@
 number,line,change,place,noticed
-0,130,rule off,if __name__ == '__main__':,1
-1,38,rule off,"if not isinstance(e['exploratory'], bool):",1
-2,39,rule off,"if r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, t",1
-3,46,rule off,"if not isinstance(e, dict) or set(e) != FIELDS:",1
-4,47,rule off,if kinds(e):,1
-5,48,rule off,if e['status'] not in STATUS:,1
-6,49,rule off,if e['category'] not in CATEGORY:,1
-7,50,rule off,"if not re.fullmatch('[a-z0-9][a-z0-9-]{4,79}', str(e['id'])):",1
-8,51,rule off,"if not re.fullmatch('\\d{4}-\\d\\d-\\d\\d', str(e['date'])):",1
-9,54,rule off,if not e['limitations']:,1
-10,55,rule off,if not e['negative_findings']:,1
-11,79,rule off,if not names or len(names) != len(set(names)):,1
-12,84,rule off,if r and r.get('commit') and r.get('public') and r.get('local'):,1
-13,87,rule off,if rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']):,1
-14,88,rule off,if rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']):,1
-15,93,rule off,if len(outside) != len(e['outside_checks']):,1
-16,94,rule off,if e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside):,1
-17,95,rule off,if e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for,1
-18,96,rule off,"if not all((isinstance(x, dict) and isinstance(x.get('id'), str) for x in e['experiments']",1
-19,130,Eq to NotEq,__name__ == '__main__',1
-20,131,rule off,if sys.argv[1] == '--seal':,1
-21,135,rule off,if '--write' in sys.argv and (not failed):,1
-22,24,and/or exchanged,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
-23,24,part 1 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
-24,24,part 2 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
-25,24,part 3 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
-26,24,part 4 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
-27,24,part 5 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
-28,39,and/or exchanged,"r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type",1
-29,39,part 1 dropped,"r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type",1
-30,39,part 2 dropped,"r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type",1
-31,46,and/or exchanged,"not isinstance(e, dict) or set(e) != FIELDS",1
-32,46,part 1 dropped,"not isinstance(e, dict) or set(e) != FIELDS",1
-33,46,part 2 dropped,"not isinstance(e, dict) or set(e) != FIELDS",1
-34,48,NotIn to In,e['status'] not in STATUS,1
-35,49,NotIn to In,e['category'] not in CATEGORY,1
-36,49,alarm removed,say('unknown category'),1
-37,50,alarm removed,say('malformed id'),1
-38,51,alarm removed,say('malformed date'),1
-39,53,rule off,if not str(e[k]).strip():,1
-40,54,alarm removed,say('no limitations given'),1
-41,55,alarm removed,"say(""negative findings: write what failed, or 'none observed'"")",1
-42,65,rule off,if p.is_symlink():,1
-43,66,rule off,if n not in listed:,1
-44,68,rule off,if SECRET.search(p.read_bytes()):,1
-45,70,rule off,"if not inside(folder, n):",1
-46,72,rule off,"if not inside(folder, n):",1
-47,75,rule off,"if not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinsta",1
-48,76,rule off,"if not inside(folder, c['file']):",1
-49,79,and/or exchanged,not names or len(names) != len(set(names)),1
-50,79,part 1 dropped,not names or len(names) != len(set(names)),1
-51,79,part 2 dropped,not names or len(names) != len(set(names)),1
-52,79,alarm removed,"say('experiments: at least one, every id once')",1
-53,81,rule off,"if not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result'",1
-54,82,rule off,if x['file'] not in e['raw_results']:,1
-55,84,and/or exchanged,r and r.get('commit') and r.get('public') and r.get('local'),1
-56,84,part 1 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
-57,84,part 2 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
-58,84,part 3 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
-59,84,part 4 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
-60,85,rule off,"if subprocess.run(['git', '-C', str(folder), 'cat-file', '-e', f""{r['commit']}^{{commit}}""",1
-61,87,and/or exchanged,rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']),1
-62,87,part 1 dropped,rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']),1
-63,87,part 2 dropped,rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']),1
-64,87,alarm removed,say('status needs commands to repeat'),1
-65,88,and/or exchanged,rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']),1
-66,88,part 1 dropped,rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']),1
-67,88,part 2 dropped,rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']),1
-68,88,alarm removed,say('status needs raw results'),1
-69,91,rule off,"if m and (not (inside(folder, m[1]) or inside(folder.parent, m[1]))):",1
-70,93,NotEq to Eq,len(outside) != len(e['outside_checks']),1
-71,93,alarm removed,"say('an outside check needs: by, kind, report (a file here), same_project false')",1
-72,94,and/or exchanged,e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside),1
-73,94,part 1 dropped,e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside),1
-74,94,part 2 dropped,e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside),1
-75,94,alarm removed,say('INDEPENDENTLY_VERIFIED without an outside report'),1
-76,95,and/or exchanged,e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for x ,1
-77,95,part 1 dropped,e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for x ,1
-78,95,part 2 dropped,e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for x ,1
-79,95,alarm removed,say('EXTERNALLY_REPLICATED without an outside replication report'),1
-80,104,rule off,if not e:,1
-81,107,rule off,if any((o['id'] == e['id'] for o in E.values())):,1
-82,131,Eq to NotEq,sys.argv[1] == '--seal',1
-83,134,and/or exchanged,any(bad.values()) or not bad,1
-84,134,part 1 dropped,any(bad.values()) or not bad,1
-85,134,part 2 dropped,any(bad.values()) or not bad,1
-86,135,and/or exchanged,'--write' in sys.argv and (not failed),1
-87,135,part 1 dropped,'--write' in sys.argv and (not failed),1
-88,135,part 2 dropped,'--write' in sys.argv and (not failed),1
-89,34,and/or exchanged,"isinstance(x, str) and bool(x.strip())",1
-90,34,part 1 dropped,"isinstance(x, str) and bool(x.strip())",1
-91,34,part 2 dropped,"isinstance(x, str) and bool(x.strip())",0
-92,39,IsNot to Is,r is not None,1
-93,46,NotEq to Eq,set(e) != FIELDS,1
-94,53,alarm removed,say(f'empty: {k}'),1
-95,60,rule off,if n in listed:,1
-96,62,alarm removed,say('SHA256SUMS: missing or unreadable'),1
-97,65,alarm removed,say(f'link instead of file: {n}'),1
-98,66,NotIn to In,n not in listed,1
-99,66,alarm removed,say(f'not in the list: {n}'),1
-100,67,rule off,if listed[n] != sha(p):,1
-101,68,alarm removed,"say(f'key, private path or mail address: {n}')",1
-102,70,alarm removed,say(f'listed but missing or outside: {n}'),1
-103,72,alarm removed,say(f'raw result missing: {n}'),1
-104,73,rule off,if not (folder / n).stat().st_size:,1
-105,75,and/or exchanged,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
-106,75,part 1 dropped,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
-107,75,part 2 dropped,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
-108,75,part 3 dropped,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
-109,75,alarm removed,say('malformed claim'),1
-110,76,alarm removed,"say(f""claim points to a missing file: {c['file']}"")",1
-111,77,rule off,if not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(e,1
-112,79,NotEq to Eq,len(names) != len(set(names)),1
-113,81,and/or exchanged,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
-114,81,part 1 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
-115,81,part 2 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
-116,81,part 3 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
-117,81,part 4 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
-118,81,part 5 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
-119,81,part 6 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
-120,81,alarm removed,"say(f""malformed experiment: {(x.get('id') if isinstance(x, dict) else x)}"")",1
-121,82,NotIn to In,x['file'] not in e['raw_results'],1
-122,82,alarm removed,"say(f""experiment without its raw result: {x['id']}"")",1
-123,85,alarm removed,"say(f""unknown commit: {r['commit']}"")",1
-124,87,GtE to Gt,rank >= STATUS.index('LOCALLY_TESTED'),1
-125,88,GtE to Gt,rank >= STATUS.index('REPRODUCIBLE'),1
-126,91,and/or exchanged,"m and (not (inside(folder, m[1]) or inside(folder.parent, m[1])))",1
-127,91,part 1 dropped,"m and (not (inside(folder, m[1]) or inside(folder.parent, m[1])))",1
-128,91,part 2 dropped,"m and (not (inside(folder, m[1]) or inside(folder.parent, m[1])))",1
-129,91,alarm removed,say(f'command names a missing program: {m[1]}'),1
-130,94,Eq to NotEq,e['status'] == 'INDEPENDENTLY_VERIFIED',1
-131,95,Eq to NotEq,e['status'] == 'EXTERNALLY_REPLICATED',1
-132,110,rule off,"if inside(f, n):",1
-133,135,In to NotIn,'--write' in sys.argv,1
-134,36,and/or exchanged,"not isinstance(e[k], list) or not all(map(text, e[k]))",1
-135,36,part 1 dropped,"not isinstance(e[k], list) or not all(map(text, e[k]))",1
-136,36,part 2 dropped,"not isinstance(e[k], list) or not all(map(text, e[k]))",1
-137,39,and/or exchanged,"isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type(None)))",1
-138,39,part 1 dropped,"isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type(None)))",1
-139,39,part 2 dropped,"isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type(None)))",1
-140,60,In to NotIn,n in listed,1
-141,60,alarm removed,say(f'listed twice: {n}'),1
-142,67,NotEq to Eq,listed[n] != sha(p),1
-143,67,alarm removed,say(f'changed: {n}'),1
-144,73,alarm removed,say(f'raw result empty: {n}'),1
-145,75,NotEq to Eq,"set(c) != {'claim', 'file', 'contains'}",1
-146,77,and/or exchanged,not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(erro,1
-147,77,part 1 dropped,not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(erro,1
-148,77,part 2 dropped,not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(erro,1
-149,77,alarm removed,"say(f""claim not found in {c['file']}: {c['contains']!r}"")",1
-150,81,NotEq to Eq,"set(x) != {'id', 'category', 'question', 'outcome', 'result', 'file', 'exploratory'}",1
-151,81,NotIn to In,x['category'] not in CATEGORY,1
-152,81,NotIn to In,x['outcome'] not in OUTCOME,1
-153,92,and/or exchanged,"isinstance(x, dict) and x.get('same_project') is False and all((isinstance(x.get(k), str) ",1
-154,92,part 1 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((isinstance(x.get(k), str) ",1
-155,92,part 2 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((isinstance(x.get(k), str) ",1
-156,92,part 3 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((isinstance(x.get(k), str) ",1
-157,92,part 4 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((isinstance(x.get(k), str) ",1
-158,112,rule off,if other != name:,1
-159,27,and/or exchanged,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
-160,27,part 1 dropped,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
-161,27,part 2 dropped,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
-162,27,part 3 dropped,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
-163,77,NotIn to In,c['contains'] not in (folder / c['file']).read_text(errors='replace'),1
-164,91,and/or exchanged,"inside(folder, m[1]) or inside(folder.parent, m[1])",1
-165,91,part 1 dropped,"inside(folder, m[1]) or inside(folder.parent, m[1])",1
-166,91,part 2 dropped,"inside(folder, m[1]) or inside(folder.parent, m[1])",1
-167,92,Is to IsNot,x.get('same_project') is False,1
-168,96,and/or exchanged,"isinstance(x, dict) and isinstance(x.get('id'), str)",1
-169,96,part 1 dropped,"isinstance(x, dict) and isinstance(x.get('id'), str)",1
-170,96,part 2 dropped,"isinstance(x, dict) and isinstance(x.get('id'), str)",1
-171,101,NotIn to In,'.git' not in p.parts,1
-172,106,In to NotIn,x['id'] in used,1
-173,107,Eq to NotEq,o['id'] == e['id'],1
-174,112,NotEq to Eq,other != name,1
-175,114,NotIn to In,i not in ids,1
-176,123,plus/minus exchanged,'# Evidence registry\n\nWritten by `check_evidence.py` after every package passed. One lin,1
-177,27,and/or exchanged,p.is_file() or p.is_symlink(),1
-178,27,part 1 dropped,p.is_file() or p.is_symlink(),1
-179,27,part 2 dropped,p.is_file() or p.is_symlink(),1
-180,27,NotIn to In,'__pycache__' not in p.parts,1
-181,85,True/False exchanged,True,0
-182,92,True/False exchanged,False,1
-183,95,Eq to NotEq,x.get('kind') == 'replication',1
-184,119,Eq to NotEq,x['kind'] == 'replication',1
-185,119,True/False exchanged,True,1
-186,120,True/False exchanged,False,1
-187,27,and/or exchanged,p.parent == folder and p.name in SKIP,1
-188,27,part 1 dropped,p.parent == folder and p.name in SKIP,1
-189,27,part 2 dropped,p.parent == folder and p.name in SKIP,1
-190,81,and/or exchanged,"isinstance(x[k], str) and x[k].strip()",1
-191,81,part 1 dropped,"isinstance(x[k], str) and x[k].strip()",1
-192,81,part 2 dropped,"isinstance(x[k], str) and x[k].strip()",1
-193,92,and/or exchanged,"isinstance(x.get(k), str) and x[k].strip()",1
-194,92,part 1 dropped,"isinstance(x.get(k), str) and x[k].strip()",1
-195,92,part 2 dropped,"isinstance(x.get(k), str) and x[k].strip()",1
-196,27,Eq to NotEq,p.parent == folder,1
-197,27,In to NotIn,p.name in SKIP,1
-198,121,Eq to NotEq,r[k] == v,1
-199,122,Eq to NotEq,x[k] == v,1
+0,138,rule off,if __name__ == '__main__':,1
+1,40,rule off,"if not isinstance(e['exploratory'], bool):",1
+2,41,rule off,"if r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, t",1
+3,53,rule off,"if not isinstance(e, dict) or set(e) != FIELDS:",1
+4,54,rule off,if kinds(e):,1
+5,56,rule off,if e['status'] not in STATUS:,1
+6,57,rule off,if e['category'] not in CATEGORY:,1
+7,58,rule off,"if not re.fullmatch('[a-z0-9][a-z0-9-]{4,79}', str(e['id'])):",1
+8,59,rule off,"if not re.fullmatch('\\d{4}-\\d\\d-\\d\\d', str(e['date'])):",1
+9,62,rule off,if not e['limitations']:,1
+10,63,rule off,if not e['negative_findings']:,1
+11,87,rule off,if not names or len(names) != len(set(names)):,1
+12,92,rule off,if r and r.get('commit') and r.get('public') and r.get('local'):,1
+13,95,rule off,if rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']):,1
+14,96,rule off,if rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']):,1
+15,101,rule off,if len(outside) != len(e['outside_checks']):,1
+16,102,rule off,if e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside):,1
+17,103,rule off,if e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for,1
+18,104,rule off,"if not all((isinstance(x, dict) and isinstance(x.get('id'), str) for x in e['experiments']",1
+19,138,Eq to NotEq,__name__ == '__main__',1
+20,139,rule off,if sys.argv[1] == '--seal':,1
+21,143,rule off,if '--write' in sys.argv and (not failed):,1
+22,22,and/or exchanged,"isinstance(x, str) and any((c.isalnum() for c in x))",1
+23,22,part 1 dropped,"isinstance(x, str) and any((c.isalnum() for c in x))",1
+24,22,part 2 dropped,"isinstance(x, str) and any((c.isalnum() for c in x))",1
+25,26,and/or exchanged,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
+26,26,part 1 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
+27,26,part 2 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
+28,26,part 3 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
+29,26,part 4 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
+30,26,part 5 dropped,"isinstance(name, str) and (not Path(name).is_absolute()) and p.resolve().is_relative_to(fo",1
+31,41,and/or exchanged,"r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type",1
+32,41,part 1 dropped,"r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type",1
+33,41,part 2 dropped,"r is not None and (not (isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type",1
+34,53,and/or exchanged,"not isinstance(e, dict) or set(e) != FIELDS",1
+35,53,part 1 dropped,"not isinstance(e, dict) or set(e) != FIELDS",1
+36,53,part 2 dropped,"not isinstance(e, dict) or set(e) != FIELDS",1
+37,56,NotIn to In,e['status'] not in STATUS,1
+38,57,NotIn to In,e['category'] not in CATEGORY,1
+39,57,alarm removed,say('unknown category'),1
+40,58,alarm removed,say('malformed id'),1
+41,59,alarm removed,say('malformed date'),1
+42,61,rule off,if not text(e[k]):,1
+43,62,alarm removed,say('no limitations given'),1
+44,63,alarm removed,"say(""negative findings: write what failed, or 'none observed'"")",1
+45,73,rule off,if p.is_symlink():,1
+46,74,rule off,if n not in listed:,1
+47,76,rule off,if SECRET.search(p.read_bytes()):,1
+48,78,rule off,"if not inside(folder, n):",1
+49,80,rule off,"if not inside(folder, n):",1
+50,83,rule off,"if not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinsta",1
+51,84,rule off,"if not inside(folder, c['file']):",1
+52,87,and/or exchanged,not names or len(names) != len(set(names)),1
+53,87,part 1 dropped,not names or len(names) != len(set(names)),1
+54,87,part 2 dropped,not names or len(names) != len(set(names)),1
+55,87,alarm removed,"say('experiments: at least one, every id once')",1
+56,89,rule off,"if not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result'",1
+57,90,rule off,if x['file'] not in e['raw_results']:,1
+58,92,and/or exchanged,r and r.get('commit') and r.get('public') and r.get('local'),1
+59,92,part 1 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
+60,92,part 2 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
+61,92,part 3 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
+62,92,part 4 dropped,r and r.get('commit') and r.get('public') and r.get('local'),1
+63,93,rule off,"if subprocess.run(['git', '-C', str(folder), 'cat-file', '-e', f""{r['commit']}^{{commit}}""",1
+64,95,and/or exchanged,rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']),1
+65,95,part 1 dropped,rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']),1
+66,95,part 2 dropped,rank >= STATUS.index('LOCALLY_TESTED') and (not e['reproduce']),1
+67,95,alarm removed,say('status needs commands to repeat'),1
+68,96,and/or exchanged,rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']),1
+69,96,part 1 dropped,rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']),1
+70,96,part 2 dropped,rank >= STATUS.index('REPRODUCIBLE') and (not e['raw_results']),1
+71,96,alarm removed,say('status needs raw results'),1
+72,99,rule off,"if m and (not (inside(folder, m[1]) or inside(folder.parent, m[1]))):",1
+73,101,NotEq to Eq,len(outside) != len(e['outside_checks']),1
+74,101,alarm removed,"say('an outside check needs: by, kind, report (a file here), same_project false')",1
+75,102,and/or exchanged,e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside),1
+76,102,part 1 dropped,e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside),1
+77,102,part 2 dropped,e['status'] == 'INDEPENDENTLY_VERIFIED' and (not outside),1
+78,102,alarm removed,say('INDEPENDENTLY_VERIFIED without an outside report'),1
+79,103,and/or exchanged,e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for x ,1
+80,103,part 1 dropped,e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for x ,1
+81,103,part 2 dropped,e['status'] == 'EXTERNALLY_REPLICATED' and (not any((x.get('kind') == 'replication' for x ,1
+82,103,alarm removed,say('EXTERNALLY_REPLICATED without an outside replication report'),1
+83,112,rule off,if not e:,1
+84,115,rule off,if any((o['id'] == e['id'] for o in E.values())):,1
+85,139,Eq to NotEq,sys.argv[1] == '--seal',1
+86,142,and/or exchanged,any(bad.values()) or not bad,1
+87,142,part 1 dropped,any(bad.values()) or not bad,1
+88,142,part 2 dropped,any(bad.values()) or not bad,1
+89,143,and/or exchanged,'--write' in sys.argv and (not failed),1
+90,143,part 1 dropped,'--write' in sys.argv and (not failed),1
+91,143,part 2 dropped,'--write' in sys.argv and (not failed),1
+92,41,IsNot to Is,r is not None,1
+93,53,NotEq to Eq,set(e) != FIELDS,1
+94,61,alarm removed,say(f'empty: {k}'),1
+95,68,rule off,if n in listed:,1
+96,70,alarm removed,say('SHA256SUMS: missing or unreadable'),1
+97,73,alarm removed,say(f'link instead of file: {n}'),1
+98,74,NotIn to In,n not in listed,1
+99,74,alarm removed,say(f'not in the list: {n}'),1
+100,75,rule off,if listed[n] != sha(p):,1
+101,76,alarm removed,"say(f'key, private path or mail address: {n}')",1
+102,78,alarm removed,say(f'listed but missing or outside: {n}'),1
+103,80,alarm removed,say(f'raw result missing: {n}'),1
+104,81,rule off,if not (folder / n).stat().st_size:,1
+105,83,and/or exchanged,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
+106,83,part 1 dropped,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
+107,83,part 2 dropped,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
+108,83,part 3 dropped,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
+109,83,part 4 dropped,"not isinstance(c, dict) or set(c) != {'claim', 'file', 'contains'} or (not all((isinstance",1
+110,83,alarm removed,say('malformed claim'),1
+111,84,alarm removed,"say(f""claim points to a missing file: {c['file']}"")",1
+112,85,rule off,if not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(e,1
+113,87,NotEq to Eq,len(names) != len(set(names)),1
+114,89,and/or exchanged,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
+115,89,part 1 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
+116,89,part 2 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
+117,89,part 3 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
+118,89,part 4 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
+119,89,part 5 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
+120,89,part 6 dropped,"not isinstance(x, dict) or set(x) != {'id', 'category', 'question', 'outcome', 'result', '",1
+121,89,alarm removed,"say(f""malformed experiment: {(x.get('id') if isinstance(x, dict) else x)}"")",1
+122,90,NotIn to In,x['file'] not in e['raw_results'],1
+123,90,alarm removed,"say(f""experiment without its raw result: {x['id']}"")",1
+124,93,alarm removed,"say(f""unknown commit: {r['commit']}"")",1
+125,95,GtE to Gt,rank >= STATUS.index('LOCALLY_TESTED'),1
+126,96,GtE to Gt,rank >= STATUS.index('REPRODUCIBLE'),1
+127,99,and/or exchanged,"m and (not (inside(folder, m[1]) or inside(folder.parent, m[1])))",1
+128,99,part 1 dropped,"m and (not (inside(folder, m[1]) or inside(folder.parent, m[1])))",1
+129,99,part 2 dropped,"m and (not (inside(folder, m[1]) or inside(folder.parent, m[1])))",1
+130,99,alarm removed,say(f'command names a missing program: {m[1]}'),1
+131,102,Eq to NotEq,e['status'] == 'INDEPENDENTLY_VERIFIED',1
+132,103,Eq to NotEq,e['status'] == 'EXTERNALLY_REPLICATED',1
+133,118,rule off,"if inside(f, n):",1
+134,143,In to NotIn,'--write' in sys.argv,1
+135,38,and/or exchanged,"not isinstance(e[k], list) or not all(map(text, e[k]))",1
+136,38,part 1 dropped,"not isinstance(e[k], list) or not all(map(text, e[k]))",1
+137,38,part 2 dropped,"not isinstance(e[k], list) or not all(map(text, e[k]))",1
+138,41,and/or exchanged,"isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type(None)))",1
+139,41,part 1 dropped,"isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type(None)))",1
+140,41,part 2 dropped,"isinstance(r, dict) and isinstance(r.get('commit', ''), (str, type(None)))",1
+141,68,In to NotIn,n in listed,1
+142,68,alarm removed,say(f'listed twice: {n}'),1
+143,75,NotEq to Eq,listed[n] != sha(p),1
+144,75,alarm removed,say(f'changed: {n}'),1
+145,81,alarm removed,say(f'raw result empty: {n}'),1
+146,83,NotEq to Eq,"set(c) != {'claim', 'file', 'contains'}",1
+147,85,and/or exchanged,not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(erro,1
+148,85,part 1 dropped,not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(erro,1
+149,85,part 2 dropped,not str(c['contains']).strip() or c['contains'] not in (folder / c['file']).read_text(erro,1
+150,85,alarm removed,"say(f""claim not found in {c['file']}: {c['contains']!r}"")",1
+151,89,NotEq to Eq,"set(x) != {'id', 'category', 'question', 'outcome', 'result', 'file', 'exploratory'}",1
+152,89,NotIn to In,x['category'] not in CATEGORY,1
+153,89,NotIn to In,x['outcome'] not in OUTCOME,1
+154,100,and/or exchanged,"isinstance(x, dict) and x.get('same_project') is False and all((text(x.get(k)) for k in ('",1
+155,100,part 1 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((text(x.get(k)) for k in ('",1
+156,100,part 2 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((text(x.get(k)) for k in ('",1
+157,100,part 3 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((text(x.get(k)) for k in ('",1
+158,100,part 4 dropped,"isinstance(x, dict) and x.get('same_project') is False and all((text(x.get(k)) for k in ('",1
+159,120,rule off,if other != name:,1
+160,29,and/or exchanged,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
+161,29,part 1 dropped,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
+162,29,part 2 dropped,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
+163,29,part 3 dropped,(p.is_file() or p.is_symlink()) and '__pycache__' not in p.parts and (not (p.parent == fol,1
+164,85,NotIn to In,c['contains'] not in (folder / c['file']).read_text(errors='replace'),1
+165,99,and/or exchanged,"inside(folder, m[1]) or inside(folder.parent, m[1])",1
+166,99,part 1 dropped,"inside(folder, m[1]) or inside(folder.parent, m[1])",1
+167,99,part 2 dropped,"inside(folder, m[1]) or inside(folder.parent, m[1])",1
+168,100,Is to IsNot,x.get('same_project') is False,1
+169,104,and/or exchanged,"isinstance(x, dict) and isinstance(x.get('id'), str)",1
+170,104,part 1 dropped,"isinstance(x, dict) and isinstance(x.get('id'), str)",1
+171,104,part 2 dropped,"isinstance(x, dict) and isinstance(x.get('id'), str)",1
+172,109,NotIn to In,'.git' not in p.parts,1
+173,114,In to NotIn,x['id'] in used,1
+174,115,Eq to NotEq,o['id'] == e['id'],1
+175,120,NotEq to Eq,other != name,1
+176,122,NotIn to In,i not in ids,1
+177,131,plus/minus exchanged,'# Evidence registry\n\nWritten by `check_evidence.py` after every package passed. One lin,1
+178,29,and/or exchanged,p.is_file() or p.is_symlink(),1
+179,29,part 1 dropped,p.is_file() or p.is_symlink(),1
+180,29,part 2 dropped,p.is_file() or p.is_symlink(),1
+181,29,NotIn to In,'__pycache__' not in p.parts,1
+182,55,True/False exchanged,False,1
+183,93,True/False exchanged,True,0
+184,100,True/False exchanged,False,1
+185,103,Eq to NotEq,x.get('kind') == 'replication',1
+186,127,Eq to NotEq,x['kind'] == 'replication',1
+187,127,True/False exchanged,True,1
+188,128,True/False exchanged,False,1
+189,29,and/or exchanged,p.parent == folder and p.name in SKIP,1
+190,29,part 1 dropped,p.parent == folder and p.name in SKIP,1
+191,29,part 2 dropped,p.parent == folder and p.name in SKIP,1
+192,29,Eq to NotEq,p.parent == folder,1
+193,29,In to NotIn,p.name in SKIP,1
+194,129,Eq to NotEq,r[k] == v,1
+195,130,Eq to NotEq,x[k] == v,1

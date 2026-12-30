@@ -9,7 +9,7 @@
    "category": "verification",
    "date": "2026-12-30",
    "status": "REPRODUCIBLE",
-   "result": "In 581 of 906 cases (64%). In the repaired evidence checker 198 of 200, with tests written after seeing what was missed. Real defects of the checker were found and repaired.",
+   "result": "In 581 of 906 cases (64%). In the repaired evidence checker 195 of 196, with tests written after seeing what was missed. Real defects of the checker were found and repaired.",
    "source_revision": null,
    "reproduce": [
     "python3 -I check.py",
@@ -42,12 +42,12 @@
      "category": "verification",
      "question": "Does the repaired checker name malformed packages instead of stopping or accepting them?",
      "outcome": "SUPPORTED",
-     "result": "refused 354 of 360, before 144; stopped 0, before 59",
+     "result": "refused 355 of 360, before 144; stopped 0, before 59",
      "file": "malformed_after.txt",
      "exploratory": true
     }
    ],
-   "manifest_sha256": "a9bd81e255f8c4fecb86870415c4599cc270bb0f022c17d9a6ea472f2ff6c020",
+   "manifest_sha256": "6a0f3ef8211efee171ed83b9219e5e746d1c52ce57c71c2290da07ee3746b9e6",
    "outside_replications": 0
   },
   {

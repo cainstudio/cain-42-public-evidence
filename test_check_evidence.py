@@ -116,7 +116,20 @@ class T(unittest.TestCase):
         for field, one in (("claims", GOOD["claims"][0]), ("experiments", XP), ("outside_checks", s.OUT)):
             for k in one:
                 for v in s.WRONG:
-                    if (k, v) in (("exploratory", True), ("claim", "")): s.beside(**{field: [{**one, k: v}]}); continue      # free words: only no crash
+                    if (k, v) == ("exploratory", True): s.beside(**{field: [{**one, k: v}]}); continue      # free words: only no crash
                     s.assertTrue(s.beside(**{field: [{**one, k: v}]}), (field, k, v))
         s.beside(source_revision={"commit": 3}); s.exactly("must be null or a record with a commit: source_revision")
+    # --- found by a second look: ways to stop the checker, and names that nobody can see
+    def test_odd_characters_and_depth_never_stop_the_check(s):
+        s.make("b", rows="y\n", id="test-package-2", experiments=[{**XP, "id": "x-2"}]); claim = GOOD["claims"][0]
+        for bad in ("a\0b", "a\ud800b"):
+            for change in (dict(claims=[{**claim, "file": bad}]), dict(raw_results=[bad]), dict(outside_checks=[{**s.OUT, "report": bad}]), dict(source_revision={"commit": bad, "public": True, "local": True})): s.assertEqual(len(s.beside(**change)), 1, change); s.assertIn("cannot be checked: ", s.beside(**change)[0])
+        s.assertEqual(s.beside(title="Good \ud800"), ["cannot be checked: UnicodeEncodeError"])
+        (s.p / "evidence.json").write_text("[" * 200000); C.seal(s.p); E, bad = C.check_all(s.root); s.assertEqual((bad["b"], len(bad["a"])), ([], 1))
+    def test_invisible_is_no_text(s):
+        for no in ("\u200b", " \u2060 ", "...", ""):
+            for k in ("title", "question", "result", "initiative"): s.edit(**{k: no}); s.exactly(f"empty: {k}")
+            for k in ("by", "kind"): s.edit(outside_checks=[{**s.OUT, k: no}]); s.exactly("an outside check needs: by, kind, report (a file here), same_project false")
+            for k in ("question", "result"): s.edit(experiments=[{**XP, k: no}]); s.exactly("malformed experiment: " + XP["id"])
+            s.edit(claims=[{**GOOD["claims"][0], "claim": no}]); s.exactly("malformed claim"); s.edit(limitations=[no]); s.exactly("must be a list of texts: limitations")
 if __name__ == "__main__": unittest.main()

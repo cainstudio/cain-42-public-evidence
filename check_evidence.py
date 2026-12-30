@@ -19,6 +19,8 @@ OUTCOME = ("SUPPORTED", "NOT_SHOWN", "CONTRADICTED", "INVALID", "DESCRIPTIVE")  
 SKIP = {"SHA256SUMS"}
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 
+text = lambda x: isinstance(x, str) and any(c.isalnum() for c in x)            # spaces or invisible characters alone are no text
+
 def inside(folder, name):
     p = folder / str(name)
     return isinstance(name, str) and not Path(name).is_absolute() and p.resolve().is_relative_to(folder.resolve()) and p.is_file() and not p.is_symlink()
@@ -31,7 +33,7 @@ def seal(folder):
 
 def kinds(e):
     """a value of the wrong kind is named and the package refused; it must never stop the check of the others"""
-    text = lambda x: isinstance(x, str) and bool(x.strip()); r = e["source_revision"]
+    r = e["source_revision"]
     bad = [f"must be text: {k}" for k in ("id", "initiative", "title", "category", "date", "question", "result", "status") if not isinstance(e[k], str)]
     bad += [f"must be a list of texts: {k}" for k in ("raw_results", "reproduce", "negative_findings", "limitations", "related") if not isinstance(e[k], list) or not all(map(text, e[k]))]
     bad += [f"must be a list: {k}" for k in ("claims", "outside_checks", "experiments") if not isinstance(e[k], list)]
@@ -40,17 +42,23 @@ def kinds(e):
     return bad
 
 def check(folder):
+    """whatever a package holds, it gets a verdict, and the others are still checked"""
+    try: return check_one(folder)
+    except (ValueError, OSError, RecursionError) as x: return None, [f"cannot be checked: {type(x).__name__}"]
+
+def check_one(folder):
     bad = []; say = bad.append
     try: e = json.loads((folder / "evidence.json").read_text())
     except (OSError, ValueError): return None, ["evidence.json: missing or unreadable"]
     if not isinstance(e, dict) or set(e) != FIELDS: return None, [f"evidence.json: fields differ: {sorted(set(e) ^ FIELDS) if isinstance(e, dict) else 'not an object'}"]
     if kinds(e): return None, kinds(e)
+    json.dumps(e, ensure_ascii=False).encode()                               # half characters cannot be written into the registry: refused here
     if e["status"] not in STATUS: return None, ["unknown status"]
     if e["category"] not in CATEGORY: say("unknown category")
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{4,79}", str(e["id"])): say("malformed id")
     if not re.fullmatch(r"\d{4}-\d\d-\d\d", str(e["date"])): say("malformed date")
     for k in ("question", "result", "title", "initiative"):
-        if not str(e[k]).strip(): say(f"empty: {k}")
+        if not text(e[k]): say(f"empty: {k}")
     if not e["limitations"]: say("no limitations given")
     if not e["negative_findings"]: say("negative findings: write what failed, or 'none observed'")
     listed = {}                                                              # --- the files and their list
@@ -72,13 +80,13 @@ def check(folder):
         if not inside(folder, n): say(f"raw result missing: {n}")
         elif not (folder / n).stat().st_size: say(f"raw result empty: {n}")
     for c in e["claims"]:
-        if not isinstance(c, dict) or set(c) != {"claim", "file", "contains"} or not all(isinstance(v, str) for v in c.values()): say("malformed claim"); continue
+        if not isinstance(c, dict) or set(c) != {"claim", "file", "contains"} or not all(isinstance(v, str) for v in c.values()) or not text(c["claim"]): say("malformed claim"); continue
         if not inside(folder, c["file"]): say(f"claim points to a missing file: {c['file']}")
         elif not str(c["contains"]).strip() or c["contains"] not in (folder / c["file"]).read_text(errors="replace"): say(f"claim not found in {c['file']}: {c['contains']!r}")
     names = [str(x.get("id")) for x in e["experiments"] if isinstance(x, dict)]
     if not names or len(names) != len(set(names)): say("experiments: at least one, every id once")
     for x in e["experiments"]:
-        if not isinstance(x, dict) or set(x) != {"id", "category", "question", "outcome", "result", "file", "exploratory"} or x["category"] not in CATEGORY or x["outcome"] not in OUTCOME or not all(isinstance(x[k], str) and x[k].strip() for k in ("id", "question", "result", "file")) or not isinstance(x["exploratory"], bool): say(f"malformed experiment: {x.get('id') if isinstance(x, dict) else x}"); continue
+        if not isinstance(x, dict) or set(x) != {"id", "category", "question", "outcome", "result", "file", "exploratory"} or x["category"] not in CATEGORY or x["outcome"] not in OUTCOME or not all(text(x[k]) for k in ("id", "question", "result", "file")) or not isinstance(x["exploratory"], bool): say(f"malformed experiment: {x.get('id') if isinstance(x, dict) else x}"); continue
         if x["file"] not in e["raw_results"]: say(f"experiment without its raw result: {x['id']}")
     r = e["source_revision"]
     if r and r.get("commit") and r.get("public") and r.get("local"):         # a commit of this same repository
@@ -89,7 +97,7 @@ def check(folder):
     for c in e["reproduce"]:
         m = re.search(r"python3?\s+(?:-\w+\s+)*([\w./-]+\.py)", c)
         if m and not (inside(folder, m[1]) or inside(folder.parent, m[1])): say(f"command names a missing program: {m[1]}")
-    outside = [x for x in e["outside_checks"] if isinstance(x, dict) and x.get("same_project") is False and all(isinstance(x.get(k), str) and x[k].strip() for k in ("by", "kind")) and inside(folder, x.get("report", ""))]
+    outside = [x for x in e["outside_checks"] if isinstance(x, dict) and x.get("same_project") is False and all(text(x.get(k)) for k in ("by", "kind")) and inside(folder, x.get("report", ""))]
     if len(outside) != len(e["outside_checks"]): say("an outside check needs: by, kind, report (a file here), same_project false")
     if e["status"] == "INDEPENDENTLY_VERIFIED" and not outside: say("INDEPENDENTLY_VERIFIED without an outside report")
     if e["status"] == "EXTERNALLY_REPLICATED" and not any(x.get("kind") == "replication" for x in outside): say("EXTERNALLY_REPLICATED without an outside replication report")

@@ -8,7 +8,7 @@
 | Question | Answer |
 | --- | --- |
 | Newest experiment | [What do our own tests notice?](what-our-tests-notice-2026-12-30) |
-| Its result | In 581 of 906 cases (64%). In the repaired evidence checker 198 of 200, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
+| Its result | In 581 of 906 cases (64%). In the repaired evidence checker 195 of 196, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |

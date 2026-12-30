@@ -2,7 +2,7 @@
 import csv, sys
 from pathlib import Path
 H = Path(__file__).resolve().parent; read = lambda f: list(csv.DictReader(open(H / f, newline=""))); out = []
-for name, f in (("evidence checker, tests before", "planted_before.csv"), ("evidence checker repaired, 63 tests", "planted_after.csv")):
+for name, f in (("evidence checker, tests before", "planted_before.csv"), ("evidence checker repaired, 65 tests", "planted_after.csv")):
     R = read(f); assert [int(r["number"]) for r in R] == list(range(len(R))) and {r["noticed"] for r in R} <= {"0", "1"}; n = sum(r["noticed"] == "1" for r in R); out.append(f"{name}: planted {len(R)}, noticed {n} ({100*n/len(R):.0f}%), not noticed {len(R)-n}")
     K = {}
     for r in R: k = "part of a condition dropped" if r["change"].startswith("part") else "comparison changed" if " to " in r["change"] else r["change"]; K.setdefault(k, []).append(r["noticed"] == "1")

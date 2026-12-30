@@ -6,14 +6,14 @@ evidence checker, tests before: planted 172, noticed 108 (63%), not noticed 64
     part of a condition dropped: 19 of 49
     plus/minus exchanged: 1 of 1
     rule off: 25 of 37
-evidence checker repaired, 63 tests: planted 200, noticed 198 (99%), not noticed 2
-    True/False exchanged: 3 of 4
+evidence checker repaired, 65 tests: planted 196, noticed 195 (99%), not noticed 1
+    True/False exchanged: 4 of 5
     alarm removed: 28 of 28
-    and/or exchanged: 26 of 26
+    and/or exchanged: 24 of 24
     comparison changed: 35 of 35
-    part of a condition dropped: 64 of 65
+    part of a condition dropped: 62 of 62
     plus/minus exchanged: 1 of 1
     rule off: 41 of 41
 nine other libraries: planted 734, noticed 473 (64%); lowest 41%, highest 79%
 malformed packages, checker before: 360 in all, refused 144, accepted 157, checker stopped 59
-malformed packages, checker repaired: 360 in all, refused 354, accepted 6, checker stopped 0
+malformed packages, checker repaired: 360 in all, refused 355, accepted 5, checker stopped 0

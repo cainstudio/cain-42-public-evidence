@@ -26,7 +26,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 [A test on 1,307 real series from seven public data sets](forecast-mixtures-2026-12-30), exploratory and on old data: weights learned on other data sets beat the usual average by about 4%, **but not simple fixed mixtures of the better methods** (-0.8, +0.5 and +0.3%, minus is better). Our first rivals were too weak, and the page says so.
 
 ## New on 30 December 2026: what do our own tests notice?
-[We planted small errors in copies of our own programs](what-our-tests-notice-2026-12-30): the existing tests noticed only 581 of 906 (64%). The search found real defects in this repository's evidence checker, which are now repaired. With new tests it notices 198 of 200; those tests were written after seeing what was missed.
+[We planted small errors in copies of our own programs](what-our-tests-notice-2026-12-30): the existing tests noticed only 581 of 906 (64%). The search found real defects in this repository's evidence checker, which are now repaired. With new tests it notices 195 of 196; those tests were written after seeing what was missed.
 
 ## New on 30 December 2026: does a rule survive five translations?
 [A small test with made-up rules](rule-through-translations-2026-12-30), no language model: a known 16-character fingerprint, made by the sender, noticed all ten kinds of mistakes, so we build nothing of our own. It sees the form, not the meaning: the same rule in other words sets off a false alarm.

@@ -3,5 +3,4 @@
   accepted: outside_checks = []
   accepted: related = []
   accepted: claims = []
-  accepted: claims.0.claim = ""
-checker here: 360 malformed packages: refused 354, accepted 6, checker stopped 0
+checker here: 360 malformed packages: refused 355, accepted 5, checker stopped 0
