@@ -319,6 +319,56 @@
    "outside_replications": 0
   },
   {
+   "folder": "improvements-per-line-2026-12-30",
+   "id": "improvements-per-line-2026-12-30",
+   "initiative": "Directive 136",
+   "title": "How many improvements did one line of generations ever make?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Counted afterwards, without a plan fixed before.",
+    "How much room the tasks had left is not known.",
+    "The lines share tasks and starting programs; they are not independent trials.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "No line improved five times in a row, and none more than three times in all.",
+    "29 adopted steps were worse than their parent on held-out tasks."
+   ],
+   "related": [
+    "generation-history-2026-12-28"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "five-in-a-row-main-engine",
+     "category": "benchmark",
+     "question": "Did a line of the main engine improve five times in a row?",
+     "outcome": "NOT_SHOWN",
+     "result": "0 of 396 lines; at most three improvements in one line",
+     "file": "lines.csv",
+     "exploratory": true
+    },
+    {
+     "id": "gains-kept-in-line",
+     "category": "benchmark",
+     "question": "Did lines of the main engine end above their start?",
+     "outcome": "DESCRIPTIVE",
+     "result": "365 of 396 ended above their start, none below; 29 adopted steps were worse than their parent",
+     "file": "lines.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "4fb59ae0194ed10079e053a68ebdf89282dc83f8c878d210b7f4ac58ac8ece90",
+   "outside_replications": 0
+  },
+  {
    "folder": "forecast-mixtures-2026-12-30",
    "id": "forecast-mixtures-2026-12-30",
    "initiative": "Directive 109",
