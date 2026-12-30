@@ -7,7 +7,7 @@
 
 **Built:** intake, evidence, independence, reproducibility, statistics, attack tests, decision, command line, demonstration. Python standard library only.
 
-**Results:** 38 of 38 tests; 89 of 93 attacks caught; 0 of 14 honest packages refused.
+**Results:** 39 of 39 tests; 89 of 93 attacks caught; 0 of 14 honest packages refused.
 
 **Most useful find:** real results must be whole numbers of bins (R06). Our 1,200 real groups are, 300 random ones were not.
 

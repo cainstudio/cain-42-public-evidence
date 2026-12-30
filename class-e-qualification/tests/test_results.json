@@ -1,6 +1,6 @@
 {
- "tests": 38,
- "passed": 38,
+ "tests": 39,
+ "passed": 39,
  "skipped": [],
  "attacks_as_expected": true,
  "results": {
@@ -32,6 +32,7 @@
   "Statistics.test_balance_check_on_real_data": "ok",
   "Statistics.test_false_positives_of_the_rule": "ok",
   "Statistics.test_rule": "ok",
+  "Statistics.test_ties_do_not_depend_on_noise": "ok",
   "Statistics.test_wilcoxon_by_hand": "ok",
   "Whole.test_an_error_in_a_check_blocks": "ok",
   "Whole.test_command_line": "ok",

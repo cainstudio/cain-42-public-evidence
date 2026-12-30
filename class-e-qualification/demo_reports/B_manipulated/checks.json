@@ -678,7 +678,7 @@
    "settled_by": "qualification_adjudicator"
   }
  ],
- "code_sha256": "58927e99e682c4d1a2695b2a3b6164c2f3f3695f4808496b864fe016e40e59c1",
+ "code_sha256": "923735ff1d4f0afb0dd809fabb11dc4b24d0bc4673a9229d56ff24d85c276c27",
  "errors": [],
  "registry_sha256": "54914026ac0ef4b2c8d9aeda2a375a7183c5b8decb8abd1a46ba322ff29899e1",
  "standard": "class-e-qualification/1",

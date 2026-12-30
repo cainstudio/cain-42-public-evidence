@@ -59,6 +59,10 @@ class Statistics(unittest.TestCase):
         """our two real studies must not be refused by S07"""
         A = {"no feedback": "no_feedback", "programs, results ignored": "results_ignored"}; pub = {(r["line"], A.get(r["arm"], r["arm"])): 100 * r["rows"][0]["hidden"] for r in map(json.loads, (checks.REPO / f"{STUDY}/results/rows.jsonl").read_text().splitlines())}
         for H in (pub, {(k[0], k[1]): v for k, v in checks.rows(KIT / "readiness_test_results.csv")[0].items() if k[2] == 1}): N = {k[0] for k in H}; [s.assertGreater(checks.wilcoxon([H[n, a] - H[n, "no_feedback"] for n in N]), BALANCE_ALPHA) for a in ARMS[1:]]
+    def test_ties_do_not_depend_on_noise(s):
+        """the same coarse rows, lines and arms shifted by a constant: every p stays as it is"""
+        H = {(r[0], r[1], r[2], r[3]): round(float(r[4]), 2) for r in F.rows(30, 3, (.1, .1))}; a = checks.five(H)
+        for z in (.1, .3, 7.7): b = checks.five({k: v + z for k, v in H.items()}); s.assertEqual([x["p_raw"] for x in a.values()], [x["p_raw"] for x in b.values()])
     def test_rule(s):
         q = lambda m, p: dict(mean=m, median=m, p_holm=p); s.assertEqual([checks.rule(dict(F1=q(*a), F2=q(*b)), n, w) for a, b, n, w in (((1, .01), (1, .01), 60, True), ((1, .01), (1, .06), 60, True), ((1, .01), (-1, .01), 60, True), ((1, .01), (1, .01), 59, True), ((1, .01), (1, .01), 60, False))], ["REPLICATED", "NOT REPLICATED", "CONTRADICTED", "INCOMPLETE", "INCOMPLETE"])
 class Decision(Base):

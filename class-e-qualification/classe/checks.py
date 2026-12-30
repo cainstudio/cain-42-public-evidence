@@ -253,6 +253,7 @@ def five(H):
     D = {"F1": [m(n, "no_feedback", 2, 8) - m(n, "programs", 2, 8) for n in N], "F2": [m(n, "results_ignored", 2, 8) - m(n, "programs", 2, 8) for n in N],
          "F3": [m(n, "no_feedback", 6, 8) - m(n, "programs", 6, 8) - m(n, "no_feedback", 2, 4) + m(n, "programs", 2, 4) for n in N],
          "F4": [m(n, "no_feedback", 2, 8) - m(n, "strategy", 2, 8) for n in N], "F5": [m(n, "no_feedback", 9, 10) - m(n, "programs", 9, 10) for n in N]}
+    D = {k: [round(x, 10) for x in d] for k, d in D.items()}          # equal differences stay equal: ties must not depend on the noise of adding
     raw = {k: wilcoxon(d) for k, d in D.items()}; out, top = {}, 0.0
     for i, k in enumerate(sorted(raw, key=lambda k: (raw[k], k))):
         d = D[k]; n = len(d); top = max(top, min(1.0, raw[k] * (5 - i))); mean, sd = st.fmean(d), st.stdev(d); rng = random.Random(202); b = sorted(st.fmean(rng.choices(d, k=n)) for _ in range(4000)); s = sorted(d)[n // 10: n - n // 10]
@@ -279,7 +280,8 @@ def statistics(c):
     if miss or len(N) < 10: [c.put(i, "INCOMPLETE", "rows missing or fewer than 10 lines") for i in ("S04", "S05", "S06", "S07", "S08", "S09")]
     else:
         Q = five(H); c.x["five"] = Q; k = kit().analyse({(a[0], a[1], a[2]): v for a, v in H.items()}); gap = [f for f in Q if abs(Q[f]["mean"] - k[f]["mean"]) > 1e-9 or abs(Q[f]["median"] - k[f]["median"]) > 1e-9 or abs(Q[f]["p_holm"] - k[f]["p"]) > 1e-9]
-        c.ok("S04", not gap, "the same" if not gap else f"different: {gap}", ["results.csv"], [] if not gap else ["defect of the engine or of the kit, not of the submission"])
+        if c.res.get("R05", {}).get("result") != "PASS": c.put("S04", "INCOMPLETE", "too few decimals: ties would depend on the noise of adding")
+        else: c.ok("S04", not gap, "the same" if not gap else f"different: {gap}", ["results.csv"], [] if not gap else ["defect of the engine or of the kit, not of the submission"])
         T = at(R, "results") if isinstance(at(R, "results"), dict) else {}
         want = ("mean", "median", "p_holm"); gap = [f"{f}.{w}" for f in Q for w in want if type(at(T, f, w)) not in (int, float)]; extra = sorted(set(T) - set(Q)); tests = isinstance(P, dict) and P.get("tests") == "wilcoxon signed-rank, two-sided" and P.get("correction") == "holm over F1 to F5" and at(R, "tests") == P["tests"] and at(R, "correction") == P["correction"]
         c.put("S06", "INCOMPLETE" if gap or R is None else "FAIL" if extra or not tests else "PASS", f"not reported: {gap[:6]}; not planned: {extra[:3]}; planned tests: {tests}", ["analysis.json"])
