@@ -377,6 +377,19 @@ Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. An external
 - **Not an independent replication:** the auditor's own run used our code on our tasks. That count stays 0.
 - **Signed archive:** `CAIN42_Scan18_Evidence_Attestation.tar.gz`, SHA-256 `e0c01472c1b07cc5eaa9c4a67bd1a67e0b35a4e826b634dfffcf40e0113a8a33`; 4/4 Ed25519 signatures valid. Public key SHA-256 `2e61b7ce1ad0254d3890f846056631b4e57651c214ac80535d34d06b5d7b84f7`.
 
+## External AI audit, Scan 21 (30 December 2026)
+Grokbot (external AI auditor, commissioned by us, disclosed) audited 15 locked `cainstudio` commits and the live hosted pages. Signed verdict: **QUALIFIED** (not PASS, not ADVERSE). 3 of 7 items PASS (open-core tools, main scientific claims, KSR records). C1 closed (Hugging Face Space retired; cainstudio.online clean). 367/367 open-core tests, 37/37 isolation tests, S18-01 + 254-codepoint sweep clean, 93/93 SCAN15 checksums, KSR verifiers pass as expected, fifth fresh-seed inherited-step-size run confirmed. Blockers at locked commits: S21-04 (new CI regression: `check_evidence.py` exited 1 due to duplicate `class-e-replication-kit/study/` copy; CAIN CI also failed) and S21-01/02/03 (stale status texts / DEFECTS register inaccuracy). Repo-side fixes for those blockers were pushed after Scan 21 (duplicate removed, status texts/register updated). Independent scientific replications: 0. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
+
+| Item | Verdict | What Scan 21 showed |
+|---|---|---|
+| Scan 20 follow-up (C1, C2) | **QUALIFIED** | C1 closed; C2 stale texts/register corrected in repos after scan. |
+| Open-core tools | **PASS** | 367/367 tests, 37/37 isolation, S18-01 + Unicode sweep clean. |
+| cain-42-public-evidence | **QUALIFIED** | `check_evidence.py` regressed at locked commit (S21-04); fixed after scan. |
+| Main scientific claims | **PASS** | Numbers reproduce; 5th fresh-seed inherited-step-size confirmed. |
+| KSR records (cain42-rsi-portal) | **PASS** | 65/65, 43/43 (older exit 2 as expected), 24/24. |
+| Scan15 register and checksums | **QUALIFIED** | 93/93 checksums; register inaccuracy corrected after scan. |
+| Public texts and live pages | **QUALIFIED** | Live portal stale at audit time; portal repo updated after scan. |
+
 ## External AI audit, Scan 19 (30 December 2026)
 Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. An external AI auditor commissioned by us checked this repository and 14 others at locked commits. Nothing was falsified, so the verdict is not ADVERSE.
 
