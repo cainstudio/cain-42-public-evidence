@@ -31,7 +31,7 @@ Ranges meant to hold 80% of the outcomes held 67% (electricity) to 89% (hospital
 ## Limits
 - Seven data sets are few. By a rough estimate of the second session, an exam with twelve would find a true gain of 2% over the median in only 13% of cases.
 - Every data set also taught the others, so the seven comparisons are not independent.
-- Half of all series were set aside by a fixed rule and were not read out; nothing here was counted on them. A separate planned exam on new sources has not been run yet.
+- Half of all series were set aside by a fixed rule and were not read out; nothing here was counted on them. A separate planned test on new sources was run later: [new real records](../new-real-records-2026-12-30).
 - Seven bank series were too short and left out; that rule was written before any error was seen, but after the lengths were known.
 - Weighing forecasts by learned shares is well known (stacking; passing on between series: Montero-Manso and others 2020).
 - The second session recounted with a program of its own and got -1.0, +0.2 and -0.1% for the three simple mixtures: the same conclusion. Both sessions run on AI models of the same family, so this is an internal check.

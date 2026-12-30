@@ -13,7 +13,7 @@ Report of 30 December 2026. It puts finished tests beside the questions of the d
 | [Load of a real server](small-switch-and-learning-2026-12-29/forecasts/RESULT.md), 1 hour ahead | "same as now" | +0.020 (-0.067 to +0.105), minus is better | planned, **not shown** |
 | [Learned mixtures](forecast-mixtures-2026-12-30), seven real data sets | three simple mixtures | -0.8, +0.5 and +0.3% | first look, no useful gain |
 | [Digital twin of real job queues](digital-twin-real-job-queues-2026-12-30): the simplest one, started from the measured time | "nothing changes" | error 0.501 against 0.751 | first look; this row was found afterwards |
-| Shares of methods learned on seven old data sets, used on 13 new real sources (its page follows) | the best simple equal mixture | +1.1% error (-2.0 to +4.2), minus is better | planned as a description, no verdict |
+| [Shares of methods](new-real-records-2026-12-30) learned on seven old data sets, used on 13 new real sources | the best simple equal mixture | +1.1% error (-2.0 to +4.2), minus is better | planned as a description, no verdict |
 | the same | shares learned on only one old set; on three | -3.7% (-5.0 to -2.3), better on 13 of 13; -1.1% (-2.0 to -0.1) | the same |
 
 **So more earlier experience made the learned mixture better, but it was still not shown to beat the best simple one.** Against weak rivals it did well on the same sources: 19.5% less error than "same as last season" (8.4 to 30.6) and 15.7% less than "nothing changes" (1.6 to 29.7), part of the same description. The passed-on 80% ranges held between 58% and 92% of the values, depending on the source. Intervals: 95% over sources, eight rivals, not corrected.
@@ -52,7 +52,7 @@ More on this is in [131](DIRECTIVE_131.md).
 | Doubt of the equation finder, simulated systems | 0.926 (0.856 to 0.975), chance is 0.5 | planned, supported |
 | the same on El Nino | 0.431 (0.350 to 0.539) | planned, **no warning shown** |
 | [Five warning signs](experience-on-real-series-2026-12-30) against the usual one, real records | -1.6% (-7.3 to +4.2) | first look, not shown |
-| **Warnings chosen by chances, on 22 real records from 13 sources never used before** (its page follows): cost against always or never warning | +0.006 (-0.059 to +0.072), minus is better; cheaper on 9 of 13 sources | planned, **not shown** |
+| **[Warnings chosen by chances](new-real-records-2026-12-30), on 22 real records from 13 sources never used before**: cost against always or never warning | +0.006 (-0.059 to +0.072), minus is better; cheaper on 9 of 13 sources | planned, **not shown** |
 | the same against how often it happened before | -0.044 (-0.099 to +0.011); cheaper on 9 of 13 | planned, **not shown** |
 | 80% ranges for the real server | fixed width held 66 to 67%; ranges that correct themselves 80.1, 80.0 and 74.3% | described only |
 | 95% range of the twin that chooses its structure | held 64% | first look |

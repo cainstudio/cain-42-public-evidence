@@ -1,0 +1,25 @@
+last value                                 13 sources -15.68 (-29.72 to -1.64), better in 9, middle source -22.89
+last season                                13 sources -19.49 (-30.59 to -8.40), better in 10, middle source -21.95
+last value + season                        13 sources -6.39 (-16.22 to +3.44), better in 8, middle source -9.72
+smoothing                                  13 sources -2.17 (-10.71 to +6.38), better in 6, middle source +0.92
+smoothing + trend                          13 sources -0.66 (-5.67 to +4.36), better in 8, middle source -2.53
+Theta                                      13 sources -1.74 (-9.43 to +5.95), better in 6, middle source +0.45
+pooled regression                          13 sources -5.63 (-14.34 to +3.08), better in 11, middle source -8.74
+plain mean                                 13 sources -2.86 (-7.46 to +1.73), better in 7, middle source -0.05
+median                                     13 sources +0.31 (-8.82 to +9.44), better in 6, middle source +1.62
+mean of the methods that know the season   13 sources -1.85 (-5.91 to +2.20), better in 7, middle source -1.04
+best equal subset on the old sets          13 sources +1.13 (-1.96 to +4.21), better in 8, middle source -0.44
+shares from 3 old sets (35 choices)        13 sources -1.07 (-2.02 to -0.11), better in 10, middle source -0.82
+shares from 1 old set (7 choices)          13 sources -3.70 (-5.05 to -2.34), better in 13, middle source -3.11
+M4 combination                             13 sources -4.87 (-9.96 to +0.23), better in 9, middle source -4.20
+inside the range: {'Dominick': 0.917, 'COVID deaths': 0.663, 'M1': 0.581, 'M3': 0.669, 'M4': 0.699, 'Melbourne pedestrians': 0.801, 'Kaggle Wikipedia': 0.904, 'KDD air quality': 0.906, 'COVID mobility': 0.808, 'Bitcoin': 0.634, 'Rideshare': 0.908, 'Vehicle trips': 0.763, 'Australian weather': 0.813} | at least half within 70 to 90%: False
+no result: [('4656021', 'Car parts'), ('4656151', 'Solar')]
+second line best equal subset on the old sets          +0.0716 (-0.0082 to +0.1514), better in 5: loss in both lines
+second line mean of the methods that know the season   -0.0448 (-0.0997 to +0.0102), better in 8: gain in both lines
+second line M4 combination                             -0.0093 (-0.0521 to +0.0335), better in 10: gain in both lines
+second line Theta                                      -0.0546 (-0.1397 to +0.0306), better in 9: gain in both lines
+second line plain mean                                 -0.0434 (-0.0955 to +0.0088), better in 9: gain in both lines
+second line median                                     +0.0816 (-0.0196 to +0.1828), better in 4: loss in both lines
+second line shares from 3 old sets (35 choices)        -0.0342 (-0.0659 to -0.0024), better in 13: gain in both lines
+second line shares from 1 old set (7 choices)          -0.0531 (-0.0843 to -0.0219), better in 12: gain in both lines
+largest share of one series: {'4654802': 0.05, '4656009': 0.38, '4656154': 0.05, '4656159': 0.02, '4656193': 0.06, '4656222': 0.03, '4656262': 0.02, '4656298': 0.02, '4656379': 0.02, '4656410': 0.02, '4656480': 0.02, '4656522': 0.03, '4656548': 0.03, '4656589': 0.05, '4656626': 0.14, '4656664': 0.18, '4656756': 0.04, '4663809': 0.02, '5122101': 0.11, '5122232': 0.02, '5122537': 0.02, '5129091': 0.13}

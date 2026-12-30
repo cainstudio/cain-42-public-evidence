@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: warnings and forecasts on new real records
+**Two planned tests on 13 public sources never used before. No advantage over the strongest simple ways was shown.** [Warnings chosen by chances](new-real-records-2026-12-30) cost +0.006 (-0.059 to +0.072) against always or never warning; the better first look did not come back. A learned mixture of forecasts had 1.1% more error (-2.0 to +4.2) than the best simple mixture. Learning from seven older data sets was better than from one.
+
 ## New on 30 December 2026: foreseeing change, one system for all problems, thinking as a group
 - **[Directive 141](DIRECTIVE_141.md), foreseeing change:** our forecasts did well in simulations and won no planned test on real records. New look: [how far ahead forecasting still pays](how-far-ahead-forecasting-pays-2026-12-30).
 - **[Directive 142](DIRECTIVE_142.md), one system for all kinds of problems:** not shown. What held in more than one place were textbook ideas, and not everywhere.
@@ -217,6 +220,7 @@ Most packages need only Python 3.10 or newer. These need more:
 | the second counts and new rows of [the acting agent](agent-in-a-grid-world-2026-12-29), [the advisers](advisers-with-common-errors-2026-12-29) and [the job queue](job-queue-unknown-times-2026-12-29) | numpy, scipy; gcc for the first and third |
 | the second count and new rows of [the inherited improver settings](inherited-improver-settings-2026-12-30) | numpy, scipy, gcc |
 | planting errors again in [what our tests notice](what-our-tests-notice-2026-12-30) | git, bubblewrap |
+| the second counts of [the new real records](new-real-records-2026-12-30) | scipy |
 | learning the weights again in [the forecast mixtures](forecast-mixtures-2026-12-30) | numpy |
 | new rows of [the changing conditions](changing-conditions-digits-2026-12-30) | numpy and the file `optdigits.tra` |
 | new forecasts of [the digital twin](digital-twin-real-job-queues-2026-12-30) | numpy |

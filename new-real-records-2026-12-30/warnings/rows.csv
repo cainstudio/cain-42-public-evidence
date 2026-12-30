@@ -1,0 +1,1100 @@
+Bitcoin,5122101,1,always or never,0.34259259259259256
+Bitcoin,5122101,1,"always or never, one choice for all events",0.4074074074074074
+Bitcoin,5122101,1,how often before,0.46296296296296297
+Bitcoin,5122101,1,middle forecast alone,0.3194444444444444
+Bitcoin,5122101,1,futures: own past errors,0.3101851851851852
+Bitcoin,5122101,1,steps as if independent,0.41203703703703703
+Bitcoin,5122101,1,futures: errors of all series,0.2916666666666667
+Bitcoin,5122101,1,futures: own and all,0.32407407407407407
+Bitcoin,5122101,1,"direct rule, no futures",0.39814814814814814
+Bitcoin,5122101,1,"direct rule, own bias corrected",0.4351851851851852
+Bitcoin,5122101,1,bell curve of own past misses,0.32407407407407407
+Bitcoin,5122101,1,"direct and futures, mean",0.3287037037037037
+Bitcoin,5122101,1,counted share of own misses,0.3472222222222222
+Bitcoin,5122101,3,always or never,0.5925925925925926
+Bitcoin,5122101,3,"always or never, one choice for all events",0.5925925925925926
+Bitcoin,5122101,3,how often before,0.6481481481481481
+Bitcoin,5122101,3,middle forecast alone,0.8935185185185185
+Bitcoin,5122101,3,futures: own past errors,0.5277777777777778
+Bitcoin,5122101,3,steps as if independent,0.5416666666666666
+Bitcoin,5122101,3,futures: errors of all series,0.47685185185185186
+Bitcoin,5122101,3,futures: own and all,0.47685185185185186
+Bitcoin,5122101,3,"direct rule, no futures",0.6435185185185185
+Bitcoin,5122101,3,"direct rule, own bias corrected",0.7546296296296297
+Bitcoin,5122101,3,bell curve of own past misses,0.5416666666666666
+Bitcoin,5122101,3,"direct and futures, mean",0.5370370370370371
+Bitcoin,5122101,3,counted share of own misses,0.5833333333333334
+Bitcoin,5122101,10,always or never,0.5925925925925926
+Bitcoin,5122101,10,"always or never, one choice for all events",0.5925925925925926
+Bitcoin,5122101,10,how often before,0.7083333333333334
+Bitcoin,5122101,10,middle forecast alone,0.5925925925925926
+Bitcoin,5122101,10,futures: own past errors,0.6898148148148148
+Bitcoin,5122101,10,steps as if independent,0.6898148148148148
+Bitcoin,5122101,10,futures: errors of all series,0.6527777777777778
+Bitcoin,5122101,10,futures: own and all,0.6620370370370371
+Bitcoin,5122101,10,"direct rule, no futures",0.7870370370370371
+Bitcoin,5122101,10,"direct rule, own bias corrected",0.7083333333333334
+Bitcoin,5122101,10,bell curve of own past misses,0.6712962962962963
+Bitcoin,5122101,10,"direct and futures, mean",0.6805555555555556
+Bitcoin,5122101,10,counted share of own misses,0.7268518518518519
+Bitcoin,5122101,brier,how often before,0.2784928646956039
+Bitcoin,5122101,brier,middle forecast alone,0.26555555555555554
+Bitcoin,5122101,brier,futures: own past errors,0.21471153628117912
+Bitcoin,5122101,brier,steps as if independent,0.32418406944444444
+Bitcoin,5122101,brier,futures: errors of all series,0.19257890277777778
+Bitcoin,5122101,brier,futures: own and all,0.19820710050548
+Bitcoin,5122101,brier,"direct rule, no futures",0.25907228215762657
+Bitcoin,5122101,brier,"direct rule, own bias corrected",0.2861109372349499
+Bitcoin,5122101,brier,bell curve of own past misses,0.2191097897566058
+Bitcoin,5122101,brier,"direct and futures, mean",0.21780509962747144
+Bitcoin,5122101,brier,counted share of own misses,0.2250102752057613
+COVID deaths,4656009,1,always or never,0.09702660406885759
+COVID deaths,4656009,1,"always or never, one choice for all events",0.09702660406885759
+COVID deaths,4656009,1,how often before,0.08841940532081377
+COVID deaths,4656009,1,middle forecast alone,0.10015649452269171
+COVID deaths,4656009,1,futures: own past errors,0.09702660406885759
+COVID deaths,4656009,1,steps as if independent,0.09624413145539906
+COVID deaths,4656009,1,futures: errors of all series,0.09624413145539906
+COVID deaths,4656009,1,futures: own and all,0.10015649452269171
+COVID deaths,4656009,1,"direct rule, no futures",0.081377151799687
+COVID deaths,4656009,1,"direct rule, own bias corrected",0.08215962441314555
+COVID deaths,4656009,1,bell curve of own past misses,0.09076682316118936
+COVID deaths,4656009,1,"direct and futures, mean",0.09467918622848201
+COVID deaths,4656009,1,counted share of own misses,0.08685446009389672
+COVID deaths,4656009,3,always or never,0.09702660406885759
+COVID deaths,4656009,3,"always or never, one choice for all events",0.09702660406885759
+COVID deaths,4656009,3,how often before,0.10719874804381847
+COVID deaths,4656009,3,middle forecast alone,0.11267605633802817
+COVID deaths,4656009,3,futures: own past errors,0.12206572769953052
+COVID deaths,4656009,3,steps as if independent,0.09937402190923318
+COVID deaths,4656009,3,futures: errors of all series,0.09937402190923318
+COVID deaths,4656009,3,futures: own and all,0.09937402190923318
+COVID deaths,4656009,3,"direct rule, no futures",0.13458528951486698
+COVID deaths,4656009,3,"direct rule, own bias corrected",0.13693270735524257
+COVID deaths,4656009,3,bell curve of own past misses,0.09937402190923318
+COVID deaths,4656009,3,"direct and futures, mean",0.09624413145539906
+COVID deaths,4656009,3,counted share of own misses,0.14006259780907668
+COVID deaths,4656009,10,always or never,0.09702660406885759
+COVID deaths,4656009,10,"always or never, one choice for all events",0.09702660406885759
+COVID deaths,4656009,10,how often before,0.09702660406885759
+COVID deaths,4656009,10,middle forecast alone,0.09702660406885759
+COVID deaths,4656009,10,futures: own past errors,0.11032863849765258
+COVID deaths,4656009,10,steps as if independent,0.11032863849765258
+COVID deaths,4656009,10,futures: errors of all series,0.11032863849765258
+COVID deaths,4656009,10,futures: own and all,0.11032863849765258
+COVID deaths,4656009,10,"direct rule, no futures",0.13928012519561817
+COVID deaths,4656009,10,"direct rule, own bias corrected",0.13145539906103287
+COVID deaths,4656009,10,bell curve of own past misses,0.11032863849765258
+COVID deaths,4656009,10,"direct and futures, mean",0.09467918622848201
+COVID deaths,4656009,10,counted share of own misses,0.18622848200312989
+COVID deaths,4656009,brier,how often before,0.06253077860840923
+COVID deaths,4656009,brier,middle forecast alone,0.09012519561815337
+COVID deaths,4656009,brier,futures: own past errors,0.07292265916683693
+COVID deaths,4656009,brier,steps as if independent,0.09443039906103286
+COVID deaths,4656009,brier,futures: errors of all series,0.08641443740219092
+COVID deaths,4656009,brier,futures: own and all,0.07579381759557925
+COVID deaths,4656009,brier,"direct rule, no futures",0.061308408356116034
+COVID deaths,4656009,brier,"direct rule, own bias corrected",0.06297429960503438
+COVID deaths,4656009,brier,bell curve of own past misses,0.10284014229894291
+COVID deaths,4656009,brier,"direct and futures, mean",0.06030961895639796
+COVID deaths,4656009,brier,counted share of own misses,0.06585979781578763
+COVID mobility,4663809,1,always or never,0.4128595600676819
+COVID mobility,4663809,1,"always or never, one choice for all events",0.4699661590524534
+COVID mobility,4663809,1,how often before,0.4750423011844332
+COVID mobility,4663809,1,middle forecast alone,0.4302030456852792
+COVID mobility,4663809,1,futures: own past errors,0.37774957698815564
+COVID mobility,4663809,1,steps as if independent,0.4213197969543147
+COVID mobility,4663809,1,futures: errors of all series,0.377326565143824
+COVID mobility,4663809,1,futures: own and all,0.3709813874788494
+COVID mobility,4663809,1,"direct rule, no futures",0.40313028764805414
+COVID mobility,4663809,1,"direct rule, own bias corrected",0.44120135363790186
+COVID mobility,4663809,1,bell curve of own past misses,0.4073604060913706
+COVID mobility,4663809,1,"direct and futures, mean",0.37225042301184436
+COVID mobility,4663809,1,counted share of own misses,0.38747884940778343
+COVID mobility,4663809,3,always or never,0.4699661590524534
+COVID mobility,4663809,3,"always or never, one choice for all events",0.4699661590524534
+COVID mobility,4663809,3,how often before,0.5503384094754653
+COVID mobility,4663809,3,middle forecast alone,1.0630287648054146
+COVID mobility,4663809,3,futures: own past errors,0.5706429780033841
+COVID mobility,4663809,3,steps as if independent,0.5203045685279187
+COVID mobility,4663809,3,futures: errors of all series,0.5266497461928934
+COVID mobility,4663809,3,futures: own and all,0.5431472081218274
+COVID mobility,4663809,3,"direct rule, no futures",0.5571065989847716
+COVID mobility,4663809,3,"direct rule, own bias corrected",0.6298646362098139
+COVID mobility,4663809,3,bell curve of own past misses,0.5300338409475466
+COVID mobility,4663809,3,"direct and futures, mean",0.5384940778341794
+COVID mobility,4663809,3,counted share of own misses,0.5736040609137056
+COVID mobility,4663809,10,always or never,0.4699661590524534
+COVID mobility,4663809,10,"always or never, one choice for all events",0.4699661590524534
+COVID mobility,4663809,10,how often before,0.5482233502538071
+COVID mobility,4663809,10,middle forecast alone,0.4699661590524535
+COVID mobility,4663809,10,futures: own past errors,0.7576142131979695
+COVID mobility,4663809,10,steps as if independent,0.5913705583756346
+COVID mobility,4663809,10,futures: errors of all series,0.6032148900169205
+COVID mobility,4663809,10,futures: own and all,0.6201353637901861
+COVID mobility,4663809,10,"direct rule, no futures",0.7140439932318104
+COVID mobility,4663809,10,"direct rule, own bias corrected",0.761844331641286
+COVID mobility,4663809,10,bell curve of own past misses,0.5972927241962775
+COVID mobility,4663809,10,"direct and futures, mean",0.628595600676819
+COVID mobility,4663809,10,counted share of own misses,0.7986463620981388
+COVID mobility,4663809,brier,how often before,0.2735293303088714
+COVID mobility,4663809,brier,middle forecast alone,0.3541624365482234
+COVID mobility,4663809,brier,futures: own past errors,0.27700972461346757
+COVID mobility,4663809,brier,steps as if independent,0.3266139780033841
+COVID mobility,4663809,brier,futures: errors of all series,0.25853776692047375
+COVID mobility,4663809,brier,futures: own and all,0.26284814861055844
+COVID mobility,4663809,brier,"direct rule, no futures",0.26045009668232355
+COVID mobility,4663809,brier,"direct rule, own bias corrected",0.2826245389574044
+COVID mobility,4663809,brier,bell curve of own past misses,0.26080419676194794
+COVID mobility,4663809,brier,"direct and futures, mean",0.24115662120221304
+COVID mobility,4663809,brier,counted share of own misses,0.2694207071120946
+Dominick,4654802,1,always or never,0.20944444444444443
+Dominick,4654802,1,"always or never, one choice for all events",0.20944444444444443
+Dominick,4654802,1,how often before,0.1761111111111111
+Dominick,4654802,1,middle forecast alone,0.15611111111111112
+Dominick,4654802,1,futures: own past errors,0.18611111111111112
+Dominick,4654802,1,steps as if independent,0.33666666666666667
+Dominick,4654802,1,futures: errors of all series,0.28
+Dominick,4654802,1,futures: own and all,0.20722222222222222
+Dominick,4654802,1,"direct rule, no futures",0.13777777777777778
+Dominick,4654802,1,"direct rule, own bias corrected",0.1461111111111111
+Dominick,4654802,1,bell curve of own past misses,0.13833333333333334
+Dominick,4654802,1,"direct and futures, mean",0.1272222222222222
+Dominick,4654802,1,counted share of own misses,0.13666666666666666
+Dominick,4654802,3,always or never,0.555
+Dominick,4654802,3,"always or never, one choice for all events",0.6283333333333333
+Dominick,4654802,3,how often before,0.3011111111111111
+Dominick,4654802,3,middle forecast alone,0.3738888888888889
+Dominick,4654802,3,futures: own past errors,0.3238888888888889
+Dominick,4654802,3,steps as if independent,0.5422222222222223
+Dominick,4654802,3,futures: errors of all series,0.5277777777777778
+Dominick,4654802,3,futures: own and all,0.4255555555555556
+Dominick,4654802,3,"direct rule, no futures",0.24388888888888888
+Dominick,4654802,3,"direct rule, own bias corrected",0.26055555555555554
+Dominick,4654802,3,bell curve of own past misses,0.4866666666666667
+Dominick,4654802,3,"direct and futures, mean",0.31
+Dominick,4654802,3,counted share of own misses,0.25833333333333336
+Dominick,4654802,10,always or never,0.726111111111111
+Dominick,4654802,10,"always or never, one choice for all events",0.7905555555555556
+Dominick,4654802,10,how often before,0.5072222222222222
+Dominick,4654802,10,middle forecast alone,0.7905555555555556
+Dominick,4654802,10,futures: own past errors,0.5333333333333333
+Dominick,4654802,10,steps as if independent,0.7
+Dominick,4654802,10,futures: errors of all series,0.6844444444444444
+Dominick,4654802,10,futures: own and all,0.6388888888888888
+Dominick,4654802,10,"direct rule, no futures",0.4527777777777778
+Dominick,4654802,10,"direct rule, own bias corrected",0.4738888888888889
+Dominick,4654802,10,bell curve of own past misses,0.6688888888888889
+Dominick,4654802,10,"direct and futures, mean",0.5644444444444444
+Dominick,4654802,10,counted share of own misses,0.3983333333333333
+Dominick,4654802,brier,how often before,0.12044574237391986
+Dominick,4654802,brier,middle forecast alone,0.1348888888888889
+Dominick,4654802,brier,futures: own past errors,0.13861386946368137
+Dominick,4654802,brier,steps as if independent,0.27942335
+Dominick,4654802,brier,futures: errors of all series,0.17565109333333334
+Dominick,4654802,brier,futures: own and all,0.14005188915657596
+Dominick,4654802,brier,"direct rule, no futures",0.10043708053094053
+Dominick,4654802,brier,"direct rule, own bias corrected",0.10583640290689948
+Dominick,4654802,brier,bell curve of own past misses,0.13190296826950162
+Dominick,4654802,brier,"direct and futures, mean",0.10196375792059893
+Dominick,4654802,brier,counted share of own misses,0.10409895292557214
+KDD air quality,4656756,1,always or never,0.444585448392555
+KDD air quality,4656756,1,"always or never, one choice for all events",0.46954314720812185
+KDD air quality,4656756,1,how often before,0.5676818950930627
+KDD air quality,4656756,1,middle forecast alone,0.31852791878172587
+KDD air quality,4656756,1,futures: own past errors,0.3329103214890017
+KDD air quality,4656756,1,steps as if independent,0.438663282571912
+KDD air quality,4656756,1,futures: errors of all series,0.3066835871404399
+KDD air quality,4656756,1,futures: own and all,0.3206429780033841
+KDD air quality,4656756,1,"direct rule, no futures",0.40609137055837563
+KDD air quality,4656756,1,"direct rule, own bias corrected",0.4547377326565144
+KDD air quality,4656756,1,bell curve of own past misses,0.3587140439932318
+KDD air quality,4656756,1,"direct and futures, mean",0.31006768189509304
+KDD air quality,4656756,1,counted share of own misses,0.3134517766497462
+KDD air quality,4656756,3,always or never,0.5304568527918782
+KDD air quality,4656756,3,"always or never, one choice for all events",0.5304568527918782
+KDD air quality,4656756,3,how often before,0.544839255499154
+KDD air quality,4656756,3,middle forecast alone,0.8735194585448393
+KDD air quality,4656756,3,futures: own past errors,0.41455160744500846
+KDD air quality,4656756,3,steps as if independent,0.5
+KDD air quality,4656756,3,futures: errors of all series,0.41539763113367173
+KDD air quality,4656756,3,futures: own and all,0.41116751269035534
+KDD air quality,4656756,3,"direct rule, no futures",0.5414551607445008
+KDD air quality,4656756,3,"direct rule, own bias corrected",0.5473773265651438
+KDD air quality,4656756,3,bell curve of own past misses,0.5203045685279187
+KDD air quality,4656756,3,"direct and futures, mean",0.4890016920473773
+KDD air quality,4656756,3,counted share of own misses,0.4500846023688663
+KDD air quality,4656756,10,always or never,0.5304568527918782
+KDD air quality,4656756,10,"always or never, one choice for all events",0.5304568527918782
+KDD air quality,4656756,10,how often before,0.5406091370558376
+KDD air quality,4656756,10,middle forecast alone,0.5304568527918782
+KDD air quality,4656756,10,futures: own past errors,0.5253807106598984
+KDD air quality,4656756,10,steps as if independent,0.5211505922165821
+KDD air quality,4656756,10,futures: errors of all series,0.5143824027072758
+KDD air quality,4656756,10,futures: own and all,0.5177664974619289
+KDD air quality,4656756,10,"direct rule, no futures",0.5418781725888325
+KDD air quality,4656756,10,"direct rule, own bias corrected",0.5410321489001692
+KDD air quality,4656756,10,bell curve of own past misses,0.5338409475465313
+KDD air quality,4656756,10,"direct and futures, mean",0.5287648054145516
+KDD air quality,4656756,10,counted share of own misses,0.5313028764805414
+KDD air quality,4656756,brier,how often before,0.28566967158457757
+KDD air quality,4656756,brier,middle forecast alone,0.2648223350253807
+KDD air quality,4656756,brier,futures: own past errors,0.22425334447935974
+KDD air quality,4656756,brier,steps as if independent,0.3538584162436549
+KDD air quality,4656756,brier,futures: errors of all series,0.2087666831641286
+KDD air quality,4656756,brier,futures: own and all,0.21321794828848065
+KDD air quality,4656756,brier,"direct rule, no futures",0.23785905007733435
+KDD air quality,4656756,brier,"direct rule, own bias corrected",0.2546985973262182
+KDD air quality,4656756,brier,bell curve of own past misses,0.23143601649908388
+KDD air quality,4656756,brier,"direct and futures, mean",0.20824692313496052
+KDD air quality,4656756,brier,counted share of own misses,0.21137719839536626
+Kaggle Wikipedia,4656664,1,always or never,0.29041666666666666
+Kaggle Wikipedia,4656664,1,"always or never, one choice for all events",0.29041666666666666
+Kaggle Wikipedia,4656664,1,how often before,0.295
+Kaggle Wikipedia,4656664,1,middle forecast alone,0.19958333333333333
+Kaggle Wikipedia,4656664,1,futures: own past errors,0.25833333333333336
+Kaggle Wikipedia,4656664,1,steps as if independent,0.38666666666666666
+Kaggle Wikipedia,4656664,1,futures: errors of all series,0.2733333333333333
+Kaggle Wikipedia,4656664,1,futures: own and all,0.25583333333333336
+Kaggle Wikipedia,4656664,1,"direct rule, no futures",0.295
+Kaggle Wikipedia,4656664,1,"direct rule, own bias corrected",0.3
+Kaggle Wikipedia,4656664,1,bell curve of own past misses,0.29541666666666666
+Kaggle Wikipedia,4656664,1,"direct and futures, mean",0.24
+Kaggle Wikipedia,4656664,1,counted share of own misses,0.24208333333333334
+Kaggle Wikipedia,4656664,3,always or never,0.5162500000000001
+Kaggle Wikipedia,4656664,3,"always or never, one choice for all events",0.7095833333333335
+Kaggle Wikipedia,4656664,3,how often before,0.5054166666666666
+Kaggle Wikipedia,4656664,3,middle forecast alone,0.47375
+Kaggle Wikipedia,4656664,3,futures: own past errors,0.4395833333333333
+Kaggle Wikipedia,4656664,3,steps as if independent,0.4979166666666667
+Kaggle Wikipedia,4656664,3,futures: errors of all series,0.455
+Kaggle Wikipedia,4656664,3,futures: own and all,0.43041666666666667
+Kaggle Wikipedia,4656664,3,"direct rule, no futures",0.5183333333333333
+Kaggle Wikipedia,4656664,3,"direct rule, own bias corrected",0.5341666666666667
+Kaggle Wikipedia,4656664,3,bell curve of own past misses,0.70125
+Kaggle Wikipedia,4656664,3,"direct and futures, mean",0.47041666666666665
+Kaggle Wikipedia,4656664,3,counted share of own misses,0.4345833333333333
+Kaggle Wikipedia,4656664,10,always or never,0.7095833333333335
+Kaggle Wikipedia,4656664,10,"always or never, one choice for all events",0.7095833333333335
+Kaggle Wikipedia,4656664,10,how often before,0.8716666666666667
+Kaggle Wikipedia,4656664,10,middle forecast alone,0.7095833333333333
+Kaggle Wikipedia,4656664,10,futures: own past errors,0.6375
+Kaggle Wikipedia,4656664,10,steps as if independent,0.6495833333333333
+Kaggle Wikipedia,4656664,10,futures: errors of all series,0.5970833333333333
+Kaggle Wikipedia,4656664,10,futures: own and all,0.6470833333333333
+Kaggle Wikipedia,4656664,10,"direct rule, no futures",0.9208333333333333
+Kaggle Wikipedia,4656664,10,"direct rule, own bias corrected",0.92125
+Kaggle Wikipedia,4656664,10,bell curve of own past misses,0.70875
+Kaggle Wikipedia,4656664,10,"direct and futures, mean",0.6679166666666667
+Kaggle Wikipedia,4656664,10,counted share of own misses,0.6829166666666666
+Kaggle Wikipedia,4656664,brier,how often before,0.20633165797156566
+Kaggle Wikipedia,4656664,brier,middle forecast alone,0.1696666666666667
+Kaggle Wikipedia,4656664,brier,futures: own past errors,0.1762814836248306
+Kaggle Wikipedia,4656664,brier,steps as if independent,0.272151635
+Kaggle Wikipedia,4656664,brier,futures: errors of all series,0.17856029166666668
+Kaggle Wikipedia,4656664,brier,futures: own and all,0.16876030078357057
+Kaggle Wikipedia,4656664,brier,"direct rule, no futures",0.21793640100571215
+Kaggle Wikipedia,4656664,brier,"direct rule, own bias corrected",0.22081575255609237
+Kaggle Wikipedia,4656664,brier,bell curve of own past misses,0.23868667191514897
+Kaggle Wikipedia,4656664,brier,"direct and futures, mean",0.16246983483964114
+Kaggle Wikipedia,4656664,brier,counted share of own misses,0.17043951024698964
+M1,4656159,1,always or never,0.37375
+M1,4656159,1,"always or never, one choice for all events",0.43125
+M1,4656159,1,how often before,0.38875
+M1,4656159,1,middle forecast alone,0.37375
+M1,4656159,1,futures: own past errors,0.31625
+M1,4656159,1,steps as if independent,0.34791666666666665
+M1,4656159,1,futures: errors of all series,0.3120833333333333
+M1,4656159,1,futures: own and all,0.30916666666666665
+M1,4656159,1,"direct rule, no futures",0.3645833333333333
+M1,4656159,1,"direct rule, own bias corrected",0.3983333333333333
+M1,4656159,1,bell curve of own past misses,0.34
+M1,4656159,1,"direct and futures, mean",0.3333333333333333
+M1,4656159,1,counted share of own misses,0.3383333333333333
+M1,4656159,3,always or never,0.43125
+M1,4656159,3,"always or never, one choice for all events",0.43125
+M1,4656159,3,how often before,0.48
+M1,4656159,3,middle forecast alone,0.9929166666666667
+M1,4656159,3,futures: own past errors,0.41833333333333333
+M1,4656159,3,steps as if independent,0.4170833333333333
+M1,4656159,3,futures: errors of all series,0.4058333333333333
+M1,4656159,3,futures: own and all,0.40541666666666665
+M1,4656159,3,"direct rule, no futures",0.5179166666666667
+M1,4656159,3,"direct rule, own bias corrected",0.54375
+M1,4656159,3,bell curve of own past misses,0.42625
+M1,4656159,3,"direct and futures, mean",0.4225
+M1,4656159,3,counted share of own misses,0.4766666666666667
+M1,4656159,10,always or never,0.43125
+M1,4656159,10,"always or never, one choice for all events",0.43125
+M1,4656159,10,how often before,0.4820833333333333
+M1,4656159,10,middle forecast alone,0.43125
+M1,4656159,10,futures: own past errors,0.465
+M1,4656159,10,steps as if independent,0.4320833333333333
+M1,4656159,10,futures: errors of all series,0.42916666666666664
+M1,4656159,10,futures: own and all,0.44875
+M1,4656159,10,"direct rule, no futures",0.57375
+M1,4656159,10,"direct rule, own bias corrected",0.6
+M1,4656159,10,bell curve of own past misses,0.43083333333333335
+M1,4656159,10,"direct and futures, mean",0.4379166666666667
+M1,4656159,10,counted share of own misses,0.6483333333333333
+M1,4656159,brier,how often before,0.24633003758247077
+M1,4656159,brier,middle forecast alone,0.30899999999999994
+M1,4656159,brier,futures: own past errors,0.20938381221608146
+M1,4656159,brier,steps as if independent,0.2651418354166667
+M1,4656159,brier,futures: errors of all series,0.20176341958333335
+M1,4656159,brier,futures: own and all,0.19898348065546648
+M1,4656159,brier,"direct rule, no futures",0.24993045019264823
+M1,4656159,brier,"direct rule, own bias corrected",0.2662945147436366
+M1,4656159,brier,bell curve of own past misses,0.22020970940393927
+M1,4656159,brier,"direct and futures, mean",0.20882839099919837
+M1,4656159,brier,counted share of own misses,0.22534250178256457
+M1,4656154,1,always or never,0.22630718954248366
+M1,4656154,1,"always or never, one choice for all events",0.3488562091503268
+M1,4656154,1,how often before,0.23039215686274508
+M1,4656154,1,middle forecast alone,0.24836601307189543
+M1,4656154,1,futures: own past errors,0.21568627450980393
+M1,4656154,1,steps as if independent,0.21160130718954248
+M1,4656154,1,futures: errors of all series,0.20506535947712418
+M1,4656154,1,futures: own and all,0.20261437908496732
+M1,4656154,1,"direct rule, no futures",0.23202614379084968
+M1,4656154,1,"direct rule, own bias corrected",0.238562091503268
+M1,4656154,1,bell curve of own past misses,0.2173202614379085
+M1,4656154,1,"direct and futures, mean",0.2107843137254902
+M1,4656154,1,counted share of own misses,0.22140522875816993
+M1,4656154,3,always or never,0.3488562091503268
+M1,4656154,3,"always or never, one choice for all events",0.3488562091503268
+M1,4656154,3,how often before,0.3112745098039216
+M1,4656154,3,middle forecast alone,0.6045751633986928
+M1,4656154,3,futures: own past errors,0.2818627450980392
+M1,4656154,3,steps as if independent,0.2834967320261438
+M1,4656154,3,futures: errors of all series,0.2826797385620915
+M1,4656154,3,futures: own and all,0.28022875816993464
+M1,4656154,3,"direct rule, no futures",0.3227124183006536
+M1,4656154,3,"direct rule, own bias corrected",0.3349673202614379
+M1,4656154,3,bell curve of own past misses,0.27205882352941174
+M1,4656154,3,"direct and futures, mean",0.28104575163398693
+M1,4656154,3,counted share of own misses,0.31209150326797386
+M1,4656154,10,always or never,0.3488562091503268
+M1,4656154,10,"always or never, one choice for all events",0.3488562091503268
+M1,4656154,10,how often before,0.3815359477124183
+M1,4656154,10,middle forecast alone,0.3488562091503268
+M1,4656154,10,futures: own past errors,0.39705882352941174
+M1,4656154,10,steps as if independent,0.3619281045751634
+M1,4656154,10,futures: errors of all series,0.41748366013071897
+M1,4656154,10,futures: own and all,0.39133986928104575
+M1,4656154,10,"direct rule, no futures",0.4019607843137255
+M1,4656154,10,"direct rule, own bias corrected",0.4624183006535948
+M1,4656154,10,bell curve of own past misses,0.3946078431372549
+M1,4656154,10,"direct and futures, mean",0.3815359477124183
+M1,4656154,10,counted share of own misses,0.39624183006535946
+M1,4656154,brier,how often before,0.1768159665219973
+M1,4656154,brier,middle forecast alone,0.20869281045751634
+M1,4656154,brier,futures: own past errors,0.1550044932911517
+M1,4656154,brier,steps as if independent,0.17797348284313724
+M1,4656154,brier,futures: errors of all series,0.15512229901960786
+M1,4656154,brier,futures: own and all,0.1520070665369499
+M1,4656154,brier,"direct rule, no futures",0.17514895215835743
+M1,4656154,brier,"direct rule, own bias corrected",0.18520847459851514
+M1,4656154,brier,bell curve of own past misses,0.15040072430118173
+M1,4656154,brier,"direct and futures, mean",0.15535304196330751
+M1,4656154,brier,counted share of own misses,0.15645221468451653
+M1,4656193,1,always or never,0.16358024691358022
+M1,4656193,1,"always or never, one choice for all events",0.3127572016460905
+M1,4656193,1,how often before,0.22633744855967078
+M1,4656193,1,middle forecast alone,0.25617283950617287
+M1,4656193,1,futures: own past errors,0.19753086419753085
+M1,4656193,1,steps as if independent,0.1440329218106996
+M1,4656193,1,futures: errors of all series,0.1419753086419753
+M1,4656193,1,futures: own and all,0.16255144032921812
+M1,4656193,1,"direct rule, no futures",0.20679012345679013
+M1,4656193,1,"direct rule, own bias corrected",0.22530864197530864
+M1,4656193,1,bell curve of own past misses,0.205761316872428
+M1,4656193,1,"direct and futures, mean",0.17078189300411523
+M1,4656193,1,counted share of own misses,0.22016460905349794
+M1,4656193,3,always or never,0.26440329218106995
+M1,4656193,3,"always or never, one choice for all events",0.3127572016460905
+M1,4656193,3,how often before,0.28497942386831276
+M1,4656193,3,middle forecast alone,0.7006172839506173
+M1,4656193,3,futures: own past errors,0.23045267489711935
+M1,4656193,3,steps as if independent,0.22119341563786007
+M1,4656193,3,futures: errors of all series,0.2037037037037037
+M1,4656193,3,futures: own and all,0.20781893004115226
+M1,4656193,3,"direct rule, no futures",0.28497942386831276
+M1,4656193,3,"direct rule, own bias corrected",0.30761316872427985
+M1,4656193,3,bell curve of own past misses,0.22016460905349794
+M1,4656193,3,"direct and futures, mean",0.21707818930041153
+M1,4656193,3,counted share of own misses,0.3343621399176955
+M1,4656193,10,always or never,0.3127572016460905
+M1,4656193,10,"always or never, one choice for all events",0.3127572016460905
+M1,4656193,10,how often before,0.3220164609053498
+M1,4656193,10,middle forecast alone,0.31275720164609055
+M1,4656193,10,futures: own past errors,0.31275720164609055
+M1,4656193,10,steps as if independent,0.2829218106995885
+M1,4656193,10,futures: errors of all series,0.2705761316872428
+M1,4656193,10,futures: own and all,0.28703703703703703
+M1,4656193,10,"direct rule, no futures",0.32098765432098764
+M1,4656193,10,"direct rule, own bias corrected",0.4125514403292181
+M1,4656193,10,bell curve of own past misses,0.2993827160493827
+M1,4656193,10,"direct and futures, mean",0.30349794238683125
+M1,4656193,10,counted share of own misses,0.602880658436214
+M1,4656193,brier,how often before,0.15036720439379475
+M1,4656193,brier,middle forecast alone,0.21493827160493825
+M1,4656193,brier,futures: own past errors,0.12974623980041458
+M1,4656193,brier,steps as if independent,0.11499690740740741
+M1,4656193,brier,futures: errors of all series,0.10818979423868313
+M1,4656193,brier,futures: own and all,0.11464035289709722
+M1,4656193,brier,"direct rule, no futures",0.14664888555058087
+M1,4656193,brier,"direct rule, own bias corrected",0.15799970237122427
+M1,4656193,brier,bell curve of own past misses,0.13420940428487274
+M1,4656193,brier,"direct and futures, mean",0.12351632940532102
+M1,4656193,brier,counted share of own misses,0.15536986685245727
+M3,4656298,1,always or never,0.42874999999999996
+M3,4656298,1,"always or never, one choice for all events",0.46458333333333335
+M3,4656298,1,how often before,0.41833333333333333
+M3,4656298,1,middle forecast alone,0.37
+M3,4656298,1,futures: own past errors,0.30791666666666667
+M3,4656298,1,steps as if independent,0.37625
+M3,4656298,1,futures: errors of all series,0.3145833333333333
+M3,4656298,1,futures: own and all,0.30625
+M3,4656298,1,"direct rule, no futures",0.36833333333333335
+M3,4656298,1,"direct rule, own bias corrected",0.39375
+M3,4656298,1,bell curve of own past misses,0.33375
+M3,4656298,1,"direct and futures, mean",0.3275
+M3,4656298,1,counted share of own misses,0.33625
+M3,4656298,3,always or never,0.46458333333333335
+M3,4656298,3,"always or never, one choice for all events",0.46458333333333335
+M3,4656298,3,how often before,0.5045833333333334
+M3,4656298,3,middle forecast alone,0.9966666666666667
+M3,4656298,3,futures: own past errors,0.45166666666666666
+M3,4656298,3,steps as if independent,0.44916666666666666
+M3,4656298,3,futures: errors of all series,0.4479166666666667
+M3,4656298,3,futures: own and all,0.445
+M3,4656298,3,"direct rule, no futures",0.5208333333333334
+M3,4656298,3,"direct rule, own bias corrected",0.5454166666666667
+M3,4656298,3,bell curve of own past misses,0.43916666666666665
+M3,4656298,3,"direct and futures, mean",0.4558333333333333
+M3,4656298,3,counted share of own misses,0.4633333333333333
+M3,4656298,10,always or never,0.46458333333333335
+M3,4656298,10,"always or never, one choice for all events",0.46458333333333335
+M3,4656298,10,how often before,0.49291666666666667
+M3,4656298,10,middle forecast alone,0.46458333333333335
+M3,4656298,10,futures: own past errors,0.5216666666666666
+M3,4656298,10,steps as if independent,0.4875
+M3,4656298,10,futures: errors of all series,0.47125
+M3,4656298,10,futures: own and all,0.46708333333333335
+M3,4656298,10,"direct rule, no futures",0.5333333333333333
+M3,4656298,10,"direct rule, own bias corrected",0.54125
+M3,4656298,10,bell curve of own past misses,0.44916666666666666
+M3,4656298,10,"direct and futures, mean",0.45666666666666667
+M3,4656298,10,counted share of own misses,0.5733333333333334
+M3,4656298,brier,how often before,0.24959770559374164
+M3,4656298,brier,middle forecast alone,0.30600000000000005
+M3,4656298,brier,futures: own past errors,0.20627374238756052
+M3,4656298,brier,steps as if independent,0.25743675
+M3,4656298,brier,futures: errors of all series,0.2048805075
+M3,4656298,brier,futures: own and all,0.19848685013678516
+M3,4656298,brier,"direct rule, no futures",0.232106439548039
+M3,4656298,brier,"direct rule, own bias corrected",0.24853261349588124
+M3,4656298,brier,bell curve of own past misses,0.21021507634043327
+M3,4656298,brier,"direct and futures, mean",0.20474618592242363
+M3,4656298,brier,counted share of own misses,0.21910780494167453
+M3,4656262,1,always or never,0.23958333333333331
+M3,4656262,1,"always or never, one choice for all events",0.3695833333333333
+M3,4656262,1,how often before,0.25083333333333335
+M3,4656262,1,middle forecast alone,0.18375
+M3,4656262,1,futures: own past errors,0.16791666666666666
+M3,4656262,1,steps as if independent,0.20375
+M3,4656262,1,futures: errors of all series,0.17208333333333334
+M3,4656262,1,futures: own and all,0.16291666666666665
+M3,4656262,1,"direct rule, no futures",0.19458333333333333
+M3,4656262,1,"direct rule, own bias corrected",0.22041666666666668
+M3,4656262,1,bell curve of own past misses,0.18083333333333335
+M3,4656262,1,"direct and futures, mean",0.18
+M3,4656262,1,counted share of own misses,0.18083333333333335
+M3,4656262,3,always or never,0.3595833333333333
+M3,4656262,3,"always or never, one choice for all events",0.3695833333333333
+M3,4656262,3,how often before,0.3325
+M3,4656262,3,middle forecast alone,0.45708333333333334
+M3,4656262,3,futures: own past errors,0.2554166666666667
+M3,4656262,3,steps as if independent,0.28041666666666665
+M3,4656262,3,futures: errors of all series,0.24166666666666667
+M3,4656262,3,futures: own and all,0.23916666666666667
+M3,4656262,3,"direct rule, no futures",0.30666666666666664
+M3,4656262,3,"direct rule, own bias corrected",0.33916666666666667
+M3,4656262,3,bell curve of own past misses,0.24333333333333335
+M3,4656262,3,"direct and futures, mean",0.2475
+M3,4656262,3,counted share of own misses,0.28208333333333335
+M3,4656262,10,always or never,0.3695833333333333
+M3,4656262,10,"always or never, one choice for all events",0.3695833333333333
+M3,4656262,10,how often before,0.40375
+M3,4656262,10,middle forecast alone,0.3695833333333333
+M3,4656262,10,futures: own past errors,0.31833333333333336
+M3,4656262,10,steps as if independent,0.34291666666666665
+M3,4656262,10,futures: errors of all series,0.3125
+M3,4656262,10,futures: own and all,0.2995833333333333
+M3,4656262,10,"direct rule, no futures",0.38708333333333333
+M3,4656262,10,"direct rule, own bias corrected",0.46125
+M3,4656262,10,bell curve of own past misses,0.32458333333333333
+M3,4656262,10,"direct and futures, mean",0.2891666666666667
+M3,4656262,10,counted share of own misses,0.335
+M3,4656262,brier,how often before,0.17083325098749444
+M3,4656262,brier,middle forecast alone,0.157
+M3,4656262,brier,futures: own past errors,0.12508387275028368
+M3,4656262,brier,steps as if independent,0.16177618833333332
+M3,4656262,brier,futures: errors of all series,0.12120682791666666
+M3,4656262,brier,futures: own and all,0.11915167241863472
+M3,4656262,brier,"direct rule, no futures",0.14741083796699864
+M3,4656262,brier,"direct rule, own bias corrected",0.16670723458429434
+M3,4656262,brier,bell curve of own past misses,0.12540072321977042
+M3,4656262,brier,"direct and futures, mean",0.1255614762574842
+M3,4656262,brier,counted share of own misses,0.12826092560592067
+M3,4656222,1,always or never,0.405
+M3,4656222,1,"always or never, one choice for all events",0.4625
+M3,4656222,1,how often before,0.3225
+M3,4656222,1,middle forecast alone,0.2525
+M3,4656222,1,futures: own past errors,0.22291666666666668
+M3,4656222,1,steps as if independent,0.2675
+M3,4656222,1,futures: errors of all series,0.23916666666666667
+M3,4656222,1,futures: own and all,0.22958333333333333
+M3,4656222,1,"direct rule, no futures",0.28
+M3,4656222,1,"direct rule, own bias corrected",0.30625
+M3,4656222,1,bell curve of own past misses,0.22458333333333333
+M3,4656222,1,"direct and futures, mean",0.25625
+M3,4656222,1,counted share of own misses,0.23208333333333334
+M3,4656222,3,always or never,0.4625
+M3,4656222,3,"always or never, one choice for all events",0.4625
+M3,4656222,3,how often before,0.445
+M3,4656222,3,middle forecast alone,0.585
+M3,4656222,3,futures: own past errors,0.325
+M3,4656222,3,steps as if independent,0.3541666666666667
+M3,4656222,3,futures: errors of all series,0.34375
+M3,4656222,3,futures: own and all,0.3279166666666667
+M3,4656222,3,"direct rule, no futures",0.385
+M3,4656222,3,"direct rule, own bias corrected",0.4404166666666667
+M3,4656222,3,bell curve of own past misses,0.31958333333333333
+M3,4656222,3,"direct and futures, mean",0.3329166666666667
+M3,4656222,3,counted share of own misses,0.33666666666666667
+M3,4656222,10,always or never,0.4625
+M3,4656222,10,"always or never, one choice for all events",0.4625
+M3,4656222,10,how often before,0.4816666666666667
+M3,4656222,10,middle forecast alone,0.4625
+M3,4656222,10,futures: own past errors,0.435
+M3,4656222,10,steps as if independent,0.4241666666666667
+M3,4656222,10,futures: errors of all series,0.4504166666666667
+M3,4656222,10,futures: own and all,0.42916666666666664
+M3,4656222,10,"direct rule, no futures",0.50125
+M3,4656222,10,"direct rule, own bias corrected",0.5491666666666667
+M3,4656222,10,bell curve of own past misses,0.42125
+M3,4656222,10,"direct and futures, mean",0.43583333333333335
+M3,4656222,10,counted share of own misses,0.5166666666666667
+M3,4656222,brier,how often before,0.21812227098286713
+M3,4656222,brier,middle forecast alone,0.212
+M3,4656222,brier,futures: own past errors,0.16147905767273366
+M3,4656222,brier,steps as if independent,0.19833001333333333
+M3,4656222,brier,futures: errors of all series,0.16330213208333333
+M3,4656222,brier,futures: own and all,0.15814040226685214
+M3,4656222,brier,"direct rule, no futures",0.19201721863127694
+M3,4656222,brier,"direct rule, own bias corrected",0.21309812278991688
+M3,4656222,brier,bell curve of own past misses,0.1598913830666244
+M3,4656222,brier,"direct and futures, mean",0.16707490603873096
+M3,4656222,brier,counted share of own misses,0.1638213722966071
+M4,4656548,1,always or never,0.38083333333333336
+M4,4656548,1,"always or never, one choice for all events",0.4458333333333333
+M4,4656548,1,how often before,0.4504166666666667
+M4,4656548,1,middle forecast alone,0.36666666666666664
+M4,4656548,1,futures: own past errors,0.30333333333333334
+M4,4656548,1,steps as if independent,0.3441666666666667
+M4,4656548,1,futures: errors of all series,0.27875
+M4,4656548,1,futures: own and all,0.28708333333333336
+M4,4656548,1,"direct rule, no futures",0.335
+M4,4656548,1,"direct rule, own bias corrected",0.41333333333333333
+M4,4656548,1,bell curve of own past misses,0.30791666666666667
+M4,4656548,1,"direct and futures, mean",0.30625
+M4,4656548,1,counted share of own misses,0.3125
+M4,4656548,3,always or never,0.4458333333333333
+M4,4656548,3,"always or never, one choice for all events",0.4458333333333333
+M4,4656548,3,how often before,0.5620833333333334
+M4,4656548,3,middle forecast alone,1.0083333333333333
+M4,4656548,3,futures: own past errors,0.43333333333333335
+M4,4656548,3,steps as if independent,0.42333333333333334
+M4,4656548,3,futures: errors of all series,0.37916666666666665
+M4,4656548,3,futures: own and all,0.39208333333333334
+M4,4656548,3,"direct rule, no futures",0.47541666666666665
+M4,4656548,3,"direct rule, own bias corrected",0.5895833333333333
+M4,4656548,3,bell curve of own past misses,0.42041666666666666
+M4,4656548,3,"direct and futures, mean",0.40625
+M4,4656548,3,counted share of own misses,0.44375
+M4,4656548,10,always or never,0.4458333333333333
+M4,4656548,10,"always or never, one choice for all events",0.4458333333333333
+M4,4656548,10,how often before,0.585
+M4,4656548,10,middle forecast alone,0.44583333333333336
+M4,4656548,10,futures: own past errors,0.5508333333333333
+M4,4656548,10,steps as if independent,0.5166666666666667
+M4,4656548,10,futures: errors of all series,0.44125
+M4,4656548,10,futures: own and all,0.4529166666666667
+M4,4656548,10,"direct rule, no futures",0.6045833333333334
+M4,4656548,10,"direct rule, own bias corrected",0.675
+M4,4656548,10,bell curve of own past misses,0.5279166666666667
+M4,4656548,10,"direct and futures, mean",0.5025
+M4,4656548,10,counted share of own misses,0.57875
+M4,4656548,brier,how often before,0.28300441534686793
+M4,4656548,brier,middle forecast alone,0.30333333333333334
+M4,4656548,brier,futures: own past errors,0.20727209268707483
+M4,4656548,brier,steps as if independent,0.28120868958333334
+M4,4656548,brier,futures: errors of all series,0.18392706916666668
+M4,4656548,brier,futures: own and all,0.19064964644557822
+M4,4656548,brier,"direct rule, no futures",0.23404122403120411
+M4,4656548,brier,"direct rule, own bias corrected",0.2789644227947062
+M4,4656548,brier,bell curve of own past misses,0.20903315306932543
+M4,4656548,brier,"direct and futures, mean",0.20596100521489863
+M4,4656548,brier,counted share of own misses,0.21105242824074072
+M4,4656589,1,always or never,0.38083333333333336
+M4,4656589,1,"always or never, one choice for all events",0.47916666666666663
+M4,4656589,1,how often before,0.41375
+M4,4656589,1,middle forecast alone,0.35291666666666666
+M4,4656589,1,futures: own past errors,0.35291666666666666
+M4,4656589,1,steps as if independent,0.37833333333333335
+M4,4656589,1,futures: errors of all series,0.3545833333333333
+M4,4656589,1,futures: own and all,0.35541666666666666
+M4,4656589,1,"direct rule, no futures",0.38083333333333336
+M4,4656589,1,"direct rule, own bias corrected",0.39708333333333334
+M4,4656589,1,bell curve of own past misses,0.3725
+M4,4656589,1,"direct and futures, mean",0.34708333333333335
+M4,4656589,1,counted share of own misses,0.3695833333333333
+M4,4656589,3,always or never,0.47916666666666663
+M4,4656589,3,"always or never, one choice for all events",0.47916666666666663
+M4,4656589,3,how often before,0.42875
+M4,4656589,3,middle forecast alone,0.7420833333333333
+M4,4656589,3,futures: own past errors,0.47875
+M4,4656589,3,steps as if independent,0.49375
+M4,4656589,3,futures: errors of all series,0.47625
+M4,4656589,3,futures: own and all,0.45875
+M4,4656589,3,"direct rule, no futures",0.4575
+M4,4656589,3,"direct rule, own bias corrected",0.46125
+M4,4656589,3,bell curve of own past misses,0.4579166666666667
+M4,4656589,3,"direct and futures, mean",0.43333333333333335
+M4,4656589,3,counted share of own misses,0.47583333333333333
+M4,4656589,10,always or never,0.47916666666666663
+M4,4656589,10,"always or never, one choice for all events",0.47916666666666663
+M4,4656589,10,how often before,0.4241666666666667
+M4,4656589,10,middle forecast alone,0.4791666666666667
+M4,4656589,10,futures: own past errors,0.55375
+M4,4656589,10,steps as if independent,0.5875
+M4,4656589,10,futures: errors of all series,0.5345833333333333
+M4,4656589,10,futures: own and all,0.5395833333333333
+M4,4656589,10,"direct rule, no futures",0.45666666666666667
+M4,4656589,10,"direct rule, own bias corrected",0.4508333333333333
+M4,4656589,10,bell curve of own past misses,0.4683333333333333
+M4,4656589,10,"direct and futures, mean",0.46375
+M4,4656589,10,counted share of own misses,0.5079166666666667
+M4,4656589,brier,how often before,0.22551267427543933
+M4,4656589,brier,middle forecast alone,0.29233333333333333
+M4,4656589,brier,futures: own past errors,0.2395143886054422
+M4,4656589,brier,steps as if independent,0.3033464054166667
+M4,4656589,brier,futures: errors of all series,0.2356162654166667
+M4,4656589,brier,futures: own and all,0.23420941349064625
+M4,4656589,brier,"direct rule, no futures",0.230590555030731
+M4,4656589,brier,"direct rule, own bias corrected",0.2346547319599975
+M4,4656589,brier,bell curve of own past misses,0.22515472936074937
+M4,4656589,brier,"direct and futures, mean",0.21411604022921846
+M4,4656589,brier,counted share of own misses,0.22931488078703705
+M4,4656480,1,always or never,0.42500000000000004
+M4,4656480,1,"always or never, one choice for all events",0.4575
+M4,4656480,1,how often before,0.38625
+M4,4656480,1,middle forecast alone,0.32708333333333334
+M4,4656480,1,futures: own past errors,0.2825
+M4,4656480,1,steps as if independent,0.34833333333333333
+M4,4656480,1,futures: errors of all series,0.29291666666666666
+M4,4656480,1,futures: own and all,0.2679166666666667
+M4,4656480,1,"direct rule, no futures",0.3154166666666667
+M4,4656480,1,"direct rule, own bias corrected",0.35125
+M4,4656480,1,bell curve of own past misses,0.29875
+M4,4656480,1,"direct and futures, mean",0.2925
+M4,4656480,1,counted share of own misses,0.29583333333333334
+M4,4656480,3,always or never,0.4575
+M4,4656480,3,"always or never, one choice for all events",0.4575
+M4,4656480,3,how often before,0.52
+M4,4656480,3,middle forecast alone,0.87375
+M4,4656480,3,futures: own past errors,0.4066666666666667
+M4,4656480,3,steps as if independent,0.425
+M4,4656480,3,futures: errors of all series,0.40625
+M4,4656480,3,futures: own and all,0.39791666666666664
+M4,4656480,3,"direct rule, no futures",0.48875
+M4,4656480,3,"direct rule, own bias corrected",0.53625
+M4,4656480,3,bell curve of own past misses,0.40541666666666665
+M4,4656480,3,"direct and futures, mean",0.415
+M4,4656480,3,counted share of own misses,0.4483333333333333
+M4,4656480,10,always or never,0.4575
+M4,4656480,10,"always or never, one choice for all events",0.4575
+M4,4656480,10,how often before,0.485
+M4,4656480,10,middle forecast alone,0.4575
+M4,4656480,10,futures: own past errors,0.43833333333333335
+M4,4656480,10,steps as if independent,0.44916666666666666
+M4,4656480,10,futures: errors of all series,0.44958333333333333
+M4,4656480,10,futures: own and all,0.4220833333333333
+M4,4656480,10,"direct rule, no futures",0.5333333333333333
+M4,4656480,10,"direct rule, own bias corrected",0.5345833333333333
+M4,4656480,10,bell curve of own past misses,0.41291666666666665
+M4,4656480,10,"direct and futures, mean",0.42541666666666667
+M4,4656480,10,counted share of own misses,0.5741666666666667
+M4,4656480,brier,how often before,0.24206004571805087
+M4,4656480,brier,middle forecast alone,0.27166666666666667
+M4,4656480,brier,futures: own past errors,0.19079077405673384
+M4,4656480,brier,steps as if independent,0.27133519500000003
+M4,4656480,brier,futures: errors of all series,0.18953073583333332
+M4,4656480,brier,futures: own and all,0.1821313749041378
+M4,4656480,brier,"direct rule, no futures",0.21190536885788472
+M4,4656480,brier,"direct rule, own bias corrected",0.23335641866354734
+M4,4656480,brier,bell curve of own past misses,0.1930947674703888
+M4,4656480,brier,"direct and futures, mean",0.19010771451915298
+M4,4656480,brier,counted share of own misses,0.20031537981214428
+M4,4656410,1,always or never,0.315
+M4,4656410,1,"always or never, one choice for all events",0.4116666666666667
+M4,4656410,1,how often before,0.32375
+M4,4656410,1,middle forecast alone,0.2825
+M4,4656410,1,futures: own past errors,0.245
+M4,4656410,1,steps as if independent,0.28625
+M4,4656410,1,futures: errors of all series,0.24291666666666667
+M4,4656410,1,futures: own and all,0.24041666666666667
+M4,4656410,1,"direct rule, no futures",0.27875
+M4,4656410,1,"direct rule, own bias corrected",0.30916666666666665
+M4,4656410,1,bell curve of own past misses,0.24416666666666667
+M4,4656410,1,"direct and futures, mean",0.2608333333333333
+M4,4656410,1,counted share of own misses,0.25083333333333335
+M4,4656410,3,always or never,0.4116666666666667
+M4,4656410,3,"always or never, one choice for all events",0.4116666666666667
+M4,4656410,3,how often before,0.4116666666666667
+M4,4656410,3,middle forecast alone,0.7308333333333333
+M4,4656410,3,futures: own past errors,0.3283333333333333
+M4,4656410,3,steps as if independent,0.3466666666666667
+M4,4656410,3,futures: errors of all series,0.32916666666666666
+M4,4656410,3,futures: own and all,0.32166666666666666
+M4,4656410,3,"direct rule, no futures",0.3641666666666667
+M4,4656410,3,"direct rule, own bias corrected",0.40625
+M4,4656410,3,bell curve of own past misses,0.32708333333333334
+M4,4656410,3,"direct and futures, mean",0.3308333333333333
+M4,4656410,3,counted share of own misses,0.3308333333333333
+M4,4656410,10,always or never,0.4116666666666667
+M4,4656410,10,"always or never, one choice for all events",0.4116666666666667
+M4,4656410,10,how often before,0.4825
+M4,4656410,10,middle forecast alone,0.4116666666666667
+M4,4656410,10,futures: own past errors,0.35125
+M4,4656410,10,steps as if independent,0.39
+M4,4656410,10,futures: errors of all series,0.36
+M4,4656410,10,futures: own and all,0.34708333333333335
+M4,4656410,10,"direct rule, no futures",0.44958333333333333
+M4,4656410,10,"direct rule, own bias corrected",0.50375
+M4,4656410,10,bell curve of own past misses,0.36541666666666667
+M4,4656410,10,"direct and futures, mean",0.3441666666666667
+M4,4656410,10,counted share of own misses,0.37875
+M4,4656410,brier,how often before,0.2175522733800529
+M4,4656410,brier,middle forecast alone,0.23600000000000004
+M4,4656410,brier,futures: own past errors,0.16805961938765496
+M4,4656410,brier,steps as if independent,0.21883337458333335
+M4,4656410,brier,futures: errors of all series,0.16252144833333332
+M4,4656410,brier,futures: own and all,0.16099736205670004
+M4,4656410,brier,"direct rule, no futures",0.19105893811058652
+M4,4656410,brier,"direct rule, own bias corrected",0.21174756586833854
+M4,4656410,brier,bell curve of own past misses,0.16752333273344053
+M4,4656410,brier,"direct and futures, mean",0.1703458480821457
+M4,4656410,brier,counted share of own misses,0.16916849895999023
+M4,4656522,1,always or never,0.365
+M4,4656522,1,"always or never, one choice for all events",0.37083333333333335
+M4,4656522,1,how often before,0.22625
+M4,4656522,1,middle forecast alone,0.18583333333333332
+M4,4656522,1,futures: own past errors,0.14916666666666667
+M4,4656522,1,steps as if independent,0.20833333333333334
+M4,4656522,1,futures: errors of all series,0.17583333333333334
+M4,4656522,1,futures: own and all,0.15041666666666667
+M4,4656522,1,"direct rule, no futures",0.16
+M4,4656522,1,"direct rule, own bias corrected",0.18708333333333332
+M4,4656522,1,bell curve of own past misses,0.15375
+M4,4656522,1,"direct and futures, mean",0.14541666666666667
+M4,4656522,1,counted share of own misses,0.15916666666666668
+M4,4656522,3,always or never,0.5758333333333333
+M4,4656522,3,"always or never, one choice for all events",0.6291666666666667
+M4,4656522,3,how often before,0.4220833333333333
+M4,4656522,3,middle forecast alone,0.5175
+M4,4656522,3,futures: own past errors,0.3020833333333333
+M4,4656522,3,steps as if independent,0.32375
+M4,4656522,3,futures: errors of all series,0.32208333333333333
+M4,4656522,3,futures: own and all,0.28458333333333335
+M4,4656522,3,"direct rule, no futures",0.3104166666666667
+M4,4656522,3,"direct rule, own bias corrected",0.36041666666666666
+M4,4656522,3,bell curve of own past misses,0.3025
+M4,4656522,3,"direct and futures, mean",0.27416666666666667
+M4,4656522,3,counted share of own misses,0.315
+M4,4656522,10,always or never,0.6291666666666667
+M4,4656522,10,"always or never, one choice for all events",0.6291666666666667
+M4,4656522,10,how often before,0.6779166666666666
+M4,4656522,10,middle forecast alone,0.6291666666666667
+M4,4656522,10,futures: own past errors,0.46375
+M4,4656522,10,steps as if independent,0.52875
+M4,4656522,10,futures: errors of all series,0.5091666666666667
+M4,4656522,10,futures: own and all,0.5004166666666666
+M4,4656522,10,"direct rule, no futures",0.6404166666666666
+M4,4656522,10,"direct rule, own bias corrected",0.7133333333333334
+M4,4656522,10,bell curve of own past misses,0.4633333333333333
+M4,4656522,10,"direct and futures, mean",0.4841666666666667
+M4,4656522,10,counted share of own misses,0.4795833333333333
+M4,4656522,brier,how often before,0.15488145200796027
+M4,4656522,brier,middle forecast alone,0.15866666666666668
+M4,4656522,brier,futures: own past errors,0.10866061233347504
+M4,4656522,brier,steps as if independent,0.15671110000000002
+M4,4656522,brier,futures: errors of all series,0.11917223208333336
+M4,4656522,brier,futures: own and all,0.10504933652582907
+M4,4656522,brier,"direct rule, no futures",0.1182282163353654
+M4,4656522,brier,"direct rule, own bias corrected",0.13679117039307326
+M4,4656522,brier,bell curve of own past misses,0.11227266062305336
+M4,4656522,brier,"direct and futures, mean",0.10380141319515701
+M4,4656522,brier,counted share of own misses,0.11560032523148148
+M4,4656379,1,always or never,0.2066666666666667
+M4,4656379,1,"always or never, one choice for all events",0.36083333333333334
+M4,4656379,1,how often before,0.18875
+M4,4656379,1,middle forecast alone,0.1925
+M4,4656379,1,futures: own past errors,0.15041666666666667
+M4,4656379,1,steps as if independent,0.17916666666666667
+M4,4656379,1,futures: errors of all series,0.16625
+M4,4656379,1,futures: own and all,0.15541666666666668
+M4,4656379,1,"direct rule, no futures",0.16583333333333333
+M4,4656379,1,"direct rule, own bias corrected",0.18125
+M4,4656379,1,bell curve of own past misses,0.16
+M4,4656379,1,"direct and futures, mean",0.15083333333333335
+M4,4656379,1,counted share of own misses,0.15875
+M4,4656379,3,always or never,0.3025000000000001
+M4,4656379,3,"always or never, one choice for all events",0.36083333333333334
+M4,4656379,3,how often before,0.2475
+M4,4656379,3,middle forecast alone,0.4816666666666667
+M4,4656379,3,futures: own past errors,0.21375
+M4,4656379,3,steps as if independent,0.23
+M4,4656379,3,futures: errors of all series,0.22625
+M4,4656379,3,futures: own and all,0.21583333333333332
+M4,4656379,3,"direct rule, no futures",0.21791666666666668
+M4,4656379,3,"direct rule, own bias corrected",0.24291666666666667
+M4,4656379,3,bell curve of own past misses,0.21625
+M4,4656379,3,"direct and futures, mean",0.20666666666666667
+M4,4656379,3,counted share of own misses,0.24625
+M4,4656379,10,always or never,0.36083333333333334
+M4,4656379,10,"always or never, one choice for all events",0.36083333333333334
+M4,4656379,10,how often before,0.3120833333333333
+M4,4656379,10,middle forecast alone,0.36083333333333334
+M4,4656379,10,futures: own past errors,0.2841666666666667
+M4,4656379,10,steps as if independent,0.2783333333333333
+M4,4656379,10,futures: errors of all series,0.2816666666666667
+M4,4656379,10,futures: own and all,0.26875
+M4,4656379,10,"direct rule, no futures",0.29083333333333333
+M4,4656379,10,"direct rule, own bias corrected",0.32125
+M4,4656379,10,bell curve of own past misses,0.26
+M4,4656379,10,"direct and futures, mean",0.2608333333333333
+M4,4656379,10,counted share of own misses,0.375
+M4,4656379,brier,how often before,0.1316080309587874
+M4,4656379,brier,middle forecast alone,0.164
+M4,4656379,brier,futures: own past errors,0.10829811198590875
+M4,4656379,brier,steps as if independent,0.13344808083333334
+M4,4656379,brier,futures: errors of all series,0.11545702541666666
+M4,4656379,brier,futures: own and all,0.10741247302992758
+M4,4656379,brier,"direct rule, no futures",0.11603273073065673
+M4,4656379,brier,"direct rule, own bias corrected",0.1302046401658064
+M4,4656379,brier,bell curve of own past misses,0.1115079350603795
+M4,4656379,brier,"direct and futures, mean",0.10580859245890827
+M4,4656379,brier,counted share of own misses,0.11534165152237406
+Melbourne pedestrians,4656626,1,always or never,0.4292929292929293
+Melbourne pedestrians,4656626,1,"always or never, one choice for all events",0.43686868686868685
+Melbourne pedestrians,4656626,1,how often before,0.5315656565656566
+Melbourne pedestrians,4656626,1,middle forecast alone,0.3851010101010101
+Melbourne pedestrians,4656626,1,futures: own past errors,0.44823232323232326
+Melbourne pedestrians,4656626,1,steps as if independent,0.4696969696969697
+Melbourne pedestrians,4656626,1,futures: errors of all series,0.43813131313131315
+Melbourne pedestrians,4656626,1,futures: own and all,0.4393939393939394
+Melbourne pedestrians,4656626,1,"direct rule, no futures",0.45075757575757575
+Melbourne pedestrians,4656626,1,"direct rule, own bias corrected",0.4772727272727273
+Melbourne pedestrians,4656626,1,bell curve of own past misses,0.42424242424242425
+Melbourne pedestrians,4656626,1,"direct and futures, mean",0.4305555555555556
+Melbourne pedestrians,4656626,1,counted share of own misses,0.4292929292929293
+Melbourne pedestrians,4656626,3,always or never,0.5631313131313131
+Melbourne pedestrians,4656626,3,"always or never, one choice for all events",0.5631313131313131
+Melbourne pedestrians,4656626,3,how often before,0.5378787878787878
+Melbourne pedestrians,4656626,3,middle forecast alone,0.8396464646464646
+Melbourne pedestrians,4656626,3,futures: own past errors,0.6199494949494949
+Melbourne pedestrians,4656626,3,steps as if independent,0.6111111111111112
+Melbourne pedestrians,4656626,3,futures: errors of all series,0.5555555555555556
+Melbourne pedestrians,4656626,3,futures: own and all,0.5934343434343434
+Melbourne pedestrians,4656626,3,"direct rule, no futures",0.571969696969697
+Melbourne pedestrians,4656626,3,"direct rule, own bias corrected",0.5492424242424242
+Melbourne pedestrians,4656626,3,bell curve of own past misses,0.5972222222222222
+Melbourne pedestrians,4656626,3,"direct and futures, mean",0.5845959595959596
+Melbourne pedestrians,4656626,3,counted share of own misses,0.6174242424242424
+Melbourne pedestrians,4656626,10,always or never,0.5631313131313131
+Melbourne pedestrians,4656626,10,"always or never, one choice for all events",0.5631313131313131
+Melbourne pedestrians,4656626,10,how often before,0.5707070707070707
+Melbourne pedestrians,4656626,10,middle forecast alone,0.5631313131313131
+Melbourne pedestrians,4656626,10,futures: own past errors,0.6515151515151515
+Melbourne pedestrians,4656626,10,steps as if independent,0.7474747474747475
+Melbourne pedestrians,4656626,10,futures: errors of all series,0.5757575757575758
+Melbourne pedestrians,4656626,10,futures: own and all,0.5542929292929293
+Melbourne pedestrians,4656626,10,"direct rule, no futures",0.5681818181818182
+Melbourne pedestrians,4656626,10,"direct rule, own bias corrected",0.5707070707070707
+Melbourne pedestrians,4656626,10,bell curve of own past misses,0.5631313131313131
+Melbourne pedestrians,4656626,10,"direct and futures, mean",0.5606060606060606
+Melbourne pedestrians,4656626,10,counted share of own misses,0.6098484848484849
+Melbourne pedestrians,4656626,brier,how often before,0.2576703326739965
+Melbourne pedestrians,4656626,brier,middle forecast alone,0.3180808080808081
+Melbourne pedestrians,4656626,brier,futures: own past errors,0.315853311172954
+Melbourne pedestrians,4656626,brier,steps as if independent,0.36583998106060606
+Melbourne pedestrians,4656626,brier,futures: errors of all series,0.30101354924242424
+Melbourne pedestrians,4656626,brier,futures: own and all,0.306827920776644
+Melbourne pedestrians,4656626,brier,"direct rule, no futures",0.25003901231117387
+Melbourne pedestrians,4656626,brier,"direct rule, own bias corrected",0.2558803895201206
+Melbourne pedestrians,4656626,brier,bell curve of own past misses,0.2528151039017358
+Melbourne pedestrians,4656626,brier,"direct and futures, mean",0.24977241922477186
+Melbourne pedestrians,4656626,brier,counted share of own misses,0.26980733024691356
+Rideshare,5122232,1,always or never,0.32314814814814813
+Rideshare,5122232,1,"always or never, one choice for all events",0.32314814814814813
+Rideshare,5122232,1,how often before,0.4583333333333333
+Rideshare,5122232,1,middle forecast alone,0.44907407407407407
+Rideshare,5122232,1,futures: own past errors,0.5837962962962963
+Rideshare,5122232,1,steps as if independent,0.6805555555555556
+Rideshare,5122232,1,futures: errors of all series,0.5773148148148148
+Rideshare,5122232,1,futures: own and all,0.575
+Rideshare,5122232,1,"direct rule, no futures",0.425462962962963
+Rideshare,5122232,1,"direct rule, own bias corrected",0.43472222222222223
+Rideshare,5122232,1,bell curve of own past misses,0.6268518518518519
+Rideshare,5122232,1,"direct and futures, mean",0.5259259259259259
+Rideshare,5122232,1,counted share of own misses,0.5425925925925926
+Rideshare,5122232,3,always or never,0.6768518518518518
+Rideshare,5122232,3,"always or never, one choice for all events",0.6768518518518518
+Rideshare,5122232,3,how often before,0.6416666666666667
+Rideshare,5122232,3,middle forecast alone,0.8953703703703704
+Rideshare,5122232,3,futures: own past errors,0.7050925925925926
+Rideshare,5122232,3,steps as if independent,0.6907407407407408
+Rideshare,5122232,3,futures: errors of all series,0.6902777777777778
+Rideshare,5122232,3,futures: own and all,0.700462962962963
+Rideshare,5122232,3,"direct rule, no futures",0.6537037037037037
+Rideshare,5122232,3,"direct rule, own bias corrected",0.6546296296296297
+Rideshare,5122232,3,bell curve of own past misses,0.6995370370370371
+Rideshare,5122232,3,"direct and futures, mean",0.6995370370370371
+Rideshare,5122232,3,counted share of own misses,0.725
+Rideshare,5122232,10,always or never,0.6768518518518518
+Rideshare,5122232,10,"always or never, one choice for all events",0.6768518518518518
+Rideshare,5122232,10,how often before,1.0231481481481481
+Rideshare,5122232,10,middle forecast alone,0.6768518518518518
+Rideshare,5122232,10,futures: own past errors,0.7226851851851852
+Rideshare,5122232,10,steps as if independent,0.7138888888888889
+Rideshare,5122232,10,futures: errors of all series,0.7138888888888889
+Rideshare,5122232,10,futures: own and all,0.7138888888888889
+Rideshare,5122232,10,"direct rule, no futures",1.0601851851851851
+Rideshare,5122232,10,"direct rule, own bias corrected",1.0453703703703703
+Rideshare,5122232,10,bell curve of own past misses,0.711574074074074
+Rideshare,5122232,10,"direct and futures, mean",0.7134259259259259
+Rideshare,5122232,10,counted share of own misses,0.7976851851851852
+Rideshare,5122232,brier,how often before,0.2460978816032566
+Rideshare,5122232,brier,middle forecast alone,0.3692592592592593
+Rideshare,5122232,brier,futures: own past errors,0.3555178822068952
+Rideshare,5122232,brier,steps as if independent,0.6196276749999999
+Rideshare,5122232,brier,futures: errors of all series,0.34458086527777776
+Rideshare,5122232,brier,futures: own and all,0.34718601348051564
+Rideshare,5122232,brier,"direct rule, no futures",0.26157465965797344
+Rideshare,5122232,brier,"direct rule, own bias corrected",0.2642930312179979
+Rideshare,5122232,brier,bell curve of own past misses,0.27549389001422764
+Rideshare,5122232,brier,"direct and futures, mean",0.27934224747398645
+Rideshare,5122232,brier,counted share of own misses,0.315641071244856
+Australian weather,5129091,1,always or never,0.37735042735042734
+Australian weather,5129091,1,"always or never, one choice for all events",0.37735042735042734
+Australian weather,5129091,1,how often before,0.46068376068376066
+Australian weather,5129091,1,middle forecast alone,0.37948717948717947
+Australian weather,5129091,1,futures: own past errors,0.48846153846153845
+Australian weather,5129091,1,steps as if independent,0.5393162393162393
+Australian weather,5129091,1,futures: errors of all series,0.5047008547008547
+Australian weather,5129091,1,futures: own and all,0.4982905982905983
+Australian weather,5129091,1,"direct rule, no futures",0.41367521367521365
+Australian weather,5129091,1,"direct rule, own bias corrected",0.4256410256410256
+Australian weather,5129091,1,bell curve of own past misses,0.4841880341880342
+Australian weather,5129091,1,"direct and futures, mean",0.3811965811965812
+Australian weather,5129091,1,counted share of own misses,0.46025641025641023
+Australian weather,5129091,3,always or never,0.4871794871794871
+Australian weather,5129091,3,"always or never, one choice for all events",0.6226495726495727
+Australian weather,5129091,3,how often before,0.46623931623931625
+Australian weather,5129091,3,middle forecast alone,0.9435897435897436
+Australian weather,5129091,3,futures: own past errors,0.7098290598290599
+Australian weather,5129091,3,steps as if independent,0.6461538461538462
+Australian weather,5129091,3,futures: errors of all series,0.6717948717948717
+Australian weather,5129091,3,futures: own and all,0.6726495726495727
+Australian weather,5129091,3,"direct rule, no futures",0.5034188034188034
+Australian weather,5129091,3,"direct rule, own bias corrected",0.49444444444444446
+Australian weather,5129091,3,bell curve of own past misses,0.5978632478632478
+Australian weather,5129091,3,"direct and futures, mean",0.6358974358974359
+Australian weather,5129091,3,counted share of own misses,0.6636752136752136
+Australian weather,5129091,10,always or never,0.6226495726495727
+Australian weather,5129091,10,"always or never, one choice for all events",0.6226495726495727
+Australian weather,5129091,10,how often before,0.47692307692307695
+Australian weather,5129091,10,middle forecast alone,0.6226495726495727
+Australian weather,5129091,10,futures: own past errors,0.7675213675213676
+Australian weather,5129091,10,steps as if independent,0.6645299145299145
+Australian weather,5129091,10,futures: errors of all series,0.6611111111111111
+Australian weather,5129091,10,futures: own and all,0.7
+Australian weather,5129091,10,"direct rule, no futures",0.5482905982905983
+Australian weather,5129091,10,"direct rule, own bias corrected",0.5004273504273504
+Australian weather,5129091,10,bell curve of own past misses,0.647008547008547
+Australian weather,5129091,10,"direct and futures, mean",0.6730769230769231
+Australian weather,5129091,10,counted share of own misses,0.7957264957264957
+Australian weather,5129091,brier,how often before,0.23622117102616272
+Australian weather,5129091,brier,middle forecast alone,0.3135897435897436
+Australian weather,5129091,brier,futures: own past errors,0.3420871302137378
+Australian weather,5129091,brier,steps as if independent,0.4138546017094017
+Australian weather,5129091,brier,futures: errors of all series,0.3241186102564103
+Australian weather,5129091,brier,futures: own and all,0.32648245205561105
+Australian weather,5129091,brier,"direct rule, no futures",0.2354000153263508
+Australian weather,5129091,brier,"direct rule, own bias corrected",0.23881651191165415
+Australian weather,5129091,brier,bell curve of own past misses,0.2724765913899782
+Australian weather,5129091,brier,"direct and futures, mean",0.2471127838410025
+Australian weather,5129091,brier,counted share of own misses,0.30706424168646235
+Vehicle trips,5122537,1,always or never,0.41333333333333333
+Vehicle trips,5122537,1,"always or never, one choice for all events",0.41333333333333333
+Vehicle trips,5122537,1,how often before,0.49083333333333334
+Vehicle trips,5122537,1,middle forecast alone,0.4170833333333333
+Vehicle trips,5122537,1,futures: own past errors,0.46291666666666664
+Vehicle trips,5122537,1,steps as if independent,0.50875
+Vehicle trips,5122537,1,futures: errors of all series,0.445
+Vehicle trips,5122537,1,futures: own and all,0.4575
+Vehicle trips,5122537,1,"direct rule, no futures",0.495
+Vehicle trips,5122537,1,"direct rule, own bias corrected",0.5070833333333333
+Vehicle trips,5122537,1,bell curve of own past misses,0.47333333333333333
+Vehicle trips,5122537,1,"direct and futures, mean",0.45666666666666667
+Vehicle trips,5122537,1,counted share of own misses,0.4633333333333333
+Vehicle trips,5122537,3,always or never,0.5866666666666667
+Vehicle trips,5122537,3,"always or never, one choice for all events",0.5866666666666667
+Vehicle trips,5122537,3,how often before,0.7975
+Vehicle trips,5122537,3,middle forecast alone,1.03125
+Vehicle trips,5122537,3,futures: own past errors,0.7158333333333333
+Vehicle trips,5122537,3,steps as if independent,0.6525
+Vehicle trips,5122537,3,futures: errors of all series,0.6558333333333334
+Vehicle trips,5122537,3,futures: own and all,0.66375
+Vehicle trips,5122537,3,"direct rule, no futures",0.8079166666666666
+Vehicle trips,5122537,3,"direct rule, own bias corrected",0.8308333333333333
+Vehicle trips,5122537,3,bell curve of own past misses,0.6075
+Vehicle trips,5122537,3,"direct and futures, mean",0.685
+Vehicle trips,5122537,3,counted share of own misses,0.7404166666666666
+Vehicle trips,5122537,10,always or never,0.5866666666666667
+Vehicle trips,5122537,10,"always or never, one choice for all events",0.5866666666666667
+Vehicle trips,5122537,10,how often before,0.8529166666666667
+Vehicle trips,5122537,10,middle forecast alone,0.5866666666666667
+Vehicle trips,5122537,10,futures: own past errors,0.8583333333333333
+Vehicle trips,5122537,10,steps as if independent,0.7804166666666666
+Vehicle trips,5122537,10,futures: errors of all series,0.76625
+Vehicle trips,5122537,10,futures: own and all,0.7579166666666667
+Vehicle trips,5122537,10,"direct rule, no futures",1.1091666666666666
+Vehicle trips,5122537,10,"direct rule, own bias corrected",1.1525
+Vehicle trips,5122537,10,bell curve of own past misses,0.6325
+Vehicle trips,5122537,10,"direct and futures, mean",0.6616666666666666
+Vehicle trips,5122537,10,counted share of own misses,0.9133333333333333
+Vehicle trips,5122537,brier,how often before,0.29428856065846504
+Vehicle trips,5122537,brier,middle forecast alone,0.3436666666666667
+Vehicle trips,5122537,brier,futures: own past errors,0.30949467515352436
+Vehicle trips,5122537,brier,steps as if independent,0.3696738283333333
+Vehicle trips,5122537,brier,futures: errors of all series,0.2842673416666667
+Vehicle trips,5122537,brier,futures: own and all,0.2906720179750702
+Vehicle trips,5122537,brier,"direct rule, no futures",0.30712843091186
+Vehicle trips,5122537,brier,"direct rule, own bias corrected",0.3122534504052746
+Vehicle trips,5122537,brier,bell curve of own past misses,0.25571819604394674
+Vehicle trips,5122537,brier,"direct and futures, mean",0.2706062225246748
+Vehicle trips,5122537,brier,counted share of own misses,0.30235943089305656

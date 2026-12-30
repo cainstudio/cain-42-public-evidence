@@ -33,7 +33,7 @@ All from [offline experiments](offline-experiments-2026-12-27), kinds of choice 
 | judging parts by their context (exploratory) | no gain shown |
 | repaired reuse of parts in the whole engine (exploratory) | not shown: +0.0007 (-0.0032 to +0.0045) |
 | does a mechanism foretell what a part does on unseen kinds? (planned) | not shown, p = 0.25 |
-| joining two programs so that only legal ones result (planned) | **worse:** -0.0084 (-0.0155 to -0.0013) |
+| joining two programs so that only legal ones result, against not joining (counted afterwards) | **worse:** -0.0134 (-0.0209 to -0.0058) |
 
 - **Reuse needs choosing.** The same store helped or did nothing, depending on whether the right part was found.
 - **The parts were cut out by a rule we wrote.** No program decided what a useful concept is, gave it a meaning, or noted where it does not apply.
