@@ -52,7 +52,7 @@
  "limitations": [
   "One set of 3,823 pictures with made-up changes and one simple learner; all streams share the same pictures.",
   "Two numbers of the winner were set by hand; winner and rivals come from the same AI session.",
-  "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+  "Both counts come from sessions of AI models of the same family; nobody outside has repeated it."
  ],
  "related": [
   "agent-in-a-grid-world-2026-12-29"

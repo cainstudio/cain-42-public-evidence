@@ -30,8 +30,8 @@ The first and the fourth only repeat what our first looks had shown; they are no
 "Old returns" and "really new" count the first five batches after the change.
 
 ## What goes with these numbers
-- **It does not know well enough that it does not know.** In really new conditions it does no better than refusing every question. If a wrong answer costs 3 instead of 1, refusing is clearly better (-0.377). The price of 1 was set by hand.
-- **At recognising a returning condition the simple known rule was not shown to be worse.** The lead over it comes from the rest: it fails when only the answers change (old goes on: +0.256 against +0.836), which it cannot see by its construction. For visible changes alone the lead is +0.103 (+0.044 to +0.163), looked at beside the plan.
+- **It does not know well enough that it does not know.** In really new conditions it does no better than refusing every question. If a wrong answer costs 3 instead of 1, refusing is clearly better (-0.377, -0.465 to -0.288). The price of 1 was set by hand.
+- **At recognising a returning condition the simple known rule was not shown to be worse.** The lead over it comes from the rest: it fails when only the answers change (old goes on: +0.256 against +0.836), which it cannot see by its construction. For visible changes alone the lead is +0.103 (+0.044 to +0.163), looked at beside the plan; in the rehearsal with 12 streams that interval still included 0 (+0.064, -0.013 to +0.140).
 - When a change that cannot be seen comes back, our agent also drops, to +0.231.
 - The agent that is told the condition starts a new model for a small change (+0.107 there), so it is no upper limit in that case.
 - Forecasts of the AI session, fixed before: 98, 97, 8, 97 and 3% for "supported". All five fell on the likelier side.
@@ -41,11 +41,11 @@ The first and the fourth only repeat what our first looks had shown; they are no
 - Two numbers of the winner were set by hand; the limits of two rivals were tuned on six other streams. Winner and rivals come from the same AI session.
 - In our first looks a picture could come twice within a condition, which rewards memory. A second AI session found this; it was corrected before the plan was locked. The first looks are not published here.
 - No language model, no permission step, no CAIN-42 engine took part. Nothing here is a generation that improves the next one.
-- A second AI session attacked the plan, drew the seed after the files were locked, and counted with its own program, fixed before the seed, before the counts were exchanged. All verdicts agree. Both sessions run on the same computer and the same AI model, so this is an internal check.
+- A second AI session attacked the plan, drew the seed after the files were locked, and counted with its own program, fixed before the seed, before the counts were exchanged. All verdicts agree. Both sessions run on the same computer and on AI models of the same family, so this is an internal check.
 
 Independent replications: 0. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
 
 ## Check it yourself
-`python3 -I check.py` compares the hashes and counts again from the raw rows (Python 3 only, a few seconds).
+`python3 -I check.py` compares the hashes and counts again from the raw rows (Python 3 only, a few seconds). `second_count.py` is the program of the second session; it needs scipy.
 New rows need numpy and the file `optdigits.tra` (Optical Recognition of Handwritten Digits, Alpaydin and Kaynak, UCI Machine Learning Repository). It is not included here; its SHA-256 is in `locked_before_the_seed.txt`. Then `python3 exam.py optdigits.tra 1594611701 0 10` gives the first ten streams. Other computers may give slightly different last digits.
 `run.sh` is not included because it only names folders on our computer; in the list of locked hashes one folder name is left out. Codes such as f6865c name AI sessions.
