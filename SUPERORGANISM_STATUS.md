@@ -70,6 +70,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A group of seven methods was not shown to beat one plain method; our first report of a gain had used a poor rival. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
 - Repairing bad values made forecasts worse on clean data and after a true lasting shift. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
 - Practising the weakest skill first cost up to 5.6 points; no rule beat equal shares beyond doubt. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
+- In really new conditions the agent was not shown to beat refusing every question, and it is clearly worse than refusing if a wrong answer costs 3. ([changing-conditions-digits-2026-12-30](changing-conditions-digits-2026-12-30))
+- At recognising a returning condition it was not shown to beat a simple known rule. ([changing-conditions-digits-2026-12-30](changing-conditions-digits-2026-12-30))
 - None of the three claims holds in both worlds. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
 - The rule for choosing was no better than checking what is most disputed. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
 - The forecasts were too confident. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))

@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: does an agent recognise the old, and admit the new?
+[A planned test on real handwritten digits](changing-conditions-digits-2026-12-30): conditions change without notice, and answers come late. An agent that keeps its older models and compares new pictures with those they know did better over all than a known rule (+0.17 points per answer) and used its old knowledge again. **In really new conditions it was not shown to beat saying "I do not know" to everything.** Known methods, one data set, no self-improvement.
+
 ## New on 30 December 2026: does knowing which forecasting methods work carry over?
 [A test on 1,307 real series from seven public data sets](forecast-mixtures-2026-12-30), exploratory and on old data: weights learned on other data sets beat the usual average by about 4%, **but not simple fixed mixtures of the better methods** (-0.8, +0.5 and +0.3%, minus is better). Our first rivals were too weak, and the page says so.
 
@@ -145,6 +148,7 @@ Most packages need only Python 3.10 or newer. These need more:
 | the second counts and new rows of [the acting agent](agent-in-a-grid-world-2026-12-29), [the advisers](advisers-with-common-errors-2026-12-29) and [the job queue](job-queue-unknown-times-2026-12-29) | numpy, scipy; gcc for the first and third |
 | planting errors again in [what our tests notice](what-our-tests-notice-2026-12-30) | git, bubblewrap |
 | learning the weights again in [the forecast mixtures](forecast-mixtures-2026-12-30) | numpy |
+| new rows of [the changing conditions](changing-conditions-digits-2026-12-30) | numpy and the file `optdigits.tra` |
 | new rows of [the five small tests](experience-on-real-series-2026-12-30) | numpy; scipy for two of them |
 | [small switch and learning](small-switch-and-learning-2026-12-29) | gcc |
 | [hypotheses, proofs, tracing](hypotheses-proofs-tracing-2026-12-29) | gcc; Lean for the proofs |
