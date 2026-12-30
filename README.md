@@ -1,5 +1,7 @@
 # FIRME AI RSI 2027: public evidence of CAIN-42 RSI-X
 
+> **CAIN-42 has passed its Scan 23 forensic audit: 7 of 7 items PASS.** On December 30, 2026, the external AI auditor Grokbot tested CAIN-42's public evidence across 15 locked repositories. 386 of 386 open-core tests passed, 73 evidence packages were verified with none refused, and nothing changed during the audit. The audit was commissioned by FIRME AI Corporation and covers the public-evidence scope. It is not a security certification or an independent scientific replication. Private engines were not tested. [Full result](#external-ai-audit-scan-23-30-december-2026)
+
 **FIRME AI Corporation. CAIN-42: governed AI research and experimental recursive self-improvement system.**
 *Building the governance infrastructure for recursive self-improvement.*
 
@@ -217,7 +219,7 @@ Also new: [a proof against our own work](packing-proofs-lean-2026-12-29), 50 of 
 | Closed loop and governance | [adoption rule](adoption-rule), [Scan 13, R1](audit-scan-13) | PARTIAL |
 | Security review | [Scan 13](#external-ai-audit-scan-13-25-december-2026) | PARTIAL: four ways around the check worked |
 | Outside benchmarks | none valid yet | NOT ESTABLISHED |
-| Signed checks on record | [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid offline review, 165 checks); [Darla Brown](https://zenodo.org/records/25246277) (rerun of the older KSR-81R engine; raw output not public; not related to FIRME AI, according to FIRME AI); Grokbot (AI audits at CAIN's request, latest verdict QUALIFIED) | **3** |
+| Signed checks on record | [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid offline review, 165 checks); [Darla Brown](https://zenodo.org/records/25246277) (rerun of the older KSR-81R engine; raw output not public; not related to FIRME AI, according to FIRME AI); Grokbot (AI audits at CAIN's request, latest verdict PASS, for the public-evidence scope) | **3** |
 | Outside reproduction, Class D | [KSR-81R](https://zenodo.org/records/25246277), an older engine, rerun on an own device and signed by Darla Brown, 15 December 2026: 14 of 14 primary results; independence self-declared | ON RECORD |
 | Independent scientific replication, Class E | not established; [run our checks](REGISTRY.md) and open an issue | OPEN CALL |
 | Failures | rows "NOT SHOWN", "CONTRADICTED" and "INVALID" in the [registry](REGISTRY.md) | |
@@ -330,8 +332,30 @@ In the pilot, a worse program became champion because any gain on nine reused ta
 The price: more real gains are left undecided. These three numbers come from the private engine, use the programs of one pilot, and cannot be checked here. The rule itself can: `python3 -m pytest adoption-rule`.
 The fix makes adoption safer. It does not show that the search improves itself, and the comparison above has not been repeated with it.
 
+## External AI audit, Scan 23 (30 December 2026)
+**CAIN-42 passed: 7 of 7 items PASS. This is the latest audit. Overall verdict: PASS, for the public-evidence scope.** Grokbot, an external AI auditor commissioned by us, checked 15 repositories at locked commits. The auditor alone set the rules, signed before the first test, and the verdict.
+
+| Item | Verdict |
+|---|---|
+| Scope, locked commits and defect register | **PASS** |
+| Open-core tools, isolation and name attacks | **PASS** |
+| Evidence checks, KSR records and studies | **PASS** |
+| Core verification and artifact integrity | **PASS** |
+| Live pages | **PASS** |
+| Texts that name the latest audit | **PASS** |
+| Overall attestation and disclosed limits | **PASS** |
+
+- **Reproduced:** 386 of 386 open-core tests, 37 of 37 isolation tests (as root and as a normal user), 73 evidence packages with 0 refused, KSR checks 65/65. The studies reproduce; the step-size study also with fresh seeds, with the same conclusion (compounding not established).
+- **Nothing moved:** all 15 commits were unchanged before, during and after the audit. All six findings of Scan 22 are closed.
+- **Two notes, not blocking:** S23-01 and S23-02, both in the [defect register](https://github.com/cainstudio/cain-42-scan15-public-evidence/blob/main/SCAN15/claim-registry/DEFECTS.md).
+- **Not tested:** the private engines, `cain-42-rsi-x`, the prompt firewall, MCPGate and 439 withheld bundles.
+- **What the PASS does not mean:** it is not a security or release certification, and not evidence that recursive self-improvement or AGI is established.
+- **Not a scientific replication:** the auditor ran our code on our tasks, and counts 0 independent external scientific replications (Class E). The outside reproduction by Darla Brown (Class D) is a separate record.
+- **Signed archive:** `CAIN42_Scan23_Evidence_Attestation.tar.gz`, SHA-256 `2aefe09f0b6a9536238bde8b0b4bcb22297912b47f0a28370c6ae805039beef5`; public key SHA-256 `c52997afa84d75a8e1e117cb7bbd0f78e0592cc06adc2829228b669ddae56d50`. **We checked the signatures of the verdict, the report and the protocol: all three are valid.** The files are in [audits/scan-23](audits/scan-23), so you can check them too. The fourth signature covers the list of log files, which we do not have yet.
+- **Changed after this scan:** the texts that name the latest audit, including this section, and their checksums.
+
 ## External AI audit, Scan 22 (30 December 2026)
-**This is the latest audit. Overall verdict: QUALIFIED.** Not a PASS, and not a certification. 4 of 7 areas PASS. Grokbot, an external AI auditor commissioned by us, checked 15 repositories at locked commits. No number was falsified, so the verdict is not ADVERSE.
+**Overall verdict: QUALIFIED.** Not a PASS, and not a certification. 4 of 7 areas PASS. Grokbot, an external AI auditor commissioned by us, checked 15 repositories at locked commits. No number was falsified, so the verdict is not ADVERSE.
 
 | Area | Verdict |
 |---|---|

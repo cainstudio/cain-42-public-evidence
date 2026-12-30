@@ -195,13 +195,13 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Does a record of five generations of missions beat the record of one? | **supported** | +8.7 (+6.4 to +10.9) points of score | 300 worlds, 12,000 simulated missions | [open](experience-on-long-missions-2026-12-30) |
 
 ## Independent repetition
-**0.** Nobody outside the project has repeated any result. An external AI auditor, commissioned by us, recalculated published numbers and re-ran four open studies; its latest public verdict is QUALIFIED, not a PASS.
+**0.** Nobody outside the project has repeated any result. An external AI auditor, commissioned by us, recalculated published numbers and re-ran four open studies; its latest verdict is PASS, for the public-evidence scope.
 
 *Every registry row of the category `audit`, plus rows chosen by hand where they belong here.*
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
-| Latest public audit: Scan 22, 30 December 2026 | **described** | QUALIFIED, not a PASS; 4 of 7 areas PASS (open-core tools; evidence checks with KSR records and studies; artifact integrity; live pages) | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-22-30-december-2026) |
+| Latest public audit: Scan 23, 30 December 2026 | **described** | PASS, 7 of 7 items, for the public-evidence scope; private engines not tested | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-23-30-december-2026) |
 | Public claims | **described** | QUALIFIED | one audit | [open](audit-scan-13) |
 
 ## All rows of the registry, by category

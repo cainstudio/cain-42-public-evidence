@@ -1,0 +1,96 @@
+{
+ "scan": 23,
+ "overall": "PASS",
+ "scope": "CAIN-42 narrowed public-evidence scope: 15 repositories at locked commits (see LOCKED_COMMITS.json)",
+ "items": {
+  "1": "PASS",
+  "2": "PASS",
+  "3": "PASS",
+  "4": "PASS",
+  "5": "PASS",
+  "6": "PASS",
+  "7": "PASS"
+ },
+ "item_names": {
+  "1": "Scope, lock, zero drift, DEFECTS.md, SHA256SUMS",
+  "2": "Open-core unit, isolation, attack suite, S18-01 / Unicode sweep",
+  "3": "cain-42-public-evidence CI, check_evidence.py, KSR verifiers, studies",
+  "4": "Core verification and artifact integrity",
+  "5": "Live surfaces",
+  "6": "Cross-repo claim and latest-audit consistency",
+  "7": "Overall attestation and disclosed immutable limits"
+ },
+ "commissioned_by": "CAIN-42 owner (https://github.com/cainstudio, FIRME AI CORPORATION)",
+ "independent_external_scientific_replications": 0,
+ "not_a": [
+  "certification of the overall CAIN-42 release",
+  "security certification",
+  "evidence that RSI or AGI is established",
+  "independent scientific replication"
+ ],
+ "not_tested_out_of_scope": [
+  "cain/ksr81r",
+  "cain/meta_v3",
+  "cain/rsi42",
+  "439 withheld CAIN-42-Superorganism bundles",
+  "private engines (incl. KSR-87 engine, evolved-search-programs generator)",
+  "cain-42-rsi-x",
+  "cain42-prompt-firewall-core",
+  "cain-42-mcpgate"
+ ],
+ "evidence_layers": {
+  "1_census": "15 repos locked",
+  "2_static": "READ",
+  "3_execution": "EXECUTED",
+  "4_numerical_reproduction": "EXECUTED",
+  "5_independent_scientific_replication": "0 / NOT TESTED"
+ },
+ "commit_lock": {
+  "pre": "2026-12-30 13:39:33 PST 15/15",
+  "post": "2026-12-30 13:47:24 PST 15/15 equal",
+  "packaging": "2026-12-30 13:48:24 PST 15/15 equal",
+  "drift": 0
+ },
+ "scan22_defects": {
+  "S22-01": "CLOSED",
+  "S22-02": "CLOSED",
+  "S22-03": "CLOSED",
+  "S22-04": "CLOSED",
+  "S22-05": "CLOSED",
+  "S22-06": "CLOSED (0 drift in Scan 23)"
+ },
+ "key_results": {
+  "open_core_tests": "386/386 (proofloop 54, governed-memory 133, quorum-audit 143, falsework 50, flight-recorder 6)",
+  "attack_suite": "37/37 root and non-root",
+  "check_evidence": "73 packages, 0 refused, exit 0",
+  "gha_public_evidence": "run 52843942643 success on 34fd83a",
+  "evolved_search_programs": "SHA256SUMS 7/7, check.py byte-identical, auditor recomputation agrees; fresh-seed NOT TESTED (generator withheld)",
+  "inherited_step_size_fresh_seed": "first_seed 2323000, 96 lines: compounding NOT ESTABLISHED, same conclusion",
+  "live": "cainstudio.online 0 flagged phrases; HF Space 401/404; portal byte-identical to HEAD"
+ },
+ "findings": [
+  {
+   "id": "S23-01",
+   "weight": "INFO",
+   "tag": "EXECUTED",
+   "where": "cain-42-public-evidence/evolved-search-programs-2026-12-30/candidates.csv (p184,p185 random seed 107 gen 3) vs README.md:11",
+   "what": "2 rows meet stated acceptance rule but recorded refused; no published number or conclusion affected"
+  },
+  {
+   "id": "S23-02",
+   "weight": "INFO",
+   "tag": "EXECUTED",
+   "where": "cain-42-huggingface-space/static/open-source/SHA256SUMS",
+   "what": "lists release artifacts not in repo; pre-existing; covered by register C-02"
+  }
+ ],
+ "immutable_limits_disclosed": [
+  "KSR-87 unsigned with CAIN-clock timestamps",
+  "private engines out of scope",
+  "0 independent external scientific replications",
+  "K-2/K-3/D-3/F-14..F-17 classes"
+ ],
+ "auditor": "Grok Bot, independent third-party forensic auditor, read-only",
+ "machine": "grok-bot-vm-483018192, Debian 13, Python 3.13.5, OpenSSL 3.5.10",
+ "signed_pst": "2026-12-30"
+}
