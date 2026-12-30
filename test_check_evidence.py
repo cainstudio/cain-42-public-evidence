@@ -1,5 +1,5 @@
 """python3 -m unittest test_check_evidence      Honest packages pass; every way of cheating tried here must be refused for the right reason."""
-import json, shutil, tempfile, unittest
+import json, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
 import check_evidence as C
 XP = {"id": "x-1", "category": "first_order", "question": "q", "outcome": "NOT_SHOWN", "result": "r", "file": "rows.csv", "exploratory": False}
@@ -51,4 +51,72 @@ class T(unittest.TestCase):
     def test_registry_is_written(s): E, bad = C.check_all(s.root); C.write(s.root, E); s.assertEqual(json.loads((s.root / "REGISTRY.json").read_text())["packages"][0]["id"], "test-package-1")
     def test_empty_root(s): shutil.rmtree(s.p); s.assertEqual(C.check_all(s.root)[1], {})
     def test_known_limit_invented_but_consistent(s): (s.p / "rows.csv").write_text("invented,1\n"); C.seal(s.p); s.assertEqual(C.check_all(s.root)[1], {"a": []})   # not found: only a repeat can find it
+    # --- added after planted bugs went unnoticed: exact messages, honest packages at the edge, the program as it is called
+    def exactly(s, *words): s.assertEqual(sorted(x for b in C.check_all(s.root)[1].values() for x in b), sorted(words))
+    def call(s, *a): return subprocess.run([sys.executable, C.__file__, *map(str, a)], capture_output=True, text=True)
+    OUT = {"by": "x", "kind": "review", "report": "README.md", "same_project": False}
+    def test_unknown_category(s): s.edit(category="magic"); s.exactly("unknown category")
+    def test_malformed_id(s): s.edit(id="A b"); s.exactly("malformed id")
+    def test_malformed_date(s): s.edit(date="28 Dec"); s.exactly("malformed date")
+    def test_empty_words(s):
+        for k in ("question", "result", "title"): s.edit(**{k: " "}); s.exactly(f"empty: {k}")
+    def test_not_an_object(s): (s.p / "evidence.json").write_text("[]"); C.seal(s.p); s.exactly("evidence.json: fields differ: not an object")
+    def test_listed_twice(s): f = s.p / "SHA256SUMS"; l = f.read_text().splitlines()[0]; f.write_text(f.read_text() + l + "\n"); s.exactly(f"listed twice: {l.split('  ')[1]}")
+    def test_status_needs_raw_results(s): s.edit(raw_results=[], experiments=[{**XP, "file": "rows.csv"}]); s.refused("status needs raw results"); s.edit(status="IMPLEMENTED", raw_results=[], reproduce=[]); s.exactly("experiment without its raw result: x-1")
+    def test_locally_tested_needs_commands(s): s.edit(status="LOCALLY_TESTED", reproduce=[]); s.exactly("status needs commands to repeat"); s.edit(status="LOCALLY_TESTED"); s.exactly(); s.edit(status="IMPLEMENTED", reproduce=[]); s.exactly()
+    def test_malformed_claims(s):
+        for c in (["text"], [{"claim": "c", "file": "README.md"}], [{"claim": "c", "file": "README.md", "contains": "+0.5", "more": 1}]): s.edit(claims=c); s.exactly("malformed claim")
+    def test_no_experiment(s): s.edit(experiments=[]); s.exactly("experiments: at least one, every id once")
+    def test_malformed_experiments(s):
+        for x, n in (("text", "text"), ({**XP, "more": 1}, "x-1"), ({**XP, "category": "magic"}, "x-1"), ({**XP, "result": " "}, "x-1")): s.edit(experiments=[{**XP, "id": "x-0"}, x]); s.refused(f"malformed experiment: {n}")
+    def test_malformed_experiment_does_not_stop_the_others(s):
+        s.make("b", rows="y\n", id="test-package-2", experiments=[{**XP, "id": "x-2"}])
+        for x, n in (("text", "text"), ({"question": "q"}, "None")): s.edit(experiments=[x]); E, bad = C.check_all(s.root); s.assertIn(f"malformed experiment: {n}", bad["a"]); s.assertEqual(bad["b"], [])
+    def test_malformed_outside_check(s):
+        for x in ("text", {**s.OUT, "by": " "}, {**s.OUT, "report": "gone.md"}, {**s.OUT, "same_project": True}, {**s.OUT, "report": 3}): s.edit(outside_checks=[x]); s.exactly("an outside check needs: by, kind, report (a file here), same_project false")
+    def test_honest_outside_checks(s): s.edit(status="INDEPENDENTLY_VERIFIED", outside_checks=[s.OUT]); s.exactly(); s.edit(status="EXTERNALLY_REPLICATED", outside_checks=[{**s.OUT, "kind": "replication"}]); s.exactly()
+    def test_same_package_id_alone(s): s.make("b", rows="y\n", experiments=[{**XP, "id": "x-2"}]); s.exactly("id used twice: test-package-1")
+    def test_two_honest_packages(s): s.make("b", rows="y\n", id="test-package-2", related=["test-package-1"], experiments=[{**XP, "id": "x-2"}]); s.exactly()
+    def test_commits(s):
+        g = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@localhost", "-C", str(s.root), *a], check=True, capture_output=True, text=True).stdout.strip(); g("init", "-q"); g("add", "."); g("commit", "-qm", "x"); h = g("rev-parse", "HEAD"); R = {"repository": "x", "commit": h, "public": True, "local": True}
+        s.edit(source_revision=R); s.exactly(); s.edit(source_revision={**R, "commit": "0" * 40}); s.exactly("unknown commit: " + "0" * 40)
+        for k in ("public", "local"): s.edit(source_revision={**R, "commit": "0" * 40, k: False}); s.exactly()       # KNOWN LIMIT: a commit elsewhere is not looked up
+        s.edit(source_revision={**R, "commit": ""}); s.exactly()
+    def test_program_one_level_up(s): (s.root / "up.py").write_text("print(1)\n"); s.edit(reproduce=["python3 -I up.py", "make"]); s.exactly()
+    def test_absolute_path_and_link_are_no_file(s):
+        s.assertFalse(C.inside(s.p, str((s.p / "rows.csv").resolve()))); (s.p / "l").symlink_to("rows.csv"); s.assertFalse(C.inside(s.p, "l")); s.assertFalse(C.inside(s.p, 3)); (s.p / "3").write_text("x"); s.assertFalse(C.inside(s.p, 3))
+    def test_folder_with_list_inside(s): (s.p / "sub").mkdir(); (s.p / "sub" / "SHA256SUMS").write_text("x"); s.exactly("not in the list: sub/SHA256SUMS"); (s.p / "__pycache__").mkdir(); (s.p / "__pycache__" / "a.pyc").write_text("x"); C.seal(s.p); s.exactly()
+    def test_link_to_folder_or_nothing(s): (s.p / "l").symlink_to("nowhere"); s.exactly("link instead of file: l")
+    def test_called(s):
+        r = s.call(s.root); s.assertEqual((r.returncode, r.stdout), (0, "OK   a\n1 packages, 0 refused\n")); s.assertFalse((s.root / "REGISTRY.json").exists())
+        r = s.call(s.root, "--write"); s.assertEqual(r.returncode, 0); s.assertTrue((s.root / "REGISTRY.json").exists()); (s.root / "REGISTRY.json").unlink()
+        (s.p / "more.txt").write_text("x"); r = s.call(s.root, "--write"); s.assertEqual(r.returncode, 1); s.assertIn("FAIL a", r.stdout); s.assertFalse((s.root / "REGISTRY.json").exists())
+        s.assertEqual(s.call("--seal", s.p).returncode, 0); s.assertEqual(s.call(s.root).returncode, 0); shutil.rmtree(s.p); r = s.call(s.root, "--write"); s.assertEqual(r.returncode, 1); s.assertFalse((s.root / "REGISTRY.json").exists())
+    def test_registry_counts(s):
+        s.make("b", rows="y\n", id="test-package-2", title="Größe", status="EXTERNALLY_REPLICATED", category="negative", outside_checks=[{**s.OUT, "kind": "replication"}, s.OUT], experiments=[{**XP, "id": "x-2", "outcome": "SUPPORTED"}, {**XP, "id": "x-3"}])
+        E, bad = C.check_all(s.root); C.write(s.root, E); j, m = (s.root / "REGISTRY.json").read_text(), (s.root / "REGISTRY.md").read_text(); s.assertEqual({p["id"]: p["outside_replications"] for p in json.loads(j)["packages"]}, {"test-package-1": 0, "test-package-2": 1}); s.assertIn("Größe", j)
+        for w in ("| NOT SHOWN | 2 |", "| SUPPORTED | 1 |", "| REPRODUCIBLE | 1 |", "| EXTERNALLY REPLICATED | 1 |" if "| EXTERNALLY REPLICATED | 1 |" in m else "| EXTERNALLY_REPLICATED | 1 |", "| negative | 1 |", "Outside replications: **1**"): s.assertIn(w, m)
+    def test_list_with_the_right_words_is_no_record(s):
+        (s.p / "evidence.json").write_text(json.dumps(list(GOOD))); C.seal(s.p); s.exactly("evidence.json: fields differ: not an object")
+        s.edit(claims=[["claim", "file", "contains"]]); s.exactly("malformed claim"); s.edit(experiments=[{**XP}, list(XP)]); s.refused("malformed experiment: ['id'"); s.edit(experiments=["idea"]); s.refused("malformed experiment: idea")
+    def test_python_cache_is_ignored(s): (s.p / "__pycache__").mkdir(); (s.p / "__pycache__" / "a.pyc").write_text("x"); s.exactly()
+    def test_registry_order_and_uneven_counts(s):
+        for k, (d, kind) in enumerate((("2026-12-30", "review"), ("2026-12-29", "review"))): s.make(f"c{k}", rows=f"{k}\n", id=f"test-package-{k+5}", date=d, status="INDEPENDENTLY_VERIFIED", outside_checks=[{**s.OUT, "kind": kind}], experiments=[{**XP, "id": f"y-{k}"}])
+        E, bad = C.check_all(s.root); s.exactly(); C.write(s.root, E); p = json.loads((s.root / "REGISTRY.json").read_text())["packages"]; s.assertEqual([x["date"] for x in p], ["2026-12-30", "2026-12-29", "2026-12-28"]); s.assertEqual([x["outside_replications"] for x in p], [0, 0, 0])
+        m = (s.root / "REGISTRY.md").read_text(); s.assertRegex(m, r"\| INDEPENDENTLY.VERIFIED \| 2 \|"); s.assertIn("| REPRODUCIBLE | 1 |", m); s.assertIn("| first_order | 3 |", m)
+    # --- a value of the wrong kind anywhere: the package is refused by name, the honest one beside it still passes, nothing crashes
+    WRONG = (None, 3, True, "", [], {}, [None], [[]], [{}], {"id": 1}, 1.5)
+    def beside(s, **change): s.edit(**change); E, bad = C.check_all(s.root); s.assertEqual(bad["b"], [], change); return bad["a"]
+    def test_wrong_kind_in_every_field(s):
+        s.make("b", rows="y\n", id="test-package-2", experiments=[{**XP, "id": "x-2"}]); fine = [("source_revision", None), ("source_revision", {}), ("source_revision", {"id": 1}), ("claims", []), ("related", []), ("outside_checks", []), ("exploratory", True)]
+        for k in GOOD:
+            for v in s.WRONG: s.assertEqual(s.beside(**{k: v}) == [], any(k == a and v == b and type(v) is type(b) for a, b in fine), (k, v))
+    def test_wrong_kind_inside_the_lists(s):
+        s.make("b", rows="y\n", id="test-package-2", experiments=[{**XP, "id": "x-2"}])
+        for field, one in (("claims", GOOD["claims"][0]), ("experiments", XP), ("outside_checks", s.OUT)):
+            for k in one:
+                for v in s.WRONG:
+                    if (k, v) in (("exploratory", True), ("claim", "")) or k == "question": s.beside(**{field: [{**one, k: v}]}); continue      # free words: only no crash
+                    s.assertTrue(s.beside(**{field: [{**one, k: v}]}), (field, k, v))
+        s.beside(source_revision={"commit": 3}); s.exactly("must be null or a record with a commit: source_revision")
 if __name__ == "__main__": unittest.main()
