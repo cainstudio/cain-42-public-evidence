@@ -190,14 +190,14 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 14 | 12 | 2 | 2 | 0 |
+| benchmark | 15 | 12 | 2 | 2 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
 | first_order | 43 | 10 | 3 | 2 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
-| negative | 1 | 28 | 12 | 2 | 1 |
+| negative | 1 | 28 | 13 | 2 | 1 |
 | second_order | 4 | 11 | 1 | 1 | 1 |
 | transfer | 2 | 5 | 2 | 2 | 0 |
 | verification | 9 | 2 | 4 | 7 | 0 |
