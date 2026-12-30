@@ -5,6 +5,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
 | [Which parts of our research earned their place?](which-parts-earned-their-place-2026-12-30) | 2026-12-30 | census, exploratory | REPRODUCIBLE | 6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known. |
+| [When does agreement mislead?](when-agreement-misleads-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory. |
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | [Do two parts together give more than the sum of their gains?](two-parts-together-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Known kind: yes, +0.114 points per mission beyond the sum, for a reason built in. Harder kind: +0.068 in points, not shown for goals reached. Not at equal computing. Exploratory. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
@@ -15,6 +16,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Joining sound, pictures, a table, a chart and notes: what does each added step bring?](joining-sources-made-up-scenes-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search. |
 | [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
+| [How far ahead does forecasting still pay?](how-far-ahead-forecasting-pays-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Against "nothing changes" the error was 18 to 24% lower; against "same as last season" 29% lower near and not shown far ahead. Easy rivals, old public data, seven sets, exploratory. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
 | [Should the top level be replaced by its own product?](fixed-or-replaced-improver-2026-12-30) | 2026-12-30 | second order | REPRODUCIBLE | No. In 60 planned chains the replaced line ended with worse improvers, by 0.0098 (0.0055 to 0.0140) on a scale from 0 to 1, although in 55 of them its top level searched about as much or more. One small made-up world; processor time was not equal. |
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
@@ -69,6 +71,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
 | How many of 25 parts won a planned test and lost none? | census, exploratory | **DESCRIPTIVE** | 6 earned, 9 mixed, 10 not earned | [tests.csv](which-parts-earned-their-place-2026-12-30/tests.csv) |
+| Does counting common errors hear a right minority better than the best usual method, known kind? | verification, exploratory | **CONTRADICTED** | -7.7 points (99% -8.6 to -6.8) | [look2.txt](when-agreement-misleads-2026-12-30/second_session/look2.txt) |
 | Do our existing tests notice small planted errors? | verification, exploratory | **CONTRADICTED** | 581 of 906 noticed (64%) | [planted_before.csv](what-our-tests-notice-2026-12-30/planted_before.csv) |
 | Does the repaired checker name malformed packages instead of stopping or accepting them? | verification, exploratory | **SUPPORTED** | refused 355 of 360, before 144; stopped 0, before 59 | [malformed_after.txt](what-our-tests-notice-2026-12-30/malformed_after.txt) |
 | Do both parts together give more than the sum, known kind? | benchmark, exploratory | **SUPPORTED** | +0.114 points per mission (+0.099 to +0.129), for a reason built in | [worlds.csv](two-parts-together-2026-12-30/worlds.csv) |
@@ -96,6 +99,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do five generations beat random settings with successive halving? | benchmark | **SUPPORTED** | +0.016 (+0.009 to +0.024); 1.16 times the processor time | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Did a line of the main engine improve five times in a row? | benchmark, exploratory | **NOT SHOWN** | 0 of 396 lines; at most three improvements in one line | [lines.csv](improvements-per-line-2026-12-30/lines.csv) |
 | Did lines of the main engine end above their start? | benchmark, exploratory | **DESCRIPTIVE** | 365 of 396 ended above their start, none below; 29 adopted steps were worse than their parent | [lines.csv](improvements-per-line-2026-12-30/lines.csv) |
+| Does the average of seven methods beat "same as last season" far ahead? | benchmark, exploratory | **NOT SHOWN** | -7.0% error (-28.6 to +14.7), minus is better | [check.txt](how-far-ahead-forecasting-pays-2026-12-30/check.txt) |
+| Does it beat "nothing changes" far ahead? | benchmark, exploratory | **SUPPORTED** | -17.7% error (-29.9 to -5.6), minus is better | [check.txt](how-far-ahead-forecasting-pays-2026-12-30/check.txt) |
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
 | Is an improver of improvers better when it is replaced by its own product? | second order | **CONTRADICTED** | -0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful | [scores.csv](fixed-or-replaced-improver-2026-12-30/scores.csv) |
@@ -321,16 +326,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 31 |
+| CONTRADICTED | 32 |
 | DESCRIPTIVE | 19 |
 | INVALID | 2 |
-| NOT SHOWN | 91 |
-| SUPPORTED | 107 |
+| NOT SHOWN | 92 |
+| SUPPORTED | 108 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 25 |
+| benchmark | 27 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -340,18 +345,18 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | negative | 44 |
 | second order | 18 |
 | transfer | 10 |
-| verification | 21 |
+| verification | 22 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 52 |
+| REPRODUCIBLE | 54 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 6 |
+| benchmark | 7 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
@@ -360,7 +365,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 2 |
 | negative | 17 |
 | second_order | 6 |
-| verification | 8 |
+| verification | 9 |
 
 Outside replications: **0**
 
