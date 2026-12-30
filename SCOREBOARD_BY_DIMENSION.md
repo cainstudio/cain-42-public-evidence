@@ -1,6 +1,6 @@
 # Scoreboard by dimension
 
-Built from the evidence registry; newest package 2026-12-29. Built by [a program](status/scoreboard.py). **There is no total score:** a good row must not hide a bad one.
+Built from the evidence registry; newest package 2026-12-30. Built by [a program](status/scoreboard.py). **There is no total score:** a good row must not hide a bad one.
 
 **AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. Independent replications: 0.** All results are our own, mostly on made-up tasks.
 
@@ -192,7 +192,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | first_order | 39 | 7 | 2 | 0 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
-| negative | 1 | 21 | 10 | 1 | 1 |
+| negative | 1 | 23 | 10 | 1 | 1 |
 | second_order | 3 | 11 | 0 | 1 | 1 |
 | transfer | 2 | 4 | 2 | 1 | 0 |
 | verification | 4 | 1 | 0 | 3 | 0 |

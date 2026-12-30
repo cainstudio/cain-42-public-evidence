@@ -1,0 +1,232 @@
+kind,tested on,learned from,last value,last season,last value + season,smoothing,smoothing + trend,Theta,pooled regression
+own,tourism_monthly,tourism_monthly,1.69695e-13,0.420243,0.064956,0.0631741,0.0587288,0.24341,0.149487
+passed on,tourism_monthly,hospital fred_md cif_2016 nn5_weekly traffic_weekly electricity_weekly,1.4411e-05,0.121644,0.00035991,0.026816,0.536036,0.0284345,0.286695
+own,hospital,hospital,0.000328714,0.169695,0.0009139,0.169094,0.00133089,0.000712781,0.657924
+passed on,hospital,tourism_monthly fred_md cif_2016 nn5_weekly traffic_weekly electricity_weekly,6.73792e-08,0.132272,0.000623946,0.0093911,0.546337,0.0314732,0.279903
+own,fred_md,fred_md,3.31383e-06,3.73709e-08,3.49629e-07,8.96054e-07,0.999993,3.48577e-07,1.96754e-06
+passed on,fred_md,tourism_monthly hospital cif_2016 nn5_weekly traffic_weekly electricity_weekly,1.2794e-07,0.167933,0.00672045,0.126025,0.256565,0.153019,0.289736
+own,cif_2016,cif_2016,0.00854818,2.98376e-10,6.74759e-05,0.0130932,0.691713,0.12679,0.159789
+passed on,cif_2016,tourism_monthly hospital fred_md nn5_weekly traffic_weekly electricity_weekly,3.21288e-07,0.153272,0.00230517,0.0303519,0.416386,0.0231662,0.374519
+own,nn5_weekly,nn5_weekly,5.63917e-09,0.379216,5.63917e-09,0.00498201,0.000263139,0.0422388,0.5733
+passed on,nn5_weekly,tourism_monthly hospital fred_md cif_2016 traffic_weekly electricity_weekly,6.2345e-07,0.0898338,0.00866196,0.029199,0.542583,0.0282867,0.301434
+own,traffic_weekly,traffic_weekly,0.0651308,0.0619923,0.0651308,0.0235582,0.298733,0.0892062,0.396249
+passed on,traffic_weekly,tourism_monthly hospital fred_md cif_2016 nn5_weekly electricity_weekly,1.40662e-08,0.172352,0.000673291,0.0205598,0.509958,0.0218264,0.27463
+own,electricity_weekly,electricity_weekly,0.0801223,0.188853,0.0883413,0.115901,0.231823,0.0719909,0.222968
+passed on,electricity_weekly,tourism_monthly hospital fred_md cif_2016 nn5_weekly traffic_weekly,1.34859e-08,0.131688,0.000820814,0.0268536,0.510844,0.0342454,0.295548
+from 1,tourism_monthly,fred_md,4.17957e-05,5.69886e-07,8.06976e-06,1.66464e-05,0.999882,9.20202e-06,4.15899e-05
+from 1,tourism_monthly,traffic_weekly,0.0656,0.0628901,0.0656,0.0399226,0.286072,0.106275,0.373641
+from 1,tourism_monthly,cif_2016,0.0103757,4.01292e-08,0.000443654,0.0262189,0.661875,0.145228,0.155859
+from 1,tourism_monthly,nn5_weekly,3.43275e-07,0.381449,3.43275e-07,0.00967289,0.00108776,0.0476634,0.560126
+from 1,tourism_monthly,electricity_weekly,0.0875841,0.188625,0.0942119,0.114804,0.20598,0.0799971,0.228797
+from 1,tourism_monthly,hospital,0.00119521,0.175965,0.00244286,0.170811,0.00363582,0.00282675,0.643123
+from 1,hospital,traffic_weekly,0.0656,0.0628901,0.0656,0.0399226,0.286072,0.106275,0.373641
+from 1,hospital,tourism_monthly,9.5384e-11,0.420358,0.0678485,0.0784026,0.0686801,0.21575,0.148961
+from 1,hospital,fred_md,4.17957e-05,5.69886e-07,8.06976e-06,1.66464e-05,0.999882,9.20202e-06,4.15899e-05
+from 1,hospital,nn5_weekly,3.43275e-07,0.381449,3.43275e-07,0.00967289,0.00108776,0.0476634,0.560126
+from 1,hospital,cif_2016,0.0103757,4.01292e-08,0.000443654,0.0262189,0.661875,0.145228,0.155859
+from 1,hospital,electricity_weekly,0.0875841,0.188625,0.0942119,0.114804,0.20598,0.0799971,0.228797
+from 1,fred_md,electricity_weekly,0.0875841,0.188625,0.0942119,0.114804,0.20598,0.0799971,0.228797
+from 1,fred_md,nn5_weekly,3.43275e-07,0.381449,3.43275e-07,0.00967289,0.00108776,0.0476634,0.560126
+from 1,fred_md,tourism_monthly,9.5384e-11,0.420358,0.0678485,0.0784026,0.0686801,0.21575,0.148961
+from 1,fred_md,hospital,0.00119521,0.175965,0.00244286,0.170811,0.00363582,0.00282675,0.643123
+from 1,fred_md,traffic_weekly,0.0656,0.0628901,0.0656,0.0399226,0.286072,0.106275,0.373641
+from 1,fred_md,cif_2016,0.0103757,4.01292e-08,0.000443654,0.0262189,0.661875,0.145228,0.155859
+from 1,cif_2016,fred_md,4.17957e-05,5.69886e-07,8.06976e-06,1.66464e-05,0.999882,9.20202e-06,4.15899e-05
+from 1,cif_2016,hospital,0.00119521,0.175965,0.00244286,0.170811,0.00363582,0.00282675,0.643123
+from 1,cif_2016,traffic_weekly,0.0656,0.0628901,0.0656,0.0399226,0.286072,0.106275,0.373641
+from 1,cif_2016,nn5_weekly,3.43275e-07,0.381449,3.43275e-07,0.00967289,0.00108776,0.0476634,0.560126
+from 1,cif_2016,tourism_monthly,9.5384e-11,0.420358,0.0678485,0.0784026,0.0686801,0.21575,0.148961
+from 1,cif_2016,electricity_weekly,0.0875841,0.188625,0.0942119,0.114804,0.20598,0.0799971,0.228797
+from 1,nn5_weekly,traffic_weekly,0.0656,0.0628901,0.0656,0.0399226,0.286072,0.106275,0.373641
+from 1,nn5_weekly,cif_2016,0.0103757,4.01292e-08,0.000443654,0.0262189,0.661875,0.145228,0.155859
+from 1,nn5_weekly,fred_md,4.17957e-05,5.69886e-07,8.06976e-06,1.66464e-05,0.999882,9.20202e-06,4.15899e-05
+from 1,nn5_weekly,tourism_monthly,9.5384e-11,0.420358,0.0678485,0.0784026,0.0686801,0.21575,0.148961
+from 1,nn5_weekly,electricity_weekly,0.0875841,0.188625,0.0942119,0.114804,0.20598,0.0799971,0.228797
+from 1,nn5_weekly,hospital,0.00119521,0.175965,0.00244286,0.170811,0.00363582,0.00282675,0.643123
+from 1,traffic_weekly,nn5_weekly,3.43275e-07,0.381449,3.43275e-07,0.00967289,0.00108776,0.0476634,0.560126
+from 1,traffic_weekly,hospital,0.00119521,0.175965,0.00244286,0.170811,0.00363582,0.00282675,0.643123
+from 1,traffic_weekly,fred_md,4.17957e-05,5.69886e-07,8.06976e-06,1.66464e-05,0.999882,9.20202e-06,4.15899e-05
+from 1,traffic_weekly,tourism_monthly,9.5384e-11,0.420358,0.0678485,0.0784026,0.0686801,0.21575,0.148961
+from 1,traffic_weekly,electricity_weekly,0.0875841,0.188625,0.0942119,0.114804,0.20598,0.0799971,0.228797
+from 1,traffic_weekly,cif_2016,0.0103757,4.01292e-08,0.000443654,0.0262189,0.661875,0.145228,0.155859
+from 1,electricity_weekly,tourism_monthly,9.5384e-11,0.420358,0.0678485,0.0784026,0.0686801,0.21575,0.148961
+from 1,electricity_weekly,fred_md,4.17957e-05,5.69886e-07,8.06976e-06,1.66464e-05,0.999882,9.20202e-06,4.15899e-05
+from 1,electricity_weekly,hospital,0.00119521,0.175965,0.00244286,0.170811,0.00363582,0.00282675,0.643123
+from 1,electricity_weekly,traffic_weekly,0.0656,0.0628901,0.0656,0.0399226,0.286072,0.106275,0.373641
+from 1,electricity_weekly,cif_2016,0.0103757,4.01292e-08,0.000443654,0.0262189,0.661875,0.145228,0.155859
+from 1,electricity_weekly,nn5_weekly,3.43275e-07,0.381449,3.43275e-07,0.00967289,0.00108776,0.0476634,0.560126
+from 2,tourism_monthly,cif_2016 traffic_weekly,0.00341694,0.0410599,0.0220429,0.0657267,0.421437,0.259821,0.186496
+from 2,tourism_monthly,fred_md nn5_weekly,1.59581e-07,0.170127,1.08773e-07,0.000102817,0.566565,0.000203974,0.263001
+from 2,tourism_monthly,hospital cif_2016,7.44205e-05,0.0190852,0.00321237,0.322602,0.294457,0.127204,0.233364
+from 2,tourism_monthly,hospital traffic_weekly,0.0121347,0.0620661,0.0163764,0.124188,0.250622,0.026118,0.508494
+from 2,tourism_monthly,hospital fred_md,0.000494284,0.0129856,0.000326975,0.00808786,0.601218,0.000883512,0.376004
+from 2,tourism_monthly,traffic_weekly electricity_weekly,0.0724116,0.0996388,0.0751014,0.0521531,0.298712,0.0864352,0.315548
+from 2,hospital,fred_md traffic_weekly,0.00833546,0.0371866,0.00444079,0.00206114,0.788553,0.00382588,0.155597
+from 2,hospital,tourism_monthly traffic_weekly,1.22233e-07,0.10578,0.0631326,0.0532313,0.281634,0.117231,0.378991
+from 2,hospital,cif_2016 electricity_weekly,0.00127121,0.0878197,0.00999705,0.0412238,0.580228,0.110155,0.169305
+from 2,hospital,fred_md electricity_weekly,0.000450132,0.0711405,0.000234043,0.000291948,0.883036,0.00028424,0.044563
+from 2,hospital,fred_md cif_2016,0.0250296,2.2087e-07,3.89143e-05,0.000610607,0.922291,0.00105322,0.0509761
+from 2,hospital,cif_2016 nn5_weekly,6.82683e-07,0.212393,0.000161698,0.0364173,0.265123,0.270754,0.21515
+from 2,fred_md,tourism_monthly electricity_weekly,6.13723e-08,0.26428,0.0639865,0.133825,0.124747,0.163375,0.249787
+from 2,fred_md,hospital traffic_weekly,0.0121347,0.0620661,0.0163764,0.124188,0.250622,0.026118,0.508494
+from 2,fred_md,tourism_monthly hospital,1.38069e-09,0.346435,0.0616679,0.269367,0.0285281,0.0576998,0.236303
+from 2,fred_md,traffic_weekly electricity_weekly,0.0724116,0.0996388,0.0751014,0.0521531,0.298712,0.0864352,0.315548
+from 2,fred_md,tourism_monthly cif_2016,1.58044e-09,0.128311,0.0107373,0.0376964,0.370683,0.188075,0.264497
+from 2,fred_md,cif_2016 electricity_weekly,0.00127121,0.0878197,0.00999705,0.0412238,0.580228,0.110155,0.169305
+from 2,cif_2016,hospital traffic_weekly,0.0121347,0.0620661,0.0163764,0.124188,0.250622,0.026118,0.508494
+from 2,cif_2016,nn5_weekly electricity_weekly,0.000274413,0.288572,0.000284606,0.117691,0.0257299,0.1842,0.383248
+from 2,cif_2016,tourism_monthly nn5_weekly,2.54079e-12,0.358848,0.0133921,0.0694404,0.0327896,0.265789,0.259741
+from 2,cif_2016,fred_md traffic_weekly,0.00833546,0.0371866,0.00444079,0.00206114,0.788553,0.00382588,0.155597
+from 2,cif_2016,traffic_weekly electricity_weekly,0.0724116,0.0996388,0.0751014,0.0521531,0.298712,0.0864352,0.315548
+from 2,cif_2016,tourism_monthly fred_md,8.78078e-10,0.0823769,0.000699407,0.00040568,0.597296,0.000578556,0.318644
+from 2,nn5_weekly,tourism_monthly electricity_weekly,6.13723e-08,0.26428,0.0639865,0.133825,0.124747,0.163375,0.249787
+from 2,nn5_weekly,hospital cif_2016,7.44205e-05,0.0190852,0.00321237,0.322602,0.294457,0.127204,0.233364
+from 2,nn5_weekly,cif_2016 electricity_weekly,0.00127121,0.0878197,0.00999705,0.0412238,0.580228,0.110155,0.169305
+from 2,nn5_weekly,traffic_weekly electricity_weekly,0.0724116,0.0996388,0.0751014,0.0521531,0.298712,0.0864352,0.315548
+from 2,nn5_weekly,tourism_monthly hospital,1.38069e-09,0.346435,0.0616679,0.269367,0.0285281,0.0576998,0.236303
+from 2,nn5_weekly,hospital traffic_weekly,0.0121347,0.0620661,0.0163764,0.124188,0.250622,0.026118,0.508494
+from 2,traffic_weekly,tourism_monthly electricity_weekly,6.13723e-08,0.26428,0.0639865,0.133825,0.124747,0.163375,0.249787
+from 2,traffic_weekly,fred_md cif_2016,0.0250296,2.2087e-07,3.89143e-05,0.000610607,0.922291,0.00105322,0.0509761
+from 2,traffic_weekly,hospital cif_2016,7.44205e-05,0.0190852,0.00321237,0.322602,0.294457,0.127204,0.233364
+from 2,traffic_weekly,hospital electricity_weekly,0.0121118,0.187396,0.0162578,0.312579,0.0383755,0.035672,0.397608
+from 2,traffic_weekly,fred_md nn5_weekly,1.59581e-07,0.170127,1.08773e-07,0.000102817,0.566565,0.000203974,0.263001
+from 2,traffic_weekly,cif_2016 nn5_weekly,6.82683e-07,0.212393,0.000161698,0.0364173,0.265123,0.270754,0.21515
+from 2,electricity_weekly,hospital fred_md,0.000494284,0.0129856,0.000326975,0.00808786,0.601218,0.000883512,0.376004
+from 2,electricity_weekly,hospital traffic_weekly,0.0121347,0.0620661,0.0163764,0.124188,0.250622,0.026118,0.508494
+from 2,electricity_weekly,hospital nn5_weekly,3.65663e-05,0.341352,5.02555e-05,0.0796006,0.00413268,0.0207832,0.554045
+from 2,electricity_weekly,tourism_monthly cif_2016,1.58044e-09,0.128311,0.0107373,0.0376964,0.370683,0.188075,0.264497
+from 2,electricity_weekly,fred_md cif_2016,0.0250296,2.2087e-07,3.89143e-05,0.000610607,0.922291,0.00105322,0.0509761
+from 2,electricity_weekly,tourism_monthly fred_md,8.78078e-10,0.0823769,0.000699407,0.00040568,0.597296,0.000578556,0.318644
+from 3,tourism_monthly,fred_md traffic_weekly electricity_weekly,0.0101854,0.0666276,0.00716261,0.00459604,0.672896,0.00757234,0.23096
+from 3,tourism_monthly,nn5_weekly traffic_weekly electricity_weekly,0.00220757,0.167215,0.0022619,0.0792277,0.25343,0.143108,0.35255
+from 3,tourism_monthly,hospital traffic_weekly electricity_weekly,0.0239539,0.101424,0.0290267,0.151653,0.242569,0.0538015,0.397572
+from 3,tourism_monthly,cif_2016 nn5_weekly electricity_weekly,2.81821e-05,0.200519,0.0013897,0.0664699,0.279164,0.226409,0.226021
+from 3,tourism_monthly,hospital cif_2016 nn5_weekly,3.04941e-06,0.222037,0.00129455,0.185111,0.15035,0.188734,0.252471
+from 3,tourism_monthly,fred_md nn5_weekly traffic_weekly,6.01709e-05,0.11852,4.43866e-05,0.00326729,0.526358,0.00720061,0.344549
+from 3,hospital,fred_md cif_2016 nn5_weekly,1.36011e-06,0.116254,3.86529e-06,0.00138402,0.709607,0.00392339,0.168826
+from 3,hospital,tourism_monthly cif_2016 traffic_weekly,2.39099e-07,0.0846892,0.024961,0.0584307,0.35064,0.201918,0.279361
+from 3,hospital,fred_md nn5_weekly electricity_weekly,2.33696e-05,0.172469,1.86723e-05,0.00199948,0.564797,0.00298122,0.257712
+from 3,hospital,fred_md cif_2016 traffic_weekly,0.00628961,0.0241814,0.00303749,0.00637135,0.780564,0.0157025,0.163853
+from 3,hospital,tourism_monthly fred_md cif_2016,1.03983e-07,0.037193,0.000591507,0.00261364,0.67994,0.00555143,0.274111
+from 3,hospital,tourism_monthly nn5_weekly electricity_weekly,1.34196e-08,0.302677,0.0143721,0.127785,0.0485964,0.235785,0.270785
+from 3,fred_md,hospital cif_2016 nn5_weekly,3.04941e-06,0.222037,0.00129455,0.185111,0.15035,0.188734,0.252471
+from 3,fred_md,hospital cif_2016 traffic_weekly,0.000849778,0.0533797,0.0162471,0.221389,0.320115,0.152967,0.235053
+from 3,fred_md,tourism_monthly hospital traffic_weekly,2.8371e-07,0.111989,0.0492657,0.164401,0.210605,0.0720181,0.391721
+from 3,fred_md,tourism_monthly hospital cif_2016,2.44324e-08,0.161132,0.0194202,0.174141,0.22784,0.142807,0.27466
+from 3,fred_md,tourism_monthly nn5_weekly traffic_weekly,4.15513e-08,0.193946,0.0129625,0.0731794,0.196153,0.189473,0.334286
+from 3,fred_md,hospital nn5_weekly electricity_weekly,0.000692694,0.281959,0.000860519,0.204622,0.0180339,0.0675977,0.426234
+from 3,cif_2016,hospital traffic_weekly electricity_weekly,0.0239539,0.101424,0.0290267,0.151653,0.242569,0.0538015,0.397572
+from 3,cif_2016,tourism_monthly nn5_weekly traffic_weekly,4.15513e-08,0.193946,0.0129625,0.0731794,0.196153,0.189473,0.334286
+from 3,cif_2016,hospital fred_md electricity_weekly,0.00177063,0.0896221,0.00149321,0.0122296,0.574914,0.00307544,0.316895
+from 3,cif_2016,tourism_monthly fred_md electricity_weekly,4.46544e-07,0.128096,0.00252344,0.00233341,0.585613,0.00320513,0.278228
+from 3,cif_2016,tourism_monthly hospital fred_md,3.58857e-08,0.100266,0.0050355,0.0133441,0.484667,0.00434418,0.392343
+from 3,cif_2016,fred_md traffic_weekly electricity_weekly,0.0101854,0.0666276,0.00716261,0.00459604,0.672896,0.00757234,0.23096
+from 3,nn5_weekly,tourism_monthly hospital traffic_weekly,2.8371e-07,0.111989,0.0492657,0.164401,0.210605,0.0720181,0.391721
+from 3,nn5_weekly,fred_md cif_2016 electricity_weekly,0.00415692,0.0330187,0.000448481,0.00187591,0.814848,0.00303351,0.142618
+from 3,nn5_weekly,tourism_monthly hospital cif_2016,2.44324e-08,0.161132,0.0194202,0.174141,0.22784,0.142807,0.27466
+from 3,nn5_weekly,tourism_monthly cif_2016 traffic_weekly,2.39099e-07,0.0846892,0.024961,0.0584307,0.35064,0.201918,0.279361
+from 3,nn5_weekly,tourism_monthly hospital fred_md,3.58857e-08,0.100266,0.0050355,0.0133441,0.484667,0.00434418,0.392343
+from 3,nn5_weekly,tourism_monthly fred_md traffic_weekly,1.11032e-06,0.0666237,0.0105148,0.00506493,0.525799,0.00992581,0.382071
+from 3,traffic_weekly,tourism_monthly fred_md nn5_weekly,1.6899e-09,0.215997,0.000229661,0.00194026,0.478455,0.0044408,0.298937
+from 3,traffic_weekly,hospital fred_md nn5_weekly,8.95399e-06,0.192819,8.61096e-06,0.00477488,0.334367,0.00180811,0.466214
+from 3,traffic_weekly,fred_md cif_2016 nn5_weekly,1.36011e-06,0.116254,3.86529e-06,0.00138402,0.709607,0.00392339,0.168826
+from 3,traffic_weekly,fred_md cif_2016 electricity_weekly,0.00415692,0.0330187,0.000448481,0.00187591,0.814848,0.00303351,0.142618
+from 3,traffic_weekly,tourism_monthly nn5_weekly electricity_weekly,1.34196e-08,0.302677,0.0143721,0.127785,0.0485964,0.235785,0.270785
+from 3,traffic_weekly,cif_2016 nn5_weekly electricity_weekly,2.81821e-05,0.200519,0.0013897,0.0664699,0.279164,0.226409,0.226021
+from 3,electricity_weekly,tourism_monthly hospital nn5_weekly,1.07488e-09,0.341184,0.015243,0.202349,0.0233786,0.120327,0.297519
+from 3,electricity_weekly,tourism_monthly fred_md nn5_weekly,1.6899e-09,0.215997,0.000229661,0.00194026,0.478455,0.0044408,0.298937
+from 3,electricity_weekly,hospital cif_2016 traffic_weekly,0.000849778,0.0533797,0.0162471,0.221389,0.320115,0.152967,0.235053
+from 3,electricity_weekly,tourism_monthly fred_md traffic_weekly,1.11032e-06,0.0666237,0.0105148,0.00506493,0.525799,0.00992581,0.382071
+from 3,electricity_weekly,tourism_monthly cif_2016 traffic_weekly,2.39099e-07,0.0846892,0.024961,0.0584307,0.35064,0.201918,0.279361
+from 3,electricity_weekly,tourism_monthly hospital fred_md,3.58857e-08,0.100266,0.0050355,0.0133441,0.484667,0.00434418,0.392343
+from 4,tourism_monthly,hospital cif_2016 traffic_weekly electricity_weekly,0.0018545,0.0853044,0.027359,0.173473,0.316332,0.136567,0.25911
+from 4,tourism_monthly,hospital fred_md cif_2016 traffic_weekly,0.0010806,0.0348987,0.00463735,0.041809,0.625537,0.0305883,0.261449
+from 4,tourism_monthly,hospital fred_md traffic_weekly electricity_weekly,0.00738717,0.0682017,0.00663269,0.021578,0.492683,0.0109658,0.392552
+from 4,tourism_monthly,hospital fred_md nn5_weekly traffic_weekly,0.000172415,0.120811,0.000162185,0.0128395,0.390833,0.00797125,0.467212
+from 4,tourism_monthly,hospital cif_2016 nn5_weekly traffic_weekly,4.65197e-05,0.140172,0.00182378,0.151306,0.265416,0.16698,0.274256
+from 4,tourism_monthly,cif_2016 nn5_weekly traffic_weekly electricity_weekly,0.000196562,0.143975,0.00276058,0.0707433,0.318034,0.211987,0.252304
+from 4,hospital,tourism_monthly fred_md nn5_weekly electricity_weekly,2.13607e-07,0.199258,0.000966398,0.0087072,0.474695,0.0146977,0.301676
+from 4,hospital,tourism_monthly cif_2016 traffic_weekly electricity_weekly,6.38343e-06,0.110062,0.0331883,0.0639775,0.347384,0.168839,0.276543
+from 4,hospital,fred_md cif_2016 traffic_weekly electricity_weekly,0.00246482,0.0510527,0.00564502,0.00892342,0.735614,0.0199165,0.176383
+from 4,hospital,fred_md cif_2016 nn5_weekly traffic_weekly,4.6447e-05,0.098966,0.000216567,0.00996183,0.617975,0.0298604,0.242973
+from 4,hospital,tourism_monthly cif_2016 nn5_weekly electricity_weekly,1.06646e-07,0.234951,0.00746949,0.0741055,0.190402,0.253624,0.239447
+from 4,hospital,tourism_monthly nn5_weekly traffic_weekly electricity_weekly,1.85422e-06,0.189673,0.0170597,0.0955294,0.195513,0.180628,0.321596
+from 4,fred_md,hospital nn5_weekly traffic_weekly electricity_weekly,0.00263938,0.171279,0.00310099,0.167258,0.12928,0.0909578,0.435485
+from 4,fred_md,hospital cif_2016 traffic_weekly electricity_weekly,0.0018545,0.0853044,0.027359,0.173473,0.316332,0.136567,0.25911
+from 4,fred_md,tourism_monthly hospital traffic_weekly electricity_weekly,1.00366e-05,0.133276,0.0535104,0.161459,0.200131,0.0847199,0.366895
+from 4,fred_md,tourism_monthly hospital cif_2016 electricity_weekly,1.09116e-06,0.172192,0.0261305,0.16828,0.229398,0.136324,0.267675
+from 4,fred_md,tourism_monthly nn5_weekly traffic_weekly electricity_weekly,1.85422e-06,0.189673,0.0170597,0.0955294,0.195513,0.180628,0.321596
+from 4,fred_md,hospital cif_2016 nn5_weekly electricity_weekly,3.8914e-05,0.209912,0.00364451,0.189462,0.173032,0.168579,0.255331
+from 4,cif_2016,tourism_monthly hospital nn5_weekly traffic_weekly,1.46271e-07,0.197389,0.0168388,0.173121,0.121346,0.124657,0.366648
+from 4,cif_2016,tourism_monthly hospital nn5_weekly electricity_weekly,1.80783e-07,0.298013,0.015598,0.226021,0.0340929,0.124899,0.301375
+from 4,cif_2016,tourism_monthly fred_md traffic_weekly electricity_weekly,1.94426e-05,0.0938405,0.0159056,0.00924896,0.512694,0.0163071,0.351984
+from 4,cif_2016,hospital nn5_weekly traffic_weekly electricity_weekly,0.00263938,0.171279,0.00310099,0.167258,0.12928,0.0909578,0.435485
+from 4,cif_2016,tourism_monthly fred_md nn5_weekly traffic_weekly,2.0245e-07,0.143049,0.00100646,0.00833665,0.468184,0.0185728,0.360851
+from 4,cif_2016,hospital fred_md traffic_weekly electricity_weekly,0.00738717,0.0682017,0.00663269,0.021578,0.492683,0.0109658,0.392552
+from 4,nn5_weekly,tourism_monthly hospital cif_2016 traffic_weekly,9.58197e-07,0.0941947,0.029048,0.150965,0.282864,0.140169,0.302758
+from 4,nn5_weekly,hospital fred_md cif_2016 electricity_weekly,0.000556489,0.0565002,0.00171568,0.0207817,0.703626,0.0114591,0.205361
+from 4,nn5_weekly,tourism_monthly hospital fred_md traffic_weekly,1.24764e-06,0.0707166,0.0160642,0.0254597,0.440696,0.0148462,0.432216
+from 4,nn5_weekly,hospital cif_2016 traffic_weekly electricity_weekly,0.0018545,0.0853044,0.027359,0.173473,0.316332,0.136567,0.25911
+from 4,nn5_weekly,fred_md cif_2016 traffic_weekly electricity_weekly,0.00246482,0.0510527,0.00564502,0.00892342,0.735614,0.0199165,0.176383
+from 4,nn5_weekly,tourism_monthly fred_md cif_2016 traffic_weekly,1.23119e-06,0.0537146,0.00641522,0.0110683,0.615912,0.0290358,0.283853
+from 4,traffic_weekly,hospital fred_md nn5_weekly electricity_weekly,0.000161691,0.185067,0.000157107,0.0191984,0.378245,0.00877563,0.408395
+from 4,traffic_weekly,tourism_monthly hospital cif_2016 nn5_weekly,1.26525e-08,0.253924,0.00791667,0.143719,0.129012,0.208356,0.257072
+from 4,traffic_weekly,hospital cif_2016 nn5_weekly electricity_weekly,3.8914e-05,0.209912,0.00364451,0.189462,0.173032,0.168579,0.255331
+from 4,traffic_weekly,tourism_monthly hospital fred_md cif_2016,1.29264e-07,0.0710208,0.0028532,0.0245597,0.588481,0.0163195,0.296766
+from 4,traffic_weekly,tourism_monthly fred_md cif_2016 nn5_weekly,1.0844e-08,0.156608,0.000122876,0.00344635,0.569305,0.0110832,0.259435
+from 4,traffic_weekly,fred_md cif_2016 nn5_weekly electricity_weekly,1.20701e-05,0.136912,5.19563e-05,0.0040773,0.666195,0.0092717,0.18348
+from 4,electricity_weekly,hospital fred_md cif_2016 traffic_weekly,0.0010806,0.0348987,0.00463735,0.041809,0.625537,0.0305883,0.261449
+from 4,electricity_weekly,hospital fred_md nn5_weekly traffic_weekly,0.000172415,0.120811,0.000162185,0.0128395,0.390833,0.00797125,0.467212
+from 4,electricity_weekly,fred_md cif_2016 nn5_weekly traffic_weekly,4.6447e-05,0.098966,0.000216567,0.00996183,0.617975,0.0298604,0.242973
+from 4,electricity_weekly,tourism_monthly fred_md cif_2016 traffic_weekly,1.23119e-06,0.0537146,0.00641522,0.0110683,0.615912,0.0290358,0.283853
+from 4,electricity_weekly,tourism_monthly hospital fred_md nn5_weekly,1.16559e-08,0.228764,0.00159814,0.0216356,0.382395,0.0138771,0.35173
+from 4,electricity_weekly,tourism_monthly hospital cif_2016 traffic_weekly,9.58197e-07,0.0941947,0.029048,0.150965,0.282864,0.140169,0.302758
+from 5,tourism_monthly,hospital fred_md cif_2016 traffic_weekly electricity_weekly,0.00174435,0.0598004,0.00776104,0.040097,0.593895,0.032567,0.264135
+from 5,tourism_monthly,fred_md cif_2016 nn5_weekly traffic_weekly electricity_weekly,0.000125048,0.113665,0.000684393,0.0142104,0.595973,0.036023,0.23932
+from 5,tourism_monthly,hospital fred_md nn5_weekly traffic_weekly electricity_weekly,0.000755416,0.131559,0.00072604,0.0268892,0.398705,0.0181375,0.423228
+from 5,tourism_monthly,hospital fred_md cif_2016 nn5_weekly traffic_weekly,4.40052e-05,0.108581,0.000637467,0.0346704,0.531215,0.0367632,0.288088
+from 5,tourism_monthly,hospital cif_2016 nn5_weekly traffic_weekly electricity_weekly,0.000179925,0.150349,0.0043283,0.147255,0.270554,0.154061,0.273273
+from 5,tourism_monthly,hospital fred_md cif_2016 nn5_weekly electricity_weekly,2.38517e-05,0.14646,0.000268078,0.0226757,0.546521,0.019409,0.264643
+from 5,hospital,tourism_monthly fred_md nn5_weekly traffic_weekly electricity_weekly,3.98631e-06,0.150832,0.0025109,0.0160035,0.452157,0.030052,0.348441
+from 5,hospital,tourism_monthly fred_md cif_2016 nn5_weekly traffic_weekly,2.21952e-07,0.127,0.000920615,0.0124942,0.537752,0.038078,0.283755
+from 5,hospital,tourism_monthly fred_md cif_2016 nn5_weekly electricity_weekly,2.5749e-07,0.164637,0.000610548,0.00859079,0.546135,0.0216428,0.258384
+from 5,hospital,fred_md cif_2016 nn5_weekly traffic_weekly electricity_weekly,0.000125048,0.113665,0.000684393,0.0142104,0.595973,0.036023,0.23932
+from 5,hospital,tourism_monthly cif_2016 nn5_weekly traffic_weekly electricity_weekly,1.41595e-06,0.165493,0.00798894,0.0686318,0.287684,0.200259,0.269941
+from 5,hospital,tourism_monthly fred_md cif_2016 traffic_weekly electricity_weekly,7.94673e-06,0.081422,0.00967017,0.0142686,0.587643,0.0329108,0.274078
+from 5,fred_md,tourism_monthly hospital cif_2016 traffic_weekly electricity_weekly,9.06755e-06,0.116369,0.0325368,0.135346,0.291209,0.133133,0.291397
+from 5,fred_md,tourism_monthly hospital cif_2016 nn5_weekly electricity_weekly,3.49274e-07,0.234872,0.0102482,0.160637,0.145947,0.188465,0.259831
+from 5,fred_md,tourism_monthly hospital cif_2016 nn5_weekly traffic_weekly,4.31845e-07,0.164103,0.00721097,0.127718,0.249681,0.160241,0.291045
+from 5,fred_md,hospital cif_2016 nn5_weekly traffic_weekly electricity_weekly,0.000179925,0.150349,0.0043283,0.147255,0.270554,0.154061,0.273273
+from 5,fred_md,tourism_monthly hospital nn5_weekly traffic_weekly electricity_weekly,2.93696e-06,0.191343,0.0194184,0.175398,0.134351,0.12611,0.353376
+from 5,fred_md,tourism_monthly cif_2016 nn5_weekly traffic_weekly electricity_weekly,1.41595e-06,0.165493,0.00798894,0.0686318,0.287684,0.200259,0.269941
+from 5,cif_2016,tourism_monthly hospital fred_md nn5_weekly electricity_weekly,5.84022e-07,0.203807,0.00317805,0.0410624,0.377218,0.0266227,0.348111
+from 5,cif_2016,tourism_monthly hospital nn5_weekly traffic_weekly electricity_weekly,2.93696e-06,0.191343,0.0194184,0.175398,0.134351,0.12611,0.353376
+from 5,cif_2016,tourism_monthly hospital fred_md nn5_weekly traffic_weekly,6.02898e-07,0.147278,0.0025634,0.03034,0.401727,0.0241834,0.393908
+from 5,cif_2016,tourism_monthly fred_md nn5_weekly traffic_weekly electricity_weekly,3.98631e-06,0.150832,0.0025109,0.0160035,0.452157,0.030052,0.348441
+from 5,cif_2016,hospital fred_md nn5_weekly traffic_weekly electricity_weekly,0.000755416,0.131559,0.00072604,0.0268892,0.398705,0.0181375,0.423228
+from 5,cif_2016,tourism_monthly hospital fred_md traffic_weekly electricity_weekly,2.20973e-05,0.0959068,0.0203551,0.0338481,0.433481,0.0226004,0.393786
+from 5,nn5_weekly,tourism_monthly fred_md cif_2016 traffic_weekly electricity_weekly,7.94673e-06,0.081422,0.00967017,0.0142686,0.587643,0.0329108,0.274078
+from 5,nn5_weekly,tourism_monthly hospital fred_md cif_2016 electricity_weekly,1.82912e-06,0.105009,0.00457806,0.0255913,0.561952,0.0207065,0.282161
+from 5,nn5_weekly,tourism_monthly hospital cif_2016 traffic_weekly electricity_weekly,9.06755e-06,0.116369,0.0325368,0.135346,0.291209,0.133133,0.291397
+from 5,nn5_weekly,hospital fred_md cif_2016 traffic_weekly electricity_weekly,0.00174435,0.0598004,0.00776104,0.040097,0.593895,0.032567,0.264135
+from 5,nn5_weekly,tourism_monthly hospital fred_md cif_2016 traffic_weekly,1.71185e-06,0.0666533,0.00985465,0.0397274,0.533045,0.037268,0.31345
+from 5,nn5_weekly,tourism_monthly hospital fred_md traffic_weekly electricity_weekly,2.20973e-05,0.0959068,0.0203551,0.0338481,0.433481,0.0226004,0.393786
+from 5,traffic_weekly,hospital fred_md cif_2016 nn5_weekly electricity_weekly,2.38517e-05,0.14646,0.000268078,0.0226757,0.546521,0.019409,0.264643
+from 5,traffic_weekly,tourism_monthly hospital fred_md cif_2016 electricity_weekly,1.82912e-06,0.105009,0.00457806,0.0255913,0.561952,0.0207065,0.282161
+from 5,traffic_weekly,tourism_monthly hospital cif_2016 nn5_weekly electricity_weekly,3.49274e-07,0.234872,0.0102482,0.160637,0.145947,0.188465,0.259831
+from 5,traffic_weekly,tourism_monthly hospital fred_md nn5_weekly electricity_weekly,5.84022e-07,0.203807,0.00317805,0.0410624,0.377218,0.0266227,0.348111
+from 5,traffic_weekly,tourism_monthly fred_md cif_2016 nn5_weekly electricity_weekly,2.5749e-07,0.164637,0.000610548,0.00859079,0.546135,0.0216428,0.258384
+from 5,traffic_weekly,tourism_monthly hospital fred_md cif_2016 nn5_weekly,5.58781e-08,0.168795,0.000905451,0.0238541,0.50234,0.0262994,0.277806
+from 5,electricity_weekly,tourism_monthly hospital fred_md cif_2016 nn5_weekly,5.58781e-08,0.168795,0.000905451,0.0238541,0.50234,0.0262994,0.277806
+from 5,electricity_weekly,tourism_monthly fred_md cif_2016 nn5_weekly traffic_weekly,2.21952e-07,0.127,0.000920615,0.0124942,0.537752,0.038078,0.283755
+from 5,electricity_weekly,tourism_monthly hospital fred_md cif_2016 traffic_weekly,1.71185e-06,0.0666533,0.00985465,0.0397274,0.533045,0.037268,0.31345
+from 5,electricity_weekly,tourism_monthly hospital cif_2016 nn5_weekly traffic_weekly,4.31845e-07,0.164103,0.00721097,0.127718,0.249681,0.160241,0.291045
+from 5,electricity_weekly,hospital fred_md cif_2016 nn5_weekly traffic_weekly,4.40052e-05,0.108581,0.000637467,0.0346704,0.531215,0.0367632,0.288088
+from 5,electricity_weekly,tourism_monthly hospital fred_md nn5_weekly traffic_weekly,6.02898e-07,0.147278,0.0025634,0.03034,0.401727,0.0241834,0.393908
+from 6,tourism_monthly,hospital fred_md cif_2016 nn5_weekly traffic_weekly electricity_weekly,0.000134259,0.120134,0.00136146,0.0399757,0.513918,0.0422627,0.282213
+from 6,hospital,tourism_monthly fred_md cif_2016 nn5_weekly traffic_weekly electricity_weekly,2.08623e-06,0.132283,0.00196837,0.0180208,0.524433,0.044953,0.27834
+from 6,fred_md,tourism_monthly hospital cif_2016 nn5_weekly traffic_weekly electricity_weekly,3.20855e-06,0.168567,0.0107257,0.130824,0.251327,0.153863,0.28469
+from 6,cif_2016,tourism_monthly hospital fred_md nn5_weekly traffic_weekly electricity_weekly,6.5934e-06,0.153554,0.00467854,0.0428113,0.391828,0.0348481,0.372273
+from 6,nn5_weekly,tourism_monthly hospital fred_md cif_2016 traffic_weekly electricity_weekly,1.08402e-05,0.0890919,0.0129206,0.0406342,0.515431,0.0405662,0.301345
+from 6,traffic_weekly,tourism_monthly hospital fred_md cif_2016 nn5_weekly electricity_weekly,6.5755e-07,0.171758,0.00203814,0.0351098,0.477552,0.0366505,0.276891
+from 6,electricity_weekly,tourism_monthly hospital fred_md cif_2016 nn5_weekly traffic_weekly,6.13527e-07,0.130564,0.00233403,0.0403354,0.481821,0.0489779,0.295967
