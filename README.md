@@ -27,6 +27,10 @@ These pages are written by [a program](status/build.py) from data files, and [an
 
 ## New on 30 December 2026: does it help to inherit the way of improving? Not shown
 **A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) was not shown to help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time, +0.021 (+0.008 to +0.033), but with 1.7 times the processor time. No CAIN-42 engine took part.
+## New on 30 December 2026: a family tree of programs, and noticing that one is wrong
+- **[Directive 144](DIRECTIVE_144.md):** programs that become better at evolving from generation to generation are not shown.
+- **[Directive 145](DIRECTIVE_145.md):** a system that keeps its picture of the world true by itself is not shown. Noticing an error worked in several small tests. Correcting on a wrong or unchecked reason did harm more than once.
+
 ## New on 30 December 2026: joining sound, pictures, tables and notes
 **[A planned exam on 560 made-up scenes](joining-sources-made-up-scenes-2026-12-30).** Looking up a weak trace again in another source was useful. Correcting the clock and naming contradictions was useful only where sources contradict each other. **Settings the program found by its own search were not usefully better than random search.** Two counts agree on all five verdicts. No AI model, no real photographs or speech.
 
