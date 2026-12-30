@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) |
-| Its result | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
+| Newest experiment | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) |
+| Its result | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -60,6 +60,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - The gain of about 4% disappeared against simple mixtures; our first rivals were too weak. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - With a single teaching data set, one data set became 11.4% worse. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - Ranges meant to hold 80% of the outcomes held 67 to 89%. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
+- In really new conditions the agent was not shown to beat refusing every question, and it is clearly worse than refusing if a wrong answer costs 3. ([changing-conditions-digits-2026-12-30](changing-conditions-digits-2026-12-30))
+- At recognising a returning condition it was not shown to beat a simple known rule. ([changing-conditions-digits-2026-12-30](changing-conditions-digits-2026-12-30))
 - None of the three claims holds in both worlds. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
 - The rule for choosing was no better than checking what is most disputed. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
 - The forecasts were too confident. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))

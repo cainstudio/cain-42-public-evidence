@@ -52,6 +52,82 @@
    "outside_replications": 0
   },
   {
+   "folder": "changing-conditions-digits-2026-12-30",
+   "id": "changing-conditions-digits-2026-12-30",
+   "initiative": "Directive 115",
+   "title": "When conditions change without notice: does an agent recognise the old, and admit the new?",
+   "category": "first_order",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One set of 3,823 pictures with made-up changes and one simple learner; all streams share the same pictures.",
+    "Two numbers of the winner were set by hand; winner and rivals come from the same AI session.",
+    "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "In really new conditions the agent was not shown to beat refusing every question, and it is clearly worse than refusing if a wrong answer costs 3.",
+    "At recognising a returning condition it was not shown to beat a simple known rule."
+   ],
+   "related": [
+    "agent-in-a-grid-world-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "shift-returns-look",
+     "category": "first_order",
+     "question": "When an old condition returns, does comparing the pictures help a library of older models?",
+     "outcome": "SUPPORTED",
+     "result": "+0.627 points per answer (+0.522 to +0.732)",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "shift-all-nearest",
+     "category": "first_order",
+     "question": "Over all conditions, is it better than the known rule of nearest known pictures?",
+     "outcome": "SUPPORTED",
+     "result": "+0.165 (+0.099 to +0.230)",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "shift-returns-nearest",
+     "category": "first_order",
+     "question": "When an old condition returns, is it better than the known rule?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.038 (-0.015 to +0.091)",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "shift-all-alarm",
+     "category": "first_order",
+     "question": "Over all conditions, is it better than starting again after an alarm?",
+     "outcome": "SUPPORTED",
+     "result": "+0.094 (+0.080 to +0.107)",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    },
+    {
+     "id": "shift-new-refuse",
+     "category": "first_order",
+     "question": "In really new conditions, is it better than refusing every question?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.018 (-0.054 to +0.018); clearly worse if a wrong answer costs 3",
+     "file": "rows-0.txt.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "b2839698963133664d5b47b04390ce63ae1258be52b471bc33771c8e1fe7c074",
+   "outside_replications": 0
+  },
+  {
    "folder": "which-answers-to-check-2026-12-29",
    "id": "which-answers-to-check-2026-12-29",
    "initiative": "Directive 51",

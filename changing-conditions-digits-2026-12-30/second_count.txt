@@ -1,0 +1,8 @@
+40 streams 7 agents
+C1: +0.627 (+0.522 to +0.732) SUPPORTED
+C2: +0.165 (+0.099 to +0.230) SUPPORTED
+C3: +0.038 (-0.015 to +0.091) NOT SHOWN
+C4: +0.094 (+0.080 to +0.107) SUPPORTED
+C5: -0.018 (-0.054 to +0.018) NOT SHOWN
+beside: C2 visible only: +0.103 (+0.044 to +0.163) SUPPORTED
+beside: C5, wrong costs 3: -0.377 (-0.465 to -0.288) CONTRADICTED

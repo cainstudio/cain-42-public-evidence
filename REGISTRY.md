@@ -5,6 +5,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
+| [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) | 2026-12-30 | first order | REPRODUCIBLE | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
@@ -53,6 +54,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|---|---|---|
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
+| When an old condition returns, does comparing the pictures help a library of older models? | first order | **SUPPORTED** | +0.627 points per answer (+0.522 to +0.732) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
+| Over all conditions, is it better than the known rule of nearest known pictures? | first order | **SUPPORTED** | +0.165 (+0.099 to +0.230) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
+| When an old condition returns, is it better than the known rule? | first order | **NOT SHOWN** | +0.038 (-0.015 to +0.091) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
+| Over all conditions, is it better than starting again after an alarm? | first order | **SUPPORTED** | +0.094 (+0.080 to +0.107) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
+| In really new conditions, is it better than refusing every question? | first order | **NOT SHOWN** | -0.018 (-0.054 to +0.018); clearly worse if a wrong answer costs 3 | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
 | Do 10 well chosen checks beat 10 random ones, in both worlds? | negative | **NOT SHOWN** | flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Do 20 well chosen checks beat a plain vote, in both worlds? | negative | **NOT SHOWN** | flights +12.85 (+12.21 to +13.49), stocks -0.07 (-0.63 to +0.48) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Does counting copies only once help, in both worlds? | negative | **NOT SHOWN** | flights +0.70 (+0.39 to +1.01), stocks -0.03 (-0.65 to +0.60) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
@@ -257,8 +263,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 24 |
 | DESCRIPTIVE | 10 |
 | INVALID | 2 |
-| NOT SHOWN | 71 |
-| SUPPORTED | 93 |
+| NOT SHOWN | 73 |
+| SUPPORTED | 96 |
 
 | Kind | Experiments |
 |---|---|
@@ -266,7 +272,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 19 |
 | evolution | 39 |
-| first order | 48 |
+| first order | 53 |
 | generations | 11 |
 | governance | 3 |
 | negative | 36 |
@@ -278,7 +284,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 35 |
+| REPRODUCIBLE | 36 |
 
 | Kind | Packages |
 |---|---|
@@ -286,7 +292,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 2 |
 | closed_loop | 3 |
 | evolution | 4 |
-| first_order | 7 |
+| first_order | 8 |
 | generations | 2 |
 | governance | 2 |
 | negative | 13 |
