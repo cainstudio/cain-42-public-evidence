@@ -357,6 +357,26 @@ Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. Grokbot, an
 - **Not an independent replication:** we commissioned the audit, and the new run used our code and our kind of task. That count stays 0, and the auditor says the same.
 - **Signatures not checked by us yet:** we have the report as text, not the signed archive. The auditor used a new key, different from Scans 13 and 14 (SHA-256 of the key file `0b99088fb2b187aaa2c9196017cbc2b3b83fdfe35094c3e8d2046abf318b6733`).
 
+## External AI audit, Scan 18 (30 December 2026)
+Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. An external AI auditor commissioned by us checked this repository and 14 others at locked commits. Nothing was falsified, so the verdict is not ADVERSE.
+
+| Area | Verdict |
+|---|---|
+| Scan 17 follow-up | **PASS** |
+| This evidence repository | **PASS** |
+| Main scientific claims, inherited step size | **PASS** |
+| KSR records | **PASS** |
+| Study re-runs and defect register | **PASS** |
+| Small public tools | QUALIFIED |
+| Public texts | QUALIFIED |
+
+- **Reproduced:** 333 open-core tests and 37/37 isolation tests pass; 93/93 checksums; `inherited-step-size-2026-12-30` recomputed 10/10 with independent code and its negative main result held on 96 fresh-seed lines. All 15 live `main` branches equalled their locked commits with zero drift.
+- **Blocked a PASS, and now fixed in the repositories:** one new undisclosed name bypass (S18-01) — the invisible controls `U+001C`–`U+001F` and `U+0085` were turned into a space, so a denied name got in and one person counted as two. Closed in `governed-memory` and `quorum-audit`, with a test for each control. [Register](https://github.com/cainstudio/cain-42-scan15-public-evidence/blob/main/SCAN15/claim-registry/DEFECTS.md).
+- **Still blocked on the live site:** the front page of cainstudio.online still says "world's largest publisher of RSI evidence" and "superorganism". The corrected pages are in [cain-42-huggingface-space](https://github.com/cainstudio/cain-42-huggingface-space); the live site is served from another machine and must be redeployed.
+- **Not tested:** the engine, approval gate, prompt firewall and MCPGate, which are private; full fresh-seed re-runs of the four open studies (done in Scans 14–16) and the five-generations re-run (done in Scan 17).
+- **Not an independent replication:** the auditor's own run used our code on our tasks. That count stays 0.
+- **Signed archive:** `CAIN42_Scan18_Evidence_Attestation.tar.gz`, SHA-256 `e0c01472c1b07cc5eaa9c4a67bd1a67e0b35a4e826b634dfffcf40e0113a8a33`; 4/4 Ed25519 signatures valid. Public key SHA-256 `2e61b7ce1ad0254d3890f846056631b4e57651c214ac80535d34d06b5d7b84f7`.
+
 ## External AI audit, Scan 16 (28 December 2026)
 Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. Grokbot, an external AI auditor commissioned by us, checked this repository and 14 others at their locked commits.
 
