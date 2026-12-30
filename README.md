@@ -25,6 +25,8 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 30 December 2026: does knowing which forecasting methods work carry over?
 [A test on 1,307 real series from seven public data sets](forecast-mixtures-2026-12-30), exploratory and on old data: weights learned on other data sets beat the usual average by about 4%, **but not simple fixed mixtures of the better methods** (-0.8, +0.5 and +0.3%, minus is better). Our first rivals were too weak, and the page says so.
 
+**[Five small tests of experience and group work](experience-on-real-series-2026-12-30)**, exploratory, mostly no gain: experience from one other data set helped in 26 of 42 cases and raised the error by up to 19% in the others; a group of methods was not shown to beat one plain method; no rule for the next skill beat equal shares beyond doubt.
+
 ## New on 30 December 2026: what do our own tests notice?
 [We planted small errors in copies of our own programs](what-our-tests-notice-2026-12-30): the existing tests noticed only 581 of 906 (64%). The search found real defects in this repository's evidence checker, which are now repaired. With new tests it notices 208 of 209; those tests were written after seeing what was missed.
 
@@ -143,6 +145,7 @@ Most packages need only Python 3.10 or newer. These need more:
 | the second counts and new rows of [the acting agent](agent-in-a-grid-world-2026-12-29), [the advisers](advisers-with-common-errors-2026-12-29) and [the job queue](job-queue-unknown-times-2026-12-29) | numpy, scipy; gcc for the first and third |
 | planting errors again in [what our tests notice](what-our-tests-notice-2026-12-30) | git, bubblewrap |
 | learning the weights again in [the forecast mixtures](forecast-mixtures-2026-12-30) | numpy |
+| new rows of [the five small tests](experience-on-real-series-2026-12-30) | numpy; scipy for two of them |
 | [small switch and learning](small-switch-and-learning-2026-12-29) | gcc |
 | [hypotheses, proofs, tracing](hypotheses-proofs-tracing-2026-12-29) | gcc; Lean for the proofs |
 | [packing proofs](packing-proofs-lean-2026-12-29) | bash, Lean |

@@ -1,0 +1,42 @@
+
+budget 640 examples, 40 sets of 8 skills | mean share correct | difference from equal shares, points (95%) | weakest learnable skill
+equal shares                              77.54 |  +0.00 [+0.00, +0.00] |  56.70
+chance                                    77.29 |  -0.26 [-0.46, -0.06] |  56.49
+equal shares, but with check examples     76.68 |  -0.87 [-1.07, -0.66] |  56.52
+weakest skill first                       75.53 |  -2.02 [-2.40, -1.64] |  57.15
+weakest, unless stuck                     76.56 |  -0.98 [-1.29, -0.67] |  56.54
+where progress was seen                   76.45 |  -1.10 [-1.40, -0.79] |  55.88
+usual learning curve                      76.58 |  -0.96 [-1.28, -0.65] |  56.05
+weakest skill first (free check)          76.60 |  -0.95 [-1.21, -0.68] |  57.44
+weakest, unless stuck (free check)        77.73 |  +0.19 [-0.01, +0.38] |  57.64
+where progress was seen (free check)      77.21 |  -0.34 [-0.60, -0.08] |  56.01
+usual learning curve (free check)         77.34 |  -0.21 [-0.41, -0.00] |  56.16
+all known afterwards                      79.75 |  +2.20 [+1.99, +2.42] |  59.14
+
+budget 1600 examples, 40 sets of 8 skills | mean share correct | difference from equal shares, points (95%) | weakest learnable skill
+equal shares                              80.43 |  +0.00 [+0.00, +0.00] |  60.57
+chance                                    80.28 |  -0.15 [-0.28, -0.01] |  60.84
+equal shares, but with check examples     79.15 |  -1.28 [-1.44, -1.11] |  58.36
+weakest skill first                       75.81 |  -4.62 [-5.02, -4.22] |  58.26
+weakest, unless stuck                     78.88 |  -1.55 [-1.89, -1.21] |  57.39
+where progress was seen                   78.01 |  -2.42 [-2.73, -2.11] |  57.13
+usual learning curve                      79.06 |  -1.37 [-1.59, -1.16] |  57.66
+weakest skill first (free check)          77.28 |  -3.15 [-3.48, -2.82] |  59.61
+weakest, unless stuck (free check)        80.54 |  +0.11 [-0.09, +0.32] |  57.83
+where progress was seen (free check)      79.72 |  -0.71 [-0.90, -0.52] |  57.80
+usual learning curve (free check)         79.87 |  -0.56 [-0.74, -0.39] |  57.93
+all known afterwards                      82.36 |  +1.93 [+1.80, +2.06] |  63.91
+
+budget 3200 examples, 40 sets of 8 skills | mean share correct | difference from equal shares, points (95%) | weakest learnable skill
+equal shares                              82.31 |  +0.00 [+0.00, +0.00] |  64.32
+chance                                    82.30 |  -0.01 [-0.11, +0.09] |  64.33
+equal shares, but with check examples     81.43 |  -0.89 [-1.00, -0.77] |  62.25
+weakest skill first                       76.68 |  -5.64 [-6.01, -5.27] |  60.33
+weakest, unless stuck                     79.64 |  -2.67 [-2.91, -2.43] |  57.48
+where progress was seen                   80.41 |  -1.90 [-2.14, -1.66] |  58.94
+usual learning curve                      81.12 |  -1.19 [-1.42, -0.96] |  60.15
+weakest skill first (free check)          78.03 |  -4.28 [-4.56, -4.00] |  61.70
+weakest, unless stuck (free check)        81.31 |  -1.00 [-1.24, -0.76] |  57.83
+where progress was seen (free check)      81.75 |  -0.57 [-0.75, -0.39] |  61.55
+usual learning curve (free check)         81.91 |  -0.40 [-0.59, -0.21] |  61.06
+all known afterwards                      83.90 |  +1.58 [+1.48, +1.69] |  67.91
