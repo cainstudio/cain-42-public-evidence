@@ -1,0 +1,29 @@
+{
+ "id": "new-real-records-2026-12-30",
+ "initiative": "Directives 109 and 112",
+ "title": "Warnings and learned forecast mixtures on new real records",
+ "category": "negative",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "On real records never used before, are warnings chosen by chances cheaper than simple habits, and do learned mixtures of forecasts beat simple ones?",
+ "result": "Neither shown. Warnings: +0.006 (-0.059 to +0.072) against always or never, -0.044 (-0.099 to +0.011) against counting. Learned mixture: +1.1% error (-2.0 to +4.2) against the best simple one, a description without verdict. 13 sources, 3,867 series, planned, internal.",
+ "raw_results": ["warnings/rows.csv", "warnings/records.json", "shares/records.json"],
+ "reproduce": ["python3 -I check.py"],
+ "claims": [
+  {"claim": "warnings not shown cheaper", "file": "check.txt", "contains": "D1, a missed event costs 1: against always/never +0.006 (-0.059 to +0.072), better in 9 of 13; against how often before -0.044 (-0.099 to +0.011), better in 9 of 13 | NOT SHOWN"},
+  {"claim": "learned mixture against the best simple one", "file": "check.txt", "contains": "against best equal subset on the old sets: +1.1 (-2.0 to +4.2), better in 8 of 13"},
+  {"claim": "more experience gave a better learned mixture", "file": "check.txt", "contains": "against shares from 1 old set (7 choices): -3.7 (-5.0 to -2.3), better in 13 of 13"},
+  {"claim": "ranges hold in few sources", "file": "check.txt", "contains": "sources with 70 to 90% inside: 4 of 13"},
+  {"claim": "second count of the warnings", "file": "warnings/second_count.txt", "contains": "c=1: NOT SHOWN, 13 sources"}
+ ],
+ "negative_findings": ["Warnings chosen by chances were not shown cheaper than simple habits; the lead of the first look did not come back.", "A learned mixture was not shown better than a simple equal mixture.", "Ranges meant to hold 80% held 58 to 92%."],
+ "limitations": ["13 sources are few and some are related.", "Old values held back, not forecasts of the future.", "The AI model knows published results on some of the sets.", "Made-up costs; nobody acted on a warning.", "Nobody outside has repeated it."],
+ "related": ["forecast-mixtures-2026-12-30"],
+ "outside_checks": [],
+ "experiments": [
+  {"id": "warnings-by-chances-new-records", "category": "benchmark", "question": "Are warnings chosen by chances cheaper than simple habits on new real records?", "outcome": "NOT_SHOWN", "result": "+0.006 (-0.059 to +0.072) and -0.044 (-0.099 to +0.011), 13 sources", "file": "warnings/rows.csv", "exploratory": false},
+  {"id": "learned-mixture-new-records", "category": "transfer", "question": "Does a mixture learned on older data sets beat simple mixtures on new real records?", "outcome": "DESCRIPTIVE", "result": "+1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set", "file": "shares/records.json", "exploratory": false}
+ ]
+}
