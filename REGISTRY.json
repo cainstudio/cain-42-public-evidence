@@ -408,6 +408,83 @@
    "outside_replications": 0
   },
   {
+   "folder": "joining-sources-made-up-scenes-2026-12-30",
+   "id": "joining-sources-made-up-scenes-2026-12-30",
+   "initiative": "Directive 104",
+   "title": "Joining sound, pictures, a table, a chart and notes: what does each added step bring?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One small made-up world; no real photographs, speech or films.",
+    "The two counts agree on every verdict but not on the points; the first two gains are not far above the limit of 0.5.",
+    "The answering program and the maker of the scenes are not public; only the counting can be repeated.",
+    "Stages of building, not generations; nothing about recursive self-improvement.",
+    "Internal check, no outside replication."
+   ],
+   "negative_findings": [
+    "Settings found by the program's own search were not usefully better than random search.",
+    "Correcting the clock and naming contradictions made the answers slightly worse in scenes without a planted contradiction.",
+    "In scenes that break the format the gain of stage 3 is not shown."
+   ],
+   "related": [],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "joining-contradictions-textbook",
+     "category": "benchmark",
+     "question": "Is correcting the clock and naming contradictions useful in general, against a textbook way of joining?",
+     "outcome": "NOT_SHOWN",
+     "result": "useful only where sources contradict each other: +0.74 on average (0.47 to 1.01), but -0.15 in all other scenes",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-contradictions-before",
+     "category": "benchmark",
+     "question": "Is correcting the clock and naming contradictions useful in general, against the stage before?",
+     "outcome": "NOT_SHOWN",
+     "result": "useful only where sources contradict each other: +0.75 on average (0.48 to 1.02), but -0.15 in all other scenes",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-look-again",
+     "category": "benchmark",
+     "question": "Is looking up weak traces again useful?",
+     "outcome": "SUPPORTED",
+     "result": "+1.92 points per scene (1.58 to 2.25), second count +1.96",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-own-settings",
+     "category": "benchmark",
+     "question": "Are settings found by the program's own search useful?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.31 (0.19 to 0.42), below the 0.5 called useful",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-own-settings-random",
+     "category": "benchmark",
+     "question": "Are they usefully better than random search?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.21 (0.10 to 0.31), below the 0.5 called useful",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "0205b8cb295e47b4c8d549c41ea69ecdaebbac73fa6bc5a85333a4244236582f",
+   "outside_replications": 0
+  },
+  {
    "folder": "inherited-improver-settings-2026-12-30",
    "id": "inherited-improver-settings-2026-12-30",
    "initiative": "Directive 105, part B",
