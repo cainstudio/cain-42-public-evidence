@@ -26,7 +26,7 @@
 Both retests use the same six chains. They are not two confirmations.
 
 ## Correction, 29 December 2026
-An earlier version of this page said that more computing explains the advantage of the fixed lines equally well. We have now counted the work in five later chains of the same setting. In the search for a better improver, the self-replacing lines used **1.06 to 1.25 times as many** tests as the fixed lines, and still only 0.36 to 0.81 times the processor time: their tests are cheaper. So a lack of search does not explain it there. The fixed lines did run more final checks of new candidates, because they found more of them. Whether replacing the top level does harm is still open; a planned test is being prepared. The scores of the later chains are not looked at yet, so none are given here.
+An earlier version of this page said that more computing explains the advantage of the fixed lines equally well. We have now counted the work in five later chains of the same setting. In the search for a better improver, the self-replacing lines used **1.06 to 1.25 times as many** tests as the fixed lines, and still only 0.36 to 0.81 times the processor time: their tests are cheaper. So a lack of search does not explain it there. The fixed lines did run more final checks of new candidates, because they found more of them. **Update, 30 December 2026:** [a planned test with 60 new chains](../fixed-or-replaced-improver-2026-12-30) has answered whether replacing the top level does harm: yes, a little, in this small world.
 
 ## The first setting: the improver never changed
 | Line, 2 chains | Solver after generation 1 | after generation 5 |

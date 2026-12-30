@@ -15,6 +15,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
+| [Should the top level be replaced by its own product?](fixed-or-replaced-improver-2026-12-30) | 2026-12-30 | second order | REPRODUCIBLE | No. In 60 planned chains the replaced line ended with worse improvers, by 0.0098 (0.0055 to 0.0140) on a scale from 0 to 1, although in 55 of them its top level searched about as much or more. One small made-up world; processor time was not equal. |
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
@@ -91,6 +92,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Did lines of the main engine end above their start? | benchmark, exploratory | **DESCRIPTIVE** | 365 of 396 ended above their start, none below; 29 adopted steps were worse than their parent | [lines.csv](improvements-per-line-2026-12-30/lines.csv) |
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
+| Is an improver of improvers better when it is replaced by its own product? | second order | **CONTRADICTED** | -0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful | [scores.csv](fixed-or-replaced-improver-2026-12-30/scores.csv) |
+| Does a fixed improver of improvers beat guessing after five generations? | second order, exploratory | **SUPPORTED** | +0.0169 (+0.0122 to +0.0215) | [scores.csv](fixed-or-replaced-improver-2026-12-30/scores.csv) |
 | Do first looks that were not the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 8 of 9 kept at least 81% of their size | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
 | Do first looks picked as the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 0 of 2 | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
 | Does the most similar other data set make a better start than equal weights? | transfer, exploratory | **NOT SHOWN** | +2.4% error [-5.0, +9.8], worst set +19.2% | [rows_teachers.csv](experience-on-real-series-2026-12-30/rows_teachers.csv) |
@@ -312,11 +315,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 30 |
+| CONTRADICTED | 31 |
 | DESCRIPTIVE | 19 |
 | INVALID | 2 |
 | NOT SHOWN | 87 |
-| SUPPORTED | 105 |
+| SUPPORTED | 106 |
 
 | Kind | Experiments |
 |---|---|
@@ -329,7 +332,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | generations | 11 |
 | governance | 3 |
 | negative | 44 |
-| second order | 16 |
+| second order | 18 |
 | transfer | 10 |
 | verification | 21 |
 
@@ -337,7 +340,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 50 |
+| REPRODUCIBLE | 51 |
 
 | Kind | Packages |
 |---|---|
@@ -350,7 +353,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | generations | 2 |
 | governance | 2 |
 | negative | 17 |
-| second_order | 5 |
+| second_order | 6 |
 | verification | 8 |
 
 Outside replications: **0**

@@ -8,7 +8,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
 | Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 10 not shown, 3 contradicted |
-| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 3 supported, 11 not shown, 1 described, 1 invalid test |
+| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 11 not shown, 1 contradicted, 1 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 2 supported, 1 not shown |
 | Transfer to unseen tasks | **MIXED** | 3 supported, 5 not shown, 2 contradicted, 1 described |
@@ -66,6 +66,8 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Is an improver of improvers better when it is replaced by its own product? | **contradicted** | -0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful | 60 chains | [open](fixed-or-replaced-improver-2026-12-30) |
+| Does a fixed improver of improvers beat guessing after five generations? | **supported**, exploratory | +0.0169 (+0.0122 to +0.0215) | 60 chains | [open](fixed-or-replaced-improver-2026-12-30) |
 | Does the process CAIN chose make better improvements than its first one? | **supported** | +0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077 | 40 campaigns, and a repeat | [open](second-order-audit-2026-12-29) |
 | Does that carry over to a wording it never saw? | **not shown**, exploratory | 0.000 in 40 of 40 campaigns | 40 campaigns | [open](second-order-audit-2026-12-29) |
 | Is the G5 search policy better than that of G0 at equal compute? | **not shown**, exploratory | -0.0016 [-0.0388, +0.0370], 10 episodes | 10 episodes | [open](rsix-levels-2026-12-29) |
@@ -195,7 +197,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 12 | 2 | 1 |
-| second_order | 3 | 11 | 0 | 1 | 1 |
+| second_order | 4 | 11 | 1 | 1 | 1 |
 | transfer | 2 | 5 | 2 | 1 | 0 |
 | verification | 9 | 2 | 3 | 7 | 0 |
 

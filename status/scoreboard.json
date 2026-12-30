@@ -241,6 +241,24 @@
    "all_rows_of_category": "second_order",
    "evidence": [
     {
+     "question": "Is an improver of improvers better when it is replaced by its own product?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful",
+     "size": "60 chains",
+     "exploratory": false,
+     "package": "fixed-or-replaced-improver-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does a fixed improver of improvers beat guessing after five generations?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0169 (+0.0122 to +0.0215)",
+     "size": "60 chains",
+     "exploratory": true,
+     "package": "fixed-or-replaced-improver-2026-12-30",
+     "note": null
+    },
+    {
      "question": "Does the process CAIN chose make better improvements than its first one?",
      "outcome": "SUPPORTED",
      "result": "+0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077",
