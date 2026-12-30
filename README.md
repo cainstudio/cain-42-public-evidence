@@ -396,6 +396,25 @@ Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. An external
 - **Not an independent replication:** the auditor's own run used our code on our tasks. That count stays 0.
 - **Signed archive:** `CAIN42_Scan19_Evidence_Attestation.tar.gz`, SHA-256 `e87db2e6f257336dcf5879a5f256398dcb183dee53714a9e44ffd951396aec6f`; 4/4 Ed25519 signatures valid. Public key SHA-256 `51f815e8dd3eabd06e5f46d05b318a090f1036d839a62660f00be58a492d83a0`.
 
+## External AI audit, Scan 20 (30 December 2026)
+Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. An external AI auditor commissioned by us checked this repository and 14 others at locked commits. Nothing was falsified, so the verdict is not ADVERSE.
+
+| Area | Verdict |
+|---|---|
+| Scan 19 follow-up | **PASS** |
+| Open-core tools | **PASS** |
+| Evidence repository | **PASS** |
+| Main scientific claims, inherited step size | **PASS** |
+| KSR records | **PASS** |
+| Study re-runs and register | QUALIFIED |
+| Public texts and live pages | QUALIFIED |
+
+- **Reproduced:** `cainstudio.online` is clean live (S19-01 closed), S18-01 stays closed, 367 open-core tests and 37/37 isolation tests pass, 93/93 checksums, and `inherited-step-size` again finds second-order inheritance worse than none on a fourth fresh-seed set.
+- **Blocked a PASS:** the live Hugging Face Space still presents CAIN-42 as an "AGI–RSI superorganism" on `static/index.html`, `agi-rsi-audit.html` and `rsi-supreme.html` (S20-01), and a few status texts and the register were stale at the locked commits (S20-02 … S20-04). State of each: [register](https://github.com/cainstudio/cain-42-scan15-public-evidence/blob/main/SCAN15/claim-registry/DEFECTS.md).
+- **Not tested:** the engine, approval gate, prompt firewall and MCPGate, which are private; full fresh-seed re-runs of the four open studies (done in Scans 14–16) and the five-generations re-run (done in Scan 17).
+- **Not an independent replication:** the auditor's own run used our code on our tasks. That count stays 0.
+- **Signed archive:** `CAIN42_Scan20_Evidence_Attestation.tar.gz`, SHA-256 `f000eab13ff6f4d08ac6502b252920cdf6b59797dfcaa9f12a5b2f43d27f9c44`; 4/4 Ed25519 signatures valid. Public key SHA-256 `8d025b442d3edfb3f734a2100387795f530049d183b0ace4561fb76b1e58bca1`.
+
 ## External AI audit, Scan 16 (28 December 2026)
 Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. Grokbot, an external AI auditor commissioned by us, checked this repository and 14 others at their locked commits.
 
