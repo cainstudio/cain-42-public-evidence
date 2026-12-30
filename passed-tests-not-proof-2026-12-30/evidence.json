@@ -1,0 +1,74 @@
+{
+ "id": "passed-tests-not-proof-2026-12-30",
+ "initiative": "Directive 174",
+ "title": "40 of 40 examples passed is not proof",
+ "exploratory": true,
+ "category": "verification",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "source_revision": null,
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "related": [
+  "five-generations-2026-12-30"
+ ],
+ "outside_checks": [],
+ "question": "How many solutions that passed 40 examples are wrong on some input, and does that change the five-generation test?",
+ "result": "586 of 71,799 accepted practice solutions (0.8%) are wrong on some input. Scored on all 65,536 inputs, no verdict of the five-generation test changes.",
+ "raw_results": [
+  "pairs.jsonl.gz",
+  "exam_generation5.jsonl"
+ ],
+ "claims": [
+  {
+   "claim": "586 of 71,799 wrong",
+   "file": "check.txt",
+   "contains": "15703 pairs, 71799 solutions; wrong somewhere: 155 pairs, 586 solutions"
+  },
+  {
+   "claim": "second program agrees",
+   "file": "second_count/count.txt",
+   "contains": "71799 accepted solutions, 586 wrong on some input"
+  },
+  {
+   "claim": "against starting anew on all inputs",
+   "file": "check.txt",
+   "contains": "all inputs +35.52 (+29.17 to +41.86)"
+  },
+  {
+   "claim": "changing own settings on all inputs",
+   "file": "check.txt",
+   "contains": "all inputs -0.19 (-1.37 to +0.98)"
+  }
+ ],
+ "negative_findings": [
+  "Passing 40 of 40 examples let 586 wrong programs through."
+ ],
+ "limitations": [
+  "Not planned beforehand.",
+  "One made-up kind of program with only 65,536 inputs.",
+  "Assumes that the eight basic operations are written correctly.",
+  "Checked by two sessions of the same project; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "all-inputs-practice",
+   "category": "verification",
+   "question": "How many solutions that passed 40 examples are wrong on some input?",
+   "outcome": "DESCRIPTIVE",
+   "result": "586 of 71,799 (0.8%)",
+   "file": "pairs.jsonl.gz",
+   "exploratory": true
+  },
+  {
+   "id": "all-inputs-exam",
+   "category": "verification",
+   "question": "Does inheriting still beat starting anew when every input is checked?",
+   "outcome": "SUPPORTED",
+   "result": "+35.5 of 100 (+29.2 to +41.9)",
+   "file": "exam_generation5.jsonl",
+   "exploratory": true
+  }
+ ]
+}

@@ -10,8 +10,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Do two parts together give more than the sum of their gains?](two-parts-together-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Known kind: yes, +0.114 points per mission beyond the sum, for a reason built in. Harder kind: +0.068 in points, not shown for goals reached. Not at equal computing. Exploratory. |
 | [A short rule against the full memory, on kinds never seen](short-rule-on-unseen-kinds-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | In a count made after the averages had been seen: 0.96 points fewer wasted bins (0.57 to 1.40) on four unseen kinds, nearly all from two of them. No difference shown on known kinds. Not a clean test of shortness. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
+| [How much could choosing the way of working per task bring?](room-for-choosing-per-task-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | At most 2.4 of 100 tasks (1.4 to 3.3) with a perfect choice, 5.4 (3.5 to 7.3) with a quarter of the operations. No fixed schedule was better than the newest library. |
 | [How much could the right method for each kind of problem bring?](right-method-per-kind-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory. |
 | [Can an agent learn to refuse when conditions are really new?](refusing-in-new-conditions-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory. |
+| [40 of 40 examples passed is not proof](passed-tests-not-proof-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | 586 of 71,799 accepted practice solutions (0.8%) are wrong on some input. Scored on all 65,536 inputs, no verdict of the five-generation test changes. |
 | [Is sharing still worth it when one member lies?](one-liar-in-a-team-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie. |
 | [Warnings and learned forecast mixtures on new real records](new-real-records-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Warnings: +0.006 (-0.059 to +0.072) against always or never, -0.044 (-0.099 to +0.011) against counting. Learned mixture: +1.1% error (-2.0 to +4.2) against the best simple one, a description without verdict. 13 sources, 3,867 series, planned, internal. |
 | [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
@@ -30,6 +32,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
 | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) | 2026-12-30 | first order | REPRODUCIBLE | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
 | [One published number is changed: do our own checks notice?](changed-numbers-do-our-checks-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 79 of 192 cases (41%). After 24 check programs were repaired or added, in 118 of the same 192 (61%). 72 changes still show nothing. |
+| [A stored library in another world: a big help if related, a big harm if not](carried-library-2026-12-30) | 2026-12-30 | transfer | REPRODUCIBLE | Related worlds +29.2 of 100 (24.4 to 34.1), unrelated worlds -30.1 (-33.5 to -26.8). A short trial of both starts avoided the harm but cost about three times the operations or more. |
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
@@ -85,10 +88,14 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the one-line rule waste fewer bins than the full memory on unseen kinds? | benchmark, exploratory | **SUPPORTED** | -0.96 points (-1.40 to -0.57), minus is better, counted afterwards | [count.txt](short-rule-on-unseen-kinds-2026-12-30/count.txt) |
 | Is there room above known protections for a method of our own? | negative, exploratory | **CONTRADICTED** | a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms | [run1.txt](rule-through-translations-2026-12-30/run1.txt) |
 | Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
+| What would a perfect choice among eight ways per task gain? | benchmark, exploratory | **DESCRIPTIVE** | +2.4 of 100 (1.4 to 3.3), an upper limit | [normal.jsonl.gz](room-for-choosing-per-task-2026-12-30/normal.jsonl.gz) |
+| And with a quarter of the operations? | benchmark, exploratory | **DESCRIPTIVE** | +5.4 of 100 (3.5 to 7.3), an upper limit | [quarter.jsonl.gz](room-for-choosing-per-task-2026-12-30/quarter.jsonl.gz) |
 | Does the best arrangement per kind beat one good method for all? | benchmark, exploratory | **NOT SHOWN** | -0.106 (-0.226 to +0.044), minus is better | [arrangements.csv](right-method-per-kind-2026-12-30/arrangements.csv) |
 | Do organisations of several methods beat the right single method per kind? | benchmark, exploratory | **NOT SHOWN** | +0.059 (-0.089 to +0.212), minus is better | [arrangements.csv](right-method-per-kind-2026-12-30/arrangements.csv) |
 | Does confidence corrected by the answers given help in really new conditions? | negative, exploratory | **NOT SHOWN** | -0.003 points per picture (-0.013 to +0.008) | [rows.csv](refusing-in-new-conditions-2026-12-30/rows.csv) |
 | Does the same, by age of the models, help when a wrong answer costs 3? | negative, exploratory | **NOT SHOWN** | +0.014 (-0.007 to +0.035) | [rows.csv](refusing-in-new-conditions-2026-12-30/rows.csv) |
+| How many solutions that passed 40 examples are wrong on some input? | verification, exploratory | **DESCRIPTIVE** | 586 of 71,799 (0.8%) | [pairs.jsonl.gz](passed-tests-not-proof-2026-12-30/pairs.jsonl.gz) |
+| Does inheriting still beat starting anew when every input is checked? | verification, exploratory | **SUPPORTED** | +35.5 of 100 (+29.2 to +41.9) | [exam_generation5.jsonl](passed-tests-not-proof-2026-12-30/exam_generation5.jsonl) |
 | Does sharing still pay with one liar when all is believed, known kind? | verification, exploratory | **CONTRADICTED** | -0.030 points per mission (-0.046 to -0.014) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when members check who said it, known kind? | verification, exploratory | **SUPPORTED** | +0.015 points per mission (+0.002 to +0.027) against three alone, small | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when all is believed, harder kind? | verification, exploratory | **SUPPORTED** | +0.029 points per mission (+0.009 to +0.050) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
@@ -151,6 +158,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | In really new conditions, is it better than refusing every question? | first order | **NOT SHOWN** | -0.018 (-0.054 to +0.018); clearly worse if a wrong answer costs 3 | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
 | Do a package's own checks notice one changed number? | verification, exploratory | **CONTRADICTED** | 79 of 192 (41%) before the repair | [before.jsonl](changed-numbers-do-our-checks-notice-2026-12-30/before.jsonl) |
 | Do the repaired check programs notice more of the same changes? | verification, exploratory | **SUPPORTED** | 118 of 192 (61%), before 79; 72 still show nothing | [after.jsonl](changed-numbers-do-our-checks-notice-2026-12-30/after.jsonl) |
+| Does a stored library help in a related world? | transfer | **SUPPORTED** | +29.2 of 100 (+24.4 to +34.1), parts partly the same | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does a stored library help in an unrelated world? | transfer | **CONTRADICTED** | -30.1 of 100 (-33.5 to -26.8) | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does dropping unused parts reduce the harm in an unrelated world? | transfer | **SUPPORTED** | +19.2 (+17.8 to +20.6), still 10.9 worse than learning anew | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does trying both starts avoid the harm? | transfer | **SUPPORTED** | +0.2 (-0.1 to +0.5) against learning anew; learning longer did better there | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does trying both beat learning three times as long in a related world? | transfer | **SUPPORTED** | +16.3 (+11.6 to +21.1) | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
 | Do 10 well chosen checks beat 10 random ones, in both worlds? | negative | **NOT SHOWN** | flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Do 20 well chosen checks beat a plain vote, in both worlds? | negative | **NOT SHOWN** | flights +12.85 (+12.21 to +13.49), stocks -0.07 (-0.63 to +0.48) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Does counting copies only once help, in both worlds? | negative | **NOT SHOWN** | flights +0.70 (+0.39 to +1.01), stocks -0.03 (-0.65 to +0.60) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
@@ -352,16 +364,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 36 |
-| DESCRIPTIVE | 22 |
+| CONTRADICTED | 37 |
+| DESCRIPTIVE | 25 |
 | INVALID | 2 |
 | NOT SHOWN | 98 |
-| SUPPORTED | 115 |
+| SUPPORTED | 120 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 37 |
+| benchmark | 39 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -370,19 +382,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 3 |
 | negative | 45 |
 | second order | 23 |
-| transfer | 13 |
-| verification | 22 |
+| transfer | 18 |
+| verification | 24 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 60 |
+| REPRODUCIBLE | 63 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 11 |
+| benchmark | 12 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
@@ -391,7 +403,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 2 |
 | negative | 19 |
 | second_order | 6 |
-| verification | 9 |
+| transfer | 1 |
+| verification | 10 |
 
 Outside replications: **0**
 

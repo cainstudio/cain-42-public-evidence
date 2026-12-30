@@ -1,0 +1,21 @@
+['foreign', 'kin', 'same'] ['carry', 'choose', 'drop', 'empty', 'more', 'nothing', 'only'] 48 True
+control +48.74 (+44.73 to +52.76)
+Q1 kin carry - empty +29.21 (+24.35 to +34.07)
+Q2 foreign carry - empty -30.12 (-33.45 to -26.79)
+Q3 foreign drop - carry +19.22 (+17.82 to +20.61)
+Q4 foreign choose - empty +0.18 (-0.14 to +0.50)
+Q5 kin choose - more +16.33 (+11.59 to +21.08)
+-  kin drop - empty +34.69 (+30.03 to +39.35)
+-  foreign drop - empty -10.90 (-14.22 to -7.58)
+-  kin drop - carry +5.48 (+3.35 to +7.60)
+-  same carry - empty +39.33 (+33.95 to +44.70)
+-  kin choose - empty +34.69 (+30.03 to +39.35)
+foreign {'carry': (1.3, 1.19), 'choose': (31.6, 3.75), 'drop': (20.5, 1.19), 'empty': (31.4, 0.99), 'more': (49.8, 2.66), 'nothing': (20.7, 0.0), 'only': (0.9, 0.0)}
+kin {'carry': (59.5, 0.7), 'choose': (65.0, 2.91), 'drop': (65.0, 0.7), 'empty': (30.3, 0.98), 'more': (48.6, 2.67), 'nothing': (19.9, 0.0), 'only': (54.6, 0.0)}
+same {'carry': (70.2, 0.56), 'choose': (72.5, 2.72), 'drop': (72.5, 0.56), 'empty': (30.9, 0.99), 'more': (47.7, 2.65), 'nothing': (20.2, 0.0), 'only': (68.9, 0.0)}
+dropped tasks 100 worlds 4
+interaction library x learning kin -5.54 (-9.62 to -1.47)
+interaction library x learning foreign -10.28 (-13.58 to -6.98)
+choose took the stored library in foreign 6 of 48
+choose took the stored library in kin 48 of 48
+choose took the stored library in same 48 of 48

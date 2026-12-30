@@ -1,0 +1,24 @@
+864 files, 71799 accepted solutions, 586 wrong on some input (0.82%)
+wrong inputs of 65,536 in these: smallest [2, 2, 2] middle 2 largest [10920, 10920, 10920]
+  worlds donor: 25 of 7764 (0.32%)
+  worlds main: 561 of 64035 (0.88%)
+  arm fixed: 48 of 7396 (0.65%)
+  arm full: 73 of 15129 (0.48%)
+  arm given: 47 of 7219 (0.65%)
+  arm keepall: 48 of 7335 (0.65%)
+  arm long: 56 of 4349 (1.29%)
+  arm nogate: 52 of 6283 (0.83%)
+  arm placebo: 45 of 1575 (2.86%)
+  arm randset: 51 of 6413 (0.80%)
+  arm setonly: 56 of 4349 (1.29%)
+  arm tuned: 54 of 7402 (0.73%)
+  arm wiped: 56 of 4349 (1.29%)
+  depth 1: 480 of 46970 (1.02%)
+  depth 2: 101 of 15679 (0.64%)
+  depth 3: 5 of 6861 (0.07%)
+  depth 4: 0 of 2094 (0.00%)
+  depth 5: 0 of 195 (0.00%)
+
+real	0m51.521s
+user	0m0.580s
+sys	0m0.054s

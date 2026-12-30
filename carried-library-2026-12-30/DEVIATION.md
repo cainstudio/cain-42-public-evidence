@@ -1,0 +1,4 @@
+# Deviation, written before any score of the main run existed
+30 December 2026. The first main run stopped with "no new task left": in at least one world every possible task of one depth had already come up in learning. The program writes only at the very end, so no score was saved or seen; main.jsonl did not exist.
+**Repair, the only change:** a validation or exam task for which 1,000 draws give nothing new is dropped, for all arms alike. Scores are therefore points of 100 of the tasks that exist (solved / existing x 100). How many were dropped is reported. Questions, arms, worlds, names, intervals and limits stay the same. The old programs are kept as run_1_crashed.py and count_1.py, the old lock as LOCKED_1.sha256.
+The same crash had happened in test 157; it should have been handled beforehand.

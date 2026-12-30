@@ -1,0 +1,18 @@
+15703 pairs, 71799 solutions; wrong somewhere: 155 pairs, 586 solutions; pairs wrong on only 2 inputs: 127
+  level 1: 480 of 46970
+  level 2: 101 of 15679
+  level 3: 5 of 6861
+  level 4: 0 of 2094
+  level 5: 0 of 195
+frozen     40 examples  20.9 | all inputs  20.7 | wrong 11 of 980
+moresearch 40 examples  21.7 | all inputs  21.5 | wrong 13 of 1015
+wiped      40 examples  34.1 | all inputs  33.5 | wrong 26 of 1600
+long       40 examples  40.3 | all inputs  40.2 | wrong 4 of 1896
+fixed      40 examples  69.2 | all inputs  69.0 | wrong 7 of 3261
+full       40 examples  69.0 | all inputs  68.8 | wrong 8 of 3254
+given      40 examples  66.3 | all inputs  66.1 | wrong 7 of 3121
+P1 fixed-wiped: 40 examples +35.12 (+28.59 to +41.65) | all inputs +35.52 (+29.17 to +41.86)
+P2 fixed-moresearch: 40 examples +47.47 (+42.12 to +52.81) | all inputs +47.59 (+42.17 to +53.01)
+P3 fixed-long: 40 examples +28.90 (+23.50 to +34.30) | all inputs +28.84 (+23.28 to +34.40)
+P4 full-fixed: 40 examples -0.17 (-1.35 to +1.00) | all inputs -0.19 (-1.37 to +0.98)
+P5 given-fixed: 40 examples -2.92 (-7.22 to +1.39) | all inputs -2.92 (-7.22 to +1.39)

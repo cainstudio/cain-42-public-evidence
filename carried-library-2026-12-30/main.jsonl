@@ -1,0 +1,1008 @@
+{"donor": "main157-0", "kind": "foreign", "arm": "more", "solved": 57.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 0, "5": 0}, "size": 24, "learn_ops": 2757772, "exam_ops": 1069482}
+{"donor": "main157-0", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1657982}
+{"donor": "main157-0", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999400}
+{"donor": "main157-0", "kind": "foreign", "arm": "empty", "solved": 25.0, "of": 100, "levels": {"1": 20, "2": 5, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 989416, "exam_ops": 1597378}
+{"donor": "main157-0", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199640, "exam_ops": 1999200}
+{"donor": "main157-0", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199640, "exam_ops": 1657982}
+{"donor": "main157-0", "kind": "foreign", "arm": "choose", "solved": 25.0, "of": 100, "levels": {"1": 20, "2": 5, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3817642, "exam_ops": 1597378, "pick": "empty", "val": [13, 10]}
+{"donor": "main157-0", "kind": "kin", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2573781, "exam_ops": 962948}
+{"donor": "main157-0", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1650081}
+{"donor": "main157-0", "kind": "kin", "arm": "only", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 7, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 949095}
+{"donor": "main157-0", "kind": "kin", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 20, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995437, "exam_ops": 1466825}
+{"donor": "main157-0", "kind": "kin", "arm": "carry", "solved": 75.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 15, "5": 0}, "size": 32, "learn_ops": 574862, "exam_ops": 878970}
+{"donor": "main157-0", "kind": "kin", "arm": "drop", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 24, "learn_ops": 574862, "exam_ops": 769259}
+{"donor": "main157-0", "kind": "kin", "arm": "choose", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 24, "learn_ops": 2762686, "exam_ops": 769259, "pick": "drop", "val": [15, 39]}
+{"donor": "main157-0", "kind": "same", "arm": "more", "solved": 53.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 13, "4": 0, "5": 0}, "size": 23, "learn_ops": 2881595, "exam_ops": 1075667}
+{"donor": "main157-0", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1658396}
+{"donor": "main157-0", "kind": "same", "arm": "only", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 754886}
+{"donor": "main157-0", "kind": "same", "arm": "empty", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990116, "exam_ops": 1679842}
+{"donor": "main157-0", "kind": "same", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 492143, "exam_ops": 829834}
+{"donor": "main157-0", "kind": "same", "arm": "drop", "solved": 72.0, "of": 100, "levels": {"1": 12, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 492143, "exam_ops": 843178}
+{"donor": "main157-0", "kind": "same", "arm": "choose", "solved": 72.0, "of": 100, "levels": {"1": 12, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 2817253, "exam_ops": 843178, "pick": "drop", "val": [8, 34]}
+{"donor": "main157-1", "kind": "foreign", "arm": "more", "solved": 20.0, "of": 100, "levels": {"1": 12, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2727068, "exam_ops": 1658319}
+{"donor": "main157-1", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649541}
+{"donor": "main157-1", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999600}
+{"donor": "main157-1", "kind": "foreign", "arm": "empty", "solved": 25.0, "of": 100, "levels": {"1": 17, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 984670, "exam_ops": 1570019}
+{"donor": "main157-1", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199760, "exam_ops": 2000000}
+{"donor": "main157-1", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199760, "exam_ops": 1649541}
+{"donor": "main157-1", "kind": "foreign", "arm": "choose", "solved": 25.0, "of": 100, "levels": {"1": 17, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3804631, "exam_ops": 1570019, "pick": "empty", "val": [13, 10]}
+{"donor": "main157-1", "kind": "kin", "arm": "more", "solved": 37.0, "of": 100, "levels": {"1": 20, "2": 15, "3": 2, "4": 0, "5": 0}, "size": 24, "learn_ops": 2867697, "exam_ops": 1430193}
+{"donor": "main157-1", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1645541}
+{"donor": "main157-1", "kind": "kin", "arm": "only", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1156292}
+{"donor": "main157-1", "kind": "kin", "arm": "empty", "solved": 22.0, "of": 100, "levels": {"1": 19, "2": 3, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992209, "exam_ops": 1615334}
+{"donor": "main157-1", "kind": "kin", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 5, "5": 0}, "size": 32, "learn_ops": 710287, "exam_ops": 1113408}
+{"donor": "main157-1", "kind": "kin", "arm": "drop", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 8, "5": 0}, "size": 21, "learn_ops": 710287, "exam_ops": 955976}
+{"donor": "main157-1", "kind": "kin", "arm": "choose", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 8, "5": 0}, "size": 21, "learn_ops": 2985843, "exam_ops": 955976, "pick": "drop", "val": [12, 33]}
+{"donor": "main157-1", "kind": "same", "arm": "more", "solved": 44.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 4, "4": 0, "5": 0}, "size": 22, "learn_ops": 2630106, "exam_ops": 1215900}
+{"donor": "main157-1", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1651373}
+{"donor": "main157-1", "kind": "same", "arm": "only", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1191626}
+{"donor": "main157-1", "kind": "same", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 18, "2": 14, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 999949, "exam_ops": 1448801}
+{"donor": "main157-1", "kind": "same", "arm": "carry", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 6, "4": 9, "5": 0}, "size": 32, "learn_ops": 697231, "exam_ops": 1154433}
+{"donor": "main157-1", "kind": "same", "arm": "drop", "solved": 62.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 13, "4": 15, "5": 0}, "size": 19, "learn_ops": 697231, "exam_ops": 1060339}
+{"donor": "main157-1", "kind": "same", "arm": "choose", "solved": 62.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 13, "4": 15, "5": 0}, "size": 19, "learn_ops": 2980962, "exam_ops": 1060339, "pick": "drop", "val": [14, 29]}
+{"donor": "main157-10", "kind": "foreign", "arm": "more", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 14, "5": 0}, "size": 24, "learn_ops": 2363536, "exam_ops": 973318}
+{"donor": "main157-10", "kind": "foreign", "arm": "nothing", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1628396}
+{"donor": "main157-10", "kind": "foreign", "arm": "only", "solved": 8.0, "of": 100, "levels": {"1": 8, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1885220}
+{"donor": "main157-10", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 961103, "exam_ops": 1282335}
+{"donor": "main157-10", "kind": "foreign", "arm": "carry", "solved": 8.0, "of": 100, "levels": {"1": 8, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 25, "learn_ops": 1123953, "exam_ops": 1874941}
+{"donor": "main157-10", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 2, "learn_ops": 1123953, "exam_ops": 1693176}
+{"donor": "main157-10", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3525956, "exam_ops": 1282335, "pick": "empty", "val": [21, 11]}
+{"donor": "main157-10", "kind": "kin", "arm": "more", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 24, "learn_ops": 2482833, "exam_ops": 1210259}
+{"donor": "main157-10", "kind": "kin", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649154}
+{"donor": "main157-10", "kind": "kin", "arm": "only", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1053702}
+{"donor": "main157-10", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 985913, "exam_ops": 1282329}
+{"donor": "main157-10", "kind": "kin", "arm": "carry", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 32, "learn_ops": 605545, "exam_ops": 1056149}
+{"donor": "main157-10", "kind": "kin", "arm": "drop", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 21, "learn_ops": 605545, "exam_ops": 916190}
+{"donor": "main157-10", "kind": "kin", "arm": "choose", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 21, "learn_ops": 2647268, "exam_ops": 916190, "pick": "drop", "val": [20, 38]}
+{"donor": "main157-10", "kind": "same", "arm": "more", "solved": 16.0, "of": 100, "levels": {"1": 13, "2": 2, "3": 1, "4": 0, "5": 0}, "size": 20, "learn_ops": 3051331, "exam_ops": 1714127}
+{"donor": "main157-10", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1657243}
+{"donor": "main157-10", "kind": "same", "arm": "only", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1036377}
+{"donor": "main157-10", "kind": "same", "arm": "empty", "solved": 14.0, "of": 100, "levels": {"1": 12, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994457, "exam_ops": 1791266}
+{"donor": "main157-10", "kind": "same", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 2, "5": 0}, "size": 32, "learn_ops": 612100, "exam_ops": 1092909}
+{"donor": "main157-10", "kind": "same", "arm": "drop", "solved": 63.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 3, "5": 0}, "size": 20, "learn_ops": 612100, "exam_ops": 955294}
+{"donor": "main157-10", "kind": "same", "arm": "choose", "solved": 63.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 3, "5": 0}, "size": 20, "learn_ops": 2952991, "exam_ops": 955294, "pick": "drop", "val": [9, 30]}
+{"donor": "main157-11", "kind": "foreign", "arm": "more", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 10, "4": 2, "5": 0}, "size": 23, "learn_ops": 2620156, "exam_ops": 1168628}
+{"donor": "main157-11", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649146}
+{"donor": "main157-11", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1998000}
+{"donor": "main157-11", "kind": "foreign", "arm": "empty", "solved": 31.0, "of": 100, "levels": {"1": 18, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992608, "exam_ops": 1495501}
+{"donor": "main157-11", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1198800, "exam_ops": 1999500}
+{"donor": "main157-11", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1198800, "exam_ops": 1649146}
+{"donor": "main157-11", "kind": "foreign", "arm": "choose", "solved": 31.0, "of": 100, "levels": {"1": 18, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3839829, "exam_ops": 1495501, "pick": "empty", "val": [12, 9]}
+{"donor": "main157-11", "kind": "kin", "arm": "more", "solved": 48.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 8, "4": 0, "5": 0}, "size": 24, "learn_ops": 2656839, "exam_ops": 1202117}
+{"donor": "main157-11", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1661071}
+{"donor": "main157-11", "kind": "kin", "arm": "only", "solved": 49.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 9, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1316351}
+{"donor": "main157-11", "kind": "kin", "arm": "empty", "solved": 21.0, "of": 100, "levels": {"1": 16, "2": 5, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 996379, "exam_ops": 1640385}
+{"donor": "main157-11", "kind": "kin", "arm": "carry", "solved": 48.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 8, "4": 0, "5": 0}, "size": 29, "learn_ops": 777730, "exam_ops": 1334137}
+{"donor": "main157-11", "kind": "kin", "arm": "drop", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 18, "learn_ops": 777730, "exam_ops": 1106115}
+{"donor": "main157-11", "kind": "kin", "arm": "choose", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 18, "learn_ops": 3155169, "exam_ops": 1106115, "pick": "drop", "val": [12, 23]}
+{"donor": "main157-11", "kind": "same", "arm": "more", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2790649, "exam_ops": 1320767}
+{"donor": "main157-11", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1664678}
+{"donor": "main157-11", "kind": "same", "arm": "only", "solved": 82.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 24, "learn_ops": 0, "exam_ops": 707084}
+{"donor": "main157-11", "kind": "same", "arm": "empty", "solved": 22.0, "of": 100, "levels": {"1": 20, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1001667, "exam_ops": 1614942}
+{"donor": "main157-11", "kind": "same", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 421009, "exam_ops": 825261}
+{"donor": "main157-11", "kind": "same", "arm": "drop", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 24, "learn_ops": 421009, "exam_ops": 691235}
+{"donor": "main157-11", "kind": "same", "arm": "choose", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 24, "learn_ops": 2590651, "exam_ops": 691235, "pick": "drop", "val": [11, 44]}
+{"donor": "main157-12", "kind": "foreign", "arm": "more", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 24, "learn_ops": 2436175, "exam_ops": 1109707}
+{"donor": "main157-12", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1660336}
+{"donor": "main157-12", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999800}
+{"donor": "main157-12", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994686, "exam_ops": 1277200}
+{"donor": "main157-12", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199880, "exam_ops": 1999900}
+{"donor": "main157-12", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199880, "exam_ops": 1660336}
+{"donor": "main157-12", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3663713, "exam_ops": 1277200, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-12", "kind": "kin", "arm": "more", "solved": 46.0, "of": 100, "levels": {"1": 11, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 24, "learn_ops": 2793988, "exam_ops": 1282332}
+{"donor": "main157-12", "kind": "kin", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1662156}
+{"donor": "main157-12", "kind": "kin", "arm": "only", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 955350}
+{"donor": "main157-12", "kind": "kin", "arm": "empty", "solved": 26.0, "of": 100, "levels": {"1": 17, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986156, "exam_ops": 1583757}
+{"donor": "main157-12", "kind": "kin", "arm": "carry", "solved": 72.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 32, "learn_ops": 561036, "exam_ops": 941103}
+{"donor": "main157-12", "kind": "kin", "arm": "drop", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 25, "learn_ops": 561036, "exam_ops": 814278}
+{"donor": "main157-12", "kind": "kin", "arm": "choose", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 25, "learn_ops": 2733241, "exam_ops": 814278, "pick": "drop", "val": [12, 39]}
+{"donor": "main157-12", "kind": "same", "arm": "more", "solved": 52.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 13, "4": 0, "5": 0}, "size": 24, "learn_ops": 2838849, "exam_ops": 1113315}
+{"donor": "main157-12", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1652411}
+{"donor": "main157-12", "kind": "same", "arm": "only", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 1, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1024847}
+{"donor": "main157-12", "kind": "same", "arm": "empty", "solved": 24.0, "of": 100, "levels": {"1": 20, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 997382, "exam_ops": 1584166}
+{"donor": "main157-12", "kind": "same", "arm": "carry", "solved": 61.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 1, "5": 0}, "size": 32, "learn_ops": 587560, "exam_ops": 1064112}
+{"donor": "main157-12", "kind": "same", "arm": "drop", "solved": 56.0, "of": 100, "levels": {"1": 8, "2": 20, "3": 20, "4": 8, "5": 0}, "size": 20, "learn_ops": 587560, "exam_ops": 1095800}
+{"donor": "main157-12", "kind": "same", "arm": "choose", "solved": 56.0, "of": 100, "levels": {"1": 8, "2": 20, "3": 20, "4": 8, "5": 0}, "size": 20, "learn_ops": 2864486, "exam_ops": 1095800, "pick": "drop", "val": [12, 32]}
+{"donor": "main157-13", "kind": "foreign", "arm": "more", "solved": 45.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 5, "4": 0, "5": 0}, "size": 24, "learn_ops": 2853711, "exam_ops": 1251313}
+{"donor": "main157-13", "kind": "foreign", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655361}
+{"donor": "main157-13", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 2000000}
+{"donor": "main157-13", "kind": "foreign", "arm": "empty", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 988945, "exam_ops": 1642247}
+{"donor": "main157-13", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1200000, "exam_ops": 2000000}
+{"donor": "main157-13", "kind": "foreign", "arm": "drop", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1200000, "exam_ops": 1655361}
+{"donor": "main157-13", "kind": "foreign", "arm": "choose", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 3891242, "exam_ops": 1655361, "pick": "drop", "val": [7, 10]}
+{"donor": "main157-13", "kind": "kin", "arm": "more", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2795595, "exam_ops": 1279379}
+{"donor": "main157-13", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656036}
+{"donor": "main157-13", "kind": "kin", "arm": "only", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1314508}
+{"donor": "main157-13", "kind": "kin", "arm": "empty", "solved": 20.0, "of": 100, "levels": {"1": 19, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 991551, "exam_ops": 1626132}
+{"donor": "main157-13", "kind": "kin", "arm": "carry", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 1, "4": 2, "5": 0}, "size": 30, "learn_ops": 737452, "exam_ops": 1343851}
+{"donor": "main157-13", "kind": "kin", "arm": "drop", "solved": 45.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 2, "5": 0}, "size": 18, "learn_ops": 737452, "exam_ops": 1202605}
+{"donor": "main157-13", "kind": "kin", "arm": "choose", "solved": 45.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 2, "5": 0}, "size": 18, "learn_ops": 3019712, "exam_ops": 1202605, "pick": "drop", "val": [12, 29]}
+{"donor": "main157-13", "kind": "same", "arm": "more", "solved": 26.0, "of": 100, "levels": {"1": 20, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 3031714, "exam_ops": 1561994}
+{"donor": "main157-13", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1658731}
+{"donor": "main157-13", "kind": "same", "arm": "only", "solved": 61.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 2, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1125615}
+{"donor": "main157-13", "kind": "same", "arm": "empty", "solved": 12.0, "of": 100, "levels": {"1": 12, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990545, "exam_ops": 1808195}
+{"donor": "main157-13", "kind": "same", "arm": "carry", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 2, "5": 0}, "size": 32, "learn_ops": 679843, "exam_ops": 1192604}
+{"donor": "main157-13", "kind": "same", "arm": "drop", "solved": 69.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 9, "5": 0}, "size": 25, "learn_ops": 679843, "exam_ops": 1028360}
+{"donor": "main157-13", "kind": "same", "arm": "choose", "solved": 69.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 9, "5": 0}, "size": 25, "learn_ops": 3023552, "exam_ops": 1028360, "pick": "drop", "val": [8, 33]}
+{"donor": "main157-14", "kind": "foreign", "arm": "more", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 24, "learn_ops": 2697566, "exam_ops": 1083114}
+{"donor": "main157-14", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1670220}
+{"donor": "main157-14", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999300}
+{"donor": "main157-14", "kind": "foreign", "arm": "empty", "solved": 33.0, "of": 100, "levels": {"1": 20, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1002567, "exam_ops": 1480203}
+{"donor": "main157-14", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199580, "exam_ops": 1999000}
+{"donor": "main157-14", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199580, "exam_ops": 1670220}
+{"donor": "main157-14", "kind": "foreign", "arm": "choose", "solved": 33.0, "of": 100, "levels": {"1": 20, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3796470, "exam_ops": 1480203, "pick": "empty", "val": [14, 10]}
+{"donor": "main157-14", "kind": "kin", "arm": "more", "solved": 57.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 0, "5": 0}, "size": 24, "learn_ops": 2468730, "exam_ops": 1131507}
+{"donor": "main157-14", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1665267}
+{"donor": "main157-14", "kind": "kin", "arm": "only", "solved": 50.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 17, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1294337}
+{"donor": "main157-14", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995828, "exam_ops": 1299257}
+{"donor": "main157-14", "kind": "kin", "arm": "carry", "solved": 53.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 32, "learn_ops": 797069, "exam_ops": 1305265}
+{"donor": "main157-14", "kind": "kin", "arm": "drop", "solved": 55.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 22, "learn_ops": 797069, "exam_ops": 1102532}
+{"donor": "main157-14", "kind": "kin", "arm": "choose", "solved": 55.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 22, "learn_ops": 2999967, "exam_ops": 1102532, "pick": "drop", "val": [20, 28]}
+{"donor": "main157-14", "kind": "same", "arm": "more", "solved": 49.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 9, "4": 0, "5": 0}, "size": 24, "learn_ops": 2632475, "exam_ops": 1162832}
+{"donor": "main157-14", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649667}
+{"donor": "main157-14", "kind": "same", "arm": "only", "solved": 76.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 950142}
+{"donor": "main157-14", "kind": "same", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 20, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994444, "exam_ops": 1499106}
+{"donor": "main157-14", "kind": "same", "arm": "carry", "solved": 74.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 30, "learn_ops": 576677, "exam_ops": 1038048}
+{"donor": "main157-14", "kind": "same", "arm": "drop", "solved": 76.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 576677, "exam_ops": 870015}
+{"donor": "main157-14", "kind": "same", "arm": "choose", "solved": 76.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 2797421, "exam_ops": 870015, "pick": "drop", "val": [14, 35]}
+{"donor": "main157-15", "kind": "foreign", "arm": "more", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 2483772, "exam_ops": 1120231}
+{"donor": "main157-15", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1658179}
+{"donor": "main157-15", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1998200}
+{"donor": "main157-15", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995156, "exam_ops": 1302083}
+{"donor": "main157-15", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1198920, "exam_ops": 1997100}
+{"donor": "main157-15", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1198920, "exam_ops": 1658179}
+{"donor": "main157-15", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3657345, "exam_ops": 1302083, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-15", "kind": "kin", "arm": "more", "solved": 46.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 7, "4": 0, "5": 0}, "size": 23, "learn_ops": 2580150, "exam_ops": 1183937}
+{"donor": "main157-15", "kind": "kin", "arm": "nothing", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653786}
+{"donor": "main157-15", "kind": "kin", "arm": "only", "solved": 40.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 4, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1418615}
+{"donor": "main157-15", "kind": "kin", "arm": "empty", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 975376, "exam_ops": 1333967}
+{"donor": "main157-15", "kind": "kin", "arm": "carry", "solved": 40.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 4, "4": 0, "5": 0}, "size": 32, "learn_ops": 856848, "exam_ops": 1488117}
+{"donor": "main157-15", "kind": "kin", "arm": "drop", "solved": 42.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 6, "4": 0, "5": 0}, "size": 20, "learn_ops": 856848, "exam_ops": 1289729}
+{"donor": "main157-15", "kind": "kin", "arm": "choose", "solved": 42.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 6, "4": 0, "5": 0}, "size": 20, "learn_ops": 3046484, "exam_ops": 1289729, "pick": "drop", "val": [20, 27]}
+{"donor": "main157-15", "kind": "same", "arm": "more", "solved": 51.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 11, "4": 0, "5": 0}, "size": 23, "learn_ops": 2544439, "exam_ops": 1158994}
+{"donor": "main157-15", "kind": "same", "arm": "nothing", "solved": 24.0, "of": 100, "levels": {"1": 20, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1618262}
+{"donor": "main157-15", "kind": "same", "arm": "only", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 899893}
+{"donor": "main157-15", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 996390, "exam_ops": 1282494}
+{"donor": "main157-15", "kind": "same", "arm": "carry", "solved": 71.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 32, "learn_ops": 571492, "exam_ops": 964011}
+{"donor": "main157-15", "kind": "same", "arm": "drop", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 27, "learn_ops": 571492, "exam_ops": 871710}
+{"donor": "main157-15", "kind": "same", "arm": "choose", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 27, "learn_ops": 2645549, "exam_ops": 871710, "pick": "drop", "val": [20, 37]}
+{"donor": "main157-16", "kind": "foreign", "arm": "more", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 8, "4": 0, "5": 0}, "size": 24, "learn_ops": 2836036, "exam_ops": 1198583}
+{"donor": "main157-16", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1642936}
+{"donor": "main157-16", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999200}
+{"donor": "main157-16", "kind": "foreign", "arm": "empty", "solved": 21.0, "of": 100, "levels": {"1": 19, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986355, "exam_ops": 1622405}
+{"donor": "main157-16", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199520, "exam_ops": 1998400}
+{"donor": "main157-16", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199520, "exam_ops": 1642936}
+{"donor": "main157-16", "kind": "foreign", "arm": "choose", "solved": 21.0, "of": 100, "levels": {"1": 19, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3812001, "exam_ops": 1622405, "pick": "empty", "val": [11, 9]}
+{"donor": "main157-16", "kind": "kin", "arm": "more", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2877564, "exam_ops": 1337677}
+{"donor": "main157-16", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649780}
+{"donor": "main157-16", "kind": "kin", "arm": "only", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1162191}
+{"donor": "main157-16", "kind": "kin", "arm": "empty", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 988666, "exam_ops": 1653811}
+{"donor": "main157-16", "kind": "kin", "arm": "carry", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 32, "learn_ops": 632807, "exam_ops": 1111412}
+{"donor": "main157-16", "kind": "kin", "arm": "drop", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 23, "learn_ops": 632807, "exam_ops": 842020}
+{"donor": "main157-16", "kind": "kin", "arm": "choose", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 23, "learn_ops": 2874363, "exam_ops": 842020, "pick": "drop", "val": [9, 37]}
+{"donor": "main157-16", "kind": "same", "arm": "more", "solved": 15.0, "of": 100, "levels": {"1": 15, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 20, "learn_ops": 3038777, "exam_ops": 1709952}
+{"donor": "main157-16", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1652863}
+{"donor": "main157-16", "kind": "same", "arm": "only", "solved": 71.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 10, "5": 1}, "size": 24, "learn_ops": 0, "exam_ops": 926154}
+{"donor": "main157-16", "kind": "same", "arm": "empty", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992955, "exam_ops": 1677299}
+{"donor": "main157-16", "kind": "same", "arm": "carry", "solved": 68.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 9, "5": 1}, "size": 32, "learn_ops": 486117, "exam_ops": 1093206}
+{"donor": "main157-16", "kind": "same", "arm": "drop", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 10, "5": 6}, "size": 23, "learn_ops": 486117, "exam_ops": 904781}
+{"donor": "main157-16", "kind": "same", "arm": "choose", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 10, "5": 6}, "size": 23, "learn_ops": 2774998, "exam_ops": 904781, "pick": "drop", "val": [8, 40]}
+{"donor": "main157-17", "kind": "foreign", "arm": "more", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 15, "3": 4, "4": 0, "5": 0}, "size": 24, "learn_ops": 2775489, "exam_ops": 1335401}
+{"donor": "main157-17", "kind": "foreign", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655598}
+{"donor": "main157-17", "kind": "foreign", "arm": "only", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1982890}
+{"donor": "main157-17", "kind": "foreign", "arm": "empty", "solved": 21.0, "of": 100, "levels": {"1": 19, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 983453, "exam_ops": 1644764}
+{"donor": "main157-17", "kind": "foreign", "arm": "carry", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 25, "learn_ops": 1173431, "exam_ops": 1979778}
+{"donor": "main157-17", "kind": "foreign", "arm": "drop", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 2, "learn_ops": 1173431, "exam_ops": 1775521}
+{"donor": "main157-17", "kind": "foreign", "arm": "choose", "solved": 21.0, "of": 100, "levels": {"1": 19, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3853653, "exam_ops": 1644764, "pick": "empty", "val": [9, 7]}
+{"donor": "main157-17", "kind": "kin", "arm": "more", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2784394, "exam_ops": 1250264}
+{"donor": "main157-17", "kind": "kin", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649506}
+{"donor": "main157-17", "kind": "kin", "arm": "only", "solved": 49.0, "of": 100, "levels": {"1": 5, "2": 20, "3": 20, "4": 4, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1259772}
+{"donor": "main157-17", "kind": "kin", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 19, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986317, "exam_ops": 1504472}
+{"donor": "main157-17", "kind": "kin", "arm": "carry", "solved": 48.0, "of": 100, "levels": {"1": 5, "2": 19, "3": 20, "4": 4, "5": 0}, "size": 32, "learn_ops": 728980, "exam_ops": 1254066}
+{"donor": "main157-17", "kind": "kin", "arm": "drop", "solved": 54.0, "of": 100, "levels": {"1": 3, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 23, "learn_ops": 728980, "exam_ops": 1160517}
+{"donor": "main157-17", "kind": "kin", "arm": "choose", "solved": 54.0, "of": 100, "levels": {"1": 3, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 23, "learn_ops": 3136544, "exam_ops": 1160517, "pick": "drop", "val": [12, 27]}
+{"donor": "main157-17", "kind": "same", "arm": "more", "solved": 42.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 2, "4": 0, "5": 0}, "size": 24, "learn_ops": 2727886, "exam_ops": 1259599}
+{"donor": "main157-17", "kind": "same", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1645717}
+{"donor": "main157-17", "kind": "same", "arm": "only", "solved": 60.0, "of": 100, "levels": {"1": 9, "2": 20, "3": 19, "4": 12, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1039559}
+{"donor": "main157-17", "kind": "same", "arm": "empty", "solved": 23.0, "of": 100, "levels": {"1": 17, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 987223, "exam_ops": 1603851}
+{"donor": "main157-17", "kind": "same", "arm": "carry", "solved": 56.0, "of": 100, "levels": {"1": 9, "2": 20, "3": 15, "4": 12, "5": 0}, "size": 32, "learn_ops": 712585, "exam_ops": 1106905}
+{"donor": "main157-17", "kind": "same", "arm": "drop", "solved": 61.0, "of": 100, "levels": {"1": 9, "2": 20, "3": 19, "4": 13, "5": 0}, "size": 23, "learn_ops": 712585, "exam_ops": 1016270}
+{"donor": "main157-17", "kind": "same", "arm": "choose", "solved": 61.0, "of": 100, "levels": {"1": 9, "2": 20, "3": 19, "4": 13, "5": 0}, "size": 23, "learn_ops": 3099803, "exam_ops": 1016270, "pick": "drop", "val": [14, 26]}
+{"donor": "main157-18", "kind": "foreign", "arm": "more", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 24, "learn_ops": 2698106, "exam_ops": 1189745}
+{"donor": "main157-18", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653527}
+{"donor": "main157-18", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1998600}
+{"donor": "main157-18", "kind": "foreign", "arm": "empty", "solved": 29.0, "of": 100, "levels": {"1": 20, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992305, "exam_ops": 1536886}
+{"donor": "main157-18", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199160, "exam_ops": 1997700}
+{"donor": "main157-18", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199160, "exam_ops": 1653527}
+{"donor": "main157-18", "kind": "foreign", "arm": "choose", "solved": 29.0, "of": 100, "levels": {"1": 20, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3755772, "exam_ops": 1536886, "pick": "empty", "val": [16, 9]}
+{"donor": "main157-18", "kind": "kin", "arm": "more", "solved": 48.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 9, "4": 0, "5": 0}, "size": 24, "learn_ops": 2726254, "exam_ops": 1229114}
+{"donor": "main157-18", "kind": "kin", "arm": "nothing", "solved": 17.0, "of": 100, "levels": {"1": 17, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1652314}
+{"donor": "main157-18", "kind": "kin", "arm": "only", "solved": 72.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 931579}
+{"donor": "main157-18", "kind": "kin", "arm": "empty", "solved": 22.0, "of": 100, "levels": {"1": 19, "2": 3, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994837, "exam_ops": 1632859}
+{"donor": "main157-18", "kind": "kin", "arm": "carry", "solved": 66.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 6, "5": 0}, "size": 32, "learn_ops": 536830, "exam_ops": 1041863}
+{"donor": "main157-18", "kind": "kin", "arm": "drop", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 30, "learn_ops": 536830, "exam_ops": 1007227}
+{"donor": "main157-18", "kind": "kin", "arm": "choose", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 30, "learn_ops": 2853458, "exam_ops": 1007227, "pick": "drop", "val": [10, 32]}
+{"donor": "main157-18", "kind": "same", "arm": "more", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 2415263, "exam_ops": 1030917}
+{"donor": "main157-18", "kind": "same", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1654910}
+{"donor": "main157-18", "kind": "same", "arm": "only", "solved": 63.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 3, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 961661}
+{"donor": "main157-18", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 993434, "exam_ops": 1270829}
+{"donor": "main157-18", "kind": "same", "arm": "carry", "solved": 70.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 10, "5": 0}, "size": 31, "learn_ops": 536079, "exam_ops": 1016140}
+{"donor": "main157-18", "kind": "same", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 25, "learn_ops": 536079, "exam_ops": 945539}
+{"donor": "main157-18", "kind": "same", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 25, "learn_ops": 2622536, "exam_ops": 945539, "pick": "drop", "val": [20, 40]}
+{"donor": "main157-19", "kind": "foreign", "arm": "more", "solved": 46.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 6, "4": 0, "5": 0}, "size": 24, "learn_ops": 2770254, "exam_ops": 1257351}
+{"donor": "main157-19", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1654727}
+{"donor": "main157-19", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1997800}
+{"donor": "main157-19", "kind": "foreign", "arm": "empty", "solved": 28.0, "of": 100, "levels": {"1": 20, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 996316, "exam_ops": 1540062}
+{"donor": "main157-19", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1198680, "exam_ops": 1998900}
+{"donor": "main157-19", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1198680, "exam_ops": 1654727}
+{"donor": "main157-19", "kind": "foreign", "arm": "choose", "solved": 28.0, "of": 100, "levels": {"1": 20, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3779641, "exam_ops": 1540062, "pick": "empty", "val": [15, 10]}
+{"donor": "main157-19", "kind": "kin", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2513344, "exam_ops": 1051749}
+{"donor": "main157-19", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656055}
+{"donor": "main157-19", "kind": "kin", "arm": "only", "solved": 73.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 13, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 881708}
+{"donor": "main157-19", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994662, "exam_ops": 1287278}
+{"donor": "main157-19", "kind": "kin", "arm": "carry", "solved": 70.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 10, "5": 0}, "size": 32, "learn_ops": 550182, "exam_ops": 964007}
+{"donor": "main157-19", "kind": "kin", "arm": "drop", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 24, "learn_ops": 550182, "exam_ops": 795040}
+{"donor": "main157-19", "kind": "kin", "arm": "choose", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 24, "learn_ops": 2582864, "exam_ops": 795040, "pick": "drop", "val": [20, 39]}
+{"donor": "main157-19", "kind": "same", "arm": "more", "solved": 53.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 13, "4": 0, "5": 0}, "size": 23, "learn_ops": 2675590, "exam_ops": 1150779}
+{"donor": "main157-19", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1666897}
+{"donor": "main157-19", "kind": "same", "arm": "only", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 868439}
+{"donor": "main157-19", "kind": "same", "arm": "empty", "solved": 31.0, "of": 100, "levels": {"1": 20, "2": 11, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995813, "exam_ops": 1470893}
+{"donor": "main157-19", "kind": "same", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 514183, "exam_ops": 919187}
+{"donor": "main157-19", "kind": "same", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 27, "learn_ops": 514183, "exam_ops": 823934}
+{"donor": "main157-19", "kind": "same", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 27, "learn_ops": 2614929, "exam_ops": 823934, "pick": "drop", "val": [16, 40]}
+{"donor": "main157-2", "kind": "foreign", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 0, "5": 0}, "size": 22, "learn_ops": 2982052, "exam_ops": 1237410}
+{"donor": "main157-2", "kind": "foreign", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1657175}
+{"donor": "main157-2", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999400}
+{"donor": "main157-2", "kind": "foreign", "arm": "empty", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990818, "exam_ops": 1654582}
+{"donor": "main157-2", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199640, "exam_ops": 1999600}
+{"donor": "main157-2", "kind": "foreign", "arm": "drop", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199640, "exam_ops": 1657175}
+{"donor": "main157-2", "kind": "foreign", "arm": "choose", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3886569, "exam_ops": 1654582, "pick": "empty", "val": [10, 9]}
+{"donor": "main157-2", "kind": "kin", "arm": "more", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 2, "4": 0, "5": 0}, "size": 24, "learn_ops": 2847202, "exam_ops": 1354288}
+{"donor": "main157-2", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1664136}
+{"donor": "main157-2", "kind": "kin", "arm": "only", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1251708}
+{"donor": "main157-2", "kind": "kin", "arm": "empty", "solved": 23.0, "of": 100, "levels": {"1": 17, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990174, "exam_ops": 1612119}
+{"donor": "main157-2", "kind": "kin", "arm": "carry", "solved": 53.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 13, "4": 0, "5": 0}, "size": 32, "learn_ops": 764096, "exam_ops": 1266757}
+{"donor": "main157-2", "kind": "kin", "arm": "drop", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 22, "learn_ops": 764096, "exam_ops": 1070143}
+{"donor": "main157-2", "kind": "kin", "arm": "choose", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 22, "learn_ops": 3029191, "exam_ops": 1070143, "pick": "drop", "val": [15, 30]}
+{"donor": "main157-2", "kind": "same", "arm": "more", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2798936, "exam_ops": 1382191}
+{"donor": "main157-2", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1664914}
+{"donor": "main157-2", "kind": "same", "arm": "only", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1296347}
+{"donor": "main157-2", "kind": "same", "arm": "empty", "solved": 26.0, "of": 100, "levels": {"1": 19, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 989883, "exam_ops": 1561332}
+{"donor": "main157-2", "kind": "same", "arm": "carry", "solved": 46.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 6, "4": 0, "5": 0}, "size": 32, "learn_ops": 805938, "exam_ops": 1359182}
+{"donor": "main157-2", "kind": "same", "arm": "drop", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 21, "learn_ops": 805938, "exam_ops": 1199792}
+{"donor": "main157-2", "kind": "same", "arm": "choose", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 21, "learn_ops": 3177178, "exam_ops": 1199792, "pick": "drop", "val": [12, 25]}
+{"donor": "main157-20", "kind": "foreign", "arm": "more", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2782912, "exam_ops": 1298842}
+{"donor": "main157-20", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1638875}
+{"donor": "main157-20", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1998800}
+{"donor": "main157-20", "kind": "foreign", "arm": "empty", "solved": 28.0, "of": 100, "levels": {"1": 19, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 985807, "exam_ops": 1534946}
+{"donor": "main157-20", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1187383, "exam_ops": 1998800}
+{"donor": "main157-20", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 1, "learn_ops": 1187383, "exam_ops": 1682170}
+{"donor": "main157-20", "kind": "foreign", "arm": "choose", "solved": 28.0, "of": 100, "levels": {"1": 19, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3782887, "exam_ops": 1534946, "pick": "empty", "val": [15, 10]}
+{"donor": "main157-20", "kind": "kin", "arm": "more", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 24, "learn_ops": 2697699, "exam_ops": 1205673}
+{"donor": "main157-20", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1670445}
+{"donor": "main157-20", "kind": "kin", "arm": "only", "solved": 55.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 17, "4": 4, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1224195}
+{"donor": "main157-20", "kind": "kin", "arm": "empty", "solved": 28.0, "of": 100, "levels": {"1": 20, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 997338, "exam_ops": 1561378}
+{"donor": "main157-20", "kind": "kin", "arm": "carry", "solved": 59.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 32, "learn_ops": 692374, "exam_ops": 1329720}
+{"donor": "main157-20", "kind": "kin", "arm": "drop", "solved": 59.0, "of": 100, "levels": {"1": 9, "2": 20, "3": 20, "4": 10, "5": 0}, "size": 21, "learn_ops": 692374, "exam_ops": 1109616}
+{"donor": "main157-20", "kind": "kin", "arm": "choose", "solved": 59.0, "of": 100, "levels": {"1": 9, "2": 20, "3": 20, "4": 10, "5": 0}, "size": 21, "learn_ops": 3023669, "exam_ops": 1109616, "pick": "drop", "val": [16, 27]}
+{"donor": "main157-20", "kind": "same", "arm": "more", "solved": 45.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 5, "4": 0, "5": 0}, "size": 24, "learn_ops": 2746186, "exam_ops": 1192126}
+{"donor": "main157-20", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1671210}
+{"donor": "main157-20", "kind": "same", "arm": "only", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 876271}
+{"donor": "main157-20", "kind": "same", "arm": "empty", "solved": 23.0, "of": 100, "levels": {"1": 20, "2": 3, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 997522, "exam_ops": 1601868}
+{"donor": "main157-20", "kind": "same", "arm": "carry", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 547864, "exam_ops": 1020711}
+{"donor": "main157-20", "kind": "same", "arm": "drop", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 547864, "exam_ops": 926686}
+{"donor": "main157-20", "kind": "same", "arm": "choose", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 2836780, "exam_ops": 926686, "pick": "drop", "val": [12, 37]}
+{"donor": "main157-21", "kind": "foreign", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2697662, "exam_ops": 977764}
+{"donor": "main157-21", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1661667}
+{"donor": "main157-21", "kind": "foreign", "arm": "only", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1978945}
+{"donor": "main157-21", "kind": "foreign", "arm": "empty", "solved": 31.0, "of": 100, "levels": {"1": 20, "2": 11, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995846, "exam_ops": 1465600}
+{"donor": "main157-21", "kind": "foreign", "arm": "carry", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199220, "exam_ops": 1980232}
+{"donor": "main157-21", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199220, "exam_ops": 1661667}
+{"donor": "main157-21", "kind": "foreign", "arm": "choose", "solved": 31.0, "of": 100, "levels": {"1": 20, "2": 11, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3731460, "exam_ops": 1465600, "pick": "empty", "val": [17, 10]}
+{"donor": "main157-21", "kind": "kin", "arm": "more", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 23, "learn_ops": 2915303, "exam_ops": 1051053}
+{"donor": "main157-21", "kind": "kin", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653197}
+{"donor": "main157-21", "kind": "kin", "arm": "only", "solved": 53.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 13, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1189033}
+{"donor": "main157-21", "kind": "kin", "arm": "empty", "solved": 18.0, "of": 100, "levels": {"1": 17, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 991868, "exam_ops": 1675492}
+{"donor": "main157-21", "kind": "kin", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 32, "learn_ops": 737907, "exam_ops": 1108872}
+{"donor": "main157-21", "kind": "kin", "arm": "drop", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 24, "learn_ops": 737907, "exam_ops": 949626}
+{"donor": "main157-21", "kind": "kin", "arm": "choose", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 24, "learn_ops": 3052624, "exam_ops": 949626, "pick": "drop", "val": [9, 30]}
+{"donor": "main157-21", "kind": "same", "arm": "more", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 2436121, "exam_ops": 1113491}
+{"donor": "main157-21", "kind": "same", "arm": "nothing", "solved": 16.0, "of": 100, "levels": {"1": 16, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1657084}
+{"donor": "main157-21", "kind": "same", "arm": "only", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1152473}
+{"donor": "main157-21", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990164, "exam_ops": 1294339}
+{"donor": "main157-21", "kind": "same", "arm": "carry", "solved": 57.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 0, "5": 0}, "size": 32, "learn_ops": 644121, "exam_ops": 1262988}
+{"donor": "main157-21", "kind": "same", "arm": "drop", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 25, "learn_ops": 644121, "exam_ops": 1113398}
+{"donor": "main157-21", "kind": "same", "arm": "choose", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 25, "learn_ops": 2788582, "exam_ops": 1113398, "pick": "drop", "val": [20, 34]}
+{"donor": "main157-22", "kind": "foreign", "arm": "more", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 20, "learn_ops": 2519317, "exam_ops": 1156581}
+{"donor": "main157-22", "kind": "foreign", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1658384}
+{"donor": "main157-22", "kind": "foreign", "arm": "only", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1980676}
+{"donor": "main157-22", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 998482, "exam_ops": 1292069}
+{"donor": "main157-22", "kind": "foreign", "arm": "carry", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199220, "exam_ops": 1984624}
+{"donor": "main157-22", "kind": "foreign", "arm": "drop", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199220, "exam_ops": 1658384}
+{"donor": "main157-22", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3653011, "exam_ops": 1292069, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-22", "kind": "kin", "arm": "more", "solved": 57.0, "of": 100, "levels": {"1": 20, "2": 17, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2704796, "exam_ops": 996511}
+{"donor": "main157-22", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1662789}
+{"donor": "main157-22", "kind": "kin", "arm": "only", "solved": 70.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 10, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 884350}
+{"donor": "main157-22", "kind": "kin", "arm": "empty", "solved": 26.0, "of": 100, "levels": {"1": 17, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994760, "exam_ops": 1541966}
+{"donor": "main157-22", "kind": "kin", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 516013, "exam_ops": 856936}
+{"donor": "main157-22", "kind": "kin", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 23, "learn_ops": 516013, "exam_ops": 727895}
+{"donor": "main157-22", "kind": "kin", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 23, "learn_ops": 2650382, "exam_ops": 727895, "pick": "drop", "val": [10, 42]}
+{"donor": "main157-22", "kind": "same", "arm": "more", "solved": 45.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 5, "4": 0, "5": 0}, "size": 22, "learn_ops": 2878631, "exam_ops": 1221302}
+{"donor": "main157-22", "kind": "same", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1652754}
+{"donor": "main157-22", "kind": "same", "arm": "only", "solved": 72.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 828695}
+{"donor": "main157-22", "kind": "same", "arm": "empty", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 993757, "exam_ops": 1638182}
+{"donor": "main157-22", "kind": "same", "arm": "carry", "solved": 75.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 15, "5": 0}, "size": 32, "learn_ops": 528443, "exam_ops": 905813}
+{"donor": "main157-22", "kind": "same", "arm": "drop", "solved": 79.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 19, "5": 0}, "size": 21, "learn_ops": 528443, "exam_ops": 765923}
+{"donor": "main157-22", "kind": "same", "arm": "choose", "solved": 79.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 19, "5": 0}, "size": 21, "learn_ops": 2715602, "exam_ops": 765923, "pick": "drop", "val": [10, 38]}
+{"donor": "main157-23", "kind": "foreign", "arm": "more", "solved": 22.0, "of": 100, "levels": {"1": 16, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 18, "learn_ops": 2851572, "exam_ops": 1611141}
+{"donor": "main157-23", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1645595}
+{"donor": "main157-23", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999700}
+{"donor": "main157-23", "kind": "foreign", "arm": "empty", "solved": 28.0, "of": 100, "levels": {"1": 20, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990543, "exam_ops": 1526596}
+{"donor": "main157-23", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199820, "exam_ops": 1999200}
+{"donor": "main157-23", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199820, "exam_ops": 1645595}
+{"donor": "main157-23", "kind": "foreign", "arm": "choose", "solved": 28.0, "of": 100, "levels": {"1": 20, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3835938, "exam_ops": 1526596, "pick": "empty", "val": [12, 10]}
+{"donor": "main157-23", "kind": "kin", "arm": "more", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 24, "learn_ops": 2584361, "exam_ops": 944392}
+{"donor": "main157-23", "kind": "kin", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1647564}
+{"donor": "main157-23", "kind": "kin", "arm": "only", "solved": 53.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1299292}
+{"donor": "main157-23", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 980287, "exam_ops": 1362913}
+{"donor": "main157-23", "kind": "kin", "arm": "carry", "solved": 52.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 12, "4": 7, "5": 0}, "size": 32, "learn_ops": 800286, "exam_ops": 1324298}
+{"donor": "main157-23", "kind": "kin", "arm": "drop", "solved": 69.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 9, "5": 0}, "size": 20, "learn_ops": 800286, "exam_ops": 938973}
+{"donor": "main157-23", "kind": "kin", "arm": "choose", "solved": 69.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 9, "5": 0}, "size": 20, "learn_ops": 2985092, "exam_ops": 938973, "pick": "drop", "val": [16, 32]}
+{"donor": "main157-23", "kind": "same", "arm": "more", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 21, "learn_ops": 2805387, "exam_ops": 1302629}
+{"donor": "main157-23", "kind": "same", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1661600}
+{"donor": "main157-23", "kind": "same", "arm": "only", "solved": 79.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 859998}
+{"donor": "main157-23", "kind": "same", "arm": "empty", "solved": 34.0, "of": 100, "levels": {"1": 19, "2": 15, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 998445, "exam_ops": 1438535}
+{"donor": "main157-23", "kind": "same", "arm": "carry", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 29, "learn_ops": 483323, "exam_ops": 968632}
+{"donor": "main157-23", "kind": "same", "arm": "drop", "solved": 76.0, "of": 100, "levels": {"1": 19, "2": 17, "3": 20, "4": 20, "5": 0}, "size": 22, "learn_ops": 483323, "exam_ops": 826395}
+{"donor": "main157-23", "kind": "same", "arm": "choose", "solved": 76.0, "of": 100, "levels": {"1": 19, "2": 17, "3": 20, "4": 20, "5": 0}, "size": 22, "learn_ops": 2619851, "exam_ops": 826395, "pick": "drop", "val": [18, 40]}
+{"donor": "main157-24", "kind": "foreign", "arm": "more", "solved": 36.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 0, "4": 0, "5": 0}, "size": 22, "learn_ops": 2855579, "exam_ops": 1404802}
+{"donor": "main157-24", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1644495}
+{"donor": "main157-24", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1998800}
+{"donor": "main157-24", "kind": "foreign", "arm": "empty", "solved": 33.0, "of": 100, "levels": {"1": 20, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 991629, "exam_ops": 1437717}
+{"donor": "main157-24", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199280, "exam_ops": 1997900}
+{"donor": "main157-24", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199280, "exam_ops": 1644495}
+{"donor": "main157-24", "kind": "foreign", "arm": "choose", "solved": 33.0, "of": 100, "levels": {"1": 20, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3744035, "exam_ops": 1437717, "pick": "empty", "val": [15, 10]}
+{"donor": "main157-24", "kind": "kin", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2531054, "exam_ops": 993250}
+{"donor": "main157-24", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653258}
+{"donor": "main157-24", "kind": "kin", "arm": "only", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1157048}
+{"donor": "main157-24", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992416, "exam_ops": 1302329}
+{"donor": "main157-24", "kind": "kin", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 32, "learn_ops": 739990, "exam_ops": 1120508}
+{"donor": "main157-24", "kind": "kin", "arm": "drop", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 20, "4": 4, "5": 0}, "size": 22, "learn_ops": 739990, "exam_ops": 966939}
+{"donor": "main157-24", "kind": "kin", "arm": "choose", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 20, "4": 4, "5": 0}, "size": 22, "learn_ops": 2845234, "exam_ops": 966939, "pick": "drop", "val": [20, 31]}
+{"donor": "main157-24", "kind": "same", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2489836, "exam_ops": 974323}
+{"donor": "main157-24", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1654730}
+{"donor": "main157-24", "kind": "same", "arm": "only", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 24, "learn_ops": 0, "exam_ops": 726768}
+{"donor": "main157-24", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 998606, "exam_ops": 1273820}
+{"donor": "main157-24", "kind": "same", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 31, "learn_ops": 467913, "exam_ops": 791541}
+{"donor": "main157-24", "kind": "same", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 28, "learn_ops": 467913, "exam_ops": 771843}
+{"donor": "main157-24", "kind": "same", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 28, "learn_ops": 2482799, "exam_ops": 771843, "pick": "drop", "val": [20, 40]}
+{"donor": "main157-25", "kind": "foreign", "arm": "more", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 24, "learn_ops": 2734216, "exam_ops": 1057444}
+{"donor": "main157-25", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1654624}
+{"donor": "main157-25", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 16, "learn_ops": 0, "exam_ops": 2000000}
+{"donor": "main157-25", "kind": "foreign", "arm": "empty", "solved": 24.0, "of": 100, "levels": {"1": 20, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995292, "exam_ops": 1595810}
+{"donor": "main157-25", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 16, "learn_ops": 1200000, "exam_ops": 2000000}
+{"donor": "main157-25", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1200000, "exam_ops": 1654624}
+{"donor": "main157-25", "kind": "foreign", "arm": "choose", "solved": 24.0, "of": 100, "levels": {"1": 20, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3798678, "exam_ops": 1595810, "pick": "empty", "val": [14, 10]}
+{"donor": "main157-25", "kind": "kin", "arm": "more", "solved": 48.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 8, "4": 0, "5": 0}, "size": 24, "learn_ops": 2844227, "exam_ops": 1214051}
+{"donor": "main157-25", "kind": "kin", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655889}
+{"donor": "main157-25", "kind": "kin", "arm": "only", "solved": 35.0, "of": 100, "levels": {"1": 20, "2": 14, "3": 1, "4": 0, "5": 0}, "size": 16, "learn_ops": 0, "exam_ops": 1377821}
+{"donor": "main157-25", "kind": "kin", "arm": "empty", "solved": 23.0, "of": 100, "levels": {"1": 20, "2": 3, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 987591, "exam_ops": 1584294}
+{"donor": "main157-25", "kind": "kin", "arm": "carry", "solved": 51.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 11, "4": 0, "5": 0}, "size": 24, "learn_ops": 753837, "exam_ops": 1107717}
+{"donor": "main157-25", "kind": "kin", "arm": "drop", "solved": 54.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 19, "learn_ops": 753837, "exam_ops": 1066466}
+{"donor": "main157-25", "kind": "kin", "arm": "choose", "solved": 54.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 19, "learn_ops": 3158913, "exam_ops": 1066466, "pick": "drop", "val": [10, 22]}
+{"donor": "main157-25", "kind": "same", "arm": "more", "solved": 64.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 4, "5": 0}, "size": 24, "learn_ops": 2571877, "exam_ops": 965818}
+{"donor": "main157-25", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1661783}
+{"donor": "main157-25", "kind": "same", "arm": "only", "solved": 30.0, "of": 100, "levels": {"1": 18, "2": 10, "3": 2, "4": 0, "5": 0}, "size": 16, "learn_ops": 0, "exam_ops": 1452051}
+{"donor": "main157-25", "kind": "same", "arm": "empty", "solved": 22.0, "of": 100, "levels": {"1": 19, "2": 3, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992077, "exam_ops": 1577606}
+{"donor": "main157-25", "kind": "same", "arm": "carry", "solved": 40.0, "of": 100, "levels": {"1": 18, "2": 10, "3": 12, "4": 0, "5": 0}, "size": 24, "learn_ops": 806800, "exam_ops": 1316355}
+{"donor": "main157-25", "kind": "same", "arm": "drop", "solved": 39.0, "of": 100, "levels": {"1": 18, "2": 10, "3": 11, "4": 0, "5": 0}, "size": 19, "learn_ops": 806800, "exam_ops": 1311387}
+{"donor": "main157-25", "kind": "same", "arm": "choose", "solved": 39.0, "of": 100, "levels": {"1": 18, "2": 10, "3": 11, "4": 0, "5": 0}, "size": 19, "learn_ops": 3158872, "exam_ops": 1311387, "pick": "drop", "val": [16, 20]}
+{"donor": "main157-26", "kind": "foreign", "arm": "more", "solved": 41.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 1, "4": 0, "5": 0}, "size": 24, "learn_ops": 2933472, "exam_ops": 1271109}
+{"donor": "main157-26", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1645956}
+{"donor": "main157-26", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999800}
+{"donor": "main157-26", "kind": "foreign", "arm": "empty", "solved": 18.0, "of": 100, "levels": {"1": 16, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 984475, "exam_ops": 1717179}
+{"donor": "main157-26", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199880, "exam_ops": 2000000}
+{"donor": "main157-26", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199880, "exam_ops": 1645956}
+{"donor": "main157-26", "kind": "foreign", "arm": "choose", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 3852824, "exam_ops": 1645956, "pick": "drop", "val": [9, 10]}
+{"donor": "main157-26", "kind": "kin", "arm": "more", "solved": 52.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 22, "learn_ops": 2542094, "exam_ops": 1098899}
+{"donor": "main157-26", "kind": "kin", "arm": "nothing", "solved": 27.0, "of": 100, "levels": {"1": 20, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1527619}
+{"donor": "main157-26", "kind": "kin", "arm": "only", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 1, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1281559}
+{"donor": "main157-26", "kind": "kin", "arm": "empty", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 2, "4": 0, "5": 0}, "size": 8, "learn_ops": 886731, "exam_ops": 1375854}
+{"donor": "main157-26", "kind": "kin", "arm": "carry", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 32, "learn_ops": 767681, "exam_ops": 1211743}
+{"donor": "main157-26", "kind": "kin", "arm": "drop", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 0, "5": 0}, "size": 20, "learn_ops": 767681, "exam_ops": 937292}
+{"donor": "main157-26", "kind": "kin", "arm": "choose", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 0, "5": 0}, "size": 20, "learn_ops": 2832547, "exam_ops": 937292, "pick": "drop", "val": [18, 29]}
+{"donor": "main157-26", "kind": "same", "arm": "more", "solved": 47.5, "of": 80, "levels": {"1": 18, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2647201, "exam_ops": 898234}
+{"donor": "main157-26", "kind": "same", "arm": "nothing", "solved": 30.0, "of": 80, "levels": {"1": 20, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1173427}
+{"donor": "main157-26", "kind": "same", "arm": "only", "solved": 100.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 277378}
+{"donor": "main157-26", "kind": "same", "arm": "empty", "solved": 33.75, "of": 80, "levels": {"1": 16, "2": 11, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 911016, "exam_ops": 1150876}
+{"donor": "main157-26", "kind": "same", "arm": "carry", "solved": 98.75, "of": 80, "levels": {"1": 19, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 224480, "exam_ops": 375530}
+{"donor": "main157-26", "kind": "same", "arm": "drop", "solved": 100.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 224480, "exam_ops": 239417}
+{"donor": "main157-26", "kind": "same", "arm": "choose", "solved": 100.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 2098420, "exam_ops": 239417, "pick": "drop", "val": [16, 50]}
+{"donor": "main157-27", "kind": "foreign", "arm": "more", "solved": 46.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 6, "4": 0, "5": 0}, "size": 22, "learn_ops": 2490818, "exam_ops": 1211145}
+{"donor": "main157-27", "kind": "foreign", "arm": "nothing", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1640127}
+{"donor": "main157-27", "kind": "foreign", "arm": "only", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1979816}
+{"donor": "main157-27", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 984534, "exam_ops": 1283818}
+{"donor": "main157-27", "kind": "foreign", "arm": "carry", "solved": 2.0, "of": 100, "levels": {"1": 2, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199640, "exam_ops": 1978796}
+{"donor": "main157-27", "kind": "foreign", "arm": "drop", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199640, "exam_ops": 1640127}
+{"donor": "main157-27", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3653376, "exam_ops": 1283818, "pick": "empty", "val": [20, 9]}
+{"donor": "main157-27", "kind": "kin", "arm": "more", "solved": 42.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 2, "4": 0, "5": 0}, "size": 24, "learn_ops": 2732995, "exam_ops": 1259285}
+{"donor": "main157-27", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655732}
+{"donor": "main157-27", "kind": "kin", "arm": "only", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1185556}
+{"donor": "main157-27", "kind": "kin", "arm": "empty", "solved": 24.0, "of": 100, "levels": {"1": 20, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 991231, "exam_ops": 1596434}
+{"donor": "main157-27", "kind": "kin", "arm": "carry", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 2, "5": 0}, "size": 32, "learn_ops": 691529, "exam_ops": 1241737}
+{"donor": "main157-27", "kind": "kin", "arm": "drop", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 20, "learn_ops": 691529, "exam_ops": 974095}
+{"donor": "main157-27", "kind": "kin", "arm": "choose", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 20, "learn_ops": 3009498, "exam_ops": 974095, "pick": "drop", "val": [11, 31]}
+{"donor": "main157-27", "kind": "same", "arm": "more", "solved": 31.0, "of": 100, "levels": {"1": 19, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 21, "learn_ops": 2984894, "exam_ops": 1464855}
+{"donor": "main157-27", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1654620}
+{"donor": "main157-27", "kind": "same", "arm": "only", "solved": 66.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 7, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1036548}
+{"donor": "main157-27", "kind": "same", "arm": "empty", "solved": 21.0, "of": 100, "levels": {"1": 14, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 985843, "exam_ops": 1723575}
+{"donor": "main157-27", "kind": "same", "arm": "carry", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 32, "learn_ops": 764179, "exam_ops": 1199920}
+{"donor": "main157-27", "kind": "same", "arm": "drop", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 23, "learn_ops": 764179, "exam_ops": 1025582}
+{"donor": "main157-27", "kind": "same", "arm": "choose", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 23, "learn_ops": 3146534, "exam_ops": 1025582, "pick": "drop", "val": [8, 33]}
+{"donor": "main157-28", "kind": "foreign", "arm": "more", "solved": 42.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 2, "4": 0, "5": 0}, "size": 23, "learn_ops": 2646742, "exam_ops": 1276452}
+{"donor": "main157-28", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653625}
+{"donor": "main157-28", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 16, "learn_ops": 0, "exam_ops": 1999500}
+{"donor": "main157-28", "kind": "foreign", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 20, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990928, "exam_ops": 1511877}
+{"donor": "main157-28", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 16, "learn_ops": 1199700, "exam_ops": 1999500}
+{"donor": "main157-28", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199700, "exam_ops": 1653625}
+{"donor": "main157-28", "kind": "foreign", "arm": "choose", "solved": 32.0, "of": 100, "levels": {"1": 20, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3799712, "exam_ops": 1511877, "pick": "empty", "val": [12, 10]}
+{"donor": "main157-28", "kind": "kin", "arm": "more", "solved": 54.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 24, "learn_ops": 2550008, "exam_ops": 1143287}
+{"donor": "main157-28", "kind": "kin", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1654737}
+{"donor": "main157-28", "kind": "kin", "arm": "only", "solved": 33.0, "of": 100, "levels": {"1": 20, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 16, "learn_ops": 0, "exam_ops": 1429029}
+{"donor": "main157-28", "kind": "kin", "arm": "empty", "solved": 35.0, "of": 100, "levels": {"1": 16, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986910, "exam_ops": 1315610}
+{"donor": "main157-28", "kind": "kin", "arm": "carry", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 24, "learn_ops": 816958, "exam_ops": 1133368}
+{"donor": "main157-28", "kind": "kin", "arm": "drop", "solved": 54.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 14, "learn_ops": 816958, "exam_ops": 1021154}
+{"donor": "main157-28", "kind": "kin", "arm": "choose", "solved": 54.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 14, "learn_ops": 3025940, "exam_ops": 1021154, "pick": "drop", "val": [17, 26]}
+{"donor": "main157-28", "kind": "same", "arm": "more", "solved": 48.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 8, "4": 0, "5": 0}, "size": 24, "learn_ops": 2593023, "exam_ops": 1179167}
+{"donor": "main157-28", "kind": "same", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1651934}
+{"donor": "main157-28", "kind": "same", "arm": "only", "solved": 35.0, "of": 100, "levels": {"1": 20, "2": 15, "3": 0, "4": 0, "5": 0}, "size": 16, "learn_ops": 0, "exam_ops": 1383009}
+{"donor": "main157-28", "kind": "same", "arm": "empty", "solved": 35.0, "of": 100, "levels": {"1": 20, "2": 15, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 999558, "exam_ops": 1432295}
+{"donor": "main157-28", "kind": "same", "arm": "carry", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 824620, "exam_ops": 1264393}
+{"donor": "main157-28", "kind": "same", "arm": "drop", "solved": 41.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 1, "4": 0, "5": 0}, "size": 20, "learn_ops": 824620, "exam_ops": 1246679}
+{"donor": "main157-28", "kind": "same", "arm": "choose", "solved": 41.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 1, "4": 0, "5": 0}, "size": 20, "learn_ops": 3134764, "exam_ops": 1246679, "pick": "drop", "val": [19, 21]}
+{"donor": "main157-29", "kind": "foreign", "arm": "more", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 24, "learn_ops": 2439608, "exam_ops": 1051898}
+{"donor": "main157-29", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655339}
+{"donor": "main157-29", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999700}
+{"donor": "main157-29", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 989207, "exam_ops": 1288757}
+{"donor": "main157-29", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1192121, "exam_ops": 1999700}
+{"donor": "main157-29", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 2, "learn_ops": 1192121, "exam_ops": 1706402}
+{"donor": "main157-29", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3678631, "exam_ops": 1288757, "pick": "empty", "val": [20, 9]}
+{"donor": "main157-29", "kind": "kin", "arm": "more", "solved": 63.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 3, "5": 0}, "size": 24, "learn_ops": 2494181, "exam_ops": 944991}
+{"donor": "main157-29", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656154}
+{"donor": "main157-29", "kind": "kin", "arm": "only", "solved": 56.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 17, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1227249}
+{"donor": "main157-29", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 993144, "exam_ops": 1259011}
+{"donor": "main157-29", "kind": "kin", "arm": "carry", "solved": 58.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 20, "4": 4, "5": 0}, "size": 32, "learn_ops": 770046, "exam_ops": 1225776}
+{"donor": "main157-29", "kind": "kin", "arm": "drop", "solved": 70.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 19, "learn_ops": 770046, "exam_ops": 877747}
+{"donor": "main157-29", "kind": "kin", "arm": "choose", "solved": 70.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 19, "learn_ops": 2831188, "exam_ops": 877747, "pick": "drop", "val": [20, 35]}
+{"donor": "main157-29", "kind": "same", "arm": "more", "solved": 29.0, "of": 100, "levels": {"1": 13, "2": 13, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 2676151, "exam_ops": 1479162}
+{"donor": "main157-29", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656673}
+{"donor": "main157-29", "kind": "same", "arm": "only", "solved": 75.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 17, "4": 19, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 960927}
+{"donor": "main157-29", "kind": "same", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 19, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 993241, "exam_ops": 1444367}
+{"donor": "main157-29", "kind": "same", "arm": "carry", "solved": 77.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 32, "learn_ops": 492996, "exam_ops": 895042}
+{"donor": "main157-29", "kind": "same", "arm": "drop", "solved": 82.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 23, "learn_ops": 492996, "exam_ops": 774569}
+{"donor": "main157-29", "kind": "same", "arm": "choose", "solved": 82.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 23, "learn_ops": 2664058, "exam_ops": 774569, "pick": "drop", "val": [17, 37]}
+{"donor": "main157-3", "kind": "foreign", "arm": "more", "solved": 49.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 2, "5": 0}, "size": 24, "learn_ops": 2393674, "exam_ops": 1135656}
+{"donor": "main157-3", "kind": "foreign", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655570}
+{"donor": "main157-3", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999300}
+{"donor": "main157-3", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1000532, "exam_ops": 1278715}
+{"donor": "main157-3", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199580, "exam_ops": 2000000}
+{"donor": "main157-3", "kind": "foreign", "arm": "drop", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199580, "exam_ops": 1655570}
+{"donor": "main157-3", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3661784, "exam_ops": 1278715, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-3", "kind": "kin", "arm": "more", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 24, "learn_ops": 2769261, "exam_ops": 1039561}
+{"donor": "main157-3", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1652668}
+{"donor": "main157-3", "kind": "kin", "arm": "only", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1227888}
+{"donor": "main157-3", "kind": "kin", "arm": "empty", "solved": 27.0, "of": 100, "levels": {"1": 18, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986911, "exam_ops": 1531635}
+{"donor": "main157-3", "kind": "kin", "arm": "carry", "solved": 48.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 8, "4": 0, "5": 0}, "size": 32, "learn_ops": 736768, "exam_ops": 1260187}
+{"donor": "main157-3", "kind": "kin", "arm": "drop", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 3, "5": 0}, "size": 23, "learn_ops": 736768, "exam_ops": 1133834}
+{"donor": "main157-3", "kind": "kin", "arm": "choose", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 3, "5": 0}, "size": 23, "learn_ops": 3073294, "exam_ops": 1133834, "pick": "drop", "val": [10, 31]}
+{"donor": "main157-3", "kind": "same", "arm": "more", "solved": 25.0, "of": 100, "levels": {"1": 12, "2": 10, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 2676898, "exam_ops": 1619194}
+{"donor": "main157-3", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1647076}
+{"donor": "main157-3", "kind": "same", "arm": "only", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1046854}
+{"donor": "main157-3", "kind": "same", "arm": "empty", "solved": 29.0, "of": 100, "levels": {"1": 18, "2": 11, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 987710, "exam_ops": 1505260}
+{"donor": "main157-3", "kind": "same", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 2, "5": 0}, "size": 32, "learn_ops": 628085, "exam_ops": 1084782}
+{"donor": "main157-3", "kind": "same", "arm": "drop", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 25, "learn_ops": 628085, "exam_ops": 1037685}
+{"donor": "main157-3", "kind": "same", "arm": "choose", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 5, "5": 0}, "size": 25, "learn_ops": 2862058, "exam_ops": 1037685, "pick": "drop", "val": [15, 31]}
+{"donor": "main157-30", "kind": "foreign", "arm": "more", "solved": 53.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 13, "4": 0, "5": 0}, "size": 23, "learn_ops": 2507707, "exam_ops": 1142002}
+{"donor": "main157-30", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1661033}
+{"donor": "main157-30", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 23, "learn_ops": 0, "exam_ops": 1999200}
+{"donor": "main157-30", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 988928, "exam_ops": 1290958}
+{"donor": "main157-30", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 23, "learn_ops": 1199520, "exam_ops": 1999900}
+{"donor": "main157-30", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199520, "exam_ops": 1661033}
+{"donor": "main157-30", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3655368, "exam_ops": 1290958, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-30", "kind": "kin", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 0, "5": 0}, "size": 21, "learn_ops": 2846194, "exam_ops": 1242859}
+{"donor": "main157-30", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1640316}
+{"donor": "main157-30", "kind": "kin", "arm": "only", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 1, "4": 0, "5": 0}, "size": 23, "learn_ops": 0, "exam_ops": 1311347}
+{"donor": "main157-30", "kind": "kin", "arm": "empty", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986846, "exam_ops": 1667497}
+{"donor": "main157-30", "kind": "kin", "arm": "carry", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 31, "learn_ops": 773737, "exam_ops": 1219595}
+{"donor": "main157-30", "kind": "kin", "arm": "drop", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 20, "learn_ops": 773737, "exam_ops": 1140616}
+{"donor": "main157-30", "kind": "kin", "arm": "choose", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 20, "learn_ops": 3211505, "exam_ops": 1140616, "pick": "drop", "val": [7, 24]}
+{"donor": "main157-30", "kind": "same", "arm": "more", "solved": 48.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 10, "4": 0, "5": 0}, "size": 24, "learn_ops": 2575874, "exam_ops": 1177738}
+{"donor": "main157-30", "kind": "same", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1650807}
+{"donor": "main157-30", "kind": "same", "arm": "only", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 0, "4": 0, "5": 0}, "size": 23, "learn_ops": 0, "exam_ops": 1328412}
+{"donor": "main157-30", "kind": "same", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 19, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 993108, "exam_ops": 1437009}
+{"donor": "main157-30", "kind": "same", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 31, "learn_ops": 802183, "exam_ops": 1180184}
+{"donor": "main157-30", "kind": "same", "arm": "drop", "solved": 57.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 18, "learn_ops": 802183, "exam_ops": 1055060}
+{"donor": "main157-30", "kind": "same", "arm": "choose", "solved": 57.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 18, "learn_ops": 3094750, "exam_ops": 1055060, "pick": "drop", "val": [13, 26]}
+{"donor": "main157-31", "kind": "foreign", "arm": "more", "solved": 67.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 8, "5": 0}, "size": 24, "learn_ops": 2430169, "exam_ops": 934274}
+{"donor": "main157-31", "kind": "foreign", "arm": "nothing", "solved": 25.0, "of": 100, "levels": {"1": 19, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1602650}
+{"donor": "main157-31", "kind": "foreign", "arm": "only", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1988305}
+{"donor": "main157-31", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986708, "exam_ops": 1292429}
+{"donor": "main157-31", "kind": "foreign", "arm": "carry", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1185797, "exam_ops": 1990327}
+{"donor": "main157-31", "kind": "foreign", "arm": "drop", "solved": 25.0, "of": 100, "levels": {"1": 19, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1185797, "exam_ops": 1602650}
+{"donor": "main157-31", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3627736, "exam_ops": 1292429, "pick": "empty", "val": [20, 13]}
+{"donor": "main157-31", "kind": "kin", "arm": "more", "solved": 27.0, "of": 100, "levels": {"1": 14, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 19, "learn_ops": 2752127, "exam_ops": 1507447}
+{"donor": "main157-31", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656285}
+{"donor": "main157-31", "kind": "kin", "arm": "only", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1309157}
+{"donor": "main157-31", "kind": "kin", "arm": "empty", "solved": 34.0, "of": 100, "levels": {"1": 20, "2": 14, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994446, "exam_ops": 1418034}
+{"donor": "main157-31", "kind": "kin", "arm": "carry", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 28, "learn_ops": 772922, "exam_ops": 1284352}
+{"donor": "main157-31", "kind": "kin", "arm": "drop", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 16, "learn_ops": 772922, "exam_ops": 1102885}
+{"donor": "main157-31", "kind": "kin", "arm": "choose", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 16, "learn_ops": 2994435, "exam_ops": 1102885, "pick": "drop", "val": [17, 27]}
+{"donor": "main157-31", "kind": "same", "arm": "more", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2846859, "exam_ops": 1271940}
+{"donor": "main157-31", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653969}
+{"donor": "main157-31", "kind": "same", "arm": "only", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1087018}
+{"donor": "main157-31", "kind": "same", "arm": "empty", "solved": 19.0, "of": 100, "levels": {"1": 18, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 996044, "exam_ops": 1648845}
+{"donor": "main157-31", "kind": "same", "arm": "carry", "solved": 61.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 5, "5": 0}, "size": 32, "learn_ops": 625033, "exam_ops": 1176391}
+{"donor": "main157-31", "kind": "same", "arm": "drop", "solved": 66.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 7, "5": 0}, "size": 24, "learn_ops": 625033, "exam_ops": 1046412}
+{"donor": "main157-31", "kind": "same", "arm": "choose", "solved": 66.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 7, "5": 0}, "size": 24, "learn_ops": 2909695, "exam_ops": 1046412, "pick": "drop", "val": [12, 33]}
+{"donor": "main157-32", "kind": "foreign", "arm": "more", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 14, "5": 0}, "size": 24, "learn_ops": 2337383, "exam_ops": 896241}
+{"donor": "main157-32", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1661065}
+{"donor": "main157-32", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999800}
+{"donor": "main157-32", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 997787, "exam_ops": 1296510}
+{"donor": "main157-32", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199880, "exam_ops": 1998900}
+{"donor": "main157-32", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199880, "exam_ops": 1661065}
+{"donor": "main157-32", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3681535, "exam_ops": 1296510, "pick": "empty", "val": [20, 9]}
+{"donor": "main157-32", "kind": "kin", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 4, "4": 0, "5": 0}, "size": 24, "learn_ops": 2867153, "exam_ops": 1276054}
+{"donor": "main157-32", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1665110}
+{"donor": "main157-32", "kind": "kin", "arm": "only", "solved": 49.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 9, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1293527}
+{"donor": "main157-32", "kind": "kin", "arm": "empty", "solved": 16.0, "of": 100, "levels": {"1": 16, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986382, "exam_ops": 1751592}
+{"donor": "main157-32", "kind": "kin", "arm": "carry", "solved": 51.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 11, "4": 0, "5": 0}, "size": 26, "learn_ops": 833524, "exam_ops": 1278444}
+{"donor": "main157-32", "kind": "kin", "arm": "drop", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 13, "learn_ops": 833524, "exam_ops": 893587}
+{"donor": "main157-32", "kind": "kin", "arm": "choose", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 13, "learn_ops": 3219598, "exam_ops": 893587, "pick": "drop", "val": [3, 30]}
+{"donor": "main157-32", "kind": "same", "arm": "more", "solved": 49.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 10, "4": 0, "5": 0}, "size": 24, "learn_ops": 2642197, "exam_ops": 1230920}
+{"donor": "main157-32", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1663975}
+{"donor": "main157-32", "kind": "same", "arm": "only", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 24, "learn_ops": 0, "exam_ops": 827206}
+{"donor": "main157-32", "kind": "same", "arm": "empty", "solved": 33.0, "of": 100, "levels": {"1": 20, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995778, "exam_ops": 1477582}
+{"donor": "main157-32", "kind": "same", "arm": "carry", "solved": 82.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 29, "learn_ops": 478103, "exam_ops": 845155}
+{"donor": "main157-32", "kind": "same", "arm": "drop", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 24, "learn_ops": 478103, "exam_ops": 705944}
+{"donor": "main157-32", "kind": "same", "arm": "choose", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 24, "learn_ops": 2575409, "exam_ops": 705944, "pick": "drop", "val": [17, 41]}
+{"donor": "main157-33", "kind": "foreign", "arm": "more", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 0, "4": 0, "5": 0}, "size": 22, "learn_ops": 2798738, "exam_ops": 1308977}
+{"donor": "main157-33", "kind": "foreign", "arm": "nothing", "solved": 23.0, "of": 100, "levels": {"1": 20, "2": 3, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1609661}
+{"donor": "main157-33", "kind": "foreign", "arm": "only", "solved": 3.0, "of": 100, "levels": {"1": 3, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1976990}
+{"donor": "main157-33", "kind": "foreign", "arm": "empty", "solved": 22.0, "of": 100, "levels": {"1": 18, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 971479, "exam_ops": 1590522}
+{"donor": "main157-33", "kind": "foreign", "arm": "carry", "solved": 3.0, "of": 100, "levels": {"1": 3, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1182355, "exam_ops": 1978859}
+{"donor": "main157-33", "kind": "foreign", "arm": "drop", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 1, "learn_ops": 1182355, "exam_ops": 1662659}
+{"donor": "main157-33", "kind": "foreign", "arm": "choose", "solved": 22.0, "of": 100, "levels": {"1": 18, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3758914, "exam_ops": 1590522, "pick": "empty", "val": [11, 7]}
+{"donor": "main157-33", "kind": "kin", "arm": "more", "solved": 36.0, "of": 100, "levels": {"1": 13, "2": 11, "3": 6, "4": 6, "5": 0}, "size": 24, "learn_ops": 2715021, "exam_ops": 1350672}
+{"donor": "main157-33", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1663878}
+{"donor": "main157-33", "kind": "kin", "arm": "only", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1089654}
+{"donor": "main157-33", "kind": "kin", "arm": "empty", "solved": 31.0, "of": 100, "levels": {"1": 18, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1001325, "exam_ops": 1476237}
+{"donor": "main157-33", "kind": "kin", "arm": "carry", "solved": 68.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 8, "5": 0}, "size": 32, "learn_ops": 657871, "exam_ops": 1003356}
+{"donor": "main157-33", "kind": "kin", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 22, "learn_ops": 657871, "exam_ops": 796711}
+{"donor": "main157-33", "kind": "kin", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 22, "learn_ops": 2803779, "exam_ops": 796711, "pick": "drop", "val": [15, 40]}
+{"donor": "main157-33", "kind": "same", "arm": "more", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 0, "5": 0}, "size": 24, "learn_ops": 2487740, "exam_ops": 1043047}
+{"donor": "main157-33", "kind": "same", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1647121}
+{"donor": "main157-33", "kind": "same", "arm": "only", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 817640}
+{"donor": "main157-33", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 993501, "exam_ops": 1280872}
+{"donor": "main157-33", "kind": "same", "arm": "carry", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 32, "learn_ops": 511027, "exam_ops": 936439}
+{"donor": "main157-33", "kind": "same", "arm": "drop", "solved": 76.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 25, "learn_ops": 511027, "exam_ops": 850608}
+{"donor": "main157-33", "kind": "same", "arm": "choose", "solved": 76.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 25, "learn_ops": 2573051, "exam_ops": 850608, "pick": "drop", "val": [19, 36]}
+{"donor": "main157-34", "kind": "foreign", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2546772, "exam_ops": 981417}
+{"donor": "main157-34", "kind": "foreign", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1641038}
+{"donor": "main157-34", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999300}
+{"donor": "main157-34", "kind": "foreign", "arm": "empty", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986458, "exam_ops": 1392816}
+{"donor": "main157-34", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199580, "exam_ops": 1999800}
+{"donor": "main157-34", "kind": "foreign", "arm": "drop", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199580, "exam_ops": 1641038}
+{"donor": "main157-34", "kind": "foreign", "arm": "choose", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3706871, "exam_ops": 1392816, "pick": "empty", "val": [18, 10]}
+{"donor": "main157-34", "kind": "kin", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 2839180, "exam_ops": 1257205}
+{"donor": "main157-34", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1665532}
+{"donor": "main157-34", "kind": "kin", "arm": "only", "solved": 58.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1085204}
+{"donor": "main157-34", "kind": "kin", "arm": "empty", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994199, "exam_ops": 1658982}
+{"donor": "main157-34", "kind": "kin", "arm": "carry", "solved": 71.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 20, "4": 13, "5": 0}, "size": 32, "learn_ops": 661818, "exam_ops": 998064}
+{"donor": "main157-34", "kind": "kin", "arm": "drop", "solved": 71.0, "of": 100, "levels": {"1": 18, "2": 14, "3": 20, "4": 19, "5": 0}, "size": 21, "learn_ops": 661818, "exam_ops": 876798}
+{"donor": "main157-34", "kind": "kin", "arm": "choose", "solved": 71.0, "of": 100, "levels": {"1": 18, "2": 14, "3": 20, "4": 19, "5": 0}, "size": 21, "learn_ops": 3048479, "exam_ops": 876798, "pick": "drop", "val": [10, 32]}
+{"donor": "main157-34", "kind": "same", "arm": "more", "solved": 46.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 6, "4": 0, "5": 0}, "size": 24, "learn_ops": 2736882, "exam_ops": 1210105}
+{"donor": "main157-34", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1657748}
+{"donor": "main157-34", "kind": "same", "arm": "only", "solved": 61.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 6, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1017863}
+{"donor": "main157-34", "kind": "same", "arm": "empty", "solved": 27.0, "of": 100, "levels": {"1": 18, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 997745, "exam_ops": 1523658}
+{"donor": "main157-34", "kind": "same", "arm": "carry", "solved": 75.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 583004, "exam_ops": 939319}
+{"donor": "main157-34", "kind": "same", "arm": "drop", "solved": 75.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 28, "learn_ops": 583004, "exam_ops": 862888}
+{"donor": "main157-34", "kind": "same", "arm": "choose", "solved": 75.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 28, "learn_ops": 2808316, "exam_ops": 862888, "pick": "drop", "val": [14, 37]}
+{"donor": "main157-35", "kind": "foreign", "arm": "more", "solved": 35.0, "of": 100, "levels": {"1": 17, "2": 18, "3": 0, "4": 0, "5": 0}, "size": 19, "learn_ops": 3058424, "exam_ops": 1334470}
+{"donor": "main157-35", "kind": "foreign", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1657980}
+{"donor": "main157-35", "kind": "foreign", "arm": "only", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1970329}
+{"donor": "main157-35", "kind": "foreign", "arm": "empty", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 998412, "exam_ops": 1695281}
+{"donor": "main157-35", "kind": "foreign", "arm": "carry", "solved": 1.0, "of": 100, "levels": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199760, "exam_ops": 1959711}
+{"donor": "main157-35", "kind": "foreign", "arm": "drop", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199760, "exam_ops": 1657980}
+{"donor": "main157-35", "kind": "foreign", "arm": "choose", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 3887992, "exam_ops": 1657980, "pick": "drop", "val": [8, 9]}
+{"donor": "main157-35", "kind": "kin", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 4, "4": 0, "5": 0}, "size": 24, "learn_ops": 2847679, "exam_ops": 1279203}
+{"donor": "main157-35", "kind": "kin", "arm": "nothing", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1650644}
+{"donor": "main157-35", "kind": "kin", "arm": "only", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1217310}
+{"donor": "main157-35", "kind": "kin", "arm": "empty", "solved": 26.0, "of": 100, "levels": {"1": 20, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 974302, "exam_ops": 1594380}
+{"donor": "main157-35", "kind": "kin", "arm": "carry", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 32, "learn_ops": 712722, "exam_ops": 1282793}
+{"donor": "main157-35", "kind": "kin", "arm": "drop", "solved": 46.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 11, "4": 0, "5": 0}, "size": 22, "learn_ops": 712722, "exam_ops": 1276399}
+{"donor": "main157-35", "kind": "kin", "arm": "choose", "solved": 46.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 11, "4": 0, "5": 0}, "size": 22, "learn_ops": 3028296, "exam_ops": 1276399, "pick": "drop", "val": [13, 29]}
+{"donor": "main157-35", "kind": "same", "arm": "more", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 24, "learn_ops": 2517637, "exam_ops": 1115093}
+{"donor": "main157-35", "kind": "same", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656196}
+{"donor": "main157-35", "kind": "same", "arm": "only", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1106505}
+{"donor": "main157-35", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992927, "exam_ops": 1276317}
+{"donor": "main157-35", "kind": "same", "arm": "carry", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 32, "learn_ops": 682039, "exam_ops": 1100566}
+{"donor": "main157-35", "kind": "same", "arm": "drop", "solved": 58.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 682039, "exam_ops": 1058788}
+{"donor": "main157-35", "kind": "same", "arm": "choose", "solved": 58.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2897499, "exam_ops": 1058788, "pick": "drop", "val": [20, 29]}
+{"donor": "main157-36", "kind": "foreign", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 5, "4": 0, "5": 0}, "size": 24, "learn_ops": 2874241, "exam_ops": 1337293}
+{"donor": "main157-36", "kind": "foreign", "arm": "nothing", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1640500}
+{"donor": "main157-36", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1998900}
+{"donor": "main157-36", "kind": "foreign", "arm": "empty", "solved": 22.0, "of": 100, "levels": {"1": 20, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990069, "exam_ops": 1642057}
+{"donor": "main157-36", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1189203, "exam_ops": 1999600}
+{"donor": "main157-36", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 1, "learn_ops": 1189203, "exam_ops": 1660830}
+{"donor": "main157-36", "kind": "foreign", "arm": "choose", "solved": 22.0, "of": 100, "levels": {"1": 20, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3822674, "exam_ops": 1642057, "pick": "empty", "val": [10, 10]}
+{"donor": "main157-36", "kind": "kin", "arm": "more", "solved": 25.0, "of": 100, "levels": {"1": 13, "2": 10, "3": 2, "4": 0, "5": 0}, "size": 18, "learn_ops": 2774291, "exam_ops": 1557618}
+{"donor": "main157-36", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653992}
+{"donor": "main157-36", "kind": "kin", "arm": "only", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 3, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1199716}
+{"donor": "main157-36", "kind": "kin", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 20, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 996292, "exam_ops": 1477981}
+{"donor": "main157-36", "kind": "kin", "arm": "carry", "solved": 51.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 10, "4": 4, "5": 0}, "size": 32, "learn_ops": 633848, "exam_ops": 1290399}
+{"donor": "main157-36", "kind": "kin", "arm": "drop", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 15, "5": 0}, "size": 24, "learn_ops": 633848, "exam_ops": 1017860}
+{"donor": "main157-36", "kind": "kin", "arm": "choose", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 15, "5": 0}, "size": 24, "learn_ops": 2855936, "exam_ops": 1017860, "pick": "drop", "val": [14, 36]}
+{"donor": "main157-36", "kind": "same", "arm": "more", "solved": 30.0, "of": 100, "levels": {"1": 13, "2": 8, "3": 7, "4": 2, "5": 0}, "size": 22, "learn_ops": 2782322, "exam_ops": 1444628}
+{"donor": "main157-36", "kind": "same", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1654127}
+{"donor": "main157-36", "kind": "same", "arm": "only", "solved": 79.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 13, "4": 20, "5": 6}, "size": 24, "learn_ops": 0, "exam_ops": 828848}
+{"donor": "main157-36", "kind": "same", "arm": "empty", "solved": 26.0, "of": 100, "levels": {"1": 17, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 989639, "exam_ops": 1550417}
+{"donor": "main157-36", "kind": "same", "arm": "carry", "solved": 73.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 13, "4": 20, "5": 0}, "size": 32, "learn_ops": 492148, "exam_ops": 914123}
+{"donor": "main157-36", "kind": "same", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 20, "5": 5}, "size": 24, "learn_ops": 492148, "exam_ops": 788977}
+{"donor": "main157-36", "kind": "same", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 20, "5": 5}, "size": 24, "learn_ops": 2655006, "exam_ops": 788977, "pick": "drop", "val": [14, 37]}
+{"donor": "main157-37", "kind": "foreign", "arm": "more", "solved": 66.66666666666667, "of": 60, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2797149, "exam_ops": 505459}
+{"donor": "main157-37", "kind": "foreign", "arm": "nothing", "solved": 33.333333333333336, "of": 60, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 857415}
+{"donor": "main157-37", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 60, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1199880}
+{"donor": "main157-37", "kind": "foreign", "arm": "empty", "solved": 31.666666666666668, "of": 60, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 987005, "exam_ops": 885860}
+{"donor": "main157-37", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 60, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199880, "exam_ops": 1198860}
+{"donor": "main157-37", "kind": "foreign", "arm": "drop", "solved": 33.333333333333336, "of": 60, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199880, "exam_ops": 857415}
+{"donor": "main157-37", "kind": "foreign", "arm": "choose", "solved": 33.333333333333336, "of": 60, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 3830112, "exam_ops": 857415, "pick": "drop", "val": [9, 10]}
+{"donor": "main157-37", "kind": "kin", "arm": "more", "solved": 33.0, "of": 100, "levels": {"1": 10, "2": 14, "3": 9, "4": 0, "5": 0}, "size": 21, "learn_ops": 2899176, "exam_ops": 1448967}
+{"donor": "main157-37", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1660506}
+{"donor": "main157-37", "kind": "kin", "arm": "only", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1386850}
+{"donor": "main157-37", "kind": "kin", "arm": "empty", "solved": 20.0, "of": 100, "levels": {"1": 14, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 993104, "exam_ops": 1699378}
+{"donor": "main157-37", "kind": "kin", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 32, "learn_ops": 714428, "exam_ops": 1355500}
+{"donor": "main157-37", "kind": "kin", "arm": "drop", "solved": 64.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 4, "5": 0}, "size": 21, "learn_ops": 714428, "exam_ops": 991030}
+{"donor": "main157-37", "kind": "kin", "arm": "choose", "solved": 64.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 4, "5": 0}, "size": 21, "learn_ops": 3019147, "exam_ops": 991030, "pick": "drop", "val": [9, 35]}
+{"donor": "main157-37", "kind": "same", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 2490753, "exam_ops": 1289225}
+{"donor": "main157-37", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1663871}
+{"donor": "main157-37", "kind": "same", "arm": "only", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 17, "5": 1}, "size": 24, "learn_ops": 0, "exam_ops": 904204}
+{"donor": "main157-37", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 997599, "exam_ops": 1293504}
+{"donor": "main157-37", "kind": "same", "arm": "carry", "solved": 73.0, "of": 100, "levels": {"1": 16, "2": 19, "3": 20, "4": 18, "5": 0}, "size": 32, "learn_ops": 532676, "exam_ops": 1082808}
+{"donor": "main157-37", "kind": "same", "arm": "drop", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 26, "learn_ops": 532676, "exam_ops": 856861}
+{"donor": "main157-37", "kind": "same", "arm": "choose", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 26, "learn_ops": 2528413, "exam_ops": 856861, "pick": "drop", "val": [20, 40]}
+{"donor": "main157-38", "kind": "foreign", "arm": "more", "solved": 54.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 24, "learn_ops": 2699549, "exam_ops": 1095999}
+{"donor": "main157-38", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1659027}
+{"donor": "main157-38", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 2000000}
+{"donor": "main157-38", "kind": "foreign", "arm": "empty", "solved": 27.0, "of": 100, "levels": {"1": 20, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 998491, "exam_ops": 1534569}
+{"donor": "main157-38", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1200000, "exam_ops": 2000000}
+{"donor": "main157-38", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1200000, "exam_ops": 1659027}
+{"donor": "main157-38", "kind": "foreign", "arm": "choose", "solved": 27.0, "of": 100, "levels": {"1": 20, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3804754, "exam_ops": 1534569, "pick": "empty", "val": [13, 9]}
+{"donor": "main157-38", "kind": "kin", "arm": "more", "solved": 63.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 4, "5": 0}, "size": 24, "learn_ops": 2509314, "exam_ops": 944403}
+{"donor": "main157-38", "kind": "kin", "arm": "nothing", "solved": 22.0, "of": 100, "levels": {"1": 20, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1628073}
+{"donor": "main157-38", "kind": "kin", "arm": "only", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1317629}
+{"donor": "main157-38", "kind": "kin", "arm": "empty", "solved": 38.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 955178, "exam_ops": 1377532}
+{"donor": "main157-38", "kind": "kin", "arm": "carry", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 4, "5": 0}, "size": 31, "learn_ops": 757979, "exam_ops": 1340511}
+{"donor": "main157-38", "kind": "kin", "arm": "drop", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 14, "5": 0}, "size": 21, "learn_ops": 757979, "exam_ops": 842074}
+{"donor": "main157-38", "kind": "kin", "arm": "choose", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 14, "5": 0}, "size": 21, "learn_ops": 2783141, "exam_ops": 842074, "pick": "drop", "val": [20, 36]}
+{"donor": "main157-38", "kind": "same", "arm": "more", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 24, "learn_ops": 2425494, "exam_ops": 1188406}
+{"donor": "main157-38", "kind": "same", "arm": "nothing", "solved": 23.0, "of": 100, "levels": {"1": 20, "2": 3, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1620590}
+{"donor": "main157-38", "kind": "same", "arm": "only", "solved": 85.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 5}, "size": 24, "learn_ops": 0, "exam_ops": 776828}
+{"donor": "main157-38", "kind": "same", "arm": "empty", "solved": 42.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 2, "4": 0, "5": 0}, "size": 8, "learn_ops": 969155, "exam_ops": 1273946}
+{"donor": "main157-38", "kind": "same", "arm": "carry", "solved": 85.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 5}, "size": 32, "learn_ops": 445147, "exam_ops": 957113}
+{"donor": "main157-38", "kind": "same", "arm": "drop", "solved": 85.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 5}, "size": 29, "learn_ops": 445147, "exam_ops": 824622}
+{"donor": "main157-38", "kind": "same", "arm": "choose", "solved": 85.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 5}, "size": 29, "learn_ops": 2516045, "exam_ops": 824622, "pick": "drop", "val": [20, 42]}
+{"donor": "main157-39", "kind": "foreign", "arm": "more", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2339852, "exam_ops": 961257}
+{"donor": "main157-39", "kind": "foreign", "arm": "nothing", "solved": 37.0, "of": 100, "levels": {"1": 20, "2": 17, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1394341}
+{"donor": "main157-39", "kind": "foreign", "arm": "only", "solved": 11.0, "of": 100, "levels": {"1": 11, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1884949}
+{"donor": "main157-39", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 857543, "exam_ops": 1277938}
+{"donor": "main157-39", "kind": "foreign", "arm": "carry", "solved": 16.0, "of": 100, "levels": {"1": 15, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 28, "learn_ops": 1172040, "exam_ops": 1812395}
+{"donor": "main157-39", "kind": "foreign", "arm": "drop", "solved": 24.0, "of": 100, "levels": {"1": 18, "2": 6, "3": 0, "4": 0, "5": 0}, "size": 5, "learn_ops": 1172040, "exam_ops": 1557319}
+{"donor": "main157-39", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3468835, "exam_ops": 1277938, "pick": "empty", "val": [20, 11]}
+{"donor": "main157-39", "kind": "kin", "arm": "more", "solved": 52.0, "of": 100, "levels": {"1": 12, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2577844, "exam_ops": 1100692}
+{"donor": "main157-39", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653767}
+{"donor": "main157-39", "kind": "kin", "arm": "only", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 14, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 983984}
+{"donor": "main157-39", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 991417, "exam_ops": 1288804}
+{"donor": "main157-39", "kind": "kin", "arm": "carry", "solved": 65.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 9, "5": 0}, "size": 32, "learn_ops": 642096, "exam_ops": 1140493}
+{"donor": "main157-39", "kind": "kin", "arm": "drop", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 23, "learn_ops": 642096, "exam_ops": 953585}
+{"donor": "main157-39", "kind": "kin", "arm": "choose", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 23, "learn_ops": 2721930, "exam_ops": 953585, "pick": "drop", "val": [20, 36]}
+{"donor": "main157-39", "kind": "same", "arm": "more", "solved": 53.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 9, "4": 4, "5": 0}, "size": 24, "learn_ops": 2455635, "exam_ops": 1112718}
+{"donor": "main157-39", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655173}
+{"donor": "main157-39", "kind": "same", "arm": "only", "solved": 73.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 13, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 848767}
+{"donor": "main157-39", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994248, "exam_ops": 1283746}
+{"donor": "main157-39", "kind": "same", "arm": "carry", "solved": 69.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 10, "5": 0}, "size": 30, "learn_ops": 453062, "exam_ops": 959237}
+{"donor": "main157-39", "kind": "same", "arm": "drop", "solved": 72.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 24, "learn_ops": 453062, "exam_ops": 896627}
+{"donor": "main157-39", "kind": "same", "arm": "choose", "solved": 72.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 24, "learn_ops": 2551770, "exam_ops": 896627, "pick": "drop", "val": [20, 35]}
+{"donor": "main157-4", "kind": "foreign", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 3, "4": 0, "5": 0}, "size": 23, "learn_ops": 2704878, "exam_ops": 1235840}
+{"donor": "main157-4", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653804}
+{"donor": "main157-4", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1997900}
+{"donor": "main157-4", "kind": "foreign", "arm": "empty", "solved": 24.0, "of": 100, "levels": {"1": 19, "2": 5, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992902, "exam_ops": 1588762}
+{"donor": "main157-4", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1198740, "exam_ops": 1999100}
+{"donor": "main157-4", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1198740, "exam_ops": 1653804}
+{"donor": "main157-4", "kind": "foreign", "arm": "choose", "solved": 24.0, "of": 100, "levels": {"1": 19, "2": 5, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3838786, "exam_ops": 1588762, "pick": "empty", "val": [12, 10]}
+{"donor": "main157-4", "kind": "kin", "arm": "more", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 2439135, "exam_ops": 1109476}
+{"donor": "main157-4", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656516}
+{"donor": "main157-4", "kind": "kin", "arm": "only", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1160701}
+{"donor": "main157-4", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992718, "exam_ops": 1271720}
+{"donor": "main157-4", "kind": "kin", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 680192, "exam_ops": 925508}
+{"donor": "main157-4", "kind": "kin", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 21, "learn_ops": 680192, "exam_ops": 623488}
+{"donor": "main157-4", "kind": "kin", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 21, "learn_ops": 2657459, "exam_ops": 623488, "pick": "drop", "val": [20, 40]}
+{"donor": "main157-4", "kind": "same", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2461598, "exam_ops": 952150}
+{"donor": "main157-4", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1659636}
+{"donor": "main157-4", "kind": "same", "arm": "only", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 702850}
+{"donor": "main157-4", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1001263, "exam_ops": 1291266}
+{"donor": "main157-4", "kind": "same", "arm": "carry", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 29, "learn_ops": 388797, "exam_ops": 793027}
+{"donor": "main157-4", "kind": "same", "arm": "drop", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 24, "learn_ops": 388797, "exam_ops": 718185}
+{"donor": "main157-4", "kind": "same", "arm": "choose", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 24, "learn_ops": 2372281, "exam_ops": 718185, "pick": "drop", "val": [20, 40]}
+{"donor": "main157-40", "kind": "foreign", "arm": "more", "solved": 49.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 23, "learn_ops": 2757537, "exam_ops": 1210477}
+{"donor": "main157-40", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653982}
+{"donor": "main157-40", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999900}
+{"donor": "main157-40", "kind": "foreign", "arm": "empty", "solved": 32.0, "of": 100, "levels": {"1": 18, "2": 14, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 987955, "exam_ops": 1527532}
+{"donor": "main157-40", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199940, "exam_ops": 1998600}
+{"donor": "main157-40", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199940, "exam_ops": 1653982}
+{"donor": "main157-40", "kind": "foreign", "arm": "choose", "solved": 32.0, "of": 100, "levels": {"1": 18, "2": 14, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3751820, "exam_ops": 1527532, "pick": "empty", "val": [18, 10]}
+{"donor": "main157-40", "kind": "kin", "arm": "more", "solved": 42.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 2713773, "exam_ops": 1297838}
+{"donor": "main157-40", "kind": "kin", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1658085}
+{"donor": "main157-40", "kind": "kin", "arm": "only", "solved": 42.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 4, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1381768}
+{"donor": "main157-40", "kind": "kin", "arm": "empty", "solved": 28.0, "of": 100, "levels": {"1": 19, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995839, "exam_ops": 1517204}
+{"donor": "main157-40", "kind": "kin", "arm": "carry", "solved": 42.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 4, "4": 0, "5": 0}, "size": 32, "learn_ops": 750367, "exam_ops": 1461568}
+{"donor": "main157-40", "kind": "kin", "arm": "drop", "solved": 44.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 19, "learn_ops": 750367, "exam_ops": 1276324}
+{"donor": "main157-40", "kind": "kin", "arm": "choose", "solved": 44.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 19, "learn_ops": 3115428, "exam_ops": 1276324, "pick": "drop", "val": [10, 25]}
+{"donor": "main157-40", "kind": "same", "arm": "more", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 24, "learn_ops": 2524971, "exam_ops": 1199565}
+{"donor": "main157-40", "kind": "same", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1658099}
+{"donor": "main157-40", "kind": "same", "arm": "only", "solved": 61.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1179573}
+{"donor": "main157-40", "kind": "same", "arm": "empty", "solved": 34.0, "of": 100, "levels": {"1": 20, "2": 14, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986453, "exam_ops": 1421525}
+{"donor": "main157-40", "kind": "same", "arm": "carry", "solved": 64.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 7, "5": 0}, "size": 32, "learn_ops": 686264, "exam_ops": 1164606}
+{"donor": "main157-40", "kind": "same", "arm": "drop", "solved": 71.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 23, "learn_ops": 686264, "exam_ops": 1014620}
+{"donor": "main157-40", "kind": "same", "arm": "choose", "solved": 71.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 23, "learn_ops": 2801632, "exam_ops": 1014620, "pick": "drop", "val": [18, 36]}
+{"donor": "main157-41", "kind": "foreign", "arm": "more", "solved": 39.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 2806552, "exam_ops": 1318410}
+{"donor": "main157-41", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1656977}
+{"donor": "main157-41", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999900}
+{"donor": "main157-41", "kind": "foreign", "arm": "empty", "solved": 21.0, "of": 100, "levels": {"1": 19, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994830, "exam_ops": 1623939}
+{"donor": "main157-41", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199940, "exam_ops": 1998800}
+{"donor": "main157-41", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199940, "exam_ops": 1656977}
+{"donor": "main157-41", "kind": "foreign", "arm": "choose", "solved": 21.0, "of": 100, "levels": {"1": 19, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3870217, "exam_ops": 1623939, "pick": "empty", "val": [10, 9]}
+{"donor": "main157-41", "kind": "kin", "arm": "more", "solved": 66.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 20, "4": 13, "5": 0}, "size": 24, "learn_ops": 2138589, "exam_ops": 913801}
+{"donor": "main157-41", "kind": "kin", "arm": "nothing", "solved": 26.0, "of": 100, "levels": {"1": 19, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1517594}
+{"donor": "main157-41", "kind": "kin", "arm": "only", "solved": 64.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 4, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1002904}
+{"donor": "main157-41", "kind": "kin", "arm": "empty", "solved": 45.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 8, "learn_ops": 857547, "exam_ops": 1239222}
+{"donor": "main157-41", "kind": "kin", "arm": "carry", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 32, "learn_ops": 625484, "exam_ops": 942496}
+{"donor": "main157-41", "kind": "kin", "arm": "drop", "solved": 82.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 18, "learn_ops": 625484, "exam_ops": 583939}
+{"donor": "main157-41", "kind": "kin", "arm": "choose", "solved": 82.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 18, "learn_ops": 2368179, "exam_ops": 583939, "pick": "drop", "val": [21, 42]}
+{"donor": "main157-41", "kind": "same", "arm": "more", "solved": 98.75, "of": 80, "levels": {"1": 20, "2": 19, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 1737204, "exam_ops": 282457}
+{"donor": "main157-41", "kind": "same", "arm": "nothing", "solved": 41.25, "of": 80, "levels": {"1": 20, "2": 10, "3": 2, "4": 1, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1009221}
+{"donor": "main157-41", "kind": "same", "arm": "only", "solved": 100.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 278984}
+{"donor": "main157-41", "kind": "same", "arm": "empty", "solved": 76.25, "of": 80, "levels": {"1": 20, "2": 20, "3": 14, "4": 7, "5": 0}, "size": 8, "learn_ops": 785670, "exam_ops": 590243}
+{"donor": "main157-41", "kind": "same", "arm": "carry", "solved": 100.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 190738, "exam_ops": 285900}
+{"donor": "main157-41", "kind": "same", "arm": "drop", "solved": 100.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 29, "learn_ops": 190738, "exam_ops": 225957}
+{"donor": "main157-41", "kind": "same", "arm": "choose", "solved": 100.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 29, "learn_ops": 1517942, "exam_ops": 225957, "pick": "drop", "val": [30, 49]}
+{"donor": "main157-42", "kind": "foreign", "arm": "more", "solved": 51.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 13, "4": 1, "5": 0}, "size": 24, "learn_ops": 2533293, "exam_ops": 1185086}
+{"donor": "main157-42", "kind": "foreign", "arm": "nothing", "solved": 24.0, "of": 100, "levels": {"1": 19, "2": 5, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1589516}
+{"donor": "main157-42", "kind": "foreign", "arm": "only", "solved": 2.0, "of": 100, "levels": {"1": 2, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1980327}
+{"donor": "main157-42", "kind": "foreign", "arm": "empty", "solved": 36.0, "of": 100, "levels": {"1": 17, "2": 17, "3": 2, "4": 0, "5": 0}, "size": 8, "learn_ops": 939357, "exam_ops": 1425004}
+{"donor": "main157-42", "kind": "foreign", "arm": "carry", "solved": 2.0, "of": 100, "levels": {"1": 2, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1178687, "exam_ops": 1980327}
+{"donor": "main157-42", "kind": "foreign", "arm": "drop", "solved": 24.0, "of": 100, "levels": {"1": 19, "2": 5, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1178687, "exam_ops": 1589516}
+{"donor": "main157-42", "kind": "foreign", "arm": "choose", "solved": 36.0, "of": 100, "levels": {"1": 17, "2": 17, "3": 2, "4": 0, "5": 0}, "size": 8, "learn_ops": 3577032, "exam_ops": 1425004, "pick": "empty", "val": [18, 13]}
+{"donor": "main157-42", "kind": "kin", "arm": "more", "solved": 42.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 2844304, "exam_ops": 1246149}
+{"donor": "main157-42", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1650100}
+{"donor": "main157-42", "kind": "kin", "arm": "only", "solved": 73.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 17, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 885089}
+{"donor": "main157-42", "kind": "kin", "arm": "empty", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 991691, "exam_ops": 1674282}
+{"donor": "main157-42", "kind": "kin", "arm": "carry", "solved": 65.0, "of": 100, "levels": {"1": 16, "2": 19, "3": 20, "4": 10, "5": 0}, "size": 32, "learn_ops": 548094, "exam_ops": 984006}
+{"donor": "main157-42", "kind": "kin", "arm": "drop", "solved": 72.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 25, "learn_ops": 548094, "exam_ops": 859486}
+{"donor": "main157-42", "kind": "kin", "arm": "choose", "solved": 72.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 25, "learn_ops": 2796027, "exam_ops": 859486, "pick": "drop", "val": [10, 39]}
+{"donor": "main157-42", "kind": "same", "arm": "more", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 2534804, "exam_ops": 1109179}
+{"donor": "main157-42", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1643778}
+{"donor": "main157-42", "kind": "same", "arm": "only", "solved": 73.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 911310}
+{"donor": "main157-42", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 996957, "exam_ops": 1328567}
+{"donor": "main157-42", "kind": "same", "arm": "carry", "solved": 78.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 32, "learn_ops": 507615, "exam_ops": 939360}
+{"donor": "main157-42", "kind": "same", "arm": "drop", "solved": 79.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 23, "learn_ops": 507615, "exam_ops": 732828}
+{"donor": "main157-42", "kind": "same", "arm": "choose", "solved": 79.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 23, "learn_ops": 2555112, "exam_ops": 732828, "pick": "drop", "val": [19, 38]}
+{"donor": "main157-43", "kind": "foreign", "arm": "more", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 12, "4": 0, "5": 0}, "size": 24, "learn_ops": 2732223, "exam_ops": 1133600}
+{"donor": "main157-43", "kind": "foreign", "arm": "nothing", "solved": 22.0, "of": 100, "levels": {"1": 20, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1637009}
+{"donor": "main157-43", "kind": "foreign", "arm": "only", "solved": 7.0, "of": 100, "levels": {"1": 7, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 21, "learn_ops": 0, "exam_ops": 1891732}
+{"donor": "main157-43", "kind": "foreign", "arm": "empty", "solved": 33.0, "of": 100, "levels": {"1": 19, "2": 14, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 977338, "exam_ops": 1424134}
+{"donor": "main157-43", "kind": "foreign", "arm": "carry", "solved": 22.0, "of": 100, "levels": {"1": 14, "2": 8, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1143522, "exam_ops": 1735126}
+{"donor": "main157-43", "kind": "foreign", "arm": "drop", "solved": 36.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 0, "4": 0, "5": 0}, "size": 7, "learn_ops": 1143522, "exam_ops": 1367580}
+{"donor": "main157-43", "kind": "foreign", "arm": "choose", "solved": 36.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 0, "4": 0, "5": 0}, "size": 7, "learn_ops": 3605440, "exam_ops": 1367580, "pick": "drop", "val": [14, 17]}
+{"donor": "main157-43", "kind": "kin", "arm": "more", "solved": 62.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 2, "5": 0}, "size": 24, "learn_ops": 2619512, "exam_ops": 994253}
+{"donor": "main157-43", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1659330}
+{"donor": "main157-43", "kind": "kin", "arm": "only", "solved": 44.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 8, "4": 0, "5": 0}, "size": 21, "learn_ops": 0, "exam_ops": 1239982}
+{"donor": "main157-43", "kind": "kin", "arm": "empty", "solved": 35.0, "of": 100, "levels": {"1": 20, "2": 15, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 998193, "exam_ops": 1451490}
+{"donor": "main157-43", "kind": "kin", "arm": "carry", "solved": 71.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 29, "learn_ops": 724252, "exam_ops": 1005010}
+{"donor": "main157-43", "kind": "kin", "arm": "drop", "solved": 71.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 22, "learn_ops": 724252, "exam_ops": 881775}
+{"donor": "main157-43", "kind": "kin", "arm": "choose", "solved": 71.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 22, "learn_ops": 2877882, "exam_ops": 881775, "pick": "drop", "val": [19, 34]}
+{"donor": "main157-43", "kind": "same", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2469958, "exam_ops": 1033955}
+{"donor": "main157-43", "kind": "same", "arm": "nothing", "solved": 17.0, "of": 100, "levels": {"1": 17, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1665368}
+{"donor": "main157-43", "kind": "same", "arm": "only", "solved": 42.0, "of": 100, "levels": {"1": 20, "2": 19, "3": 3, "4": 0, "5": 0}, "size": 21, "learn_ops": 0, "exam_ops": 1265399}
+{"donor": "main157-43", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994215, "exam_ops": 1264308}
+{"donor": "main157-43", "kind": "same", "arm": "carry", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 29, "learn_ops": 739410, "exam_ops": 1170403}
+{"donor": "main157-43", "kind": "same", "arm": "drop", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 20, "learn_ops": 739410, "exam_ops": 1063114}
+{"donor": "main157-43", "kind": "same", "arm": "choose", "solved": 56.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 20, "learn_ops": 2938856, "exam_ops": 1063114, "pick": "drop", "val": [20, 29]}
+{"donor": "main157-44", "kind": "foreign", "arm": "more", "solved": 61.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 1, "5": 0}, "size": 24, "learn_ops": 2529296, "exam_ops": 951662}
+{"donor": "main157-44", "kind": "foreign", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649111}
+{"donor": "main157-44", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999600}
+{"donor": "main157-44", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1000326, "exam_ops": 1296034}
+{"donor": "main157-44", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199760, "exam_ops": 1997700}
+{"donor": "main157-44", "kind": "foreign", "arm": "drop", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199760, "exam_ops": 1649111}
+{"donor": "main157-44", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3667807, "exam_ops": 1296034, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-44", "kind": "kin", "arm": "more", "solved": 44.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 5, "4": 0, "5": 0}, "size": 24, "learn_ops": 2551188, "exam_ops": 1229263}
+{"donor": "main157-44", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 19, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1646217}
+{"donor": "main157-44", "kind": "kin", "arm": "only", "solved": 37.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 3, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1433109}
+{"donor": "main157-44", "kind": "kin", "arm": "empty", "solved": 39.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 983768, "exam_ops": 1268154}
+{"donor": "main157-44", "kind": "kin", "arm": "carry", "solved": 42.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 8, "4": 0, "5": 0}, "size": 31, "learn_ops": 825562, "exam_ops": 1397303}
+{"donor": "main157-44", "kind": "kin", "arm": "drop", "solved": 59.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 16, "4": 9, "5": 0}, "size": 17, "learn_ops": 825562, "exam_ops": 1033942}
+{"donor": "main157-44", "kind": "kin", "arm": "choose", "solved": 59.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 16, "4": 9, "5": 0}, "size": 17, "learn_ops": 2946663, "exam_ops": 1033942, "pick": "drop", "val": [20, 28]}
+{"donor": "main157-44", "kind": "same", "arm": "more", "solved": 41.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 1, "4": 0, "5": 0}, "size": 24, "learn_ops": 2757821, "exam_ops": 1280160}
+{"donor": "main157-44", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1629301}
+{"donor": "main157-44", "kind": "same", "arm": "only", "solved": 73.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 17, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 929557}
+{"donor": "main157-44", "kind": "same", "arm": "empty", "solved": 26.0, "of": 100, "levels": {"1": 19, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 982121, "exam_ops": 1516092}
+{"donor": "main157-44", "kind": "same", "arm": "carry", "solved": 68.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 32, "learn_ops": 572285, "exam_ops": 1148314}
+{"donor": "main157-44", "kind": "same", "arm": "drop", "solved": 68.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 26, "learn_ops": 572285, "exam_ops": 1024287}
+{"donor": "main157-44", "kind": "same", "arm": "choose", "solved": 68.0, "of": 100, "levels": {"1": 16, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 26, "learn_ops": 2806199, "exam_ops": 1024287, "pick": "drop", "val": [13, 36]}
+{"donor": "main157-45", "kind": "foreign", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2486886, "exam_ops": 1017645}
+{"donor": "main157-45", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1633674}
+{"donor": "main157-45", "kind": "foreign", "arm": "only", "solved": 2.0, "of": 100, "levels": {"1": 2, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1979871}
+{"donor": "main157-45", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 979590, "exam_ops": 1283264}
+{"donor": "main157-45", "kind": "foreign", "arm": "carry", "solved": 2.0, "of": 100, "levels": {"1": 2, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 27, "learn_ops": 1180545, "exam_ops": 1961286}
+{"donor": "main157-45", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 3, "learn_ops": 1180545, "exam_ops": 1758572}
+{"donor": "main157-45", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3702453, "exam_ops": 1283264, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-45", "kind": "kin", "arm": "more", "solved": 43.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 7, "4": 0, "5": 0}, "size": 24, "learn_ops": 2771872, "exam_ops": 1225342}
+{"donor": "main157-45", "kind": "kin", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1642425}
+{"donor": "main157-45", "kind": "kin", "arm": "only", "solved": 62.0, "of": 100, "levels": {"1": 11, "2": 20, "3": 20, "4": 11, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1100025}
+{"donor": "main157-45", "kind": "kin", "arm": "empty", "solved": 22.0, "of": 100, "levels": {"1": 18, "2": 4, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 976427, "exam_ops": 1587911}
+{"donor": "main157-45", "kind": "kin", "arm": "carry", "solved": 53.0, "of": 100, "levels": {"1": 10, "2": 19, "3": 17, "4": 7, "5": 0}, "size": 32, "learn_ops": 642506, "exam_ops": 1236375}
+{"donor": "main157-45", "kind": "kin", "arm": "drop", "solved": 58.0, "of": 100, "levels": {"1": 6, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 23, "learn_ops": 642506, "exam_ops": 1154542}
+{"donor": "main157-45", "kind": "kin", "arm": "choose", "solved": 58.0, "of": 100, "levels": {"1": 6, "2": 20, "3": 20, "4": 12, "5": 0}, "size": 23, "learn_ops": 3000752, "exam_ops": 1154542, "pick": "drop", "val": [10, 28]}
+{"donor": "main157-45", "kind": "same", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2509257, "exam_ops": 1020103}
+{"donor": "main157-45", "kind": "same", "arm": "nothing", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1631879}
+{"donor": "main157-45", "kind": "same", "arm": "only", "solved": 70.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 15, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 857466}
+{"donor": "main157-45", "kind": "same", "arm": "empty", "solved": 39.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 981562, "exam_ops": 1284197}
+{"donor": "main157-45", "kind": "same", "arm": "carry", "solved": 74.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 28, "learn_ops": 579222, "exam_ops": 769507}
+{"donor": "main157-45", "kind": "same", "arm": "drop", "solved": 75.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 18, "learn_ops": 579222, "exam_ops": 669987}
+{"donor": "main157-45", "kind": "same", "arm": "choose", "solved": 75.0, "of": 100, "levels": {"1": 13, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 18, "learn_ops": 2580714, "exam_ops": 669987, "pick": "drop", "val": [20, 37]}
+{"donor": "main157-46", "kind": "foreign", "arm": "more", "solved": 57.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 0, "5": 0}, "size": 24, "learn_ops": 2667913, "exam_ops": 1075716}
+{"donor": "main157-46", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655769}
+{"donor": "main157-46", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999100}
+{"donor": "main157-46", "kind": "foreign", "arm": "empty", "solved": 34.0, "of": 100, "levels": {"1": 19, "2": 15, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986892, "exam_ops": 1402999}
+{"donor": "main157-46", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199460, "exam_ops": 1999600}
+{"donor": "main157-46", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199460, "exam_ops": 1655769}
+{"donor": "main157-46", "kind": "foreign", "arm": "choose", "solved": 34.0, "of": 100, "levels": {"1": 19, "2": 15, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3790040, "exam_ops": 1402999, "pick": "empty", "val": [13, 10]}
+{"donor": "main157-46", "kind": "kin", "arm": "more", "solved": 24.0, "of": 100, "levels": {"1": 14, "2": 9, "3": 1, "4": 0, "5": 0}, "size": 18, "learn_ops": 2727375, "exam_ops": 1570228}
+{"donor": "main157-46", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649818}
+{"donor": "main157-46", "kind": "kin", "arm": "only", "solved": 49.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 9, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1227395}
+{"donor": "main157-46", "kind": "kin", "arm": "empty", "solved": 29.0, "of": 100, "levels": {"1": 20, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986878, "exam_ops": 1496594}
+{"donor": "main157-46", "kind": "kin", "arm": "carry", "solved": 57.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 16, "4": 1, "5": 0}, "size": 32, "learn_ops": 715288, "exam_ops": 1184159}
+{"donor": "main157-46", "kind": "kin", "arm": "drop", "solved": 58.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 18, "4": 6, "5": 0}, "size": 18, "learn_ops": 715288, "exam_ops": 1032483}
+{"donor": "main157-46", "kind": "kin", "arm": "choose", "solved": 58.0, "of": 100, "levels": {"1": 14, "2": 20, "3": 18, "4": 6, "5": 0}, "size": 18, "learn_ops": 2995096, "exam_ops": 1032483, "pick": "drop", "val": [16, 29]}
+{"donor": "main157-46", "kind": "same", "arm": "more", "solved": 55.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 15, "4": 0, "5": 0}, "size": 24, "learn_ops": 2633242, "exam_ops": 1134351}
+{"donor": "main157-46", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649212}
+{"donor": "main157-46", "kind": "same", "arm": "only", "solved": 58.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 18, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1134975}
+{"donor": "main157-46", "kind": "same", "arm": "empty", "solved": 28.0, "of": 100, "levels": {"1": 19, "2": 9, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 986392, "exam_ops": 1516883}
+{"donor": "main157-46", "kind": "same", "arm": "carry", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 32, "learn_ops": 643467, "exam_ops": 1183618}
+{"donor": "main157-46", "kind": "same", "arm": "drop", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 28, "learn_ops": 643467, "exam_ops": 1110728}
+{"donor": "main157-46", "kind": "same", "arm": "choose", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 28, "learn_ops": 2863546, "exam_ops": 1110728, "pick": "drop", "val": [17, 31]}
+{"donor": "main157-47", "kind": "foreign", "arm": "more", "solved": 30.0, "of": 100, "levels": {"1": 11, "2": 12, "3": 7, "4": 0, "5": 0}, "size": 23, "learn_ops": 2781037, "exam_ops": 1473465}
+{"donor": "main157-47", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1671481}
+{"donor": "main157-47", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999600}
+{"donor": "main157-47", "kind": "foreign", "arm": "empty", "solved": 30.0, "of": 100, "levels": {"1": 18, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994980, "exam_ops": 1518116}
+{"donor": "main157-47", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199760, "exam_ops": 1998200}
+{"donor": "main157-47", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199760, "exam_ops": 1671481}
+{"donor": "main157-47", "kind": "foreign", "arm": "choose", "solved": 30.0, "of": 100, "levels": {"1": 18, "2": 12, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3819308, "exam_ops": 1518116, "pick": "empty", "val": [12, 10]}
+{"donor": "main157-47", "kind": "kin", "arm": "more", "solved": 54.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 14, "4": 0, "5": 0}, "size": 19, "learn_ops": 2516259, "exam_ops": 1056921}
+{"donor": "main157-47", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649786}
+{"donor": "main157-47", "kind": "kin", "arm": "only", "solved": 74.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 14, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1040708}
+{"donor": "main157-47", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 992604, "exam_ops": 1294832}
+{"donor": "main157-47", "kind": "kin", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 641367, "exam_ops": 1033889}
+{"donor": "main157-47", "kind": "kin", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 23, "learn_ops": 641367, "exam_ops": 745891}
+{"donor": "main157-47", "kind": "kin", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 23, "learn_ops": 2633537, "exam_ops": 745891, "pick": "drop", "val": [20, 41]}
+{"donor": "main157-47", "kind": "same", "arm": "more", "solved": 35.0, "of": 100, "levels": {"1": 18, "2": 17, "3": 0, "4": 0, "5": 0}, "size": 23, "learn_ops": 3062393, "exam_ops": 1426847}
+{"donor": "main157-47", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1655133}
+{"donor": "main157-47", "kind": "same", "arm": "only", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 856716}
+{"donor": "main157-47", "kind": "same", "arm": "empty", "solved": 15.0, "of": 100, "levels": {"1": 13, "2": 2, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 987943, "exam_ops": 1738920}
+{"donor": "main157-47", "kind": "same", "arm": "carry", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 32, "learn_ops": 483037, "exam_ops": 951468}
+{"donor": "main157-47", "kind": "same", "arm": "drop", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 20, "5": 6}, "size": 24, "learn_ops": 483037, "exam_ops": 826251}
+{"donor": "main157-47", "kind": "same", "arm": "choose", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 20, "5": 6}, "size": 24, "learn_ops": 2799196, "exam_ops": 826251, "pick": "drop", "val": [8, 41]}
+{"donor": "main157-5", "kind": "foreign", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2496291, "exam_ops": 960957}
+{"donor": "main157-5", "kind": "foreign", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1653525}
+{"donor": "main157-5", "kind": "foreign", "arm": "only", "solved": 2.0, "of": 100, "levels": {"1": 2, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1971920}
+{"donor": "main157-5", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 997385, "exam_ops": 1284290}
+{"donor": "main157-5", "kind": "foreign", "arm": "carry", "solved": 2.0, "of": 100, "levels": {"1": 2, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 27, "learn_ops": 1179842, "exam_ops": 1961387}
+{"donor": "main157-5", "kind": "foreign", "arm": "drop", "solved": 11.0, "of": 100, "levels": {"1": 11, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 4, "learn_ops": 1179842, "exam_ops": 1781869}
+{"donor": "main157-5", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3740353, "exam_ops": 1284290, "pick": "empty", "val": [20, 4]}
+{"donor": "main157-5", "kind": "kin", "arm": "more", "solved": 57.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 17, "4": 0, "5": 0}, "size": 24, "learn_ops": 2476916, "exam_ops": 1124743}
+{"donor": "main157-5", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1672169}
+{"donor": "main157-5", "kind": "kin", "arm": "only", "solved": 49.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 9, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1333720}
+{"donor": "main157-5", "kind": "kin", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1001593, "exam_ops": 1300600}
+{"donor": "main157-5", "kind": "kin", "arm": "carry", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 32, "learn_ops": 762937, "exam_ops": 1315653}
+{"donor": "main157-5", "kind": "kin", "arm": "drop", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 19, "learn_ops": 762937, "exam_ops": 997168}
+{"donor": "main157-5", "kind": "kin", "arm": "choose", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 19, "learn_ops": 2903508, "exam_ops": 997168, "pick": "drop", "val": [20, 30]}
+{"donor": "main157-5", "kind": "same", "arm": "more", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 20, "learn_ops": 2939655, "exam_ops": 1269932}
+{"donor": "main157-5", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1670281}
+{"donor": "main157-5", "kind": "same", "arm": "only", "solved": 83.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 3}, "size": 24, "learn_ops": 0, "exam_ops": 746797}
+{"donor": "main157-5", "kind": "same", "arm": "empty", "solved": 17.0, "of": 100, "levels": {"1": 17, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1001293, "exam_ops": 1682107}
+{"donor": "main157-5", "kind": "same", "arm": "carry", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 398594, "exam_ops": 914197}
+{"donor": "main157-5", "kind": "same", "arm": "drop", "solved": 84.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 4}, "size": 28, "learn_ops": 398594, "exam_ops": 810030}
+{"donor": "main157-5", "kind": "same", "arm": "choose", "solved": 84.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 4}, "size": 28, "learn_ops": 2570172, "exam_ops": 810030, "pick": "drop", "val": [10, 40]}
+{"donor": "main157-6", "kind": "foreign", "arm": "more", "solved": 47.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 7, "4": 0, "5": 0}, "size": 21, "learn_ops": 2484118, "exam_ops": 1182794}
+{"donor": "main157-6", "kind": "foreign", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1662728}
+{"donor": "main157-6", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1998600}
+{"donor": "main157-6", "kind": "foreign", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 990913, "exam_ops": 1279211}
+{"donor": "main157-6", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199160, "exam_ops": 1998800}
+{"donor": "main157-6", "kind": "foreign", "arm": "drop", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199160, "exam_ops": 1662728}
+{"donor": "main157-6", "kind": "foreign", "arm": "choose", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3643602, "exam_ops": 1279211, "pick": "empty", "val": [19, 8]}
+{"donor": "main157-6", "kind": "kin", "arm": "more", "solved": 54.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 16, "4": 0, "5": 0}, "size": 22, "learn_ops": 2516307, "exam_ops": 1062195}
+{"donor": "main157-6", "kind": "kin", "arm": "nothing", "solved": 17.0, "of": 100, "levels": {"1": 17, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1646239}
+{"donor": "main157-6", "kind": "kin", "arm": "only", "solved": 57.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1188282}
+{"donor": "main157-6", "kind": "kin", "arm": "empty", "solved": 37.0, "of": 100, "levels": {"1": 18, "2": 19, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 984836, "exam_ops": 1270522}
+{"donor": "main157-6", "kind": "kin", "arm": "carry", "solved": 71.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 16, "4": 20, "5": 0}, "size": 32, "learn_ops": 671461, "exam_ops": 1064800}
+{"donor": "main157-6", "kind": "kin", "arm": "drop", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 23, "learn_ops": 671461, "exam_ops": 786655}
+{"donor": "main157-6", "kind": "kin", "arm": "choose", "solved": 77.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 23, "learn_ops": 2741316, "exam_ops": 786655, "pick": "drop", "val": [20, 41]}
+{"donor": "main157-6", "kind": "same", "arm": "more", "solved": 35.0, "of": 100, "levels": {"1": 16, "2": 18, "3": 1, "4": 0, "5": 0}, "size": 22, "learn_ops": 2622796, "exam_ops": 1272506}
+{"donor": "main157-6", "kind": "same", "arm": "nothing", "solved": 14.0, "of": 100, "levels": {"1": 14, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1632131}
+{"donor": "main157-6", "kind": "same", "arm": "only", "solved": 72.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 20, "4": 15, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 933913}
+{"donor": "main157-6", "kind": "same", "arm": "empty", "solved": 26.0, "of": 100, "levels": {"1": 19, "2": 7, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 967507, "exam_ops": 1518502}
+{"donor": "main157-6", "kind": "same", "arm": "carry", "solved": 68.0, "of": 100, "levels": {"1": 12, "2": 20, "3": 20, "4": 16, "5": 0}, "size": 32, "learn_ops": 516893, "exam_ops": 1032938}
+{"donor": "main157-6", "kind": "same", "arm": "drop", "solved": 75.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 516893, "exam_ops": 939157}
+{"donor": "main157-6", "kind": "same", "arm": "choose", "solved": 75.0, "of": 100, "levels": {"1": 15, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 2748844, "exam_ops": 939157, "pick": "drop", "val": [12, 37]}
+{"donor": "main157-7", "kind": "foreign", "arm": "more", "solved": 30.0, "of": 100, "levels": {"1": 16, "2": 7, "3": 7, "4": 0, "5": 0}, "size": 23, "learn_ops": 2989848, "exam_ops": 1481347}
+{"donor": "main157-7", "kind": "foreign", "arm": "nothing", "solved": 17.0, "of": 100, "levels": {"1": 17, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1664585}
+{"donor": "main157-7", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999700}
+{"donor": "main157-7", "kind": "foreign", "arm": "empty", "solved": 13.0, "of": 100, "levels": {"1": 13, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1005959, "exam_ops": 1759228}
+{"donor": "main157-7", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199820, "exam_ops": 1998200}
+{"donor": "main157-7", "kind": "foreign", "arm": "drop", "solved": 17.0, "of": 100, "levels": {"1": 17, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199820, "exam_ops": 1664585}
+{"donor": "main157-7", "kind": "foreign", "arm": "choose", "solved": 17.0, "of": 100, "levels": {"1": 17, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 3902259, "exam_ops": 1664585, "pick": "drop", "val": [9, 10]}
+{"donor": "main157-7", "kind": "kin", "arm": "more", "solved": 50.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 21, "learn_ops": 2823698, "exam_ops": 1142351}
+{"donor": "main157-7", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1651597}
+{"donor": "main157-7", "kind": "kin", "arm": "only", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 7, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1220227}
+{"donor": "main157-7", "kind": "kin", "arm": "empty", "solved": 21.0, "of": 100, "levels": {"1": 20, "2": 1, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 991495, "exam_ops": 1607039}
+{"donor": "main157-7", "kind": "kin", "arm": "carry", "solved": 59.0, "of": 100, "levels": {"1": 20, "2": 14, "3": 12, "4": 13, "5": 0}, "size": 30, "learn_ops": 687871, "exam_ops": 1169772}
+{"donor": "main157-7", "kind": "kin", "arm": "drop", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 14, "3": 13, "4": 13, "5": 0}, "size": 18, "learn_ops": 687871, "exam_ops": 995808}
+{"donor": "main157-7", "kind": "kin", "arm": "choose", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 14, "3": 13, "4": 13, "5": 0}, "size": 18, "learn_ops": 3058262, "exam_ops": 995808, "pick": "drop", "val": [10, 27]}
+{"donor": "main157-7", "kind": "same", "arm": "more", "solved": 52.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 12, "4": 0, "5": 0}, "size": 24, "learn_ops": 2924858, "exam_ops": 1094464}
+{"donor": "main157-7", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1659567}
+{"donor": "main157-7", "kind": "same", "arm": "only", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 689446}
+{"donor": "main157-7", "kind": "same", "arm": "empty", "solved": 19.0, "of": 100, "levels": {"1": 19, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994356, "exam_ops": 1681742}
+{"donor": "main157-7", "kind": "same", "arm": "carry", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 20, "4": 20, "5": 0}, "size": 32, "learn_ops": 421730, "exam_ops": 744219}
+{"donor": "main157-7", "kind": "same", "arm": "drop", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 20, "4": 20, "5": 0}, "size": 27, "learn_ops": 421730, "exam_ops": 757072}
+{"donor": "main157-7", "kind": "same", "arm": "choose", "solved": 76.0, "of": 100, "levels": {"1": 20, "2": 16, "3": 20, "4": 20, "5": 0}, "size": 27, "learn_ops": 2556473, "exam_ops": 757072, "pick": "drop", "val": [10, 40]}
+{"donor": "main157-8", "kind": "foreign", "arm": "more", "solved": 62.5, "of": 80, "levels": {"1": 20, "2": 20, "3": 10, "4": 0, "5": 0}, "size": 22, "learn_ops": 2505365, "exam_ops": 767326}
+{"donor": "main157-8", "kind": "foreign", "arm": "nothing", "solved": 25.0, "of": 80, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1243513}
+{"donor": "main157-8", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 80, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1599360}
+{"donor": "main157-8", "kind": "foreign", "arm": "empty", "solved": 50.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 995617, "exam_ops": 862566}
+{"donor": "main157-8", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 80, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199520, "exam_ops": 1599920}
+{"donor": "main157-8", "kind": "foreign", "arm": "drop", "solved": 25.0, "of": 80, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199520, "exam_ops": 1243513}
+{"donor": "main157-8", "kind": "foreign", "arm": "choose", "solved": 50.0, "of": 80, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3666170, "exam_ops": 862566, "pick": "empty", "val": [20, 10]}
+{"donor": "main157-8", "kind": "kin", "arm": "more", "solved": 66.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 17, "4": 12, "5": 0}, "size": 24, "learn_ops": 2470593, "exam_ops": 1014173}
+{"donor": "main157-8", "kind": "kin", "arm": "nothing", "solved": 16.0, "of": 100, "levels": {"1": 16, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1649645}
+{"donor": "main157-8", "kind": "kin", "arm": "only", "solved": 66.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 17, "4": 10, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 924189}
+{"donor": "main157-8", "kind": "kin", "arm": "empty", "solved": 37.0, "of": 100, "levels": {"1": 17, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 987534, "exam_ops": 1414994}
+{"donor": "main157-8", "kind": "kin", "arm": "carry", "solved": 78.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 19, "5": 0}, "size": 32, "learn_ops": 500862, "exam_ops": 924704}
+{"donor": "main157-8", "kind": "kin", "arm": "drop", "solved": 80.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 22, "learn_ops": 500862, "exam_ops": 695108}
+{"donor": "main157-8", "kind": "kin", "arm": "choose", "solved": 80.0, "of": 100, "levels": {"1": 19, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 22, "learn_ops": 2524280, "exam_ops": 695108, "pick": "drop", "val": [17, 41]}
+{"donor": "main157-8", "kind": "same", "arm": "more", "solved": 78.0, "of": 100, "levels": {"1": 18, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 2341699, "exam_ops": 864742}
+{"donor": "main157-8", "kind": "same", "arm": "nothing", "solved": 18.0, "of": 100, "levels": {"1": 18, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1652722}
+{"donor": "main157-8", "kind": "same", "arm": "only", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 24, "learn_ops": 0, "exam_ops": 706685}
+{"donor": "main157-8", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 994975, "exam_ops": 1295550}
+{"donor": "main157-8", "kind": "same", "arm": "carry", "solved": 82.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 32, "learn_ops": 398864, "exam_ops": 827983}
+{"donor": "main157-8", "kind": "same", "arm": "drop", "solved": 82.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 27, "learn_ops": 398864, "exam_ops": 740373}
+{"donor": "main157-8", "kind": "same", "arm": "choose", "solved": 82.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 2}, "size": 27, "learn_ops": 2379944, "exam_ops": 740373, "pick": "drop", "val": [20, 40]}
+{"donor": "main157-9", "kind": "foreign", "arm": "more", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 2636780, "exam_ops": 1010671}
+{"donor": "main157-9", "kind": "foreign", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1663190}
+{"donor": "main157-9", "kind": "foreign", "arm": "only", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1999200}
+{"donor": "main157-9", "kind": "foreign", "arm": "empty", "solved": 29.0, "of": 100, "levels": {"1": 16, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 999891, "exam_ops": 1425102}
+{"donor": "main157-9", "kind": "foreign", "arm": "carry", "solved": 0.0, "of": 100, "levels": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 24, "learn_ops": 1199520, "exam_ops": 1997800}
+{"donor": "main157-9", "kind": "foreign", "arm": "drop", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 1199520, "exam_ops": 1663190}
+{"donor": "main157-9", "kind": "foreign", "arm": "choose", "solved": 29.0, "of": 100, "levels": {"1": 16, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 3714539, "exam_ops": 1425102, "pick": "empty", "val": [16, 10]}
+{"donor": "main157-9", "kind": "kin", "arm": "more", "solved": 61.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 1, "5": 0}, "size": 24, "learn_ops": 2660477, "exam_ops": 931762}
+{"donor": "main157-9", "kind": "kin", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1664365}
+{"donor": "main157-9", "kind": "kin", "arm": "only", "solved": 60.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 0, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 1217348}
+{"donor": "main157-9", "kind": "kin", "arm": "empty", "solved": 33.0, "of": 100, "levels": {"1": 20, "2": 13, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 998154, "exam_ops": 1465418}
+{"donor": "main157-9", "kind": "kin", "arm": "carry", "solved": 68.0, "of": 100, "levels": {"1": 20, "2": 18, "3": 20, "4": 10, "5": 0}, "size": 32, "learn_ops": 752482, "exam_ops": 1046627}
+{"donor": "main157-9", "kind": "kin", "arm": "drop", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 22, "learn_ops": 752482, "exam_ops": 762670}
+{"donor": "main157-9", "kind": "kin", "arm": "choose", "solved": 78.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 18, "5": 0}, "size": 22, "learn_ops": 2905642, "exam_ops": 762670, "pick": "drop", "val": [14, 39]}
+{"donor": "main157-9", "kind": "same", "arm": "more", "solved": 63.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 19, "4": 4, "5": 0}, "size": 24, "learn_ops": 2356667, "exam_ops": 1070182}
+{"donor": "main157-9", "kind": "same", "arm": "nothing", "solved": 20.0, "of": 100, "levels": {"1": 20, "2": 0, "3": 0, "4": 0, "5": 0}, "size": 0, "learn_ops": 0, "exam_ops": 1663908}
+{"donor": "main157-9", "kind": "same", "arm": "only", "solved": 80.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 0}, "size": 24, "learn_ops": 0, "exam_ops": 748006}
+{"donor": "main157-9", "kind": "same", "arm": "empty", "solved": 40.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 0, "4": 0, "5": 0}, "size": 8, "learn_ops": 1000390, "exam_ops": 1286803}
+{"donor": "main157-9", "kind": "same", "arm": "carry", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 32, "learn_ops": 472118, "exam_ops": 915487}
+{"donor": "main157-9", "kind": "same", "arm": "drop", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 27, "learn_ops": 472118, "exam_ops": 792729}
+{"donor": "main157-9", "kind": "same", "arm": "choose", "solved": 81.0, "of": 100, "levels": {"1": 20, "2": 20, "3": 20, "4": 20, "5": 1}, "size": 27, "learn_ops": 2469684, "exam_ops": 792729, "pick": "drop", "val": [20, 40]}

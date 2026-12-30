@@ -11,7 +11,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 14 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
-| Transfer to unseen tasks | **MIXED** | 3 supported, 6 not shown, 3 contradicted, 2 described |
+| Transfer to unseen tasks | **MIXED** | 7 supported, 6 not shown, 4 contradicted, 2 described |
 | Several engines together | **NOT MEASURED** | 1 supported, 1 not shown |
 | Research efficiency | **SMALL GAINS** | 3 supported, 1 contradicted |
 | Finding its own mistakes | **PARTLY** | 1 supported, 2 contradicted |
@@ -108,7 +108,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Control: does it still win on new problems when the rival has 35% more computing? | **not shown**, exploratory | 0.0 points [-2.5, +2.6] | 45 worlds | [open](compounding-45-worlds-2026-12-29) |
 
 ## Transfer to unseen tasks
-**MIXED.** Some gains carry over to new kinds of task made by us. Others vanish or turn into a loss.
+**MIXED.** Some gains carry over to new kinds of task made by us. Others vanish or turn into a loss. A stored library helped much in related made-up worlds and did great harm in unrelated ones.
 
 *Every registry row of the category `transfer`, plus rows chosen by hand where they belong here.*
 
@@ -118,6 +118,11 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Does starting with inherited rule and step size help in a new world? | **contradicted** | -0.43 (-0.72 to -0.15) | 120 lines | [open](inherited-step-size-2026-12-30) |
 | Do improver settings learned elsewhere help? | **not shown** | -2.9 (-7.2 to +1.4) | 48 worlds | [open](five-generations-2026-12-30) |
 | Does the most similar other data set make a better start than equal weights? | **not shown**, exploratory | +2.4% error [-5.0, +9.8], worst set +19.2% | 7 data sets | [open](experience-on-real-series-2026-12-30) |
+| Does a stored library help in a related world? | **supported** | +29.2 of 100 (+24.4 to +34.1), parts partly the same | 48 stored libraries | [open](carried-library-2026-12-30) |
+| Does a stored library help in an unrelated world? | **contradicted** | -30.1 of 100 (-33.5 to -26.8) | 48 stored libraries | [open](carried-library-2026-12-30) |
+| Does dropping unused parts reduce the harm in an unrelated world? | **supported** | +19.2 (+17.8 to +20.6), still 10.9 worse than learning anew | 48 stored libraries | [open](carried-library-2026-12-30) |
+| Does trying both starts avoid the harm? | **supported** | +0.2 (-0.1 to +0.5) against learning anew; learning longer did better there | 48 stored libraries | [open](carried-library-2026-12-30) |
+| Does trying both beat learning three times as long in a related world? | **supported** | +16.3 (+11.6 to +21.1) | 48 stored libraries | [open](carried-library-2026-12-30) |
 | How does the line score on a new split and budget of the same kinds of task? | **described**, exploratory | 0.485 at G0, 0.672 at G5, random 0.500; no other kind of task | 1 run | [open](rsix-levels-2026-12-29) |
 | Is the best result better than best fit in foreign worlds? | **contradicted** | -11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5 | 60 tasks | [open](scaling-study-2026-12-28) |
 | Does 16 times the compute help in foreign worlds? | **not shown** | +15.99 points [+5.67, +27.50], 32 to 28 tasks, p = 0.058 after correction | 60 tasks | [open](scaling-study-2026-12-28) |
@@ -200,7 +205,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 19 | 13 | 3 | 2 | 0 |
+| benchmark | 19 | 13 | 3 | 4 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
@@ -209,7 +214,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
 | second_order | 4 | 14 | 2 | 2 | 1 |
-| transfer | 2 | 6 | 3 | 2 | 0 |
-| verification | 9 | 2 | 4 | 7 | 0 |
+| transfer | 6 | 6 | 4 | 2 | 0 |
+| verification | 10 | 2 | 4 | 8 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

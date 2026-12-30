@@ -521,7 +521,7 @@
   {
    "dimension": "Transfer to unseen tasks",
    "state": "MIXED",
-   "summary": "Some gains carry over to new kinds of task made by us. Others vanish or turn into a loss.",
+   "summary": "Some gains carry over to new kinds of task made by us. Others vanish or turn into a loss. A stored library helped much in related made-up worlds and did great harm in unrelated ones.",
    "all_rows_of_category": "transfer",
    "evidence": [
     {
@@ -558,6 +558,51 @@
      "size": "7 data sets",
      "exploratory": true,
      "package": "experience-on-real-series-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does a stored library help in a related world?",
+     "outcome": "SUPPORTED",
+     "result": "+29.2 of 100 (+24.4 to +34.1), parts partly the same",
+     "size": "48 stored libraries",
+     "exploratory": false,
+     "package": "carried-library-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does a stored library help in an unrelated world?",
+     "outcome": "CONTRADICTED",
+     "result": "-30.1 of 100 (-33.5 to -26.8)",
+     "size": "48 stored libraries",
+     "exploratory": false,
+     "package": "carried-library-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does dropping unused parts reduce the harm in an unrelated world?",
+     "outcome": "SUPPORTED",
+     "result": "+19.2 (+17.8 to +20.6), still 10.9 worse than learning anew",
+     "size": "48 stored libraries",
+     "exploratory": false,
+     "package": "carried-library-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does trying both starts avoid the harm?",
+     "outcome": "SUPPORTED",
+     "result": "+0.2 (-0.1 to +0.5) against learning anew; learning longer did better there",
+     "size": "48 stored libraries",
+     "exploratory": false,
+     "package": "carried-library-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does trying both beat learning three times as long in a related world?",
+     "outcome": "SUPPORTED",
+     "result": "+16.3 (+11.6 to +21.1)",
+     "size": "48 stored libraries",
+     "exploratory": false,
+     "package": "carried-library-2026-12-30",
      "note": null
     },
     {

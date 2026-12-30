@@ -271,6 +271,54 @@
    "outside_replications": 0
   },
   {
+   "folder": "room-for-choosing-per-task-2026-12-30",
+   "id": "room-for-choosing-per-task-2026-12-30",
+   "initiative": "Directive 173",
+   "title": "How much could choosing the way of working per task bring?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "At most 2.4 of 100 tasks (1.4 to 3.3) with a perfect choice, 5.4 (3.5 to 7.3) with a quarter of the operations. No fixed schedule was better than the newest library.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Exploratory, not planned.",
+    "Eight ways and one made-up world with recurring parts.",
+    "Not counted by a second program; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "None of 280 fixed schedules was shown better than always using the newest library."
+   ],
+   "related": [
+    "five-generations-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "room-normal",
+     "category": "benchmark",
+     "question": "What would a perfect choice among eight ways per task gain?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+2.4 of 100 (1.4 to 3.3), an upper limit",
+     "file": "normal.jsonl.gz",
+     "exploratory": true
+    },
+    {
+     "id": "room-quarter",
+     "category": "benchmark",
+     "question": "And with a quarter of the operations?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+5.4 of 100 (3.5 to 7.3), an upper limit",
+     "file": "quarter.jsonl.gz",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "0a4a1d85787044494e4c000b444c07fa74a475a0393a3d54abed3228641fec29",
+   "outside_replications": 0
+  },
+  {
    "folder": "right-method-per-kind-2026-12-30",
    "id": "right-method-per-kind-2026-12-30",
    "initiative": "Directive 123",
@@ -368,6 +416,55 @@
     }
    ],
    "manifest_sha256": "690bb8f341e0ef188b585b26a143fa8e39d918906bd897d55b3356e203b7d9d2",
+   "outside_replications": 0
+  },
+  {
+   "folder": "passed-tests-not-proof-2026-12-30",
+   "id": "passed-tests-not-proof-2026-12-30",
+   "initiative": "Directive 174",
+   "title": "40 of 40 examples passed is not proof",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "586 of 71,799 accepted practice solutions (0.8%) are wrong on some input. Scored on all 65,536 inputs, no verdict of the five-generation test changes.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Not planned beforehand.",
+    "One made-up kind of program with only 65,536 inputs.",
+    "Assumes that the eight basic operations are written correctly.",
+    "Checked by two sessions of the same project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Passing 40 of 40 examples let 586 wrong programs through."
+   ],
+   "related": [
+    "five-generations-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "all-inputs-practice",
+     "category": "verification",
+     "question": "How many solutions that passed 40 examples are wrong on some input?",
+     "outcome": "DESCRIPTIVE",
+     "result": "586 of 71,799 (0.8%)",
+     "file": "pairs.jsonl.gz",
+     "exploratory": true
+    },
+    {
+     "id": "all-inputs-exam",
+     "category": "verification",
+     "question": "Does inheriting still beat starting anew when every input is checked?",
+     "outcome": "SUPPORTED",
+     "result": "+35.5 of 100 (+29.2 to +41.9)",
+     "file": "exam_generation5.jsonl",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "b463265aff4889a560c3b8a220f24f0c9585babf7968543badd5b339c1012ef9",
    "outside_replications": 0
   },
   {
@@ -1527,6 +1624,83 @@
     }
    ],
    "manifest_sha256": "e621a854818732a0885c0c25964d74e8fb48818c7fa9cdbb86d19cf6dc834bde",
+   "outside_replications": 0
+  },
+  {
+   "folder": "carried-library-2026-12-30",
+   "id": "carried-library-2026-12-30",
+   "initiative": "Directive 176",
+   "title": "A stored library in another world: a big help if related, a big harm if not",
+   "category": "transfer",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Related worlds +29.2 of 100 (24.4 to 34.1), unrelated worlds -30.1 (-33.5 to -26.8). A short trial of both starts avoided the harm but cost about three times the operations or more.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One made-up kind of task; transfer between worlds, not between fields.",
+    "The donor's own learning is not charged.",
+    "12% of the exam tasks in related worlds had come up in the donor's practice.",
+    "Counted by sessions of the same project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "In unrelated worlds the stored library solved 1.3 of 100 tasks, learning anew 31.4.",
+    "In unrelated worlds learning longer beat trying both starts, with fewer operations."
+   ],
+   "related": [
+    "five-generations-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "carried-related",
+     "category": "transfer",
+     "question": "Does a stored library help in a related world?",
+     "outcome": "SUPPORTED",
+     "result": "+29.2 of 100 (+24.4 to +34.1), parts partly the same",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-unrelated",
+     "category": "transfer",
+     "question": "Does a stored library help in an unrelated world?",
+     "outcome": "CONTRADICTED",
+     "result": "-30.1 of 100 (-33.5 to -26.8)",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-drop",
+     "category": "transfer",
+     "question": "Does dropping unused parts reduce the harm in an unrelated world?",
+     "outcome": "SUPPORTED",
+     "result": "+19.2 (+17.8 to +20.6), still 10.9 worse than learning anew",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-choose",
+     "category": "transfer",
+     "question": "Does trying both starts avoid the harm?",
+     "outcome": "SUPPORTED",
+     "result": "+0.2 (-0.1 to +0.5) against learning anew; learning longer did better there",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-against-longer",
+     "category": "transfer",
+     "question": "Does trying both beat learning three times as long in a related world?",
+     "outcome": "SUPPORTED",
+     "result": "+16.3 (+11.6 to +21.1)",
+     "file": "main.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "1a3ba3d8e6eae2297315781298304dbdb95c4ee843f6069be71d41b56aaa3316",
    "outside_replications": 0
   },
   {
