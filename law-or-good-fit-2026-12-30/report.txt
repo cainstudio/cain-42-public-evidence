@@ -1,0 +1,16 @@
+140 systems, all errors equal the published rows
+(a) law found 53 of 80
+(b) predict well at usual starts 76 ; of these wrong law 23
+  logistic  law  7/10  lost  0 false   3  true terms 2.0  cuts [0.0, 0.0, 0.0, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.05]  unusual start: right law 0.014, wrong 0.006
+  compete   law  6/10  lost  1 false  11  true terms 6.0  cuts [0.0, 0.02, 0.05, 0.05, 0.05, 0.1, 0.1, 0.1, 0.1, 0.1]  unusual start: right law 0.008, wrong 0.098
+  rossler   law  4/10  lost  1 false 115  true terms 7.0  cuts [0.0, 0.0, 0.0, 0.0, 0.0, 0.02, 0.02, 0.02, 0.02, 0.02]  unusual start: right law 0.188, wrong 0.964
+  spring    law  8/10  lost  0 false  18  true terms 3.0  cuts [0.0, 0.0, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02]  unusual start: right law 0.011, wrong 0.023
+  sir       law 10/10  lost  0 false   0  true terms 3.0  cuts [0.02, 0.02, 0.02, 0.02, 0.05, 0.05, 0.05, 0.05, 0.05, 0.1]  unusual start: right law 0.008, wrong   -  
+  enzyme    law  6/10  lost  0 false  15  true terms 6.0  cuts [0.0, 0.0, 0.02, 0.02, 0.05, 0.05, 0.05, 0.05, 0.05, 0.1]  unusual start: right law 0.009, wrong 0.190
+  lotka     law  8/10  lost  0 false  16  true terms 4.0  cuts [0.0, 0.0, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02]  unusual start: right law 0.015, wrong 0.167
+  lorenz    law  4/10  lost  0 false  35  true terms 7.0  cuts [0.0, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.05]  unusual start: right law 0.036, wrong 0.047
+(c) right law: 53, mean error usual 0.010, unusual 0.026, median unusual 0.009, well at unusual 49
+(c) wrong law: 27, mean error usual 0.041, unusual 0.282, median unusual 0.038, well at unusual 16
+    well at usual, not at unusual: 13 ; wrong law 9
+(d) terms lost 2 false kept 213 ; wrong only by false terms 25 ; worst coefficient of right laws, median 0.003
+(e) out of reach: predict well at usual starts 17 of 60 ; at unusual 5 {'nerve': 0, 'toggle': 9, 'pendulum': 2, 'brussel': 5, 'vdp': 0, 'holling': 1}

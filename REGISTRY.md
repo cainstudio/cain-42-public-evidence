@@ -15,6 +15,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Is sharing still worth it when one member lies?](one-liar-in-a-team-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie. |
 | [Warnings and learned forecast mixtures on new real records](new-real-records-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Warnings: +0.006 (-0.059 to +0.072) against always or never, -0.044 (-0.099 to +0.011) against counting. Learned mixture: +1.1% error (-2.0 to +4.2) against the best simple one, a description without verdict. 13 sources, 3,867 series, planned, internal. |
 | [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
+| [Predicting well is not the same as having found the law](law-or-good-fit-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | 76 of 80 simulated systems foretold well at usual starts; in 23 of these the equations were not the true ones. No test of significance. |
 | [Joining sound, pictures, a table, a chart and notes: what does each added step bring?](joining-sources-made-up-scenes-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search. |
 | [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
@@ -93,6 +94,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do longer missions need a person more often? | verification, exploratory | **SUPPORTED** | -14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | Does length cost anything where every step can be checked? | verification, exploratory | **NOT SHOWN** | +0.5 points (-0.9 to +2.0), same number of faults at every length | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | How many questions would believing an ok spare? | verification, exploratory | **DESCRIPTIVE** | up to 4,239 of 5,220, wrong in 194 | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
+| How many good forecasts at usual starts came from wrong equations? | benchmark, exploratory | **DESCRIPTIVE** | 23 of 76, simulated systems | [laws-0.jsonl](law-or-good-fit-2026-12-30/laws-0.jsonl) |
 | Is correcting the clock and naming contradictions useful in general, against a textbook way of joining? | benchmark | **NOT SHOWN** | useful only where sources contradict each other: +0.74 on average (0.47 to 1.01), but -0.15 in all other scenes | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
 | Is correcting the clock and naming contradictions useful in general, against the stage before? | benchmark | **NOT SHOWN** | useful only where sources contradict each other: +0.75 on average (0.48 to 1.02), but -0.15 in all other scenes | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
 | Is looking up weak traces again useful? | benchmark | **SUPPORTED** | +1.92 points per scene (1.58 to 2.25), second count +1.96 | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
@@ -332,7 +334,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 32 |
-| DESCRIPTIVE | 20 |
+| DESCRIPTIVE | 21 |
 | INVALID | 2 |
 | NOT SHOWN | 93 |
 | SUPPORTED | 109 |
@@ -340,7 +342,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 29 |
+| benchmark | 30 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -356,12 +358,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 56 |
+| REPRODUCIBLE | 57 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 8 |
+| benchmark | 9 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |

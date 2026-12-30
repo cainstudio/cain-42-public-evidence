@@ -542,6 +542,45 @@
    "outside_replications": 0
   },
   {
+   "folder": "law-or-good-fit-2026-12-30",
+   "id": "law-or-good-fit-2026-12-30",
+   "initiative": "Directive 148",
+   "title": "Predicting well is not the same as having found the law",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "76 of 80 simulated systems foretold well at usual starts; in 23 of these the equations were not the true ones. No test of significance.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Simulation, textbook systems, 1% noise; 8 and 6 kinds, not 80 and 60 separate cases.",
+    "Only 12 of the 27 wrong ones have a false number above 5% of the largest in its equation.",
+    "One known method; no CAIN-42 engine took part and nothing improved itself.",
+    "Repeated inside the project only."
+   ],
+   "negative_findings": [
+    "23 of 76 good forecasts came from equations that were not the true ones.",
+    "17 of 60 systems whose law is out of reach were still foretold well at usual starts."
+   ],
+   "related": [],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "law-or-fit",
+     "category": "benchmark",
+     "question": "How many good forecasts at usual starts came from wrong equations?",
+     "outcome": "DESCRIPTIVE",
+     "result": "23 of 76, simulated systems",
+     "file": "laws-0.jsonl",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "43c08ce2fe6c4d4c0c8dad95bfcec5a87e44477f08fea235f52020362f28071a",
+   "outside_replications": 0
+  },
+  {
    "folder": "joining-sources-made-up-scenes-2026-12-30",
    "id": "joining-sources-made-up-scenes-2026-12-30",
    "initiative": "Directive 104",
