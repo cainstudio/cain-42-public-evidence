@@ -6,7 +6,7 @@
 The method, collecting reusable parts from solved tasks, is known (library learning). The world was built so that such parts exist. In worlds without them nothing was gained. Nothing here says anything about real tasks.
 
 ## The five planned tests
-48 made-up worlds, 100 new tasks each, at most 20,000 operations per task. Points = tasks solved out of 100. Intervals at 99%. Counted twice, by two separate programs, with the same result. A third program, which shares no code with the builder's, ran every search of all 4,032 generations and 3,816 exam results again and found no difference (`verifier/full_check.txt`).
+48 made-up worlds, 100 new tasks each, at most 20,000 operations per task. Points = tasks solved out of 100. Intervals at 99%. Counted twice, by two separate programs, with the same result. A third program, which shares no code with the builder's, measured all 4,032 generations and all 3,816 exam results again and found no difference. Refused proposals could not be checked, because their parts are not stored (`verifier/full_check.txt`). Cycles 2 and 3 were measured again in the same way.
 
 | Question | Difference in points | Answer |
 |---|---|---|
@@ -47,7 +47,7 @@ After five generations the newest parts stood on 3.9 layers of older ones on ave
 ## Two further cycles
 Both were planned after the main results of the first cycle were known, and run on new worlds. Both were counted twice, with the same result.
 
-**Cycle 2, 100 worlds: a repair that failed.** Each task was first tried for a fifth of the time without the stored parts, to protect the easy tasks. Easy tasks: -0.5 (-3.1 to +2.1), no gain shown. All tasks: -3.7 (-6.4 to -1.0), worse. Not adopted. The loss it was meant to repair is not shown on average here either.
+**Cycle 2, 100 worlds: a repair that failed.** Each task was first tried for a fifth of the time without the stored parts, to protect the easy tasks. Easy tasks: -0.5 (-3.1 to +2.1), no gain shown. All tasks: -3.7 (-6.4 to -1.0), worse. Not adopted. Measuring it again uncovered something the plan does not say: if the first answer of the repaired solver failed the hidden examples, it got a second try with the stored parts. That is a small advantage no other arm had, and the repair still lost. With this rule every number was confirmed; without it 324 checks of this arm differed. The loss it was meant to repair is not shown on average here either.
 The first cycle's main finding held on these new worlds: +46.8 (+44.1 to +49.5) against no learning. 46 of 100 worlds gained in all five generations.
 
 **Cycle 3, 40 worlds, a quarter of the operations per task:** the three gains stay, but smaller.
@@ -65,7 +65,7 @@ Growth nearly stops after generation 3 (25, 33, 37, 38, 39), and no world gained
 |---|---|---|
 | Do five generations work as one chain? | yes, in this test world; not in the CAIN-42 products | the test above; architecture page |
 | Does knowledge add up over generations? | SUPPORTED in this world | questions 1 to 3 |
-| Second order: does the improver get better? | NO USEFUL DIFFERENCE here | question 4; also not shown in inherited-step-size, -0.25 (-0.51 to +0.01); a further test on another engine is NOT FINISHED |
+| Second order: does the improver get better? | NO USEFUL DIFFERENCE here | question 4; also not shown in inherited-step-size, -0.25 (-0.51 to +0.01); a further test on another engine was NOT RUN: a scan beforehand showed almost no room for better settings (+2.4 of 100 at most, a perfect library about +30) |
 | Third order | NOT RUN | |
 | Does it carry over to other kinds of tasks? | NOT SHOWN; question 5 is the only transfer tested | earlier: stored knowledge hurt in worlds of another kind, -0.0141 |
 | Does a memory of our own past research help to predict new results? | NOT SHOWN, -0.0040 (-0.0100 to +0.0017); second count -0.0034 | 236 tests, `memory/REPORT.md` |
