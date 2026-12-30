@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: can a program find the right arrangement of its parts?
+**Beforehand, sometimes; while running, mostly not shown.** [Directive 138, answered from the evidence](DIRECTIVE_138.md), no gate complete. Three searches made before the test found something clearly useful. A system that rearranges itself and gets better at it is not shown.
+
 ## New on 30 December 2026: how far do five generations get?
 **Five improvements in a row were never seen in our main engine.** [Directive 136, answered from the evidence](DIRECTIVE_136.md), no gate complete. New count: in [396 lines of six or eight generations](improvements-per-line-2026-12-30) most improved once and then stood still, and none improved more than three times. Whether the engine or the tasks were the limit is not known.
 
