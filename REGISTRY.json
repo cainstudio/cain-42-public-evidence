@@ -440,6 +440,67 @@
    "outside_replications": 0
   },
   {
+   "folder": "room-for-a-better-improver-2026-12-30",
+   "id": "room-for-a-better-improver-2026-12-30",
+   "initiative": "Directives 212 and 217",
+   "title": "Is there a better improver to find? The two best candidates were not better",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No. The two best of the choosing step were slightly worse on new runs: -0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040). The planned main test was therefore not run.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up tasks; only two of 19 other designs were measured with enough runs.",
+    "Smaller gaps than 0.015, other designs and other tasks stay open.",
+    "The programs that made the rows are private; the check covers the arithmetic only.",
+    "Counted by several AI sessions of one owner; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Neither of the two best designs was better than the standard improver.",
+    "The main test of second-order improvement was not run, because no room for it was shown.",
+    "The rule for keeping a changed improver would keep a useless change in 28 of 100 cases."
+   ],
+   "related": [
+    "evolved-search-programs-2026-12-30",
+    "second-order-audit-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "room-better-improver",
+     "category": "second_order",
+     "question": "Is one of the two best of 19 other improvers better than the standard one?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040); +0.015 was needed",
+     "file": "measuring.csv",
+     "exploratory": false
+    },
+    {
+     "id": "room-standard-improver-start",
+     "category": "first_order",
+     "question": "Do the programs of the standard improver beat their start program?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+0.0120 (+0.0064 to +0.0175), looked at afterwards",
+     "file": "measuring.csv",
+     "exploratory": true
+    },
+    {
+     "id": "room-keeping-rule",
+     "category": "verification",
+     "question": "How often would a useless change of the improver be kept?",
+     "outcome": "DESCRIPTIVE",
+     "result": "28 of 100 cases with two runs per side",
+     "file": "measuring.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "d3e2941ec793b7b41dfeb152c3854b90222af5fb4fccfeaf2bf7715134431029",
+   "outside_replications": 0
+  },
+  {
    "folder": "right-method-per-kind-2026-12-30",
    "id": "right-method-per-kind-2026-12-30",
    "initiative": "Directive 123",

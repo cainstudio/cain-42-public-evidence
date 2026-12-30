@@ -1,0 +1,86 @@
+{
+ "id": "room-for-a-better-improver-2026-12-30",
+ "initiative": "Directives 212 and 217",
+ "title": "Is there a better improver to find? The two best candidates were not better",
+ "category": "negative",
+ "date": "2026-12-30",
+ "question": "Does any of 20 improver designs make better search programs than the standard one?",
+ "result": "No. The two best of the choosing step were slightly worse on new runs: -0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040). The planned main test was therefore not run.",
+ "status": "REPRODUCIBLE",
+ "source_revision": null,
+ "raw_results": [
+  "choosing.csv",
+  "measuring.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "related": [
+  "evolved-search-programs-2026-12-30",
+  "second-order-audit-2026-12-29"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "claims": [
+  {
+   "claim": "design 1 against the standard improver",
+   "file": "check.txt",
+   "contains": "design 1 - standard: -0.0095 (-0.0192 to +0.0002), corrected p 0.111"
+  },
+  {
+   "claim": "design 2 against the standard improver",
+   "file": "check.txt",
+   "contains": "design 2 - standard: -0.0031 (-0.0101 to +0.0040), corrected p 0.379"
+  },
+  {
+   "claim": "standard improver against the start program",
+   "file": "check.txt",
+   "contains": "standard - start program: +0.0120 (+0.0064 to +0.0175)"
+  },
+  {
+   "claim": "a useless change would often be kept",
+   "file": "check.txt",
+   "contains": "two runs against two, rule 'mean gain at least 0.008', real gain 0.000: kept in 28 of 100 cases"
+  }
+ ],
+ "negative_findings": [
+  "Neither of the two best designs was better than the standard improver.",
+  "The main test of second-order improvement was not run, because no room for it was shown.",
+  "The rule for keeping a changed improver would keep a useless change in 28 of 100 cases."
+ ],
+ "limitations": [
+  "Made-up tasks; only two of 19 other designs were measured with enough runs.",
+  "Smaller gaps than 0.015, other designs and other tasks stay open.",
+  "The programs that made the rows are private; the check covers the arithmetic only.",
+  "Counted by several AI sessions of one owner; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "room-better-improver",
+   "category": "second_order",
+   "question": "Is one of the two best of 19 other improvers better than the standard one?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040); +0.015 was needed",
+   "file": "measuring.csv",
+   "exploratory": false
+  },
+  {
+   "id": "room-standard-improver-start",
+   "category": "first_order",
+   "question": "Do the programs of the standard improver beat their start program?",
+   "outcome": "DESCRIPTIVE",
+   "result": "+0.0120 (+0.0064 to +0.0175), looked at afterwards",
+   "file": "measuring.csv",
+   "exploratory": true
+  },
+  {
+   "id": "room-keeping-rule",
+   "category": "verification",
+   "question": "How often would a useless change of the improver be kept?",
+   "outcome": "DESCRIPTIVE",
+   "result": "28 of 100 cases with two runs per side",
+   "file": "measuring.csv",
+   "exploratory": true
+  }
+ ]
+}
