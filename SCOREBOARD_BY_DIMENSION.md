@@ -171,7 +171,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Does the chooser's confidence match the facts on new kinds? | **contradicted** | +0.151 [+0.105, +0.201], too sure | 306 groups of problems | [open](designed-schedules-2026-12-29) |
 
 ## Governance
-**NOT ESTABLISHED for the whole system.** Past generations match their signed campaign approvals. In a trial, two generations with a real task went through every step from permission to adoption; a program, not a person, gave the permission. Scan 13 found four ways around the approval check; in Scan 16 the engine and the gate were private and could not be audited.
+**NOT ESTABLISHED for the whole system.** Past generations match their signed campaign approvals. In a trial, two generations with a real task went through every step from permission to adoption; a program, not a person, gave the permission. Scan 13 found four ways around the approval check; in Scans 16 and 17 the engine and the gate were private and could not be audited.
 
 *Every registry row of the category `governance`, plus rows chosen by hand where they belong here.*
 
@@ -200,7 +200,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
-| Latest public audit: Scan 16, 28 December 2026 | **described** | QUALIFIED; published numbers and checksums reproduced, four open studies re-run; security of the open-core libraries not established | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-16-28-december-2026) |
+| Latest public audit: Scan 17, 30 December 2026 | **described** | QUALIFIED, not a PASS; 3 of 7 areas PASS; published numbers reproduced, five generations confirmed with fresh seeds on our code; security of the open-core libraries not established | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-17-30-december-2026) |
 | Public claims | **described** | QUALIFIED | one audit | [open](audit-scan-13) |
 
 ## All rows of the registry, by category

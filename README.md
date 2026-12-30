@@ -328,6 +328,35 @@ In the pilot, a worse program became champion because any gain on nine reused ta
 The price: more real gains are left undecided. These three numbers come from the private engine, use the programs of one pilot, and cannot be checked here. The rule itself can: `python3 -m pytest adoption-rule`.
 The fix makes adoption safer. It does not show that the search improves itself, and the comparison above has not been repeated with it.
 
+## External AI audit, Scan 17 (30 December 2026)
+Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. Grokbot, an external AI auditor commissioned by us, checked this repository and 14 others. All 15 were at the locked commits, and nothing was found to be falsified.
+
+| Area | Verdict |
+|---|---|
+| This evidence repository | **PASS** |
+| Main scientific claims, five generations first | **PASS** |
+| KSR records | **PASS** |
+| Repairs after Scan 16 | QUALIFIED |
+| Small public tools | QUALIFIED |
+| Study re-runs and defect register | QUALIFIED |
+| Public texts | QUALIFIED |
+
+**[Five generations](five-generations-2026-12-30), measured again.** The auditor recalculated our numbers with its own code, then ran the experiment again in new worlds. Tasks solved of 100, 99% intervals:
+
+| Question | Published | Auditor's new run | Verdict |
+|---|---|---|---|
+| Inherited library against starting empty | +35.1 (+28.6 to +41.7) | +31.0 (+25.3 to +36.7) | supported |
+| Against plain search with the same work | +47.5 (+42.1 to +52.8) | +44.8 (+39.6 to +50.0) | supported |
+| Against one learner with all the data | +28.9 (+23.5 to +34.3) | +25.7 (+20.2 to +31.2) | supported |
+| Does an improver that changes its own settings do better? | -0.2 (-1.4 to +1.0) | -0.3 (-1.9 to +1.3) | **no difference** |
+| Improver settings learned in another world | -2.9 (-7.2 to +1.4) | -3.5 (-8.6 to +1.7) | **not shown** |
+
+- **What this means:** handing on what was learned helps, in one made-up world. That is first-order improvement. Improving the improver, recursive self-improvement and AGI are **not shown**.
+- **What blocked a PASS:** 19 findings, 3 of medium weight. One repair in `proofloop` that we had called done still fails; accented look-alike names get past two tools; the front page of cainstudio.online claims too much. The rest are smaller gaps in the tools, wrong entries in our defect register and outdated texts. State of each: [register](https://github.com/cainstudio/cain-42-scan15-public-evidence/blob/main/SCAN15/claim-registry/DEFECTS.md).
+- **Not tested:** the engine, approval gate, prompt firewall and MCPGate, because they are private; full re-runs of two studies.
+- **Not an independent replication:** we commissioned the audit, and the new run used our code and our kind of task. That count stays 0, and the auditor says the same.
+- **Signatures not checked by us yet:** we have the report as text, not the signed archive. The auditor used a new key, different from Scans 13 and 14 (SHA-256 of the key file `0b99088fb2b187aaa2c9196017cbc2b3b83fdfe35094c3e8d2046abf318b6733`).
+
 ## External AI audit, Scan 16 (28 December 2026)
 Overall verdict: **QUALIFIED**. Not a PASS, and not a certification. Grokbot, an external AI auditor commissioned by us, checked this repository and 14 others at their locked commits.
 
