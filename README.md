@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: what is computing worth, and where should it be spent?
+**A system that spends its computing better from generation to generation is not shown.** [Directive 133, answered from the evidence](DIRECTIVE_133.md), no gate complete. More computing helped by less each time, simple spending rules were hard to beat, and in 45 made-up worlds a rival with 35% more computing caught up with our growing knowledge on new problems.
+
 ## New on 30 December 2026: noticing change, adapting, reorganising
 **A system that reorganises itself and gets better at adapting is not shown.** [Directive 131, answered from the evidence](DIRECTIVE_131.md), no gate complete. Some changes are noticed well and recognising an old situation helps; in really new ones no advantage over refusing to answer was shown.
 
