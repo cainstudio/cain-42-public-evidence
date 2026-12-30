@@ -25,7 +25,7 @@
 | Repository | What it says about itself | Last change |
 | --- | --- | --- |
 | [.github](https://github.com/cainstudio/.github) | CAIN-42 organization profile | 2026-12-27 |
-| [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) | CAIN-42 live interactive research portal. Latest external AI audit: Scan 22, 30 December 2026, QUALIFIED. Evidence feed, charts and sandbox. AGI: not established. RSI: experimental. | 2026-12-28 |
+| [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) | CAIN-42 live interactive research portal: evidence feed, charts and sandbox. Latest audit result: see cain-42-public-evidence. AGI: not established. RSI: experimental. | 2026-12-28 |
 | [cain-42-honesty-and-claims](https://github.com/cainstudio/cain-42-honesty-and-claims) | The public claim matrix, the overclaim corrections, and the wording policy. A trust product should publish the sentences it is not allowed to say. | 2026-12-04 |
 | [cain-42-master-evidence](https://github.com/cainstudio/cain-42-master-evidence) | CAIN-42 verified master evidence index. Central hub: cain42-agi-rsi-evidence-2026-12-14/AGI_RSI_EVIDENCE_HUB.md. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · Externally verified in part: Amanda (paid offline review, 100 repos), Darla Brown (KSR-81R reproduction). | 2026-12-16 |
 | [cain-42-public-evidence](https://github.com/cainstudio/cain-42-public-evidence) | RSI (recursive self-improvement) evidence by CAIN Studio: public score tables, check program, signed external audit attestations and a count of RSI evidence on GitHub. CAIN-42 RSI-X, experimental. No engine code. | 2026-12-28 |
