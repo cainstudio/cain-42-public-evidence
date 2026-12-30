@@ -1,56 +1,42 @@
-# CAIN-42 Class E Replication Protocol (inherited-step-size-2026-12-30)
+# Class E protocol, feedback study
+**Ready for an independent replication. Not a Class E designation.**
 
-**Status:** READY FOR INDEPENDENT EXECUTION — NOT A CLASS E DESIGNATION.
-A Class E designation requires an unaffiliated party to independently execute this protocol and produce signed evidence. This package is a kit, not a result.
+## 1. Who
+- A named person or organisation that CAIN does not control, with a way to reach them.
+- Not a member, employee, contractor or relative of the CAIN-42 team or FIRME AI Corporation, and no AI system that we run or commission.
+- Payment, shared work, shared code and any help from us are stated. Payment does not rule a replication out; hiding it does.
+- Machines and accounts that only the replicator controls.
 
-## 1. Claim under test (narrow)
-On the synthetic task in `study/` (inherited-step-size-2026-12-30), the pre-registered study reports that:
-- "Second order vs nothing" is CONTRADICTED (negative effect; first-order gain lost when step-size is inherited as a fixed rule).
-- "Second order vs first order" is NOT SHOWN.
-- "Second order vs no search" is SUPPORTED.
-- "First order vs no search" is SUPPORTED.
+## 2. Steps
+1. **Own program** from [SPEC.md](SPEC.md). Any language. An AI assistant may help if this is stated and it is not given our programs.
+2. **Trial runs** are allowed on seeds that are not used later. State them.
+3. **Plan first.** Publish the filled-in [plan](PLAN_TEMPLATE.md) and the hash of your program with a time stamp from an outside service (for example OpenTimestamps, Zenodo or OSF) before the first real run.
+4. **Run once,** at least 60 lines, four arms. Nothing is dropped. A crash is reported and only the missing lines are run again, with the same seeds.
+5. **Analyse** with your own program: F1 to F5 as in SPEC.md, section 5.
+6. **Publish** everything in section 4, with your signature, in a place you control. Your public key must reach readers in a way that we do not control.
 
-Primary source artifacts (canonical, single-copy in this repo): `../inherited-step-size-2026-12-30/` (`PLAN.json`, `PLAN.sha256`, `result.json`, `result_rows.jsonl`, `check.py`, `compounding_benchmark.py`, `five_gen_interfaces.py`).
+Questions to us go into public issues. Differences from the specification are allowed if they are in the plan.
 
-## 2. Class E criteria (must all hold)
-- [ ] Replicator is unaffiliated with FIRME AI CORPORATION / CAIN-42 team (self-declared + documented).
-- [ ] Run on replicator's own hardware/environment (not CAIN-controlled).
-- [ ] Fresh holdout seeds (not the original 12 seeds) OR independent re-implementation producing new evidence.
-- [ ] Full raw logs, outputs, config, commit hash, seed list preserved.
-- [ ] SHA256 manifest of all produced artifacts.
-- [ ] Signed attestation (identity, date, independence statement, environment, result).
-- [ ] Pass/fail against pre-registered criteria below.
+## 3. Rule for the result, fixed here
+| Result | Condition |
+|---|---|
+| **REPLICATED** | F1 and F2 both have a mean and a median above 0 and a corrected p below 0.05 |
+| **CONTRADICTED** | F1 or F2 has a mean and a median below 0 and a corrected p below 0.05 |
+| **NOT REPLICATED** | everything else in a complete run |
+| **INCOMPLETE** | fewer than 60 complete lines, or the plan was not published first |
 
-## 3. What the replicator does
-### Option A — Independent rerun with fresh seeds (minimum)
-1. Verify kit integrity: `cd ../inherited-step-size-2026-12-30 && sha256sum -c SHA256SUMS` (or equivalent).
-2. Record environment: OS, CPU, Python version (`python3 --version`), commit hash of this kit.
-3. Run the original check: `cd ../inherited-step-size-2026-12-30 && python3 check.py` (must exit 0). (Or run `bash RUN.sh` from this folder.)
-4. Run a fresh-seed reproduction (new seeds, not 12 original): use the study's runner to generate >= 12 fresh-seed rows per condition (Scan 18 used 96 fresh-seed lines as confirmation; replicator chooses N >= 12, pre-declare N and seeds).
-5. Save raw outputs: `result_rows_fresh.jsonl`, `result_fresh.json`, stdout/stderr logs.
-6. Evaluate the pre-registered criteria (Section 4).
-7. Complete `ATTESTATION_TEMPLATE.json`, sign/hash the bundle, publish.
+F1 and F2 decide, because only both together say that evidence helps. F3, F4 and F5 are reported whatever they show; they do not change the result. Different sizes of the effects are expected and are reported.
 
-### Option B — Independent re-implementation (stronger)
-Re-implement the task/metric from PLAN.json without using CAIN's implementation code, run on fresh seeds, compare to the same criteria.
+Our values, so that you can compare afterwards: F1 +1.10 [+0.98, +1.22], F2 +0.74 [+0.58, +0.89], F3 +0.31 [+0.10, +0.53], F4 -0.09 [-0.21, +0.03], F5 +0.59 [+0.46, +0.71], in points of waste.
 
-## 4. Pre-registered pass/fail criteria (for this Class E attempt)
-- **PASS (reproduction):** fresh-seed run preserves the two main verdict directions:
-  - "Second order vs nothing" effect is negative (CONTRADICTED direction) with 95% interval excluding 0 in the same direction.
-  - "Second order vs first order" is NOT SHOWN (interval crosses 0) OR negative; it must NOT flip to a clear positive SUPPORTED result.
-- **FAIL:** main verdict directions flip (e.g. second order vs nothing becomes clearly positive).
-- **INCONCLUSIVE:** run errors, insufficient seeds, or environment prevents evaluation.
+## 4. What to publish
+- the plan and its time stamp
+- your program and how to start it
+- `results.csv`, every row: `line,arm,cycle,world,waste_percent`, with the arms `no_feedback`, `programs`, `results_ignored`, `strategy`; cycles 1 to 8 with the world `home`, cycle 9 `foreign_1`, cycle 10 `foreign_2`
+- the seeds, logs with times, and a description of the machine
+- your analysis
+- `SHA256SUMS` over all files
+- the filled-in attestation and a signature over it
 
-## 5. Required deliverables
-- `ATTESTATION.json` (completed from template)
-- `environment.txt` (uname, python version, pip freeze or "stdlib only")
-- `fresh_seeds.txt` (declared seeds)
-- `result_rows_fresh.jsonl` / raw outputs
-- `check_original.txt` (output of original check.py)
-- `SHA256SUMS.txt` (hashes of all produced files)
-- signature (Ed25519/PGP/minisign) over SHA256SUMS.txt or attestation
-
-## 6. Integrity notes
-- Do not alter `study/` files. If you must patch for portability, record the diff.
-- Do not claim Class E unless all Section 2 criteria hold.
-- Report failures/negative results.
+## 5. When it counts as Class E
+All seven points of our [requirements](https://github.com/cainstudio/cain-42-scan15-public-evidence/blob/main/SCAN15/independence/REQUIREMENTS.md) hold, with a document for each. The replicator's result stands as published; we do not grade it, and we list it whichever way it comes out. If we doubt a point, we say which one in public.

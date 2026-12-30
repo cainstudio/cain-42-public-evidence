@@ -1,0 +1,12 @@
+# Replication plan (publish before the first real run)
+- **Who, and how to reach you:**
+- **Ties to CAIN-42 or FIRME AI Corporation, payment, help received:** (write "none" if none)
+- **Did you see our programs before writing yours?**
+- **AI assistants used, and for what:**
+- **Program:** language, version, SHA-256 of the files:
+- **Lines (at least 60):**
+- **Seeds, all of them or the rule that gives them:**
+- **Seeds of trial runs, and what you saw there:**
+- **Differences from SPEC.md:**
+- **Rule for the result:** section 3 of CLASS_E_PROTOCOL.md, commit:
+- **Outside time stamp of this plan:** service and link

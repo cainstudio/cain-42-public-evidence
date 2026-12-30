@@ -227,7 +227,7 @@ Also new: [a proof against our own work](packing-proofs-lean-2026-12-29), 50 of 
 | Outside benchmarks | none valid yet | NOT ESTABLISHED |
 | Signed checks on record | [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid offline review, 165 checks); [Darla Brown](https://zenodo.org/records/25246277) (rerun of the older KSR-81R engine; raw output not public; not related to FIRME AI, according to FIRME AI); Grokbot (AI audits at CAIN's request, latest verdict PASS, for the public-evidence scope) | **3** |
 | Outside reproduction, Class D | [KSR-81R](https://zenodo.org/records/25246277), an older engine, rerun on an own device and signed by Darla Brown, 15 December 2026: 14 of 14 primary results; independence self-declared | ON RECORD |
-| Independent scientific replication, Class E | not established; [run our checks](REGISTRY.md) and open an issue | OPEN CALL |
+| Independent scientific replication, Class E | not established; **[replicate a result with your own program: the Class E kit](class-e-replication-kit/README.md)** | OPEN CALL |
 | Failures | rows "NOT SHOWN", "CONTRADICTED" and "INVALID" in the [registry](REGISTRY.md) | |
 | Who was first? | [prior work](PRIOR_WORK.md): others were earlier | |
 
