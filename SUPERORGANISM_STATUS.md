@@ -129,6 +129,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Before the repair our own check programs missed more than half of the changed numbers. ([changed-numbers-do-our-checks-notice-2026-12-30](changed-numbers-do-our-checks-notice-2026-12-30))
 - 72 of 192 changes still show nothing after the repair. ([changed-numbers-do-our-checks-notice-2026-12-30](changed-numbers-do-our-checks-notice-2026-12-30))
 - The first version of the measuring program counted a time-out as an alarm; corrected before publication. ([changed-numbers-do-our-checks-notice-2026-12-30](changed-numbers-do-our-checks-notice-2026-12-30))
+- In unrelated worlds the stored library solved 1.3 of 100 tasks, learning anew 31.4. ([carried-library-2026-12-30](carried-library-2026-12-30))
+- In unrelated worlds learning longer beat trying both starts, with fewer operations. ([carried-library-2026-12-30](carried-library-2026-12-30))
 - None of the three claims holds in both worlds. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
 - The rule for choosing was no better than checking what is most disputed. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))
 - The forecasts were too confident. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))

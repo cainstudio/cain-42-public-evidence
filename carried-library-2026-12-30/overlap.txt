@@ -1,0 +1,3 @@
+foreign exam in learning 0 units ok True mean units shared of 20 0.0625 exam tasks also in donor's practice by depth [1, 0, 0, 0, 0] of [960, 960, 940, 940, 940] | without them carry-empty -30.13 (-33.46 to -26.79)
+kin exam in learning 0 units ok True mean units shared of 20 9.916666666666666 exam tasks also in donor's practice by depth [198, 316, 78, 4, 0] of [960, 960, 960, 960, 960] | without them carry-empty +28.58 (+23.93 to +33.23)
+same exam in learning 0 units ok True mean units shared of 20 20 exam tasks also in donor's practice by depth [215, 290, 336, 348, 295] of [960, 960, 960, 960, 920] | without them carry-empty +37.05 (+32.02 to +42.07)

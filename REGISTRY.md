@@ -32,6 +32,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
 | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) | 2026-12-30 | first order | REPRODUCIBLE | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
 | [One published number is changed: do our own checks notice?](changed-numbers-do-our-checks-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 79 of 192 cases (41%). After 24 check programs were repaired or added, in 118 of the same 192 (61%). 72 changes still show nothing. |
+| [A stored library in another world: a big help if related, a big harm if not](carried-library-2026-12-30) | 2026-12-30 | transfer | REPRODUCIBLE | Related worlds +29.2 of 100 (24.4 to 34.1), unrelated worlds -30.1 (-33.5 to -26.8). A short trial of both starts avoided the harm but cost about three times the operations or more. |
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
@@ -157,6 +158,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | In really new conditions, is it better than refusing every question? | first order | **NOT SHOWN** | -0.018 (-0.054 to +0.018); clearly worse if a wrong answer costs 3 | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
 | Do a package's own checks notice one changed number? | verification, exploratory | **CONTRADICTED** | 79 of 192 (41%) before the repair | [before.jsonl](changed-numbers-do-our-checks-notice-2026-12-30/before.jsonl) |
 | Do the repaired check programs notice more of the same changes? | verification, exploratory | **SUPPORTED** | 118 of 192 (61%), before 79; 72 still show nothing | [after.jsonl](changed-numbers-do-our-checks-notice-2026-12-30/after.jsonl) |
+| Does a stored library help in a related world? | transfer | **SUPPORTED** | +29.2 of 100 (+24.4 to +34.1), parts partly the same | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does a stored library help in an unrelated world? | transfer | **CONTRADICTED** | -30.1 of 100 (-33.5 to -26.8) | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does dropping unused parts reduce the harm in an unrelated world? | transfer | **SUPPORTED** | +19.2 (+17.8 to +20.6), still 10.9 worse than learning anew | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does trying both starts avoid the harm? | transfer | **SUPPORTED** | +0.2 (-0.1 to +0.5) against learning anew; learning longer did better there | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
+| Does trying both beat learning three times as long in a related world? | transfer | **SUPPORTED** | +16.3 (+11.6 to +21.1) | [main.jsonl](carried-library-2026-12-30/main.jsonl) |
 | Do 10 well chosen checks beat 10 random ones, in both worlds? | negative | **NOT SHOWN** | flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Do 20 well chosen checks beat a plain vote, in both worlds? | negative | **NOT SHOWN** | flights +12.85 (+12.21 to +13.49), stocks -0.07 (-0.63 to +0.48) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Does counting copies only once help, in both worlds? | negative | **NOT SHOWN** | flights +0.70 (+0.39 to +1.01), stocks -0.03 (-0.65 to +0.60) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
@@ -358,11 +364,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 36 |
+| CONTRADICTED | 37 |
 | DESCRIPTIVE | 25 |
 | INVALID | 2 |
 | NOT SHOWN | 98 |
-| SUPPORTED | 116 |
+| SUPPORTED | 120 |
 
 | Kind | Experiments |
 |---|---|
@@ -376,14 +382,14 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 3 |
 | negative | 45 |
 | second order | 23 |
-| transfer | 13 |
+| transfer | 18 |
 | verification | 24 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 62 |
+| REPRODUCIBLE | 63 |
 
 | Kind | Packages |
 |---|---|
@@ -397,6 +403,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 2 |
 | negative | 19 |
 | second_order | 6 |
+| transfer | 1 |
 | verification | 10 |
 
 Outside replications: **0**

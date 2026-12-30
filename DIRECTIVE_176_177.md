@@ -1,11 +1,13 @@
 # Directives 176 and 177: carrying knowledge to other tasks, and parts that together give more than their sum
-30 December 2026. Collected from finished public tests; nothing new was run for this page. Written inside the project. Made-up or textbook tasks unless a row says otherwise.
+30 December 2026. One new planned test (176), the rest collected from finished public tests. Written inside the project. Made-up or textbook tasks unless a row says otherwise.
 
 **Carrying knowledge over worked sometimes and did harm sometimes. Twice, two parts together gave more than the sum of their gains, both times for a reason we expected or had built in. We found no new, emergent ability, and no test shows that five generations get better at either.**
 
 ## 176: does knowledge help on tasks of another kind?
 | What was carried over | Result on the new kind | Verdict | Test |
 |---|---|---|---|
+| **New: a stored library, in a related world** | +29.2 of 100 (+24.4 to +34.1) | supported | [planned](carried-library-2026-12-30) |
+| **New: the same, in an unrelated world** | -30.1 of 100 (-33.5 to -26.8) | **harm** | [planned](carried-library-2026-12-30) |
 | One short packing rule | 0.97 points fewer extra bins (0.69 to 1.25) | supported | [test](small-switch-and-learning-2026-12-29) |
 | Time plans found by evolution | cost ratio 0.86 to 0.93 against four rivals | supported | [test](designed-schedules-2026-12-29) |
 | A learned way of making programs | +0.0038 (+0.0033 to +0.0043), very small | supported | [test](offline-experiments-2026-12-27) |
@@ -21,7 +23,8 @@ The scales differ, so sizes cannot be compared. The list was put together by han
 
 - **Can we foretell when it will work?** Not shown. The learned chooser was 15 points of 100 too sure on new kinds, and starting from the most similar data set was [not shown to help](experience-on-real-series-2026-12-30).
 - **Within the same kind of world** handing knowledge on helped clearly: [+35.1 of 100](five-generations-2026-12-30) against starting anew. That is not transfer to another field. Where no parts recur, the gain was 0.
-- A planned test on carrying whole libraries into foreign and related worlds is NOT FINISHED and not part of this page. Earlier answer to the same question: [Directive 130](DIRECTIVE_130.md).
+- **Can harm be avoided?** In the new test yes, by trying both starts on 50 tasks: +0.2 (-0.1 to +0.5) against learning anew. It cost more than simply learning longer, which did better in unrelated worlds. Only one made-up kind of task.
+- Earlier answer to the same question: [Directive 130](DIRECTIVE_130.md).
 
 ## 177: do parts together give more than their sum?
 Measured as the directive asks: both, minus A alone, minus B alone, plus neither.
@@ -31,6 +34,7 @@ Measured as the directive asks: both, minus A alone, minus B alone, plus neither
 | Storing parts of solutions, and choosing among them well | +10.8 points of 100 (+7.5 to +14.1) | expected; a textbook method solves 86.4 of 100 of these problems, our best 54.2 | [planned](two-abilities-2026-12-29) |
 | Learning the ground, and planning again | +0.114 per mission (+0.099 to +0.129) | the reason was built in; the pair uses about a third more processor time | [looked at afterwards](two-parts-together-2026-12-30) |
 | The same in a harder world, goals reached | +0.029 log odds (-0.050 to +0.103) | not shown; learning alone did harm there | [looked at afterwards](two-parts-together-2026-12-30) |
+| A stored library, and learning in the new, related world | -5.5 (-9.6 to -1.5): less than the sum | both partly do the same work | [looked at afterwards](carried-library-2026-12-30) |
 | Two ideas for a search policy | +0.051 (-0.004 to +0.106) | not shown | [test](search-policy-studies-2026-12-29) |
 
 - **Several methods in one run:** handing solutions on helped (-0.208, minus is better), but [an adapting coordinator was not shown better than the best single method](coordination-and-memory-2026-12-29).
@@ -42,11 +46,11 @@ Measured as the directive asks: both, minus A alone, minus B alone, plus neither
 |---|---|---|---|
 | A what exists | QUALIFIED: the table above | A list of abilities | QUALIFIED: [46 components](DIRECTIVE_117.md) |
 | B five-generation system | NOT RUN: not built | B five-generation system, C graph | NOT RUN: not built |
-| C form for storing knowledge | NOT RUN | D tests of combinations | QUALIFIED: the four rows above |
+| C form for storing knowledge | NOT RUN | D tests of combinations | QUALIFIED: the rows above |
 | D foretelling transfer | FAIL for the one chooser tested | E more than the sum | QUALIFIED: two cases, both expected |
 | E transfer tests | QUALIFIED: mixed results | F higher abilities, H other fields | NOT RUN |
 | F combinations | see 177 | G abilities on unseen tasks | QUALIFIED: new problems of the same kinds |
-| G noticing harm beforehand | NOT RUN | I causes, switched-off parts | QUALIFIED: each part switched off |
+| G noticing harm | QUALIFIED: by a trial, in one made-up world | I causes, switched-off parts | QUALIFIED: each part switched off |
 | H gain over generations | NOT RUN for transfer | J proofs and attacks | NOT RUN |
 | I attacks | NOT RUN | K repeating it | QUALIFIED: raw rows public, no outsider |
 | J repeating it | QUALIFIED: raw rows public, no outsider | L governance | NOT RUN here |

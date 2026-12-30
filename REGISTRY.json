@@ -1627,6 +1627,83 @@
    "outside_replications": 0
   },
   {
+   "folder": "carried-library-2026-12-30",
+   "id": "carried-library-2026-12-30",
+   "initiative": "Directive 176",
+   "title": "A stored library in another world: a big help if related, a big harm if not",
+   "category": "transfer",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Related worlds +29.2 of 100 (24.4 to 34.1), unrelated worlds -30.1 (-33.5 to -26.8). A short trial of both starts avoided the harm but cost about three times the operations or more.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One made-up kind of task; transfer between worlds, not between fields.",
+    "The donor's own learning is not charged.",
+    "12% of the exam tasks in related worlds had come up in the donor's practice.",
+    "Counted by sessions of the same project; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "In unrelated worlds the stored library solved 1.3 of 100 tasks, learning anew 31.4.",
+    "In unrelated worlds learning longer beat trying both starts, with fewer operations."
+   ],
+   "related": [
+    "five-generations-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "carried-related",
+     "category": "transfer",
+     "question": "Does a stored library help in a related world?",
+     "outcome": "SUPPORTED",
+     "result": "+29.2 of 100 (+24.4 to +34.1), parts partly the same",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-unrelated",
+     "category": "transfer",
+     "question": "Does a stored library help in an unrelated world?",
+     "outcome": "CONTRADICTED",
+     "result": "-30.1 of 100 (-33.5 to -26.8)",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-drop",
+     "category": "transfer",
+     "question": "Does dropping unused parts reduce the harm in an unrelated world?",
+     "outcome": "SUPPORTED",
+     "result": "+19.2 (+17.8 to +20.6), still 10.9 worse than learning anew",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-choose",
+     "category": "transfer",
+     "question": "Does trying both starts avoid the harm?",
+     "outcome": "SUPPORTED",
+     "result": "+0.2 (-0.1 to +0.5) against learning anew; learning longer did better there",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "carried-against-longer",
+     "category": "transfer",
+     "question": "Does trying both beat learning three times as long in a related world?",
+     "outcome": "SUPPORTED",
+     "result": "+16.3 (+11.6 to +21.1)",
+     "file": "main.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "1a3ba3d8e6eae2297315781298304dbdb95c4ee843f6069be71d41b56aaa3316",
+   "outside_replications": 0
+  },
+  {
    "folder": "which-answers-to-check-2026-12-29",
    "id": "which-answers-to-check-2026-12-29",
    "initiative": "Directive 51",

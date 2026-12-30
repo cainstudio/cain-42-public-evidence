@@ -33,7 +33,8 @@ These pages are written by [a program](status/build.py) from data files, and [an
 **Passing every example is not proof: [586 of 71,799 accepted programs were wrong on some input](passed-tests-not-proof-2026-12-30).** Checked on all inputs, the results of the five-generation test stay the same.
 - **[Directive 173](DIRECTIVE_173.md), choosing the way of working per task:** not ready. In our five-generation world [even a perfect choice would gain only 2.4 of 100](room-for-choosing-per-task-2026-12-30) (exploratory).
 - **[Directives 174 and 175](DIRECTIVE_174_175.md), proofs and causes:** no gain in self-improvement from proofs shown. For one made-up world we know which parts cause the gain; the system did not find that out itself.
-- **[Directives 176 and 177](DIRECTIVE_176_177.md), carrying knowledge over and combining parts:** single cases worked, others did harm. No five-generation gain and no new, emergent ability is shown.
+- **[Directives 176 and 177](DIRECTIVE_176_177.md), carrying knowledge over and combining parts:** no five-generation gain and no new, emergent ability is shown. New planned test: [a stored library helped much in related made-up worlds, +29 of 100, and did great harm in unrelated ones, -30](carried-library-2026-12-30).
+- **[Directives 178, 179 and 180](DIRECTIVE_178_179_180.md), long tasks, models of the world, research:** no five-generation system exists or was tested; single parts work, nearly all in simulation.
 
 ## New on 30 December 2026: finding principles and laws, building models of the world
 **[Directive 148](DIRECTIVE_148.md): we know of no new principle or law found by any program of ours.** New look: [predicting well is not the same as having found the law](law-or-good-fit-2026-12-30). A program that finds equations foretold 76 of 80 simulated systems well from usual starting points; in 23 of these 76 its equations were not exactly the true ones, in 11 by a sizeable error. A known method, textbook systems.
