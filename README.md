@@ -372,7 +372,7 @@ One fresh-seed result differed from the published one in a way worth naming: on 
 Overall verdict: **QUALIFIED**. Grokbot checked the public-evidence scope at locked commits. Published numbers, checksums and signatures reproduced; a PASS was blocked by open-core bypasses, stale texts and gaps in the KSR-87 verifiers. Scan 15 also found that we had marked defect D-04 closed too early. Every finding is in the defect register, and the repairs were audited again in Scan 16.
 
 ## External AI audit, Scan 14 (28 December 2026)
-Overall verdict: **QUALIFIED**. Grokbot, an external AI auditor working at CAIN's request, checked this repository at commit `e86220c1` and several others.
+Overall verdict: **QUALIFIED**. Grokbot, an external AI auditor commissioned by us, checked this repository at commit `e86220c1` and several others.
 
 - **Reproduced:** the published numbers of the open studies here. The generation history is internally consistent, and all checksums match. The feedback study also held up with fresh seeds: +1.28 [1.14, 1.41] and +0.87 [0.69, 1.06], 40 lines. These are first-order gains on CAIN's own synthetic tasks.
 - **Not shown:** recursive or second-order self-improvement, and AGI.
@@ -385,7 +385,7 @@ Overall verdict: **QUALIFIED**. Grokbot, an external AI auditor working at CAIN'
 The fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication. CAIN checked the signatures of the verdict and the evidence manifest on 28 December 2026: both are valid for the key in the report (SHA-256 of the key file `27afd2b35aa2e9e3358cba51635c9ff57f1cfc26ee99c7f528a9daca9d553ae4`). CAIN has not received the archive with the logs, and the audit files are not included here.
 
 ## External AI audit, Scan 13 (25 December 2026)
-The auditor is Grokbot, an external AI auditor working at CAIN's request. It had access to the code. Its fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication.
+The auditor is Grokbot, an external AI auditor commissioned by us. It had access to the code. Its fresh runs are a re-run on CAIN's code and tasks, not an independent scientific replication.
 
 | Certificate | Verdict | Here |
 |---|---|---|

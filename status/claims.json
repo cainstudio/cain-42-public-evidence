@@ -102,7 +102,7 @@
    "outcome": "PARTLY",
    "evidence": "audit-scan-13/README.md",
    "check": [],
-   "limit": "an external AI auditor, working at our request; all published verdicts of that audit: QUALIFIED"
+   "limit": "an external AI auditor, commissioned by us; all published verdicts of that audit: QUALIFIED"
   },
   {
    "id": "C10",

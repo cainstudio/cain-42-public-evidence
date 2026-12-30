@@ -16,7 +16,7 @@ Fifteen measures, each on its own. **There is no total and no ranking**, because
 | 10 | Against twice the compute | -0.0084 [-0.0131, -0.0037] | NOT ESTABLISHED, negative | [score tables](data) | exploratory |
 | 11 | Generations inside an approved campaign | 2,704 match the ledger of their signed campaign approval | PARTIAL | [history](generation-history-2026-12-28) | one approval per campaign; entries chained, not signed; key on the same machine; the current engine is not public |
 | 12 | Attacks on the public check of generations | all 21 found | LOCALLY TESTED | [tests](generation-history-2026-12-28/test_verify_generations.py) | our own attacks; tests the records, not the engine |
-| 13 | Checks by someone outside | an AI auditor ran Scan 13: QUALIFIED | PARTIAL | [Scan 13](audit-scan-13) | worked at our request |
+| 13 | Checks by someone outside | an AI auditor ran Scan 13: QUALIFIED | PARTIAL | [Scan 13](audit-scan-13) | commissioned by us |
 | 14 | External replications | **0** | NOT ESTABLISHED | | the most important gap |
 | 15 | Packages that anyone can check from public files | see the [registry](REGISTRY.md) | REPRODUCIBLE | [registry](REGISTRY.md) | shows that the numbers follow from the files, not that they are true |
 

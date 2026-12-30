@@ -5014,7 +5014,7 @@
     "openssl pkeyutl -verify, see the main README"
    ],
    "limitations": [
-    "An AI auditor working at our request.",
+    "An AI auditor commissioned by us.",
     "Two certificates are withheld.",
     "The audited code is private now."
    ],
@@ -5055,7 +5055,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "c759824aa1c0c9b82fcb67800c5491ec0c1a3a538b8f310906734eeabf61b6ea",
+   "manifest_sha256": "fab0eb984e9454d5e23cecb614509925bb46ca58cabf1683657ef641da9b9bf0",
    "outside_replications": 0
   },
   {

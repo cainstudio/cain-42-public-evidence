@@ -15,7 +15,7 @@ Each claim has a level (how far the work got) and an outcome (what came out). Th
 | C06 | Stored knowledge helps on kinds of task it never saw | TESTED | CONTRADICTED | [open](README.md) | `python3 -I check.py` | -0.0141 [-0.0257, -0.0025], first engine, 60 pairs |
 | C07 | The learned search also works on new kinds of task | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](README.md) | `python3 -I check.py` | +0.0146 [+0.0104, +0.0187]; the new kinds were made by us |
 | C08 | No execution without authorization, everywhere | IMPLEMENTED | NOT SHOWN | [open](audit-scan-13/README.md) | - | the audit found ways around the check; one known way to adopt invented scores is open; the engine is private |
-| C09 | Checked by someone outside | TESTED | PARTLY | [open](audit-scan-13/README.md) | - | an external AI auditor, working at our request; all published verdicts of that audit: QUALIFIED |
+| C09 | Checked by someone outside | TESTED | PARTLY | [open](audit-scan-13/README.md) | - | an external AI auditor, commissioned by us; all published verdicts of that audit: QUALIFIED |
 | C10 | Repeated by an independent group | PROPOSED | NOT DONE | [open](REGISTRY.md) | - | 0 replications |
 | C11 | One working system made of all FIRME AI products | PROPOSED | NOT TRUE TODAY | [open](status/repositories.json) | - | the products run separately; no joint experiment exists |
 | C12 | A superorganism of research engines | PROPOSED | RESEARCH GOAL | [open](SUPERORGANISM_STATUS.md) | - | a name for the goal, not a result |
