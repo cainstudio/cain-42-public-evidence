@@ -12,7 +12,6 @@ Report of 30 December 2026. It adds no new test; it puts finished tests beside t
 | [Number patterns with proofs](hypotheses-proofs-tracing-2026-12-29) | an outside proof checker accepted 93 of 93 (first look) | **Existing.** Old mathematics |
 | [Hypotheses about packing](hypotheses-proofs-tracing-2026-12-29) | 10.3% of the reported findings were false; a strict textbook search had 5.3% and found more true ones | **Existing.** The forms of the sentences were given |
 | [A learned way of writing programs](offline-experiments-2026-12-27) | yes, planned, very small: +0.0038 (+0.0033 to +0.0043) on new kinds of tasks | Novelty not checked |
-
 | [Equations of motion from data](repair-questions-and-real-forecasts-2026-12-29) | in a simulation yes, planned: error -0.675 (-1.239 to -0.152) against using similar past states; **on real El Nino records not shown,** -0.003 (-0.161 to +0.144) | Novelty not checked |
 | [A rule we had taken away](rule-search-2026-12-18) | found again in 8 of 8 runs, choosing by chance in 3 of 8 (small internal experiments) | **Existing.** A rediscovery |
 
