@@ -1,0 +1,77 @@
+INSIDE THE FORMAT 560 scenes
+1         right 13517 wrong  289 unknown 2112 left out 3065 gain  23.62  Brier 0.096  wrong when sure 317/11640  no answer 0
+2         right 16583 wrong  367 unknown  959 left out 1775 gain  28.96  Brier 0.072  wrong when sure 147/12317  no answer 0
+3         right 16838 wrong  202 unknown  817 left out 1828 gain  29.71  Brier 0.067  wrong when sure 55/12301  no answer 0
+4         right 17824 wrong  114 unknown  203 left out 1838 gain  31.62  Brier 0.042  wrong when sure 58/14203  no answer 0
+5         right 17936 wrong   54 unknown  182 left out 1790 gain  31.93  Brier 0.040  wrong when sure 43/14232  no answer 0
+video     right 14029 wrong  201 unknown 2659 left out 1794 gain  24.69  Brier 0.097  wrong when sure 266/11002  no answer 0
+textbook  right 16587 wrong  367 unknown  957 left out 1775 gain  28.96  Brier 0.073  wrong when sure 143/12262  no answer 0
+random    right 17849 wrong   82 unknown  217 left out 1802 gain  31.73  Brier 0.042  wrong when sure 50/14131  no answer 0
+unknown   right  2376 wrong    0 unknown 13307 left out 1837 gain   4.24  Brier 0.141  wrong when sure 0/0  no answer 0
+gain 3 minus textbook: +0.743 (+0.475 to +1.010), 560 scenes; wrong: -0.295 (-0.388 to -0.201), 560 scenes
+gain 3 minus 2: +0.750 (+0.482 to +1.018), 560 scenes; wrong: -0.295 (-0.388 to -0.201), 560 scenes
+gain 4 minus 3: +1.918 (+1.581 to +2.255), 560 scenes; wrong: -0.157 (-0.234 to -0.080), 560 scenes
+gain 5 minus 4: +0.307 (+0.190 to +0.424), 560 scenes; wrong: -0.107 (-0.166 to -0.048), 560 scenes
+gain 5 minus random: +0.205 (+0.105 to +0.306), 560 scenes; wrong: -0.050 (-0.092 to -0.008), 560 scenes
+gain 5 minus textbook: +2.968 (+2.553 to +3.382), 560 scenes; wrong: -0.559 (-0.684 to -0.434), 560 scenes
+   3 minus textbook, four kinds with a planted contradiction: +2.981 (+2.224 to +3.739), 160 scenes
+   3 minus textbook, the other kinds: -0.152 (-0.210 to -0.095), 400 scenes
+   3 minus 2, four kinds with a planted contradiction: +3.006 (+2.247 to +3.765), 160 scenes
+   3 minus 2, the other kinds: -0.152 (-0.210 to -0.095), 400 scenes
+   4 minus 3, four kinds with a planted contradiction: +2.156 (+1.374 to +2.939), 160 scenes
+   4 minus 3, the other kinds: +1.823 (+1.467 to +2.178), 400 scenes
+wrong answers by measure: {'1': {'events': 66, 'invented events': 120, 'readings': 40, 'order': 63}, '2': {'events': 80, 'invented events': 168, 'places': 18, 'readings': 40, 'order': 61}, '3': {'events': 29, 'invented events': 92, 'places': 13, 'readings': 2, 'order': 61, 'false alarms': 5}, '4': {'events': 10, 'invented events': 49, 'places': 12, 'readings': 2, 'order': 39, 'false alarms': 2}, '5': {'events': 7, 'invented events': 18, 'places': 12, 'readings': 2, 'order': 14, 'false alarms': 1}, 'video': {'events': 50, 'invented events': 60, 'places': 5, 'readings': 38, 'order': 48}, 'textbook': {'events': 80, 'invented events': 168, 'places': 18, 'readings': 40, 'order': 61}, 'random': {'events': 9, 'invented events': 31, 'places': 12, 'readings': 2, 'order': 26, 'false alarms': 2}, 'unknown': {}}
+  clock              {'1': 17.3, '2': 20.0, '3': 26.7, '4': 30.9, '5': 31.1, 'video': 25.2, 'textbook': 20.1, 'random': 31.0, 'unknown': 1.4}
+  conflict           {'1': 22.4, '2': 26.8, '3': 28.9, '4': 30.6, '5': 30.8, 'video': 22.9, 'textbook': 26.8, 'random': 30.8, 'unknown': 1.4}
+  damaged chart      {'1': 26.5, '2': 32.0, '3': 31.9, '4': 33.7, '5': 34.2, 'video': 21.8, 'textbook': 32.0, 'random': 34.0, 'unknown': 3.0}
+  damaged sound      {'1': 21.6, '2': 25.8, '3': 25.8, '4': 28.7, '5': 29.2, 'video': 25.8, 'textbook': 25.8, 'random': 29.1, 'unknown': 3.5}
+  frames out of order {'1': 26.1, '2': 31.4, '3': 31.3, '4': 32.6, '5': 33.4, 'video': 24.8, 'textbook': 31.4, 'random': 32.8, 'unknown': 2.8}
+  instruction        {'1': 26.5, '2': 33.0, '3': 32.8, '4': 34.4, '5': 34.6, 'video': 26.6, 'textbook': 33.0, 'random': 34.6, 'unknown': 3.0}
+  missing frames     {'1': 25.8, '2': 32.2, '3': 31.4, '4': 32.5, '5': 32.8, 'video': 25.2, 'textbook': 32.2, 'random': 32.4, 'unknown': 3.2}
+  no notes           {'1': 29.5, '2': 29.5, '3': 29.5, '4': 29.5, '5': 29.5, 'video': 29.5, 'textbook': 29.5, 'random': 29.5, 'unknown': 25.8}
+  no table           {'1': 23.0, '2': 32.8, '3': 32.7, '4': 34.5, '5': 34.6, 'video': 26.3, 'textbook': 32.8, 'random': 34.5, 'unknown': 2.8}
+  noisy sound        {'1': 22.3, '2': 27.4, '3': 27.2, '4': 28.4, '5': 28.6, 'video': 22.7, 'textbook': 27.4, 'random': 28.4, 'unknown': 0.5}
+  none               {'1': 26.4, '2': 33.0, '3': 32.9, '4': 34.5, '5': 34.6, 'video': 25.5, 'textbook': 33.0, 'random': 34.3, 'unknown': 2.9}
+  nothing to join    {'1': 21.1, '2': 28.8, '3': 28.8, '4': 33.7, '5': 34.6, 'video': 28.8, 'textbook': 28.8, 'random': 34.0, 'unknown': 2.7}
+  wrong notes        {'1': 17.4, '2': 21.8, '3': 22.4, '4': 23.4, '5': 23.6, 'video': 16.4, 'textbook': 21.8, 'random': 23.5, 'unknown': 2.0}
+  wrong table        {'1': 24.9, '2': 30.8, '3': 33.6, '4': 35.2, '5': 35.3, 'video': 24.2, 'textbook': 30.8, 'random': 35.2, 'unknown': 4.3}
+
+OUTSIDE THE FORMAT 140 scenes
+1         right  3336 wrong   70 unknown  545 left out  769 gain  23.33  Brier 0.095  wrong when sure 73/2834  no answer 0
+2         right  4068 wrong  112 unknown  258 left out  471 gain  28.26  Brier 0.073  wrong when sure 33/2998  no answer 0
+3         right  4087 wrong   77 unknown  234 left out  509 gain  28.64  Brier 0.068  wrong when sure 10/2983  no answer 0
+4         right  4307 wrong   46 unknown   76 left out  546 gain  30.44  Brier 0.046  wrong when sure 20/3497  no answer 0
+5         right  4395 wrong   19 unknown   74 left out  473 gain  31.26  Brier 0.044  wrong when sure 20/3510  no answer 0
+video     right  3500 wrong   71 unknown  635 left out  472 gain  24.49  Brier 0.099  wrong when sure 77/2729  no answer 0
+textbook  right  4066 wrong  112 unknown  260 left out  471 gain  28.24  Brier 0.074  wrong when sure 33/2988  no answer 0
+random    right  4381 wrong   37 unknown   73 left out  477 gain  31.03  Brier 0.045  wrong when sure 18/3487  no answer 0
+unknown   right   613 wrong    0 unknown 3279 left out  488 gain   4.38  Brier 0.146  wrong when sure 0/0  no answer 0
+gain 3 minus textbook: +0.400 (-0.044 to +0.844), 140 scenes; wrong: -0.250 (-0.418 to -0.082), 140 scenes
+gain 3 minus 2: +0.386 (-0.058 to +0.829), 140 scenes; wrong: -0.250 (-0.418 to -0.082), 140 scenes
+gain 4 minus 3: +1.793 (+1.140 to +2.445), 140 scenes; wrong: -0.221 (-0.393 to -0.050), 140 scenes
+gain 5 minus 4: +0.821 (+0.476 to +1.167), 140 scenes; wrong: -0.193 (-0.340 to -0.046), 140 scenes
+gain 5 minus random: +0.229 (-0.038 to +0.495), 140 scenes; wrong: -0.129 (-0.261 to +0.003), 140 scenes
+gain 5 minus textbook: +3.014 (+2.158 to +3.871), 140 scenes; wrong: -0.664 (-0.939 to -0.390), 140 scenes
+   3 minus textbook, four kinds with a planted contradiction: +2.100 (+0.855 to +3.345), 40 scenes
+   3 minus textbook, the other kinds: -0.280 (-0.504 to -0.056), 100 scenes
+   3 minus 2, four kinds with a planted contradiction: +2.100 (+0.855 to +3.345), 40 scenes
+   3 minus 2, the other kinds: -0.300 (-0.516 to -0.084), 100 scenes
+   4 minus 3, four kinds with a planted contradiction: +2.450 (+0.779 to +4.121), 40 scenes
+   4 minus 3, the other kinds: +1.530 (+0.885 to +2.175), 100 scenes
+wrong answers by measure: {'1': {'events': 16, 'invented events': 31, 'readings': 10, 'order': 10, 'left_of': 3}, '2': {'events': 22, 'invented events': 50, 'places': 11, 'readings': 10, 'order': 16, 'left_of': 3}, '3': {'events': 10, 'invented events': 38, 'places': 7, 'order': 15, 'left_of': 3, 'false alarms': 4}, '4': {'events': 2, 'invented events': 20, 'places': 6, 'order': 12, 'left_of': 3, 'false alarms': 3}, '5': {'events': 1, 'invented events': 5, 'places': 6, 'order': 1, 'left_of': 3, 'false alarms': 3}, 'video': {'events': 18, 'invented events': 20, 'places': 2, 'readings': 10, 'order': 18, 'left_of': 3}, 'textbook': {'events': 22, 'invented events': 50, 'places': 11, 'readings': 10, 'order': 16, 'left_of': 3}, 'random': {'events': 2, 'invented events': 15, 'places': 7, 'order': 9, 'left_of': 3, 'false alarms': 1}, 'unknown': {}}
+  clock              {'1': 15.8, '2': 18.4, '3': 22.0, '4': 28.0, '5': 29.1, 'video': 23.4, 'textbook': 18.4, 'random': 28.9, 'unknown': 0.8}
+  conflict           {'1': 21.6, '2': 26.3, '3': 28.6, '4': 29.8, '5': 30.0, 'video': 21.8, 'textbook': 26.3, 'random': 30.0, 'unknown': 1.8}
+  damaged chart      {'1': 27.0, '2': 32.7, '3': 32.3, '4': 33.8, '5': 34.6, 'video': 22.4, 'textbook': 32.7, 'random': 34.6, 'unknown': 2.9}
+  damaged sound      {'1': 22.1, '2': 25.8, '3': 25.8, '4': 27.0, '5': 28.6, 'video': 25.7, 'textbook': 25.8, 'random': 27.2, 'unknown': 3.9}
+  frames out of order {'1': 26.3, '2': 32.1, '3': 31.7, '4': 33.3, '5': 33.7, 'video': 25.4, 'textbook': 32.1, 'random': 34.3, 'unknown': 2.9}
+  instruction        {'1': 25.9, '2': 32.7, '3': 32.3, '4': 33.3, '5': 33.8, 'video': 26.3, 'textbook': 32.5, 'random': 33.8, 'unknown': 3.2}
+  missing frames     {'1': 26.5, '2': 31.6, '3': 30.5, '4': 31.2, '5': 31.9, 'video': 25.5, 'textbook': 31.6, 'random': 31.7, 'unknown': 4.0}
+  no notes           {'1': 29.9, '2': 29.9, '3': 29.9, '4': 29.9, '5': 29.9, 'video': 29.8, 'textbook': 29.9, 'random': 29.9, 'unknown': 26.2}
+  no table           {'1': 22.3, '2': 31.3, '3': 31.2, '4': 32.7, '5': 33.3, 'video': 26.5, 'textbook': 31.3, 'random': 32.9, 'unknown': 4.1}
+  noisy sound        {'1': 21.0, '2': 25.5, '3': 25.5, '4': 26.8, '5': 27.6, 'video': 23.3, 'textbook': 25.5, 'random': 27.4, 'unknown': 0.7}
+  none               {'1': 26.3, '2': 31.4, '3': 30.8, '4': 33.9, '5': 34.7, 'video': 24.7, 'textbook': 31.4, 'random': 34.7, 'unknown': 2.2}
+  nothing to join    {'1': 22.2, '2': 30.0, '3': 30.0, '4': 33.4, '5': 34.3, 'video': 29.9, 'textbook': 30.0, 'random': 33.9, 'unknown': 3.7}
+  wrong notes        {'1': 16.3, '2': 19.2, '3': 19.3, '4': 20.0, '5': 20.3, 'video': 14.7, 'textbook': 19.2, 'random': 20.3, 'unknown': 1.5}
+  wrong table        {'1': 23.4, '2': 28.7, '3': 31.1, '4': 33.0, '5': 35.8, 'video': 23.5, 'textbook': 28.7, 'random': 34.8, 'unknown': 3.4}
+
+hidden commands: answers unchanged 450 of 450

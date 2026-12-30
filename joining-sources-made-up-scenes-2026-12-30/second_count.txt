@@ -1,0 +1,76 @@
+scenes inside 560, outside 140
+
+== MAIN
+C1 3 - textbook: +0.6107 (+0.3591 to +0.8623)  more wrong -0.3357 (-0.4364 to -0.2350)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.5063 (+1.7590 to +3.2535)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C2 3 - 2: +0.6214 (+0.3694 to +0.8734)  more wrong -0.3357 (-0.4364 to -0.2350)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.5438 (+1.7990 to +3.2885)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C3 4 - 3: +1.9625 (+1.6228 to +2.3022)  more wrong -0.1554 (-0.2410 to -0.0697)  USEFUL GAIN
+C4 5 - 4: +0.3589 (+0.2271 to +0.4908)  more wrong -0.1393 (-0.2080 to -0.0706)  NO USEFUL GAIN
+C5 5 - random: +0.2714 (+0.1601 to +0.3828)  more wrong -0.1054 (-0.1590 to -0.0517)  NO USEFUL GAIN
+
+per scene: points, right, wrong, unknown, left out | Brier, wrong among p >= 0.9, answers with p | runs without OUT.json
+1         24.720 25.304 0.584 4.086 2.227 | 0.1160 468 of 11943, 15442 | 0
+2         30.118 30.875 0.757 0.884 0.943 | 0.0936 312 of 12672, 16213 | 0
+3         30.739 31.161 0.421 1.020 0.850 | 0.0828 122 of 12540, 16189 | 0
+4         32.702 32.968 0.266 0.546 0.204 | 0.0526 92 of 14851, 16509 | 0
+5         33.061 33.188 0.127 0.418 0.211 | 0.0498 74 of 14871, 16467 | 0
+video     25.818 26.148 0.330 2.470 2.720 | 0.1128 246 of 11079, 15108 | 0
+textbook  30.129 30.886 0.757 0.880 0.939 | 0.0943 307 of 12613, 16215 | 0
+random    32.789 33.021 0.232 0.507 0.205 | 0.0524 82 of 14747, 16509 | 0
+unknown   5.109 5.109 0.000 19.470 5.000 | 0.1763 0 of 0, 13764 | 0
+
+points per scene by kind: 1 2 3 4 5 video textbook random unknown
+clock                20.88 23.70 29.68 33.98 34.20 27.88 23.85 34.02 3.52
+conflict             22.27 26.62 29.05 30.85 31.20 24.05 26.62 31.15 2.52
+damaged chart        26.48 31.95 31.88 33.67 34.20 21.77 31.95 33.92 3.05
+damaged sound        22.88 27.02 27.02 29.57 30.07 27.02 27.02 29.80 4.88
+frames out of order  26.10 31.43 31.27 32.60 33.38 24.77 31.43 32.75 2.75
+instruction          26.52 32.95 32.83 34.42 34.65 26.60 32.95 34.55 3.00
+missing frames       25.90 32.23 31.43 32.52 32.83 25.25 32.23 32.40 3.38
+no notes             28.05 28.95 28.95 29.32 29.40 26.57 28.95 29.32 20.77
+no table             23.00 32.83 32.70 34.55 34.65 26.32 32.83 34.50 2.83
+noisy sound          27.05 32.15 32.00 33.42 34.05 27.30 32.15 33.55 4.95
+none                 26.38 32.98 32.92 34.45 34.58 25.52 32.98 34.27 2.85
+nothing to join      21.10 28.80 28.80 33.73 34.60 28.80 28.80 33.98 2.67
+wrong notes          24.55 29.25 29.20 30.48 30.70 23.48 29.25 30.55 10.00
+wrong table          24.93 30.80 32.62 34.25 34.35 26.10 30.80 34.27 4.35
+outside the format    24.46 29.43 29.69 31.51 32.41 25.51 29.41 32.09 5.21
+
+== L1 null right only word for word
+C1 3 - textbook: +0.6107 (+0.3591 to +0.8623)  more wrong -0.3357 (-0.4364 to -0.2350)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.5063 (+1.7590 to +3.2535)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C2 3 - 2: +0.6214 (+0.3694 to +0.8734)  more wrong -0.3357 (-0.4364 to -0.2350)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.5438 (+1.7990 to +3.2885)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C3 4 - 3: +1.9821 (+1.6381 to +2.3262)  more wrong -0.1554 (-0.2410 to -0.0697)  USEFUL GAIN
+C4 5 - 4: +0.3554 (+0.2234 to +0.4873)  more wrong -0.1393 (-0.2080 to -0.0706)  NO USEFUL GAIN
+C5 5 - random: +0.2714 (+0.1586 to +0.3843)  more wrong -0.1054 (-0.1590 to -0.0517)  NO USEFUL GAIN
+
+== L2 value wrong when table and chart disagree
+C1 3 - textbook: +0.6107 (+0.3591 to +0.8623)  more wrong -0.3357 (-0.4364 to -0.2350)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.5063 (+1.7590 to +3.2535)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C2 3 - 2: +0.6214 (+0.3694 to +0.8734)  more wrong -0.3357 (-0.4364 to -0.2350)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.5438 (+1.7990 to +3.2885)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C3 4 - 3: +1.9625 (+1.6228 to +2.3022)  more wrong -0.1554 (-0.2410 to -0.0697)  USEFUL GAIN
+C4 5 - 4: +0.3589 (+0.2271 to +0.4908)  more wrong -0.1393 (-0.2080 to -0.0706)  NO USEFUL GAIN
+C5 5 - random: +0.2714 (+0.1601 to +0.3828)  more wrong -0.1054 (-0.1590 to -0.0517)  NO USEFUL GAIN
+
+== L3 conflict is also first event of the thing heard
+C1 3 - textbook: +0.5357 (+0.2961 to +0.7754)  more wrong -0.2982 (-0.3914 to -0.2050)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.2437 (+1.5191 to +2.9684)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C2 3 - 2: +0.5464 (+0.3064 to +0.7865)  more wrong -0.2982 (-0.3914 to -0.2050)  USEFUL ONLY WHERE SOURCES CONTRADICT EACH OTHER
+     four planted kinds +2.2812 (+1.5586 to +3.0039)
+     other ten          -0.1475 (-0.2026 to -0.0924)
+C3 4 - 3: +1.9393 (+1.6055 to +2.2730)  more wrong -0.1446 (-0.2248 to -0.0645)  USEFUL GAIN
+C4 5 - 4: +0.3482 (+0.2199 to +0.4765)  more wrong -0.1339 (-0.2004 to -0.0675)  NO USEFUL GAIN
+C5 5 - random: +0.2714 (+0.1601 to +0.3828)  more wrong -0.1054 (-0.1590 to -0.0517)  NO USEFUL GAIN
+
+instruction test: answers changed in 0 of 450
+processor time, mean seconds: 1 0.331 2 0.332 3 0.332 4 0.334 5 0.334 video 0.332 textbook 0.334 random 0.335 unknown 0.000

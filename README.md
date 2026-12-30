@@ -22,11 +22,18 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+<<<<<<< HEAD
 ## New on 30 December 2026: warnings and forecasts on new real records
 **Two planned tests on 13 public sources never used before. No advantage over simple habits was shown.** [Warnings chosen by chances](new-real-records-2026-12-30) cost +0.006 (-0.059 to +0.072) against always or never warning; the better first look did not come back. A learned mixture of forecasts had 1.1% more error (-2.0 to +4.2) than the best simple mixture. Learning from more older data sets did help the learned mixture.
+=======
+## New on 30 December 2026: should a system improve its own improver with its own product?
+**Not in this test: it made things worse, a little.** [60 planned chains of five generations](fixed-or-replaced-improver-2026-12-30): when each new improver also took over the top level, the final improvers were worse by 0.0098 on a scale from 0 to 1 (0.0055 to 0.0140) than with a fixed textbook method on top. Its search was not short, but it used less processor time. One small made-up world.
+>>>>>>> c70700e83f1bce58e25e060b95212e79647c8617
 
 ## New on 30 December 2026: does it help to inherit the way of improving? Not shown
 **A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) was not shown to help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time, +0.021 (+0.008 to +0.033), but with 1.7 times the processor time. No CAIN-42 engine took part.
+## New on 30 December 2026: joining sound, pictures, tables and notes
+**[A planned exam on 560 made-up scenes](joining-sources-made-up-scenes-2026-12-30).** Looking up a weak trace again in another source was useful. Correcting the clock and naming contradictions was useful only where sources contradict each other. **Settings the program found by its own search were not usefully better than random search.** Two counts agree on all five verdicts. No AI model, no real photographs or speech.
 
 ## New on 30 December 2026: mathematics, new algorithms and proofs
 **We know of no new mathematics found by any program or session of ours.** [Directive 139, answered from the evidence](DIRECTIVE_139.md), no gate complete. The proof checker Lean accepted our proofs of known kinds of statements, and searches found a few useful variants of known methods. Getting better at finding them was tried and not shown.
@@ -113,8 +120,6 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **[Does it help to remember how good each source is?](memory-of-sources-2026-12-29)** A little, in made-up facts: a checked record beat a new start by 0.05 points per fact. Looking at all old statements again did better, and the advantage was not shown to grow, so this is not compounding.
 - **[Whom to believe when sources copy each other?](textbook-is-enough-2026-12-29)** A strong usual method comes so close to the limit that we build nothing of our own; our earlier method was worse. An earlier look had promised more, because its rivals were too weak.
 - **[Five-generation trials, more data](five-generation-trials-2026-12-29):** the first setting is added, and a sentence about computing is corrected.
-
-*Still running, no result yet:* trials on whether the top level should stay fixed or be replaced by its own product.
 
 ## New on 29 December 2026: the second-order evidence on one page
 [Our tests of "getting better at getting better"](SECOND_ORDER.md), wins and losses. The strongest win: [CAIN's search changed its own improvement process](second-order-audit-2026-12-29/README.md), and the new process made better improvements in 39 of 40 new campaigns, by +0.067 on a scale from 0 to 1. **On a wording it had never seen it gained exactly nothing,** and a chain of better and better improvers has not been shown.

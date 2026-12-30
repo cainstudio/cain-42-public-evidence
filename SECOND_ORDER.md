@@ -1,5 +1,5 @@
 # Second-order compounding intelligence: the evidence, wins and losses
-Can a system get better **at getting better**, pass that on, and do it again? Here are the tests on that question that we have reviewed so far, whatever they showed. Some older series (KSR, LEV, SIA, RSI-SO, RSI-HO) are not reviewed yet and are not used here, except where named. State: 29 December 2026.
+Can a system get better **at getting better**, pass that on, and do it again? Here are the tests on that question that we have reviewed so far, whatever they showed. Some older series (KSR, LEV, SIA, RSI-SO, RSI-HO) are not reviewed yet and are not used here, except where named. State: 30 December 2026.
 
 **In short.** In one test (E172) CAIN's search changed its own improvement process, and the new process made better improvements on new problems: +0.067 on a scale from 0 to 1, better in 39 of 40 campaigns, and again in a repeat. It did not carry over to a wording it had never seen. **A chain in which each generation improves the improving has not been shown.**
 
@@ -37,6 +37,7 @@ A higher level never passes because a lower one does.
 | [Engine, 16 lines](README.md#results) | recursive against fixed improver | +0.0018 [-0.0008, +0.0044] | **not shown** |
 | [KSR-81R, corrected](https://github.com/cainstudio/CAIN-42-Superorganism#readme) | recursive against fixed, equal computing | +0.043 [+0.021, +0.066] | positive, but below the bar of 0.05 set beforehand |
 | [Policy search](search-policy-studies-2026-12-29/README.md) | choosing search settings by score | 120 of 120 random settings beat the start | **lost** |
+| [**Fixed or replaced, 60 chains**](fixed-or-replaced-improver-2026-12-30/README.md) | the top level is replaced by each new improver | -0.0098 [-0.0140, -0.0055] against a fixed top level | **worse than leaving it fixed**; equal search, not equal processor time |
 
 Differences are on the scale of each test and cannot be compared with each other. For this page E172 and E179 were recalculated with new code, and the check programs of E170, E184 and E186 were run again. For the other E and KSR studies and SOP-3 we quote their reports.
 

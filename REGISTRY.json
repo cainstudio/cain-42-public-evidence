@@ -348,6 +348,58 @@
    "outside_replications": 0
   },
   {
+   "folder": "new-real-records-2026-12-30",
+   "id": "new-real-records-2026-12-30",
+   "initiative": "Directives 109 and 112",
+   "title": "Warnings and learned forecast mixtures on new real records",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Neither shown. Warnings: +0.006 (-0.059 to +0.072) against always or never, -0.044 (-0.099 to +0.011) against counting. Learned mixture: +1.1% error (-2.0 to +4.2) against the best simple one, a description without verdict. 13 sources, 3,867 series, planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "13 sources are few and some are related.",
+    "Old values held back, not forecasts of the future.",
+    "The AI model knows published results on some of the sets.",
+    "Made-up costs; nobody acted on a warning.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Warnings chosen by chances were not shown cheaper than simple habits; the lead of the first look did not come back.",
+    "A learned mixture was not shown better than a simple equal mixture.",
+    "Ranges meant to hold 80% held 58 to 92%."
+   ],
+   "related": [
+    "forecast-mixtures-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "warnings-by-chances-new-records",
+     "category": "benchmark",
+     "question": "Are warnings chosen by chances cheaper than simple habits on new real records?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.006 (-0.059 to +0.072) and -0.044 (-0.099 to +0.011), 13 sources",
+     "file": "warnings/rows.csv",
+     "exploratory": false
+    },
+    {
+     "id": "learned-mixture-new-records",
+     "category": "transfer",
+     "question": "Does a mixture learned on older data sets beat simple mixtures on new real records?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set",
+     "file": "shares/records.json",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "5093a14ae0cad0fede60004e7471c22f5b3abdee3f9910021dae864670ce8dbf",
+   "outside_replications": 0
+  },
+  {
    "folder": "longer-missions-2026-12-30",
    "id": "longer-missions-2026-12-30",
    "initiative": "Directive 125",
@@ -405,6 +457,83 @@
     }
    ],
    "manifest_sha256": "0e02ca958295884461cdc0febeb2eedbd04af586b3569dd6c33fb332caccb19f",
+   "outside_replications": 0
+  },
+  {
+   "folder": "joining-sources-made-up-scenes-2026-12-30",
+   "id": "joining-sources-made-up-scenes-2026-12-30",
+   "initiative": "Directive 104",
+   "title": "Joining sound, pictures, a table, a chart and notes: what does each added step bring?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One small made-up world; no real photographs, speech or films.",
+    "The two counts agree on every verdict but not on the points; the first two gains are not far above the limit of 0.5.",
+    "The answering program and the maker of the scenes are not public; only the counting can be repeated.",
+    "Stages of building, not generations; nothing about recursive self-improvement.",
+    "Internal check, no outside replication."
+   ],
+   "negative_findings": [
+    "Settings found by the program's own search were not usefully better than random search.",
+    "Correcting the clock and naming contradictions made the answers slightly worse in scenes without a planted contradiction.",
+    "In scenes that break the format the gain of stage 3 is not shown."
+   ],
+   "related": [],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "joining-contradictions-textbook",
+     "category": "benchmark",
+     "question": "Is correcting the clock and naming contradictions useful in general, against a textbook way of joining?",
+     "outcome": "NOT_SHOWN",
+     "result": "useful only where sources contradict each other: +0.74 on average (0.47 to 1.01), but -0.15 in all other scenes",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-contradictions-before",
+     "category": "benchmark",
+     "question": "Is correcting the clock and naming contradictions useful in general, against the stage before?",
+     "outcome": "NOT_SHOWN",
+     "result": "useful only where sources contradict each other: +0.75 on average (0.48 to 1.02), but -0.15 in all other scenes",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-look-again",
+     "category": "benchmark",
+     "question": "Is looking up weak traces again useful?",
+     "outcome": "SUPPORTED",
+     "result": "+1.92 points per scene (1.58 to 2.25), second count +1.96",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-own-settings",
+     "category": "benchmark",
+     "question": "Are settings found by the program's own search useful?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.31 (0.19 to 0.42), below the 0.5 called useful",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "joining-own-settings-random",
+     "category": "benchmark",
+     "question": "Are they usefully better than random search?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.21 (0.10 to 0.31), below the 0.5 called useful",
+     "file": "raw/answers.jsonl.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "0205b8cb295e47b4c8d549c41ea69ecdaebbac73fa6bc5a85333a4244236582f",
    "outside_replications": 0
   },
   {
@@ -576,7 +705,58 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "7aadc98bc7f2ba571a4525c9d41f8b88efa0ed92dc0f00c29fcb074c27d9a8d3",
+   "manifest_sha256": "f22068b7fcf969d11c92b964bd2b23c91339d53313de315ef01e3d4a502ae3ae",
+   "outside_replications": 0
+  },
+  {
+   "folder": "fixed-or-replaced-improver-2026-12-30",
+   "id": "fixed-or-replaced-improver-2026-12-30",
+   "initiative": "Directive 78, separate smaller test",
+   "title": "Should the top level be replaced by its own product?",
+   "category": "second_order",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No. In 60 planned chains the replaced line ended with worse improvers, by 0.0098 (0.0055 to 0.0140) on a scale from 0 to 1, although in 55 of them its top level searched about as much or more. One small made-up world; processor time was not equal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One small artificial world and one kind of replacement; a textbook method solves the tasks as well.",
+    "Equal search, but not equal processor time: 205 against 445 seconds per chain.",
+    "Internal check by a second AI session; the engine is private and nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Replacing the top level by its own product made the final improvers worse.",
+    "The better improvers of the fixed line brought no better solver in the last generation.",
+    "The replaced line almost stopped finding improvers after generation 3."
+   ],
+   "related": [
+    "five-generation-trials-2026-12-29",
+    "second-order-audit-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "planc-main",
+     "category": "second_order",
+     "question": "Is an improver of improvers better when it is replaced by its own product?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful",
+     "file": "scores.csv",
+     "exploratory": false
+    },
+    {
+     "id": "planc-guess",
+     "category": "second_order",
+     "question": "Does a fixed improver of improvers beat guessing after five generations?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0169 (+0.0122 to +0.0215)",
+     "file": "scores.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "ef7e46a15df0398fba60521377ef1ecbb81f0c2cc337d16b3afc280468cacea8",
    "outside_replications": 0
   },
   {
@@ -2431,7 +2611,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "134d144bcc6039109b252e2a4823f3d0da28c90a3550704e6aadd9508c16bd56",
+   "manifest_sha256": "5398462ef296c5e977d25c1481c611c7074e6ec6c297b605861454cd5dedf25a",
    "outside_replications": 0
   },
   {

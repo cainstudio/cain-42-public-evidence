@@ -11,10 +11,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [How much could the right method for each kind of problem bring?](right-method-per-kind-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory. |
 | [Can an agent learn to refuse when conditions are really new?](refusing-in-new-conditions-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory. |
 | [Is sharing still worth it when one member lies?](one-liar-in-a-team-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie. |
+| [Warnings and learned forecast mixtures on new real records](new-real-records-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Warnings: +0.006 (-0.059 to +0.072) against always or never, -0.044 (-0.099 to +0.011) against counting. Learned mixture: +1.1% error (-2.0 to +4.2) against the best simple one, a description without verdict. 13 sources, 3,867 series, planned, internal. |
 | [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
+| [Joining sound, pictures, a table, a chart and notes: what does each added step bring?](joining-sources-made-up-scenes-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search. |
 | [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
+| [Should the top level be replaced by its own product?](fixed-or-replaced-improver-2026-12-30) | 2026-12-30 | second order | REPRODUCIBLE | No. In 60 planned chains the replaced line ended with worse improvers, by 0.0098 (0.0055 to 0.0140) on a scale from 0 to 1, although in 55 of them its top level searched about as much or more. One small made-up world; processor time was not equal. |
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
@@ -80,9 +83,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does sharing still pay with one liar when all is believed, known kind? | verification, exploratory | **CONTRADICTED** | -0.030 points per mission (-0.046 to -0.014) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when members check who said it, known kind? | verification, exploratory | **SUPPORTED** | +0.015 points per mission (+0.002 to +0.027) against three alone, small | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when all is believed, harder kind? | verification, exploratory | **SUPPORTED** | +0.029 points per mission (+0.009 to +0.050) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
+| Are warnings chosen by chances cheaper than simple habits on new real records? | benchmark | **NOT SHOWN** | +0.006 (-0.059 to +0.072) and -0.044 (-0.099 to +0.011), 13 sources | [rows.csv](new-real-records-2026-12-30/warnings/rows.csv) |
+| Does a mixture learned on older data sets beat simple mixtures on new real records? | transfer | **DESCRIPTIVE** | +1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set | [records.json](new-real-records-2026-12-30/shares/records.json) |
 | Do longer missions need a person more often? | verification, exploratory | **SUPPORTED** | -14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | Does length cost anything where every step can be checked? | verification, exploratory | **NOT SHOWN** | +0.5 points (-0.9 to +2.0), same number of faults at every length | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | How many questions would believing an ok spare? | verification, exploratory | **DESCRIPTIVE** | up to 4,239 of 5,220, wrong in 194 | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
+| Is correcting the clock and naming contradictions useful in general, against a textbook way of joining? | benchmark | **NOT SHOWN** | useful only where sources contradict each other: +0.74 on average (0.47 to 1.01), but -0.15 in all other scenes | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Is correcting the clock and naming contradictions useful in general, against the stage before? | benchmark | **NOT SHOWN** | useful only where sources contradict each other: +0.75 on average (0.48 to 1.02), but -0.15 in all other scenes | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Is looking up weak traces again useful? | benchmark | **SUPPORTED** | +1.92 points per scene (1.58 to 2.25), second count +1.96 | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Are settings found by the program's own search useful? | benchmark | **NOT SHOWN** | +0.31 (0.19 to 0.42), below the 0.5 called useful | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Are they usefully better than random search? | benchmark | **NOT SHOWN** | +0.21 (0.10 to 0.31), below the 0.5 called useful | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
 | Do five generations beat one long search with the same limit of runs? | benchmark | **NOT SHOWN** | +0.002 (-0.007 to +0.012) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Does inheriting the agent beat starting anew in each generation? | benchmark | **SUPPORTED** | +0.021 (+0.008 to +0.033); 1.7 times the processor time | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Does inheriting the improver's settings help (second order)? | benchmark | **NOT SHOWN** | -0.003 (-0.012 to +0.006) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
@@ -91,6 +101,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Did lines of the main engine end above their start? | benchmark, exploratory | **DESCRIPTIVE** | 365 of 396 ended above their start, none below; 29 adopted steps were worse than their parent | [lines.csv](improvements-per-line-2026-12-30/lines.csv) |
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
+| Is an improver of improvers better when it is replaced by its own product? | second order | **CONTRADICTED** | -0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful | [scores.csv](fixed-or-replaced-improver-2026-12-30/scores.csv) |
+| Does a fixed improver of improvers beat guessing after five generations? | second order, exploratory | **SUPPORTED** | +0.0169 (+0.0122 to +0.0215) | [scores.csv](fixed-or-replaced-improver-2026-12-30/scores.csv) |
 | Do first looks that were not the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 8 of 9 kept at least 81% of their size | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
 | Do first looks picked as the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 0 of 2 | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
 | Does the most similar other data set make a better start than equal weights? | transfer, exploratory | **NOT SHOWN** | +2.4% error [-5.0, +9.8], worst set +19.2% | [rows_teachers.csv](experience-on-real-series-2026-12-30/rows_teachers.csv) |
@@ -312,16 +324,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 30 |
-| DESCRIPTIVE | 19 |
+| CONTRADICTED | 31 |
+| DESCRIPTIVE | 20 |
 | INVALID | 2 |
-| NOT SHOWN | 87 |
-| SUPPORTED | 105 |
+| NOT SHOWN | 92 |
+| SUPPORTED | 107 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 20 |
+| benchmark | 26 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -329,28 +341,28 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | generations | 11 |
 | governance | 3 |
 | negative | 44 |
-| second order | 16 |
-| transfer | 10 |
+| second order | 18 |
+| transfer | 11 |
 | verification | 21 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 50 |
+| REPRODUCIBLE | 53 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 5 |
+| benchmark | 6 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |
-| negative | 17 |
-| second_order | 5 |
+| negative | 18 |
+| second_order | 6 |
 | verification | 8 |
 
 Outside replications: **0**

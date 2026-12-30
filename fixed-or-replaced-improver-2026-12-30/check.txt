@@ -1,0 +1,19 @@
+MAIN, planned: improver of the fixed line minus improver of the replaced line
+all chains: +0.0098 (+0.0055 to +0.0140), p below .001, 60 chains
+without chains with less search: +0.0108 (+0.0064 to +0.0153), p below .001, 55 chains
+second scoring, all chains: +0.0113 (+0.0070 to +0.0155), p below .001, 60 chains
+second scoring, without them: +0.0122 (+0.0077 to +0.0166), p below .001, 55 chains
+chains: fixed better 25, replaced better 8, same final improver 27
+
+SEARCH RULE: search of the replaced line divided by the fixed line, at least .98
+mean 1.21, smallest 0.84, largest 1.42; below .98: 5 of 60 (chains 13, 16, 22, 29, 49); allowed: 6
+all tests together: 0.946
+processor seconds per chain: fixed 445, self equal 205, self 205
+
+EXPLORATORY
+fixed minus guessing: +0.0169 (+0.0122 to +0.0215), p below .001, 60 chains
+self equal minus guessing: +0.0071 (+0.0032 to +0.0110), p below .001, 60 chains
+self minus self equal, largest difference in any chain: 0.0000
+solver of the last generation, fixed minus replaced: -0.0030 (-0.0074 to +0.0013), p 0.171, 60 chains
+improver replaced per chain, of 5 generations: fixed 1.62, self equal 1.12
+by generation, share of chains: fixed 0.62 0.43 0.23 0.18 0.15; self equal 0.62 0.30 0.15 0.02 0.03
