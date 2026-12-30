@@ -200,7 +200,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
-| Latest public audit: Scan 20, 30 December 2026 | **described** | QUALIFIED, not a PASS; 5 of 7 areas PASS; cainstudio.online corrected live; S18-01 closed; the live Hugging Face Space still overclaims and some status texts were stale | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-20-30-december-2026) |
+| Latest public audit: Scan 21, 30 December 2026 | **described** | QUALIFIED, not a PASS; 3 of 7 areas PASS (open-core tools, main scientific claims, KSR records); C1 closed (HF Space retired, cainstudio.online clean); S21-01..S21-04 corrected in repos after the scan | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-21-30-december-2026) |
 | Public claims | **described** | QUALIFIED | one audit | [open](audit-scan-13) |
 
 ## All rows of the registry, by category

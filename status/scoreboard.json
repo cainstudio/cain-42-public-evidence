@@ -915,12 +915,12 @@
    "all_rows_of_category": "audit",
    "evidence": [
     {
-     "question": "Latest public audit: Scan 20, 30 December 2026",
+     "question": "Latest public audit: Scan 21, 30 December 2026",
      "outcome": "DESCRIPTIVE",
-     "result": "QUALIFIED, not a PASS; 5 of 7 areas PASS; cainstudio.online corrected live; S18-01 closed; the live Hugging Face Space still overclaims and some status texts were stale",
+     "result": "QUALIFIED, not a PASS; 3 of 7 areas PASS (open-core tools, main scientific claims, KSR records); C1 closed (HF Space retired, cainstudio.online clean); S21-01..S21-04 corrected in repos after the scan",
      "size": "one audit, 15 repositories",
      "exploratory": false,
-     "package": "README.md#external-ai-audit-scan-20-30-december-2026",
+     "package": "README.md#external-ai-audit-scan-21-30-december-2026",
      "in_registry": false
     },
     {
