@@ -26,7 +26,7 @@ Report of 30 December 2026. It adds no new test; it puts finished tests beside t
 | not shown | [search policy studies](search-policy-studies-2026-12-29) | +0.051 (-0.004 to +0.106) |
 | not shown | [offline experiments](offline-experiments-2026-12-27), reuse + repair | +0.0007 (-0.0032 to +0.0045) |
 | worse than the better part | [advisers with common errors](advisers-with-common-errors-2026-12-29), sureness added to common errors | -0.013 and -0.007, beside the plan |
-| worse | [offline experiments](offline-experiments-2026-12-27), crossover | -0.0084 (-0.0155 to -0.0013) |
+| worse | [offline experiments](offline-experiments-2026-12-27), crossover with only legal programs, against no crossover | -0.0134 (-0.0209 to -0.0058), counted afterwards |
 | whole against best part: not shown | [coordinator](coordination-and-memory-2026-12-29) -0.039 (-0.131 to +0.052, minus is better); [seven forecasting methods](experience-on-real-series-2026-12-30) -1.1% (-9.7 to +7.4); [three rovers](agent-in-a-grid-world-2026-12-29) against one with equal experience, known kind | +0.013 (-0.014 to +0.040) for the rovers |
 
 **Against the best single part, joining is mixed, also for parts that do the same job.** Planned tests with a gain: the best few advisers against the one expert (+0.055 and +0.034 points per question, [here](advisers-with-common-errors-2026-12-29)); search methods that hand solutions on, against the same rotation without it (-0.208, -0.344 to -0.073, minus is better); three rovers that share against three alone (+0.025 and +0.020 points per mission). Where the rival was stronger (best single search method, one rover with equal experience in the known kind) nothing was shown. So the strength of the rival may explain the split, not the kind of pair.

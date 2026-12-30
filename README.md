@@ -22,13 +22,11 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
-<<<<<<< HEAD
 ## New on 30 December 2026: warnings and forecasts on new real records
-**Two planned tests on 13 public sources never used before. No advantage over simple habits was shown.** [Warnings chosen by chances](new-real-records-2026-12-30) cost +0.006 (-0.059 to +0.072) against always or never warning; the better first look did not come back. A learned mixture of forecasts had 1.1% more error (-2.0 to +4.2) than the best simple mixture. Learning from more older data sets did help the learned mixture.
-=======
+**Two planned tests on 13 public sources never used before. No advantage over the strongest simple ways was shown.** [Warnings chosen by chances](new-real-records-2026-12-30) cost +0.006 (-0.059 to +0.072) against always or never warning; the better first look did not come back. A learned mixture of forecasts had 1.1% more error (-2.0 to +4.2) than the best simple mixture. Learning from seven older data sets was better than from one.
+
 ## New on 30 December 2026: should a system improve its own improver with its own product?
 **Not in this test: it made things worse, a little.** [60 planned chains of five generations](fixed-or-replaced-improver-2026-12-30): when each new improver also took over the top level, the final improvers were worse by 0.0098 on a scale from 0 to 1 (0.0055 to 0.0140) than with a fixed textbook method on top. Its search was not short, but it used less processor time. One small made-up world.
->>>>>>> c70700e83f1bce58e25e060b95212e79647c8617
 
 ## New on 30 December 2026: does it help to inherit the way of improving? Not shown
 **A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) was not shown to help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time, +0.021 (+0.008 to +0.033), but with 1.7 times the processor time. No CAIN-42 engine took part.

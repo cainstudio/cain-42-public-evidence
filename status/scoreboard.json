@@ -453,6 +453,15 @@
    "all_rows_of_category": "transfer",
    "evidence": [
     {
+     "question": "Does a mixture learned on older data sets beat simple mixtures on new real records?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set",
+     "size": "13 sources, 22 records",
+     "exploratory": false,
+     "package": "new-real-records-2026-12-30",
+     "note": null
+    },
+    {
      "question": "Does the most similar other data set make a better start than equal weights?",
      "outcome": "NOT_SHOWN",
      "result": "+2.4% error [-5.0, +9.8], worst set +19.2%",

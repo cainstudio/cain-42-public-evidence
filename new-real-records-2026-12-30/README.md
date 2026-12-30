@@ -1,5 +1,5 @@
 # Two tests on new real records: warnings not shown cheaper than habits, learned mixtures not shown better than a simple one
-30 December 2026. Plans, programs and forecasts were locked before the data were downloaded. **Both had looked more hopeful on earlier data.**
+30 December 2026. Plans, programs and forecasts were locked before the data were downloaded. **The warnings had looked more hopeful on earlier data; the mixture had already shown no gain over simple mixtures there.**
 
 Real time series from public collections that no program of ours had used before: shop sales, web page views, air quality, weather, car traffic, pedestrians, COVID records, Bitcoin, and the three M forecasting competitions. 15 sources with 24 records were chosen by a written rule; two sources (car parts, solar power) fell out by that rule, because their series are too short. **13 sources, 22 records and 3,867 series remain.** The unit is the source. All intervals are 95%.
 
@@ -15,8 +15,9 @@ The rule warns when the chance of an event is high enough. A needless warning co
 | 10 | +0.015 (-0.015 to +0.046), 4 of 13 | -0.039 (-0.121 to +0.043), 9 of 13 | none |
 
 - By the locked plan, the second and third row get a verdict only if the row before is won.
-- **The first look on seven earlier data sets had been better:** -0.078 (-0.157 to +0.002) and -0.035 (-0.062 to -0.009) for the first row. The lead over "always or never" did not come back.
+- **The first look on seven earlier data sets had been better:** -0.078 (-0.157 to +0.002) and -0.035 (-0.062 to -0.009) for the first row. The lead over "always or never" did not come back; a small lead is not ruled out.
 - The first rival is strong: the better of the two habits is picked for each kind of event and each record afterwards. In real life nobody knows it beforehand.
+- **Simpler still, looked at afterwards:** warning whenever the middle forecast itself shows the event. At cost 1 it was 0.029 cheaper than our rule on average (-0.010 to +0.068, not shown); at cost 3 it was far worse.
 - The AI session had given the first row a chance of 50% to be won, the second 40%, the third 15%.
 
 ## 2. Does experience from other data make a better mixture of forecasts? Not shown against the simple one
@@ -30,11 +31,11 @@ How much weight each usual method gets was learned on [seven older data sets](..
 | Theta, a well-known method | -1.7 (-9.4 to +6.0) | 6 of 13 | also better |
 | plain mean of the seven methods | -2.9 (-7.5 to +1.7) | 7 of 13 | also better |
 | median of the seven methods | +0.3 (-8.8 to +9.4) | 6 of 13 | also worse |
-| the same learning from three old data sets | **-1.1 (-2.0 to -0.1)** | 10 of 13 | also better |
+| the same learning from three old data sets | -1.1 (-2.0 to -0.1) | 10 of 13 | also better |
 | the same learning from one old data set | **-3.7 (-5.0 to -2.3)** | 13 of 13 | also better |
 
 - By the plan the first two rivals count most. Against both, the interval includes zero.
-- **More earlier experience did give a better learned mixture** (last two rows). It still was not shown better than a simple one.
+- **Learning from seven data sets was better than from one,** in all 13 sources. Against three the lead is small and would not survive a correction for eight comparisons. The learned mixture was still not shown better than a simple one.
 - **The ranges promised too much.** They were meant to hold 80% of the values; they held 58% (M1) to 92% (Dominick shops). Only 4 of 13 sources lay between 70 and 90%.
 - The three forecasts of the AI session, with chances of 10, 20 and 35%, all did not come true: a gain of at least 2% over the first rival, the same over the second, and ranges that hold in half of the sources.
 
