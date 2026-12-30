@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: noticing change, adapting, reorganising
+**A system that reorganises itself and gets better at adapting is not shown.** [Directive 131, answered from the evidence](DIRECTIVE_131.md), no gate complete. Some changes are noticed well and recognising an old situation helps; in really new ones no advantage over refusing to answer was shown.
+
 ## New on 30 December 2026: working together, and what one liar does
 **Cooperation that improves over generations is not shown, and no program of ours has ever negotiated or formed a coalition** (searched by words). [Directive 126, answered from the evidence](DIRECTIVE_126.md), no gate complete. New look: [one liar among three simulated rovers](one-liar-in-a-team-2026-12-30) turned the gain of sharing into a loss in the known kind of world, unless the members checked who said what.
 
