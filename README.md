@@ -35,6 +35,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **Three more directives, answered from the evidence:** [many connected systems (117)](DIRECTIVE_117.md), [knowledge that builds up (119)](DIRECTIVE_119.md), [does the system know itself (124)](DIRECTIVE_124.md). **In none of them is growth over five generations shown, and no gate is complete.**
 - **[Learning together without giving data away (127)](DIRECTIVE_127.md):** hardly begun. No method for it was built or tested here, and we advise against inventing our own.
 - **[Directive 128, answered from the evidence](DIRECTIVE_128.md):** no program of ours has ever learned or weighed what people prefer, so there is no evidence that CAIN-42 is aligned with human values. No gate is complete.
+- **[Directive 129, answered from the evidence](DIRECTIVE_129.md):** how far did our findings get? 225 questions tested, 99 answered with yes, **none repeated outside, and we know of nobody outside who uses one.** No gate is complete.
 
 ## New on 30 December 2026: does an agent recognise the old, and admit the new?
 [A planned test on real handwritten digits](changing-conditions-digits-2026-12-30): conditions change without notice, and answers come late. An agent that keeps its older models and compares new pictures with those they know did better over all than a known rule (+0.17 points per answer) and used its old knowledge again. **In really new conditions it was not shown to beat saying "I do not know" to everything.** Known methods, one data set, no self-improvement.
