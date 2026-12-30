@@ -25,6 +25,10 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 30 December 2026: how far do five generations get?
 **Five improvements in a row were never seen in our main engine.** [Directive 136, answered from the evidence](DIRECTIVE_136.md), no gate complete. New count: in [396 lines of six or eight generations](improvements-per-line-2026-12-30) most improved once and then stood still, and none improved more than three times. Whether the engine or the tasks were the limit is not known.
 
+## New on 30 December 2026: connecting systems, and inventing
+- **A network of different intelligent systems that gets better at working together is not shown.** [Directive 134, answered from the evidence](DIRECTIVE_134.md): outside systems have checked or judged our work, none has solved a task together with ours.
+- **We claim no invention.** [Directive 135, answered from the evidence](DIRECTIVE_135.md): our programs put together building blocks they were given. Twice that gave something clearly useful on kinds of problems never seen.
+
 ## New on 30 December 2026: what is computing worth, and where should it be spent?
 **A system that spends its computing better from generation to generation is not shown.** [Directive 133, answered from the evidence](DIRECTIVE_133.md), no gate complete. More computing helped by less each time, simple spending rules were hard to beat, and in 45 made-up worlds a rival with 35% more computing caught up with our growing knowledge on new problems.
 
