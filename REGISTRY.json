@@ -2,6 +2,45 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "which-parts-earned-their-place-2026-12-30",
+   "id": "which-parts-earned-their-place-2026-12-30",
+   "initiative": "Directive 103",
+   "title": "Which parts of our research earned their place?",
+   "category": "census",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "The outcomes were known when tests were assigned to parts; a second session agreed on 21 of 25 verdicts.",
+    "Counting tests ignores the size of a gain.",
+    "Most earned parts won one test in a made-up world.",
+    "No outside replication of any part."
+   ],
+   "negative_findings": [
+    "10 of 25 parts won no planned test.",
+    "An improver that improves itself: 2 planned tests won, 12 not won."
+   ],
+   "related": [],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "parts-earned",
+     "category": "census",
+     "question": "How many of 25 parts won a planned test and lost none?",
+     "outcome": "DESCRIPTIVE",
+     "result": "6 earned, 9 mixed, 10 not earned",
+     "file": "tests.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "b4d95665a20e4ce345bc132bc182cd7c5c50078ea7e3f29e30681715b1a59849",
+   "outside_replications": 0
+  },
+  {
    "folder": "what-our-tests-notice-2026-12-30",
    "id": "what-our-tests-notice-2026-12-30",
    "initiative": "Directive 113",
@@ -197,6 +236,56 @@
     }
    ],
    "manifest_sha256": "cacecc3b6bb36a1e9cf08afd6d032247ef50a24f9ba0c2050a732a419835e343",
+   "outside_replications": 0
+  },
+  {
+   "folder": "refusing-in-new-conditions-2026-12-30",
+   "id": "refusing-in-new-conditions-2026-12-30",
+   "initiative": "Directive 115",
+   "title": "Can an agent learn to refuse when conditions are really new?",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Exploratory, 12 streams, no locked plan, comparisons not corrected.",
+    "Only two textbook corrections were tried.",
+    "The agent is not public here, so only the count can be repeated.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Neither way of correcting confidence helped in really new conditions.",
+    "The suspected cause was wrong."
+   ],
+   "related": [
+    "changing-conditions-digits-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "refuse-by-calibration",
+     "category": "negative",
+     "question": "Does confidence corrected by the answers given help in really new conditions?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.003 points per picture (-0.013 to +0.008)",
+     "file": "rows.csv",
+     "exploratory": true
+    },
+    {
+     "id": "refuse-by-age",
+     "category": "negative",
+     "question": "Does the same, by age of the models, help when a wrong answer costs 3?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.014 (-0.007 to +0.035)",
+     "file": "rows.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "690bb8f341e0ef188b585b26a143fa8e39d918906bd897d55b3356e203b7d9d2",
    "outside_replications": 0
   },
   {
