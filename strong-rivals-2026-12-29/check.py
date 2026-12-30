@@ -1,5 +1,7 @@
 """Calculates every number of README.md again from the tables. Python 3.8 or newer, nothing else: python3 -I check.py
 It checks the arithmetic, not how the rows came about; the programs are not published."""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import csv, os, statistics as st, sys
 H = os.path.dirname(os.path.abspath(__file__)); T = lambda n: list(csv.reader(open(os.path.join(H, n))))
 h, *R = T("textbook.csv"); print("1. Textbook method against ours, new problems solved, of 100")
@@ -17,3 +19,5 @@ for a, top in (("same", "same: knows the chances"), ("changed", "changed: knows 
 h, *R = T("planning_series.csv"); MAIN = ("no change", "slower", "faster", "two jobs swap", "little by little"); print(f"5. Twelve projects in a row, {len(R)} development worlds, share of the possible money, five kinds of world count equally")
 A = sorted(((st.fmean(st.fmean(float(r[j]) for r in R if r[1] == k) for k in MAIN), h[j]) for j in range(2, len(h))), reverse=True); [print(f"   {n}: {v:.1f}") for v, n in A]
 for k in ("two changes", "there and back"): print(f"   {k}: ours {st.fmean(float(r[h.index('ours: notices slower or faster')]) for r in R if r[1] == k):.1f}, published change detection {st.fmean(float(r[h.index('published change detection')]) for r in R if r[1] == k):.1f}")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "check.txt").read_text(): sys.exit("the output differs from check.txt")

@@ -1,4 +1,6 @@
 """second count: own packing for the outcomes, own averages for the tests"""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import collections, json, math, os, random, statistics as st, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, "../compact"); import compact as K
 sys.argv = ["x", "none"]; src = open("../compact/second.py").read(); ns = {"collections": collections}; exec(src[src.index("def bf"):src.index("def pack(")], ns)
@@ -23,3 +25,5 @@ for (a, o), v in R.items():
     if a == "plain": [by[o[s]].append(v[3][o[s]] - v[s][o[s]]) for s in range(3)]
 T = [json.loads(l) for k in range(4) for l in open(f"train-{k}.jsonl")]; j = min(range(4), key=lambda j: sum(d["e"][j] for d in T))
 print(f"F1 {st.mean(map(st.mean, by.values())):+.3f}  F2 {end('keep 10') - end('plain'):+.3f}  F3 {end('keep 10') - st.mean(st.mean(d['e'][j] - min(d['e']) for d in w) for w in E):+.3f}  (fixed rule {j}; {len(R)} courses)")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "second.txt").read_text(): sys.exit("the output differs from second.txt")

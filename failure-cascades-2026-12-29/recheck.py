@@ -1,5 +1,8 @@
 """python3 -I recheck.py           counts the five planned tests again from the raw rows (plain Python, seconds)
 python3 -I recheck.py --world   makes 16 of the 160 networks again and lets failures spread part by part (needs numpy, about a minute)"""
+import io, sys
+COMPARE, SHOWN = "--world" not in sys.argv, sys.stdout
+if COMPARE: sys.stdout = io.StringIO()        # keep the output, to compare it at the end
 import glob, json, math, os, random, statistics as st, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = sorted((json.loads(l) for p in glob.glob(f"{H}/exam-rows-?.jsonl") for l in open(p)), key=lambda r: r["name"]); assert len({r["name"] for r in R}) == len(R) == 160
 def show(t, d): m, s = st.fmean(d), st.stdev(d) / math.sqrt(len(d)); print(f"{t}: {m:+.3f} ({m - 2.61 * s:+.3f} to {m + 2.61 * s:+.3f}), n {len(d)}")
@@ -25,3 +28,6 @@ else:
             c.append(st.fmean(D))
         gap += [a - b for a, b in zip(c, r["curve"])]
     print(f"{len(R[::10])} networks, {len(gap)} points: mean difference {st.fmean(gap):+.4f}, mean absolute {st.fmean(map(abs, gap)):.4f}, largest {max(map(abs, gap)):.3f}")
+if COMPARE:
+    TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+    if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "recheck.txt").read_text(): sys.exit("the output differs from recheck.txt")

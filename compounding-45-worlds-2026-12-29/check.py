@@ -1,5 +1,7 @@
 """Calculates every number of README.md again from worlds.csv. Needs Python 3.8 or newer and nothing else: python3 -I check.py
 Layouts count equally. The interval is the wider of a normal one and a resampling one, 99%. It checks the arithmetic, not how the scores came about."""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import csv, math, os, random, statistics as st, sys
 R = list(csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "worlds.csv")))); E = "exam solved of 40: "; r = random.Random(1)
 T = [("T1", "half", .0317), ("T2", "early", .0456), ("T3", "none", .0894), ("T4", "random", .2633), ("T5", None, .1419), ("T6", "round 3", .0461), ("T7", "direct", .21)]
@@ -27,4 +29,7 @@ for t, what, said, above in (("H1", "exam", 0, False), ("H2", "learning", .0919,
     print("OK  " if ok else "FAIL", t, f"growing minus the rival with more computing, {what:8}", f"{100*m:+6.2f} points [{100*lo:+.2f}, {100*hi:+.2f}]", {k: round(100 * st.fmean(v), 1) for k, v in sorted(G.items())}, "better/equal/worse", sum(y > 0 for y in V), sum(y == 0 for y in V), sum(y < 0 for y in V), "" if above else "NOT above zero")
 M = [(float(q["processor seconds: growing (measured in six worlds)"]), float(q["processor seconds: half time, 35% more"])) for q in Q.values() if q["processor seconds: growing (measured in six worlds)"]]; print(f"processor seconds in {len(M)} worlds: growing {sum(a for a, _ in M):.0f}, the rival with more computing {sum(b for _, b in M):.0f}")
 print("growing, learning problems solved after each round:", [round(st.fmean(int(x[f"learning solved of 150, growing, round {i}"]) for x in R), 1) for i in range(1, 7)])
-print("All numbers follow from the table." if not bad else f"{bad} do NOT follow."); sys.exit(bool(bad))
+print("All numbers follow from the table." if not bad else f"{bad} do NOT follow.")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "check.txt").read_text(): sys.exit("the output differs from check.txt")
+sys.exit(bool(bad))

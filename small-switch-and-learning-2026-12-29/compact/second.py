@@ -1,4 +1,7 @@
 """second count of the compact switch: own packing and own reading of the rule, only the stream generator is shared. second.py PART PARTS | sum"""
+import io, sys
+COMPARE, SHOWN = sys.argv[1:] == ["sum"], sys.stdout
+if COMPARE: sys.stdout = io.StringIO()        # keep the output, to compare it at the end
 import collections, json, math, sys, statistics as st
 from pathlib import Path
 H = Path(__file__).resolve().parent
@@ -34,3 +37,6 @@ else:
     a, b = map(int, sys.argv[1:])
     with open(H / f"second-{a}.jsonl", "w") as f:
         for s in sorted(R)[a::b]: S = K.stream(s); f.write(json.dumps({"s": s, "bf": pack(S, False), "c": pack(S, True)}) + "\n")
+if COMPARE:
+    TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+    if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "second.txt").read_text(): sys.exit("the output differs from second.txt")

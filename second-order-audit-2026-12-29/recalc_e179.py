@@ -1,5 +1,7 @@
 """Recalculates E179 from its public raw rows. Own code: uses neither the E179 programs nor their verifier. Python 3 only: python3 -I recalc_e179.py
 Two intervals: over tasks (as published) and over campaigns, which is the fair unit, because tasks of one campaign share random numbers."""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import json, math, os, random, statistics as st, sys
 F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "e179"); R = [json.loads(l) for l in open(F + "/sealed_rows.jsonl")]; chains = []; last = None; bad = 0
 for r in R:
@@ -17,4 +19,7 @@ for name, ch in zip(names, chains):
     a, b = st.fmean(keep[1][0]), st.fmean(keep[2][1]); print(f"      same program, two sets of campaigns: generation 1 as child {a:.3f}, as parent {b:.3f} (noise between sets {b-a:+.3f})")
     reached = max((g for g in ch if all(said[i]["sealed_vs_parent"]["supported"] for i in range(1, g + 1))), default=0); print(f"      generations in a row: {reached}; rule asked for 3 or more; then: {said[max(said)].get('reason')}")
 print("mean gain, generation 1:", round(st.fmean(allg[1]), 4), " generation 2:", round(st.fmean(allg[2]), 4)); print("VERDICT by the rule fixed before the run: COMPOUNDING NOT ESTABLISHED (needs 3 generations in the main chain and in 2 of 3 repeats; all reached 2)")
-print("every published number follows from the rows" if not bad else f"{bad} differences"); sys.exit(bool(bad))
+print("every published number follows from the rows" if not bad else f"{bad} differences")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "recalc_e179.txt").read_text(): sys.exit("the output differs from recalc_e179.txt")
+sys.exit(bool(bad))

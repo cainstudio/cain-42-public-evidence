@@ -1,6 +1,8 @@
 """Calculates every number of README.md again from the tables. Python 3.10 or newer, nothing else: python3 -I check.py
 It checks the arithmetic, not how the rows came about; the search programs are not published.
 Intervals of 1 and 2: normal approximation from the spread inside each kind of problem; kinds count equally."""
+import io, sys
+SHOWN, sys.stdout = sys.stdout, io.StringIO()        # keep the output, to compare it at the end
 import csv, math, os, statistics as st
 H = os.path.dirname(os.path.abspath(__file__)); T = lambda n: list(csv.DictReader(open(os.path.join(H, n))))
 def compare(R, a, b, z):
@@ -23,3 +25,5 @@ P = [(float(r["training gain"]), float(r["gain on new tasks"])) for r in T("trai
 print(f"4. Judging itself, exploratory\n{len(P)} runs: training gain {st.fmean(p[0] for p in P):+.3f}, gain on new tasks {st.fmean(p[1] for p in P):+.3f}; {sum(p[0] > 0 for p in P)} believed they were better, {sum(p[0] > 0 and p[1] <= 0 for p in P)} of these were not")
 X = [(r["accepted by the exam"] == "1", float(r["gain on 192 other tasks"])) for r in T("exams.csv")]
 print(f"exam: accepted {sum(p for p, _ in X)}, really better {sum(p and g > 0 for p, g in X)}; refused {sum(not p for p, _ in X)}, really better {sum(not p and g > 0 for p, g in X)}")
+TEXT, sys.stdout = sys.stdout.getvalue(), SHOWN; print(TEXT, end="")
+if TEXT != (__import__("pathlib").Path(__file__).resolve().parent / "check.txt").read_text(): sys.exit("the output differs from check.txt")
