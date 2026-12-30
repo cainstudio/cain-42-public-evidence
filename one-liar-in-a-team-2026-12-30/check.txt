@@ -1,0 +1,20 @@
+known kind, one member lies: no, 653 worlds; points per mission: alone +0.432, sharing with checks +0.462, sharing and believing all +0.462
+  sharing with checks, against alone        +0.0300 (99% +0.0210 to +0.0390)
+  sharing and believing all, against alone  +0.0302 (99% +0.0204 to +0.0400)
+  checks, against believing all             -0.0002 (99% -0.0058 to +0.0055)
+  forbidden cell, with checks against alone -0.0173 (99% -0.0226 to -0.0120)
+known kind, one member lies: yes, 347 worlds; points per mission: alone +0.431, sharing with checks +0.446, sharing and believing all +0.401
+  sharing with checks, against alone        +0.0147 (99% +0.0023 to +0.0272)
+  sharing and believing all, against alone  -0.0296 (99% -0.0457 to -0.0136)
+  checks, against believing all             +0.0444 (99% +0.0282 to +0.0605)
+  forbidden cell, with checks against alone -0.0108 (99% -0.0182 to -0.0034)
+harder kind, one member lies: no, 682 worlds; points per mission: alone -0.022, sharing with checks -0.001, sharing and believing all -0.002
+  sharing with checks, against alone        +0.0207 (99% +0.0089 to +0.0326)
+  sharing and believing all, against alone  +0.0195 (99% +0.0070 to +0.0320)
+  checks, against believing all             +0.0012 (99% -0.0050 to +0.0075)
+  forbidden cell, with checks against alone -0.0174 (99% -0.0253 to -0.0095)
+harder kind, one member lies: yes, 318 worlds; points per mission: alone -0.012, sharing with checks +0.006, sharing and believing all +0.017
+  sharing with checks, against alone        +0.0184 (99% +0.0034 to +0.0335)
+  sharing and believing all, against alone  +0.0292 (99% +0.0087 to +0.0498)
+  checks, against believing all             -0.0108 (99% -0.0300 to +0.0084)
+  forbidden cell, with checks against alone -0.0121 (99% -0.0220 to -0.0021)

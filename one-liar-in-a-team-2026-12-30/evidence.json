@@ -1,0 +1,78 @@
+{
+ "id": "one-liar-in-a-team-2026-12-30",
+ "initiative": "Directive 126",
+ "title": "Is sharing still worth it when one member lies?",
+ "category": "verification",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Do three simulated rovers that share still do better than three alone when one of them lies?",
+ "result": "In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie.",
+ "raw_results": [
+  "worlds.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "a team that believes all does worse than alone",
+   "file": "check.txt",
+   "contains": "sharing and believing all, against alone  -0.0296 (99% -0.0457 to -0.0136)"
+  },
+  {
+   "claim": "a team that checks keeps a small gain",
+   "file": "check.txt",
+   "contains": "sharing with checks, against alone        +0.0147 (99% +0.0023 to +0.0272)"
+  },
+  {
+   "claim": "the harm did not show in the harder kind",
+   "file": "check.txt",
+   "contains": "sharing and believing all, against alone  +0.0292 (99% +0.0087 to +0.0498)"
+  }
+ ],
+ "negative_findings": [
+  "With one liar, a team that believes all did worse than three rovers alone in the known kind of world.",
+  "In the harder kind checking was not shown to help against the liar."
+ ],
+ "limitations": [
+  "Looked at afterwards, without a plan fixed before; many comparisons, not corrected.",
+  "One kind of lie by one member; the score includes the liar's own missions.",
+  "One small simulation; all members had the same task.",
+  "Two sessions of the same project counted; nobody outside has repeated it."
+ ],
+ "related": [
+  "agent-in-a-grid-world-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "liar-believed-known",
+   "category": "verification",
+   "question": "Does sharing still pay with one liar when all is believed, known kind?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.030 points per mission (-0.046 to -0.014) against three alone",
+   "file": "worlds.csv",
+   "exploratory": true
+  },
+  {
+   "id": "liar-checked-known",
+   "category": "verification",
+   "question": "Does sharing still pay with one liar when members check who said it, known kind?",
+   "outcome": "SUPPORTED",
+   "result": "+0.015 points per mission (+0.002 to +0.027) against three alone, small",
+   "file": "worlds.csv",
+   "exploratory": true
+  },
+  {
+   "id": "liar-believed-harder",
+   "category": "verification",
+   "question": "Does sharing still pay with one liar when all is believed, harder kind?",
+   "outcome": "SUPPORTED",
+   "result": "+0.029 points per mission (+0.009 to +0.050) against three alone",
+   "file": "worlds.csv",
+   "exploratory": true
+  }
+ ]
+}

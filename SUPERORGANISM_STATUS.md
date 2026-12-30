@@ -63,6 +63,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - No room for a method of our own. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
+- With one liar, a team that believes all did worse than three rovers alone in the known kind of world. ([one-liar-in-a-team-2026-12-30](one-liar-in-a-team-2026-12-30))
+- In the harder kind checking was not shown to help against the liar. ([one-liar-in-a-team-2026-12-30](one-liar-in-a-team-2026-12-30))
 - Longer missions finished less often without a person, by 14.5 points (check first, with key) and 12.6 (repeat only if safe). ([longer-missions-2026-12-30](longer-missions-2026-12-30))
 - The ways that check or ask stop with a question at every uncheckable step, though in 77.5% of these missions nothing had gone wrong there. ([longer-missions-2026-12-30](longer-missions-2026-12-30))
 - From 1 to 3 planned faults cost 4.5 points (check first, with key), 16.8 (repeat only if safe) and 24.6 (always ask). ([longer-missions-2026-12-30](longer-missions-2026-12-30))

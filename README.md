@@ -22,6 +22,9 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: working together, and what one liar does
+**Cooperation that improves over generations is not shown, and no program of ours has ever negotiated or formed a coalition** (searched by words). [Directive 126, answered from the evidence](DIRECTIVE_126.md), no gate complete. New look: [one liar among three simulated rovers](one-liar-in-a-team-2026-12-30) turned the gain of sharing into a loss in the known kind of world, unless the members checked who said what.
+
 ## New on 30 December 2026: does the system find goals and pursue them?
 **Not shown: no program of ours has ever found or set a goal.** [Directive 125, answered from the evidence](DIRECTIVE_125.md), no gate complete. What exists carries a given plan through crashes, in simulation. New look: [longer missions](longer-missions-2026-12-30) needed a person more often, because every step that nobody can check ends in a question.
 
