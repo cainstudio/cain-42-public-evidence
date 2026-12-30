@@ -348,6 +348,58 @@
    "outside_replications": 0
   },
   {
+   "folder": "new-real-records-2026-12-30",
+   "id": "new-real-records-2026-12-30",
+   "initiative": "Directives 109 and 112",
+   "title": "Warnings and learned forecast mixtures on new real records",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Neither shown. Warnings: +0.006 (-0.059 to +0.072) against always or never, -0.044 (-0.099 to +0.011) against counting. Learned mixture: +1.1% error (-2.0 to +4.2) against the best simple one, a description without verdict. 13 sources, 3,867 series, planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "13 sources are few and some are related.",
+    "Old values held back, not forecasts of the future.",
+    "The AI model knows published results on some of the sets.",
+    "Made-up costs; nobody acted on a warning.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Warnings chosen by chances were not shown cheaper than simple habits; the lead of the first look did not come back.",
+    "A learned mixture was not shown better than a simple equal mixture.",
+    "Ranges meant to hold 80% held 58 to 92%."
+   ],
+   "related": [
+    "forecast-mixtures-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "warnings-by-chances-new-records",
+     "category": "benchmark",
+     "question": "Are warnings chosen by chances cheaper than simple habits on new real records?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.006 (-0.059 to +0.072) and -0.044 (-0.099 to +0.011), 13 sources",
+     "file": "warnings/rows.csv",
+     "exploratory": false
+    },
+    {
+     "id": "learned-mixture-new-records",
+     "category": "transfer",
+     "question": "Does a mixture learned on older data sets beat simple mixtures on new real records?",
+     "outcome": "DESCRIPTIVE",
+     "result": "+1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set",
+     "file": "shares/records.json",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "93a53076c25a8b23dac31b19d6df4164888a05155f3e0aee2f86969372282649",
+   "outside_replications": 0
+  },
+  {
    "folder": "longer-missions-2026-12-30",
    "id": "longer-missions-2026-12-30",
    "initiative": "Directive 125",
@@ -653,7 +705,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "7aadc98bc7f2ba571a4525c9d41f8b88efa0ed92dc0f00c29fcb074c27d9a8d3",
+   "manifest_sha256": "f22068b7fcf969d11c92b964bd2b23c91339d53313de315ef01e3d4a502ae3ae",
    "outside_replications": 0
   },
   {

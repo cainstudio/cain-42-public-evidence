@@ -1,0 +1,25 @@
+13 files as locked before the download
+raw rows as written by the run: warnings, and 24 records of the learned shares
+
+WARNINGS: cost of the rule minus cost of the rival, in needless warnings per case; minus is better
+D1, a missed event costs 1: against always/never +0.006 (-0.059 to +0.072), better in 9 of 13; against how often before -0.044 (-0.099 to +0.011), better in 9 of 13 | NOT SHOWN
+D2, a missed event costs 3: against always/never +0.006 (-0.043 to +0.055), better in 6 of 13; against how often before +0.004 (-0.066 to +0.075), better in 8 of 13 | no verdict, the claim before was not supported
+D3, a missed event costs 10: against always/never +0.015 (-0.015 to +0.046), better in 4 of 13; against how often before -0.039 (-0.121 to +0.043), better in 9 of 13 | no verdict, the claim before was not supported
+
+LEARNED SHARES: per cent more error than the rival, minus is better; sources left out for too short series: Car parts, Solar
+against last value: -15.7 (-29.7 to -1.6), better in 9 of 13
+against last season: -19.5 (-30.6 to -8.4), better in 10 of 13
+against last value + season: -6.4 (-16.2 to +3.4), better in 8 of 13
+against smoothing: -2.2 (-10.7 to +6.4), better in 6 of 13
+against smoothing + trend: -0.7 (-5.7 to +4.4), better in 8 of 13
+against Theta: -1.7 (-9.4 to +6.0), better in 6 of 13 | second line -0.0546
+against pooled regression: -5.6 (-14.3 to +3.1), better in 11 of 13
+against plain mean: -2.9 (-7.5 to +1.7), better in 7 of 13 | second line -0.0434
+against median: +0.3 (-8.8 to +9.4), better in 6 of 13 | second line +0.0816
+against mean of the methods that know the season: -1.9 (-5.9 to +2.2), better in 7 of 13 | second line -0.0448
+against best equal subset on the old sets: +1.1 (-2.0 to +4.2), better in 8 of 13 | second line +0.0716
+against shares from 3 old sets (35 choices): -1.1 (-2.0 to -0.1), better in 10 of 13 | second line -0.0342
+against shares from 1 old set (7 choices): -3.7 (-5.0 to -2.3), better in 13 of 13 | second line -0.0531
+against M4 combination: -4.9 (-10.0 to +0.2), better in 9 of 13 | second line -0.0093
+inside the 80% range: Dominick 0.92, COVID deaths 0.66, M1 0.58, M3 0.67, M4 0.70, Melbourne pedestrians 0.80, Kaggle Wikipedia 0.90, KDD air quality 0.91, COVID mobility 0.81, Bitcoin 0.63, Rideshare 0.91, Vehicle trips 0.76, Australian weather 0.81
+sources with 70 to 90% inside: 4 of 13

@@ -1,0 +1,3 @@
+NOT SHOWN | D1 missed event costs 1: against always/never +0.006 (-0.059 to +0.072), better in 9 of 13; against counting -0.044 (-0.099 to +0.011), better in 9 of 13
+no verdict, the claim before was not supported (would read NOT SHOWN) | D2 missed event costs 3: against always/never +0.006 (-0.043 to +0.055), better in 6 of 13; against counting +0.004 (-0.066 to +0.075), better in 8 of 13
+no verdict, the claim before was not supported (would read NOT SHOWN) | D3 missed event costs 10: against always/never +0.015 (-0.015 to +0.046), better in 4 of 13; against counting -0.039 (-0.121 to +0.043), better in 9 of 13

@@ -11,6 +11,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [How much could the right method for each kind of problem bring?](right-method-per-kind-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory. |
 | [Can an agent learn to refuse when conditions are really new?](refusing-in-new-conditions-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory. |
 | [Is sharing still worth it when one member lies?](one-liar-in-a-team-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie. |
+| [Warnings and learned forecast mixtures on new real records](new-real-records-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Warnings: +0.006 (-0.059 to +0.072) against always or never, -0.044 (-0.099 to +0.011) against counting. Learned mixture: +1.1% error (-2.0 to +4.2) against the best simple one, a description without verdict. 13 sources, 3,867 series, planned, internal. |
 | [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
 | [Joining sound, pictures, a table, a chart and notes: what does each added step bring?](joining-sources-made-up-scenes-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search. |
 | [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal. |
@@ -82,6 +83,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does sharing still pay with one liar when all is believed, known kind? | verification, exploratory | **CONTRADICTED** | -0.030 points per mission (-0.046 to -0.014) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when members check who said it, known kind? | verification, exploratory | **SUPPORTED** | +0.015 points per mission (+0.002 to +0.027) against three alone, small | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when all is believed, harder kind? | verification, exploratory | **SUPPORTED** | +0.029 points per mission (+0.009 to +0.050) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
+| Are warnings chosen by chances cheaper than simple habits on new real records? | benchmark | **NOT SHOWN** | +0.006 (-0.059 to +0.072) and -0.044 (-0.099 to +0.011), 13 sources | [rows.csv](new-real-records-2026-12-30/warnings/rows.csv) |
+| Does a mixture learned on older data sets beat simple mixtures on new real records? | transfer | **DESCRIPTIVE** | +1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set | [records.json](new-real-records-2026-12-30/shares/records.json) |
 | Do longer missions need a person more often? | verification, exploratory | **SUPPORTED** | -14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | Does length cost anything where every step can be checked? | verification, exploratory | **NOT SHOWN** | +0.5 points (-0.9 to +2.0), same number of faults at every length | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | How many questions would believing an ok spare? | verification, exploratory | **DESCRIPTIVE** | up to 4,239 of 5,220, wrong in 194 | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
@@ -322,15 +325,15 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 31 |
-| DESCRIPTIVE | 19 |
+| DESCRIPTIVE | 20 |
 | INVALID | 2 |
-| NOT SHOWN | 91 |
+| NOT SHOWN | 92 |
 | SUPPORTED | 107 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 25 |
+| benchmark | 26 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -339,14 +342,14 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 3 |
 | negative | 44 |
 | second order | 18 |
-| transfer | 10 |
+| transfer | 11 |
 | verification | 21 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 52 |
+| REPRODUCIBLE | 53 |
 
 | Kind | Packages |
 |---|---|
@@ -358,7 +361,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |
-| negative | 17 |
+| negative | 18 |
 | second_order | 6 |
 | verification | 8 |
 
