@@ -1,0 +1,21 @@
+300 chains of 5 translations without a fault: meaning kept in all. Longest text, mean 386 characters; 6 examples 283
+
+faults noticed, per cent                    1    2    3    4    5    6    7    8    9   10   mean  false alarms   extra characters
+number of conditions sent along           100    0    0    0    0    0    0    0    0    0   10.0       0.0       2
+each step reads its own text back         100  100  100  100  100  100  100    0    0    0   70.0       0.0       0, double work
+each step is read back by another one     100  100  100  100  100  100  100  100  100  100  100.0       0.0       0, double work
+sent twice, by other translators          100  100  100  100  100  100  100  100  100  100  100.0       0.0       a second message
+fingerprint of the sorted form            100  100  100  100  100  100  100  100  100  100  100.0       1.0       16
+6 worked examples                          67   72   70   14   20   17   13   44   88   19   42.5      17.3       about 283
+6 examples and the other fields twice      67   72   70  100  100  100  100   44   88  100   84.1      17.3       about 283
+
+  1 a condition is lost: changed the meaning in 300 of 300
+  2 wrong unit label: changed the meaning in 300 of 300
+  3 digits swapped: changed the meaning in 300 of 300
+  4 sureness raised: changed the meaning in 300 of 300
+  5 a source is lost: changed the meaning in 300 of 300
+  6 assumed becomes observed: changed the meaning in 300 of 300
+  7 older end date: changed the meaning in 300 of 300
+  8 'at most' read as 'below' (habit): changed the meaning in 300 of 300
+  9 'and' and 'or' exchanged (habit): changed the meaning in 300 of 300
+ 10 'assumed' and 'inferred' exchanged (habit): changed the meaning in 202 of 300

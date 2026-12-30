@@ -2,6 +2,104 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "what-our-tests-notice-2026-12-30",
+   "id": "what-our-tests-notice-2026-12-30",
+   "initiative": "Directive 113",
+   "title": "What do our own tests notice?",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py",
+    "python3 -I malformed.py here"
+   ],
+   "limitations": [
+    "The new tests were written after seeing the missed errors, so 99% shows closed gaps, not strength against unknown errors.",
+    "Some unnoticed changes alter nothing that matters; they were not sorted out.",
+    "The nine libraries are not named, so their part cannot be repeated from here.",
+    "All checks come from sessions on AI models of the same family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Our existing tests missed about a third of the planted errors.",
+    "The public evidence checker accepted malformed packages and could be stopped by them.",
+    "A text in a package could forge an extra row in the registry; no published package had done this."
+   ],
+   "related": [],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "planted-errors-own-tests",
+     "category": "verification",
+     "question": "Do our existing tests notice small planted errors?",
+     "outcome": "CONTRADICTED",
+     "result": "581 of 906 noticed (64%)",
+     "file": "planted_before.csv",
+     "exploratory": true
+    },
+    {
+     "id": "evidence-checker-malformed",
+     "category": "verification",
+     "question": "Does the repaired checker name malformed packages instead of stopping or accepting them?",
+     "outcome": "SUPPORTED",
+     "result": "refused 355 of 360, before 144; stopped 0, before 59",
+     "file": "malformed_after.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "403036c815fcbd02344609eda252ed7d5f42fb1d5583ab9b5cd958d93556bb4e",
+   "outside_replications": 0
+  },
+  {
+   "folder": "rule-through-translations-2026-12-30",
+   "id": "rule-through-translations-2026-12-30",
+   "initiative": "Directive 110",
+   "title": "Does a rule survive five translations between programs?",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 check.py"
+   ],
+   "limitations": [
+    "Made-up rules in a fixed form; no free text and no language model.",
+    "One mistake per chain, chosen by the author of the protections; 100% follows largely from the construction.",
+    "All checks come from sessions on AI models of the same family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "No room for a method of our own.",
+    "The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it.",
+    "Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm."
+   ],
+   "related": [],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "translation-chain-protection",
+     "category": "negative",
+     "question": "Is there room above known protections for a method of our own?",
+     "outcome": "CONTRADICTED",
+     "result": "a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms",
+     "file": "run1.txt",
+     "exploratory": true
+    },
+    {
+     "id": "translation-fingerprint-meaning",
+     "category": "negative",
+     "question": "Does the fingerprint recognize the same rule in other words?",
+     "outcome": "CONTRADICTED",
+     "result": "false alarm in 300 of 300",
+     "file": "extra.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "760dfd67e0780a09e6d08cd5da3673a6a7123e5805ca2f051cc7a4820a35c818",
+   "outside_replications": 0
+  },
+  {
    "folder": "forecast-mixtures-2026-12-30",
    "id": "forecast-mixtures-2026-12-30",
    "initiative": "Directive 109",
@@ -52,6 +150,104 @@
    "outside_replications": 0
   },
   {
+   "folder": "experience-on-real-series-2026-12-30",
+   "id": "experience-on-real-series-2026-12-30",
+   "initiative": "Directives 109, 111, 114 and 115",
+   "title": "Five small tests of experience and group work on real data: mostly no gain",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Exploratory, seven old public data sets that also taught each other, many comparisons without correction.",
+    "The 40 sets of skills share the same pictures, so they are not independent.",
+    "In a second count that learned the weights in another way, 25 instead of 26 of the 42 cases helped.",
+    "The faults were planted and are large; a strong rival is missing in that test.",
+    "All checks come from sessions of AI models of the same family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Experience from the most similar data set, by our measure, did worst in the table: up to 19.2% more error.",
+    "A group of seven methods was not shown to beat one plain method; our first report of a gain had used a poor rival.",
+    "Repairing bad values made forecasts worse on clean data and after a true lasting shift.",
+    "Practising the weakest skill first cost up to 5.6 points; no rule beat equal shares beyond doubt."
+   ],
+   "related": [
+    "forecast-mixtures-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "experience-one-set",
+     "category": "transfer",
+     "question": "Does the most similar other data set make a better start than equal weights?",
+     "outcome": "NOT_SHOWN",
+     "result": "+2.4% error [-5.0, +9.8], worst set +19.2%",
+     "file": "rows_teachers.csv",
+     "exploratory": true
+    },
+    {
+     "id": "experience-own-past",
+     "category": "first_order",
+     "question": "Does learning weights on the own past beat equal weights?",
+     "outcome": "DESCRIPTIVE",
+     "result": "-7.4% error [-12.7, -2.1], better in 7 of 7 sets; equal weights are a weak rival, so no gain is claimed",
+     "file": "rows_teachers.csv",
+     "exploratory": true
+    },
+    {
+     "id": "group-against-one",
+     "category": "negative",
+     "question": "Does a group of seven methods beat one plain method?",
+     "outcome": "NOT_SHOWN",
+     "result": "-1.1% error [-9.7, +7.4], better in 5 of 7 sets",
+     "file": "rows_group.csv",
+     "exploratory": true
+    },
+    {
+     "id": "copies-as-votes",
+     "category": "verification",
+     "question": "Do copies among the voters make a range look safer than it is?",
+     "outcome": "DESCRIPTIVE",
+     "result": "with 20 copies an 80% range held 66%; with one vote per source 81%",
+     "file": "rows_copies.csv",
+     "exploratory": true
+    },
+    {
+     "id": "warning-of-poor-forecast",
+     "category": "negative",
+     "question": "Do five signs warn better of a poor forecast than the mean past error?",
+     "outcome": "NOT_SHOWN",
+     "result": "-1.6% [-7.3, +4.2]",
+     "file": "rows_warning.csv",
+     "exploratory": true
+    },
+    {
+     "id": "repair-of-bad-values",
+     "category": "negative",
+     "question": "Does automatic repair of bad last values help on clean data?",
+     "outcome": "DESCRIPTIVE",
+     "result": "no: error 1.196 against 1.144; it helps with large planted faults",
+     "file": "rows_bad_values.csv",
+     "exploratory": true
+    },
+    {
+     "id": "next-skill",
+     "category": "negative",
+     "question": "Does any rule for the next skill beat equal shares?",
+     "outcome": "NOT_SHOWN",
+     "result": "none beyond doubt; weakest first -2.0 to -5.6 points",
+     "file": "rows_skills.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "4fe51f614155b03d7e97c58e5a3c9016d29ff3dde5a30089aebb2871cea41ea4",
+   "outside_replications": 0
+  },
+  {
    "folder": "changing-conditions-digits-2026-12-30",
    "id": "changing-conditions-digits-2026-12-30",
    "initiative": "Directive 115",
@@ -67,7 +263,7 @@
    "limitations": [
     "One set of 3,823 pictures with made-up changes and one simple learner; all streams share the same pictures.",
     "Two numbers of the winner were set by hand; winner and rivals come from the same AI session.",
-    "Both counts come from sessions of the same AI model; nobody outside has repeated it."
+    "Both counts come from sessions of AI models of the same family; nobody outside has repeated it."
    ],
    "negative_findings": [
     "In really new conditions the agent was not shown to beat refusing every question, and it is clearly worse than refusing if a wrong answer costs 3.",
@@ -124,7 +320,7 @@
      "exploratory": false
     }
    ],
-   "manifest_sha256": "b2839698963133664d5b47b04390ce63ae1258be52b471bc33771c8e1fe7c074",
+   "manifest_sha256": "d79dbdbbddfe8271b5c01292b3a02d35a2ca31fa0c89de1e2ef790b1b0395652",
    "outside_replications": 0
   },
   {

@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) |
-| Its result | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
+| Newest experiment | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) |
+| Its result | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -57,9 +57,19 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- Our existing tests missed about a third of the planted errors. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
+- The public evidence checker accepted malformed packages and could be stopped by them. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
+- A text in a package could forge an extra row in the registry; no published package had done this. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
+- No room for a method of our own. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
+- The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
+- Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - The gain of about 4% disappeared against simple mixtures; our first rivals were too weak. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - With a single teaching data set, one data set became 11.4% worse. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - Ranges meant to hold 80% of the outcomes held 67 to 89%. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
+- Experience from the most similar data set, by our measure, did worst in the table: up to 19.2% more error. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
+- A group of seven methods was not shown to beat one plain method; our first report of a gain had used a poor rival. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
+- Repairing bad values made forecasts worse on clean data and after a true lasting shift. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
+- Practising the weakest skill first cost up to 5.6 points; no rule beat equal shares beyond doubt. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))
 - In really new conditions the agent was not shown to beat refusing every question, and it is clearly worse than refusing if a wrong answer costs 3. ([changing-conditions-digits-2026-12-30](changing-conditions-digits-2026-12-30))
 - At recognising a returning condition it was not shown to beat a simple known rule. ([changing-conditions-digits-2026-12-30](changing-conditions-digits-2026-12-30))
 - None of the three claims holds in both worlds. ([which-answers-to-check-2026-12-29](which-answers-to-check-2026-12-29))

@@ -1,0 +1,57 @@
+rule,new_set,change_percent
+one teacher by chance (mean of six),tourism_monthly,-4.246817
+one teacher by chance (mean of six),hospital,-1.030954
+one teacher by chance (mean of six),fred_md,-2.043487
+one teacher by chance (mean of six),cif_2016,4.259792
+one teacher by chance (mean of six),nn5_weekly,0.786838
+one teacher by chance (mean of six),traffic_weekly,2.447780
+one teacher by chance (mean of six),electricity_weekly,1.042945
+most similar teacher,tourism_monthly,-5.308735
+most similar teacher,hospital,0.059830
+most similar teacher,fred_md,-1.409417
+most similar teacher,cif_2016,19.167782
+most similar teacher,nn5_weekly,-0.499933
+most similar teacher,traffic_weekly,-0.019404
+most similar teacher,electricity_weekly,4.954715
+teacher that did best on the own past,tourism_monthly,-5.576026
+teacher that did best on the own past,hospital,0.059830
+teacher that did best on the own past,fred_md,-17.685234
+teacher that did best on the own past,cif_2016,-12.521674
+teacher that did best on the own past,nn5_weekly,-4.560138
+teacher that did best on the own past,traffic_weekly,-0.019404
+teacher that did best on the own past,electricity_weekly,4.954715
+"the same, or none if none helps there",tourism_monthly,-5.576026
+"the same, or none if none helps there",hospital,0.059830
+"the same, or none if none helps there",fred_md,-17.685234
+"the same, or none if none helps there",cif_2016,-12.521674
+"the same, or none if none helps there",nn5_weekly,-4.560138
+"the same, or none if none helps there",traffic_weekly,0.000000
+"the same, or none if none helps there",electricity_weekly,0.000000
+all six teachers together,tourism_monthly,-8.889225
+all six teachers together,hospital,-3.037099
+all six teachers together,fred_md,-5.601298
+all six teachers together,cif_2016,-4.524048
+all six teachers together,nn5_weekly,0.379277
+all six teachers together,traffic_weekly,-1.313774
+all six teachers together,electricity_weekly,0.145845
+no teacher: learn on the own past,tourism_monthly,-10.540628
+no teacher: learn on the own past,hospital,-2.242458
+no teacher: learn on the own past,fred_md,-16.564858
+no teacher: learn on the own past,cif_2016,-12.347452
+no teacher: learn on the own past,nn5_weekly,-4.314159
+no teacher: learn on the own past,traffic_weekly,-2.624366
+no teacher: learn on the own past,electricity_weekly,-3.168263
+"own past, only 5 series",tourism_monthly,2.204479
+"own past, only 5 series",hospital,-1.053104
+"own past, only 5 series",fred_md,-6.798983
+"own past, only 5 series",cif_2016,-12.728283
+"own past, only 5 series",nn5_weekly,-0.253739
+"own past, only 5 series",traffic_weekly,4.571736
+"own past, only 5 series",electricity_weekly,-5.347661
+"half own past, half six teachers",tourism_monthly,-10.231928
+"half own past, half six teachers",hospital,-3.082207
+"half own past, half six teachers",fred_md,-14.338741
+"half own past, half six teachers",cif_2016,-9.751114
+"half own past, half six teachers",nn5_weekly,-3.433160
+"half own past, half six teachers",traffic_weekly,-2.415522
+"half own past, half six teachers",electricity_weekly,-1.566680

@@ -1,0 +1,1 @@
+Seven data sets of the Monash Time Series Forecasting Repository (Godahewa and others 2021), Zenodo records 4656096, 4656014, 4654833, 4656125, 4656135, 4656141, 4656042. Licence CC BY 4.0. Fetched 29 December 2026.
