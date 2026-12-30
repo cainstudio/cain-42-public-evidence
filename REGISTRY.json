@@ -2,6 +2,103 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "what-our-tests-notice-2026-12-30",
+   "id": "what-our-tests-notice-2026-12-30",
+   "initiative": "Directive 113",
+   "title": "What do our own tests notice?",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "In 581 of 906 cases (64%). In the repaired evidence checker 198 of 200, with tests written after seeing what was missed. Real defects of the checker were found and repaired.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py",
+    "python3 -I malformed.py here"
+   ],
+   "limitations": [
+    "The new tests were written after seeing the missed errors, so 99% shows closed gaps, not strength against unknown errors.",
+    "Some unnoticed changes alter nothing that matters; they were not sorted out.",
+    "The nine libraries are not named, so their part cannot be repeated from here.",
+    "All checks come from sessions on AI models of the same family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Our existing tests missed about a third of the planted errors.",
+    "The public evidence checker accepted malformed packages and could be stopped by them."
+   ],
+   "related": [],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "planted-errors-own-tests",
+     "category": "verification",
+     "question": "Do our existing tests notice small planted errors?",
+     "outcome": "CONTRADICTED",
+     "result": "581 of 906 noticed (64%)",
+     "file": "planted_before.csv",
+     "exploratory": true
+    },
+    {
+     "id": "evidence-checker-malformed",
+     "category": "verification",
+     "question": "Does the repaired checker name malformed packages instead of stopping or accepting them?",
+     "outcome": "SUPPORTED",
+     "result": "refused 354 of 360, before 144; stopped 0, before 59",
+     "file": "malformed_after.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "a9bd81e255f8c4fecb86870415c4599cc270bb0f022c17d9a6ea472f2ff6c020",
+   "outside_replications": 0
+  },
+  {
+   "folder": "rule-through-translations-2026-12-30",
+   "id": "rule-through-translations-2026-12-30",
+   "initiative": "Directive 110",
+   "title": "Does a rule survive five translations between programs?",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 check.py"
+   ],
+   "limitations": [
+    "Made-up rules in a fixed form; no free text and no language model.",
+    "One mistake per chain, chosen by the author of the protections; 100% follows largely from the construction.",
+    "All checks come from sessions on AI models of the same family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "No room for a method of our own.",
+    "The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it.",
+    "Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm."
+   ],
+   "related": [],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "translation-chain-protection",
+     "category": "negative",
+     "question": "Is there room above known protections for a method of our own?",
+     "outcome": "CONTRADICTED",
+     "result": "a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms",
+     "file": "run1.txt",
+     "exploratory": true
+    },
+    {
+     "id": "translation-fingerprint-meaning",
+     "category": "negative",
+     "question": "Does the fingerprint recognize the same rule in other words?",
+     "outcome": "CONTRADICTED",
+     "result": "false alarm in 300 of 300",
+     "file": "extra.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "760dfd67e0780a09e6d08cd5da3673a6a7123e5805ca2f051cc7a4820a35c818",
+   "outside_replications": 0
+  },
+  {
    "folder": "forecast-mixtures-2026-12-30",
    "id": "forecast-mixtures-2026-12-30",
    "initiative": "Directive 109",

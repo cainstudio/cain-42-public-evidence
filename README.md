@@ -25,6 +25,12 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 30 December 2026: does knowing which forecasting methods work carry over?
 [A test on 1,307 real series from seven public data sets](forecast-mixtures-2026-12-30), exploratory and on old data: weights learned on other data sets beat the usual average by about 4%, **but not simple fixed mixtures of the better methods** (-0.8, +0.5 and +0.3%, minus is better). Our first rivals were too weak, and the page says so.
 
+## New on 30 December 2026: what do our own tests notice?
+[We planted small errors in copies of our own programs](what-our-tests-notice-2026-12-30): the existing tests noticed only 581 of 906 (64%). The search found real defects in this repository's evidence checker, which are now repaired. With new tests it notices 198 of 200; those tests were written after seeing what was missed.
+
+## New on 30 December 2026: does a rule survive five translations?
+[A small test with made-up rules](rule-through-translations-2026-12-30), no language model: a known 16-character fingerprint, made by the sender, noticed all ten kinds of mistakes, so we build nothing of our own. It sees the form, not the meaning: the same rule in other words sets off a false alarm.
+
 ## New on 29 December 2026: all results on one scoreboard, and new packages
 - **[Scoreboard by dimension](SCOREBOARD_BY_DIMENSION.md):** what is supported, not shown and contradicted, for twelve questions from capability to governance. There is no total score, so a good row cannot hide a bad one.
 - **[The governed loop runs with a real task](governed-loop-trials-2026-12-29):** two trial generations were proposed, permitted, run, checked and only then adopted: 386, then 365 gates, no wrong circuit. **This shows that the parts work together, not self-improvement.** A program gave the permissions, not a person.
@@ -135,6 +141,7 @@ Most packages need only Python 3.10 or newer. These need more:
 | [when to stop an exam](when-to-stop-an-exam-2026-12-29) | numpy, scipy |
 | new rows of [the memory of sources](memory-of-sources-2026-12-29) and [the usual methods](textbook-is-enough-2026-12-29) | numpy |
 | the second counts and new rows of [the acting agent](agent-in-a-grid-world-2026-12-29), [the advisers](advisers-with-common-errors-2026-12-29) and [the job queue](job-queue-unknown-times-2026-12-29) | numpy, scipy; gcc for the first and third |
+| planting errors again in [what our tests notice](what-our-tests-notice-2026-12-30) | git, bubblewrap |
 | learning the weights again in [the forecast mixtures](forecast-mixtures-2026-12-30) | numpy |
 | [small switch and learning](small-switch-and-learning-2026-12-29) | gcc |
 | [hypotheses, proofs, tracing](hypotheses-proofs-tracing-2026-12-29) | gcc; Lean for the proofs |

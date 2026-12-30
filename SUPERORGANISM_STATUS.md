@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) |
-| Its result | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
+| Newest experiment | [What do our own tests notice?](what-our-tests-notice-2026-12-30) |
+| Its result | In 581 of 906 cases (64%). In the repaired evidence checker 198 of 200, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -57,6 +57,11 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- Our existing tests missed about a third of the planted errors. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
+- The public evidence checker accepted malformed packages and could be stopped by them. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
+- No room for a method of our own. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
+- The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
+- Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - The gain of about 4% disappeared against simple mixtures; our first rivals were too weak. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - With a single teaching data set, one data set became 11.4% worse. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - Ranges meant to hold 80% of the outcomes held 67 to 89%. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))

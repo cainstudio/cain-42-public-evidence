@@ -4,6 +4,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 198 of 200, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
+| [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
@@ -51,6 +53,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Do our existing tests notice small planted errors? | verification, exploratory | **CONTRADICTED** | 581 of 906 noticed (64%) | [planted_before.csv](what-our-tests-notice-2026-12-30/planted_before.csv) |
+| Does the repaired checker name malformed packages instead of stopping or accepting them? | verification, exploratory | **SUPPORTED** | refused 354 of 360, before 144; stopped 0, before 59 | [malformed_after.txt](what-our-tests-notice-2026-12-30/malformed_after.txt) |
+| Is there room above known protections for a method of our own? | negative, exploratory | **CONTRADICTED** | a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms | [run1.txt](rule-through-translations-2026-12-30/run1.txt) |
+| Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
 | Do 10 well chosen checks beat 10 random ones, in both worlds? | negative | **NOT SHOWN** | flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
@@ -254,11 +260,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 24 |
+| CONTRADICTED | 27 |
 | DESCRIPTIVE | 10 |
 | INVALID | 2 |
 | NOT SHOWN | 71 |
-| SUPPORTED | 93 |
+| SUPPORTED | 94 |
 
 | Kind | Experiments |
 |---|---|
@@ -269,16 +275,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first order | 48 |
 | generations | 11 |
 | governance | 3 |
-| negative | 36 |
+| negative | 38 |
 | second order | 16 |
 | transfer | 9 |
-| verification | 8 |
+| verification | 10 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 35 |
+| REPRODUCIBLE | 37 |
 
 | Kind | Packages |
 |---|---|
@@ -289,9 +295,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 7 |
 | generations | 2 |
 | governance | 2 |
-| negative | 13 |
+| negative | 14 |
 | second_order | 5 |
-| verification | 3 |
+| verification | 4 |
 
 Outside replications: **0**
 
