@@ -107,6 +107,15 @@
      "note": null
     },
     {
+     "question": "Is each generation better than the one before?",
+     "outcome": "NOT_SHOWN",
+     "result": "no line had two accepted steps in three generations",
+     "size": "48 lines, 16 seeds",
+     "exploratory": false,
+     "package": "evolved-search-programs-2026-12-30",
+     "note": null
+    },
+    {
      "question": "Is each of two generations better than its parent?",
      "outcome": "SUPPORTED",
      "result": "+0.081, then +0.180, 4 of 4 chains",

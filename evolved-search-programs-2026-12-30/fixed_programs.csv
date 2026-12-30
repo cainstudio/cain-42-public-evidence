@@ -1,0 +1,2881 @@
+program,task,family,score,cpu_seconds
+start,0,smooth,0.992958,0.003
+uses earlier points,0,smooth,0.941315,0.0058
+linear model,0,smooth,0.985915,0.0617
+quadratic model,0,smooth,1.0,0.13797
+nearest neighbours,0,smooth,0.948357,0.08665
+model with a switch,0,smooth,0.948357,0.09336
+start,1,pairs,0.929368,0.00234
+uses earlier points,1,pairs,0.684015,0.00676
+linear model,1,pairs,1.0,0.05424
+quadratic model,1,pairs,1.0,0.12912
+nearest neighbours,1,pairs,0.814126,0.09398
+model with a switch,1,pairs,0.814126,0.09559
+start,2,traps,0.416667,0.00383
+uses earlier points,2,traps,0.416667,0.00713
+linear model,2,traps,0.333333,0.05392
+quadratic model,2,traps,0.333333,0.1279
+nearest neighbours,2,traps,0.333333,0.09944
+model with a switch,2,traps,0.333333,0.11711
+start,3,rugged,0.640451,0.00354
+uses earlier points,3,rugged,0.733558,0.00557
+linear model,3,rugged,0.657692,0.04849
+quadratic model,3,rugged,0.843216,0.11128
+nearest neighbours,3,rugged,0.726391,0.10872
+model with a switch,3,rugged,0.726391,0.10127
+start,4,smooth,0.987805,0.00228
+uses earlier points,4,smooth,0.939024,0.00709
+linear model,4,smooth,0.996951,0.04854
+quadratic model,4,smooth,1.0,0.11807
+nearest neighbours,4,smooth,0.990854,0.08533
+model with a switch,4,smooth,1.0,0.12206
+start,5,pairs,0.681159,0.00242
+uses earlier points,5,pairs,0.727536,0.00558
+linear model,5,pairs,0.982609,0.05094
+quadratic model,5,pairs,0.965217,0.11789
+nearest neighbours,5,pairs,0.875362,0.08902
+model with a switch,5,pairs,0.875362,0.08921
+start,6,traps,0.25,0.00438
+uses earlier points,6,traps,0.333333,0.00717
+linear model,6,traps,0.333333,0.04969
+quadratic model,6,traps,0.416667,0.11784
+nearest neighbours,6,traps,0.333333,0.08526
+model with a switch,6,traps,0.333333,0.08862
+start,7,rugged,0.665147,0.0025
+uses earlier points,7,rugged,0.581933,0.00662
+linear model,7,rugged,0.58333,0.0481
+quadratic model,7,rugged,0.611576,0.12452
+nearest neighbours,7,rugged,0.581933,0.08735
+model with a switch,7,rugged,0.581933,0.09241
+start,8,smooth,0.982222,0.00237
+uses earlier points,8,smooth,0.922222,0.00688
+linear model,8,smooth,0.991111,0.04874
+quadratic model,8,smooth,1.0,0.1173
+nearest neighbours,8,smooth,0.935556,0.08598
+model with a switch,8,smooth,1.0,0.12133
+start,9,pairs,0.713287,0.00199
+uses earlier points,9,pairs,0.590909,0.00584
+linear model,9,pairs,1.0,0.04835
+quadratic model,9,pairs,0.79021,0.11927
+nearest neighbours,9,pairs,0.63986,0.08622
+model with a switch,9,pairs,0.63986,0.08909
+start,10,traps,0.583333,0.00403
+uses earlier points,10,traps,0.5,0.00688
+linear model,10,traps,0.5,0.04856
+quadratic model,10,traps,0.5,0.11817
+nearest neighbours,10,traps,0.5,0.08689
+model with a switch,10,traps,0.5,0.08967
+start,11,rugged,0.663444,0.00307
+uses earlier points,11,rugged,0.545835,0.00617
+linear model,11,rugged,0.72387,0.06155
+quadratic model,11,rugged,0.750253,0.14255
+nearest neighbours,11,rugged,0.527302,0.08957
+model with a switch,11,rugged,0.750253,0.12189
+start,12,smooth,0.969231,0.00197
+uses earlier points,12,smooth,0.94359,0.00532
+linear model,12,smooth,0.964103,0.0483
+quadratic model,12,smooth,0.994872,0.11793
+nearest neighbours,12,smooth,0.969231,0.08694
+model with a switch,12,smooth,0.994872,0.12398
+start,13,pairs,0.944954,0.002
+uses earlier points,13,pairs,0.715596,0.00628
+linear model,13,pairs,1.0,0.04886
+quadratic model,13,pairs,0.986239,0.12236
+nearest neighbours,13,pairs,0.743119,0.08804
+model with a switch,13,pairs,0.743119,0.09216
+start,14,traps,0.416667,0.00287
+uses earlier points,14,traps,0.5,0.00668
+linear model,14,traps,0.5,0.05071
+quadratic model,14,traps,0.5,0.12241
+nearest neighbours,14,traps,0.5,0.08801
+model with a switch,14,traps,0.5,0.09116
+start,15,rugged,0.628425,0.00296
+uses earlier points,15,rugged,0.581691,0.00687
+linear model,15,rugged,0.692466,0.05096
+quadratic model,15,rugged,0.733352,0.11846
+nearest neighbours,15,rugged,0.439985,0.07887
+model with a switch,15,rugged,0.733352,0.12059
+start,16,smooth,1.0,0.00185
+uses earlier points,16,smooth,0.949602,0.00618
+linear model,16,smooth,0.984085,0.04859
+quadratic model,16,smooth,1.0,0.11778
+nearest neighbours,16,smooth,0.960212,0.08555
+model with a switch,16,smooth,1.0,0.12118
+start,17,pairs,1.0,0.00193
+uses earlier points,17,pairs,0.712,0.00576
+linear model,17,pairs,1.0,0.04882
+quadratic model,17,pairs,0.648,0.11767
+nearest neighbours,17,pairs,0.828,0.08513
+model with a switch,17,pairs,0.828,0.08819
+start,18,traps,0.416667,0.00323
+uses earlier points,18,traps,0.416667,0.0056
+linear model,18,traps,0.416667,0.04946
+quadratic model,18,traps,0.416667,0.11782
+nearest neighbours,18,traps,0.416667,0.08653
+model with a switch,18,traps,0.416667,0.08965
+start,19,rugged,0.618756,0.00253
+uses earlier points,19,rugged,0.641772,0.00742
+linear model,19,rugged,0.536166,0.05276
+quadratic model,19,rugged,0.447219,0.14175
+nearest neighbours,19,rugged,0.483368,0.10504
+model with a switch,19,rugged,0.447219,0.13322
+start,20,smooth,1.0,0.00237
+uses earlier points,20,smooth,0.976096,0.00523
+linear model,20,smooth,0.984064,0.05417
+quadratic model,20,smooth,0.98008,0.13
+nearest neighbours,20,smooth,0.976096,0.09681
+model with a switch,20,smooth,0.98008,0.13397
+start,21,pairs,0.733333,0.00247
+uses earlier points,21,pairs,0.72,0.00745
+linear model,21,pairs,0.773333,0.0547
+quadratic model,21,pairs,0.693333,0.13341
+nearest neighbours,21,pairs,0.706667,0.10584
+model with a switch,21,pairs,0.706667,0.10792
+start,22,traps,0.583333,0.00615
+uses earlier points,22,traps,0.416667,0.00937
+linear model,22,traps,0.416667,0.06405
+quadratic model,22,traps,0.416667,0.12568
+nearest neighbours,22,traps,0.416667,0.08742
+model with a switch,22,traps,0.416667,0.09161
+start,23,rugged,0.56822,0.00317
+uses earlier points,23,rugged,0.63686,0.00743
+linear model,23,rugged,0.608662,0.04984
+quadratic model,23,rugged,0.815861,0.1199
+nearest neighbours,23,rugged,0.865492,0.08534
+model with a switch,23,rugged,0.865492,0.08866
+start,24,smooth,0.946128,0.00188
+uses earlier points,24,smooth,0.93266,0.00503
+linear model,24,smooth,0.989899,0.04855
+quadratic model,24,smooth,1.0,0.11517
+nearest neighbours,24,smooth,0.949495,0.08574
+model with a switch,24,smooth,1.0,0.12025
+start,25,pairs,0.792453,0.00192
+uses earlier points,25,pairs,0.820755,0.00513
+linear model,25,pairs,0.773585,0.04862
+quadratic model,25,pairs,0.933962,0.11789
+nearest neighbours,25,pairs,0.820755,0.08326
+model with a switch,25,pairs,0.820755,0.08806
+start,26,traps,0.416667,0.00442
+uses earlier points,26,traps,0.5,0.00672
+linear model,26,traps,0.333333,0.05092
+quadratic model,26,traps,0.333333,0.09365
+nearest neighbours,26,traps,0.333333,0.08687
+model with a switch,26,traps,0.333333,0.09016
+start,27,rugged,0.548313,0.00305
+uses earlier points,27,rugged,0.545664,0.00607
+linear model,27,rugged,0.904048,0.05069
+quadratic model,27,rugged,0.572978,0.11753
+nearest neighbours,27,rugged,0.516744,0.08689
+model with a switch,27,rugged,0.572978,0.12419
+start,28,smooth,0.978495,0.00182
+uses earlier points,28,smooth,0.991398,0.00648
+linear model,28,smooth,1.0,0.05012
+quadratic model,28,smooth,1.0,0.12462
+nearest neighbours,28,smooth,0.974194,0.08679
+model with a switch,28,smooth,1.0,0.12204
+start,29,pairs,0.90367,0.00197
+uses earlier points,29,pairs,0.766055,0.00623
+linear model,29,pairs,1.0,0.05041
+quadratic model,29,pairs,0.96789,0.11927
+nearest neighbours,29,pairs,0.802752,0.08647
+model with a switch,29,pairs,0.802752,0.08982
+start,30,traps,0.5,0.00468
+uses earlier points,30,traps,0.5,0.00633
+linear model,30,traps,0.5,0.0488
+quadratic model,30,traps,0.5,0.11879
+nearest neighbours,30,traps,0.5,0.08816
+model with a switch,30,traps,0.5,0.09113
+start,31,rugged,0.740925,0.00257
+uses earlier points,31,rugged,0.707296,0.00805
+linear model,31,rugged,0.707296,0.05201
+quadratic model,31,rugged,0.707296,0.11956
+nearest neighbours,31,rugged,0.707296,0.08591
+model with a switch,31,rugged,0.707296,0.0892
+start,32,smooth,0.986159,0.00178
+uses earlier points,32,smooth,0.986159,0.0057
+linear model,32,smooth,0.913495,0.04822
+quadratic model,32,smooth,1.0,0.11778
+nearest neighbours,32,smooth,0.934256,0.08629
+model with a switch,32,smooth,1.0,0.12164
+start,33,pairs,0.954751,0.00203
+uses earlier points,33,pairs,0.769231,0.00543
+linear model,33,pairs,0.782805,0.05045
+quadratic model,33,pairs,0.647059,0.11945
+nearest neighbours,33,pairs,0.954751,0.08729
+model with a switch,33,pairs,0.954751,0.09079
+start,34,traps,0.333333,0.00488
+uses earlier points,34,traps,0.333333,0.0074
+linear model,34,traps,0.416667,0.04953
+quadratic model,34,traps,0.5,0.1214
+nearest neighbours,34,traps,0.416667,0.08786
+model with a switch,34,traps,0.416667,0.09056
+start,35,rugged,0.891864,0.00246
+uses earlier points,35,rugged,0.511951,0.0066
+linear model,35,rugged,1.0,0.04934
+quadratic model,35,rugged,0.567163,0.12183
+nearest neighbours,35,rugged,0.545448,0.09416
+model with a switch,35,rugged,0.545448,0.09224
+start,36,smooth,0.892473,0.0019
+uses earlier points,36,smooth,0.946237,0.00453
+linear model,36,smooth,0.951613,0.04831
+quadratic model,36,smooth,1.0,0.11747
+nearest neighbours,36,smooth,0.973118,0.08805
+model with a switch,36,smooth,1.0,0.12033
+start,37,pairs,0.924658,0.00213
+uses earlier points,37,pairs,0.69863,0.00654
+linear model,37,pairs,0.712329,0.04895
+quadratic model,37,pairs,0.684932,0.11746
+nearest neighbours,37,pairs,0.941781,0.08612
+model with a switch,37,pairs,0.941781,0.08938
+start,38,traps,0.333333,0.00466
+uses earlier points,38,traps,0.5,0.00707
+linear model,38,traps,0.5,0.0489
+quadratic model,38,traps,0.5,0.11795
+nearest neighbours,38,traps,0.5,0.08557
+model with a switch,38,traps,0.5,0.0885
+start,39,rugged,0.712754,0.00245
+uses earlier points,39,rugged,0.586411,0.0065
+linear model,39,rugged,1.0,0.05338
+quadratic model,39,rugged,0.91965,0.12339
+nearest neighbours,39,rugged,0.605799,0.08591
+model with a switch,39,rugged,0.605799,0.089
+start,40,smooth,0.997135,0.00191
+uses earlier points,40,smooth,0.971347,0.00689
+linear model,40,smooth,0.991404,0.04958
+quadratic model,40,smooth,1.0,0.11936
+nearest neighbours,40,smooth,0.971347,0.08869
+model with a switch,40,smooth,1.0,0.12402
+start,41,pairs,0.875,0.00211
+uses earlier points,41,pairs,0.697115,0.00668
+linear model,41,pairs,1.0,0.04869
+quadratic model,41,pairs,1.0,0.11897
+nearest neighbours,41,pairs,0.971154,0.08785
+model with a switch,41,pairs,0.971154,0.09074
+start,42,traps,0.416667,0.00429
+uses earlier points,42,traps,0.416667,0.00629
+linear model,42,traps,0.333333,0.04784
+quadratic model,42,traps,0.333333,0.11942
+nearest neighbours,42,traps,0.416667,0.08567
+model with a switch,42,traps,0.416667,0.08859
+start,43,rugged,0.51952,0.00408
+uses earlier points,43,rugged,0.446689,0.00731
+linear model,43,rugged,0.531001,0.05004
+quadratic model,43,rugged,0.728868,0.11953
+nearest neighbours,43,rugged,0.575286,0.08748
+model with a switch,43,rugged,0.728868,0.12155
+start,44,smooth,0.993127,0.00184
+uses earlier points,44,smooth,0.972509,0.00531
+linear model,44,smooth,0.948454,0.04853
+quadratic model,44,smooth,1.0,0.11901
+nearest neighbours,44,smooth,0.962199,0.08653
+model with a switch,44,smooth,1.0,0.12188
+start,45,pairs,0.875862,0.00206
+uses earlier points,45,pairs,0.524138,0.00471
+linear model,45,pairs,1.0,0.04985
+quadratic model,45,pairs,0.917241,0.11922
+nearest neighbours,45,pairs,0.751724,0.08701
+model with a switch,45,pairs,0.751724,0.092
+start,46,traps,0.416667,0.00457
+uses earlier points,46,traps,0.333333,0.00698
+linear model,46,traps,0.333333,0.05068
+quadratic model,46,traps,0.5,0.12171
+nearest neighbours,46,traps,0.416667,0.08754
+model with a switch,46,traps,0.416667,0.08906
+start,47,rugged,0.548528,0.00246
+uses earlier points,47,rugged,0.553726,0.00616
+linear model,47,rugged,0.870184,0.05073
+quadratic model,47,rugged,0.835934,0.11918
+nearest neighbours,47,rugged,0.775096,0.08637
+model with a switch,47,rugged,0.835934,0.12391
+start,48,smooth,0.962199,0.0019
+uses earlier points,48,smooth,0.972509,0.00545
+linear model,48,smooth,0.95189,0.04836
+quadratic model,48,smooth,1.0,0.11878
+nearest neighbours,48,smooth,0.979381,0.08645
+model with a switch,48,smooth,1.0,0.12322
+start,49,pairs,0.938144,0.00222
+uses earlier points,49,pairs,0.71134,0.00517
+linear model,49,pairs,0.783505,0.04852
+quadratic model,49,pairs,0.835052,0.11906
+nearest neighbours,49,pairs,0.701031,0.08682
+model with a switch,49,pairs,0.835052,0.12371
+start,50,traps,0.416667,0.00327
+uses earlier points,50,traps,0.333333,0.00655
+linear model,50,traps,0.333333,0.04951
+quadratic model,50,traps,0.333333,0.11973
+nearest neighbours,50,traps,0.333333,0.08935
+model with a switch,50,traps,0.333333,0.09087
+start,51,rugged,0.559987,0.00253
+uses earlier points,51,rugged,0.542264,0.00602
+linear model,51,rugged,0.729375,0.05042
+quadratic model,51,rugged,0.595998,0.11944
+nearest neighbours,51,rugged,0.679245,0.08719
+model with a switch,51,rugged,0.679245,0.09243
+start,52,smooth,0.967742,0.00189
+uses earlier points,52,smooth,0.88172,0.00537
+linear model,52,smooth,0.887097,0.04877
+quadratic model,52,smooth,1.0,0.1185
+nearest neighbours,52,smooth,0.887097,0.08552
+model with a switch,52,smooth,1.0,0.1207
+start,53,pairs,0.824561,0.00201
+uses earlier points,53,pairs,0.578947,0.00626
+linear model,53,pairs,0.747368,0.05003
+quadratic model,53,pairs,0.894737,0.1211
+nearest neighbours,53,pairs,0.677193,0.08555
+model with a switch,53,pairs,0.677193,0.08984
+start,54,traps,0.416667,0.00373
+uses earlier points,54,traps,0.666667,0.00569
+linear model,54,traps,0.333333,0.04961
+quadratic model,54,traps,0.333333,0.11649
+nearest neighbours,54,traps,0.333333,0.08623
+model with a switch,54,traps,0.333333,0.09223
+start,55,rugged,0.704583,0.00241
+uses earlier points,55,rugged,0.638561,0.00724
+linear model,55,rugged,0.929584,0.04912
+quadratic model,55,rugged,0.685915,0.12206
+nearest neighbours,55,rugged,0.6984,0.08894
+model with a switch,55,rugged,0.6984,0.0924
+start,56,smooth,0.972477,0.00183
+uses earlier points,56,smooth,0.87844,0.00634
+linear model,56,smooth,0.990826,0.04877
+quadratic model,56,smooth,1.0,0.11762
+nearest neighbours,56,smooth,0.974771,0.08655
+model with a switch,56,smooth,1.0,0.12304
+start,57,pairs,0.990937,0.00215
+uses earlier points,57,pairs,0.78852,0.00524
+linear model,57,pairs,0.749245,0.049
+quadratic model,57,pairs,0.667674,0.12044
+nearest neighbours,57,pairs,0.743202,0.08803
+model with a switch,57,pairs,0.743202,0.09457
+start,58,traps,0.333333,0.00432
+uses earlier points,58,traps,0.333333,0.00607
+linear model,58,traps,0.333333,0.05023
+quadratic model,58,traps,0.333333,0.12058
+nearest neighbours,58,traps,0.5,0.08877
+model with a switch,58,traps,0.5,0.09068
+start,59,rugged,0.626871,0.00373
+uses earlier points,59,rugged,0.560237,0.006
+linear model,59,rugged,0.729562,0.05035
+quadratic model,59,rugged,0.917464,0.11889
+nearest neighbours,59,rugged,0.551245,0.08866
+model with a switch,59,rugged,0.917464,0.12115
+start,60,smooth,0.986842,0.00178
+uses earlier points,60,smooth,0.912281,0.00529
+linear model,60,smooth,0.986842,0.04814
+quadratic model,60,smooth,1.0,0.11906
+nearest neighbours,60,smooth,0.934211,0.08726
+model with a switch,60,smooth,1.0,0.12227
+start,61,pairs,0.648649,0.00199
+uses earlier points,61,pairs,0.734234,0.00628
+linear model,61,pairs,0.891892,0.04932
+quadratic model,61,pairs,0.891892,0.12113
+nearest neighbours,61,pairs,0.675676,0.08614
+model with a switch,61,pairs,0.675676,0.0891
+start,62,traps,0.416667,0.00332
+uses earlier points,62,traps,0.333333,0.00609
+linear model,62,traps,0.416667,0.04942
+quadratic model,62,traps,0.416667,0.11959
+nearest neighbours,62,traps,0.333333,0.08675
+model with a switch,62,traps,0.333333,0.09112
+start,63,rugged,0.604407,0.0024
+uses earlier points,63,rugged,0.585803,0.00685
+linear model,63,rugged,0.709824,0.04962
+quadratic model,63,rugged,0.709839,0.11843
+nearest neighbours,63,rugged,0.790395,0.0884
+model with a switch,63,rugged,0.709839,0.12162
+start,64,smooth,0.948387,0.002
+uses earlier points,64,smooth,0.935484,0.00533
+linear model,64,smooth,0.970968,0.04788
+quadratic model,64,smooth,1.0,0.1181
+nearest neighbours,64,smooth,0.929032,0.08638
+model with a switch,64,smooth,1.0,0.12399
+start,65,pairs,1.0,0.00267
+uses earlier points,65,pairs,0.554688,0.00702
+linear model,65,pairs,0.71875,0.05779
+quadratic model,65,pairs,0.71875,0.11974
+nearest neighbours,65,pairs,0.882812,0.08523
+model with a switch,65,pairs,0.882812,0.08971
+start,66,traps,0.583333,0.00422
+uses earlier points,66,traps,0.333333,0.00598
+linear model,66,traps,0.416667,0.04964
+quadratic model,66,traps,0.333333,0.12152
+nearest neighbours,66,traps,0.416667,0.08846
+model with a switch,66,traps,0.416667,0.09642
+start,67,rugged,0.77154,0.00253
+uses earlier points,67,rugged,0.820536,0.00737
+linear model,67,rugged,0.820536,0.04748
+quadratic model,67,rugged,0.937073,0.1178
+nearest neighbours,67,rugged,0.851765,0.08467
+model with a switch,67,rugged,0.851765,0.08871
+start,68,smooth,0.994286,0.00183
+uses earlier points,68,smooth,0.977143,0.00488
+linear model,68,smooth,0.942857,0.0484
+quadratic model,68,smooth,0.988571,0.12173
+nearest neighbours,68,smooth,0.931429,0.09609
+model with a switch,68,smooth,0.988571,0.1276
+start,69,pairs,0.875433,0.00202
+uses earlier points,69,pairs,0.657439,0.0066
+linear model,69,pairs,1.0,0.05005
+quadratic model,69,pairs,1.0,0.12166
+nearest neighbours,69,pairs,0.657439,0.08702
+model with a switch,69,pairs,0.657439,0.09078
+start,70,traps,0.416667,0.00328
+uses earlier points,70,traps,0.333333,0.0076
+linear model,70,traps,0.333333,0.0504
+quadratic model,70,traps,0.333333,0.12025
+nearest neighbours,70,traps,0.416667,0.08545
+model with a switch,70,traps,0.416667,0.09043
+start,71,rugged,1.0,0.00263
+uses earlier points,71,rugged,0.590795,0.0062
+linear model,71,rugged,0.567563,0.05431
+quadratic model,71,rugged,0.828632,0.12054
+nearest neighbours,71,rugged,0.505339,0.08506
+model with a switch,71,rugged,0.505339,0.08799
+start,72,smooth,1.0,0.00373
+uses earlier points,72,smooth,0.929412,0.00627
+linear model,72,smooth,0.960784,0.04771
+quadratic model,72,smooth,1.0,0.11742
+nearest neighbours,72,smooth,0.964706,0.08521
+model with a switch,72,smooth,1.0,0.12088
+start,73,pairs,0.826531,0.0026
+uses earlier points,73,pairs,0.632653,0.00606
+linear model,73,pairs,0.846939,0.04773
+quadratic model,73,pairs,0.97449,0.12379
+nearest neighbours,73,pairs,1.0,0.08957
+model with a switch,73,pairs,1.0,0.09127
+start,74,traps,0.5,0.00299
+uses earlier points,74,traps,0.333333,0.00614
+linear model,74,traps,0.333333,0.04973
+quadratic model,74,traps,0.333333,0.11962
+nearest neighbours,74,traps,0.333333,0.08692
+model with a switch,74,traps,0.333333,0.07714
+start,75,rugged,0.735763,0.00259
+uses earlier points,75,rugged,0.590548,0.00714
+linear model,75,rugged,0.727587,0.04939
+quadratic model,75,rugged,0.735763,0.11769
+nearest neighbours,75,rugged,0.590548,0.08558
+model with a switch,75,rugged,0.590548,0.08865
+start,76,smooth,0.991632,0.00192
+uses earlier points,76,smooth,0.893305,0.00567
+linear model,76,smooth,0.991632,0.04866
+quadratic model,76,smooth,0.966527,0.11982
+nearest neighbours,76,smooth,0.974895,0.08758
+model with a switch,76,smooth,0.966527,0.12316
+start,77,pairs,0.928803,0.00209
+uses earlier points,77,pairs,0.825243,0.00645
+linear model,77,pairs,0.980583,0.05093
+quadratic model,77,pairs,0.825243,0.12639
+nearest neighbours,77,pairs,0.877023,0.08718
+model with a switch,77,pairs,0.877023,0.09035
+start,78,traps,0.416667,0.00315
+uses earlier points,78,traps,0.5,0.00658
+linear model,78,traps,0.416667,0.05042
+quadratic model,78,traps,0.416667,0.11974
+nearest neighbours,78,traps,0.416667,0.08714
+model with a switch,78,traps,0.416667,0.08933
+start,79,rugged,0.585214,0.00244
+uses earlier points,79,rugged,0.631366,0.00645
+linear model,79,rugged,0.478065,0.04794
+quadratic model,79,rugged,0.765376,0.11686
+nearest neighbours,79,rugged,0.600873,0.08565
+model with a switch,79,rugged,0.600873,0.08907
+start,80,smooth,0.927481,0.00181
+uses earlier points,80,smooth,0.923664,0.00555
+linear model,80,smooth,0.984733,0.04976
+quadratic model,80,smooth,1.0,0.11673
+nearest neighbours,80,smooth,0.946565,0.08445
+model with a switch,80,smooth,1.0,0.12049
+start,81,pairs,0.905556,0.0018
+uses earlier points,81,pairs,0.677778,0.00612
+linear model,81,pairs,0.822222,0.04762
+quadratic model,81,pairs,0.644444,0.11622
+nearest neighbours,81,pairs,0.755556,0.08415
+model with a switch,81,pairs,0.755556,0.0875
+start,82,traps,0.416667,0.00278
+uses earlier points,82,traps,0.333333,0.00611
+linear model,82,traps,0.333333,0.04882
+quadratic model,82,traps,0.583333,0.11907
+nearest neighbours,82,traps,0.416667,0.0851
+model with a switch,82,traps,0.416667,0.08824
+start,83,rugged,0.649717,0.00242
+uses earlier points,83,rugged,0.519865,0.00695
+linear model,83,rugged,0.706699,0.04773
+quadratic model,83,rugged,0.797333,0.11733
+nearest neighbours,83,rugged,0.5772,0.08537
+model with a switch,83,rugged,0.797333,0.12039
+start,84,smooth,0.983003,0.0018
+uses earlier points,84,smooth,0.895184,0.00529
+linear model,84,smooth,0.98017,0.04732
+quadratic model,84,smooth,1.0,0.11639
+nearest neighbours,84,smooth,0.949008,0.08523
+model with a switch,84,smooth,1.0,0.12109
+start,85,pairs,0.916031,0.00209
+uses earlier points,85,pairs,0.671756,0.00512
+linear model,85,pairs,1.0,0.04859
+quadratic model,85,pairs,0.793893,0.11802
+nearest neighbours,85,pairs,0.664122,0.08564
+model with a switch,85,pairs,0.664122,0.09363
+start,86,traps,0.333333,0.00387
+uses earlier points,86,traps,0.416667,0.00658
+linear model,86,traps,0.5,0.04998
+quadratic model,86,traps,0.5,0.11901
+nearest neighbours,86,traps,0.416667,0.08658
+model with a switch,86,traps,0.416667,0.09027
+start,87,rugged,0.520609,0.00276
+uses earlier points,87,rugged,0.455791,0.00581
+linear model,87,rugged,0.471752,0.04831
+quadratic model,87,rugged,0.472649,0.1177
+nearest neighbours,87,rugged,0.806216,0.08607
+model with a switch,87,rugged,0.472649,0.12337
+start,88,smooth,0.966403,0.00177
+uses earlier points,88,smooth,0.966403,0.00483
+linear model,88,smooth,0.996047,0.04748
+quadratic model,88,smooth,1.0,0.11479
+nearest neighbours,88,smooth,0.966403,0.08446
+model with a switch,88,smooth,1.0,0.11992
+start,89,pairs,0.942693,0.00188
+uses earlier points,89,pairs,0.687679,0.00612
+linear model,89,pairs,1.0,0.04822
+quadratic model,89,pairs,1.0,0.10522
+nearest neighbours,89,pairs,0.713467,0.08758
+model with a switch,89,pairs,0.713467,0.08909
+start,90,traps,0.416667,0.0034
+uses earlier points,90,traps,0.333333,0.00576
+linear model,90,traps,0.333333,0.04829
+quadratic model,90,traps,0.416667,0.11722
+nearest neighbours,90,traps,0.416667,0.08492
+model with a switch,90,traps,0.416667,0.08926
+start,91,rugged,0.606759,0.00288
+uses earlier points,91,rugged,0.496994,0.00658
+linear model,91,rugged,0.844642,0.04813
+quadratic model,91,rugged,0.8004,0.1164
+nearest neighbours,91,rugged,0.678007,0.08527
+model with a switch,91,rugged,0.678007,0.08987
+start,92,smooth,0.972973,0.00174
+uses earlier points,92,smooth,0.96139,0.00567
+linear model,92,smooth,0.965251,0.04778
+quadratic model,92,smooth,0.984556,0.1178
+nearest neighbours,92,smooth,0.938224,0.08528
+model with a switch,92,smooth,0.984556,0.11952
+start,93,pairs,0.894515,0.00216
+uses earlier points,93,pairs,0.696203,0.00606
+linear model,93,pairs,0.848101,0.05031
+quadratic model,93,pairs,0.848101,0.11844
+nearest neighbours,93,pairs,0.911392,0.08621
+model with a switch,93,pairs,0.911392,0.08935
+start,94,traps,0.416667,0.00355
+uses earlier points,94,traps,0.416667,0.00511
+linear model,94,traps,0.333333,0.05122
+quadratic model,94,traps,0.333333,0.11945
+nearest neighbours,94,traps,0.416667,0.08747
+model with a switch,94,traps,0.416667,0.09045
+start,95,rugged,0.555065,0.00289
+uses earlier points,95,rugged,0.542835,0.00635
+linear model,95,rugged,0.879417,0.05013
+quadratic model,95,rugged,1.0,0.12381
+nearest neighbours,95,rugged,0.561375,0.09038
+model with a switch,95,rugged,0.561375,0.09073
+start,96,smooth,0.994186,0.00179
+uses earlier points,96,smooth,0.976744,0.00474
+linear model,96,smooth,0.936047,0.04817
+quadratic model,96,smooth,1.0,0.11755
+nearest neighbours,96,smooth,0.930233,0.08475
+model with a switch,96,smooth,1.0,0.12168
+start,97,pairs,0.800948,0.00186
+uses earlier points,97,pairs,0.582938,0.00521
+linear model,97,pairs,0.943128,0.04835
+quadratic model,97,pairs,0.938389,0.11783
+nearest neighbours,97,pairs,0.796209,0.08563
+model with a switch,97,pairs,0.938389,0.12014
+start,98,traps,0.5,0.00417
+uses earlier points,98,traps,0.416667,0.006
+linear model,98,traps,0.416667,0.04898
+quadratic model,98,traps,0.416667,0.1179
+nearest neighbours,98,traps,0.416667,0.08553
+model with a switch,98,traps,0.416667,0.08848
+start,99,rugged,0.769462,0.0025
+uses earlier points,99,rugged,0.488815,0.00574
+linear model,99,rugged,0.533045,0.04803
+quadratic model,99,rugged,0.794045,0.11737
+nearest neighbours,99,rugged,0.459962,0.08526
+model with a switch,99,rugged,0.459962,0.08776
+start,100,smooth,1.0,0.00187
+uses earlier points,100,smooth,0.95625,0.00518
+linear model,100,smooth,0.9875,0.04803
+quadratic model,100,smooth,1.0,0.11911
+nearest neighbours,100,smooth,0.99375,0.0856
+model with a switch,100,smooth,1.0,0.12102
+start,101,pairs,0.83209,0.00194
+uses earlier points,101,pairs,0.61194,0.00583
+linear model,101,pairs,0.955224,0.04851
+quadratic model,101,pairs,0.955224,0.11891
+nearest neighbours,101,pairs,0.873134,0.08756
+model with a switch,101,pairs,0.873134,0.09094
+start,102,traps,0.416667,0.0063
+uses earlier points,102,traps,0.333333,0.0068
+linear model,102,traps,0.333333,0.04892
+quadratic model,102,traps,0.333333,0.11822
+nearest neighbours,102,traps,0.333333,0.08681
+model with a switch,102,traps,0.333333,0.09037
+start,103,rugged,1.0,0.00253
+uses earlier points,103,rugged,0.766405,0.00509
+linear model,103,rugged,0.551389,0.04891
+quadratic model,103,rugged,0.700851,0.11812
+nearest neighbours,103,rugged,0.551389,0.08656
+model with a switch,103,rugged,0.551389,0.08931
+start,104,smooth,0.959866,0.00178
+uses earlier points,104,smooth,0.963211,0.00523
+linear model,104,smooth,0.929766,0.04766
+quadratic model,104,smooth,1.0,0.11727
+nearest neighbours,104,smooth,0.973244,0.0844
+model with a switch,104,smooth,1.0,0.11977
+start,105,pairs,0.820833,0.00183
+uses earlier points,105,pairs,0.608333,0.00506
+linear model,105,pairs,1.0,0.04789
+quadratic model,105,pairs,0.625,0.11691
+nearest neighbours,105,pairs,0.9875,0.08541
+model with a switch,105,pairs,0.9875,0.08856
+start,106,traps,0.333333,0.0046
+uses earlier points,106,traps,0.5,0.00618
+linear model,106,traps,0.333333,0.04841
+quadratic model,106,traps,0.333333,0.11637
+nearest neighbours,106,traps,0.416667,0.08016
+model with a switch,106,traps,0.416667,0.08897
+start,107,rugged,0.698251,0.00246
+uses earlier points,107,rugged,0.659479,0.00712
+linear model,107,rugged,0.78857,0.04859
+quadratic model,107,rugged,0.716887,0.1174
+nearest neighbours,107,rugged,0.557744,0.08661
+model with a switch,107,rugged,0.557744,0.08837
+start,108,smooth,1.0,0.00191
+uses earlier points,108,smooth,0.980861,0.00469
+linear model,108,smooth,0.9689,0.04902
+quadratic model,108,smooth,1.0,0.11796
+nearest neighbours,108,smooth,0.961722,0.08588
+model with a switch,108,smooth,1.0,0.12248
+start,109,pairs,0.806167,0.00195
+uses earlier points,109,pairs,0.792952,0.00558
+linear model,109,pairs,0.973568,0.04967
+quadratic model,109,pairs,0.867841,0.11786
+nearest neighbours,109,pairs,0.894273,0.08712
+model with a switch,109,pairs,0.894273,0.09017
+start,110,traps,0.416667,0.00373
+uses earlier points,110,traps,0.416667,0.00603
+linear model,110,traps,0.416667,0.04991
+quadratic model,110,traps,0.416667,0.11995
+nearest neighbours,110,traps,0.416667,0.08702
+model with a switch,110,traps,0.416667,0.12217
+start,111,rugged,0.459807,0.00248
+uses earlier points,111,rugged,0.443592,0.0066
+linear model,111,rugged,0.507672,0.05025
+quadratic model,111,rugged,0.445105,0.11886
+nearest neighbours,111,rugged,0.45598,0.08731
+model with a switch,111,rugged,0.45598,0.09173
+start,112,smooth,1.0,0.00178
+uses earlier points,112,smooth,0.948718,0.0052
+linear model,112,smooth,0.912088,0.04692
+quadratic model,112,smooth,0.967033,0.11638
+nearest neighbours,112,smooth,0.952381,0.08461
+model with a switch,112,smooth,0.967033,0.1195
+start,113,pairs,0.823529,0.00192
+uses earlier points,113,pairs,0.599265,0.00633
+linear model,113,pairs,1.0,0.04907
+quadratic model,113,pairs,0.555147,0.11701
+nearest neighbours,113,pairs,0.871324,0.08487
+model with a switch,113,pairs,0.871324,0.08805
+start,114,traps,0.333333,0.00461
+uses earlier points,114,traps,0.416667,0.00653
+linear model,114,traps,0.416667,0.04776
+quadratic model,114,traps,0.416667,0.11794
+nearest neighbours,114,traps,0.416667,0.08524
+model with a switch,114,traps,0.416667,0.08871
+start,115,rugged,0.626104,0.00233
+uses earlier points,115,rugged,0.606409,0.00608
+linear model,115,rugged,0.804426,0.04888
+quadratic model,115,rugged,0.758532,0.11687
+nearest neighbours,115,rugged,0.697253,0.08512
+model with a switch,115,rugged,0.697253,0.08934
+start,116,smooth,0.99726,0.0018
+uses earlier points,116,smooth,0.942466,0.00559
+linear model,116,smooth,1.0,0.048
+quadratic model,116,smooth,1.0,0.11852
+nearest neighbours,116,smooth,0.928767,0.08541
+model with a switch,116,smooth,1.0,0.1214
+start,117,pairs,0.905956,0.00212
+uses earlier points,117,pairs,0.802508,0.00522
+linear model,117,pairs,0.971787,0.05038
+quadratic model,117,pairs,0.952978,0.11734
+nearest neighbours,117,pairs,0.905956,0.08525
+model with a switch,117,pairs,0.905956,0.08841
+start,118,traps,0.333333,0.00519
+uses earlier points,118,traps,0.416667,0.00657
+linear model,118,traps,0.416667,0.04758
+quadratic model,118,traps,0.416667,0.11685
+nearest neighbours,118,traps,0.416667,0.08513
+model with a switch,118,traps,0.416667,0.08856
+start,119,rugged,0.565467,0.00236
+uses earlier points,119,rugged,0.552819,0.00655
+linear model,119,rugged,0.602813,0.04844
+quadratic model,119,rugged,0.758914,0.11751
+nearest neighbours,119,rugged,0.547694,0.085
+model with a switch,119,rugged,0.547694,0.08879
+start,120,smooth,1.0,0.00204
+uses earlier points,120,smooth,0.966011,0.00553
+linear model,120,smooth,1.0,0.04832
+quadratic model,120,smooth,0.992844,0.11704
+nearest neighbours,120,smooth,0.966011,0.08487
+model with a switch,120,smooth,0.992844,0.12679
+start,121,pairs,0.850394,0.00243
+uses earlier points,121,pairs,0.653543,0.00652
+linear model,121,pairs,0.771654,0.05036
+quadratic model,121,pairs,0.641732,0.11801
+nearest neighbours,121,pairs,0.712598,0.08579
+model with a switch,121,pairs,0.712598,0.08896
+start,122,traps,0.416667,0.00445
+uses earlier points,122,traps,0.416667,0.00585
+linear model,122,traps,0.5,0.04794
+quadratic model,122,traps,0.333333,0.11888
+nearest neighbours,122,traps,0.416667,0.08535
+model with a switch,122,traps,0.416667,0.09205
+start,123,rugged,0.512132,0.00341
+uses earlier points,123,rugged,0.478881,0.00696
+linear model,123,rugged,0.492435,0.04855
+quadratic model,123,rugged,0.578084,0.11829
+nearest neighbours,123,rugged,0.533473,0.08587
+model with a switch,123,rugged,0.533473,0.09194
+start,124,smooth,0.983936,0.00177
+uses earlier points,124,smooth,0.955823,0.00589
+linear model,124,smooth,0.983936,0.04984
+quadratic model,124,smooth,0.983936,0.11926
+nearest neighbours,124,smooth,0.963855,0.08668
+model with a switch,124,smooth,0.983936,0.12198
+start,125,pairs,0.85098,0.00192
+uses earlier points,125,pairs,0.803922,0.00676
+linear model,125,pairs,1.0,0.05036
+quadratic model,125,pairs,1.0,0.1206
+nearest neighbours,125,pairs,0.737255,0.08662
+model with a switch,125,pairs,0.737255,0.08962
+start,126,traps,0.333333,0.0043
+uses earlier points,126,traps,0.25,0.00666
+linear model,126,traps,0.416667,0.04908
+quadratic model,126,traps,0.333333,0.11879
+nearest neighbours,126,traps,0.333333,0.08691
+model with a switch,126,traps,0.333333,0.08983
+start,127,rugged,0.50389,0.00638
+uses earlier points,127,rugged,0.526361,0.00603
+linear model,127,rugged,0.591101,0.05034
+quadratic model,127,rugged,0.784111,0.11966
+nearest neighbours,127,rugged,0.529332,0.08759
+model with a switch,127,rugged,0.529332,0.08859
+start,128,smooth,0.966667,0.00177
+uses earlier points,128,smooth,0.918182,0.00542
+linear model,128,smooth,0.990909,0.04789
+quadratic model,128,smooth,1.0,0.11714
+nearest neighbours,128,smooth,0.918182,0.085
+model with a switch,128,smooth,1.0,0.11969
+start,129,pairs,0.893617,0.00196
+uses earlier points,129,pairs,0.826241,0.00584
+linear model,129,pairs,1.0,0.04808
+quadratic model,129,pairs,0.93617,0.11691
+nearest neighbours,129,pairs,0.968085,0.0852
+model with a switch,129,pairs,0.968085,0.08982
+start,130,traps,0.333333,0.00459
+uses earlier points,130,traps,0.416667,0.0064
+linear model,130,traps,0.416667,0.04962
+quadratic model,130,traps,0.416667,0.12124
+nearest neighbours,130,traps,0.416667,0.08943
+model with a switch,130,traps,0.416667,0.09342
+start,131,rugged,0.586214,0.00318
+uses earlier points,131,rugged,0.620016,0.00745
+linear model,131,rugged,0.867998,0.04918
+quadratic model,131,rugged,0.822359,0.12102
+nearest neighbours,131,rugged,0.574787,0.08591
+model with a switch,131,rugged,0.574787,0.08964
+start,132,smooth,0.993988,0.00186
+uses earlier points,132,smooth,0.863727,0.00604
+linear model,132,smooth,0.993988,0.05247
+quadratic model,132,smooth,0.997996,0.11848
+nearest neighbours,132,smooth,0.953908,0.0878
+model with a switch,132,smooth,0.997996,0.12165
+start,133,pairs,1.0,0.00203
+uses earlier points,133,pairs,0.609959,0.00522
+linear model,133,pairs,1.0,0.04975
+quadratic model,133,pairs,0.883817,0.12072
+nearest neighbours,133,pairs,0.709544,0.08674
+model with a switch,133,pairs,0.709544,0.08805
+start,134,traps,0.5,0.00432
+uses earlier points,134,traps,0.25,0.00598
+linear model,134,traps,0.333333,0.0482
+quadratic model,134,traps,0.333333,0.12084
+nearest neighbours,134,traps,0.25,0.08701
+model with a switch,134,traps,0.25,0.09085
+start,135,rugged,1.0,0.00265
+uses earlier points,135,rugged,0.522758,0.00736
+linear model,135,rugged,0.525657,0.04888
+quadratic model,135,rugged,0.576891,0.11759
+nearest neighbours,135,rugged,0.522758,0.08578
+model with a switch,135,rugged,0.522758,0.08781
+start,136,smooth,0.9967,0.00185
+uses earlier points,136,smooth,0.851485,0.00613
+linear model,136,smooth,0.993399,0.04816
+quadratic model,136,smooth,1.0,0.11706
+nearest neighbours,136,smooth,0.963696,0.0848
+model with a switch,136,smooth,1.0,0.12102
+start,137,pairs,0.910638,0.00203
+uses earlier points,137,pairs,0.774468,0.00533
+linear model,137,pairs,1.0,0.04946
+quadratic model,137,pairs,1.0,0.119
+nearest neighbours,137,pairs,0.859574,0.08546
+model with a switch,137,pairs,0.859574,0.08848
+start,138,traps,0.333333,0.00478
+uses earlier points,138,traps,0.416667,0.00628
+linear model,138,traps,0.333333,0.04811
+quadratic model,138,traps,0.333333,0.1188
+nearest neighbours,138,traps,0.416667,0.08775
+model with a switch,138,traps,0.333333,0.12376
+start,139,rugged,0.458331,0.00287
+uses earlier points,139,rugged,0.510892,0.00595
+linear model,139,rugged,0.520893,0.04915
+quadratic model,139,rugged,0.788941,0.12091
+nearest neighbours,139,rugged,0.502899,0.08655
+model with a switch,139,rugged,0.788941,0.12163
+start,140,smooth,1.0,0.00226
+uses earlier points,140,smooth,0.949091,0.00719
+linear model,140,smooth,0.985455,0.04732
+quadratic model,140,smooth,0.989091,0.11632
+nearest neighbours,140,smooth,0.938182,0.08443
+model with a switch,140,smooth,0.989091,0.1193
+start,141,pairs,0.959302,0.00197
+uses earlier points,141,pairs,0.883721,0.00628
+linear model,141,pairs,1.0,0.04998
+quadratic model,141,pairs,1.0,0.11875
+nearest neighbours,141,pairs,0.895349,0.08604
+model with a switch,141,pairs,0.895349,0.0914
+start,142,traps,0.333333,0.00471
+uses earlier points,142,traps,0.416667,0.00711
+linear model,142,traps,0.416667,0.04924
+quadratic model,142,traps,0.416667,0.11886
+nearest neighbours,142,traps,0.416667,0.0858
+model with a switch,142,traps,0.416667,0.08763
+start,143,rugged,0.586136,0.00251
+uses earlier points,143,rugged,0.545567,0.00599
+linear model,143,rugged,0.545562,0.04778
+quadratic model,143,rugged,0.730233,0.11649
+nearest neighbours,143,rugged,0.58565,0.08542
+model with a switch,143,rugged,0.730233,0.12086
+start,144,smooth,1.0,0.00182
+uses earlier points,144,smooth,0.979275,0.00618
+linear model,144,smooth,0.953368,0.04714
+quadratic model,144,smooth,0.989637,0.11767
+nearest neighbours,144,smooth,0.963731,0.08466
+model with a switch,144,smooth,0.989637,0.12052
+start,145,pairs,0.741379,0.00201
+uses earlier points,145,pairs,0.724138,0.00516
+linear model,145,pairs,0.772989,0.0478
+quadratic model,145,pairs,0.775862,0.11897
+nearest neighbours,145,pairs,0.816092,0.08514
+model with a switch,145,pairs,0.816092,0.0934
+start,146,traps,0.333333,0.00447
+uses earlier points,146,traps,0.416667,0.00686
+linear model,146,traps,0.416667,0.04623
+quadratic model,146,traps,0.416667,0.11439
+nearest neighbours,146,traps,0.416667,0.08793
+model with a switch,146,traps,0.416667,0.08878
+start,147,rugged,1.0,0.0024
+uses earlier points,147,rugged,0.526601,0.00642
+linear model,147,rugged,0.868577,0.04789
+quadratic model,147,rugged,0.8597,0.11795
+nearest neighbours,147,rugged,0.755215,0.08484
+model with a switch,147,rugged,0.755215,0.0883
+start,148,smooth,0.956863,0.00178
+uses earlier points,148,smooth,0.917647,0.00608
+linear model,148,smooth,0.952941,0.04815
+quadratic model,148,smooth,1.0,0.11997
+nearest neighbours,148,smooth,0.894118,0.09055
+model with a switch,148,smooth,1.0,0.12583
+start,149,pairs,0.813333,0.00205
+uses earlier points,149,pairs,0.902222,0.00602
+linear model,149,pairs,0.92,0.05262
+quadratic model,149,pairs,0.884444,0.12158
+nearest neighbours,149,pairs,0.884444,0.08993
+model with a switch,149,pairs,0.884444,0.0956
+start,150,traps,0.416667,0.00333
+uses earlier points,150,traps,0.333333,0.0067
+linear model,150,traps,0.333333,0.05172
+quadratic model,150,traps,0.333333,0.11992
+nearest neighbours,150,traps,0.416667,0.08765
+model with a switch,150,traps,0.416667,0.09052
+start,151,rugged,0.558814,0.00244
+uses earlier points,151,rugged,0.501209,0.00719
+linear model,151,rugged,0.804972,0.0503
+quadratic model,151,rugged,0.605108,0.11877
+nearest neighbours,151,rugged,0.569716,0.08763
+model with a switch,151,rugged,0.569716,0.09214
+start,152,smooth,0.994413,0.0018
+uses earlier points,152,smooth,0.927374,0.0052
+linear model,152,smooth,0.96648,0.04791
+quadratic model,152,smooth,0.977654,0.11951
+nearest neighbours,152,smooth,0.932961,0.08589
+model with a switch,152,smooth,0.977654,0.12276
+start,153,pairs,0.910448,0.00192
+uses earlier points,153,pairs,0.817164,0.00649
+linear model,153,pairs,0.977612,0.0496
+quadratic model,153,pairs,0.985075,0.12176
+nearest neighbours,153,pairs,0.932836,0.08942
+model with a switch,153,pairs,0.932836,0.08932
+start,154,traps,0.333333,0.00489
+uses earlier points,154,traps,0.25,0.00565
+linear model,154,traps,0.416667,0.04952
+quadratic model,154,traps,0.5,0.11831
+nearest neighbours,154,traps,0.416667,0.08646
+model with a switch,154,traps,0.416667,0.08914
+start,155,rugged,1.0,0.0024
+uses earlier points,155,rugged,0.489155,0.00664
+linear model,155,rugged,0.595411,0.05007
+quadratic model,155,rugged,0.875308,0.1179
+nearest neighbours,155,rugged,0.575699,0.08751
+model with a switch,155,rugged,0.575699,0.09133
+start,156,smooth,0.994334,0.00194
+uses earlier points,156,smooth,0.94051,0.00619
+linear model,156,smooth,0.98017,0.04959
+quadratic model,156,smooth,1.0,0.11755
+nearest neighbours,156,smooth,0.94051,0.08673
+model with a switch,156,smooth,1.0,0.12242
+start,157,pairs,0.824138,0.00206
+uses earlier points,157,pairs,0.775862,0.00621
+linear model,157,pairs,0.958621,0.04887
+quadratic model,157,pairs,0.958621,0.11738
+nearest neighbours,157,pairs,0.844828,0.08503
+model with a switch,157,pairs,0.844828,0.0877
+start,158,traps,0.25,0.00432
+uses earlier points,158,traps,0.333333,0.00672
+linear model,158,traps,0.416667,0.04759
+quadratic model,158,traps,0.333333,0.11663
+nearest neighbours,158,traps,0.333333,0.08509
+model with a switch,158,traps,0.333333,0.08773
+start,159,rugged,0.48993,0.00372
+uses earlier points,159,rugged,0.605288,0.00649
+linear model,159,rugged,1.0,0.04799
+quadratic model,159,rugged,0.64138,0.11671
+nearest neighbours,159,rugged,0.468607,0.08497
+model with a switch,159,rugged,0.468607,0.08815
+start,160,smooth,0.992126,0.00184
+uses earlier points,160,smooth,0.929134,0.00539
+linear model,160,smooth,0.905512,0.04835
+quadratic model,160,smooth,1.0,0.11581
+nearest neighbours,160,smooth,0.976378,0.08575
+model with a switch,160,smooth,1.0,0.11968
+start,161,pairs,0.713147,0.00195
+uses earlier points,161,pairs,0.517928,0.00519
+linear model,161,pairs,0.832669,0.04816
+quadratic model,161,pairs,0.729084,0.11783
+nearest neighbours,161,pairs,0.685259,0.08852
+model with a switch,161,pairs,0.685259,0.0883
+start,162,traps,0.25,0.00468
+uses earlier points,162,traps,0.25,0.00646
+linear model,162,traps,0.333333,0.04815
+quadratic model,162,traps,0.333333,0.11735
+nearest neighbours,162,traps,0.333333,0.08611
+model with a switch,162,traps,0.333333,0.09046
+start,163,rugged,0.713993,0.00246
+uses earlier points,163,rugged,0.612337,0.00779
+linear model,163,rugged,0.711103,0.04936
+quadratic model,163,rugged,0.674459,0.11773
+nearest neighbours,163,rugged,0.895283,0.08677
+model with a switch,163,rugged,0.895283,0.0903
+start,164,smooth,1.0,0.00184
+uses earlier points,164,smooth,0.910345,0.00536
+linear model,164,smooth,0.981609,0.04866
+quadratic model,164,smooth,0.995402,0.11868
+nearest neighbours,164,smooth,0.942529,0.08593
+model with a switch,164,smooth,0.995402,0.12169
+start,165,pairs,0.967273,0.00212
+uses earlier points,165,pairs,0.716364,0.00632
+linear model,165,pairs,1.0,0.04903
+quadratic model,165,pairs,0.956364,0.12107
+nearest neighbours,165,pairs,0.763636,0.08636
+model with a switch,165,pairs,0.763636,0.09179
+start,166,traps,0.416667,0.00374
+uses earlier points,166,traps,0.416667,0.00616
+linear model,166,traps,0.25,0.0488
+quadratic model,166,traps,0.416667,0.12191
+nearest neighbours,166,traps,0.333333,0.09124
+model with a switch,166,traps,0.333333,0.08963
+start,167,rugged,0.565096,0.00292
+uses earlier points,167,rugged,0.622489,0.00662
+linear model,167,rugged,0.533596,0.05077
+quadratic model,167,rugged,0.500653,0.12105
+nearest neighbours,167,rugged,0.500956,0.09583
+model with a switch,167,rugged,0.500956,0.09065
+start,168,smooth,1.0,0.00198
+uses earlier points,168,smooth,0.984234,0.00542
+linear model,168,smooth,1.0,0.04856
+quadratic model,168,smooth,1.0,0.11921
+nearest neighbours,168,smooth,0.975225,0.08744
+model with a switch,168,smooth,1.0,0.12437
+start,169,pairs,0.857143,0.00202
+uses earlier points,169,pairs,0.870748,0.0059
+linear model,169,pairs,1.0,0.04976
+quadratic model,169,pairs,1.0,0.11981
+nearest neighbours,169,pairs,1.0,0.08825
+model with a switch,169,pairs,1.0,0.09193
+start,170,traps,0.416667,0.00345
+uses earlier points,170,traps,0.416667,0.0068
+linear model,170,traps,0.5,0.04936
+quadratic model,170,traps,0.416667,0.12217
+nearest neighbours,170,traps,0.5,0.08775
+model with a switch,170,traps,0.5,0.0915
+start,171,rugged,1.0,0.00239
+uses earlier points,171,rugged,0.581171,0.007
+linear model,171,rugged,0.617304,0.05004
+quadratic model,171,rugged,0.825665,0.12151
+nearest neighbours,171,rugged,0.777396,0.08981
+model with a switch,171,rugged,0.777396,0.09095
+start,172,smooth,0.967742,0.00177
+uses earlier points,172,smooth,0.959677,0.00561
+linear model,172,smooth,0.943548,0.04824
+quadratic model,172,smooth,1.0,0.11949
+nearest neighbours,172,smooth,0.943548,0.08563
+model with a switch,172,smooth,1.0,0.12274
+start,173,pairs,1.0,0.00196
+uses earlier points,173,pairs,0.72541,0.00567
+linear model,173,pairs,1.0,0.04798
+quadratic model,173,pairs,0.868852,0.12063
+nearest neighbours,173,pairs,0.877049,0.08466
+model with a switch,173,pairs,0.877049,0.08778
+start,174,traps,0.333333,0.00457
+uses earlier points,174,traps,0.5,0.00652
+linear model,174,traps,0.5,0.04769
+quadratic model,174,traps,0.5,0.11666
+nearest neighbours,174,traps,0.5,0.08551
+model with a switch,174,traps,0.5,0.09179
+start,175,rugged,0.626113,0.00265
+uses earlier points,175,rugged,0.606678,0.00636
+linear model,175,rugged,0.457407,0.04805
+quadratic model,175,rugged,0.576902,0.11955
+nearest neighbours,175,rugged,0.468979,0.08516
+model with a switch,175,rugged,0.468979,0.08985
+start,176,smooth,1.0,0.00199
+uses earlier points,176,smooth,0.982646,0.00489
+linear model,176,smooth,0.980477,0.05119
+quadratic model,176,smooth,0.995662,0.12254
+nearest neighbours,176,smooth,0.969631,0.08863
+model with a switch,176,smooth,0.995662,0.12176
+start,177,pairs,0.929907,0.00223
+uses earlier points,177,pairs,0.766355,0.00632
+linear model,177,pairs,0.766355,0.04819
+quadratic model,177,pairs,0.728972,0.1212
+nearest neighbours,177,pairs,0.878505,0.08595
+model with a switch,177,pairs,0.878505,0.09052
+start,178,traps,0.25,0.00496
+uses earlier points,178,traps,0.333333,0.00586
+linear model,178,traps,0.25,0.05157
+quadratic model,178,traps,0.333333,0.12168
+nearest neighbours,178,traps,0.25,0.08902
+model with a switch,178,traps,0.25,0.09113
+start,179,rugged,0.810698,0.00252
+uses earlier points,179,rugged,0.785588,0.00517
+linear model,179,rugged,0.663236,0.04845
+quadratic model,179,rugged,0.654945,0.11868
+nearest neighbours,179,rugged,0.710734,0.08701
+model with a switch,179,rugged,0.710734,0.08937
+start,180,smooth,0.960699,0.00179
+uses earlier points,180,smooth,0.947598,0.00453
+linear model,180,smooth,0.982533,0.04986
+quadratic model,180,smooth,1.0,0.11922
+nearest neighbours,180,smooth,0.978166,0.08606
+model with a switch,180,smooth,1.0,0.12263
+start,181,pairs,0.760163,0.00228
+uses earlier points,181,pairs,0.922764,0.00637
+linear model,181,pairs,1.0,0.04888
+quadratic model,181,pairs,1.0,0.11794
+nearest neighbours,181,pairs,0.878049,0.08637
+model with a switch,181,pairs,0.878049,0.09348
+start,182,traps,0.333333,0.00467
+uses earlier points,182,traps,0.416667,0.00652
+linear model,182,traps,0.416667,0.04912
+quadratic model,182,traps,0.416667,0.11817
+nearest neighbours,182,traps,0.416667,0.08855
+model with a switch,182,traps,0.416667,0.09065
+start,183,rugged,0.665362,0.00246
+uses earlier points,183,rugged,0.632748,0.00641
+linear model,183,rugged,0.834019,0.04878
+quadratic model,183,rugged,1.0,0.1191
+nearest neighbours,183,rugged,1.0,0.08594
+model with a switch,183,rugged,1.0,0.08855
+start,184,smooth,1.0,0.00179
+uses earlier points,184,smooth,0.93379,0.00638
+linear model,184,smooth,0.990868,0.04855
+quadratic model,184,smooth,0.990868,0.11825
+nearest neighbours,184,smooth,0.972603,0.08851
+model with a switch,184,smooth,0.990868,0.1221
+start,185,pairs,0.795918,0.00194
+uses earlier points,185,pairs,0.755102,0.0063
+linear model,185,pairs,0.877551,0.0496
+quadratic model,185,pairs,0.877551,0.12326
+nearest neighbours,185,pairs,0.795918,0.08659
+model with a switch,185,pairs,0.795918,0.0889
+start,186,traps,0.416667,0.00446
+uses earlier points,186,traps,0.416667,0.00627
+linear model,186,traps,0.416667,0.04874
+quadratic model,186,traps,0.416667,0.11742
+nearest neighbours,186,traps,0.416667,0.0863
+model with a switch,186,traps,0.416667,0.08889
+start,187,rugged,0.900684,0.00242
+uses earlier points,187,rugged,0.503764,0.00648
+linear model,187,rugged,0.697244,0.04914
+quadratic model,187,rugged,0.870337,0.11851
+nearest neighbours,187,rugged,0.47014,0.08493
+model with a switch,187,rugged,0.47014,0.08908
+start,188,smooth,0.990385,0.00199
+uses earlier points,188,smooth,0.900641,0.00547
+linear model,188,smooth,0.923077,0.04828
+quadratic model,188,smooth,0.961538,0.11998
+nearest neighbours,188,smooth,0.913462,0.08524
+model with a switch,188,smooth,0.961538,0.12061
+start,189,pairs,0.92,0.00196
+uses earlier points,189,pairs,0.733333,0.00565
+linear model,189,pairs,0.955556,0.04829
+quadratic model,189,pairs,0.564444,0.11735
+nearest neighbours,189,pairs,0.791111,0.08461
+model with a switch,189,pairs,0.791111,0.08847
+start,190,traps,0.416667,0.00421
+uses earlier points,190,traps,0.333333,0.00629
+linear model,190,traps,0.5,0.0486
+quadratic model,190,traps,0.5,0.11728
+nearest neighbours,190,traps,0.333333,0.08537
+model with a switch,190,traps,0.333333,0.089
+start,191,rugged,0.570519,0.00249
+uses earlier points,191,rugged,0.539413,0.00633
+linear model,191,rugged,0.448058,0.0495
+quadratic model,191,rugged,0.783806,0.11785
+nearest neighbours,191,rugged,0.645056,0.08683
+model with a switch,191,rugged,0.645056,0.08849
+start,192,smooth,0.991935,0.00186
+uses earlier points,192,smooth,0.875,0.005
+linear model,192,smooth,1.0,0.0485
+quadratic model,192,smooth,1.0,0.11883
+nearest neighbours,192,smooth,0.991935,0.0851
+model with a switch,192,smooth,1.0,0.122
+start,193,pairs,0.9,0.00217
+uses earlier points,193,pairs,0.713333,0.00709
+linear model,193,pairs,0.9,0.04932
+quadratic model,193,pairs,0.716667,0.11883
+nearest neighbours,193,pairs,0.85,0.08549
+model with a switch,193,pairs,0.85,0.08843
+start,194,traps,0.333333,0.00445
+uses earlier points,194,traps,0.333333,0.0061
+linear model,194,traps,0.333333,0.04837
+quadratic model,194,traps,0.333333,0.1188
+nearest neighbours,194,traps,0.333333,0.08582
+model with a switch,194,traps,0.333333,0.09005
+start,195,rugged,0.591847,0.00292
+uses earlier points,195,rugged,0.539375,0.00699
+linear model,195,rugged,0.82586,0.04871
+quadratic model,195,rugged,0.82586,0.11733
+nearest neighbours,195,rugged,0.539897,0.08683
+model with a switch,195,rugged,0.539897,0.096
+start,196,smooth,1.0,0.00184
+uses earlier points,196,smooth,0.951579,0.00612
+linear model,196,smooth,0.983158,0.04799
+quadratic model,196,smooth,0.991579,0.11771
+nearest neighbours,196,smooth,0.966316,0.08669
+model with a switch,196,smooth,0.991579,0.12241
+start,197,pairs,0.695652,0.00197
+uses earlier points,197,pairs,0.608696,0.00635
+linear model,197,pairs,0.886957,0.04847
+quadratic model,197,pairs,0.682609,0.11721
+nearest neighbours,197,pairs,0.921739,0.08638
+model with a switch,197,pairs,0.921739,0.08964
+start,198,traps,0.333333,0.00508
+uses earlier points,198,traps,0.5,0.00568
+linear model,198,traps,0.416667,0.04958
+quadratic model,198,traps,0.416667,0.11913
+nearest neighbours,198,traps,0.416667,0.07373
+model with a switch,198,traps,0.416667,0.08962
+start,199,rugged,0.546307,0.00285
+uses earlier points,199,rugged,0.403688,0.00689
+linear model,199,rugged,0.62682,0.04853
+quadratic model,199,rugged,0.858935,0.11823
+nearest neighbours,199,rugged,0.667578,0.08903
+model with a switch,199,rugged,0.858935,0.12386
+start,200,smooth,0.968627,0.0018
+uses earlier points,200,smooth,0.905882,0.0063
+linear model,200,smooth,0.976471,0.04813
+quadratic model,200,smooth,1.0,0.11739
+nearest neighbours,200,smooth,0.968627,0.08441
+model with a switch,200,smooth,1.0,0.12062
+start,201,pairs,0.841945,0.00189
+uses earlier points,201,pairs,0.598784,0.00534
+linear model,201,pairs,0.799392,0.04874
+quadratic model,201,pairs,0.544073,0.11704
+nearest neighbours,201,pairs,0.787234,0.08533
+model with a switch,201,pairs,0.787234,0.08809
+start,202,traps,0.416667,0.00416
+uses earlier points,202,traps,0.416667,0.00631
+linear model,202,traps,0.5,0.04946
+quadratic model,202,traps,0.333333,0.11787
+nearest neighbours,202,traps,0.25,0.08695
+model with a switch,202,traps,0.25,0.08947
+start,203,rugged,0.636187,0.00239
+uses earlier points,203,rugged,0.72126,0.00662
+linear model,203,rugged,0.672866,0.05201
+quadratic model,203,rugged,1.0,0.11769
+nearest neighbours,203,rugged,0.892389,0.08822
+model with a switch,203,rugged,0.892389,0.09111
+start,204,smooth,1.0,0.00182
+uses earlier points,204,smooth,0.853061,0.00507
+linear model,204,smooth,0.979592,0.04759
+quadratic model,204,smooth,1.0,0.11696
+nearest neighbours,204,smooth,0.97551,0.08549
+model with a switch,204,smooth,0.97551,0.08788
+start,205,pairs,0.840909,0.00211
+uses earlier points,205,pairs,0.659091,0.00601
+linear model,205,pairs,0.954545,0.04932
+quadratic model,205,pairs,0.852273,0.11901
+nearest neighbours,205,pairs,0.909091,0.08751
+model with a switch,205,pairs,0.909091,0.08954
+start,206,traps,0.333333,0.00441
+uses earlier points,206,traps,0.25,0.0062
+linear model,206,traps,0.25,0.04843
+quadratic model,206,traps,0.333333,0.1198
+nearest neighbours,206,traps,0.333333,0.08616
+model with a switch,206,traps,0.333333,0.07867
+start,207,rugged,0.625718,0.00239
+uses earlier points,207,rugged,0.64353,0.00554
+linear model,207,rugged,0.55035,0.04892
+quadratic model,207,rugged,0.920901,0.11846
+nearest neighbours,207,rugged,0.668284,0.08584
+model with a switch,207,rugged,0.920901,0.12007
+start,208,smooth,0.964912,0.00192
+uses earlier points,208,smooth,0.964912,0.0063
+linear model,208,smooth,0.982456,0.04812
+quadratic model,208,smooth,1.0,0.11757
+nearest neighbours,208,smooth,0.964912,0.08502
+model with a switch,208,smooth,1.0,0.12057
+start,209,pairs,0.806452,0.0019
+uses earlier points,209,pairs,0.637993,0.00555
+linear model,209,pairs,0.935484,0.04783
+quadratic model,209,pairs,0.978495,0.11889
+nearest neighbours,209,pairs,0.83871,0.08618
+model with a switch,209,pairs,0.83871,0.08951
+start,210,traps,0.416667,0.00381
+uses earlier points,210,traps,0.333333,0.00708
+linear model,210,traps,0.416667,0.04969
+quadratic model,210,traps,0.333333,0.12143
+nearest neighbours,210,traps,0.416667,0.08573
+model with a switch,210,traps,0.416667,0.0884
+start,211,rugged,0.897454,0.00241
+uses earlier points,211,rugged,1.0,0.006
+linear model,211,rugged,0.554196,0.04858
+quadratic model,211,rugged,0.554196,0.12059
+nearest neighbours,211,rugged,0.56496,0.08802
+model with a switch,211,rugged,0.56496,0.09172
+start,212,smooth,0.9967,0.00177
+uses earlier points,212,smooth,0.933993,0.00619
+linear model,212,smooth,0.983498,0.04722
+quadratic model,212,smooth,0.9967,0.12254
+nearest neighbours,212,smooth,0.930693,0.0905
+model with a switch,212,smooth,0.9967,0.12358
+start,213,pairs,0.943182,0.00193
+uses earlier points,213,pairs,0.693182,0.00686
+linear model,213,pairs,0.818182,0.04925
+quadratic model,213,pairs,0.818182,0.11901
+nearest neighbours,213,pairs,0.905303,0.08983
+model with a switch,213,pairs,0.905303,0.09175
+start,214,traps,0.583333,0.00469
+uses earlier points,214,traps,0.416667,0.0058
+linear model,214,traps,0.333333,0.0496
+quadratic model,214,traps,0.333333,0.11836
+nearest neighbours,214,traps,0.333333,0.08712
+model with a switch,214,traps,0.333333,0.09112
+start,215,rugged,0.62355,0.00405
+uses earlier points,215,rugged,0.5687,0.0068
+linear model,215,rugged,0.590186,0.04773
+quadratic model,215,rugged,0.590186,0.11951
+nearest neighbours,215,rugged,0.677728,0.09051
+model with a switch,215,rugged,0.677728,0.10009
+start,216,smooth,0.980916,0.00183
+uses earlier points,216,smooth,0.965649,0.00484
+linear model,216,smooth,0.89313,0.04957
+quadratic model,216,smooth,0.973282,0.1201
+nearest neighbours,216,smooth,0.916031,0.08719
+model with a switch,216,smooth,0.973282,0.12354
+start,217,pairs,1.0,0.00211
+uses earlier points,217,pairs,0.741379,0.00639
+linear model,217,pairs,0.87069,0.04922
+quadratic model,217,pairs,0.866379,0.12103
+nearest neighbours,217,pairs,0.672414,0.08796
+model with a switch,217,pairs,0.672414,0.0914
+start,218,traps,0.333333,0.00368
+uses earlier points,218,traps,0.333333,0.00624
+linear model,218,traps,0.333333,0.04992
+quadratic model,218,traps,0.416667,0.11947
+nearest neighbours,218,traps,0.333333,0.08812
+model with a switch,218,traps,0.333333,0.08999
+start,219,rugged,0.46923,0.00311
+uses earlier points,219,rugged,0.512685,0.00668
+linear model,219,rugged,0.457153,0.05091
+quadratic model,219,rugged,0.814359,0.12552
+nearest neighbours,219,rugged,0.522517,0.08941
+model with a switch,219,rugged,0.814359,0.12475
+start,220,smooth,0.996855,0.00181
+uses earlier points,220,smooth,0.930818,0.00477
+linear model,220,smooth,0.993711,0.04819
+quadratic model,220,smooth,1.0,0.1168
+nearest neighbours,220,smooth,0.984277,0.08449
+model with a switch,220,smooth,1.0,0.12003
+start,221,pairs,0.970588,0.00187
+uses earlier points,221,pairs,0.876471,0.00545
+linear model,221,pairs,1.0,0.04821
+quadratic model,221,pairs,0.982353,0.11747
+nearest neighbours,221,pairs,0.717647,0.08519
+model with a switch,221,pairs,0.717647,0.08884
+start,222,traps,0.333333,0.00415
+uses earlier points,222,traps,0.333333,0.00558
+linear model,222,traps,0.416667,0.04835
+quadratic model,222,traps,0.416667,0.11772
+nearest neighbours,222,traps,0.333333,0.08602
+model with a switch,222,traps,0.333333,0.08926
+start,223,rugged,0.532276,0.00476
+uses earlier points,223,rugged,0.552799,0.00642
+linear model,223,rugged,0.644248,0.04822
+quadratic model,223,rugged,0.552799,0.11746
+nearest neighbours,223,rugged,0.552799,0.08558
+model with a switch,223,rugged,0.552799,0.09259
+start,224,smooth,0.976661,0.0019
+uses earlier points,224,smooth,0.886894,0.00675
+linear model,224,smooth,0.996409,0.05014
+quadratic model,224,smooth,1.0,0.12224
+nearest neighbours,224,smooth,0.901257,0.08657
+model with a switch,224,smooth,1.0,0.12633
+start,225,pairs,0.908213,0.00196
+uses earlier points,225,pairs,0.68599,0.00605
+linear model,225,pairs,0.913043,0.04987
+quadratic model,225,pairs,0.913043,0.12075
+nearest neighbours,225,pairs,0.913043,0.08743
+model with a switch,225,pairs,0.913043,0.09286
+start,226,traps,0.333333,0.00482
+uses earlier points,226,traps,0.333333,0.00584
+linear model,226,traps,0.416667,0.04986
+quadratic model,226,traps,0.416667,0.11909
+nearest neighbours,226,traps,0.5,0.08726
+model with a switch,226,traps,0.5,0.09214
+start,227,rugged,0.577498,0.00317
+uses earlier points,227,rugged,0.794766,0.00559
+linear model,227,rugged,0.588541,0.04829
+quadratic model,227,rugged,0.588542,0.11766
+nearest neighbours,227,rugged,0.794764,0.08686
+model with a switch,227,rugged,0.794764,0.09046
+start,228,smooth,0.982456,0.00179
+uses earlier points,228,smooth,0.947368,0.006
+linear model,228,smooth,0.991228,0.04829
+quadratic model,228,smooth,1.0,0.12234
+nearest neighbours,228,smooth,0.916667,0.0946
+model with a switch,228,smooth,1.0,0.12231
+start,229,pairs,0.712644,0.00191
+uses earlier points,229,pairs,0.716475,0.00492
+linear model,229,pairs,0.747126,0.03783
+quadratic model,229,pairs,0.747126,0.11795
+nearest neighbours,229,pairs,0.670498,0.08635
+model with a switch,229,pairs,0.670498,0.09051
+start,230,traps,0.416667,0.00461
+uses earlier points,230,traps,0.416667,0.00693
+linear model,230,traps,0.416667,0.05072
+quadratic model,230,traps,0.416667,0.12047
+nearest neighbours,230,traps,0.416667,0.0877
+model with a switch,230,traps,0.416667,0.09052
+start,231,rugged,0.732695,0.00243
+uses earlier points,231,rugged,0.49558,0.00741
+linear model,231,rugged,0.590435,0.05007
+quadratic model,231,rugged,0.590435,0.12186
+nearest neighbours,231,rugged,0.673487,0.08843
+model with a switch,231,rugged,0.590435,0.123
+start,232,smooth,0.977654,0.00223
+uses earlier points,232,smooth,0.946927,0.00724
+linear model,232,smooth,0.997207,0.05178
+quadratic model,232,smooth,1.0,0.12097
+nearest neighbours,232,smooth,0.952514,0.07277
+model with a switch,232,smooth,1.0,0.12037
+start,233,pairs,0.916667,0.00198
+uses earlier points,233,pairs,0.6375,0.00542
+linear model,233,pairs,0.925,0.04913
+quadratic model,233,pairs,0.925,0.12187
+nearest neighbours,233,pairs,0.8,0.08551
+model with a switch,233,pairs,0.8,0.08903
+start,234,traps,0.333333,0.00436
+uses earlier points,234,traps,0.416667,0.00602
+linear model,234,traps,0.5,0.04892
+quadratic model,234,traps,0.583333,0.11806
+nearest neighbours,234,traps,0.5,0.08566
+model with a switch,234,traps,0.5,0.09014
+start,235,rugged,0.571668,0.00249
+uses earlier points,235,rugged,0.773413,0.00593
+linear model,235,rugged,0.576176,0.04793
+quadratic model,235,rugged,0.774869,0.1194
+nearest neighbours,235,rugged,0.633909,0.09047
+model with a switch,235,rugged,0.633909,0.08938
+start,236,smooth,0.979228,0.00183
+uses earlier points,236,smooth,0.964392,0.0058
+linear model,236,smooth,0.988131,0.05044
+quadratic model,236,smooth,0.997033,0.12084
+nearest neighbours,236,smooth,0.967359,0.08839
+model with a switch,236,smooth,0.997033,0.12422
+start,237,pairs,0.933735,0.00229
+uses earlier points,237,pairs,0.605422,0.00645
+linear model,237,pairs,1.0,0.04867
+quadratic model,237,pairs,0.656627,0.11836
+nearest neighbours,237,pairs,0.804217,0.08568
+model with a switch,237,pairs,0.804217,0.0886
+start,238,traps,0.416667,0.00322
+uses earlier points,238,traps,0.416667,0.00574
+linear model,238,traps,0.416667,0.04847
+quadratic model,238,traps,0.416667,0.11713
+nearest neighbours,238,traps,0.416667,0.08525
+model with a switch,238,traps,0.416667,0.08962
+start,239,rugged,0.583303,0.00252
+uses earlier points,239,rugged,0.815274,0.00586
+linear model,239,rugged,0.65201,0.04927
+quadratic model,239,rugged,0.569183,0.11857
+nearest neighbours,239,rugged,0.588272,0.09022
+model with a switch,239,rugged,0.569183,0.1233
+start,240,smooth,0.955882,0.0018
+uses earlier points,240,smooth,0.988235,0.00612
+linear model,240,smooth,0.982353,0.04886
+quadratic model,240,smooth,0.991176,0.1186
+nearest neighbours,240,smooth,0.979412,0.08864
+model with a switch,240,smooth,0.991176,0.1268
+start,241,pairs,0.830357,0.00518
+uses earlier points,241,pairs,0.723214,0.00629
+linear model,241,pairs,1.0,0.04918
+quadratic model,241,pairs,1.0,0.12264
+nearest neighbours,241,pairs,0.736607,0.08773
+model with a switch,241,pairs,0.736607,0.09089
+start,242,traps,0.333333,0.00439
+uses earlier points,242,traps,0.333333,0.00734
+linear model,242,traps,0.5,0.0487
+quadratic model,242,traps,0.416667,0.11774
+nearest neighbours,242,traps,0.416667,0.08634
+model with a switch,242,traps,0.416667,0.08934
+start,243,rugged,1.0,0.00247
+uses earlier points,243,rugged,0.630837,0.00626
+linear model,243,rugged,0.581462,0.04945
+quadratic model,243,rugged,0.812773,0.11849
+nearest neighbours,243,rugged,0.581459,0.08653
+model with a switch,243,rugged,0.812773,0.12243
+start,244,smooth,0.991329,0.00194
+uses earlier points,244,smooth,0.991329,0.00588
+linear model,244,smooth,0.982659,0.04962
+quadratic model,244,smooth,0.991329,0.11867
+nearest neighbours,244,smooth,0.971098,0.08733
+model with a switch,244,smooth,0.991329,0.12095
+start,245,pairs,0.792208,0.00196
+uses earlier points,245,pairs,0.584416,0.00601
+linear model,245,pairs,0.662338,0.05064
+quadratic model,245,pairs,0.662338,0.12073
+nearest neighbours,245,pairs,0.541126,0.08776
+model with a switch,245,pairs,0.662338,0.12349
+start,246,traps,0.333333,0.00528
+uses earlier points,246,traps,0.5,0.00638
+linear model,246,traps,0.5,0.04841
+quadratic model,246,traps,0.5,0.11866
+nearest neighbours,246,traps,0.5,0.08626
+model with a switch,246,traps,0.5,0.08988
+start,247,rugged,0.637421,0.00241
+uses earlier points,247,rugged,0.58504,0.00696
+linear model,247,rugged,0.602533,0.04846
+quadratic model,247,rugged,0.571211,0.11792
+nearest neighbours,247,rugged,0.579523,0.08658
+model with a switch,247,rugged,0.579523,0.08967
+start,248,smooth,0.967936,0.00182
+uses earlier points,248,smooth,0.98998,0.00607
+linear model,248,smooth,1.0,0.04796
+quadratic model,248,smooth,1.0,0.12364
+nearest neighbours,248,smooth,0.9499,0.08543
+model with a switch,248,smooth,1.0,0.12145
+start,249,pairs,1.0,0.00191
+uses earlier points,249,pairs,0.569721,0.00481
+linear model,249,pairs,0.856574,0.04994
+quadratic model,249,pairs,0.784861,0.11755
+nearest neighbours,249,pairs,0.593625,0.08627
+model with a switch,249,pairs,0.593625,0.08941
+start,250,traps,0.333333,0.00442
+uses earlier points,250,traps,0.333333,0.00582
+linear model,250,traps,0.416667,0.04898
+quadratic model,250,traps,0.333333,0.11944
+nearest neighbours,250,traps,0.416667,0.08595
+model with a switch,250,traps,0.416667,0.08994
+start,251,rugged,0.621299,0.00247
+uses earlier points,251,rugged,0.634183,0.00685
+linear model,251,rugged,0.774481,0.04946
+quadratic model,251,rugged,0.774524,0.11914
+nearest neighbours,251,rugged,0.557289,0.0855
+model with a switch,251,rugged,0.774524,0.12474
+start,252,smooth,1.0,0.00193
+uses earlier points,252,smooth,0.915119,0.00672
+linear model,252,smooth,0.952255,0.04802
+quadratic model,252,smooth,1.0,0.11908
+nearest neighbours,252,smooth,0.949602,0.08864
+model with a switch,252,smooth,1.0,0.12118
+start,253,pairs,0.960526,0.00193
+uses earlier points,253,pairs,0.600877,0.00592
+linear model,253,pairs,0.789474,0.05051
+quadratic model,253,pairs,0.789474,0.11977
+nearest neighbours,253,pairs,0.662281,0.08568
+model with a switch,253,pairs,0.662281,0.0902
+start,254,traps,0.416667,0.00428
+uses earlier points,254,traps,0.333333,0.00663
+linear model,254,traps,0.5,0.05033
+quadratic model,254,traps,0.333333,0.11854
+nearest neighbours,254,traps,0.25,0.08812
+model with a switch,254,traps,0.25,0.09
+start,255,rugged,0.600019,0.00249
+uses earlier points,255,rugged,0.494786,0.00707
+linear model,255,rugged,0.926079,0.04895
+quadratic model,255,rugged,0.926079,0.12178
+nearest neighbours,255,rugged,0.879903,0.08753
+model with a switch,255,rugged,0.879903,0.0907
+start,256,smooth,1.0,0.00305
+uses earlier points,256,smooth,0.939024,0.00569
+linear model,256,smooth,1.0,0.04851
+quadratic model,256,smooth,1.0,0.12019
+nearest neighbours,256,smooth,0.985772,0.08535
+model with a switch,256,smooth,1.0,0.12669
+start,257,pairs,0.698198,0.00227
+uses earlier points,257,pairs,0.603604,0.00604
+linear model,257,pairs,1.0,0.05103
+quadratic model,257,pairs,1.0,0.12019
+nearest neighbours,257,pairs,0.738739,0.08875
+model with a switch,257,pairs,0.738739,0.09023
+start,258,traps,0.5,0.00529
+uses earlier points,258,traps,0.5,0.00612
+linear model,258,traps,0.416667,0.05102
+quadratic model,258,traps,0.583333,0.11831
+nearest neighbours,258,traps,0.583333,0.08744
+model with a switch,258,traps,0.583333,0.09007
+start,259,rugged,0.885346,0.00249
+uses earlier points,259,rugged,0.682244,0.00661
+linear model,259,rugged,0.682148,0.04895
+quadratic model,259,rugged,0.59923,0.11968
+nearest neighbours,259,rugged,0.515341,0.08694
+model with a switch,259,rugged,0.515341,0.09046
+start,260,smooth,0.96875,0.0018
+uses earlier points,260,smooth,0.971354,0.00454
+linear model,260,smooth,0.989583,0.0483
+quadratic model,260,smooth,0.997396,0.11723
+nearest neighbours,260,smooth,0.875,0.08671
+model with a switch,260,smooth,0.997396,0.12324
+start,261,pairs,0.77551,0.00201
+uses earlier points,261,pairs,0.816327,0.00508
+linear model,261,pairs,0.853061,0.04142
+quadratic model,261,pairs,0.877551,0.11691
+nearest neighbours,261,pairs,0.877551,0.08638
+model with a switch,261,pairs,0.877551,0.09049
+start,262,traps,0.416667,0.0052
+uses earlier points,262,traps,0.416667,0.00698
+linear model,262,traps,0.416667,0.04733
+quadratic model,262,traps,0.5,0.11786
+nearest neighbours,262,traps,0.416667,0.08749
+model with a switch,262,traps,0.416667,0.09123
+start,263,rugged,0.580523,0.00275
+uses earlier points,263,rugged,0.544615,0.00638
+linear model,263,rugged,0.538775,0.05014
+quadratic model,263,rugged,0.784711,0.12092
+nearest neighbours,263,rugged,0.600662,0.08833
+model with a switch,263,rugged,0.600662,0.09089
+start,264,smooth,1.0,0.00203
+uses earlier points,264,smooth,0.959854,0.00553
+linear model,264,smooth,0.974453,0.04878
+quadratic model,264,smooth,1.0,0.11966
+nearest neighbours,264,smooth,0.978102,0.08697
+model with a switch,264,smooth,1.0,0.12019
+start,265,pairs,0.810078,0.00218
+uses earlier points,265,pairs,0.817829,0.00536
+linear model,265,pairs,0.806202,0.05041
+quadratic model,265,pairs,0.79845,0.11815
+nearest neighbours,265,pairs,0.79845,0.08911
+model with a switch,265,pairs,0.79845,0.09396
+start,266,traps,0.25,0.00341
+uses earlier points,266,traps,0.333333,0.00685
+linear model,266,traps,0.333333,0.04944
+quadratic model,266,traps,0.333333,0.11917
+nearest neighbours,266,traps,0.416667,0.08623
+model with a switch,266,traps,0.416667,0.09079
+start,267,rugged,0.549975,0.00413
+uses earlier points,267,rugged,0.526986,0.00601
+linear model,267,rugged,0.628,0.04919
+quadratic model,267,rugged,0.758941,0.11867
+nearest neighbours,267,rugged,0.630532,0.08896
+model with a switch,267,rugged,0.758941,0.11968
+start,268,smooth,0.997669,0.00183
+uses earlier points,268,smooth,0.988345,0.00517
+linear model,268,smooth,0.995338,0.04826
+quadratic model,268,smooth,1.0,0.12053
+nearest neighbours,268,smooth,0.97669,0.0877
+model with a switch,268,smooth,1.0,0.12119
+start,269,pairs,0.81068,0.00198
+uses earlier points,269,pairs,0.669903,0.00484
+linear model,269,pairs,1.0,0.04947
+quadratic model,269,pairs,1.0,0.11867
+nearest neighbours,269,pairs,0.883495,0.08545
+model with a switch,269,pairs,0.883495,0.08952
+start,270,traps,0.333333,0.00339
+uses earlier points,270,traps,0.416667,0.0063
+linear model,270,traps,0.333333,0.04814
+quadratic model,270,traps,0.25,0.11722
+nearest neighbours,270,traps,0.333333,0.08533
+model with a switch,270,traps,0.333333,0.08858
+start,271,rugged,0.522617,0.00299
+uses earlier points,271,rugged,0.501729,0.00594
+linear model,271,rugged,0.55032,0.04812
+quadratic model,271,rugged,0.889094,0.11756
+nearest neighbours,271,rugged,0.469575,0.08523
+model with a switch,271,rugged,0.889094,0.12283
+start,272,smooth,0.985714,0.00176
+uses earlier points,272,smooth,0.889286,0.00505
+linear model,272,smooth,0.896429,0.04829
+quadratic model,272,smooth,1.0,0.11829
+nearest neighbours,272,smooth,0.946429,0.08724
+model with a switch,272,smooth,1.0,0.12274
+start,273,pairs,0.722772,0.002
+uses earlier points,273,pairs,0.806931,0.0057
+linear model,273,pairs,0.752475,0.04881
+quadratic model,273,pairs,0.821782,0.11988
+nearest neighbours,273,pairs,0.851485,0.08674
+model with a switch,273,pairs,0.851485,0.08967
+start,274,traps,0.5,0.00441
+uses earlier points,274,traps,0.333333,0.00615
+linear model,274,traps,0.333333,0.04955
+quadratic model,274,traps,0.416667,0.12014
+nearest neighbours,274,traps,0.333333,0.08734
+model with a switch,274,traps,0.333333,0.09068
+start,275,rugged,0.614186,0.00241
+uses earlier points,275,rugged,0.483788,0.00652
+linear model,275,rugged,0.788571,0.04968
+quadratic model,275,rugged,0.847468,0.11993
+nearest neighbours,275,rugged,0.542542,0.08698
+model with a switch,275,rugged,0.542542,0.09375
+start,276,smooth,1.0,0.00176
+uses earlier points,276,smooth,0.955466,0.0058
+linear model,276,smooth,0.955466,0.04848
+quadratic model,276,smooth,0.991903,0.11731
+nearest neighbours,276,smooth,0.927126,0.08576
+model with a switch,276,smooth,0.991903,0.12332
+start,277,pairs,0.857724,0.00192
+uses earlier points,277,pairs,0.800813,0.00635
+linear model,277,pairs,0.853659,0.04745
+quadratic model,277,pairs,0.902439,0.11973
+nearest neighbours,277,pairs,0.800813,0.08686
+model with a switch,277,pairs,0.800813,0.08954
+start,278,traps,0.5,0.00334
+uses earlier points,278,traps,0.416667,0.00629
+linear model,278,traps,0.333333,0.04943
+quadratic model,278,traps,0.333333,0.11893
+nearest neighbours,278,traps,0.333333,0.08629
+model with a switch,278,traps,0.333333,0.09379
+start,279,rugged,0.623853,0.00259
+uses earlier points,279,rugged,0.53438,0.00716
+linear model,279,rugged,0.545503,0.04913
+quadratic model,279,rugged,0.677663,0.11868
+nearest neighbours,279,rugged,0.534169,0.08642
+model with a switch,279,rugged,0.534169,0.08985
+start,280,smooth,0.926346,0.00183
+uses earlier points,280,smooth,0.943343,0.00592
+linear model,280,smooth,0.988669,0.04733
+quadratic model,280,smooth,1.0,0.11591
+nearest neighbours,280,smooth,0.983003,0.08518
+model with a switch,280,smooth,1.0,0.11925
+start,281,pairs,0.985849,0.00185
+uses earlier points,281,pairs,0.853774,0.00571
+linear model,281,pairs,1.0,0.04841
+quadratic model,281,pairs,1.0,0.11695
+nearest neighbours,281,pairs,0.867925,0.08553
+model with a switch,281,pairs,0.867925,0.08863
+start,282,traps,0.333333,0.00453
+uses earlier points,282,traps,0.25,0.00546
+linear model,282,traps,0.333333,0.04838
+quadratic model,282,traps,0.333333,0.11731
+nearest neighbours,282,traps,0.333333,0.08548
+model with a switch,282,traps,0.333333,0.08872
+start,283,rugged,0.607545,0.00358
+uses earlier points,283,rugged,0.676548,0.00612
+linear model,283,rugged,0.826148,0.04907
+quadratic model,283,rugged,0.80564,0.11832
+nearest neighbours,283,rugged,0.751002,0.08527
+model with a switch,283,rugged,0.80564,0.12099
+start,284,smooth,0.996599,0.00197
+uses earlier points,284,smooth,0.945578,0.00526
+linear model,284,smooth,0.979592,0.0478
+quadratic model,284,smooth,0.996599,0.11976
+nearest neighbours,284,smooth,0.901361,0.08737
+model with a switch,284,smooth,0.996599,0.11377
+start,285,pairs,0.70566,0.00194
+uses earlier points,285,pairs,0.70566,0.00581
+linear model,285,pairs,1.0,0.04878
+quadratic model,285,pairs,0.909434,0.11895
+nearest neighbours,285,pairs,0.864151,0.08639
+model with a switch,285,pairs,0.864151,0.08984
+start,286,traps,0.416667,0.00297
+uses earlier points,286,traps,0.333333,0.00595
+linear model,286,traps,0.416667,0.04856
+quadratic model,286,traps,0.333333,0.11831
+nearest neighbours,286,traps,0.333333,0.08598
+model with a switch,286,traps,0.333333,0.08948
+start,287,rugged,0.714565,0.00258
+uses earlier points,287,rugged,0.564712,0.00565
+linear model,287,rugged,0.487185,0.04885
+quadratic model,287,rugged,0.710598,0.12048
+nearest neighbours,287,rugged,0.500636,0.08758
+model with a switch,287,rugged,0.500636,0.08974
+start,288,smooth,0.99359,0.00199
+uses earlier points,288,smooth,0.967949,0.00654
+linear model,288,smooth,1.0,0.04839
+quadratic model,288,smooth,1.0,0.11789
+nearest neighbours,288,smooth,0.959402,0.08734
+model with a switch,288,smooth,1.0,0.12436
+start,289,pairs,0.972727,0.002
+uses earlier points,289,pairs,0.786364,0.00551
+linear model,289,pairs,1.0,0.04922
+quadratic model,289,pairs,1.0,0.1191
+nearest neighbours,289,pairs,0.659091,0.08547
+model with a switch,289,pairs,0.659091,0.08829
+start,290,traps,0.5,0.00437
+uses earlier points,290,traps,0.416667,0.00666
+linear model,290,traps,0.333333,0.04844
+quadratic model,290,traps,0.5,0.11783
+nearest neighbours,290,traps,0.5,0.08561
+model with a switch,290,traps,0.5,0.08945
+start,291,rugged,0.844836,0.0025
+uses earlier points,291,rugged,0.719893,0.00577
+linear model,291,rugged,0.93456,0.04923
+quadratic model,291,rugged,0.773488,0.11871
+nearest neighbours,291,rugged,0.631315,0.08846
+model with a switch,291,rugged,0.631315,0.0889
+start,292,smooth,1.0,0.00187
+uses earlier points,292,smooth,0.976589,0.00601
+linear model,292,smooth,0.963211,0.04752
+quadratic model,292,smooth,0.996656,0.118
+nearest neighbours,292,smooth,0.963211,0.08511
+model with a switch,292,smooth,0.996656,0.12093
+start,293,pairs,0.859649,0.00195
+uses earlier points,293,pairs,0.565789,0.0065
+linear model,293,pairs,0.947368,0.04994
+quadratic model,293,pairs,0.964912,0.12068
+nearest neighbours,293,pairs,0.903509,0.08154
+model with a switch,293,pairs,0.903509,0.09178
+start,294,traps,0.333333,0.00451
+uses earlier points,294,traps,0.25,0.00519
+linear model,294,traps,0.333333,0.03795
+quadratic model,294,traps,0.25,0.1204
+nearest neighbours,294,traps,0.333333,0.08771
+model with a switch,294,traps,0.333333,0.0909
+start,295,rugged,0.772203,0.00249
+uses earlier points,295,rugged,0.721269,0.00616
+linear model,295,rugged,0.758506,0.04925
+quadratic model,295,rugged,0.766144,0.12066
+nearest neighbours,295,rugged,0.775871,0.08679
+model with a switch,295,rugged,0.766144,0.12308
+start,296,smooth,0.989247,0.00178
+uses earlier points,296,smooth,0.951613,0.0057
+linear model,296,smooth,0.973118,0.04803
+quadratic model,296,smooth,0.983871,0.11696
+nearest neighbours,296,smooth,0.946237,0.08548
+model with a switch,296,smooth,0.983871,0.12045
+start,297,pairs,0.955882,0.00192
+uses earlier points,297,pairs,0.669118,0.00462
+linear model,297,pairs,0.779412,0.0483
+quadratic model,297,pairs,0.658088,0.11735
+nearest neighbours,297,pairs,0.621324,0.085
+model with a switch,297,pairs,0.621324,0.0884
+start,298,traps,0.333333,0.0027
+uses earlier points,298,traps,0.333333,0.00676
+linear model,298,traps,0.25,0.04837
+quadratic model,298,traps,0.416667,0.11822
+nearest neighbours,298,traps,0.416667,0.08615
+model with a switch,298,traps,0.416667,0.09015
+start,299,rugged,0.643842,0.00247
+uses earlier points,299,rugged,0.707965,0.00584
+linear model,299,rugged,0.676757,0.04874
+quadratic model,299,rugged,0.676757,0.11859
+nearest neighbours,299,rugged,0.781786,0.08493
+model with a switch,299,rugged,0.781786,0.08876
+start,300,smooth,1.0,0.00204
+uses earlier points,300,smooth,0.956522,0.007
+linear model,300,smooth,0.974425,0.05245
+quadratic model,300,smooth,1.0,0.12034
+nearest neighbours,300,smooth,0.964194,0.08658
+model with a switch,300,smooth,1.0,0.12319
+start,301,pairs,0.895238,0.002
+uses earlier points,301,pairs,0.695238,0.00633
+linear model,301,pairs,0.873016,0.05149
+quadratic model,301,pairs,0.879365,0.12094
+nearest neighbours,301,pairs,1.0,0.0875
+model with a switch,301,pairs,1.0,0.09297
+start,302,traps,0.416667,0.00448
+uses earlier points,302,traps,0.5,0.00701
+linear model,302,traps,0.25,0.04997
+quadratic model,302,traps,0.25,0.11779
+nearest neighbours,302,traps,0.333333,0.08597
+model with a switch,302,traps,0.333333,0.08885
+start,303,rugged,1.0,0.00259
+uses earlier points,303,rugged,0.422994,0.00609
+linear model,303,rugged,0.474766,0.04979
+quadratic model,303,rugged,0.712655,0.128
+nearest neighbours,303,rugged,0.617094,0.08879
+model with a switch,303,rugged,0.617094,0.0943
+start,304,smooth,0.918216,0.0018
+uses earlier points,304,smooth,0.94052,0.00424
+linear model,304,smooth,0.962825,0.04736
+quadratic model,304,smooth,0.98513,0.11755
+nearest neighbours,304,smooth,0.903346,0.08646
+model with a switch,304,smooth,0.98513,0.12196
+start,305,pairs,1.0,0.00196
+uses earlier points,305,pairs,0.651741,0.00618
+linear model,305,pairs,1.0,0.04501
+quadratic model,305,pairs,1.0,0.11682
+nearest neighbours,305,pairs,0.716418,0.0876
+model with a switch,305,pairs,1.0,0.12311
+start,306,traps,0.333333,0.00479
+uses earlier points,306,traps,0.333333,0.00642
+linear model,306,traps,0.333333,0.04808
+quadratic model,306,traps,0.416667,0.11958
+nearest neighbours,306,traps,0.333333,0.08875
+model with a switch,306,traps,0.333333,0.09009
+start,307,rugged,0.523082,0.00262
+uses earlier points,307,rugged,0.447655,0.00733
+linear model,307,rugged,0.652091,0.05888
+quadratic model,307,rugged,0.7386,0.12252
+nearest neighbours,307,rugged,0.485517,0.08831
+model with a switch,307,rugged,0.7386,0.12633
+start,308,smooth,0.995455,0.00182
+uses earlier points,308,smooth,0.845455,0.00641
+linear model,308,smooth,0.968182,0.04807
+quadratic model,308,smooth,1.0,0.1164
+nearest neighbours,308,smooth,0.954545,0.08449
+model with a switch,308,smooth,1.0,0.11977
+start,309,pairs,0.919192,0.0019
+uses earlier points,309,pairs,0.771044,0.00572
+linear model,309,pairs,1.0,0.04844
+quadratic model,309,pairs,0.939394,0.11735
+nearest neighbours,309,pairs,0.902357,0.08763
+model with a switch,309,pairs,0.902357,0.08801
+start,310,traps,0.416667,0.00416
+uses earlier points,310,traps,0.416667,0.00622
+linear model,310,traps,0.416667,0.04805
+quadratic model,310,traps,0.416667,0.118
+nearest neighbours,310,traps,0.416667,0.08631
+model with a switch,310,traps,0.416667,0.09182
+start,311,rugged,0.510701,0.00415
+uses earlier points,311,rugged,0.605645,0.00714
+linear model,311,rugged,0.547404,0.05338
+quadratic model,311,rugged,0.817647,0.11849
+nearest neighbours,311,rugged,0.581775,0.08887
+model with a switch,311,rugged,0.817647,0.12369
+start,312,smooth,0.979118,0.00194
+uses earlier points,312,smooth,0.965197,0.00567
+linear model,312,smooth,0.990719,0.04874
+quadratic model,312,smooth,0.993039,0.12133
+nearest neighbours,312,smooth,0.990719,0.08738
+model with a switch,312,smooth,0.993039,0.12212
+start,313,pairs,0.986425,0.00206
+uses earlier points,313,pairs,0.972851,0.00682
+linear model,313,pairs,0.963801,0.05079
+quadratic model,313,pairs,0.918552,0.11976
+nearest neighbours,313,pairs,0.945701,0.09058
+model with a switch,313,pairs,0.945701,0.09082
+start,314,traps,0.333333,0.00324
+uses earlier points,314,traps,0.416667,0.0062
+linear model,314,traps,0.416667,0.04995
+quadratic model,314,traps,0.416667,0.12029
+nearest neighbours,314,traps,0.416667,0.08493
+model with a switch,314,traps,0.416667,0.12084
+start,315,rugged,0.799037,0.00244
+uses earlier points,315,rugged,0.457984,0.00661
+linear model,315,rugged,0.487422,0.0491
+quadratic model,315,rugged,0.640666,0.12251
+nearest neighbours,315,rugged,0.620019,0.089
+model with a switch,315,rugged,0.620019,0.09209
+start,316,smooth,0.968326,0.00196
+uses earlier points,316,smooth,0.972851,0.00729
+linear model,316,smooth,0.993213,0.04902
+quadratic model,316,smooth,1.0,0.12034
+nearest neighbours,316,smooth,0.984163,0.08745
+model with a switch,316,smooth,1.0,0.12283
+start,317,pairs,0.681373,0.00247
+uses earlier points,317,pairs,0.715686,0.00623
+linear model,317,pairs,0.764706,0.04978
+quadratic model,317,pairs,0.77451,0.11911
+nearest neighbours,317,pairs,0.75,0.08489
+model with a switch,317,pairs,0.75,0.08841
+start,318,traps,0.416667,0.0045
+uses earlier points,318,traps,0.5,0.00616
+linear model,318,traps,0.5,0.04807
+quadratic model,318,traps,0.5,0.11836
+nearest neighbours,318,traps,0.5,0.08725
+model with a switch,318,traps,0.5,0.09095
+start,319,rugged,0.76944,0.00362
+uses earlier points,319,rugged,0.562844,0.00652
+linear model,319,rugged,0.594383,0.05095
+quadratic model,319,rugged,0.706046,0.12207
+nearest neighbours,319,rugged,0.690646,0.08708
+model with a switch,319,rugged,0.690646,0.09028
+start,320,smooth,0.952727,0.0018
+uses earlier points,320,smooth,0.956364,0.00579
+linear model,320,smooth,0.967273,0.05076
+quadratic model,320,smooth,1.0,0.12381
+nearest neighbours,320,smooth,0.974545,0.08739
+model with a switch,320,smooth,1.0,0.12364
+start,321,pairs,0.836066,0.0048
+uses earlier points,321,pairs,0.928962,0.00573
+linear model,321,pairs,0.715847,0.0491
+quadratic model,321,pairs,0.885246,0.11821
+nearest neighbours,321,pairs,1.0,0.08801
+model with a switch,321,pairs,1.0,0.09383
+start,322,traps,0.333333,0.00297
+uses earlier points,322,traps,0.416667,0.00648
+linear model,322,traps,0.416667,0.04994
+quadratic model,322,traps,0.416667,0.12426
+nearest neighbours,322,traps,0.416667,0.09581
+model with a switch,322,traps,0.416667,0.09545
+start,323,rugged,0.626284,0.00283
+uses earlier points,323,rugged,0.510722,0.00599
+linear model,323,rugged,0.888866,0.04974
+quadratic model,323,rugged,0.617477,0.1216
+nearest neighbours,323,rugged,0.558321,0.08854
+model with a switch,323,rugged,0.558321,0.09023
+start,324,smooth,1.0,0.00195
+uses earlier points,324,smooth,0.963636,0.00648
+linear model,324,smooth,0.966667,0.04913
+quadratic model,324,smooth,1.0,0.12025
+nearest neighbours,324,smooth,0.963636,0.08712
+model with a switch,324,smooth,1.0,0.12287
+start,325,pairs,0.84585,0.00214
+uses earlier points,325,pairs,0.667984,0.00654
+linear model,325,pairs,0.683794,0.04882
+quadratic model,325,pairs,0.699605,0.12306
+nearest neighbours,325,pairs,0.810277,0.08725
+model with a switch,325,pairs,0.810277,0.09094
+start,326,traps,0.333333,0.00491
+uses earlier points,326,traps,0.416667,0.00558
+linear model,326,traps,0.333333,0.04989
+quadratic model,326,traps,0.333333,0.11963
+nearest neighbours,326,traps,0.333333,0.08742
+model with a switch,326,traps,0.333333,0.09087
+start,327,rugged,1.0,0.00344
+uses earlier points,327,rugged,0.540431,0.00644
+linear model,327,rugged,1.0,0.05009
+quadratic model,327,rugged,1.0,0.12248
+nearest neighbours,327,rugged,0.556873,0.08869
+model with a switch,327,rugged,1.0,0.12312
+start,328,smooth,1.0,0.00179
+uses earlier points,328,smooth,0.981203,0.00571
+linear model,328,smooth,0.943609,0.0499
+quadratic model,328,smooth,1.0,0.12152
+nearest neighbours,328,smooth,0.924812,0.08631
+model with a switch,328,smooth,1.0,0.12236
+start,329,pairs,0.899329,0.00211
+uses earlier points,329,pairs,0.677852,0.00641
+linear model,329,pairs,0.879195,0.05028
+quadratic model,329,pairs,0.838926,0.12326
+nearest neighbours,329,pairs,0.946309,0.08855
+model with a switch,329,pairs,0.946309,0.09036
+start,330,traps,0.25,0.00462
+uses earlier points,330,traps,0.416667,0.00588
+linear model,330,traps,0.5,0.05029
+quadratic model,330,traps,0.333333,0.1202
+nearest neighbours,330,traps,0.416667,0.08765
+model with a switch,330,traps,0.416667,0.09104
+start,331,rugged,0.903627,0.00288
+uses earlier points,331,rugged,0.472619,0.00701
+linear model,331,rugged,0.871511,0.04943
+quadratic model,331,rugged,0.763627,0.11921
+nearest neighbours,331,rugged,0.508053,0.08939
+model with a switch,331,rugged,0.763627,0.12387
+start,332,smooth,0.974359,0.00192
+uses earlier points,332,smooth,0.982051,0.00602
+linear model,332,smooth,0.992308,0.04874
+quadratic model,332,smooth,1.0,0.1199
+nearest neighbours,332,smooth,0.982051,0.08829
+model with a switch,332,smooth,1.0,0.12209
+start,333,pairs,0.843478,0.00191
+uses earlier points,333,pairs,0.834783,0.00549
+linear model,333,pairs,0.956522,0.04815
+quadratic model,333,pairs,0.86087,0.12002
+nearest neighbours,333,pairs,0.73913,0.08544
+model with a switch,333,pairs,0.73913,0.08906
+start,334,traps,0.5,0.00449
+uses earlier points,334,traps,0.416667,0.0063
+linear model,334,traps,0.5,0.04927
+quadratic model,334,traps,0.416667,0.1198
+nearest neighbours,334,traps,0.333333,0.09047
+model with a switch,334,traps,0.333333,0.09032
+start,335,rugged,0.60406,0.00245
+uses earlier points,335,rugged,0.463245,0.00637
+linear model,335,rugged,0.752321,0.04866
+quadratic model,335,rugged,0.526334,0.11977
+nearest neighbours,335,rugged,0.718453,0.08613
+model with a switch,335,rugged,0.718453,0.09396
+start,336,smooth,0.96648,0.00187
+uses earlier points,336,smooth,0.977654,0.00526
+linear model,336,smooth,0.924581,0.04826
+quadratic model,336,smooth,1.0,0.11903
+nearest neighbours,336,smooth,0.969274,0.09592
+model with a switch,336,smooth,1.0,0.12458
+start,337,pairs,0.809735,0.002
+uses earlier points,337,pairs,0.867257,0.00569
+linear model,337,pairs,0.90708,0.04938
+quadratic model,337,pairs,0.840708,0.12081
+nearest neighbours,337,pairs,0.778761,0.08687
+model with a switch,337,pairs,0.778761,0.09066
+start,338,traps,0.333333,0.00381
+uses earlier points,338,traps,0.416667,0.00726
+linear model,338,traps,0.416667,0.04959
+quadratic model,338,traps,0.416667,0.11938
+nearest neighbours,338,traps,0.416667,0.08876
+model with a switch,338,traps,0.416667,0.0895
+start,339,rugged,0.625905,0.00367
+uses earlier points,339,rugged,0.909323,0.00629
+linear model,339,rugged,0.807406,0.04966
+quadratic model,339,rugged,0.852706,0.11738
+nearest neighbours,339,rugged,0.807406,0.08964
+model with a switch,339,rugged,0.807406,0.08856
+start,340,smooth,0.993197,0.00185
+uses earlier points,340,smooth,0.931973,0.00553
+linear model,340,smooth,0.904762,0.04904
+quadratic model,340,smooth,0.986395,0.10466
+nearest neighbours,340,smooth,0.969388,0.08504
+model with a switch,340,smooth,0.986395,0.12233
+start,341,pairs,0.909548,0.0022
+uses earlier points,341,pairs,0.909548,0.00571
+linear model,341,pairs,1.0,0.05039
+quadratic model,341,pairs,1.0,0.12174
+nearest neighbours,341,pairs,1.0,0.08554
+model with a switch,341,pairs,1.0,0.08866
+start,342,traps,0.25,0.00361
+uses earlier points,342,traps,0.416667,0.0063
+linear model,342,traps,0.333333,0.04838
+quadratic model,342,traps,0.333333,0.11905
+nearest neighbours,342,traps,0.333333,0.08666
+model with a switch,342,traps,0.333333,0.09021
+start,343,rugged,1.0,0.00253
+uses earlier points,343,rugged,0.561268,0.00573
+linear model,343,rugged,0.934755,0.04877
+quadratic model,343,rugged,0.934755,0.11926
+nearest neighbours,343,rugged,0.540167,0.08659
+model with a switch,343,rugged,0.540167,0.0902
+start,344,smooth,1.0,0.0019
+uses earlier points,344,smooth,0.868644,0.00554
+linear model,344,smooth,0.889831,0.04914
+quadratic model,344,smooth,0.978814,0.11869
+nearest neighbours,344,smooth,0.868644,0.08614
+model with a switch,344,smooth,0.978814,0.11986
+start,345,pairs,0.92562,0.00203
+uses earlier points,345,pairs,0.975207,0.00557
+linear model,345,pairs,1.0,0.04957
+quadratic model,345,pairs,0.950413,0.12222
+nearest neighbours,345,pairs,0.913223,0.08904
+model with a switch,345,pairs,0.913223,0.09772
+start,346,traps,0.333333,0.00477
+uses earlier points,346,traps,0.416667,0.00696
+linear model,346,traps,0.416667,0.05235
+quadratic model,346,traps,0.416667,0.11943
+nearest neighbours,346,traps,0.416667,0.08862
+model with a switch,346,traps,0.416667,0.09176
+start,347,rugged,1.0,0.0025
+uses earlier points,347,rugged,0.73449,0.00687
+linear model,347,rugged,0.792195,0.04827
+quadratic model,347,rugged,0.920211,0.11713
+nearest neighbours,347,rugged,0.599272,0.08494
+model with a switch,347,rugged,0.599272,0.0883
+start,348,smooth,0.99705,0.00185
+uses earlier points,348,smooth,0.99115,0.00527
+linear model,348,smooth,0.970501,0.04967
+quadratic model,348,smooth,1.0,0.11957
+nearest neighbours,348,smooth,0.970501,0.08587
+model with a switch,348,smooth,1.0,0.12086
+start,349,pairs,0.840532,0.00293
+uses earlier points,349,pairs,0.780731,0.00609
+linear model,349,pairs,0.980066,0.04913
+quadratic model,349,pairs,0.980066,0.12254
+nearest neighbours,349,pairs,0.873754,0.08645
+model with a switch,349,pairs,0.980066,0.12182
+start,350,traps,0.416667,0.00291
+uses earlier points,350,traps,0.333333,0.00546
+linear model,350,traps,0.25,0.04868
+quadratic model,350,traps,0.333333,0.11765
+nearest neighbours,350,traps,0.25,0.0853
+model with a switch,350,traps,0.25,0.08837
+start,351,rugged,1.0,0.0024
+uses earlier points,351,rugged,0.475483,0.00654
+linear model,351,rugged,0.685133,0.04926
+quadratic model,351,rugged,0.789871,0.11817
+nearest neighbours,351,rugged,0.555764,0.08525
+model with a switch,351,rugged,0.789871,0.12077
+start,352,smooth,0.987879,0.00184
+uses earlier points,352,smooth,0.933333,0.00601
+linear model,352,smooth,0.981818,0.04845
+quadratic model,352,smooth,0.993939,0.1168
+nearest neighbours,352,smooth,0.890909,0.08476
+model with a switch,352,smooth,0.993939,0.1209
+start,353,pairs,0.975309,0.00193
+uses earlier points,353,pairs,0.617284,0.00576
+linear model,353,pairs,0.851852,0.04819
+quadratic model,353,pairs,1.0,0.11775
+nearest neighbours,353,pairs,0.740741,0.08474
+model with a switch,353,pairs,0.740741,0.08734
+start,354,traps,0.5,0.00266
+uses earlier points,354,traps,0.416667,0.0057
+linear model,354,traps,0.25,0.04814
+quadratic model,354,traps,0.333333,0.11717
+nearest neighbours,354,traps,0.333333,0.08636
+model with a switch,354,traps,0.333333,0.08857
+start,355,rugged,0.831798,0.00246
+uses earlier points,355,rugged,0.492459,0.00661
+linear model,355,rugged,0.58013,0.05094
+quadratic model,355,rugged,1.0,0.11844
+nearest neighbours,355,rugged,0.552218,0.08646
+model with a switch,355,rugged,0.552218,0.08973
+start,356,smooth,0.977876,0.00181
+uses earlier points,356,smooth,0.911504,0.00504
+linear model,356,smooth,0.964602,0.04866
+quadratic model,356,smooth,0.986726,0.11819
+nearest neighbours,356,smooth,0.951327,0.0854
+model with a switch,356,smooth,0.986726,0.12155
+start,357,pairs,0.925926,0.002
+uses earlier points,357,pairs,0.707407,0.0063
+linear model,357,pairs,1.0,0.04917
+quadratic model,357,pairs,0.962963,0.11989
+nearest neighbours,357,pairs,0.82963,0.0864
+model with a switch,357,pairs,0.82963,0.08875
+start,358,traps,0.583333,0.00472
+uses earlier points,358,traps,0.416667,0.00625
+linear model,358,traps,0.416667,0.04888
+quadratic model,358,traps,0.333333,0.11745
+nearest neighbours,358,traps,0.416667,0.08537
+model with a switch,358,traps,0.416667,0.08923
+start,359,rugged,1.0,0.00259
+uses earlier points,359,rugged,0.540536,0.00579
+linear model,359,rugged,0.648055,0.04806
+quadratic model,359,rugged,0.620161,0.11873
+nearest neighbours,359,rugged,0.52837,0.08535
+model with a switch,359,rugged,0.52837,0.08954
+start,360,smooth,0.998382,0.0018
+uses earlier points,360,smooth,0.977346,0.00539
+linear model,360,smooth,1.0,0.04834
+quadratic model,360,smooth,1.0,0.11753
+nearest neighbours,360,smooth,0.943366,0.08559
+model with a switch,360,smooth,1.0,0.12204
+start,361,pairs,0.846154,0.00187
+uses earlier points,361,pairs,0.700855,0.00578
+linear model,361,pairs,1.0,0.04885
+quadratic model,361,pairs,0.696581,0.11755
+nearest neighbours,361,pairs,0.75641,0.08536
+model with a switch,361,pairs,0.75641,0.08838
+start,362,traps,0.333333,0.00403
+uses earlier points,362,traps,0.5,0.00631
+linear model,362,traps,0.5,0.04825
+quadratic model,362,traps,0.5,0.11763
+nearest neighbours,362,traps,0.5,0.08566
+model with a switch,362,traps,0.5,0.08862
+start,363,rugged,0.569066,0.00331
+uses earlier points,363,rugged,0.546687,0.00709
+linear model,363,rugged,1.0,0.0455
+quadratic model,363,rugged,0.814125,0.11978
+nearest neighbours,363,rugged,0.546687,0.09099
+model with a switch,363,rugged,0.546687,0.09018
+start,364,smooth,0.997449,0.00186
+uses earlier points,364,smooth,0.979592,0.00577
+linear model,364,smooth,0.951531,0.04854
+quadratic model,364,smooth,1.0,0.11656
+nearest neighbours,364,smooth,0.941327,0.08549
+model with a switch,364,smooth,1.0,0.12072
+start,365,pairs,0.914591,0.00208
+uses earlier points,365,pairs,0.52669,0.00634
+linear model,365,pairs,1.0,0.04934
+quadratic model,365,pairs,0.97153,0.11722
+nearest neighbours,365,pairs,0.928826,0.08522
+model with a switch,365,pairs,0.928826,0.08847
+start,366,traps,0.416667,0.00432
+uses earlier points,366,traps,0.333333,0.00646
+linear model,366,traps,0.333333,0.04852
+quadratic model,366,traps,0.333333,0.11711
+nearest neighbours,366,traps,0.333333,0.0852
+model with a switch,366,traps,0.333333,0.08829
+start,367,rugged,0.496781,0.00311
+uses earlier points,367,rugged,0.701028,0.00526
+linear model,367,rugged,0.529688,0.0487
+quadratic model,367,rugged,0.568986,0.11698
+nearest neighbours,367,rugged,0.659398,0.08527
+model with a switch,367,rugged,0.568986,0.12087
+start,368,smooth,0.976415,0.00187
+uses earlier points,368,smooth,0.95283,0.00484
+linear model,368,smooth,0.933962,0.04844
+quadratic model,368,smooth,1.0,0.11822
+nearest neighbours,368,smooth,0.915094,0.08994
+model with a switch,368,smooth,1.0,0.12497
+start,369,pairs,1.0,0.00201
+uses earlier points,369,pairs,0.766798,0.006
+linear model,369,pairs,0.822134,0.04934
+quadratic model,369,pairs,0.758893,0.11879
+nearest neighbours,369,pairs,0.620553,0.08547
+model with a switch,369,pairs,0.620553,0.08835
+start,370,traps,0.416667,0.00469
+uses earlier points,370,traps,0.333333,0.00677
+linear model,370,traps,0.416667,0.04947
+quadratic model,370,traps,0.333333,0.11919
+nearest neighbours,370,traps,0.416667,0.08756
+model with a switch,370,traps,0.416667,0.09187
+start,371,rugged,0.593611,0.00259
+uses earlier points,371,rugged,0.490581,0.00584
+linear model,371,rugged,0.497432,0.05066
+quadratic model,371,rugged,0.657062,0.11906
+nearest neighbours,371,rugged,0.756079,0.08837
+model with a switch,371,rugged,0.756079,0.0917
+start,372,smooth,0.991379,0.00191
+uses earlier points,372,smooth,0.948276,0.00663
+linear model,372,smooth,0.931034,0.04729
+quadratic model,372,smooth,1.0,0.11473
+nearest neighbours,372,smooth,0.926724,0.08936
+model with a switch,372,smooth,1.0,0.12433
+start,373,pairs,0.937107,0.00203
+uses earlier points,373,pairs,0.647799,0.0055
+linear model,373,pairs,0.792453,0.04945
+quadratic model,373,pairs,0.710692,0.12168
+nearest neighbours,373,pairs,0.842767,0.08577
+model with a switch,373,pairs,0.842767,0.08902
+start,374,traps,0.5,0.00264
+uses earlier points,374,traps,0.333333,0.00673
+linear model,374,traps,0.333333,0.04871
+quadratic model,374,traps,0.416667,0.11927
+nearest neighbours,374,traps,0.333333,0.08829
+model with a switch,374,traps,0.333333,0.09352
+start,375,rugged,0.791459,0.00245
+uses earlier points,375,rugged,0.51531,0.00585
+linear model,375,rugged,0.539842,0.04896
+quadratic model,375,rugged,0.618048,0.11852
+nearest neighbours,375,rugged,0.51531,0.08672
+model with a switch,375,rugged,0.618048,0.12845
+start,376,smooth,1.0,0.0018
+uses earlier points,376,smooth,0.919169,0.00647
+linear model,376,smooth,0.983834,0.04925
+quadratic model,376,smooth,1.0,0.12201
+nearest neighbours,376,smooth,0.979215,0.08863
+model with a switch,376,smooth,1.0,0.12464
+start,377,pairs,0.923313,0.00202
+uses earlier points,377,pairs,0.717791,0.00657
+linear model,377,pairs,0.815951,0.05021
+quadratic model,377,pairs,0.815951,0.12121
+nearest neighbours,377,pairs,0.815951,0.08776
+model with a switch,377,pairs,0.815951,0.09091
+start,378,traps,0.5,0.00387
+uses earlier points,378,traps,0.416667,0.00639
+linear model,378,traps,0.333333,0.04956
+quadratic model,378,traps,0.416667,0.11911
+nearest neighbours,378,traps,0.333333,0.08584
+model with a switch,378,traps,0.333333,0.09016
+start,379,rugged,0.553964,0.0024
+uses earlier points,379,rugged,0.495306,0.00759
+linear model,379,rugged,0.487541,0.04947
+quadratic model,379,rugged,0.513213,0.11817
+nearest neighbours,379,rugged,0.585396,0.08588
+model with a switch,379,rugged,0.513213,0.12285
+start,380,smooth,0.989547,0.00185
+uses earlier points,380,smooth,0.944251,0.00523
+linear model,380,smooth,0.979094,0.04721
+quadratic model,380,smooth,0.989547,0.11666
+nearest neighbours,380,smooth,0.944251,0.0847
+model with a switch,380,smooth,0.989547,0.1199
+start,381,pairs,0.959184,0.0019
+uses earlier points,381,pairs,0.765306,0.00614
+linear model,381,pairs,0.996599,0.04854
+quadratic model,381,pairs,0.921769,0.11677
+nearest neighbours,381,pairs,0.965986,0.08544
+model with a switch,381,pairs,0.965986,0.09319
+start,382,traps,0.416667,0.005
+uses earlier points,382,traps,0.333333,0.00704
+linear model,382,traps,0.333333,0.0521
+quadratic model,382,traps,0.333333,0.11796
+nearest neighbours,382,traps,0.333333,0.08648
+model with a switch,382,traps,0.333333,0.08911
+start,383,rugged,0.525288,0.00313
+uses earlier points,383,rugged,0.615652,0.00635
+linear model,383,rugged,0.724426,0.05027
+quadratic model,383,rugged,0.863577,0.11953
+nearest neighbours,383,rugged,0.544822,0.08591
+model with a switch,383,rugged,0.544822,0.08818
+start,384,smooth,1.0,0.00189
+uses earlier points,384,smooth,0.922078,0.00649
+linear model,384,smooth,0.948052,0.05023
+quadratic model,384,smooth,1.0,0.11962
+nearest neighbours,384,smooth,0.966234,0.08649
+model with a switch,384,smooth,1.0,0.12165
+start,385,pairs,0.648485,0.00211
+uses earlier points,385,pairs,0.6,0.00666
+linear model,385,pairs,0.872727,0.05066
+quadratic model,385,pairs,0.872727,0.12378
+nearest neighbours,385,pairs,0.778788,0.08932
+model with a switch,385,pairs,0.778788,0.09047
+start,386,traps,0.416667,0.00295
+uses earlier points,386,traps,0.416667,0.00587
+linear model,386,traps,0.333333,0.04822
+quadratic model,386,traps,0.333333,0.11842
+nearest neighbours,386,traps,0.333333,0.08585
+model with a switch,386,traps,0.333333,0.08862
+start,387,rugged,0.643271,0.00251
+uses earlier points,387,rugged,0.530404,0.00691
+linear model,387,rugged,0.872848,0.04902
+quadratic model,387,rugged,0.749665,0.11927
+nearest neighbours,387,rugged,0.690891,0.08763
+model with a switch,387,rugged,0.749665,0.1223
+start,388,smooth,0.996575,0.00219
+uses earlier points,388,smooth,0.945205,0.00687
+linear model,388,smooth,0.972603,0.05062
+quadratic model,388,smooth,1.0,0.12318
+nearest neighbours,388,smooth,0.945205,0.08447
+model with a switch,388,smooth,1.0,0.12201
+start,389,pairs,0.982533,0.0021
+uses earlier points,389,pairs,0.803493,0.00614
+linear model,389,pairs,0.860262,0.04974
+quadratic model,389,pairs,0.877729,0.11825
+nearest neighbours,389,pairs,0.812227,0.08566
+model with a switch,389,pairs,0.812227,0.09105
+start,390,traps,0.333333,0.0054
+uses earlier points,390,traps,0.333333,0.00714
+linear model,390,traps,0.333333,0.05045
+quadratic model,390,traps,0.333333,0.11918
+nearest neighbours,390,traps,0.333333,0.08698
+model with a switch,390,traps,0.333333,0.09172
+start,391,rugged,0.874071,0.00247
+uses earlier points,391,rugged,0.799224,0.00577
+linear model,391,rugged,0.698538,0.05045
+quadratic model,391,rugged,0.869268,0.11985
+nearest neighbours,391,rugged,0.768072,0.08699
+model with a switch,391,rugged,0.768072,0.09269
+start,392,smooth,0.971354,0.00177
+uses earlier points,392,smooth,0.867188,0.00646
+linear model,392,smooth,1.0,0.04763
+quadratic model,392,smooth,1.0,0.11746
+nearest neighbours,392,smooth,0.976562,0.08782
+model with a switch,392,smooth,1.0,0.12498
+start,393,pairs,0.926045,0.002
+uses earlier points,393,pairs,0.778135,0.00647
+linear model,393,pairs,0.884244,0.04922
+quadratic model,393,pairs,1.0,0.12112
+nearest neighbours,393,pairs,0.913183,0.08615
+model with a switch,393,pairs,0.913183,0.08875
+start,394,traps,0.416667,0.00315
+uses earlier points,394,traps,0.583333,0.00607
+linear model,394,traps,0.416667,0.04958
+quadratic model,394,traps,0.416667,0.11772
+nearest neighbours,394,traps,0.333333,0.08499
+model with a switch,394,traps,0.333333,0.08866
+start,395,rugged,0.574519,0.00254
+uses earlier points,395,rugged,0.692199,0.00523
+linear model,395,rugged,0.89841,0.04913
+quadratic model,395,rugged,0.852243,0.11771
+nearest neighbours,395,rugged,0.786166,0.08527
+model with a switch,395,rugged,0.852243,0.12129
+start,396,smooth,0.986989,0.00207
+uses earlier points,396,smooth,0.903346,0.0062
+linear model,396,smooth,0.994424,0.05113
+quadratic model,396,smooth,1.0,0.11956
+nearest neighbours,396,smooth,0.925651,0.08527
+model with a switch,396,smooth,1.0,0.12278
+start,397,pairs,0.717391,0.00304
+uses earlier points,397,pairs,0.67029,0.0064
+linear model,397,pairs,0.550725,0.0489
+quadratic model,397,pairs,0.847826,0.11792
+nearest neighbours,397,pairs,0.847826,0.08579
+model with a switch,397,pairs,0.847826,0.09049
+start,398,traps,0.333333,0.00444
+uses earlier points,398,traps,0.416667,0.00717
+linear model,398,traps,0.25,0.05231
+quadratic model,398,traps,0.416667,0.11986
+nearest neighbours,398,traps,0.333333,0.0875
+model with a switch,398,traps,0.333333,0.09022
+start,399,rugged,0.705894,0.00268
+uses earlier points,399,rugged,0.530814,0.00664
+linear model,399,rugged,0.620782,0.04964
+quadratic model,399,rugged,0.526947,0.11757
+nearest neighbours,399,rugged,0.649662,0.08522
+model with a switch,399,rugged,0.649662,0.0929
+start,400,smooth,0.918103,0.00191
+uses earlier points,400,smooth,0.931034,0.00663
+linear model,400,smooth,0.991379,0.04784
+quadratic model,400,smooth,1.0,0.11844
+nearest neighbours,400,smooth,0.9375,0.08766
+model with a switch,400,smooth,1.0,0.12204
+start,401,pairs,0.741818,0.00205
+uses earlier points,401,pairs,0.621818,0.00526
+linear model,401,pairs,1.0,0.04853
+quadratic model,401,pairs,0.610909,0.11733
+nearest neighbours,401,pairs,0.76,0.08586
+model with a switch,401,pairs,0.76,0.09053
+start,402,traps,0.416667,0.00417
+uses earlier points,402,traps,0.5,0.00611
+linear model,402,traps,0.416667,0.04771
+quadratic model,402,traps,0.416667,0.11727
+nearest neighbours,402,traps,0.416667,0.08604
+model with a switch,402,traps,0.416667,0.09023
+start,403,rugged,0.896247,0.00251
+uses earlier points,403,rugged,0.558441,0.00638
+linear model,403,rugged,0.553018,0.05032
+quadratic model,403,rugged,0.538723,0.1184
+nearest neighbours,403,rugged,0.57859,0.08768
+model with a switch,403,rugged,0.538723,0.12244
+start,404,smooth,1.0,0.00179
+uses earlier points,404,smooth,0.961765,0.00474
+linear model,404,smooth,0.961765,0.04861
+quadratic model,404,smooth,1.0,0.11812
+nearest neighbours,404,smooth,0.905882,0.08445
+model with a switch,404,smooth,1.0,0.11995
+start,405,pairs,0.913043,0.00233
+uses earlier points,405,pairs,0.574879,0.00576
+linear model,405,pairs,0.913043,0.04782
+quadratic model,405,pairs,0.826087,0.11887
+nearest neighbours,405,pairs,0.821256,0.08605
+model with a switch,405,pairs,0.821256,0.09307
+start,406,traps,0.333333,0.0043
+uses earlier points,406,traps,0.333333,0.00672
+linear model,406,traps,0.25,0.05007
+quadratic model,406,traps,0.333333,0.12151
+nearest neighbours,406,traps,0.5,0.08837
+model with a switch,406,traps,0.5,0.09144
+start,407,rugged,0.572878,0.00385
+uses earlier points,407,rugged,0.603188,0.00649
+linear model,407,rugged,0.617506,0.04943
+quadratic model,407,rugged,0.598563,0.12094
+nearest neighbours,407,rugged,0.590831,0.08876
+model with a switch,407,rugged,0.590831,0.0896
+start,408,smooth,0.97019,0.00175
+uses earlier points,408,smooth,0.929539,0.00577
+linear model,408,smooth,0.98103,0.05091
+quadratic model,408,smooth,1.0,0.11676
+nearest neighbours,408,smooth,0.99458,0.08656
+model with a switch,408,smooth,1.0,0.12193
+start,409,pairs,0.817073,0.00269
+uses earlier points,409,pairs,0.621951,0.00667
+linear model,409,pairs,0.926829,0.05069
+quadratic model,409,pairs,0.788618,0.11176
+nearest neighbours,409,pairs,0.813008,0.08531
+model with a switch,409,pairs,0.813008,0.08854
+start,410,traps,0.333333,0.00456
+uses earlier points,410,traps,0.333333,0.00705
+linear model,410,traps,0.333333,0.04868
+quadratic model,410,traps,0.333333,0.11834
+nearest neighbours,410,traps,0.333333,0.08901
+model with a switch,410,traps,0.333333,0.09314
+start,411,rugged,0.633711,0.00257
+uses earlier points,411,rugged,0.526009,0.00609
+linear model,411,rugged,0.657827,0.04816
+quadratic model,411,rugged,0.658851,0.11786
+nearest neighbours,411,rugged,0.723347,0.08592
+model with a switch,411,rugged,0.723347,0.08878
+start,412,smooth,1.0,0.00202
+uses earlier points,412,smooth,0.953704,0.0061
+linear model,412,smooth,0.985185,0.05022
+quadratic model,412,smooth,1.0,0.12006
+nearest neighbours,412,smooth,0.953704,0.08541
+model with a switch,412,smooth,1.0,0.12323
+start,413,pairs,0.978571,0.00194
+uses earlier points,413,pairs,0.528571,0.00584
+linear model,413,pairs,1.0,0.04886
+quadratic model,413,pairs,1.0,0.11923
+nearest neighbours,413,pairs,0.857143,0.08555
+model with a switch,413,pairs,0.857143,0.08894
+start,414,traps,0.416667,0.0043
+uses earlier points,414,traps,0.416667,0.00569
+linear model,414,traps,0.416667,0.04782
+quadratic model,414,traps,0.416667,0.11619
+nearest neighbours,414,traps,0.416667,0.08698
+model with a switch,414,traps,0.416667,0.09234
+start,415,rugged,0.557096,0.00262
+uses earlier points,415,rugged,0.564747,0.00713
+linear model,415,rugged,0.731874,0.04954
+quadratic model,415,rugged,0.629933,0.11964
+nearest neighbours,415,rugged,0.591327,0.08654
+model with a switch,415,rugged,0.591327,0.09377
+start,416,smooth,1.0,0.00217
+uses earlier points,416,smooth,0.935484,0.00548
+linear model,416,smooth,0.994135,0.04988
+quadratic model,416,smooth,1.0,0.09428
+nearest neighbours,416,smooth,0.926686,0.07679
+model with a switch,416,smooth,1.0,0.12326
+start,417,pairs,0.862416,0.00197
+uses earlier points,417,pairs,0.758389,0.00641
+linear model,417,pairs,1.0,0.04991
+quadratic model,417,pairs,0.758389,0.1229
+nearest neighbours,417,pairs,0.791946,0.08787
+model with a switch,417,pairs,0.791946,0.09116
+start,418,traps,0.5,0.00445
+uses earlier points,418,traps,0.416667,0.00741
+linear model,418,traps,0.416667,0.04929
+quadratic model,418,traps,0.5,0.11898
+nearest neighbours,418,traps,0.416667,0.09341
+model with a switch,418,traps,0.416667,0.09001
+start,419,rugged,0.669428,0.00377
+uses earlier points,419,rugged,0.776529,0.00694
+linear model,419,rugged,0.636654,0.04884
+quadratic model,419,rugged,0.794362,0.12237
+nearest neighbours,419,rugged,0.763102,0.0896
+model with a switch,419,rugged,0.763102,0.09343
+start,420,smooth,1.0,0.00181
+uses earlier points,420,smooth,0.902235,0.00594
+linear model,420,smooth,0.955307,0.04738
+quadratic model,420,smooth,1.0,0.11799
+nearest neighbours,420,smooth,0.932961,0.08549
+model with a switch,420,smooth,1.0,0.12131
+start,421,pairs,0.696203,0.00212
+uses earlier points,421,pairs,0.721519,0.00614
+linear model,421,pairs,1.0,0.04982
+quadratic model,421,pairs,1.0,0.12109
+nearest neighbours,421,pairs,0.949367,0.08728
+model with a switch,421,pairs,0.949367,0.09063
+start,422,traps,0.416667,0.00435
+uses earlier points,422,traps,0.5,0.00585
+linear model,422,traps,0.416667,0.0498
+quadratic model,422,traps,0.416667,0.11737
+nearest neighbours,422,traps,0.416667,0.08732
+model with a switch,422,traps,0.416667,0.09138
+start,423,rugged,0.793769,0.00271
+uses earlier points,423,rugged,0.570457,0.00707
+linear model,423,rugged,0.776991,0.05135
+quadratic model,423,rugged,0.90378,0.1207
+nearest neighbours,423,rugged,0.587046,0.08978
+model with a switch,423,rugged,0.587046,0.09211
+start,424,smooth,0.967509,0.00179
+uses earlier points,424,smooth,0.971119,0.00435
+linear model,424,smooth,0.963899,0.04848
+quadratic model,424,smooth,0.99639,0.11864
+nearest neighbours,424,smooth,0.981949,0.08727
+model with a switch,424,smooth,0.99639,0.12356
+start,425,pairs,0.885965,0.00206
+uses earlier points,425,pairs,0.631579,0.00688
+linear model,425,pairs,0.938596,0.05139
+quadratic model,425,pairs,0.657895,0.11969
+nearest neighbours,425,pairs,0.760234,0.08997
+model with a switch,425,pairs,0.760234,0.09087
+start,426,traps,0.416667,0.00455
+uses earlier points,426,traps,0.416667,0.00642
+linear model,426,traps,0.416667,0.05077
+quadratic model,426,traps,0.416667,0.12021
+nearest neighbours,426,traps,0.416667,0.08601
+model with a switch,426,traps,0.416667,0.08993
+start,427,rugged,0.669664,0.0025
+uses earlier points,427,rugged,0.600872,0.00636
+linear model,427,rugged,0.558079,0.05049
+quadratic model,427,rugged,0.649492,0.12259
+nearest neighbours,427,rugged,0.607616,0.08803
+model with a switch,427,rugged,0.607616,0.09054
+start,428,smooth,0.965812,0.00181
+uses earlier points,428,smooth,0.977208,0.00515
+linear model,428,smooth,0.980057,0.04899
+quadratic model,428,smooth,1.0,0.1221
+nearest neighbours,428,smooth,0.965812,0.08475
+model with a switch,428,smooth,1.0,0.12847
+start,429,pairs,0.917431,0.00202
+uses earlier points,429,pairs,0.834862,0.00641
+linear model,429,pairs,0.834862,0.04965
+quadratic model,429,pairs,0.738532,0.11858
+nearest neighbours,429,pairs,0.834862,0.08669
+model with a switch,429,pairs,0.834862,0.08947
+start,430,traps,0.416667,0.00448
+uses earlier points,430,traps,0.333333,0.00636
+linear model,430,traps,0.5,0.04978
+quadratic model,430,traps,0.333333,0.1207
+nearest neighbours,430,traps,0.5,0.09256
+model with a switch,430,traps,0.5,0.09319
+start,431,rugged,0.558699,0.00237
+uses earlier points,431,rugged,0.544558,0.00594
+linear model,431,rugged,0.867965,0.05223
+quadratic model,431,rugged,0.867965,0.11928
+nearest neighbours,431,rugged,0.681986,0.08606
+model with a switch,431,rugged,0.681986,0.09
+start,432,smooth,0.984615,0.00208
+uses earlier points,432,smooth,0.930769,0.00741
+linear model,432,smooth,0.838462,0.05188
+quadratic model,432,smooth,0.996154,0.11827
+nearest neighbours,432,smooth,0.976923,0.08587
+model with a switch,432,smooth,0.996154,0.12072
+start,433,pairs,0.75969,0.00198
+uses earlier points,433,pairs,0.620155,0.00595
+linear model,433,pairs,0.94186,0.04773
+quadratic model,433,pairs,1.0,0.11765
+nearest neighbours,433,pairs,0.666667,0.08492
+model with a switch,433,pairs,0.666667,0.08864
+start,434,traps,0.333333,0.00407
+uses earlier points,434,traps,0.333333,0.00638
+linear model,434,traps,0.333333,0.04811
+quadratic model,434,traps,0.333333,0.11773
+nearest neighbours,434,traps,0.416667,0.08546
+model with a switch,434,traps,0.416667,0.08838
+start,435,rugged,0.817159,0.00233
+uses earlier points,435,rugged,0.512389,0.00585
+linear model,435,rugged,0.604429,0.04834
+quadratic model,435,rugged,0.636201,0.11709
+nearest neighbours,435,rugged,0.703995,0.0884
+model with a switch,435,rugged,0.703995,0.09093
+start,436,smooth,0.986135,0.002
+uses earlier points,436,smooth,0.946274,0.00576
+linear model,436,smooth,0.993068,0.05325
+quadratic model,436,smooth,0.996534,0.12792
+nearest neighbours,436,smooth,0.94974,0.08574
+model with a switch,436,smooth,0.996534,0.12184
+start,437,pairs,0.763547,0.002
+uses earlier points,437,pairs,0.783251,0.00604
+linear model,437,pairs,0.82266,0.05009
+quadratic model,437,pairs,0.763547,0.11758
+nearest neighbours,437,pairs,0.842365,0.0872
+model with a switch,437,pairs,0.842365,0.08945
+start,438,traps,0.25,0.0044
+uses earlier points,438,traps,0.333333,0.00645
+linear model,438,traps,0.333333,0.04932
+quadratic model,438,traps,0.333333,0.11861
+nearest neighbours,438,traps,0.333333,0.08651
+model with a switch,438,traps,0.333333,0.08998
+start,439,rugged,0.669718,0.00247
+uses earlier points,439,rugged,0.707259,0.00574
+linear model,439,rugged,0.880966,0.04902
+quadratic model,439,rugged,0.680671,0.11971
+nearest neighbours,439,rugged,0.670246,0.08747
+model with a switch,439,rugged,0.670246,0.0892
+start,440,smooth,0.987261,0.00192
+uses earlier points,440,smooth,0.936306,0.00609
+linear model,440,smooth,0.949045,0.04937
+quadratic model,440,smooth,1.0,0.11801
+nearest neighbours,440,smooth,0.936306,0.08706
+model with a switch,440,smooth,1.0,0.12273
+start,441,pairs,0.830846,0.00203
+uses earlier points,441,pairs,0.721393,0.0065
+linear model,441,pairs,1.0,0.0502
+quadratic model,441,pairs,1.0,0.11731
+nearest neighbours,441,pairs,0.930348,0.08781
+model with a switch,441,pairs,0.930348,0.09189
+start,442,traps,0.416667,0.00376
+uses earlier points,442,traps,0.416667,0.0061
+linear model,442,traps,0.333333,0.04973
+quadratic model,442,traps,0.333333,0.12117
+nearest neighbours,442,traps,0.5,0.08714
+model with a switch,442,traps,0.5,0.09012
+start,443,rugged,0.516909,0.00408
+uses earlier points,443,rugged,0.631869,0.0068
+linear model,443,rugged,0.638751,0.04756
+quadratic model,443,rugged,0.903123,0.12018
+nearest neighbours,443,rugged,0.788395,0.08563
+model with a switch,443,rugged,0.903123,0.12205
+start,444,smooth,0.980645,0.00188
+uses earlier points,444,smooth,0.974194,0.0048
+linear model,444,smooth,0.954839,0.04824
+quadratic model,444,smooth,1.0,0.11746
+nearest neighbours,444,smooth,0.948387,0.08505
+model with a switch,444,smooth,1.0,0.12102
+start,445,pairs,0.965779,0.00194
+uses earlier points,445,pairs,0.737643,0.00552
+linear model,445,pairs,1.0,0.04796
+quadratic model,445,pairs,0.897338,0.1183
+nearest neighbours,445,pairs,0.885932,0.08665
+model with a switch,445,pairs,0.885932,0.08833
+start,446,traps,0.25,0.00418
+uses earlier points,446,traps,0.416667,0.00528
+linear model,446,traps,0.416667,0.04839
+quadratic model,446,traps,0.333333,0.1169
+nearest neighbours,446,traps,0.416667,0.08566
+model with a switch,446,traps,0.416667,0.08852
+start,447,rugged,0.623683,0.00285
+uses earlier points,447,rugged,0.535012,0.0074
+linear model,447,rugged,0.535012,0.04859
+quadratic model,447,rugged,0.744655,0.11807
+nearest neighbours,447,rugged,0.77072,0.08482
+model with a switch,447,rugged,0.744655,0.12796
+start,448,smooth,0.995614,0.00202
+uses earlier points,448,smooth,0.934211,0.00779
+linear model,448,smooth,0.960526,0.04951
+quadratic model,448,smooth,1.0,0.11993
+nearest neighbours,448,smooth,0.925439,0.08812
+model with a switch,448,smooth,1.0,0.12144
+start,449,pairs,0.876404,0.00195
+uses earlier points,449,pairs,0.696629,0.00657
+linear model,449,pairs,1.0,0.04855
+quadratic model,449,pairs,0.955056,0.11768
+nearest neighbours,449,pairs,0.977528,0.08808
+model with a switch,449,pairs,0.977528,0.08671
+start,450,traps,0.333333,0.00353
+uses earlier points,450,traps,0.416667,0.00637
+linear model,450,traps,0.25,0.04957
+quadratic model,450,traps,0.5,0.12076
+nearest neighbours,450,traps,0.333333,0.08593
+model with a switch,450,traps,0.333333,0.08881
+start,451,rugged,0.591906,0.00266
+uses earlier points,451,rugged,0.501851,0.00642
+linear model,451,rugged,0.518132,0.04941
+quadratic model,451,rugged,0.675113,0.13241
+nearest neighbours,451,rugged,0.484965,0.10254
+model with a switch,451,rugged,0.484965,0.10919
+start,452,smooth,0.985163,0.00178
+uses earlier points,452,smooth,0.982196,0.00555
+linear model,452,smooth,0.925816,0.04759
+quadratic model,452,smooth,0.985163,0.11774
+nearest neighbours,452,smooth,0.95549,0.0848
+model with a switch,452,smooth,0.985163,0.12091
+start,453,pairs,0.7,0.00235
+uses earlier points,453,pairs,0.622222,0.00607
+linear model,453,pairs,0.822222,0.04878
+quadratic model,453,pairs,0.822222,0.1189
+nearest neighbours,453,pairs,0.603704,0.08569
+model with a switch,453,pairs,0.822222,0.12243
+start,454,traps,0.416667,0.00423
+uses earlier points,454,traps,0.416667,0.00537
+linear model,454,traps,0.416667,0.04931
+quadratic model,454,traps,0.333333,0.11968
+nearest neighbours,454,traps,0.25,0.08845
+model with a switch,454,traps,0.25,0.08852
+start,455,rugged,0.779595,0.00245
+uses earlier points,455,rugged,0.575866,0.00655
+linear model,455,rugged,0.569643,0.05316
+quadratic model,455,rugged,0.690594,0.12976
+nearest neighbours,455,rugged,0.501466,0.0862
+model with a switch,455,rugged,0.501466,0.08812
+start,456,smooth,1.0,0.00178
+uses earlier points,456,smooth,0.914397,0.00531
+linear model,456,smooth,0.910506,0.04812
+quadratic model,456,smooth,0.980545,0.11849
+nearest neighbours,456,smooth,0.976654,0.08538
+model with a switch,456,smooth,0.976654,0.0895
+start,457,pairs,0.942029,0.00221
+uses earlier points,457,pairs,0.816425,0.00597
+linear model,457,pairs,0.971014,0.0498
+quadratic model,457,pairs,0.864734,0.11827
+nearest neighbours,457,pairs,0.888889,0.08717
+model with a switch,457,pairs,0.888889,0.08971
+start,458,traps,0.333333,0.00435
+uses earlier points,458,traps,0.416667,0.00576
+linear model,458,traps,0.416667,0.04867
+quadratic model,458,traps,0.416667,0.11886
+nearest neighbours,458,traps,0.416667,0.08654
+model with a switch,458,traps,0.416667,0.08978
+start,459,rugged,0.596392,0.00258
+uses earlier points,459,rugged,0.649956,0.00668
+linear model,459,rugged,0.528529,0.05063
+quadratic model,459,rugged,0.829543,0.12134
+nearest neighbours,459,rugged,0.779689,0.08887
+model with a switch,459,rugged,0.829543,0.12493
+start,460,smooth,0.944578,0.00209
+uses earlier points,460,smooth,0.86506,0.00731
+linear model,460,smooth,0.990361,0.05243
+quadratic model,460,smooth,1.0,0.12468
+nearest neighbours,460,smooth,0.985542,0.09213
+model with a switch,460,smooth,1.0,0.13006
+start,461,pairs,0.876596,0.00262
+uses earlier points,461,pairs,0.625532,0.00626
+linear model,461,pairs,0.719149,0.05402
+quadratic model,461,pairs,0.702128,0.12552
+nearest neighbours,461,pairs,0.659574,0.09019
+model with a switch,461,pairs,0.659574,0.09327
+start,462,traps,0.416667,0.00286
+uses earlier points,462,traps,0.5,0.00632
+linear model,462,traps,0.416667,0.04927
+quadratic model,462,traps,0.416667,0.12149
+nearest neighbours,462,traps,0.5,0.09331
+model with a switch,462,traps,0.5,0.09372
+start,463,rugged,0.652465,0.00267
+uses earlier points,463,rugged,0.511911,0.00536
+linear model,463,rugged,0.842721,0.04839
+quadratic model,463,rugged,0.933268,0.11836
+nearest neighbours,463,rugged,0.721932,0.08583
+model with a switch,463,rugged,0.721932,0.0892
+start,464,smooth,0.981053,0.00179
+uses earlier points,464,smooth,0.892632,0.00516
+linear model,464,smooth,0.985263,0.04843
+quadratic model,464,smooth,1.0,0.11935
+nearest neighbours,464,smooth,0.905263,0.08621
+model with a switch,464,smooth,1.0,0.12218
+start,465,pairs,0.979899,0.00213
+uses earlier points,465,pairs,0.849246,0.00647
+linear model,465,pairs,0.819095,0.04912
+quadratic model,465,pairs,0.80402,0.11766
+nearest neighbours,465,pairs,0.678392,0.08465
+model with a switch,465,pairs,0.678392,0.08832
+start,466,traps,0.416667,0.00431
+uses earlier points,466,traps,0.25,0.00664
+linear model,466,traps,0.333333,0.04908
+quadratic model,466,traps,0.333333,0.11713
+nearest neighbours,466,traps,0.333333,0.08524
+model with a switch,466,traps,0.333333,0.08837
+start,467,rugged,0.696346,0.00254
+uses earlier points,467,rugged,0.736496,0.00642
+linear model,467,rugged,0.712077,0.04897
+quadratic model,467,rugged,0.852337,0.12002
+nearest neighbours,467,rugged,0.788498,0.08987
+model with a switch,467,rugged,0.788498,0.09883
+start,468,smooth,0.972477,0.00197
+uses earlier points,468,smooth,0.961009,0.00632
+linear model,468,smooth,0.988532,0.05323
+quadratic model,468,smooth,1.0,0.12486
+nearest neighbours,468,smooth,0.956422,0.08927
+model with a switch,468,smooth,1.0,0.12714
+start,469,pairs,0.656863,0.00259
+uses earlier points,469,pairs,0.722222,0.00654
+linear model,469,pairs,0.754902,0.05087
+quadratic model,469,pairs,0.738562,0.12262
+nearest neighbours,469,pairs,0.901961,0.09299
+model with a switch,469,pairs,0.901961,0.09178
+start,470,traps,0.333333,0.00525
+uses earlier points,470,traps,0.416667,0.00783
+linear model,470,traps,0.416667,0.05166
+quadratic model,470,traps,0.416667,0.12772
+nearest neighbours,470,traps,0.416667,0.08835
+model with a switch,470,traps,0.416667,0.08919
+start,471,rugged,0.616218,0.00378
+uses earlier points,471,rugged,0.505626,0.00592
+linear model,471,rugged,0.723983,0.05008
+quadratic model,471,rugged,0.619138,0.11837
+nearest neighbours,471,rugged,0.578266,0.08527
+model with a switch,471,rugged,0.578266,0.08883
+start,472,smooth,0.983294,0.00177
+uses earlier points,472,smooth,0.9642,0.00569
+linear model,472,smooth,0.990453,0.0479
+quadratic model,472,smooth,1.0,0.11667
+nearest neighbours,472,smooth,0.904535,0.08438
+model with a switch,472,smooth,1.0,0.11999
+start,473,pairs,0.964844,0.00188
+uses earlier points,473,pairs,0.882812,0.00512
+linear model,473,pairs,1.0,0.04784
+quadratic model,473,pairs,0.898438,0.11832
+nearest neighbours,473,pairs,0.816406,0.08668
+model with a switch,473,pairs,0.816406,0.09032
+start,474,traps,0.333333,0.0031
+uses earlier points,474,traps,0.333333,0.00543
+linear model,474,traps,0.416667,0.04895
+quadratic model,474,traps,0.416667,0.11948
+nearest neighbours,474,traps,0.25,0.08992
+model with a switch,474,traps,0.25,0.10001
+start,475,rugged,1.0,0.00273
+uses earlier points,475,rugged,0.490884,0.00671
+linear model,475,rugged,0.621437,0.05012
+quadratic model,475,rugged,0.553328,0.12347
+nearest neighbours,475,rugged,0.662522,0.08781
+model with a switch,475,rugged,0.662522,0.09222
+start,476,smooth,0.962637,0.00179
+uses earlier points,476,smooth,0.89011,0.00496
+linear model,476,smooth,1.0,0.04856
+quadratic model,476,smooth,1.0,0.11883
+nearest neighbours,476,smooth,0.945055,0.08559
+model with a switch,476,smooth,1.0,0.12231
+start,477,pairs,0.671171,0.00214
+uses earlier points,477,pairs,0.824324,0.00635
+linear model,477,pairs,0.837838,0.05018
+quadratic model,477,pairs,0.864865,0.12447
+nearest neighbours,477,pairs,0.927928,0.09059
+model with a switch,477,pairs,0.927928,0.09269
+start,478,traps,0.416667,0.00428
+uses earlier points,478,traps,0.333333,0.00719
+linear model,478,traps,0.416667,0.05219
+quadratic model,478,traps,0.416667,0.1172
+nearest neighbours,478,traps,0.25,0.08492
+model with a switch,478,traps,0.25,0.08839
+start,479,rugged,0.515116,0.00298
+uses earlier points,479,rugged,0.490657,0.00584
+linear model,479,rugged,0.387505,0.04968
+quadratic model,479,rugged,0.554243,0.11812
+nearest neighbours,479,rugged,0.640997,0.08582
+model with a switch,479,rugged,0.640997,0.08911

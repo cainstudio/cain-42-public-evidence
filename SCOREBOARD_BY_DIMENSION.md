@@ -7,7 +7,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Dimension | State today | Rows below |
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
-| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 10 not shown, 4 contradicted |
+| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 11 not shown, 4 contradicted |
 | Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 14 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
@@ -44,6 +44,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 |---|---|---|---|---|
 | Does each of six generations beat its parent? (E181) | **supported** | 6 of 6 in 3 of 3 chains, together +0.257 to +0.275; about 90% of the gain in generations 1 to 3 | 3 chains | [open](https://github.com/cainstudio/cain-42-study-e181-compounding-chains) |
 | Do five generations beat one long run with the same search, proofs and learning? | **contradicted** | -1.05 (-1.89 to -0.21) | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
+| Is each generation better than the one before? | **not shown** | no line had two accepted steps in three generations | 48 lines, 16 seeds | [open](evolved-search-programs-2026-12-30) |
 | Is each of two generations better than its parent? | **supported** | +0.081, then +0.180, 4 of 4 chains | 4 chains | [open](second-order-audit-2026-12-29) |
 | Do gains build up over three generations, as the plan required? | **not shown** | every chain stopped after two | 4 chains | [open](second-order-audit-2026-12-29) |
 | Does a single generation with half the computing find as much as two? | **contradicted**, exploratory | worse in 6 of 6 lines, -0.06 to -0.10 | 6 lines | [open](second-order-audit-2026-12-29) |
@@ -209,12 +210,12 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 27 | 13 | 3 | 5 | 0 |
+| benchmark | 27 | 13 | 3 | 6 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
-| first_order | 44 | 10 | 3 | 2 | 0 |
-| generations | 2 | 7 | 3 | 0 | 0 |
+| first_order | 44 | 14 | 3 | 2 | 0 |
+| generations | 2 | 8 | 3 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
 | second_order | 4 | 14 | 2 | 2 | 1 |
