@@ -37,7 +37,7 @@ S = {"Is each generation better than the one before": "48 lines, 16 seeds", "Doe
 MARK = {("archive-study", "Improved improver better than the first, new"): "counts as no support: random settings did as well", ("two-abilities", "Do two abilities together give more"): "but a textbook method solves 86.4 of 100 of these problems, our best 54.2"}
 # results outside the registry; copied by hand, so checked by hand
 OWN = {"Compounding over generations": [dict(question="Does each of six generations beat its parent? (E181)", outcome="SUPPORTED", result="6 of 6 in 3 of 3 chains, together +0.257 to +0.275; about 90% of the gain in generations 1 to 3", size="3 chains", exploratory=False, package=E181, in_registry=False)],
- "Independent repetition": [dict(question="Latest public audit: Scan 21, 30 December 2026", outcome="DESCRIPTIVE", result="QUALIFIED, not a PASS; 3 of 7 areas PASS (open-core tools, main scientific claims, KSR records); C1 closed (HF Space retired, cainstudio.online clean); S21-01..S21-04 corrected in repos after the scan", size="one audit, 15 repositories", exploratory=False, package="README.md#external-ai-audit-scan-21-30-december-2026", in_registry=False)]}
+ "Independent repetition": [dict(question="Latest public audit: Scan 22, 30 December 2026", outcome="DESCRIPTIVE", result="QUALIFIED, not a PASS; 4 of 7 areas PASS (open-core tools; evidence checks with KSR records and studies; artifact integrity; live pages)", size="one audit, 15 repositories", exploratory=False, package="README.md#external-ai-audit-scan-22-30-december-2026", in_registry=False)]}
 def row(p, e, size):
     m = next((t for (f, q), t in MARK.items() if p["folder"].startswith(f) and e["question"].startswith(q)), None)
     return dict(question=e["question"], outcome=e["outcome"], result=e["result"], size=size, exploratory=e["exploratory"], package=p["folder"], note=m)
@@ -55,7 +55,7 @@ for n, s, t, cat, L in D:
     J.append(dict(dimension=n, state=s, summary=t, all_rows_of_category=cat, evidence=OWN.get(n, []) + rows + [row(*find(f, q), z) for f, q, z in L]))
 day = max(p["date"] for p in P); C = collections.Counter((e["category"], e["outcome"]) for _, e in X)
 def tally(rows): return ", ".join(f"{k} {V[o]}" for o in V if (k := sum(r["outcome"] == o for r in rows)))
-out = ["# Scoreboard by dimension", "", f"Built from the evidence registry; newest package {day}. Built by [a program](status/scoreboard.py). **There is no total score:** a good row must not hide a bad one.", "", "**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. Independent replications: 0.** All results are our own, mostly on made-up tasks.", "", "| Dimension | State today | Rows below |", "|---|---|---|"]
+out = ["# Scoreboard by dimension", "", f"Built from the evidence registry; newest package {day}. Built by [a program](status/scoreboard.py). **There is no total score:** a good row must not hide a bad one.", "", "**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. OUTSIDE REPRODUCTION: CLASS D ON RECORD (KSR-81R, an older engine; signed by Darla Brown; independence self-declared). CLASS E: OPEN.** All results are our own, mostly on made-up tasks.", "", "| Dimension | State today | Rows below |", "|---|---|---|"]
 out += [f"| {j['dimension']} | **{j['state']}** | {tally(j['evidence']) or 'none'} |" for j in J]
 for j in J:
     out += ["", f"## {j['dimension']}", f"**{j['state']}.** {j['summary']}"]

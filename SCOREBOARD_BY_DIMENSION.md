@@ -2,7 +2,7 @@
 
 Built from the evidence registry; newest package 2026-12-30. Built by [a program](status/scoreboard.py). **There is no total score:** a good row must not hide a bad one.
 
-**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. Independent replications: 0.** All results are our own, mostly on made-up tasks.
+**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. OUTSIDE REPRODUCTION: CLASS D ON RECORD (KSR-81R, an older engine; signed by Darla Brown; independence self-declared). CLASS E: OPEN.** All results are our own, mostly on made-up tasks.
 
 | Dimension | State today | Rows below |
 |---|---|---|
@@ -201,7 +201,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
-| Latest public audit: Scan 21, 30 December 2026 | **described** | QUALIFIED, not a PASS; 3 of 7 areas PASS (open-core tools, main scientific claims, KSR records); C1 closed (HF Space retired, cainstudio.online clean); S21-01..S21-04 corrected in repos after the scan | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-21-30-december-2026) |
+| Latest public audit: Scan 22, 30 December 2026 | **described** | QUALIFIED, not a PASS; 4 of 7 areas PASS (open-core tools; evidence checks with KSR records and studies; artifact integrity; live pages) | one audit, 15 repositories | [open](README.md#external-ai-audit-scan-22-30-december-2026) |
 | Public claims | **described** | QUALIFIED | one audit | [open](audit-scan-13) |
 
 ## All rows of the registry, by category

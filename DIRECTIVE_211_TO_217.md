@@ -36,4 +36,4 @@ A repaired gate is an internal development version. It passes its 16 own tests; 
 
 The full audit files stay private because they describe source code and ways around the gate. The audits were written and counted by several AI sessions of the same owner, which is not an independent review.
 
-CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. Independent external replications: 0. Signed verifications: 3 (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit).
+CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. Outside reproduction: Class D on record (KSR-81R, an older engine, signed by Darla Brown; independence self-declared). Class E: open. Signed verifications: 3 (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit).

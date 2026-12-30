@@ -29,7 +29,7 @@ def pages(root):
     say = lambda i: f"**{by[i]['outcome']}** ({by[i]['limit']})"
     status = f"""{note}# CAIN-42: where the research stands
 
-**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. Independent replications: 0.**
+**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. OUTSIDE REPRODUCTION: CLASS D ON RECORD (KSR-81R, an older engine; signed by Darla Brown; independence self-declared). CLASS E: OPEN.**
 "Superorganism" is the name of a research goal. It is not a result. State: {claims['date']}.
 
 {table(['Question', 'Answer'], [
