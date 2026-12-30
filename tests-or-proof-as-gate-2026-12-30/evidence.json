@@ -1,0 +1,182 @@
+{
+ "id": "tests-or-proof-as-gate-2026-12-30",
+ "initiative": "Directives 174 and 177",
+ "title": "Tests or proof as the gate for changes that build on each other",
+ "category": "verification",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "When a program is shortened step by step, how often is the end result wrong if tests decide instead of a proof, and does it help to keep and hand on counterexamples?",
+ "result": "Wrong end results of 240: 129 with random tests, 18 with corner values, 12 with a million inputs more, 0 with proof. Keeping counterexamples helped (+13.76) and so did handing them on (+3.38). Five generations were slightly worse than one long run with the same means: -1.05 (-1.89 to -0.21). Known methods, made-up tasks, planned, internal.",
+ "raw_results": [
+  "lines.jsonl.gz",
+  "truth.jsonl",
+  "second_count/truth_0.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I check.py",
+  "python3 run.py lines NEW",
+  "python3 run.py truth NEW 0 1"
+ ],
+ "claims": [
+  {
+   "claim": "corner values alone",
+   "file": "check.txt",
+   "contains": "test 1: wrong end results, edges 18 against corner 0 of 240, p 7.6e-06 SUPPORTED"
+  },
+  {
+   "claim": "a million inputs",
+   "file": "check.txt",
+   "contains": "test 2: wrong end results, million 12 against corner 0 of 240, p 0.00049 SUPPORTED"
+  },
+  {
+   "claim": "score",
+   "file": "check.txt",
+   "contains": "corner - million +2.88 (+0.68 to +5.07) SUPPORTED"
+  },
+  {
+   "claim": "counterexamples",
+   "file": "check.txt",
+   "contains": "learn - proof +13.76 (+10.11 to +17.41) SUPPORTED"
+  },
+  {
+   "claim": "handing on",
+   "file": "check.txt",
+   "contains": "learn - forget +3.38 (+1.89 to +4.86) SUPPORTED"
+  },
+  {
+   "claim": "other tasks",
+   "file": "check.txt",
+   "contains": "given - mixed +2.31 (+1.34 to +3.28) SUPPORTED"
+  },
+  {
+   "claim": "generations",
+   "file": "check.txt",
+   "contains": "learn - once -1.05 (-1.89 to -0.21) CONTRADICTED"
+  },
+  {
+   "claim": "beside corner values",
+   "file": "check.txt",
+   "contains": "corner - cornerproof +1.01 (+0.03 to +2.00) SUPPORTED"
+  },
+  {
+   "claim": "random tests",
+   "file": "second_count/count174.txt",
+   "contains": "wrong 129"
+  },
+  {
+   "claim": "all proven programs right",
+   "file": "check.txt",
+   "contains": "no proven program is wrong on any input: 1920"
+  },
+  {
+   "claim": "count agrees",
+   "file": "check.txt",
+   "contains": "everything agrees"
+  }
+ ],
+ "negative_findings": [
+  "Five generations were slightly worse than one long run with the same search, proofs and learning.",
+  "Corner values and kept counterexamples replace each other: together 12.7 points less than the sum.",
+  "Counterexamples of other tasks were no better than textbook corner values.",
+  "A million more random inputs still let 12 of 240 wrong programs through.",
+  "A first run was withdrawn after a mistake of its author; its rows were not used."
+ ],
+ "limitations": [
+  "Known methods; the search never changes.",
+  "Made-up short programs without loops or memory; proof is cheap there.",
+  "The gain from counterexamples depends on the limit of four proofs per generation.",
+  "Sizes were chosen after pilots on other tasks; the plan was not public before the run.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "passed-tests-not-proof-2026-12-30",
+  "five-generations-2026-12-30",
+  "packing-proofs-lean-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "gate-corner-values-against-proof",
+   "category": "verification",
+   "question": "Are end results wrong more often when well-chosen tests decide instead of a proof?",
+   "outcome": "SUPPORTED",
+   "result": "18 of 240 against 0, p = 0.000008",
+   "file": "truth.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "gate-million-inputs-against-proof",
+   "category": "verification",
+   "question": "And when a million random inputs are tried in addition?",
+   "outcome": "SUPPORTED",
+   "result": "12 of 240 against 0, p = 0.0005",
+   "file": "truth.jsonl",
+   "exploratory": false
+  },
+  {
+   "id": "gate-score-corner-against-million",
+   "category": "verification",
+   "question": "Does the proof gate save more when a wrong program counts 0?",
+   "outcome": "SUPPORTED",
+   "result": "+2.88 (+0.68 to +5.07); without that rule the savings are the same",
+   "file": "lines.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "counterexamples-kept-against-thrown-away",
+   "category": "benchmark",
+   "question": "Does keeping counterexamples help?",
+   "outcome": "SUPPORTED",
+   "result": "+13.76 (+10.11 to +17.41)",
+   "file": "lines.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "counterexamples-handed-on",
+   "category": "benchmark",
+   "question": "Does handing counterexamples on to the next generation help?",
+   "outcome": "SUPPORTED",
+   "result": "+3.38 (+1.89 to +4.86)",
+   "file": "lines.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "counterexamples-of-other-tasks",
+   "category": "transfer",
+   "question": "Do counterexamples of other tasks help more than other random inputs?",
+   "outcome": "SUPPORTED",
+   "result": "+2.31 (+1.34 to +3.28); not better than textbook corner values",
+   "file": "lines.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "five-generations-against-one-long-run-programs",
+   "category": "generations",
+   "question": "Do five generations beat one long run with the same search, proofs and learning?",
+   "outcome": "CONTRADICTED",
+   "result": "-1.05 (-1.89 to -0.21)",
+   "file": "lines.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "counterexamples-beside-corner-values",
+   "category": "benchmark",
+   "question": "Do counterexamples still help beside textbook corner values?",
+   "outcome": "SUPPORTED",
+   "result": "+1.01 (+0.03 to +2.00), only just",
+   "file": "lines.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "corner-values-with-counterexamples-interaction",
+   "category": "benchmark",
+   "question": "Do corner values and kept counterexamples give more together than their sum?",
+   "outcome": "DESCRIPTIVE",
+   "result": "no, 12.7 points less (9.2 to 16.3)",
+   "file": "lines.jsonl.gz",
+   "exploratory": true
+  }
+ ]
+}

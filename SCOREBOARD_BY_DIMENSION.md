@@ -7,16 +7,16 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Dimension | State today | Rows below |
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
-| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 10 not shown, 3 contradicted |
+| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 10 not shown, 4 contradicted |
 | Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 14 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
-| Transfer to unseen tasks | **MIXED** | 7 supported, 6 not shown, 4 contradicted, 2 described |
+| Transfer to unseen tasks | **MIXED** | 8 supported, 6 not shown, 5 contradicted, 2 described |
 | Several engines together | **NOT MEASURED** | 1 supported, 1 not shown |
 | Research efficiency | **SMALL GAINS** | 3 supported, 1 contradicted |
 | Finding its own mistakes | **PARTLY** | 1 supported, 2 contradicted |
 | Governance | **NOT ESTABLISHED for the whole system** | 3 supported, 1 described |
-| Reliability: crashes, and keeping old abilities | **SIMULATED CRASHES ONLY** | 2 supported |
+| Reliability: crashes, and keeping old abilities | **SIMULATED CRASHES ONLY** | 3 supported |
 | Independent repetition | **0** | 2 described |
 
 ## Capability
@@ -43,6 +43,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
 | Does each of six generations beat its parent? (E181) | **supported** | 6 of 6 in 3 of 3 chains, together +0.257 to +0.275; about 90% of the gain in generations 1 to 3 | 3 chains | [open](https://github.com/cainstudio/cain-42-study-e181-compounding-chains) |
+| Do five generations beat one long run with the same search, proofs and learning? | **contradicted** | -1.05 (-1.89 to -0.21) | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
 | Is each of two generations better than its parent? | **supported** | +0.081, then +0.180, 4 of 4 chains | 4 chains | [open](second-order-audit-2026-12-29) |
 | Do gains build up over three generations, as the plan required? | **not shown** | every chain stopped after two | 4 chains | [open](second-order-audit-2026-12-29) |
 | Does a single generation with half the computing find as much as two? | **contradicted**, exploratory | worse in 6 of 6 lines, -0.06 to -0.10 | 6 lines | [open](second-order-audit-2026-12-29) |
@@ -114,10 +115,12 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Do counterexamples of other tasks help more than other random inputs? | **supported** | +2.31 (+1.34 to +3.28); not better than textbook corner values | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
 | Does a mixture learned on older data sets beat simple mixtures on new real records? | **described** | +1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set | 13 sources, 22 records | [open](new-real-records-2026-12-30) |
 | Does starting with inherited rule and step size help in a new world? | **contradicted** | -0.43 (-0.72 to -0.15) | 120 lines | [open](inherited-step-size-2026-12-30) |
 | Do improver settings learned elsewhere help? | **not shown** | -2.9 (-7.2 to +1.4) | 48 worlds | [open](five-generations-2026-12-30) |
 | Does the most similar other data set make a better start than equal weights? | **not shown**, exploratory | +2.4% error [-5.0, +9.8], worst set +19.2% | 7 data sets | [open](experience-on-real-series-2026-12-30) |
+| Does a record from another world help against knowing only the average tool? | **contradicted** | -8.0 (-10.2 to -5.7); planned as average minus foreign, +8.0 | 300 worlds | [open](experience-on-long-missions-2026-12-30) |
 | Does a stored library help in a related world? | **supported** | +29.2 of 100 (+24.4 to +34.1), parts partly the same | 48 stored libraries | [open](carried-library-2026-12-30) |
 | Does a stored library help in an unrelated world? | **contradicted** | -30.1 of 100 (-33.5 to -26.8) | 48 stored libraries | [open](carried-library-2026-12-30) |
 | Does dropping unused parts reduce the harm in an unrelated world? | **supported** | +19.2 (+17.8 to +20.6), still 10.9 worse than learning anew | 48 stored libraries | [open](carried-library-2026-12-30) |
@@ -188,6 +191,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 |---|---|---|---|---|
 | Can a mission go on after a crash without doing anything irreversible twice? | **supported** | 0 of 20,000 missions; asks a person in 43.9% | 20,000 simulated missions | [open](missions-that-survive-crashes-2026-12-29) |
 | Does it ask less often than always asking? | **supported** | 43.9% against 58.4% of missions | 20,000 simulated missions | [open](missions-that-survive-crashes-2026-12-29) |
+| Does a record of five generations of missions beat the record of one? | **supported** | +8.7 (+6.4 to +10.9) points of score | 300 worlds, 12,000 simulated missions | [open](experience-on-long-missions-2026-12-30) |
 
 ## Independent repetition
 **0.** Nobody outside the project has repeated any result. An external AI auditor, commissioned by us, recalculated published numbers and re-ran four open studies; its latest public verdict is QUALIFIED, not a PASS.
@@ -205,16 +209,16 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 19 | 13 | 3 | 4 | 0 |
+| benchmark | 27 | 13 | 3 | 5 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
 | first_order | 44 | 10 | 3 | 2 | 0 |
-| generations | 2 | 7 | 2 | 0 | 0 |
+| generations | 2 | 7 | 3 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
 | second_order | 4 | 14 | 2 | 2 | 1 |
-| transfer | 6 | 6 | 4 | 2 | 0 |
-| verification | 10 | 2 | 4 | 8 | 0 |
+| transfer | 7 | 6 | 5 | 2 | 0 |
+| verification | 13 | 2 | 4 | 8 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

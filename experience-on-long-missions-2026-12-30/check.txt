@@ -1,0 +1,19 @@
+as locked before the run: PLAN.md 
+as locked before the run: world.py 
+as locked before the run: run.py 
+as locked before the run: count.py 
+as locked before the run: tuned.json 
+300 worlds, 7200 rows 
+score = finished without a doubled action - 5 x missions with one, in every row 
+Q1 inherit - wiped +8.65 (+6.41 to +10.89) SUPPORTED 
+Q2 inherit - average +12.39 (+9.99 to +14.79) SUPPORTED 
+Q3 inherit - fixed +12.05 (+9.86 to +14.24) SUPPORTED 
+Q4 inherit - lump +14.80 (+12.25 to +17.35) SUPPORTED 
+Q5 average - foreign +7.95 (+5.73 to +10.17) SUPPORTED 
+Q6 error x 100: average - inherit +4.02 (+3.80 to +4.23) SUPPORTED 
+fewer questions without more doubled actions, against wiped: -1.32 (-2.05 to -0.60) and -1.28 (-1.60 to -0.97) 
+fewer questions without more doubled actions, against average: -5.29 (-6.27 to -4.31) and -1.32 (-1.64 to -0.99) 
+fewer questions without more doubled actions, against fixed: -7.87 (-8.87 to -6.87) and -0.79 (-1.09 to -0.50) 
+fewer questions without more doubled actions, against lump: -7.36 (-8.54 to -6.17) and -1.37 (-1.71 to -1.03) 
+score by generation, record handed on: 60.7 65.6 66.7 67.5 68.4
+everything agrees

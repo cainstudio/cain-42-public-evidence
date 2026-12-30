@@ -3,7 +3,7 @@
 
 **40 of 40 examples passed is not proof: 586 of 71,799 accepted practice solutions (0.8%) were wrong on some input. Checked on every possible input, the results of the five-generation test stay the same.**
 
-## 174: one new count
+## 174: a new count and a planned test
 The programs in our five-generation test work on 16-bit numbers, so there are only 65,536 possible inputs. [We tried all of them](passed-tests-not-proof-2026-12-30). For this small kind of program that settles correctness completely. It was not planned beforehand, and it assumes that our eight basic operations are written correctly. A second program by another session of this project gave the same 586 of 71,799 and the same exam numbers; it did not score the arm with more plain search.
 
 **Practice tasks, all arms and worlds of cycle 1:** 15,703 different pairs of found and true program. 15,548 are equal on every input; 155 differ. In the nearest cases a program is wrong on only 2 of 65,536 inputs, which 40 examples nearly always miss.
@@ -26,7 +26,9 @@ The programs in our five-generation test work on 16-bit numbers, so there are on
 | changing own settings | -0.2 (-1.4 to +1.0) | -0.2 (-1.4 to +1.0) |
 | settings from other worlds | -2.9 (-7.2 to +1.4) | -2.9 (-7.2 to +1.4) |
 
-**What follows:** where all inputs can be tried or a proof is cheap, the gate should use it. This does not show that a system with proofs improves itself better; a test of that is being built and is NOT FINISHED.
+**What follows:** where all inputs can be tried or a proof is cheap, the gate should use it. This does not show that a system with proofs improves itself better.
+
+**The test of that is now finished** ([planned, 240 new tasks](tests-or-proof-as-gate-2026-12-30)). Programs were shortened over five generations. With tests as the gate, 129 (random), 18 (well-chosen) and 12 (a million more) of 240 end results were wrong; with proof 0. Keeping the inputs on which refused programs failed helped, +13.8 points (99.4% interval 10.1 to 17.4), and so did handing them on, +3.4 (1.9 to 4.9). But **five generations were slightly worse than one long run** with the same means, -1.05 (-1.89 to -0.21), and the search itself never improved.
 
 **Earlier proofs of this project:** Lean confirmed that 50 of 60 of our own packing formulas waste bins for ever on some streams ([proofs](packing-proofs-lean-2026-12-29)). In the repair test one repair in five passed all tests and was still wrong ([repair test](repair-questions-and-real-forecasts-2026-12-29)).
 
@@ -36,7 +38,7 @@ The programs in our five-generation test work on 16-bit numbers, so there are on
 | B specification, C synthesis | NOT RUN here |
 | D verification | QUALIFIED: one property, one kind of program, all inputs |
 | E challenge | QUALIFIED: wrong solutions found and kept |
-| F compounding over five cycles | NOT RUN with proofs |
+| F compounding over five cycles | tested with proofs: not shown, five generations were slightly worse than one long run |
 | G repeating it | QUALIFIED: programs and raw rows kept, no outsider |
 | H governance | QUALIFIED: local count, nothing executed outside |
 | I publication | this page; merged only after a separate yes |

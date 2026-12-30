@@ -8,6 +8,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [When does agreement mislead?](when-agreement-misleads-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory. |
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | [Do two parts together give more than the sum of their gains?](two-parts-together-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Known kind: yes, +0.114 points per mission beyond the sum, for a reason built in. Harder kind: +0.068 in points, not shown for goals reached. Not at equal computing. Exploratory. |
+| [Tests or proof as the gate for changes that build on each other](tests-or-proof-as-gate-2026-12-30) | 2026-12-30 | verification | REPRODUCIBLE | Wrong end results of 240: 129 with random tests, 18 with corner values, 12 with a million inputs more, 0 with proof. Keeping counterexamples helped (+13.76) and so did handing them on (+3.38). Five generations were slightly worse than one long run with the same means: -1.05 (-1.89 to -0.21). Known methods, made-up tasks, planned, internal. |
 | [A short rule against the full memory, on kinds never seen](short-rule-on-unseen-kinds-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | In a count made after the averages had been seen: 0.96 points fewer wasted bins (0.57 to 1.40) on four unseen kinds, nearly all from two of them. No difference shown on known kinds. Not a clean test of shortness. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
 | [How much could choosing the way of working per task bring?](room-for-choosing-per-task-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | At most 2.4 of 100 tasks (1.4 to 3.3) with a perfect choice, 5.4 (3.5 to 7.3) with a quarter of the operations. No fixed schedule was better than the newest library. |
@@ -29,6 +30,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Do five joined generations build on each other?](five-generations-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Handing on the library: +35.1 against starting empty, +47.5 against plain search, +28.9 against one learner with all data. Improving the improver: -0.2 (-1.4 to +1.0). A made-up world in which growth was possible by construction. Planned, internal. |
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
+| [Does handed-on experience make long missions go better?](experience-on-long-missions-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Yes, in this simulation: score 68.4 with the record of five generations against 59.8 with one generation, +8.7 (6.4 to 10.9). A record from another world did harm. Five generations are here the same as one long record; the rule for learning never changes. 300 worlds, planned, internal. |
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
 | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) | 2026-12-30 | first order | REPRODUCIBLE | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
 | [One published number is changed: do our own checks notice?](changed-numbers-do-our-checks-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 79 of 192 cases (41%). After 24 check programs were repaired or added, in 118 of the same 192 (61%). 72 changes still show nothing. |
@@ -85,6 +87,15 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the repaired checker name malformed packages instead of stopping or accepting them? | verification, exploratory | **SUPPORTED** | refused 355 of 360, before 144; stopped 0, before 59 | [malformed_after.txt](what-our-tests-notice-2026-12-30/malformed_after.txt) |
 | Do both parts together give more than the sum, known kind? | benchmark, exploratory | **SUPPORTED** | +0.114 points per mission (+0.099 to +0.129), for a reason built in | [worlds.csv](two-parts-together-2026-12-30/worlds.csv) |
 | Do both parts together give more than the sum in goals reached, harder kind? | benchmark, exploratory | **NOT SHOWN** | +0.029 log odds (-0.050 to +0.103); in points +0.068 (+0.053 to +0.082) | [worlds.csv](two-parts-together-2026-12-30/worlds.csv) |
+| Are end results wrong more often when well-chosen tests decide instead of a proof? | verification | **SUPPORTED** | 18 of 240 against 0, p = 0.000008 | [truth.jsonl](tests-or-proof-as-gate-2026-12-30/truth.jsonl) |
+| And when a million random inputs are tried in addition? | verification | **SUPPORTED** | 12 of 240 against 0, p = 0.0005 | [truth.jsonl](tests-or-proof-as-gate-2026-12-30/truth.jsonl) |
+| Does the proof gate save more when a wrong program counts 0? | verification | **SUPPORTED** | +2.88 (+0.68 to +5.07); without that rule the savings are the same | [lines.jsonl.gz](tests-or-proof-as-gate-2026-12-30/lines.jsonl.gz) |
+| Does keeping counterexamples help? | benchmark | **SUPPORTED** | +13.76 (+10.11 to +17.41) | [lines.jsonl.gz](tests-or-proof-as-gate-2026-12-30/lines.jsonl.gz) |
+| Does handing counterexamples on to the next generation help? | benchmark | **SUPPORTED** | +3.38 (+1.89 to +4.86) | [lines.jsonl.gz](tests-or-proof-as-gate-2026-12-30/lines.jsonl.gz) |
+| Do counterexamples of other tasks help more than other random inputs? | transfer | **SUPPORTED** | +2.31 (+1.34 to +3.28); not better than textbook corner values | [lines.jsonl.gz](tests-or-proof-as-gate-2026-12-30/lines.jsonl.gz) |
+| Do five generations beat one long run with the same search, proofs and learning? | generations | **CONTRADICTED** | -1.05 (-1.89 to -0.21) | [lines.jsonl.gz](tests-or-proof-as-gate-2026-12-30/lines.jsonl.gz) |
+| Do counterexamples still help beside textbook corner values? | benchmark | **SUPPORTED** | +1.01 (+0.03 to +2.00), only just | [lines.jsonl.gz](tests-or-proof-as-gate-2026-12-30/lines.jsonl.gz) |
+| Do corner values and kept counterexamples give more together than their sum? | benchmark, exploratory | **DESCRIPTIVE** | no, 12.7 points less (9.2 to 16.3) | [lines.jsonl.gz](tests-or-proof-as-gate-2026-12-30/lines.jsonl.gz) |
 | Does the one-line rule waste fewer bins than the full memory on unseen kinds? | benchmark, exploratory | **SUPPORTED** | -0.96 points (-1.40 to -0.57), minus is better, counted afterwards | [count.txt](short-rule-on-unseen-kinds-2026-12-30/count.txt) |
 | Is there room above known protections for a method of our own? | negative, exploratory | **CONTRADICTED** | a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms | [run1.txt](rule-through-translations-2026-12-30/run1.txt) |
 | Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
@@ -147,6 +158,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do five signs warn better of a poor forecast than the mean past error? | negative, exploratory | **NOT SHOWN** | -1.6% [-7.3, +4.2] | [rows_warning.csv](experience-on-real-series-2026-12-30/rows_warning.csv) |
 | Does automatic repair of bad last values help on clean data? | negative, exploratory | **DESCRIPTIVE** | no: error 1.196 against 1.144; it helps with large planted faults | [rows_bad_values.csv](experience-on-real-series-2026-12-30/rows_bad_values.csv) |
 | Does any rule for the next skill beat equal shares? | negative, exploratory | **NOT SHOWN** | none beyond doubt; weakest first -2.0 to -5.6 points | [rows_skills.csv](experience-on-real-series-2026-12-30/rows_skills.csv) |
+| Does a record of five generations of missions beat the record of one? | benchmark | **SUPPORTED** | +8.7 (+6.4 to +10.9) points of score | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
+| Does a record per tool beat knowing only the average tool? | benchmark | **SUPPORTED** | +12.4 (+10.0 to +14.8) | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
+| Does a record per tool beat one fixed waiting time? | benchmark | **SUPPORTED** | +12.1 (+9.9 to +14.2) | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
+| Does a record per tool beat a record not separated by tool? | benchmark | **SUPPORTED** | +14.8 (+12.3 to +17.4) | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
+| Does a record from another world help against knowing only the average tool? | transfer | **CONTRADICTED** | -8.0 (-10.2 to -5.7); planned as average minus foreign, +8.0 | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
+| Does the record foretell late effects better than the average tool does? | benchmark | **SUPPORTED** | error x 100 lower by 4.0 (3.8 to 4.2) | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
 | Does the simplest twin, started from the measured time, forecast better than "nothing changes"? | first order, exploratory | **SUPPORTED** | -0.250 in error (-0.307 to -0.193), found afterwards | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
 | Does it help when the twin chooses a structure? | first order, exploratory | **NOT SHOWN** | +0.074 in error (-0.019 to +0.167), minus would help | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
 | Does choosing a structure help when the real system has a part the twin does not know? | first order, exploratory | **CONTRADICTED** | +0.625 in error (+0.488 to +0.763) | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
@@ -364,37 +381,37 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 37 |
-| DESCRIPTIVE | 25 |
+| CONTRADICTED | 39 |
+| DESCRIPTIVE | 26 |
 | INVALID | 2 |
 | NOT SHOWN | 98 |
-| SUPPORTED | 120 |
+| SUPPORTED | 132 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 39 |
+| benchmark | 48 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
 | first order | 59 |
-| generations | 11 |
+| generations | 12 |
 | governance | 3 |
 | negative | 45 |
 | second order | 23 |
-| transfer | 18 |
-| verification | 24 |
+| transfer | 20 |
+| verification | 27 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 63 |
+| REPRODUCIBLE | 65 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 12 |
+| benchmark | 13 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
@@ -404,7 +421,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | negative | 19 |
 | second_order | 6 |
 | transfer | 1 |
-| verification | 10 |
+| verification | 11 |
 
 Outside replications: **0**
 

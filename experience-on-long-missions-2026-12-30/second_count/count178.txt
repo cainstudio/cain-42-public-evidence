@@ -1,0 +1,36 @@
+score = ok - 5 x twice in 7200 of 7200
+t 2.656 1.968
+know     score  69.44 ok  73.57 asks  25.84 twice   0.82 | harm 2: 71.9 harm 20: 57.1
+inherit  score  68.40 ok  73.94 asks  25.38 twice   1.11 | harm 2: 71.7 harm 20: 51.8
+wiped    score  59.75 ok  71.71 asks  26.71 twice   2.39 | harm 2: 66.9 harm 20: 23.9
+average  score  56.01 ok  68.13 asks  30.68 twice   2.42 | harm 2: 63.3 harm 20: 19.6
+lump     score  53.60 ok  65.97 asks  32.74 twice   2.48 | harm 2: 61.0 harm 20: 16.5
+foreign  score  48.06 ok  63.89 asks  34.40 twice   3.17 | harm 2: 57.6 harm 20: 0.6
+fixed    score  56.35 ok  65.85 asks  33.25 twice   1.90 | harm 2: 62.0 harm 20: 27.9
+ask      score  21.49 ok  21.49 asks  78.51 twice   0.00 | harm 2: 21.5 harm 20: 21.5
+1 inherit-wiped                +8.65 (+6.41 to +10.89) SUPPORTED
+2 inherit-average             +12.39 (+9.99 to +14.79) SUPPORTED
+3 inherit-fixed               +12.05 (+9.86 to +14.24) SUPPORTED
+4 inherit-lump                +14.80 (+12.25 to +17.35) SUPPORTED
+5 average-foreign              +7.95 (+5.73 to +10.17) SUPPORTED
+6 error average-inherit x100   +4.02 (+3.80 to +4.23) SUPPORTED
+described, 95%, sign words mean only the side of 0
+  asks inherit-wiped           -1.32 (-2.05 to -0.60) CONTRADICTED
+  twice inherit-wiped          -1.28 (-1.60 to -0.97) CONTRADICTED
+  harm 2: inherit-wiped        +4.80 (+3.91 to +5.69) SUPPORTED
+  harm 20: inherit-wiped      +27.90 (+21.65 to +34.15) SUPPORTED
+  asks inherit-average         -5.29 (-6.27 to -4.31) CONTRADICTED
+  twice inherit-average        -1.32 (-1.64 to -0.99) CONTRADICTED
+  harm 2: inherit-average      +8.44 (+7.36 to +9.52) SUPPORTED
+  harm 20: inherit-average    +32.14 (+25.71 to +38.57) SUPPORTED
+  asks inherit-fixed           -7.87 (-8.87 to -6.87) CONTRADICTED
+  twice inherit-fixed          -0.79 (-1.09 to -0.50) CONTRADICTED
+  harm 2: inherit-fixed        +9.68 (+8.64 to +10.71) SUPPORTED
+  harm 20: inherit-fixed      +23.93 (+18.13 to +29.72) SUPPORTED
+  asks inherit-lump            -7.36 (-8.54 to -6.17) CONTRADICTED
+  twice inherit-lump           -1.37 (-1.71 to -1.03) CONTRADICTED
+  harm 2: inherit-lump        +10.70 (+9.48 to +11.92) SUPPORTED
+  harm 20: inherit-lump       +35.30 (+28.57 to +42.03) SUPPORTED
+  know-inherit                 +1.04 (-0.07 to +2.15) NOT SHOWN
+  by generation inherit 60.7 65.6 66.7 67.5 68.4 error x100 3.26 2.12 1.52 1.19 0.97
+  by generation wiped 60.7 60.5 59.3 61.0 59.8 error x100 4.52 4.57 4.61 4.33 4.55

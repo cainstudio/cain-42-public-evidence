@@ -1,0 +1,13 @@
+inherit  score  66.67 asks  26.57 twice  1.21
+wiped    score  58.15 asks  26.94 twice  2.65
+average  score  55.66 asks  31.88 twice  2.29
+lump     score  52.35 asks  33.20 twice  2.60
+foreign  score  45.94 asks  36.06 twice  3.26
+fixed    score  54.67 asks  35.14 twice  1.88
+know     score  68.00 asks  27.61 twice  0.76
+ask      score  20.41 asks  79.59 twice  0.00
+inherit-wiped +8.53 (+5.53 to +11.52)
+inherit-average +11.01 (+8.19 to +13.83)
+inherit-fixed +12.00 (+9.33 to +14.67)
+inherit-lump +14.33 (+11.36 to +17.29)
+average-foreign +9.72 (+6.65 to +12.80)

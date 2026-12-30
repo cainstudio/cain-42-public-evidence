@@ -1,0 +1,1158 @@
+{"task": "main174b-0", "arms": ["random"], "wrong": 256}
+{"task": "main174b-0", "arms": ["edges", "million", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-0", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-0", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-0", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-1", "arms": ["random"], "wrong": 1}
+{"task": "main174b-1", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-1", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-1", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-1", "arms": ["once"], "wrong": 0}
+{"task": "main174b-2", "arms": ["random"], "wrong": 14603}
+{"task": "main174b-2", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-2", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-2", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-2", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-2", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-2", "arms": ["given"], "wrong": 0}
+{"task": "main174b-2", "arms": ["once"], "wrong": 0}
+{"task": "main174b-3", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-4", "arms": ["random"], "wrong": 2}
+{"task": "main174b-4", "arms": ["edges", "given"], "wrong": 0}
+{"task": "main174b-4", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-4", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-4", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-4", "arms": ["learn"], "wrong": 0}
+{"task": "main174b-4", "arms": ["mixed"], "wrong": 0}
+{"task": "main174b-4", "arms": ["once"], "wrong": 0}
+{"task": "main174b-5", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-5", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-6", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-6", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-7", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-7", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-8", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-9", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-9", "arms": ["once"], "wrong": 0}
+{"task": "main174b-10", "arms": ["random"], "wrong": 8388607}
+{"task": "main174b-10", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-10", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-10", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-10", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-10", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-10", "arms": ["once"], "wrong": 0}
+{"task": "main174b-11", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-11", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-12", "arms": ["random"], "wrong": 1}
+{"task": "main174b-12", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-12", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-12", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-12", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-12", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-12", "arms": ["once"], "wrong": 0}
+{"task": "main174b-13", "arms": ["random"], "wrong": 207}
+{"task": "main174b-13", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-13", "arms": ["million", "forget", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-13", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-13", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-13", "arms": ["once"], "wrong": 0}
+{"task": "main174b-14", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-14", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-15", "arms": ["random"], "wrong": 49}
+{"task": "main174b-15", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-15", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-15", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-15", "arms": ["given"], "wrong": 0}
+{"task": "main174b-15", "arms": ["once"], "wrong": 0}
+{"task": "main174b-16", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-16", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-17", "arms": ["random"], "wrong": 65535}
+{"task": "main174b-17", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-17", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-17", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-17", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-17", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-17", "arms": ["given"], "wrong": 0}
+{"task": "main174b-17", "arms": ["once"], "wrong": 0}
+{"task": "main174b-18", "arms": ["random"], "wrong": 1024}
+{"task": "main174b-18", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-18", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-18", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-18", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-18", "arms": ["learn", "mixed", "given", "once"], "wrong": 0}
+{"task": "main174b-19", "arms": ["random"], "wrong": 2097662}
+{"task": "main174b-19", "arms": ["edges"], "wrong": 2097152}
+{"task": "main174b-19", "arms": ["million", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-19", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-19", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-19", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-19", "arms": ["given"], "wrong": 0}
+{"task": "main174b-19", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-20", "arms": ["random"], "wrong": 1}
+{"task": "main174b-20", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-20", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-20", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-20", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-20", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-20", "arms": ["given"], "wrong": 0}
+{"task": "main174b-20", "arms": ["once"], "wrong": 0}
+{"task": "main174b-21", "arms": ["random"], "wrong": 1}
+{"task": "main174b-21", "arms": ["edges"], "wrong": 8388607}
+{"task": "main174b-21", "arms": ["million", "cornerproof"], "wrong": 0}
+{"task": "main174b-21", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-21", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-21", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-21", "arms": ["given"], "wrong": 0}
+{"task": "main174b-21", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-21", "arms": ["once"], "wrong": 0}
+{"task": "main174b-22", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-23", "arms": ["random"], "wrong": 32}
+{"task": "main174b-23", "arms": ["edges", "proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-23", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-23", "arms": ["given", "once"], "wrong": 0}
+{"task": "main174b-24", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-24", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-24", "arms": ["once"], "wrong": 0}
+{"task": "main174b-25", "arms": ["random"], "wrong": 1}
+{"task": "main174b-25", "arms": ["edges", "million", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-25", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-25", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-25", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-26", "arms": ["random"], "wrong": 217}
+{"task": "main174b-26", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-26", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-26", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-26", "arms": ["learn", "mixed", "once"], "wrong": 0}
+{"task": "main174b-26", "arms": ["given"], "wrong": 0}
+{"task": "main174b-27", "arms": ["random"], "wrong": 0}
+{"task": "main174b-27", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-27", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-27", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-27", "arms": ["once"], "wrong": 0}
+{"task": "main174b-28", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-29", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-30", "arms": ["random"], "wrong": 1}
+{"task": "main174b-30", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-30", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-30", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-30", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-30", "arms": ["once"], "wrong": 0}
+{"task": "main174b-31", "arms": ["random"], "wrong": 199}
+{"task": "main174b-31", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-31", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-31", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-31", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-31", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-31", "arms": ["given"], "wrong": 0}
+{"task": "main174b-31", "arms": ["once"], "wrong": 0}
+{"task": "main174b-32", "arms": ["random"], "wrong": 43965}
+{"task": "main174b-32", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-32", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-32", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-32", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-32", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-32", "arms": ["given"], "wrong": 0}
+{"task": "main174b-32", "arms": ["once"], "wrong": 0}
+{"task": "main174b-33", "arms": ["random"], "wrong": 2}
+{"task": "main174b-33", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-33", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-33", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-33", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-33", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-33", "arms": ["once"], "wrong": 0}
+{"task": "main174b-34", "arms": ["random"], "wrong": 510}
+{"task": "main174b-34", "arms": ["edges", "million", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-34", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-35", "arms": ["random"], "wrong": 3}
+{"task": "main174b-35", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-35", "arms": ["million", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-35", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-35", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-35", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-35", "arms": ["given"], "wrong": 0}
+{"task": "main174b-36", "arms": ["random"], "wrong": 31872}
+{"task": "main174b-36", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-36", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-36", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-36", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-36", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-36", "arms": ["once"], "wrong": 0}
+{"task": "main174b-37", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-37", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-38", "arms": ["random"], "wrong": 128}
+{"task": "main174b-38", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-38", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-38", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-38", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-38", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-38", "arms": ["once"], "wrong": 0}
+{"task": "main174b-39", "arms": ["random"], "wrong": 1}
+{"task": "main174b-39", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-39", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-39", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-39", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-39", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-39", "arms": ["given"], "wrong": 0}
+{"task": "main174b-39", "arms": ["once"], "wrong": 0}
+{"task": "main174b-40", "arms": ["random"], "wrong": 0}
+{"task": "main174b-40", "arms": ["edges", "once"], "wrong": 0}
+{"task": "main174b-40", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-40", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-41", "arms": ["random"], "wrong": 2097151}
+{"task": "main174b-41", "arms": ["edges", "given"], "wrong": 0}
+{"task": "main174b-41", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-41", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-41", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-41", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-41", "arms": ["once"], "wrong": 0}
+{"task": "main174b-42", "arms": ["random"], "wrong": 1}
+{"task": "main174b-42", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-42", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-42", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-42", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-42", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-42", "arms": ["given"], "wrong": 0}
+{"task": "main174b-42", "arms": ["once"], "wrong": 0}
+{"task": "main174b-43", "arms": ["random", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-43", "arms": ["edges", "once"], "wrong": 0}
+{"task": "main174b-43", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-44", "arms": ["random"], "wrong": 0}
+{"task": "main174b-44", "arms": ["edges", "once"], "wrong": 0}
+{"task": "main174b-44", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-44", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-45", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-45", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-45", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-46", "arms": ["random"], "wrong": 1}
+{"task": "main174b-46", "arms": ["edges", "forget"], "wrong": 0}
+{"task": "main174b-46", "arms": ["million", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-46", "arms": ["proof", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-47", "arms": ["random"], "wrong": 197}
+{"task": "main174b-47", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-47", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-47", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-47", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-47", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-47", "arms": ["given"], "wrong": 0}
+{"task": "main174b-47", "arms": ["once"], "wrong": 0}
+{"task": "main174b-48", "arms": ["random"], "wrong": 145}
+{"task": "main174b-48", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-48", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-48", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-48", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-48", "arms": ["once"], "wrong": 0}
+{"task": "main174b-49", "arms": ["random"], "wrong": 1}
+{"task": "main174b-49", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-49", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-49", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-49", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-49", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-49", "arms": ["once"], "wrong": 0}
+{"task": "main174b-50", "arms": ["random"], "wrong": 173}
+{"task": "main174b-50", "arms": ["edges"], "wrong": 111}
+{"task": "main174b-50", "arms": ["million"], "wrong": 142}
+{"task": "main174b-50", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-50", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-50", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-50", "arms": ["given"], "wrong": 0}
+{"task": "main174b-50", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-50", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-50", "arms": ["once"], "wrong": 0}
+{"task": "main174b-51", "arms": ["random"], "wrong": 10240}
+{"task": "main174b-51", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-51", "arms": ["million", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-51", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-52", "arms": ["random"], "wrong": 127}
+{"task": "main174b-52", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-52", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-52", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-52", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-52", "arms": ["given"], "wrong": 0}
+{"task": "main174b-52", "arms": ["once"], "wrong": 0}
+{"task": "main174b-53", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-53", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-54", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-54", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-55", "arms": ["random"], "wrong": 43531}
+{"task": "main174b-55", "arms": ["edges"], "wrong": 32}
+{"task": "main174b-55", "arms": ["million"], "wrong": 32}
+{"task": "main174b-55", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-55", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-55", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-55", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-55", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-55", "arms": ["once"], "wrong": 0}
+{"task": "main174b-56", "arms": ["random"], "wrong": 2097152}
+{"task": "main174b-56", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-56", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-56", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-56", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-56", "arms": ["learn", "mixed", "once"], "wrong": 0}
+{"task": "main174b-57", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-57", "arms": ["once"], "wrong": 0}
+{"task": "main174b-58", "arms": ["random"], "wrong": 0}
+{"task": "main174b-58", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-58", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-58", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-58", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-58", "arms": ["given"], "wrong": 0}
+{"task": "main174b-58", "arms": ["once"], "wrong": 0}
+{"task": "main174b-59", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-60", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-61", "arms": ["random", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-61", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-62", "arms": ["random"], "wrong": 14665511}
+{"task": "main174b-62", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-62", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-62", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-62", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-62", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-62", "arms": ["once"], "wrong": 0}
+{"task": "main174b-63", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-63", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-64", "arms": ["random"], "wrong": 8}
+{"task": "main174b-64", "arms": ["edges"], "wrong": 8}
+{"task": "main174b-64", "arms": ["million"], "wrong": 8}
+{"task": "main174b-64", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-64", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-64", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-64", "arms": ["given"], "wrong": 0}
+{"task": "main174b-64", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-64", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-64", "arms": ["once"], "wrong": 0}
+{"task": "main174b-65", "arms": ["random"], "wrong": 11394}
+{"task": "main174b-65", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-65", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-65", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-65", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-65", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-65", "arms": ["once"], "wrong": 0}
+{"task": "main174b-66", "arms": ["random"], "wrong": 31619}
+{"task": "main174b-66", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-66", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-66", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-66", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-66", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-66", "arms": ["given"], "wrong": 0}
+{"task": "main174b-66", "arms": ["once"], "wrong": 0}
+{"task": "main174b-67", "arms": ["random"], "wrong": 1}
+{"task": "main174b-67", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-67", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-67", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-67", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-67", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-67", "arms": ["given"], "wrong": 0}
+{"task": "main174b-67", "arms": ["once"], "wrong": 0}
+{"task": "main174b-68", "arms": ["random"], "wrong": 3}
+{"task": "main174b-68", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-68", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-68", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-68", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-68", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-68", "arms": ["given"], "wrong": 0}
+{"task": "main174b-68", "arms": ["once"], "wrong": 0}
+{"task": "main174b-69", "arms": ["random"], "wrong": 1}
+{"task": "main174b-69", "arms": ["edges", "million", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-69", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-69", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-70", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-71", "arms": ["random"], "wrong": 1}
+{"task": "main174b-71", "arms": ["edges", "million", "learn", "mixed", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-71", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-71", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-71", "arms": ["given"], "wrong": 0}
+{"task": "main174b-72", "arms": ["random"], "wrong": 2097152}
+{"task": "main174b-72", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-72", "arms": ["million", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-72", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-72", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-72", "arms": ["once"], "wrong": 0}
+{"task": "main174b-73", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-73", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-74", "arms": ["random"], "wrong": 2097152}
+{"task": "main174b-74", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-74", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-74", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-74", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-74", "arms": ["once"], "wrong": 0}
+{"task": "main174b-75", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-75", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-76", "arms": ["random"], "wrong": 1}
+{"task": "main174b-76", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-76", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-76", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-76", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-76", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-76", "arms": ["once"], "wrong": 0}
+{"task": "main174b-77", "arms": ["random"], "wrong": 1}
+{"task": "main174b-77", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-77", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-77", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-77", "arms": ["learn", "mixed", "given", "once"], "wrong": 0}
+{"task": "main174b-78", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-78", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-78", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-79", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-79", "arms": ["million", "proof", "forget", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-79", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-79", "arms": ["once"], "wrong": 0}
+{"task": "main174b-80", "arms": ["random"], "wrong": 7764}
+{"task": "main174b-80", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-80", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-80", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-80", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-80", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-80", "arms": ["once"], "wrong": 0}
+{"task": "main174b-81", "arms": ["random"], "wrong": 127}
+{"task": "main174b-81", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-81", "arms": ["million", "proof", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-81", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-81", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-81", "arms": ["given"], "wrong": 0}
+{"task": "main174b-81", "arms": ["once"], "wrong": 0}
+{"task": "main174b-82", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-82", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-83", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-83", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-84", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-85", "arms": ["random"], "wrong": 2984}
+{"task": "main174b-85", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-85", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-85", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-85", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-85", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-85", "arms": ["given"], "wrong": 0}
+{"task": "main174b-85", "arms": ["once"], "wrong": 0}
+{"task": "main174b-86", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-86", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-87", "arms": ["random"], "wrong": 56064}
+{"task": "main174b-87", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-87", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-87", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-87", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-87", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-87", "arms": ["once"], "wrong": 0}
+{"task": "main174b-88", "arms": ["random"], "wrong": 14330}
+{"task": "main174b-88", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-88", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-88", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-88", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-88", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-88", "arms": ["given"], "wrong": 0}
+{"task": "main174b-88", "arms": ["once"], "wrong": 0}
+{"task": "main174b-89", "arms": ["random"], "wrong": 128}
+{"task": "main174b-89", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-89", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-89", "arms": ["once"], "wrong": 0}
+{"task": "main174b-90", "arms": ["random"], "wrong": 1}
+{"task": "main174b-90", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-90", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-90", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-90", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-90", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-90", "arms": ["given"], "wrong": 0}
+{"task": "main174b-90", "arms": ["once"], "wrong": 0}
+{"task": "main174b-91", "arms": ["random", "proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-91", "arms": ["edges", "million", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-91", "arms": ["given"], "wrong": 0}
+{"task": "main174b-92", "arms": ["random"], "wrong": 8388606}
+{"task": "main174b-92", "arms": ["edges", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-92", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-92", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-92", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-92", "arms": ["once"], "wrong": 0}
+{"task": "main174b-93", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-93", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-94", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-94", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-94", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-95", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-95", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-96", "arms": ["random", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-96", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-96", "arms": ["million", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-96", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-97", "arms": ["random"], "wrong": 3}
+{"task": "main174b-97", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-97", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-97", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-97", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-97", "arms": ["given", "once"], "wrong": 0}
+{"task": "main174b-98", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-98", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-99", "arms": ["random"], "wrong": 4194302}
+{"task": "main174b-99", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-99", "arms": ["million", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-99", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-99", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-99", "arms": ["once"], "wrong": 0}
+{"task": "main174b-100", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-100", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-101", "arms": ["random"], "wrong": 33990}
+{"task": "main174b-101", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-101", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-101", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-101", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-101", "arms": ["once"], "wrong": 0}
+{"task": "main174b-102", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-102", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-102", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-102", "arms": ["once"], "wrong": 0}
+{"task": "main174b-103", "arms": ["random"], "wrong": 96768}
+{"task": "main174b-103", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-103", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-103", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-103", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-103", "arms": ["given"], "wrong": 0}
+{"task": "main174b-103", "arms": ["once"], "wrong": 0}
+{"task": "main174b-104", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-104", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-105", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-105", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-106", "arms": ["random", "forget"], "wrong": 0}
+{"task": "main174b-106", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-106", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-106", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-106", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-106", "arms": ["given"], "wrong": 0}
+{"task": "main174b-106", "arms": ["once"], "wrong": 0}
+{"task": "main174b-107", "arms": ["random"], "wrong": 25856}
+{"task": "main174b-107", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-107", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-107", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-107", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-107", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-107", "arms": ["once"], "wrong": 0}
+{"task": "main174b-108", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-108", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-109", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-109", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-110", "arms": ["random"], "wrong": 1}
+{"task": "main174b-110", "arms": ["edges", "once"], "wrong": 0}
+{"task": "main174b-110", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-110", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-110", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-110", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-111", "arms": ["random"], "wrong": 4479}
+{"task": "main174b-111", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-111", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-111", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-111", "arms": ["once"], "wrong": 0}
+{"task": "main174b-112", "arms": ["random"], "wrong": 2}
+{"task": "main174b-112", "arms": ["edges", "million"], "wrong": 1}
+{"task": "main174b-112", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-112", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-112", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-112", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-112", "arms": ["once"], "wrong": 0}
+{"task": "main174b-113", "arms": ["random"], "wrong": 33}
+{"task": "main174b-113", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-113", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-113", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-113", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-113", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-113", "arms": ["given"], "wrong": 0}
+{"task": "main174b-113", "arms": ["once"], "wrong": 0}
+{"task": "main174b-114", "arms": ["random"], "wrong": 29696}
+{"task": "main174b-114", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-114", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-114", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-114", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-114", "arms": ["once"], "wrong": 0}
+{"task": "main174b-115", "arms": ["random", "edges"], "wrong": 51396}
+{"task": "main174b-115", "arms": ["million", "proof", "cornerproof"], "wrong": 0}
+{"task": "main174b-115", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-115", "arms": ["learn", "mixed", "given", "corner"], "wrong": 0}
+{"task": "main174b-115", "arms": ["once"], "wrong": 0}
+{"task": "main174b-116", "arms": ["random"], "wrong": 1048576}
+{"task": "main174b-116", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-116", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-116", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-116", "arms": ["once"], "wrong": 0}
+{"task": "main174b-117", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-117", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-118", "arms": ["random"], "wrong": 1}
+{"task": "main174b-118", "arms": ["edges", "million", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-118", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-119", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-119", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-120", "arms": ["random"], "wrong": 0}
+{"task": "main174b-120", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-120", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-120", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-120", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-120", "arms": ["once"], "wrong": 0}
+{"task": "main174b-121", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-121", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-122", "arms": ["random"], "wrong": 262143}
+{"task": "main174b-122", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-122", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-122", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-122", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-122", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-122", "arms": ["given"], "wrong": 0}
+{"task": "main174b-122", "arms": ["once"], "wrong": 0}
+{"task": "main174b-123", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-123", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-124", "arms": ["random"], "wrong": 58}
+{"task": "main174b-124", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-124", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-124", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-124", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-124", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-124", "arms": ["given"], "wrong": 0}
+{"task": "main174b-124", "arms": ["once"], "wrong": 0}
+{"task": "main174b-125", "arms": ["random"], "wrong": 32616}
+{"task": "main174b-125", "arms": ["edges"], "wrong": 4}
+{"task": "main174b-125", "arms": ["million"], "wrong": 4}
+{"task": "main174b-125", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-125", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-125", "arms": ["learn"], "wrong": 0}
+{"task": "main174b-125", "arms": ["mixed"], "wrong": 0}
+{"task": "main174b-125", "arms": ["given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-125", "arms": ["once"], "wrong": 0}
+{"task": "main174b-126", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-126", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-126", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-126", "arms": ["once"], "wrong": 0}
+{"task": "main174b-127", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-128", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-129", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-129", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-130", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-130", "arms": ["million"], "wrong": 0}
+{"task": "main174b-130", "arms": ["proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-130", "arms": ["once"], "wrong": 0}
+{"task": "main174b-131", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-131", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-132", "arms": ["random"], "wrong": 1}
+{"task": "main174b-132", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-132", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-132", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-132", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-132", "arms": ["given"], "wrong": 0}
+{"task": "main174b-132", "arms": ["once"], "wrong": 0}
+{"task": "main174b-133", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-133", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-134", "arms": ["random"], "wrong": 1024}
+{"task": "main174b-134", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-134", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-134", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-134", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-134", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-134", "arms": ["given"], "wrong": 0}
+{"task": "main174b-134", "arms": ["once"], "wrong": 0}
+{"task": "main174b-135", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-135", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-136", "arms": ["random"], "wrong": 512}
+{"task": "main174b-136", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-136", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-136", "arms": ["forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-136", "arms": ["once"], "wrong": 0}
+{"task": "main174b-137", "arms": ["random"], "wrong": 55676}
+{"task": "main174b-137", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-137", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-137", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-137", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-137", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-137", "arms": ["given"], "wrong": 0}
+{"task": "main174b-137", "arms": ["once"], "wrong": 0}
+{"task": "main174b-138", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-139", "arms": ["random"], "wrong": 2}
+{"task": "main174b-139", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-139", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-139", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-139", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-139", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-139", "arms": ["given"], "wrong": 0}
+{"task": "main174b-139", "arms": ["once"], "wrong": 0}
+{"task": "main174b-140", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-140", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-141", "arms": ["random"], "wrong": 2048}
+{"task": "main174b-141", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-141", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-141", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-141", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-141", "arms": ["given"], "wrong": 0}
+{"task": "main174b-141", "arms": ["once"], "wrong": 0}
+{"task": "main174b-142", "arms": ["random"], "wrong": 31149}
+{"task": "main174b-142", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-142", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-142", "arms": ["forget", "learn", "mixed", "once"], "wrong": 0}
+{"task": "main174b-143", "arms": ["random"], "wrong": 1}
+{"task": "main174b-143", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-143", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-143", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-143", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-143", "arms": ["once"], "wrong": 0}
+{"task": "main174b-144", "arms": ["random"], "wrong": 78}
+{"task": "main174b-144", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-144", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-144", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-144", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-144", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-144", "arms": ["given", "once"], "wrong": 0}
+{"task": "main174b-145", "arms": ["random", "once"], "wrong": 0}
+{"task": "main174b-145", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-145", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-146", "arms": ["random", "proof", "forget", "learn", "mixed", "once"], "wrong": 0}
+{"task": "main174b-146", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-147", "arms": ["random", "proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-147", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-147", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-147", "arms": ["once"], "wrong": 0}
+{"task": "main174b-148", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-148", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-149", "arms": ["random", "edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-149", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-149", "arms": ["once"], "wrong": 0}
+{"task": "main174b-150", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-150", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-150", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-150", "arms": ["forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-151", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-151", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-152", "arms": ["random"], "wrong": 2}
+{"task": "main174b-152", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-152", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-152", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-152", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-152", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-152", "arms": ["given"], "wrong": 0}
+{"task": "main174b-152", "arms": ["once"], "wrong": 0}
+{"task": "main174b-153", "arms": ["random"], "wrong": 62336}
+{"task": "main174b-153", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-153", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-153", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-153", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-153", "arms": ["given"], "wrong": 0}
+{"task": "main174b-153", "arms": ["once"], "wrong": 0}
+{"task": "main174b-154", "arms": ["random"], "wrong": 128}
+{"task": "main174b-154", "arms": ["edges", "million", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-154", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-154", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-154", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-155", "arms": ["random"], "wrong": 0}
+{"task": "main174b-155", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-155", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-155", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-155", "arms": ["once"], "wrong": 0}
+{"task": "main174b-156", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-156", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-157", "arms": ["random"], "wrong": 128}
+{"task": "main174b-157", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-157", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-157", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-157", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-157", "arms": ["given"], "wrong": 0}
+{"task": "main174b-157", "arms": ["once"], "wrong": 0}
+{"task": "main174b-158", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-158", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-159", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-159", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-160", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-160", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-161", "arms": ["random"], "wrong": 2}
+{"task": "main174b-161", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-161", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-161", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-161", "arms": ["forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-161", "arms": ["given"], "wrong": 0}
+{"task": "main174b-161", "arms": ["once"], "wrong": 0}
+{"task": "main174b-162", "arms": ["random"], "wrong": 161777}
+{"task": "main174b-162", "arms": ["edges"], "wrong": 262140}
+{"task": "main174b-162", "arms": ["million", "cornerproof"], "wrong": 0}
+{"task": "main174b-162", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-162", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-162", "arms": ["learn"], "wrong": 0}
+{"task": "main174b-162", "arms": ["mixed"], "wrong": 0}
+{"task": "main174b-162", "arms": ["given", "corner"], "wrong": 0}
+{"task": "main174b-162", "arms": ["once"], "wrong": 0}
+{"task": "main174b-163", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-163", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-163", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-163", "arms": ["once"], "wrong": 0}
+{"task": "main174b-164", "arms": ["random"], "wrong": 1}
+{"task": "main174b-164", "arms": ["edges", "million", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-164", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-164", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-165", "arms": ["random"], "wrong": 4}
+{"task": "main174b-165", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-165", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-165", "arms": ["forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-165", "arms": ["once"], "wrong": 0}
+{"task": "main174b-166", "arms": ["random"], "wrong": 4094}
+{"task": "main174b-166", "arms": ["edges"], "wrong": 256213}
+{"task": "main174b-166", "arms": ["million"], "wrong": 4073}
+{"task": "main174b-166", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-166", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-166", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-166", "arms": ["given"], "wrong": 0}
+{"task": "main174b-166", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-166", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-166", "arms": ["once"], "wrong": 0}
+{"task": "main174b-167", "arms": ["random"], "wrong": 262144}
+{"task": "main174b-167", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-167", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-167", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-167", "arms": ["forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-167", "arms": ["given"], "wrong": 0}
+{"task": "main174b-167", "arms": ["once"], "wrong": 0}
+{"task": "main174b-168", "arms": ["random"], "wrong": 13711}
+{"task": "main174b-168", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-168", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-168", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-168", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-168", "arms": ["once"], "wrong": 0}
+{"task": "main174b-169", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-169", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-170", "arms": ["random"], "wrong": 51200}
+{"task": "main174b-170", "arms": ["edges"], "wrong": 42}
+{"task": "main174b-170", "arms": ["million"], "wrong": 42}
+{"task": "main174b-170", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-170", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-170", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-170", "arms": ["given"], "wrong": 0}
+{"task": "main174b-170", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-170", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-170", "arms": ["once"], "wrong": 0}
+{"task": "main174b-171", "arms": ["random"], "wrong": 247}
+{"task": "main174b-171", "arms": ["edges"], "wrong": 1}
+{"task": "main174b-171", "arms": ["million"], "wrong": 1}
+{"task": "main174b-171", "arms": ["proof", "cornerproof"], "wrong": 0}
+{"task": "main174b-171", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-171", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-171", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-171", "arms": ["once"], "wrong": 0}
+{"task": "main174b-172", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-173", "arms": ["random"], "wrong": 8388630}
+{"task": "main174b-173", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-173", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-173", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-173", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-173", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-173", "arms": ["once"], "wrong": 0}
+{"task": "main174b-174", "arms": ["random"], "wrong": 1}
+{"task": "main174b-174", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-174", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-174", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-174", "arms": ["forget", "learn", "mixed", "once"], "wrong": 0}
+{"task": "main174b-174", "arms": ["given"], "wrong": 0}
+{"task": "main174b-175", "arms": ["random"], "wrong": 0}
+{"task": "main174b-175", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-175", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-175", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-175", "arms": ["once"], "wrong": 0}
+{"task": "main174b-176", "arms": ["random"], "wrong": 2058}
+{"task": "main174b-176", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-176", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-176", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-176", "arms": ["learn", "once"], "wrong": 0}
+{"task": "main174b-176", "arms": ["mixed"], "wrong": 0}
+{"task": "main174b-176", "arms": ["given"], "wrong": 0}
+{"task": "main174b-177", "arms": ["random"], "wrong": 0}
+{"task": "main174b-177", "arms": ["edges", "once"], "wrong": 0}
+{"task": "main174b-177", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-177", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-178", "arms": ["random"], "wrong": 524288}
+{"task": "main174b-178", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-178", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-178", "arms": ["once"], "wrong": 0}
+{"task": "main174b-179", "arms": ["random"], "wrong": 4213893}
+{"task": "main174b-179", "arms": ["edges"], "wrong": 8389592}
+{"task": "main174b-179", "arms": ["million"], "wrong": 1024}
+{"task": "main174b-179", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-179", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-179", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-179", "arms": ["given", "corner"], "wrong": 0}
+{"task": "main174b-179", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-179", "arms": ["once"], "wrong": 0}
+{"task": "main174b-180", "arms": ["random"], "wrong": 1}
+{"task": "main174b-180", "arms": ["edges", "million", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-180", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-181", "arms": ["random"], "wrong": 1}
+{"task": "main174b-181", "arms": ["edges"], "wrong": 1}
+{"task": "main174b-181", "arms": ["million"], "wrong": 1}
+{"task": "main174b-181", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-181", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-181", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-181", "arms": ["given"], "wrong": 0}
+{"task": "main174b-181", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-181", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-181", "arms": ["once"], "wrong": 0}
+{"task": "main174b-182", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-182", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-182", "arms": ["once"], "wrong": 0}
+{"task": "main174b-183", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-184", "arms": ["random"], "wrong": 1}
+{"task": "main174b-184", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-184", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-184", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-184", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-184", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-184", "arms": ["given"], "wrong": 0}
+{"task": "main174b-184", "arms": ["once"], "wrong": 0}
+{"task": "main174b-185", "arms": ["random"], "wrong": 29}
+{"task": "main174b-185", "arms": ["edges"], "wrong": 2490368}
+{"task": "main174b-185", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-185", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-185", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-185", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-185", "arms": ["once"], "wrong": 0}
+{"task": "main174b-186", "arms": ["random"], "wrong": 2}
+{"task": "main174b-186", "arms": ["edges", "million", "forget", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-186", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-186", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-186", "arms": ["once"], "wrong": 0}
+{"task": "main174b-187", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-187", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-187", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-188", "arms": ["random"], "wrong": 41924}
+{"task": "main174b-188", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-188", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-188", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-188", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-188", "arms": ["once"], "wrong": 0}
+{"task": "main174b-189", "arms": ["random"], "wrong": 1}
+{"task": "main174b-189", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-189", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-189", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-189", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-189", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-189", "arms": ["given"], "wrong": 0}
+{"task": "main174b-189", "arms": ["once"], "wrong": 0}
+{"task": "main174b-190", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-191", "arms": ["random"], "wrong": 1}
+{"task": "main174b-191", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-191", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-191", "arms": ["proof", "forget"], "wrong": 0}
+{"task": "main174b-191", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-191", "arms": ["given"], "wrong": 0}
+{"task": "main174b-191", "arms": ["once"], "wrong": 0}
+{"task": "main174b-192", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-192", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-193", "arms": ["random"], "wrong": 128}
+{"task": "main174b-193", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-193", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-193", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-193", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-193", "arms": ["given"], "wrong": 0}
+{"task": "main174b-193", "arms": ["once"], "wrong": 0}
+{"task": "main174b-194", "arms": ["random"], "wrong": 65535}
+{"task": "main174b-194", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-194", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-194", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-194", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-194", "arms": ["given"], "wrong": 0}
+{"task": "main174b-194", "arms": ["once"], "wrong": 0}
+{"task": "main174b-195", "arms": ["random"], "wrong": 75}
+{"task": "main174b-195", "arms": ["edges"], "wrong": 36}
+{"task": "main174b-195", "arms": ["million"], "wrong": 1}
+{"task": "main174b-195", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-195", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-195", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-195", "arms": ["given", "corner"], "wrong": 0}
+{"task": "main174b-195", "arms": ["cornerproof", "once"], "wrong": 0}
+{"task": "main174b-196", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-196", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-197", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-198", "arms": ["random"], "wrong": 0}
+{"task": "main174b-198", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-198", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-198", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-198", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-198", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-198", "arms": ["once"], "wrong": 0}
+{"task": "main174b-199", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-199", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-200", "arms": ["random"], "wrong": 1}
+{"task": "main174b-200", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-200", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-200", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-200", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-200", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-200", "arms": ["once"], "wrong": 0}
+{"task": "main174b-201", "arms": ["random", "edges", "million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-202", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-202", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-203", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-203", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-204", "arms": ["random"], "wrong": 1}
+{"task": "main174b-204", "arms": ["edges", "million", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-204", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-204", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-204", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-205", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-205", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-206", "arms": ["random"], "wrong": 1}
+{"task": "main174b-206", "arms": ["edges", "once"], "wrong": 0}
+{"task": "main174b-206", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-206", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-206", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-206", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-207", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-207", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-207", "arms": ["once"], "wrong": 0}
+{"task": "main174b-208", "arms": ["random"], "wrong": 38322}
+{"task": "main174b-208", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-208", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-208", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-208", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-208", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-208", "arms": ["given"], "wrong": 0}
+{"task": "main174b-208", "arms": ["once"], "wrong": 0}
+{"task": "main174b-209", "arms": ["random"], "wrong": 173}
+{"task": "main174b-209", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-209", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-209", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-209", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-209", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-209", "arms": ["once"], "wrong": 0}
+{"task": "main174b-210", "arms": ["random"], "wrong": 92}
+{"task": "main174b-210", "arms": ["edges", "million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-210", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-210", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-210", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-210", "arms": ["once"], "wrong": 0}
+{"task": "main174b-211", "arms": ["random", "given"], "wrong": 0}
+{"task": "main174b-211", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-211", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-211", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-211", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-211", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-211", "arms": ["once"], "wrong": 0}
+{"task": "main174b-212", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-212", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-213", "arms": ["random"], "wrong": 240}
+{"task": "main174b-213", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-213", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-213", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-213", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-213", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-213", "arms": ["given"], "wrong": 0}
+{"task": "main174b-213", "arms": ["once"], "wrong": 0}
+{"task": "main174b-214", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-214", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-214", "arms": ["once"], "wrong": 0}
+{"task": "main174b-215", "arms": ["random"], "wrong": 0}
+{"task": "main174b-215", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-215", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-215", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-215", "arms": ["forget", "once"], "wrong": 0}
+{"task": "main174b-215", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-216", "arms": ["random"], "wrong": 1}
+{"task": "main174b-216", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-216", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-216", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-216", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-216", "arms": ["given"], "wrong": 0}
+{"task": "main174b-216", "arms": ["once"], "wrong": 0}
+{"task": "main174b-217", "arms": ["random"], "wrong": 4225975}
+{"task": "main174b-217", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-217", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-217", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-217", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-217", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-217", "arms": ["once"], "wrong": 0}
+{"task": "main174b-218", "arms": ["random"], "wrong": 2}
+{"task": "main174b-218", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-218", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-218", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-218", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-218", "arms": ["learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-218", "arms": ["once"], "wrong": 0}
+{"task": "main174b-219", "arms": ["random"], "wrong": 1}
+{"task": "main174b-219", "arms": ["edges", "million", "forget", "learn", "mixed", "given", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-219", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-220", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-220", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-220", "arms": ["once"], "wrong": 0}
+{"task": "main174b-221", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-221", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-222", "arms": ["random"], "wrong": 272}
+{"task": "main174b-222", "arms": ["edges", "once"], "wrong": 0}
+{"task": "main174b-222", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-222", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-222", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-222", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-223", "arms": ["random"], "wrong": 1}
+{"task": "main174b-223", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-223", "arms": ["million", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-223", "arms": ["proof", "forget", "learn", "mixed"], "wrong": 0}
+{"task": "main174b-223", "arms": ["once"], "wrong": 0}
+{"task": "main174b-224", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-224", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-225", "arms": ["random", "edges", "million", "corner", "cornerproof", "once"], "wrong": 0}
+{"task": "main174b-225", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-225", "arms": ["forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-226", "arms": ["random"], "wrong": 14315}
+{"task": "main174b-226", "arms": ["edges"], "wrong": 375}
+{"task": "main174b-226", "arms": ["million"], "wrong": 375}
+{"task": "main174b-226", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-226", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-226", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-226", "arms": ["given"], "wrong": 0}
+{"task": "main174b-226", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-226", "arms": ["cornerproof"], "wrong": 0}
+{"task": "main174b-226", "arms": ["once"], "wrong": 0}
+{"task": "main174b-227", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-227", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-228", "arms": ["random"], "wrong": 36468}
+{"task": "main174b-228", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-228", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-228", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-228", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-228", "arms": ["given"], "wrong": 0}
+{"task": "main174b-228", "arms": ["once"], "wrong": 0}
+{"task": "main174b-229", "arms": ["random"], "wrong": 0}
+{"task": "main174b-229", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-229", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-229", "arms": ["proof", "forget", "learn", "mixed", "given"], "wrong": 0}
+{"task": "main174b-229", "arms": ["once"], "wrong": 0}
+{"task": "main174b-230", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-230", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-231", "arms": ["random", "edges"], "wrong": 0}
+{"task": "main174b-231", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-231", "arms": ["once"], "wrong": 0}
+{"task": "main174b-232", "arms": ["random"], "wrong": 8}
+{"task": "main174b-232", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-232", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-232", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-232", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-232", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-232", "arms": ["given"], "wrong": 0}
+{"task": "main174b-232", "arms": ["once"], "wrong": 0}
+{"task": "main174b-233", "arms": ["random"], "wrong": 1}
+{"task": "main174b-233", "arms": ["edges", "million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-233", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-233", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-233", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-233", "arms": ["given"], "wrong": 0}
+{"task": "main174b-233", "arms": ["once"], "wrong": 0}
+{"task": "main174b-234", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-234", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-235", "arms": ["random"], "wrong": 2}
+{"task": "main174b-235", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-235", "arms": ["million", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-235", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-235", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-235", "arms": ["learn", "mixed"], "wrong": 0}
+{"task": "main174b-235", "arms": ["given"], "wrong": 0}
+{"task": "main174b-235", "arms": ["once"], "wrong": 0}
+{"task": "main174b-236", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-236", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-237", "arms": ["random", "edges", "once"], "wrong": 0}
+{"task": "main174b-237", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-238", "arms": ["random", "once"], "wrong": 0}
+{"task": "main174b-238", "arms": ["edges"], "wrong": 0}
+{"task": "main174b-238", "arms": ["million", "proof", "forget", "learn", "mixed", "given", "corner", "cornerproof"], "wrong": 0}
+{"task": "main174b-239", "arms": ["random"], "wrong": 6291688}
+{"task": "main174b-239", "arms": ["edges"], "wrong": 6291453}
+{"task": "main174b-239", "arms": ["million", "cornerproof"], "wrong": 0}
+{"task": "main174b-239", "arms": ["proof"], "wrong": 0}
+{"task": "main174b-239", "arms": ["forget"], "wrong": 0}
+{"task": "main174b-239", "arms": ["learn"], "wrong": 0}
+{"task": "main174b-239", "arms": ["mixed"], "wrong": 0}
+{"task": "main174b-239", "arms": ["given"], "wrong": 0}
+{"task": "main174b-239", "arms": ["corner"], "wrong": 0}
+{"task": "main174b-239", "arms": ["once"], "wrong": 0}

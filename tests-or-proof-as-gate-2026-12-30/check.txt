@@ -1,0 +1,22 @@
+as locked before the run: PLAN.md 
+one line altered: core.py (the private path of our copy of z3)
+as locked before the run: engine.c 
+not here: engine.so (built from engine.c)
+as locked before the run: run.py 
+as locked before the run: count.py 
+as locked before the run: test_core.py 
+raw rows as written down before any score was read: 2640 rows 
+wrong inputs found by two different programs are equal for 1440 of 2640 end programs; the others were checked by the second one only 
+no proven program is wrong on any input: 1920 end programs 
+first count gives result.txt again 
+second count gives its text again 
+both counts agree on tests 3 to 8 
+test 1: wrong end results, edges 18 against corner 0 of 240, p 7.6e-06 SUPPORTED
+test 2: wrong end results, million 12 against corner 0 of 240, p 0.00049 SUPPORTED
+test 3: score, corner - million +2.88 (+0.68 to +5.07) SUPPORTED
+test 4: score, learn - proof +13.76 (+10.11 to +17.41) SUPPORTED
+test 5: score, learn - forget +3.38 (+1.89 to +4.86) SUPPORTED
+test 6: score averaged over generations, given - mixed +2.31 (+1.34 to +3.28) SUPPORTED
+test 7: score, learn - once -1.05 (-1.89 to -0.21) CONTRADICTED
+test 8: score, corner - cornerproof +1.01 (+0.03 to +2.00) SUPPORTED
+everything agrees

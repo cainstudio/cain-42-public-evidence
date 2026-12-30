@@ -98,6 +98,15 @@
      "in_registry": false
     },
     {
+     "question": "Do five generations beat one long run with the same search, proofs and learning?",
+     "outcome": "CONTRADICTED",
+     "result": "-1.05 (-1.89 to -0.21)",
+     "size": "240 tasks",
+     "exploratory": false,
+     "package": "tests-or-proof-as-gate-2026-12-30",
+     "note": null
+    },
+    {
      "question": "Is each of two generations better than its parent?",
      "outcome": "SUPPORTED",
      "result": "+0.081, then +0.180, 4 of 4 chains",
@@ -525,6 +534,15 @@
    "all_rows_of_category": "transfer",
    "evidence": [
     {
+     "question": "Do counterexamples of other tasks help more than other random inputs?",
+     "outcome": "SUPPORTED",
+     "result": "+2.31 (+1.34 to +3.28); not better than textbook corner values",
+     "size": "240 tasks",
+     "exploratory": false,
+     "package": "tests-or-proof-as-gate-2026-12-30",
+     "note": null
+    },
+    {
      "question": "Does a mixture learned on older data sets beat simple mixtures on new real records?",
      "outcome": "DESCRIPTIVE",
      "result": "+1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set",
@@ -558,6 +576,15 @@
      "size": "7 data sets",
      "exploratory": true,
      "package": "experience-on-real-series-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does a record from another world help against knowing only the average tool?",
+     "outcome": "CONTRADICTED",
+     "result": "-8.0 (-10.2 to -5.7); planned as average minus foreign, +8.0",
+     "size": "300 worlds",
+     "exploratory": false,
+     "package": "experience-on-long-missions-2026-12-30",
      "note": null
     },
     {
@@ -868,6 +895,15 @@
      "size": "20,000 simulated missions",
      "exploratory": false,
      "package": "missions-that-survive-crashes-2026-12-29",
+     "note": null
+    },
+    {
+     "question": "Does a record of five generations of missions beat the record of one?",
+     "outcome": "SUPPORTED",
+     "result": "+8.7 (+6.4 to +10.9) points of score",
+     "size": "300 worlds, 12,000 simulated missions",
+     "exploratory": false,
+     "package": "experience-on-long-missions-2026-12-30",
      "note": null
     }
    ]

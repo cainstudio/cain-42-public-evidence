@@ -182,6 +182,127 @@
    "outside_replications": 0
   },
   {
+   "folder": "tests-or-proof-as-gate-2026-12-30",
+   "id": "tests-or-proof-as-gate-2026-12-30",
+   "initiative": "Directives 174 and 177",
+   "title": "Tests or proof as the gate for changes that build on each other",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Wrong end results of 240: 129 with random tests, 18 with corner values, 12 with a million inputs more, 0 with proof. Keeping counterexamples helped (+13.76) and so did handing them on (+3.38). Five generations were slightly worse than one long run with the same means: -1.05 (-1.89 to -0.21). Known methods, made-up tasks, planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py",
+    "python3 run.py lines NEW",
+    "python3 run.py truth NEW 0 1"
+   ],
+   "limitations": [
+    "Known methods; the search never changes.",
+    "Made-up short programs without loops or memory; proof is cheap there.",
+    "The gain from counterexamples depends on the limit of four proofs per generation.",
+    "Sizes were chosen after pilots on other tasks; the plan was not public before the run.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Five generations were slightly worse than one long run with the same search, proofs and learning.",
+    "Corner values and kept counterexamples replace each other: together 12.7 points less than the sum.",
+    "Counterexamples of other tasks were no better than textbook corner values.",
+    "A million more random inputs still let 12 of 240 wrong programs through.",
+    "A first run was withdrawn after a mistake of its author; its rows were not used."
+   ],
+   "related": [
+    "passed-tests-not-proof-2026-12-30",
+    "five-generations-2026-12-30",
+    "packing-proofs-lean-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "gate-corner-values-against-proof",
+     "category": "verification",
+     "question": "Are end results wrong more often when well-chosen tests decide instead of a proof?",
+     "outcome": "SUPPORTED",
+     "result": "18 of 240 against 0, p = 0.000008",
+     "file": "truth.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "gate-million-inputs-against-proof",
+     "category": "verification",
+     "question": "And when a million random inputs are tried in addition?",
+     "outcome": "SUPPORTED",
+     "result": "12 of 240 against 0, p = 0.0005",
+     "file": "truth.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "gate-score-corner-against-million",
+     "category": "verification",
+     "question": "Does the proof gate save more when a wrong program counts 0?",
+     "outcome": "SUPPORTED",
+     "result": "+2.88 (+0.68 to +5.07); without that rule the savings are the same",
+     "file": "lines.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "counterexamples-kept-against-thrown-away",
+     "category": "benchmark",
+     "question": "Does keeping counterexamples help?",
+     "outcome": "SUPPORTED",
+     "result": "+13.76 (+10.11 to +17.41)",
+     "file": "lines.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "counterexamples-handed-on",
+     "category": "benchmark",
+     "question": "Does handing counterexamples on to the next generation help?",
+     "outcome": "SUPPORTED",
+     "result": "+3.38 (+1.89 to +4.86)",
+     "file": "lines.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "counterexamples-of-other-tasks",
+     "category": "transfer",
+     "question": "Do counterexamples of other tasks help more than other random inputs?",
+     "outcome": "SUPPORTED",
+     "result": "+2.31 (+1.34 to +3.28); not better than textbook corner values",
+     "file": "lines.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "five-generations-against-one-long-run-programs",
+     "category": "generations",
+     "question": "Do five generations beat one long run with the same search, proofs and learning?",
+     "outcome": "CONTRADICTED",
+     "result": "-1.05 (-1.89 to -0.21)",
+     "file": "lines.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "counterexamples-beside-corner-values",
+     "category": "benchmark",
+     "question": "Do counterexamples still help beside textbook corner values?",
+     "outcome": "SUPPORTED",
+     "result": "+1.01 (+0.03 to +2.00), only just",
+     "file": "lines.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "corner-values-with-counterexamples-interaction",
+     "category": "benchmark",
+     "question": "Do corner values and kept counterexamples give more together than their sum?",
+     "outcome": "DESCRIPTIVE",
+     "result": "no, 12.7 points less (9.2 to 16.3)",
+     "file": "lines.jsonl.gz",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "30281b7e0b9961ab40719481f5ca758b0b0501c9d391516e9fcc029afebb5abc",
+   "outside_replications": 0
+  },
+  {
    "folder": "short-rule-on-unseen-kinds-2026-12-30",
    "id": "short-rule-on-unseen-kinds-2026-12-30",
    "initiative": "Directive 147",
@@ -1427,6 +1548,97 @@
     }
    ],
    "manifest_sha256": "ee99f15c4575e95f20ceb5378549c261f3afadfc05bb6db3d3d2ff5b80e4410e",
+   "outside_replications": 0
+  },
+  {
+   "folder": "experience-on-long-missions-2026-12-30",
+   "id": "experience-on-long-missions-2026-12-30",
+   "initiative": "Directives 178 and 179",
+   "title": "Does handed-on experience make long missions go better?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Yes, in this simulation: score 68.4 with the record of five generations against 59.8 with one generation, +8.7 (6.4 to 10.9). A record from another world did harm. Five generations are here the same as one long record; the rule for learning never changes. 300 worlds, planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py",
+    "python3 run.py main NEW.jsonl 300 main178"
+   ],
+   "limitations": [
+    "Faults and tools are invented by us; the learned record assumes the right kind of delay.",
+    "Five generations are here the same as one long record of 200 missions; first order only.",
+    "Habits that change, tools that lie, damaged records and real software were not tested.",
+    "The development worlds had shown the direction before the lock; the plan was not public before the run.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "A record from another world did harm, and more of it did more harm.",
+    "Most of the gain came in the second generation; after five about one point was left to the upper limit.",
+    "With little or foreign experience the agent was too sure of itself: repeats were dangerous 4.5% and 7.1% of the time, against limits of 1% and 0.6%."
+   ],
+   "related": [
+    "missions-that-survive-crashes-2026-12-29",
+    "longer-missions-2026-12-30",
+    "carried-library-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "experience-five-generations-against-one",
+     "category": "benchmark",
+     "question": "Does a record of five generations of missions beat the record of one?",
+     "outcome": "SUPPORTED",
+     "result": "+8.7 (+6.4 to +10.9) points of score",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "experience-against-average-tool",
+     "category": "benchmark",
+     "question": "Does a record per tool beat knowing only the average tool?",
+     "outcome": "SUPPORTED",
+     "result": "+12.4 (+10.0 to +14.8)",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "experience-against-fixed-wait",
+     "category": "benchmark",
+     "question": "Does a record per tool beat one fixed waiting time?",
+     "outcome": "SUPPORTED",
+     "result": "+12.1 (+9.9 to +14.2)",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "experience-against-lump",
+     "category": "benchmark",
+     "question": "Does a record per tool beat a record not separated by tool?",
+     "outcome": "SUPPORTED",
+     "result": "+14.8 (+12.3 to +17.4)",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "experience-from-another-world",
+     "category": "transfer",
+     "question": "Does a record from another world help against knowing only the average tool?",
+     "outcome": "CONTRADICTED",
+     "result": "-8.0 (-10.2 to -5.7); planned as average minus foreign, +8.0",
+     "file": "main.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "experience-foretelling-error",
+     "category": "benchmark",
+     "question": "Does the record foretell late effects better than the average tool does?",
+     "outcome": "SUPPORTED",
+     "result": "error x 100 lower by 4.0 (3.8 to 4.2)",
+     "file": "main.jsonl",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "acb120301d19908246873c2d707d8cae981fab30b566cc6d370c986f47c87236",
    "outside_replications": 0
   },
   {
