@@ -16,7 +16,7 @@ Each claim has a level (how far the work got) and an outcome (what came out). Th
 | C07 | The learned search also works on new kinds of task | EXPERIMENTALLY DEMONSTRATED | SUPPORTED | [open](README.md) | `python3 -I check.py` | +0.0146 [+0.0104, +0.0187]; the new kinds were made by us |
 | C08 | No execution without authorization, everywhere | IMPLEMENTED | NOT SHOWN | [open](audit-scan-13/README.md) | - | the audit found ways around the check; one known way to adopt invented scores is open; the engine is private |
 | C09 | Checked by someone outside | TESTED | PARTLY | [open](audit-scan-13/README.md) | - | an external AI auditor, commissioned by us; all published verdicts of that audit: QUALIFIED |
-| C10 | Repeated by an independent group | PROPOSED | NOT DONE | [open](REGISTRY.md) | - | 0 replications |
+| C10 | Repeated by an independent group | PROPOSED | NOT DONE | [open](REGISTRY.md) | - | Class E open; Class D on record for KSR-81R, an older engine: rerun and signed by Darla Brown, independence self-declared |
 | C11 | One working system made of all FIRME AI products | PROPOSED | NOT TRUE TODAY | [open](status/repositories.json) | - | the products run separately; no joint experiment exists |
 | C12 | A superorganism of research engines | PROPOSED | RESEARCH GOAL | [open](SUPERORGANISM_STATUS.md) | - | a name for the goal, not a result |
 | C13 | AGI | PROPOSED | NOT ESTABLISHED | [open](SUPERORGANISM_STATUS.md) | - | no evidence for it |

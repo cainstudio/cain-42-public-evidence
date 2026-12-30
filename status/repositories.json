@@ -1111,7 +1111,7 @@
     {
       "name": "cain-42-agi-rsi-portal",
       "role": "start",
-      "description": "CAIN-42 live interactive research portal. Latest external AI audit: Scan 21, 30 December 2026, QUALIFIED. Evidence feed, charts and sandbox. AGI: not established. RSI: experimental.",
+      "description": "CAIN-42 live interactive research portal. Latest external AI audit: Scan 22, 30 December 2026, QUALIFIED. Evidence feed, charts and sandbox. AGI: not established. RSI: experimental.",
       "branch": "main",
       "commit": "e2e314c3dd310832ea422d8f7afc6a95bba3a22e",
       "last_push": "2026-12-28",

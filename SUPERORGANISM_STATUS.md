@@ -2,7 +2,7 @@
 
 # CAIN-42: where the research stands
 
-**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. Independent replications: 0.**
+**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED. OUTSIDE REPRODUCTION: CLASS D ON RECORD (KSR-81R, an older engine; signed by Darla Brown; independence self-declared). CLASS E: OPEN.**
 "Superorganism" is the name of a research goal. It is not a result. State: 2026-12-29.
 
 | Question | Answer |
@@ -16,7 +16,7 @@
 | Does the improver get better at improving? | **NOT SHOWN** (engine: +0.0018 [-0.0008, +0.0044], 16 lineages; separate open study: twelve lines, not shown either) |
 | Does improvement compound? | **CONTRADICTED** (chance of a further improvement falls from 48% to 5%) |
 | Is everything governed? | **NOT SHOWN** (the audit found ways around the check; one known way to adopt invented scores is open; the engine is private) |
-| Has anyone outside repeated it? | **NOT DONE** (0 replications) |
+| Has anyone outside repeated it? | **NOT DONE** (Class E open; Class D on record for KSR-81R, an older engine: rerun and signed by Darla Brown, independence self-declared) |
 
 Every answer with its evidence: [claim registry](CLAIM_REGISTRY.md). All experiments: [registry](REGISTRY.md). All repositories: [map](FIRME_AI_REPOSITORY_MAP.md).
 

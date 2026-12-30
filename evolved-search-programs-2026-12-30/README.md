@@ -34,7 +34,7 @@ These points were not planned and are described, not tested.
 - The program that made these rows is not public. The check covers the arithmetic, not the run.
 - Several AI sessions of one owner counted this, each with its own program, with the same results. That is not an independent replication.
 
-Independent scientific replications: 0. Second-order improvement: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
+Nobody outside has repeated this test (Class E: open). Second-order improvement: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED.
 
 ## Check it
 `python3 -I check.py` calculates every number again from the tables; its output is in [check.txt](check.txt).
