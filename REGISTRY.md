@@ -5,6 +5,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
+| [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares. Repair helps with planted faults and does harm on clean data. |
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
 | [Building on knowledge and choosing knowledge give more together than the sum of their gains, in 45 simulated worlds](two-abilities-2026-12-29) | 2026-12-29 | first order | REPRODUCIBLE | Yes in these simulated worlds: +10.8 points of 100 more than the sum [+7.5, +14.1], also on a scale without floor and ceiling. An expected interaction: building on knowledge alone brought nothing. First order only. |
@@ -53,6 +54,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|---|---|---|
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
+| Does the most similar other data set make a better start than equal weights? | transfer, exploratory | **NOT SHOWN** | +2.4% error [-5.0, +9.8], worst set +19.2% | [rows_teachers.csv](experience-on-real-series-2026-12-30/rows_teachers.csv) |
+| Does learning weights on the own past beat equal weights? | first order, exploratory | **DESCRIPTIVE** | -7.4% error [-12.7, -2.1], better in 7 of 7 sets; equal weights are a weak rival, so no gain is claimed | [rows_teachers.csv](experience-on-real-series-2026-12-30/rows_teachers.csv) |
+| Does a group of seven methods beat one plain method? | negative, exploratory | **NOT SHOWN** | -1.1% error [-9.7, +7.4], better in 5 of 7 sets | [rows_group.csv](experience-on-real-series-2026-12-30/rows_group.csv) |
+| Do copies among the voters make a range look safer than it is? | verification, exploratory | **DESCRIPTIVE** | with 20 copies an 80% range held 66%; with one vote per source 81% | [rows_copies.csv](experience-on-real-series-2026-12-30/rows_copies.csv) |
+| Do five signs warn better of a poor forecast than the mean past error? | negative, exploratory | **NOT SHOWN** | -1.6% [-7.3, +4.2] | [rows_warning.csv](experience-on-real-series-2026-12-30/rows_warning.csv) |
+| Does automatic repair of bad last values help on clean data? | negative, exploratory | **DESCRIPTIVE** | no: error 1.196 against 1.144; it helps with large planted faults | [rows_bad_values.csv](experience-on-real-series-2026-12-30/rows_bad_values.csv) |
+| Does any rule for the next skill beat equal shares? | negative, exploratory | **NOT SHOWN** | none beyond doubt; weakest first -2.0 to -5.6 points | [rows_skills.csv](experience-on-real-series-2026-12-30/rows_skills.csv) |
 | Do 10 well chosen checks beat 10 random ones, in both worlds? | negative | **NOT SHOWN** | flights +3.66 (+2.35 to +4.97), stocks -0.18 (-0.49 to +0.14) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Do 20 well chosen checks beat a plain vote, in both worlds? | negative | **NOT SHOWN** | flights +12.85 (+12.21 to +13.49), stocks -0.07 (-0.63 to +0.48) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
 | Does counting copies only once help, in both worlds? | negative | **NOT SHOWN** | flights +0.70 (+0.39 to +1.01), stocks -0.03 (-0.65 to +0.60) | [days.csv](which-answers-to-check-2026-12-29/days.csv) |
@@ -255,9 +263,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 24 |
-| DESCRIPTIVE | 10 |
+| DESCRIPTIVE | 13 |
 | INVALID | 2 |
-| NOT SHOWN | 71 |
+| NOT SHOWN | 75 |
 | SUPPORTED | 93 |
 
 | Kind | Experiments |
@@ -266,19 +274,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 19 |
 | evolution | 39 |
-| first order | 48 |
+| first order | 49 |
 | generations | 11 |
 | governance | 3 |
-| negative | 36 |
+| negative | 40 |
 | second order | 16 |
-| transfer | 9 |
-| verification | 8 |
+| transfer | 10 |
+| verification | 9 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 35 |
+| REPRODUCIBLE | 36 |
 
 | Kind | Packages |
 |---|---|
@@ -289,7 +297,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 7 |
 | generations | 2 |
 | governance | 2 |
-| negative | 13 |
+| negative | 14 |
 | second_order | 5 |
 | verification | 3 |
 

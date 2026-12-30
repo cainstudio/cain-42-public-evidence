@@ -1,0 +1,32 @@
+A. scaled error, less is better | against the best single engine chosen beforehand, percent, mean of 7 sets [95%, t with 6 degrees] | better in
+  best single engine, chosen beforehand              1.071 | rival
+  best single engine of the set, known afterwards    0.983 |  -9.3 [-19.4, +0.8] | 6 of 7
+  all seven, equal shares                            1.016 |  -5.4 [-11.3, +0.5] | 6 of 7
+  best pair, equal shares, chosen beforehand         1.000 |  -6.9 [-13.8, +0.1] | 6 of 7
+  best three, equal shares, chosen beforehand        1.021 |  -5.5 [-12.3, +1.4] | 6 of 7
+  all seven, learned shares                          0.981 |  -8.5 [-14.5, -2.5] | 7 of 7
+  routing: each series to its best engine so far     1.006 |  -6.9 [-17.9, +4.0] | 4 of 7
+  always smoothing with trend (picked afterwards)    1.013 |  -6.6 [-17.3, +4.0] | 2 of 7
+  chosen single: ['smoothing + trend', 'smoothing + trend', 'smoothing', 'pooled regression', 'smoothing + trend', 'smoothing + trend', 'smoothing + trend'] 
+  chosen pair: [('smoothing + trend', 'pooled regression'), ('smoothing + trend', 'pooled regression'), ('smoothing', 'pooled regression'), ('smoothing + trend', 'pooled regression'), ('smoothing + trend', 'pooled regression'), ('smoothing + trend', 'pooled regression'), ('smoothing + trend', 'pooled regression')]
+
+B. leave one engine out, learn the shares again: change of the error in percent (plus = it was useful)
+  without last value              +0.0 [-0.0, +0.0] | 3 of 7
+  without last season             +1.4 [-3.2, +6.0] | 2 of 7
+  without last value + season     -0.0 [-0.1, +0.0] | 5 of 7
+  without smoothing               -0.3 [-0.9, +0.3] | 5 of 7
+  without smoothing + trend       +2.1 [-0.9, +5.1] | 2 of 7
+  without Theta                   +0.1 [-0.0, +0.2] | 2 of 7
+  without pooled regression       +2.1 [-1.4, +5.6] | 3 of 7
+  learned shares against always smoothing with trend:  -1.1 [-9.7, +7.4] | 5 of 7
+
+C. how independent are the engines? effective number from the correlation of their errors (7 = fully independent)
+  1.87 1.41 1.20 1.58 1.49 1.38 1.39   mean 1.47
+
+D. false agreement: copies of ONE engine (each with small own noise, 0.05) join the seven; all count as votes
+  copies | error: plain mean, median, one vote per source | spread of the members (looks like certainty) | range from spread meant for 80% holds: all votes, one vote per source
+       0 | 1.016 1.026 1.026 | 0.688 | 81% 81%
+       2 | 1.024 1.031 1.026 | 0.667 | 80% 82%
+       5 | 1.042 1.092 1.026 | 0.617 | 77% 82%
+      10 | 1.067 1.149 1.026 | 0.547 | 73% 82%
+      20 | 1.095 1.151 1.026 | 0.456 | 66% 81%

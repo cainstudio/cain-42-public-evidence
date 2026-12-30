@@ -1,0 +1,57 @@
+sets: tourism_monthly hospital fred_md cif_2016 nn5_weekly traffic_weekly electricity_weekly
+
+rank agreement with the true error (0 = useless)
+  no warning (same doubt for all)        +0.00    +0.00    +0.00    +0.00    +0.00    +0.00    +0.00   mean +0.00
+  disagreement of the methods            +0.42    +0.34    +0.46    +0.56    +0.09    +0.13    +0.12   mean +0.30
+  last error of the same series          +0.60    +0.31    +0.44    +0.68    +0.24    +0.33    +0.22   mean +0.40
+  mean past error of the same series     +0.52    +0.10    +0.56    +0.73    +0.33    +0.25    +0.33   mean +0.40
+  usual range width (spread of recent changes)   +0.49    -0.04    +0.58    +0.72    +0.33    +0.22    +0.30   mean +0.37
+  all five signs                         +0.61    +0.36    +0.59    +0.68    +0.29    +0.27    +0.26   mean +0.44
+  all six signs                          +0.61    +0.36    +0.59    +0.68    +0.29    +0.27    +0.26   mean +0.44
+
+error saved by giving no answer to the 20% most doubtful
+  no warning (same doubt for all)        +0.0%    +0.0%    +0.0%    +0.0%    +0.0%    +0.0%    +0.0%   mean +0.0%
+  disagreement of the methods           -11.4%    -4.2%   -22.5%   -29.7%    -3.3%    -6.3%    -4.8%   mean -11.7%
+  last error of the same series         -17.2%    -2.6%   -21.8%   -29.1%    -2.7%   -10.4%    -3.7%   mean -12.5%
+  mean past error of the same series    -16.5%    -0.8%   -30.0%   -25.0%    -6.4%   -10.7%    -6.3%   mean -13.7%
+  usual range width (spread of recent changes)  -15.7%    +1.1%   -27.9%   -25.2%    -7.2%    -8.5%    -7.3%   mean -12.9%
+  all five signs                        -15.2%    -4.7%   -27.7%   -24.1%    -2.5%   -11.5%    -6.3%   mean -13.2%
+  all six signs                         -15.2%    -4.7%   -27.7%   -24.1%    -2.8%   -11.0%    -6.3%   mean -13.1%
+
+... with perfect knowledge
+  no warning (same doubt for all)       -23.6%   -16.4%   -34.7%   -39.0%   -16.6%   -28.0%   -30.1%   mean -26.9%
+  disagreement of the methods           -23.6%   -16.4%   -34.7%   -39.0%   -16.6%   -28.0%   -30.1%   mean -26.9%
+  last error of the same series         -23.6%   -16.4%   -34.7%   -39.0%   -16.6%   -28.0%   -30.1%   mean -26.9%
+  mean past error of the same series    -23.6%   -16.4%   -34.7%   -39.0%   -16.6%   -28.0%   -30.1%   mean -26.9%
+  usual range width (spread of recent changes)  -23.6%   -16.4%   -34.7%   -39.0%   -16.6%   -28.0%   -30.1%   mean -26.9%
+  all five signs                        -23.6%   -16.4%   -34.7%   -39.0%   -16.6%   -28.0%   -30.1%   mean -26.9%
+  all six signs                         -23.6%   -16.4%   -34.7%   -39.0%   -16.6%   -28.0%   -30.1%   mean -26.9%
+
+80% limit held
+  no warning (same doubt for all)          84%      95%      74%      68%      99%      53%      51%   mean 75%
+  disagreement of the methods              84%      92%      71%      68%      93%      63%      52%   mean 75%
+  last error of the same series            88%      93%      65%      83%      97%      57%      55%   mean 77%
+  mean past error of the same series       88%      96%      69%      78%      99%      57%      53%   mean 77%
+  usual range width (spread of recent changes)     88%      95%      67%      83%      99%      60%      54%   mean 78%
+  all five signs                           87%      94%      66%      75%      98%      60%      49%   mean 76%
+  all six signs                            87%      94%      66%      73%      98%      61%      49%   mean 75%
+
+limit score (pinball), less is better
+  no warning (same doubt for all)        0.279    0.128    0.199    0.279    0.198    0.385    0.420   mean 0.270
+  disagreement of the methods            0.245    0.132    0.171    0.242    0.177    0.361    0.426   mean 0.250
+  last error of the same series          0.186    0.124    0.166    0.214    0.244    0.340    0.406   mean 0.240
+  mean past error of the same series     0.195    0.140    0.143    0.231    0.216    0.341    0.392   mean 0.237
+  usual range width (spread of recent changes)   0.203    0.147    0.141    0.229    0.220    0.342    0.382   mean 0.237
+  all five signs                         0.196    0.124    0.150    0.219    0.202    0.341    0.418   mean 0.236
+  all six signs                          0.196    0.125    0.150    0.219    0.202    0.340    0.419   mean 0.236
+
+limit score against no warning, percent per set (sets are the unit)
+  disagreement of the methods            -12.1     +3.3    -13.9    -13.5    -10.5     -6.3     +1.3   mean -7.4, better in 5 of 7, sd over sets 7.1
+  last error of the same series          -33.2     -3.0    -16.3    -23.3    +23.4    -11.6     -3.4   mean -9.6, better in 6 of 7, sd over sets 18.1
+  mean past error of the same series     -30.2     +9.4    -27.8    -17.2     +9.3    -11.3     -6.7   mean -10.6, better in 5 of 7, sd over sets 16.0
+  usual range width (spread of recent changes)   -27.3    +15.1    -29.1    -18.2    +11.2    -11.3     -9.2   mean -9.8, better in 5 of 7, sd over sets 17.4
+  all five signs                         -29.8     -2.4    -24.5    -21.6     +2.2    -11.3     -0.6   mean -12.6, better in 6 of 7, sd over sets 12.8
+  all six signs                          -29.7     -1.6    -24.5    -21.6     +2.0    -11.8     -0.4   mean -12.5, better in 6 of 7, sd over sets 12.9
+all five against the simple past mean (sets are the unit): +0.6 -10.8 +4.6 -5.3 -6.5 -0.0 +6.5  mean -1.6, better in 4 of 7
+all five signs against the usual range width: -3.4 -15.2 +6.5 -4.2 -8.2 -0.0 +9.4  mean -2.1, better in 5 of 7
+all six signs against the usual range width: -3.3 -14.5 +6.5 -4.2 -8.3 -0.6 +9.6  mean -2.1, better in 5 of 7
