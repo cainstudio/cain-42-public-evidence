@@ -1,0 +1,46 @@
+
+KNOWN KIND, 1000 worlds, 200000 questions; largest difference to the published scores 2.2e-16
+1. largest group alone, right how often
+   3 of 7 agree (16.0% of the questions):  30.0% (29.4 to 30.6), 1000 worlds
+   4 of 7 agree (33.8% of the questions):  54.4% (53.8 to 54.9), 1000 worlds
+   5 of 7 agree (24.5% of the questions):  74.7% (74.2 to 75.3), 1000 worlds
+   6 of 7 agree (11.7% of the questions):  88.8% (88.3 to 89.3), 1000 worlds
+   7 of 7 agree ( 2.4% of the questions):  95.0% (94.1 to 95.8), 980 worlds
+   tie: 11.7% of the questions
+2. groups of the same size
+   3 agree, with copies:  20.9% (20.1 to 21.6), 1000 worlds
+   3 agree, without copies:  69.9% (68.6 to 71.3), 995 worlds
+   4 agree, with copies:  48.7% (47.9 to 49.5), 1000 worlds
+   4 agree, without copies:  83.1% (82.1 to 84.1), 1000 worlds
+3. at least 4 agree and are wrong:  22.8% (22.5 to 23.2), 1000 worlds of all questions; of those with at least 4:  31.9% (31.4 to 32.3), 1000 worlds
+4. largest group alone and wrong (34.1% of the questions): somebody else was right in  94.0% (93.8 to 94.3), 1000 worlds
+   S4 common errors: right there  43.9% (43.1 to 44.7), 1000 worlds
+   same knowledge: right there  50.1% (49.2 to 50.9), 1000 worlds
+   S1 asks back: right there  42.4% (41.5 to 43.2), 1000 worlds
+5. largest group alone and right (54.2% of the questions)
+   S4 common errors: not right there   9.2% (8.9 to 9.5), 1000 worlds
+   same knowledge: not right there  16.4% (16.0 to 16.8), 1000 worlds
+   S1 asks back: not right there  21.2% (20.8 to 21.6), 1000 worlds
+
+OTHER KIND, 1000 worlds, 200000 questions; largest difference to the published scores 2.2e-16
+1. largest group alone, right how often
+   3 of 7 agree ( 5.7% of the questions):  23.7% (22.7 to 24.6), 1000 worlds
+   4 of 7 agree (34.1% of the questions):  31.2% (30.6 to 31.9), 1000 worlds
+   5 of 7 agree (31.6% of the questions):  59.8% (59.1 to 60.5), 1000 worlds
+   6 of 7 agree (19.4% of the questions):  81.2% (80.7 to 81.8), 1000 worlds
+   7 of 7 agree ( 4.9% of the questions):  91.5% (90.8 to 92.2), 999 worlds
+   tie: 4.2% of the questions
+2. groups of the same size
+   3 agree, with copies:  19.6% (18.6 to 20.5), 1000 worlds
+   3 agree, without copies:  71.6% (68.2 to 74.9), 572 worlds
+   4 agree, with copies:  28.8% (28.2 to 29.5), 1000 worlds
+   4 agree, without copies:  86.3% (84.8 to 87.9), 932 worlds
+3. at least 4 agree and are wrong:  40.1% (39.6 to 40.6), 1000 worlds of all questions; of those with at least 4:  44.6% (44.0 to 45.2), 1000 worlds
+4. largest group alone and wrong (44.5% of the questions): somebody else was right in  90.1% (89.9 to 90.4), 1000 worlds
+   S4 common errors: right there  39.3% (38.6 to 40.1), 1000 worlds
+   same knowledge: right there  43.4% (42.5 to 44.4), 1000 worlds
+   S1 asks back: right there  36.3% (35.4 to 37.2), 1000 worlds
+5. largest group alone and right (51.3% of the questions)
+   S4 common errors: not right there  10.3% (10.0 to 10.7), 1000 worlds
+   same knowledge: not right there  16.4% (15.9 to 16.8), 1000 worlds
+   S1 asks back: not right there  18.7% (18.3 to 19.1), 1000 worlds

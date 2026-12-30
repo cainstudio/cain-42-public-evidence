@@ -189,7 +189,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 12 | 10 | 2 | 1 | 0 |
+| benchmark | 13 | 11 | 2 | 1 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
@@ -199,6 +199,6 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | negative | 1 | 28 | 12 | 2 | 1 |
 | second_order | 4 | 11 | 1 | 1 | 1 |
 | transfer | 2 | 5 | 2 | 1 | 0 |
-| verification | 9 | 2 | 3 | 7 | 0 |
+| verification | 9 | 2 | 4 | 7 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

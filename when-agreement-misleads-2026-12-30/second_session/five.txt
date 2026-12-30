@@ -1,0 +1,32 @@
+
+KIND 0 | ties  11.7% (11.5 to 11.8)
+  check of the copiers: the whole copying group says the same in 81.0% of questions
+  1. largest group 3, alone: right  29.8% (29.2 to 30.4)  questions 32358
+  1. largest group 4, alone: right  54.3% (53.7 to 54.9)  questions 67606
+  1. largest group 5, alone: right  74.6% (74.0 to 75.2)  questions 49001
+  1. largest group 6, alone: right  88.4% (87.9 to 89.0)  questions 22944
+  1. largest group 7, alone: right  94.8% (94.0 to 95.5)  questions 4758
+  2. group of 3: with copies right  21.1% (20.3 to 21.8) | without  68.9% (67.5 to 70.3)
+  2. group of 4: with copies right  48.7% (48.0 to 49.5) | without  83.4% (82.4 to 84.4)
+  3. false agreement of 4 or more, share of all questions  22.9% (22.6 to 23.2)
+  4. largest group wrong: somebody else right  94.3% (94.1 to 94.5)
+     S4 common errors  right there  44.3% (43.5 to 45.1) | 5. largest group right, but not this way   9.5% (9.2 to 9.7)
+     same knowledge    right there  50.3% (49.4 to 51.2) | 5. largest group right, but not this way  16.6% (16.2 to 17.0)
+     S1 asks back      right there  42.5% (41.6 to 43.4) | 5. largest group right, but not this way  21.6% (21.2 to 22.0)
+     chooses+damped    right there  50.4% (49.5 to 51.3) | 5. largest group right, but not this way  15.8% (15.3 to 16.2)
+
+KIND 1 | ties   4.3% (4.2 to 4.4)
+  check of the copiers: the whole copying group says the same in 73.3% of questions
+  1. largest group 3, alone: right  23.7% (22.8 to 24.7)  questions 11289
+  1. largest group 4, alone: right  31.0% (30.4 to 31.7)  questions 67994
+  1. largest group 5, alone: right  60.2% (59.6 to 60.9)  questions 62987
+  1. largest group 6, alone: right  81.7% (81.2 to 82.3)  questions 38896
+  1. largest group 7, alone: right  92.2% (91.6 to 92.9)  questions 10305
+  2. group of 3: with copies right  19.6% (18.7 to 20.6) | without  72.5% (69.2 to 75.7)
+  2. group of 4: with copies right  28.6% (27.9 to 29.2) | without  87.1% (85.6 to 88.7)
+  3. false agreement of 4 or more, share of all questions  39.8% (39.3 to 40.3)
+  4. largest group wrong: somebody else right  90.4% (90.1 to 90.6)
+     S4 common errors  right there  40.1% (39.2 to 40.9) | 5. largest group right, but not this way   9.8% (9.5 to 10.1)
+     same knowledge    right there  44.1% (43.2 to 45.1) | 5. largest group right, but not this way  15.7% (15.3 to 16.1)
+     S1 asks back      right there  36.9% (36.0 to 37.8) | 5. largest group right, but not this way  18.5% (18.2 to 18.9)
+     chooses+damped    right there  43.9% (43.0 to 44.8) | 5. largest group right, but not this way  16.1% (15.6 to 16.6)

@@ -22,6 +22,11 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: foreseeing change, one system for all problems, thinking as a group
+- **[Directive 141](DIRECTIVE_141.md), foreseeing change:** our forecasts did well in simulations and won no planned test on real records. New look: [how far ahead forecasting still pays](how-far-ahead-forecasting-pays-2026-12-30).
+- **[Directive 142](DIRECTIVE_142.md), one system for all kinds of problems:** not shown. What held in more than one place were textbook ideas, and not everywhere.
+- **[Directive 143](DIRECTIVE_143.md), thinking as a group:** not shown for our engines. New look: [when agreement misleads](when-agreement-misleads-2026-12-30). Four of seven made-up advisers who agreed were right far less often when copies were among them.
+
 ## New on 30 December 2026: should a system improve its own improver with its own product?
 **Not in this test: it made things worse, a little.** [60 planned chains of five generations](fixed-or-replaced-improver-2026-12-30): when each new improver also took over the top level, the final improvers were worse by 0.0098 on a scale from 0 to 1 (0.0055 to 0.0140) than with a fixed textbook method on top. Its search was not short, but it used less processor time. One small made-up world.
 
