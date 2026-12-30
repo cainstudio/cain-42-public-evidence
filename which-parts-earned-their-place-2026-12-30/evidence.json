@@ -1,0 +1,48 @@
+{
+ "id": "which-parts-earned-their-place-2026-12-30",
+ "initiative": "Directive 103",
+ "title": "Which parts of our research earned their place?",
+ "category": "census",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Which of 25 parts of our research won at least one planned test and lost none?",
+ "result": "6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known.",
+ "raw_results": [
+  "tests.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "6 of 25 parts earned their place",
+   "file": "check.txt",
+   "contains": "25 parts, 90 tests: 6 EARNED, 9 mixed, 10 NOT EARNED"
+  }
+ ],
+ "negative_findings": [
+  "10 of 25 parts won no planned test.",
+  "An improver that improves itself: 2 planned tests won, 12 not won."
+ ],
+ "limitations": [
+  "The outcomes were known when tests were assigned to parts; a second session agreed on 21 of 25 verdicts.",
+  "Counting tests ignores the size of a gain.",
+  "Most earned parts won one test in a made-up world.",
+  "No outside replication of any part."
+ ],
+ "related": [],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "parts-earned",
+   "category": "census",
+   "question": "How many of 25 parts won a planned test and lost none?",
+   "outcome": "DESCRIPTIVE",
+   "result": "6 earned, 9 mixed, 10 not earned",
+   "file": "tests.csv",
+   "exploratory": true
+  }
+ ]
+}
