@@ -1,0 +1,91 @@
+{
+ "id": "fixed-or-replaced-improver-2026-12-30",
+ "initiative": "Directive 78, separate smaller test",
+ "title": "Should the top level be replaced by its own product?",
+ "category": "second_order",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "Is an improver of improvers better when it is replaced by its own product?",
+ "result": "No. In 60 planned chains the replaced line ended with worse improvers, by 0.0098 (0.0055 to 0.0140) on a scale from 0 to 1, although in 55 of them its top level searched about as much or more. One small made-up world; processor time was not equal.",
+ "raw_results": [
+  "scores.csv",
+  "work.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "main result",
+   "file": "check.txt",
+   "contains": "all chains: +0.0098 (+0.0055 to +0.0140), p below .001, 60 chains"
+  },
+  {
+   "claim": "without chains with less search",
+   "file": "check.txt",
+   "contains": "without chains with less search: +0.0108 (+0.0064 to +0.0153)"
+  },
+  {
+   "claim": "second scoring",
+   "file": "check.txt",
+   "contains": "second scoring, all chains: +0.0113 (+0.0070 to +0.0155)"
+  },
+  {
+   "claim": "who was better",
+   "file": "check.txt",
+   "contains": "fixed better 25, replaced better 8, same final improver 27"
+  },
+  {
+   "claim": "search",
+   "file": "check.txt",
+   "contains": "mean 1.21, smallest 0.84, largest 1.42; below .98: 5 of 60"
+  },
+  {
+   "claim": "processor time",
+   "file": "check.txt",
+   "contains": "fixed 445, self equal 205"
+  },
+  {
+   "claim": "solver",
+   "file": "check.txt",
+   "contains": "solver of the last generation, fixed minus replaced: -0.0030 (-0.0074 to +0.0013)"
+  }
+ ],
+ "negative_findings": [
+  "Replacing the top level by its own product made the final improvers worse.",
+  "The better improvers of the fixed line brought no better solver in the last generation.",
+  "The replaced line almost stopped finding improvers after generation 3."
+ ],
+ "limitations": [
+  "One small artificial world and one kind of replacement; a textbook method solves the tasks as well.",
+  "Equal search, but not equal processor time: 205 against 445 seconds per chain.",
+  "Internal check by a second AI session; the engine is private and nobody outside has repeated it."
+ ],
+ "related": [
+  "five-generation-trials-2026-12-29",
+  "second-order-audit-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "planc-main",
+   "category": "second_order",
+   "question": "Is an improver of improvers better when it is replaced by its own product?",
+   "outcome": "CONTRADICTED",
+   "result": "-0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful",
+   "file": "scores.csv",
+   "exploratory": false
+  },
+  {
+   "id": "planc-guess",
+   "category": "second_order",
+   "question": "Does a fixed improver of improvers beat guessing after five generations?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0169 (+0.0122 to +0.0215)",
+   "file": "scores.csv",
+   "exploratory": true
+  }
+ ]
+}

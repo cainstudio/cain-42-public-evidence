@@ -580,6 +580,57 @@
    "outside_replications": 0
   },
   {
+   "folder": "fixed-or-replaced-improver-2026-12-30",
+   "id": "fixed-or-replaced-improver-2026-12-30",
+   "initiative": "Directive 78, separate smaller test",
+   "title": "Should the top level be replaced by its own product?",
+   "category": "second_order",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No. In 60 planned chains the replaced line ended with worse improvers, by 0.0098 (0.0055 to 0.0140) on a scale from 0 to 1, although in 55 of them its top level searched about as much or more. One small made-up world; processor time was not equal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One small artificial world and one kind of replacement; a textbook method solves the tasks as well.",
+    "Equal search, but not equal processor time: 205 against 445 seconds per chain.",
+    "Internal check by a second AI session; the engine is private and nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Replacing the top level by its own product made the final improvers worse.",
+    "The better improvers of the fixed line brought no better solver in the last generation.",
+    "The replaced line almost stopped finding improvers after generation 3."
+   ],
+   "related": [
+    "five-generation-trials-2026-12-29",
+    "second-order-audit-2026-12-29"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "planc-main",
+     "category": "second_order",
+     "question": "Is an improver of improvers better when it is replaced by its own product?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful",
+     "file": "scores.csv",
+     "exploratory": false
+    },
+    {
+     "id": "planc-guess",
+     "category": "second_order",
+     "question": "Does a fixed improver of improvers beat guessing after five generations?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0169 (+0.0122 to +0.0215)",
+     "file": "scores.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "ef7e46a15df0398fba60521377ef1ecbb81f0c2cc337d16b3afc280468cacea8",
+   "outside_replications": 0
+  },
+  {
    "folder": "first-looks-against-exams-2026-12-30",
    "id": "first-looks-against-exams-2026-12-30",
    "initiative": "Directive 121",
@@ -2431,7 +2482,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "134d144bcc6039109b252e2a4823f3d0da28c90a3550704e6aadd9508c16bd56",
+   "manifest_sha256": "5398462ef296c5e977d25c1481c611c7074e6ec6c297b605861454cd5dedf25a",
    "outside_replications": 0
   },
   {
