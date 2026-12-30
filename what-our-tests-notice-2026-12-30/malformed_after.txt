@@ -1,0 +1,7 @@
+  accepted: source_revision = {}
+  accepted: source_revision = {"a": 1}
+  accepted: outside_checks = []
+  accepted: related = []
+  accepted: claims = []
+  accepted: claims.0.claim = ""
+checker here: 360 malformed packages: refused 354, accepted 6, checker stopped 0

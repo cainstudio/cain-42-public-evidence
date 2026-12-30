@@ -1,0 +1,8 @@
+same meaning, other words: 300 of 300 mean the same; the fingerprint calls 300 of them changed
+a faulty translator, 292 changed rules: the sender's fingerprint notices 292; one made again by the faulty translator notices 0
+deciding cases, three for every condition, about 578 characters: false alarms after five faultless translations 0 of 300
+  a condition is lost: noticed 300 of 300
+  wrong unit label: noticed 300 of 300
+  digits swapped: noticed 300 of 300
+  'at most' read as 'below': noticed 300 of 300
+  'and' and 'or' exchanged: noticed 300 of 300

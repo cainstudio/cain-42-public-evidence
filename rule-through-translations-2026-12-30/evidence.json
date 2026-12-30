@@ -1,0 +1,81 @@
+{
+ "id": "rule-through-translations-2026-12-30",
+ "initiative": "Directive 110",
+ "title": "Does a rule survive five translations between programs?",
+ "category": "negative",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Is a new method needed to keep a rule unchanged when programs pass it on in different forms?",
+ "result": "No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text.",
+ "raw_results": [
+  "run1.txt",
+  "run2.txt",
+  "run3.txt",
+  "shared.txt",
+  "extra.txt"
+ ],
+ "reproduce": [
+  "python3 check.py"
+ ],
+ "claims": [
+  {
+   "claim": "fingerprint",
+   "file": "run1.txt",
+   "contains": "fingerprint of the sorted form            100  100  100  100  100  100  100  100  100  100  100.0       1.0       16"
+  },
+  {
+   "claim": "reading back one's own text misses habits",
+   "file": "run1.txt",
+   "contains": "each step reads its own text back         100  100  100  100  100  100  100    0    0    0   70.0"
+  },
+  {
+   "claim": "same meaning in other words sets off an alarm",
+   "file": "extra.txt",
+   "contains": "the fingerprint calls 300 of them changed"
+  },
+  {
+   "claim": "useless if made by the faulty translator",
+   "file": "extra.txt",
+   "contains": "one made again by the faulty translator notices 0"
+  },
+  {
+   "claim": "deciding cases",
+   "file": "extra.txt",
+   "contains": "false alarms after five faultless translations 0 of 300"
+  }
+ ],
+ "negative_findings": [
+  "No room for a method of our own.",
+  "The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it.",
+  "Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm."
+ ],
+ "limitations": [
+  "Made-up rules in a fixed form; no free text and no language model.",
+  "One mistake per chain, chosen by the author of the protections; 100% follows largely from the construction.",
+  "All checks come from sessions on AI models of the same family; nobody outside has repeated it."
+ ],
+ "related": [],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "translation-chain-protection",
+   "category": "negative",
+   "question": "Is there room above known protections for a method of our own?",
+   "outcome": "CONTRADICTED",
+   "result": "a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms",
+   "file": "run1.txt",
+   "exploratory": true
+  },
+  {
+   "id": "translation-fingerprint-meaning",
+   "category": "negative",
+   "question": "Does the fingerprint recognize the same rule in other words?",
+   "outcome": "CONTRADICTED",
+   "result": "false alarm in 300 of 300",
+   "file": "extra.txt",
+   "exploratory": true
+  }
+ ]
+}
