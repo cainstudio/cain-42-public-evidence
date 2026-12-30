@@ -72,6 +72,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Longer missions finished less often without a person, by 14.5 points (check first, with key) and 12.6 (repeat only if safe). ([longer-missions-2026-12-30](longer-missions-2026-12-30))
 - The ways that check or ask stop with a question at every uncheckable step, though in 77.5% of these missions nothing had gone wrong there. ([longer-missions-2026-12-30](longer-missions-2026-12-30))
 - From 1 to 3 planned faults cost 4.5 points (check first, with key), 16.8 (repeat only if safe) and 24.6 (always ask). ([longer-missions-2026-12-30](longer-missions-2026-12-30))
+- No line improved five times in a row, and none more than three times in all. ([improvements-per-line-2026-12-30](improvements-per-line-2026-12-30))
+- 29 adopted steps were worse than their parent on held-out tasks. ([improvements-per-line-2026-12-30](improvements-per-line-2026-12-30))
 - The gain of about 4% disappeared against simple mixtures; our first rivals were too weak. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - With a single teaching data set, one data set became 11.4% worse. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - Ranges meant to hold 80% of the outcomes held 67 to 89%. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))

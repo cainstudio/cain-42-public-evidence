@@ -187,7 +187,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 9 | 3 | 2 | 0 | 0 |
+| benchmark | 9 | 4 | 2 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
 | first_order | 43 | 10 | 3 | 2 | 0 |

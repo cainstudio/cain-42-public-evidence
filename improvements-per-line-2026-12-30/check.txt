@@ -1,0 +1,17 @@
+roles: Counter({'control': 300, 'system': 96})
+all arms: 396 lines, generations per line {6: 72, 8: 324}
+  improvements in one line:    0: 30, 1: 267, 2: 87, 3: 12
+  longest run without a break: 0: 30, 1: 335, 2: 29, 3: 2
+  steps adopted although worse on held-out tasks: 29;  lines ending above their start: 365, below: 0
+control: 300 lines, generations per line {6: 60, 8: 240}
+  improvements in one line:    0: 22, 1: 203, 2: 65, 3: 10
+  longest run without a break: 0: 22, 1: 254, 2: 23, 3: 1
+  steps adopted although worse on held-out tasks: 24;  lines ending above their start: 277, below: 0
+system: 96 lines, generations per line {6: 12, 8: 84}
+  improvements in one line:    0: 8, 1: 64, 2: 22, 3: 2
+  longest run without a break: 0: 8, 1: 81, 2: 6, 3: 1
+  steps adopted although worse on held-out tasks: 5;  lines ending above their start: 88, below: 0
+Stage 13 only: 224 lines, generations per line {8: 224}
+  improvements in one line:    0: 8, 1: 151, 2: 58, 3: 7
+  longest run without a break: 0: 8, 1: 196, 2: 19, 3: 1
+  steps adopted although worse on held-out tasks: 16;  lines ending above their start: 216, below: 0
