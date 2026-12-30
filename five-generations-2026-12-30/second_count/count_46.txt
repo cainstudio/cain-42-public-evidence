@@ -1,0 +1,49 @@
+left out: {'main157-41', 'main157-26'}
+worlds 46 shared, 24 none | rows 3710
+means, generation 1..5 / operations / size
+  shared frozen      19.9 | 0.0 M | 0
+  shared full        31.6  38.8  49.2  59.7  67.7 | 13.2 M | 23
+  shared fixed       31.6  38.9  48.8  60.2  67.8 | 13.2 M | 24
+  shared setonly     31.6  32.4  33.3  30.0  32.8 | 16.5 M | 7
+  shared wiped       31.6  32.1  33.6  29.6  33.0 | 16.5 M | 7
+  shared keepall     31.6  38.9  48.8  57.6  61.9 | 13.5 M | 31
+  shared long        39.2 | 15.8 M | 8
+  shared placebo      3.2   2.2   1.6   1.7   1.4 | 20.4 M | 13
+  shared nogate      28.8  36.3  45.2  51.8  57.0 | 13.8 M | 24
+  shared randset     27.5  33.5  39.5  45.4  49.4 | 14.8 M | 19
+  shared given       30.8  37.8  47.3  57.4  64.8 | 13.5 M | 23
+  shared tuned       33.4  41.1  50.9  59.4  64.3 | 13.1 M | 26
+  shared moresearch  20.6 | 0.0 M | 0
+  none   frozen      19.9 | 0.0 M | 0
+  none   full        19.9  19.9  19.9  19.9  19.9 | 18.4 M | 0
+  none   fixed       19.9  19.9  19.9  19.9  19.9 | 18.4 M | 0
+  none   setonly     19.9  19.9  19.9  19.9  19.9 | 18.4 M | 0
+  none   wiped       19.9  19.9  19.9  19.9  19.9 | 18.4 M | 0
+  none   keepall     19.9  19.9  19.9  19.9  19.9 | 18.4 M | 0
+  none   long        19.9 | 18.3 M | 0
+  none   placebo     10.9   8.8   7.2   6.4   5.9 | 19.8 M | 14
+  none   nogate      13.3  10.5   8.6   7.2   7.0 | 19.5 M | 13
+  none   randset     19.9  19.9  19.9  19.9  19.9 | 18.0 M | 0
+  none   given       19.9  19.9  19.9  19.9  19.9 | 18.4 M | 0
+  none   tuned       19.9  19.9  19.9  19.9  19.9 | 18.2 M | 0
+  none   moresearch  21.9 | 0.0 M | 0
+C1 fixed-frozen, shared +47.91 (+43.74 to +52.09) OK
+C2 fixed-frozen, none   +0.00 (+0.00 to +0.00) OK
+C3 placebo-frozen       -18.50 (-19.04 to -17.96) OK
+planned tests, 5 tests, intervals at 99.00%
+  P1 fixed-wiped       +34.89 (+28.08 to +41.70) | above 0, at least 2
+  P2 fixed-moresearch  +47.28 (+41.73 to +52.83) | above 0, at least 2
+  P3 fixed-long        +28.61 (+23.00 to +34.22) | above 0, at least 2
+  P4 full-fixed        -0.11 (-1.33 to +1.11) | no useful difference
+  P5 given-fixed       -3.04 (-7.54 to +1.45) | not shown
+described only, 95%
+  withdrawn measure, steps larger (cannot be positive here) -3.08 (-4.65 to -1.50)
+  tuned-fixed -3.59 (-7.59 to +0.42)
+  randset-fixed -18.43 (-24.87 to -12.00)
+  nogate-fixed -10.87 (-15.29 to -6.45)
+  keepall-fixed -5.96 (-7.65 to -4.26)
+  interaction full-fixed-setonly+wiped +0.04 (-1.27 to +1.36)
+  fixed: worlds whose depth-1 score fell at least once 15 | depth-1 score of 20, per generation 19.3 19.2 19.1 19.0 19.0
+  fixed: gain per step +11.7 +7.3 +9.9 +11.4 +7.6 | worlds with five gains in a row 16 of 46
+  full: worlds whose depth-1 score fell at least once 14 | depth-1 score of 20, per generation 19.3 19.2 19.1 19.2 19.2
+  full: gain per step +11.7 +7.2 +10.3 +10.5 +8.1 | worlds with five gains in a row 16 of 46

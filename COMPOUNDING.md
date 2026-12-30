@@ -5,6 +5,8 @@ What we mean by compounding, what the experiments show, and where to check it. W
 
 **Added on 29 December 2026:** these problems are not hard for an established method. A decision diagram, a textbook technique, solved 87.1 of 100 of the new problems in these 45 worlds without any learning; our growing knowledge solved 53.7. The comparisons between our own methods stay as they are, but they show nothing about skill at building circuits. This comparison was not planned beforehand, the diagram's bookkeeping is not counted in its steps, and it was checked only by a second session of the same project, on 18 of the 45 worlds.
 
+**Added on 30 December 2026:** [five generations joined in one chain](five-generations-2026-12-30/README.md). A library grown over five generations solved 69.2 of 100 new tasks, against 34.1 when it was wiped each time (+35.1, 99% interval 28.6 to 41.7), with gains in every generation on average. The worlds were built with recurring parts; without them the gain was 0. This supports claim D in one more kind of simulated world. It does not support F: changing the improver itself added nothing.
+
 ## Eight different claims
 | | Claim | Status | Evidence |
 |---|---|---|---|

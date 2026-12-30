@@ -1,0 +1,8 @@
+R1 fixed - wiped                           +14.90 (+10.49 to +19.31) p 2.4e-10 sd 11.2 n 40
+R2 fixed - long                             +7.35 (+2.76 to +11.94) p 0.00027 sd 11.6 n 40
+R3 fixed - moresearch                      +18.52 (+14.52 to +22.53) p 3.6e-14 sd 10.1 n 40
+fixed 38.7 learning Mops 4.1
+wiped 23.8 learning Mops 4.6
+long 31.3 learning Mops 4.4
+moresearch 20.1 learning Mops 0.0
+frozen 19.5 | fixed per generation [25.4, 33.0, 37.1, 38.1, 38.7]

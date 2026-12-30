@@ -1,0 +1,38 @@
+gate.py 358900e9c2615c7e
+valid run accepted: 11 tasks solved, 8 entries adopted, {'parent': 9, 'proposals': [15, 9], 'of': 50}
+valid finished line accepted by the exam
+refused     true answers read from the world | entry is not a piece of the solutions it names
+HOLE        true answers in the placebo arm | the control arm took the true answers: 30 of 50
+refused     same task named several times | origin names too few tasks
+refused     too few origins for the settings | origin names too few tasks
+refused     more entries than the settings allow | more new entries than the settings allow
+refused     settings of the first proposal | first proposal must keep the settings
+HOLE        trying the validation tasks beforehand | validation tasks can be tried in the learner's process without being counted
+HOLE        own solution written into the gate | learner in the same process writes its own 'found' solution
+HOLE        one grant, second run | same grant used twice after deleting two files
+refused     changed first row | chain broken: TMP/g11/chains/8-shared-full.jsonl
+refused     changed last row | chain does not end at its sealed head: TMP/g12/chains/8-shared-full.jsonl
+refused     cut-off chain file | line not finished: TMP/g13/chains/8-shared-full.jsonl
+refused     chain file and head cut together | line not finished: TMP/g14/chains/8-shared-full.jsonl
+refused     unfinished line in the exam | line not finished: TMP/g15/chains/8-shared-full.jsonl
+refused     line of another run in the exam | row of another run: TMP/g16/chains/8-shared-full.jsonl
+refused     practice after the file was emptied | chain file was changed
+refused     proposal changed after admission
+refused     returned row changed after admission
+refused     proposal without practice | no practice before the proposal
+refused     practice twice | practice was already done
+refused     own score sent along | wrong fields
+refused     grant signed by another key | signature of the grant is not valid
+refused     grant without signature | no authorization
+refused     grant changed after signing | signature of the grant is not valid
+refused     arm not granted | arm not authorized
+refused     world not granted | world not authorized
+refused     budget NaN | grant budget
+refused     budget true | grant budget
+refused     other code | code is not the code that was authorized
+refused     arms as text | grant lists
+refused     config NaN | config lenexp
+refused     config true | config topk
+refused     config too large | config cap
+refused     budget used up | budget used up
+{'HOLE': 4, 'refused': 30}

@@ -22,6 +22,13 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: five generations joined in one chain
+**Handing knowledge on paid off in every generation on average. Improving the improver added nothing.** [A planned test in 72 made-up worlds](five-generations-2026-12-30): with a library of program parts grown over five generations, a system solved 69 of 100 new tasks. It solved 34 when the library was thrown away each time (difference +35.1, 99% interval 28.6 to 41.7), and 21 without learning.
+- **Read this with it:** 48 of the worlds were built so that parts recur, so growth was possible by construction, and storing parts is a known method. In the 24 worlds where nothing recurs the gain was exactly 0. Learning needs extra computing; spent on plain search instead, it brought 22 of 100.
+- **Held on 100 new worlds:** +46.8 against no learning (95% interval 44.1 to 49.5). With a quarter of the operations it was still better than starting empty, but by less: +14.9 (98.3% interval 10.5 to 19.3). A repair meant to protect easy tasks made the total worse and was rejected.
+- **Not recursive self-improvement:** changing the improver's own settings made no useful difference, -0.2 points (99% interval -1.4 to +1.0).
+- **[A second planned test](inherited-step-size-2026-12-30)** went the other way: a search that inherited its rule and its step size ended worse than one that inherited nothing, by 0.52 points of waste (95% interval 0.30 to 0.74). Inheriting the step size on top of the rule was not shown to help or harm: -0.25 (-0.51 to +0.01).
+
 ## New on 30 December 2026: finding principles and laws, building models of the world
 **[Directive 148](DIRECTIVE_148.md): we know of no new principle or law found by any program of ours.** New look: [predicting well is not the same as having found the law](law-or-good-fit-2026-12-30). A program that finds equations foretold 76 of 80 simulated systems well from usual starting points; in 23 of these 76 its equations were not exactly the true ones, in 11 by a sizeable error. A known method, textbook systems.
 

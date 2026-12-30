@@ -1,0 +1,26 @@
+gate.py e669a2329e1bbe56
+valid run accepted; tasks solved in generation 1: 7
+HOLE        true answers read from the world and passed off as findings | adopted, solved 8 -> 20 of 40
+HOLE        entry that is in none of its named solutions | passes all checks; whether it is adopted depends only on its score
+HOLE        work reported as zero | 7 solved tasks recorded with 0 operations of learning
+HOLE        one grant, second run | same grant used twice after deleting two files
+HOLE        exam on a changed chain file | scored without a word
+HOLE        exam on a cut-off chain file | scored without a word
+refused     chain goes on after its file was emptied | chain file was changed
+refused     proposal changed after admission
+refused     wrong solution | claimed solution does not solve its task
+refused     own score sent along | wrong fields
+refused     grant signed by another key | signature of the grant is not valid
+refused     grant without signature | no authorization
+refused     grant changed after signing | signature of the grant is not valid
+refused     arm not granted | arm not authorized
+refused     world not granted | world not authorized
+refused     budget NaN | grant budget
+refused     budget true | grant budget
+refused     other code | code is not the code that was authorized
+HOLE        arms as text
+refused     config NaN | config lenexp
+refused     config true | config topk
+refused     config too large | config cap
+refused     budget used up | budget used up
+{'HOLE': 7, 'refused': 16}

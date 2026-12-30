@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) |
-| Its result | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
+| Newest experiment | [Do five joined generations build on each other?](five-generations-2026-12-30) |
+| Its result | Handing on the library: +35.1 against starting empty, +47.5 against plain search, +28.9 against one learner with all data. Improving the improver: -0.2 (-1.4 to +1.0). A made-up world in which growth was possible by construction. Planned, internal. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -91,6 +91,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Settings found by the program's own search were not usefully better than random search. ([joining-sources-made-up-scenes-2026-12-30](joining-sources-made-up-scenes-2026-12-30))
 - Correcting the clock and naming contradictions made the answers slightly worse in scenes without a planted contradiction. ([joining-sources-made-up-scenes-2026-12-30](joining-sources-made-up-scenes-2026-12-30))
 - In scenes that break the format the gain of stage 3 is not shown. ([joining-sources-made-up-scenes-2026-12-30](joining-sources-made-up-scenes-2026-12-30))
+- Inheriting rule and step size ended worse than inheriting nothing. ([inherited-step-size-2026-12-30](inherited-step-size-2026-12-30))
+- No gain was shown after the first generation. ([inherited-step-size-2026-12-30](inherited-step-size-2026-12-30))
+- In a new world, starting with both inherited things was worse than starting from the textbook rule. ([inherited-step-size-2026-12-30](inherited-step-size-2026-12-30))
 - Inheriting the improver's own settings was not shown to help. ([inherited-improver-settings-2026-12-30](inherited-improver-settings-2026-12-30))
 - Five generations were not shown better than one long search. ([inherited-improver-settings-2026-12-30](inherited-improver-settings-2026-12-30))
 - An agent built by hand was as good before tuning as five generations at the end. ([inherited-improver-settings-2026-12-30](inherited-improver-settings-2026-12-30))
@@ -104,6 +107,12 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Replacing the top level by its own product made the final improvers worse. ([fixed-or-replaced-improver-2026-12-30](fixed-or-replaced-improver-2026-12-30))
 - The better improvers of the fixed line brought no better solver in the last generation. ([fixed-or-replaced-improver-2026-12-30](fixed-or-replaced-improver-2026-12-30))
 - The replaced line almost stopped finding improvers after generation 3. ([fixed-or-replaced-improver-2026-12-30](fixed-or-replaced-improver-2026-12-30))
+- Improving the improver's settings added nothing. ([five-generations-2026-12-30](five-generations-2026-12-30))
+- Improver settings learned in another world were not shown to help. ([five-generations-2026-12-30](five-generations-2026-12-30))
+- The repair for easy tasks made the whole result worse. ([five-generations-2026-12-30](five-generations-2026-12-30))
+- Five gains in a row in only 16 of 48 worlds. ([five-generations-2026-12-30](five-generations-2026-12-30))
+- With a quarter of the operations growth nearly stops after generation 3. ([five-generations-2026-12-30](five-generations-2026-12-30))
+- With a quarter of the operations easy tasks were forgotten: -7.4 (about -12.5 to -2.2), counted afterwards. ([five-generations-2026-12-30](five-generations-2026-12-30))
 - Both gains picked as the best of 18 were gone in the exam. ([first-looks-against-exams-2026-12-30](first-looks-against-exams-2026-12-30))
 - Two other first looks shrank to 0.18 and 0.28 of their size. ([first-looks-against-exams-2026-12-30](first-looks-against-exams-2026-12-30))
 - Experience from the most similar data set, by our measure, did worst in the table: up to 19.2% more error. ([experience-on-real-series-2026-12-30](experience-on-real-series-2026-12-30))

@@ -709,6 +709,96 @@
    "outside_replications": 0
   },
   {
+   "folder": "inherited-step-size-2026-12-30",
+   "id": "inherited-step-size-2026-12-30",
+   "initiative": "Directive 156",
+   "title": "Does a search get better when each generation inherits how it searches?",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No. It left 0.52 percentage points more waste (0.30 to 0.74) than five searches that inherit nothing; against inheriting only the rule no difference was shown, -0.25 (-0.51 to +0.01). Only the first of five generations gained. One made-up packing task, 120 lines, planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py",
+    "python3 compounding_benchmark.py run PLAN.json new.json"
+   ],
+   "limitations": [
+    "One made-up task and one way of adjusting the steps.",
+    "Equal measurements, not equal processor time.",
+    "The world was chosen after pilots on other seeds; the plan was not public before the run.",
+    "No CAIN-42 engine took part.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Inheriting rule and step size ended worse than inheriting nothing.",
+    "No gain was shown after the first generation.",
+    "In a new world, starting with both inherited things was worse than starting from the textbook rule."
+   ],
+   "related": [
+    "inherited-improver-settings-2026-12-30",
+    "fixed-or-replaced-improver-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "second-order-against-nothing-packing",
+     "category": "second_order",
+     "question": "Does inheriting rule and step size beat inheriting nothing, at equal measurements?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.52 (-0.74 to -0.30) percentage points of waste saved",
+     "file": "result_rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "second-order-against-first-order-packing",
+     "category": "second_order",
+     "question": "Does inheriting the step size as well beat inheriting only the rule?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.25 (-0.51 to +0.01)",
+     "file": "result_rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "third-order-against-second-order-packing",
+     "category": "second_order",
+     "question": "Does adjusting the adjustment help?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.06 (-0.18 to +0.30)",
+     "file": "result_rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "first-order-against-no-search-packing",
+     "category": "first_order",
+     "question": "Does a search over five generations beat the textbook rule?",
+     "outcome": "SUPPORTED",
+     "result": "+0.83 (+0.65 to +1.01)",
+     "file": "result_rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "inherit-both-new-world-packing",
+     "category": "transfer",
+     "question": "Does starting with inherited rule and step size help in a new world?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.43 (-0.72 to -0.15)",
+     "file": "result_rows.jsonl",
+     "exploratory": false
+    },
+    {
+     "id": "step-adjusting-alone-packing",
+     "category": "second_order",
+     "question": "Does adjusting the step size alone help when each generation starts anew?",
+     "outcome": "DESCRIPTIVE",
+     "result": "-0.52 (-0.73 to -0.31), not planned",
+     "file": "result_rows.jsonl",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "c0c6eacc9bdb3e497ec0f4ffec98d04c3f6d5e5df20c994abab517136546f043",
+   "outside_replications": 0
+  },
+  {
    "folder": "inherited-improver-settings-2026-12-30",
    "id": "inherited-improver-settings-2026-12-30",
    "initiative": "Directive 105, part B",
@@ -979,6 +1069,116 @@
     }
    ],
    "manifest_sha256": "ef7e46a15df0398fba60521377ef1ecbb81f0c2cc337d16b3afc280468cacea8",
+   "outside_replications": 0
+  },
+  {
+   "folder": "five-generations-2026-12-30",
+   "id": "five-generations-2026-12-30",
+   "initiative": "Directives 157 to 172",
+   "title": "Do five joined generations build on each other?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Handing on the library: +35.1 against starting empty, +47.5 against plain search, +28.9 against one learner with all data. Improving the improver: -0.2 (-1.4 to +1.0). A made-up world in which growth was possible by construction. Planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Growth was possible by construction; library learning is a known method.",
+    "One made-up world, one kind of task.",
+    "The exam program crashed after sealing and was repaired before any score existed.",
+    "A test key, not a person, approved the runs.",
+    "No CAIN-42 engine took part.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Improving the improver's settings added nothing.",
+    "Improver settings learned in another world were not shown to help.",
+    "The repair for easy tasks made the whole result worse.",
+    "Five gains in a row in only 16 of 48 worlds.",
+    "With a quarter of the operations growth nearly stops after generation 3.",
+    "With a quarter of the operations easy tasks were forgotten: -7.4 (about -12.5 to -2.2), counted afterwards."
+   ],
+   "related": [
+    "inherited-improver-settings-2026-12-30"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "library-handed-on-against-empty-start",
+     "category": "benchmark",
+     "question": "Does handing on the library beat starting empty each generation?",
+     "outcome": "SUPPORTED",
+     "result": "+35.1 (+28.6 to +41.7)",
+     "file": "run/exam.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "library-handed-on-against-plain-search",
+     "category": "benchmark",
+     "question": "Does it beat plain search that also spends the learning operations?",
+     "outcome": "SUPPORTED",
+     "result": "+47.5 (+42.1 to +52.8)",
+     "file": "run/exam.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "library-handed-on-against-one-learner",
+     "category": "benchmark",
+     "question": "Does it beat one learner with all data at once?",
+     "outcome": "SUPPORTED",
+     "result": "+28.9 (+23.5 to +34.3)",
+     "file": "run/exam.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "improver-changes-own-settings",
+     "category": "second_order",
+     "question": "Does it help when the improver changes and inherits its settings?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.2 (-1.4 to +1.0)",
+     "file": "run/exam.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "improver-settings-from-another-world",
+     "category": "transfer",
+     "question": "Do improver settings learned elsewhere help?",
+     "outcome": "NOT_SHOWN",
+     "result": "-2.9 (-7.2 to +1.4)",
+     "file": "run/exam.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "plain-search-first-easy-tasks",
+     "category": "benchmark",
+     "question": "Does searching first without the library win back easy tasks?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.5 (-3.1 to +2.1)",
+     "file": "cycle2/run2/exam.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "plain-search-first-all-tasks",
+     "category": "benchmark",
+     "question": "Does searching first without the library leave the whole result at least as good?",
+     "outcome": "CONTRADICTED",
+     "result": "-3.7 (-6.4 to -1.0)",
+     "file": "cycle2/run2/exam.jsonl.gz",
+     "exploratory": false
+    },
+    {
+     "id": "library-handed-on-quarter-operations",
+     "category": "benchmark",
+     "question": "Does inheritance still beat starting empty with a quarter of the operations?",
+     "outcome": "SUPPORTED",
+     "result": "+14.9 (+10.5 to +19.3)",
+     "file": "cycle2/run3/exam.jsonl.gz",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "6936fb18fab6508c23924fb11550c11a10a696d74352b4ffd0656879f57000f9",
    "outside_replications": 0
   },
   {

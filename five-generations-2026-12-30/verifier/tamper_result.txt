@@ -1,0 +1,19 @@
+as it should untouched copy (must pass) | 
+as it should score changed, resealed | PROBLEM chk-0-shared-full 2: child measured 4, written [9, 2]
+as it should last generation cut off | PROBLEM chk-0-shared-full: 4 generations
+as it should chain of another world put in, resealed | PROBLEM chk-0-shared-full generation 1: wrong label
+as it should exam: bad rows left out | PROBLEM exam: 3 rows missing, 0 extra
+as it should grant changed, signed with a new key | PROBLEM public key is not the one fixed in the plan
+6 of 6 as they should
+as it should all scores of a generation raised together, resealed | PROBLEM chk-0-shared-full generation 1: decision does not follow from the scores
+as it should entry replaced, resealed | PROBLEM chk-0-shared-full generation 2: origins do not fit
+as it should last generation cut off, resealed | PROBLEM chk-0-shared-full: 4 generations
+as it should one line deleted, resealed | PROBLEM chains: missing ['chk-0-shared-full'] extra []
+as it should exam row twice | PROBLEM exam: row twice
+5 of 5 as they should
+as it should score changed | PROBLEM chk-0-shared-full generation 3: parent hash wrong
+as it should origin changed, resealed | PROBLEM chk-0-shared-full generation 5: new origin wrong
+as it should generations 2 and 3 swapped, resealed | PROBLEM chk-0-shared-full generation 2: wrong label
+as it should exam: 'full' raised by 15 | PROBLEM exam (('chk-0', True), 'full', 2): measured (10, 144428), written (25, 144428)
+as it should grant changed | PROBLEM grant: signature wrong
+5 of 5 as they should
