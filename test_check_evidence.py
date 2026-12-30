@@ -116,7 +116,7 @@ class T(unittest.TestCase):
         for field, one in (("claims", GOOD["claims"][0]), ("experiments", XP), ("outside_checks", s.OUT)):
             for k in one:
                 for v in s.WRONG:
-                    if (k, v) in (("exploratory", True), ("claim", "")) or k == "question": s.beside(**{field: [{**one, k: v}]}); continue      # free words: only no crash
+                    if (k, v) in (("exploratory", True), ("claim", "")): s.beside(**{field: [{**one, k: v}]}); continue      # free words: only no crash
                     s.assertTrue(s.beside(**{field: [{**one, k: v}]}), (field, k, v))
         s.beside(source_revision={"commit": 3}); s.exactly("must be null or a record with a commit: source_revision")
 if __name__ == "__main__": unittest.main()

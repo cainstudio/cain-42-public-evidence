@@ -78,7 +78,7 @@ def check(folder):
     names = [str(x.get("id")) for x in e["experiments"] if isinstance(x, dict)]
     if not names or len(names) != len(set(names)): say("experiments: at least one, every id once")
     for x in e["experiments"]:
-        if not isinstance(x, dict) or set(x) != {"id", "category", "question", "outcome", "result", "file", "exploratory"} or x["category"] not in CATEGORY or x["outcome"] not in OUTCOME or not str(x["result"]).strip() or not isinstance(x["id"], str) or not x["id"].strip(): say(f"malformed experiment: {x.get('id') if isinstance(x, dict) else x}"); continue
+        if not isinstance(x, dict) or set(x) != {"id", "category", "question", "outcome", "result", "file", "exploratory"} or x["category"] not in CATEGORY or x["outcome"] not in OUTCOME or not all(isinstance(x[k], str) and x[k].strip() for k in ("id", "question", "result", "file")) or not isinstance(x["exploratory"], bool): say(f"malformed experiment: {x.get('id') if isinstance(x, dict) else x}"); continue
         if x["file"] not in e["raw_results"]: say(f"experiment without its raw result: {x['id']}")
     r = e["source_revision"]
     if r and r.get("commit") and r.get("public") and r.get("local"):         # a commit of this same repository
@@ -89,7 +89,7 @@ def check(folder):
     for c in e["reproduce"]:
         m = re.search(r"python3?\s+(?:-\w+\s+)*([\w./-]+\.py)", c)
         if m and not (inside(folder, m[1]) or inside(folder.parent, m[1])): say(f"command names a missing program: {m[1]}")
-    outside = [x for x in e["outside_checks"] if isinstance(x, dict) and x.get("same_project") is False and str(x.get("by", "")).strip() and inside(folder, x.get("report", ""))]
+    outside = [x for x in e["outside_checks"] if isinstance(x, dict) and x.get("same_project") is False and all(isinstance(x.get(k), str) and x[k].strip() for k in ("by", "kind")) and inside(folder, x.get("report", ""))]
     if len(outside) != len(e["outside_checks"]): say("an outside check needs: by, kind, report (a file here), same_project false")
     if e["status"] == "INDEPENDENTLY_VERIFIED" and not outside: say("INDEPENDENTLY_VERIFIED without an outside report")
     if e["status"] == "EXTERNALLY_REPLICATED" and not any(x.get("kind") == "replication" for x in outside): say("EXTERNALLY_REPLICATED without an outside replication report")
