@@ -1,0 +1,168 @@
+{
+ "id": "experience-on-real-series-2026-12-30",
+ "initiative": "Directives 109, 111, 114 and 115",
+ "title": "Five small tests of experience and group work on real data: mostly no gain",
+ "category": "negative",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Do experience from another data set, a group of methods, a learned warning, a repair of bad values or a rule for the next skill bring a gain over simple rivals?",
+ "result": "Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data.",
+ "raw_results": [
+  "rows_pairs.csv",
+  "rows_teachers.csv",
+  "rows_group.csv",
+  "rows_copies.csv",
+  "rows_warning.csv",
+  "rows_bad_values.csv",
+  "rows_skills.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "one other set helps in 26 of 42 pairs, worst +19.2%",
+   "file": "check.txt",
+   "contains": "helps in 26 of 42 pairs, harms by more than 2% in 13, worst +19.2%"
+  },
+  {
+   "claim": "trial on the own past",
+   "file": "check.txt",
+   "contains": "15 of 16 harmful pairs noticed, 11 false alarms among 26"
+  },
+  {
+   "claim": "most similar teacher",
+   "file": "check.txt",
+   "contains": "most similar teacher: +2.4 [-5.0, +9.8], worst +19.2"
+  },
+  {
+   "claim": "own past",
+   "file": "check.txt",
+   "contains": "no teacher: learn on the own past: -7.4 [-12.7, -2.1], worst -2.2"
+  },
+  {
+   "claim": "group against one plain rule",
+   "file": "check.txt",
+   "contains": "all seven, learned shares | against always smoothing with trend (picked afterwards): -1.1 [-9.7, +7.4], better in 5 of 7"
+  },
+  {
+   "claim": "group against the choice beforehand",
+   "file": "check.txt",
+   "contains": "all seven, learned shares | against best single engine, chosen beforehand: -8.5 [-14.5, -2.5], better in 7 of 7"
+  },
+  {
+   "claim": "copies",
+   "file": "check.txt",
+   "contains": "20 copies: held 66%, one vote per source 81%"
+  },
+  {
+   "claim": "warning against the usual sign",
+   "file": "check.txt",
+   "contains": "all five signs against mean past error: -1.6 [-7.3, +4.2]"
+  },
+  {
+   "claim": "repair costs on clean data",
+   "file": "check.txt",
+   "contains": "none: nothing done 1.144, repaired always 1.198, repaired unless several in a row 1.196"
+  },
+  {
+   "claim": "a true shift",
+   "file": "check.txt",
+   "contains": "true lasting shift: nothing done 2.061, repaired always 3.658, repaired unless several in a row 2.276"
+  },
+  {
+   "claim": "weakest skill first",
+   "file": "check.txt",
+   "contains": "3200 examples, weakest skill first: -5.64 [-6.01, -5.27]"
+  },
+  {
+   "claim": "no rule better",
+   "file": "check.txt",
+   "contains": "rules better than equal shares beyond doubt: none"
+  }
+ ],
+ "negative_findings": [
+  "Experience from the most similar data set, by our measure, did worst in the table: up to 19.2% more error.",
+  "A group of seven methods was not shown to beat one plain method; our first report of a gain had used a poor rival.",
+  "Repairing bad values made forecasts worse on clean data and after a true lasting shift.",
+  "Practising the weakest skill first cost up to 5.6 points; no rule beat equal shares beyond doubt."
+ ],
+ "limitations": [
+  "Exploratory, seven old public data sets that also taught each other, many comparisons without correction.",
+  "The 40 sets of skills share the same pictures, so they are not independent.",
+  "In a second count that learned the weights in another way, 25 instead of 26 of the 42 cases helped.",
+  "The faults were planted and are large; a strong rival is missing in that test.",
+  "All checks come from sessions of AI models of the same family; nobody outside has repeated it."
+ ],
+ "related": [
+  "forecast-mixtures-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "experience-one-set",
+   "category": "transfer",
+   "question": "Does the most similar other data set make a better start than equal weights?",
+   "outcome": "NOT_SHOWN",
+   "result": "+2.4% error [-5.0, +9.8], worst set +19.2%",
+   "file": "rows_teachers.csv",
+   "exploratory": true
+  },
+  {
+   "id": "experience-own-past",
+   "category": "first_order",
+   "question": "Does learning weights on the own past beat equal weights?",
+   "outcome": "DESCRIPTIVE",
+   "result": "-7.4% error [-12.7, -2.1], better in 7 of 7 sets; equal weights are a weak rival, so no gain is claimed",
+   "file": "rows_teachers.csv",
+   "exploratory": true
+  },
+  {
+   "id": "group-against-one",
+   "category": "negative",
+   "question": "Does a group of seven methods beat one plain method?",
+   "outcome": "NOT_SHOWN",
+   "result": "-1.1% error [-9.7, +7.4], better in 5 of 7 sets",
+   "file": "rows_group.csv",
+   "exploratory": true
+  },
+  {
+   "id": "copies-as-votes",
+   "category": "verification",
+   "question": "Do copies among the voters make a range look safer than it is?",
+   "outcome": "DESCRIPTIVE",
+   "result": "with 20 copies an 80% range held 66%; with one vote per source 81%",
+   "file": "rows_copies.csv",
+   "exploratory": true
+  },
+  {
+   "id": "warning-of-poor-forecast",
+   "category": "negative",
+   "question": "Do five signs warn better of a poor forecast than the mean past error?",
+   "outcome": "NOT_SHOWN",
+   "result": "-1.6% [-7.3, +4.2]",
+   "file": "rows_warning.csv",
+   "exploratory": true
+  },
+  {
+   "id": "repair-of-bad-values",
+   "category": "negative",
+   "question": "Does automatic repair of bad last values help on clean data?",
+   "outcome": "DESCRIPTIVE",
+   "result": "no: error 1.196 against 1.144; it helps with large planted faults",
+   "file": "rows_bad_values.csv",
+   "exploratory": true
+  },
+  {
+   "id": "next-skill",
+   "category": "negative",
+   "question": "Does any rule for the next skill beat equal shares?",
+   "outcome": "NOT_SHOWN",
+   "result": "none beyond doubt; weakest first -2.0 to -5.6 points",
+   "file": "rows_skills.csv",
+   "exploratory": true
+  }
+ ]
+}

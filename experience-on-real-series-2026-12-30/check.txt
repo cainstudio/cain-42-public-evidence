@@ -1,0 +1,72 @@
+GROUP: percent error against a rival, seven sets
+  all seven, learned shares | against always smoothing with trend (picked afterwards): -1.1 [-9.7, +7.4], better in 5 of 7
+  all seven, equal shares | against always smoothing with trend (picked afterwards): +2.4 [-7.8, +12.5], better in 4 of 7
+  all seven, learned shares | against best single engine, chosen beforehand: -8.5 [-14.5, -2.5], better in 7 of 7
+  all seven, equal shares | against best single engine, chosen beforehand: -5.4 [-11.3, +0.5], better in 6 of 7
+  best pair, equal shares, chosen beforehand | against best single engine, chosen beforehand: -6.9 [-13.8, +0.1], better in 6 of 7
+  routing: each series to its best engine so far | against best single engine, chosen beforehand: -6.9 [-17.9, +4.0], better in 4 of 7
+COPIES: 80% range built on the spread of the votes
+  0 copies: held 81%, one vote per source 81%, error of the plain mean 1.016
+  2 copies: held 80%, one vote per source 82%, error of the plain mean 1.024
+  5 copies: held 77%, one vote per source 82%, error of the plain mean 1.042
+  10 copies: held 73%, one vote per source 82%, error of the plain mean 1.067
+  20 copies: held 66%, one vote per source 81%, error of the plain mean 1.095
+EXPERIENCE FROM ONE OTHER SET: helps in 26 of 42 pairs, harms by more than 2% in 13, worst +19.2%; trial on the own past: 15 of 16 harmful pairs noticed, 11 false alarms among 26
+  one teacher by chance (mean of six): +0.2 [-2.5, +2.8], worst +4.3
+  most similar teacher: +2.4 [-5.0, +9.8], worst +19.2
+  teacher that did best on the own past: -5.0 [-12.3, +2.2], worst +5.0
+  the same, or none if none helps there: -5.8 [-12.2, +0.7], worst +0.1
+  all six teachers together: -3.3 [-6.4, -0.2], worst +0.4
+  no teacher: learn on the own past: -7.4 [-12.7, -2.1], worst -2.2
+  own past, only 5 series: -2.8 [-8.2, +2.7], worst +4.6
+  half own past, half six teachers: -6.4 [-11.0, -1.8], worst -1.6
+WARNING OF A POOR FORECAST: score of a limit on the error, percent against the same doubt for all
+  disagreement of the methods: -7.4 [-14.0, -0.8]
+  last error of the same series: -9.6 [-26.4, +7.1]
+  mean past error of the same series: -10.6 [-25.4, +4.2]
+  usual range width (spread of recent changes): -9.8 [-25.9, +6.3]
+  all five signs: -12.6 [-24.4, -0.7]
+  all six signs: -12.5 [-24.5, -0.6]
+  all five signs against mean past error: -1.6 [-7.3, +4.2]
+PLANTED BAD VALUES: mean scaled error, mean over the sets
+  none: nothing done 1.144, repaired always 1.198, repaired unless several in a row 1.196
+  one wild value: nothing done 3.245, repaired always 1.529, repaired unless several in a row 1.527
+  wrong unit (x10): nothing done 41.439, repaired always 1.331, repaired unless several in a row 1.332
+  stuck at one value (4): nothing done 7.589, repaired always 1.411, repaired unless several in a row 1.582
+  missing written as 0 (2): nothing done 6.633, repaired always 1.584, repaired unless several in a row 1.642
+  true lasting shift: nothing done 2.061, repaired always 3.658, repaired unless several in a row 2.276
+NEXT SKILL: points of correct answers against equal shares, 40 sets of 8 skills (95%)
+  640 examples, chance: -0.26 [-0.46, -0.06]
+  640 examples, equal shares, but with check examples: -0.87 [-1.07, -0.66]
+  640 examples, weakest skill first: -2.02 [-2.40, -1.64]
+  640 examples, weakest, unless stuck: -0.98 [-1.29, -0.67]
+  640 examples, where progress was seen: -1.10 [-1.40, -0.79]
+  640 examples, usual learning curve: -0.96 [-1.28, -0.65]
+  640 examples, weakest skill first (free check): -0.95 [-1.21, -0.68]
+  640 examples, weakest, unless stuck (free check): +0.19 [-0.01, +0.38]
+  640 examples, where progress was seen (free check): -0.34 [-0.60, -0.08]
+  640 examples, usual learning curve (free check): -0.21 [-0.41, -0.00]
+  640 examples, all known afterwards: +2.20 [+1.99, +2.42]
+  1600 examples, chance: -0.15 [-0.28, -0.01]
+  1600 examples, equal shares, but with check examples: -1.28 [-1.44, -1.11]
+  1600 examples, weakest skill first: -4.62 [-5.02, -4.22]
+  1600 examples, weakest, unless stuck: -1.55 [-1.89, -1.21]
+  1600 examples, where progress was seen: -2.42 [-2.73, -2.11]
+  1600 examples, usual learning curve: -1.37 [-1.59, -1.16]
+  1600 examples, weakest skill first (free check): -3.15 [-3.48, -2.82]
+  1600 examples, weakest, unless stuck (free check): +0.11 [-0.09, +0.32]
+  1600 examples, where progress was seen (free check): -0.71 [-0.90, -0.52]
+  1600 examples, usual learning curve (free check): -0.56 [-0.74, -0.39]
+  1600 examples, all known afterwards: +1.93 [+1.80, +2.06]
+  3200 examples, chance: -0.01 [-0.11, +0.09]
+  3200 examples, equal shares, but with check examples: -0.89 [-1.00, -0.77]
+  3200 examples, weakest skill first: -5.64 [-6.01, -5.27]
+  3200 examples, weakest, unless stuck: -2.67 [-2.91, -2.43]
+  3200 examples, where progress was seen: -1.90 [-2.14, -1.66]
+  3200 examples, usual learning curve: -1.19 [-1.42, -0.96]
+  3200 examples, weakest skill first (free check): -4.28 [-4.56, -4.00]
+  3200 examples, weakest, unless stuck (free check): -1.00 [-1.24, -0.76]
+  3200 examples, where progress was seen (free check): -0.57 [-0.75, -0.39]
+  3200 examples, usual learning curve (free check): -0.40 [-0.59, -0.21]
+  3200 examples, all known afterwards: +1.58 [+1.48, +1.69]
+  rules better than equal shares beyond doubt: none

@@ -1,0 +1,106 @@
+rule,set,error
+"best single engine, chosen beforehand",tourism_monthly,1.507912
+"best single engine, chosen beforehand",hospital,0.807507
+"best single engine, chosen beforehand",fred_md,0.658675
+"best single engine, chosen beforehand",cif_2016,1.028194
+"best single engine, chosen beforehand",nn5_weekly,1.072050
+"best single engine, chosen beforehand",traffic_weekly,1.342195
+"best single engine, chosen beforehand",electricity_weekly,1.082997
+"best single engine of the set, known afterwards",tourism_monthly,1.478839
+"best single engine of the set, known afterwards",hospital,0.801610
+"best single engine of the set, known afterwards",fred_md,0.530572
+"best single engine of the set, known afterwards",cif_2016,0.750561
+"best single engine of the set, known afterwards",nn5_weekly,1.072050
+"best single engine of the set, known afterwards",traffic_weekly,1.318378
+"best single engine of the set, known afterwards",electricity_weekly,0.929448
+"all seven, equal shares",tourism_monthly,1.490093
+"all seven, equal shares",hospital,0.807000
+"all seven, equal shares",fred_md,0.635908
+"all seven, equal shares",cif_2016,0.857993
+"all seven, equal shares",nn5_weekly,1.020575
+"all seven, equal shares",traffic_weekly,1.344396
+"all seven, equal shares",electricity_weekly,0.956584
+"best pair, equal shares, chosen beforehand",tourism_monthly,1.373537
+"best pair, equal shares, chosen beforehand",hospital,0.786532
+"best pair, equal shares, chosen beforehand",fred_md,0.589089
+"best pair, equal shares, chosen beforehand",cif_2016,0.807978
+"best pair, equal shares, chosen beforehand",nn5_weekly,1.076445
+"best pair, equal shares, chosen beforehand",traffic_weekly,1.313482
+"best pair, equal shares, chosen beforehand",electricity_weekly,1.050512
+"best three, equal shares, chosen beforehand",tourism_monthly,1.384824
+"best three, equal shares, chosen beforehand",hospital,0.785831
+"best three, equal shares, chosen beforehand",fred_md,0.553456
+"best three, equal shares, chosen beforehand",cif_2016,0.891181
+"best three, equal shares, chosen beforehand",nn5_weekly,1.068564
+"best three, equal shares, chosen beforehand",traffic_weekly,1.411112
+"best three, equal shares, chosen beforehand",electricity_weekly,1.052272
+"all seven, learned shares",tourism_monthly,1.357636
+"all seven, learned shares",hospital,0.782490
+"all seven, learned shares",fred_md,0.600289
+"all seven, learned shares",cif_2016,0.819177
+"all seven, learned shares",nn5_weekly,1.024446
+"all seven, learned shares",traffic_weekly,1.326734
+"all seven, learned shares",electricity_weekly,0.957979
+routing: each series to its best engine so far,tourism_monthly,1.399069
+routing: each series to its best engine so far,hospital,0.827446
+routing: each series to its best engine so far,fred_md,0.530984
+routing: each series to its best engine so far,cif_2016,0.753416
+routing: each series to its best engine so far,nn5_weekly,1.086915
+routing: each series to its best engine so far,traffic_weekly,1.401378
+routing: each series to its best engine so far,electricity_weekly,1.045305
+always smoothing with trend (picked afterwards),tourism_monthly,1.507912
+always smoothing with trend (picked afterwards),hospital,0.807507
+always smoothing with trend (picked afterwards),fred_md,0.530572
+always smoothing with trend (picked afterwards),cif_2016,0.750561
+always smoothing with trend (picked afterwards),nn5_weekly,1.072050
+always smoothing with trend (picked afterwards),traffic_weekly,1.342195
+always smoothing with trend (picked afterwards),electricity_weekly,1.082997
+without last value,tourism_monthly,1.357615
+without last value,hospital,0.782490
+without last value,fred_md,0.600510
+without last value,cif_2016,0.819216
+without last value,nn5_weekly,1.024460
+without last value,traffic_weekly,1.326748
+without last value,electricity_weekly,0.957967
+without last season,tourism_monthly,1.386227
+without last season,hospital,0.787047
+without last season,fred_md,0.560979
+without last season,cif_2016,0.822415
+without last season,nn5_weekly,1.069207
+without last season,traffic_weekly,1.316463
+without last season,electricity_weekly,1.051106
+without last value + season,tourism_monthly,1.357760
+without last value + season,hospital,0.782417
+without last value + season,fred_md,0.599176
+without last value + season,cif_2016,0.819109
+without last value + season,nn5_weekly,1.024237
+without last value + season,traffic_weekly,1.326673
+without last value + season,electricity_weekly,0.958377
+without smoothing,tourism_monthly,1.356823
+without smoothing,hospital,0.782520
+without smoothing,fred_md,0.589733
+without smoothing,cif_2016,0.816748
+without smoothing,nn5_weekly,1.023392
+without smoothing,traffic_weekly,1.327610
+without smoothing,electricity_weekly,0.957554
+without smoothing + trend,tourism_monthly,1.359453
+without smoothing + trend,hospital,0.780581
+without smoothing + trend,fred_md,0.637027
+without smoothing + trend,cif_2016,0.879897
+without smoothing + trend,nn5_weekly,1.031852
+without smoothing + trend,traffic_weekly,1.324048
+without smoothing + trend,electricity_weekly,0.963451
+without Theta,tourism_monthly,1.357444
+without Theta,hospital,0.782877
+without Theta,fred_md,0.602143
+without Theta,cif_2016,0.818567
+without Theta,nn5_weekly,1.024905
+without Theta,traffic_weekly,1.327464
+without Theta,electricity_weekly,0.958888
+without pooled regression,tourism_monthly,1.429832
+without pooled regression,hospital,0.790230
+without pooled regression,fred_md,0.651851
+without pooled regression,cif_2016,0.810946
+without pooled regression,nn5_weekly,1.012381
+without pooled regression,traffic_weekly,1.369134
+without pooled regression,electricity_weekly,0.946354

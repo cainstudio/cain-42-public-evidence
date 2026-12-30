@@ -1,0 +1,11 @@
+hospital left out, only 0 series long enough
+nn5_weekly left out, only 0 series long enough
+traffic_weekly left out, only 0 series long enough
+mean scaled error over the sets long enough | nothing done | repair always | repair unless several in a row | noticed (always, guarded) | sets where the guarded repair is better
+none                       |  1.144 |  1.198 |  1.196 | 3%, 3% | 2 of 4
+one wild value             |  3.245 |  1.529 |  1.527 | 76%, 75% | 4 of 4
+wrong unit (x10)           | 41.439 |  1.331 |  1.332 | 98%, 97% | 4 of 4
+stuck at one value (4)     |  7.589 |  1.411 |  1.582 | 65%, 64% | 3 of 4
+missing written as 0 (2)   |  6.633 |  1.584 |  1.642 | 78%, 76% | 4 of 4
+true lasting shift         |  2.061 |  3.658 |  2.276 | 62%, 20% | 1 of 4
+series: 193
