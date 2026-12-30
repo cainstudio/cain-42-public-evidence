@@ -581,6 +581,57 @@
    "outside_replications": 0
   },
   {
+   "folder": "keep-several-models-2026-12-30",
+   "id": "keep-several-models-2026-12-30",
+   "initiative": "Directive 149",
+   "title": "Keep several models of a system, or choose one?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Averaging beat choosing by 0.060 to 0.112 in error. With the true reason missing, the plain average was still worse than the simplest model by 0.287. Known methods, 96 small systems, exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I look.py table rows.jsonl"
+   ],
+   "limitations": [
+    "Main averages were known before.",
+    "The limit of the alarm comes from the same systems.",
+    "Twelve comparisons, not corrected.",
+    "Internal check, nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "With the true reason missing, averaging was much worse than the simplest model.",
+    "Over all systems the plain average was not shown better than the simplest model.",
+    "Only 111 of 288 real values lay between the lowest and the highest forecast."
+   ],
+   "related": [
+    "digital-twin-real-job-queues-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "average-or-choose",
+     "category": "benchmark",
+     "question": "Is an average by fit better than the best-fitting model?",
+     "outcome": "SUPPORTED",
+     "result": "-0.060 (-0.087 to -0.032), minus is better",
+     "file": "look.txt",
+     "exploratory": true
+    },
+    {
+     "id": "average-reason-missing",
+     "category": "negative",
+     "question": "Is the plain average better than the simplest model when the true reason is missing?",
+     "outcome": "CONTRADICTED",
+     "result": "+0.287 (+0.207 to +0.367), minus is better",
+     "file": "look.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "49c4b2f733b07bb12abcf00a49f6f6b7a52bffb646e0d87347e156994559d7e0",
+   "outside_replications": 0
+  },
+  {
    "folder": "joining-sources-made-up-scenes-2026-12-30",
    "id": "joining-sources-made-up-scenes-2026-12-30",
    "initiative": "Directive 104",
