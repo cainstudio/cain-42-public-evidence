@@ -1,0 +1,101 @@
+{
+ "id": "digital-twin-real-job-queues-2026-12-30",
+ "initiative": "Directive 116",
+ "title": "Can a digital twin foretell what a change does to a real system?",
+ "category": "first_order",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Does a simulated copy of a real job system foretell its waiting times after a change better than simple rules?",
+ "result": "The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for \"nothing changes\"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems.",
+ "raw_results": [
+  "real-8.jsonl.gz",
+  "real-40.jsonl.gz",
+  "real-72.jsonl.gz",
+  "forecasts.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "simplest twin from the measured time",
+   "file": "check.txt",
+   "contains": "simplest twin, from the measured time       0.501"
+  },
+  {
+   "claim": "choosing a structure, all",
+   "file": "check.txt",
+   "contains": "from the measured time, all: +0.074 (-0.019 to +0.167)"
+  },
+  {
+   "claim": "choosing with an unknown part",
+   "file": "check.txt",
+   "contains": "from the measured time, pause: +0.625 (+0.488 to +0.763)"
+  },
+  {
+   "claim": "alarm",
+   "file": "check.txt",
+   "contains": "slow 0 of 24, pause 24 of 24"
+  },
+  {
+   "claim": "structure",
+   "file": "check.txt",
+   "contains": "right structure chosen in 37 of 72"
+  }
+ ],
+ "negative_findings": [
+  "Letting the twin choose a structure was not shown to help over all systems.",
+  "With a part it does not know, the choosing twin forecasts worse than assuming that nothing changes.",
+  "The alarm says nothing about the size of errors among the known kinds; the 95% range of the choosing twin holds in 64%."
+ ],
+ "limitations": [
+  "No plan was locked before; the best forecast was added after an attack by a second session.",
+  "One session wrote the real systems and the twin; jobs are waits, not useful work; one size of pause.",
+  "Each true value is a single run of 300 jobs; nobody outside has repeated it."
+ ],
+ "related": [
+  "job-queue-unknown-times-2026-12-29",
+  "finding-causes-exam-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "twin-measured-start",
+   "category": "first_order",
+   "question": "Does the simplest twin, started from the measured time, forecast better than \"nothing changes\"?",
+   "outcome": "SUPPORTED",
+   "result": "-0.250 in error (-0.307 to -0.193), found afterwards",
+   "file": "forecasts.csv",
+   "exploratory": true
+  },
+  {
+   "id": "twin-choice",
+   "category": "first_order",
+   "question": "Does it help when the twin chooses a structure?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.074 in error (-0.019 to +0.167), minus would help",
+   "file": "forecasts.csv",
+   "exploratory": true
+  },
+  {
+   "id": "twin-unknown-part",
+   "category": "first_order",
+   "question": "Does choosing a structure help when the real system has a part the twin does not know?",
+   "outcome": "CONTRADICTED",
+   "result": "+0.625 in error (+0.488 to +0.763)",
+   "file": "forecasts.csv",
+   "exploratory": true
+  },
+  {
+   "id": "twin-alarm",
+   "category": "first_order",
+   "question": "Does the twin notice a part it does not know?",
+   "outcome": "DESCRIPTIVE",
+   "result": "alarm in 24 of 24 such systems and in 0 of 72 others; one size of pause",
+   "file": "forecasts.csv",
+   "exploratory": true
+  }
+ ]
+}

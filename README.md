@@ -22,6 +22,11 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 30 December 2026: digital twins, and how far to trust our own first looks
+- **[A twin against 96 small real job systems](digital-twin-real-job-queues-2026-12-30)**, exploratory: the simplest simulated copy, started from the measured time, foretold changes best on average (found afterwards). Letting it guess the hidden structure was not shown to help. **When the real system had a part the twin did not know, the guess did harm;** an alarm noticed that in all 24 cases.
+- **[First looks against locked exams](first-looks-against-exams-2026-12-30)**, a count from our own records: eight of nine plain first looks kept at least 81% of their size, **but both that were picked as the best of 18 vanished.**
+- **[Directive 115, answered from the evidence](DIRECTIVE_115.md):** adapting to unfamiliar conditions over five generations is not shown, and no gate is complete.
+
 ## New on 30 December 2026: does an agent recognise the old, and admit the new?
 [A planned test on real handwritten digits](changing-conditions-digits-2026-12-30): conditions change without notice, and answers come late. An agent that keeps its older models and compares new pictures with those they know did better over all than a known rule (+0.17 points per answer) and used its old knowledge again. **In really new conditions it was not shown to beat saying "I do not know" to everything.** Known methods, one data set, no self-improvement.
 
@@ -149,6 +154,7 @@ Most packages need only Python 3.10 or newer. These need more:
 | planting errors again in [what our tests notice](what-our-tests-notice-2026-12-30) | git, bubblewrap |
 | learning the weights again in [the forecast mixtures](forecast-mixtures-2026-12-30) | numpy |
 | new rows of [the changing conditions](changing-conditions-digits-2026-12-30) | numpy and the file `optdigits.tra` |
+| new forecasts of [the digital twin](digital-twin-real-job-queues-2026-12-30) | numpy |
 | new rows of [the five small tests](experience-on-real-series-2026-12-30) | numpy; scipy for two of them |
 | [small switch and learning](small-switch-and-learning-2026-12-29) | gcc |
 | [hypotheses, proofs, tracing](hypotheses-proofs-tracing-2026-12-29) | gcc; Lean for the proofs |

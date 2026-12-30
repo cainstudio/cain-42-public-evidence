@@ -150,6 +150,58 @@
    "outside_replications": 0
   },
   {
+   "folder": "first-looks-against-exams-2026-12-30",
+   "id": "first-looks-against-exams-2026-12-30",
+   "initiative": "Directive 121",
+   "title": "How much of a first look survives the locked exam?",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Collected by hand with the outcomes known; first looks dropped without an exam are missing.",
+    "The nine pairs come from four studies, so no interval is given.",
+    "Most first looks were not published, so outsiders cannot check that column."
+   ],
+   "negative_findings": [
+    "Both gains picked as the best of 18 were gone in the exam.",
+    "Two other first looks shrank to 0.18 and 0.28 of their size."
+   ],
+   "related": [
+    "five-tests-no-compounding-2026-12-29",
+    "coordination-and-memory-2026-12-29",
+    "forecasts-against-outcomes-2026-12-29",
+    "digital-twin-real-job-queues-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "look-exam-plain",
+     "category": "verification",
+     "question": "Do first looks that were not the best of many hold in the exam?",
+     "outcome": "DESCRIPTIVE",
+     "result": "8 of 9 kept at least 81% of their size",
+     "file": "pairs.csv",
+     "exploratory": true
+    },
+    {
+     "id": "look-exam-picked",
+     "category": "verification",
+     "question": "Do first looks picked as the best of many hold in the exam?",
+     "outcome": "DESCRIPTIVE",
+     "result": "0 of 2",
+     "file": "pairs.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "498cde4a06b02d4f68f3bf6983cce4775b7db02f3bcd11f97f14293ffdffc8aa",
+   "outside_replications": 0
+  },
+  {
    "folder": "experience-on-real-series-2026-12-30",
    "id": "experience-on-real-series-2026-12-30",
    "initiative": "Directives 109, 111, 114 and 115",
@@ -245,6 +297,75 @@
     }
    ],
    "manifest_sha256": "4fe51f614155b03d7e97c58e5a3c9016d29ff3dde5a30089aebb2871cea41ea4",
+   "outside_replications": 0
+  },
+  {
+   "folder": "digital-twin-real-job-queues-2026-12-30",
+   "id": "digital-twin-real-job-queues-2026-12-30",
+   "initiative": "Directive 116",
+   "title": "Can a digital twin foretell what a change does to a real system?",
+   "category": "first_order",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for \"nothing changes\"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "No plan was locked before; the best forecast was added after an attack by a second session.",
+    "One session wrote the real systems and the twin; jobs are waits, not useful work; one size of pause.",
+    "Each true value is a single run of 300 jobs; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Letting the twin choose a structure was not shown to help over all systems.",
+    "With a part it does not know, the choosing twin forecasts worse than assuming that nothing changes.",
+    "The alarm says nothing about the size of errors among the known kinds; the 95% range of the choosing twin holds in 64%."
+   ],
+   "related": [
+    "job-queue-unknown-times-2026-12-29",
+    "finding-causes-exam-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "twin-measured-start",
+     "category": "first_order",
+     "question": "Does the simplest twin, started from the measured time, forecast better than \"nothing changes\"?",
+     "outcome": "SUPPORTED",
+     "result": "-0.250 in error (-0.307 to -0.193), found afterwards",
+     "file": "forecasts.csv",
+     "exploratory": true
+    },
+    {
+     "id": "twin-choice",
+     "category": "first_order",
+     "question": "Does it help when the twin chooses a structure?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.074 in error (-0.019 to +0.167), minus would help",
+     "file": "forecasts.csv",
+     "exploratory": true
+    },
+    {
+     "id": "twin-unknown-part",
+     "category": "first_order",
+     "question": "Does choosing a structure help when the real system has a part the twin does not know?",
+     "outcome": "CONTRADICTED",
+     "result": "+0.625 in error (+0.488 to +0.763)",
+     "file": "forecasts.csv",
+     "exploratory": true
+    },
+    {
+     "id": "twin-alarm",
+     "category": "first_order",
+     "question": "Does the twin notice a part it does not know?",
+     "outcome": "DESCRIPTIVE",
+     "result": "alarm in 24 of 24 such systems and in 0 of 72 others; one size of pause",
+     "file": "forecasts.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "4f5ee8e68e39425b5ad76a12032dbb2a2cb851e61725e99bfa1d12a7b009fb12",
    "outside_replications": 0
   },
   {
