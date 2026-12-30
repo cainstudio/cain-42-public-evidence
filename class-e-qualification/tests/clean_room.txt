@@ -1,0 +1,24 @@
+== Python 3.8, no network, commit 9add840
+Ancestry: Ran 1 test OK|exit 0
+attacks: OSError: [Errno 101] Network is unreachable|89 of 93 attacks caught; 0 of 14 honest packages refused|attack report: same bytes as committed|exit 0
+Compatible: Ran 6 tests OK|exit 0
+Damage: Ran 3 tests OK|exit 0
+Decision: Ran 6 tests OK|exit 0
+demo: as expected|demo reports: same bytes as committed|15 documents fit|ok      Python 3.8.20|ok      specification is the frozen one|ok      protocol is the frozen one|ok      study rows present|ok      signature test|ok      at
+Execute: Ran 4 tests OK|exit 0
+Reviewers: Ran 1 test OK|exit 0
+Signatures: Ran 3 tests OK|exit 0
+Statistics: Ran 6 tests OK|exit 0
+Whole: Ran 9 tests OK|exit 0
+== Python 3.14, no network, commit 9add840
+Ancestry: Ran 1 test OK|exit 0
+attacks: OSError: [Errno 101] Network is unreachable|89 of 93 attacks caught; 0 of 14 honest packages refused|attack report: same bytes as committed|exit 0
+Compatible: Ran 6 tests OK|exit 0
+Damage: Ran 3 tests OK|exit 0
+Decision: Ran 6 tests OK|exit 0
+demo: as expected|demo reports: same bytes as committed|15 documents fit|ok      Python 3.14.11|ok      specification is the frozen one|ok      protocol is the frozen one|ok      study rows present|ok      signature test|ok      a
+Execute: Ran 4 tests OK|exit 0
+Reviewers: Ran 1 test OK|exit 0
+Signatures: Ran 3 tests OK|exit 0
+Statistics: Ran 6 tests OK|exit 0
+Whole: Ran 9 tests OK|exit 0
