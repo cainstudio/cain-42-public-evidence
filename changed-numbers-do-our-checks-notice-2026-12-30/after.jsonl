@@ -1,0 +1,252 @@
+{"package": "adoption-rule", "commands": [], "left_out": [], "files": 1}
+{"package": "archive-study-2026-12-28", "commands": [], "left_out": [["python3 analyse.py results", "1"], ["python3 recheck.py results", "1"]], "files": 3}
+{"package": "changing-conditions-digits-2026-12-30", "commands": ["python3 -I check.py"], "left_out": [], "files": 4}
+{"package": "changing-conditions-digits-2026-12-30", "change": 0, "file": "rows-2.txt.gz", "line": 253, "old": "35", "new": "55", "result": "noticed", "by": "", "codes": [1]}
+{"package": "changing-conditions-digits-2026-12-30", "change": 1, "file": "rows-1.txt.gz", "line": 224, "old": "186", "new": "586", "result": "noticed", "by": "", "codes": [1]}
+{"package": "changing-conditions-digits-2026-12-30", "change": 2, "file": "rows-2.txt.gz", "line": 268, "old": "-182.0", "new": "-382.0", "result": "noticed", "by": "", "codes": [1]}
+{"package": "changing-conditions-digits-2026-12-30", "change": 3, "file": "rows-0.txt.gz", "line": 206, "old": "4", "new": "1", "result": "noticed", "by": "", "codes": [1]}
+{"package": "changing-conditions-digits-2026-12-30", "change": 4, "file": "rows-0.txt.gz", "line": 264, "old": "1", "new": "6", "result": "noticed", "by": "", "codes": [1]}
+{"package": "changing-conditions-digits-2026-12-30", "change": 5, "file": "rows-3.txt.gz", "line": 184, "old": "-119.0", "new": "-819.0", "result": "noticed", "by": "", "codes": [1]}
+{"package": "data", "commands": [], "left_out": [], "files": 5}
+{"package": "experience-on-real-series-2026-12-30", "commands": ["python3 -I check.py"], "left_out": [], "files": 7}
+{"package": "experience-on-real-series-2026-12-30", "change": 0, "file": "rows_copies.csv", "line": 10, "old": "0.811225", "new": "0.711225", "result": "noticed", "by": "", "codes": [1]}
+{"package": "experience-on-real-series-2026-12-30", "change": 1, "file": "rows_skills.csv", "line": 5, "old": "640", "new": "140", "result": "noticed", "by": "", "codes": [1]}
+{"package": "experience-on-real-series-2026-12-30", "change": 2, "file": "rows_warning.csv", "line": 23, "old": "0.524185", "new": "0.624185", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "experience-on-real-series-2026-12-30", "change": 3, "file": "rows_warning.csv", "line": 23, "old": "0.879781", "new": "0.279781", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "experience-on-real-series-2026-12-30", "change": 4, "file": "rows_skills.csv", "line": 1097, "old": "15", "new": "45", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "experience-on-real-series-2026-12-30", "change": 5, "file": "rows_pairs.csv", "line": 32, "old": "2.355932", "new": "4.355932", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "finding-causes-exam-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 0}
+{"package": "foundation-audit-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 3}
+{"package": "foundation-audit-2026-12-29", "change": 0, "file": "e181_steps.csv", "line": 2, "old": "0.1959", "new": "0.2959", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "foundation-audit-2026-12-29", "change": 1, "file": "lines.csv", "line": 4, "old": "5", "new": "7", "result": "noticed", "by": "", "codes": [1]}
+{"package": "foundation-audit-2026-12-29", "change": 2, "file": "lines.csv", "line": 7, "old": "12", "new": "92", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "foundation-audit-2026-12-29", "change": 3, "file": "e181_steps.csv", "line": 19, "old": "576", "new": "176", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "foundation-audit-2026-12-29", "change": 4, "file": "e181_steps.csv", "line": 9, "old": "0.015730", "new": "0.095730", "result": "noticed", "by": "", "codes": [1]}
+{"package": "foundation-audit-2026-12-29", "change": 5, "file": "lines.csv", "line": 3, "old": "26", "new": "56", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "look-ahead-packing-2026-12-29", "commands": [], "left_out": [["python3 -I verify.py", "slow"], ["python3 -I reproduce.py same", "slow"], ["python3 -I reproduce.py new 31415", "slow"]], "files": 5}
+{"package": "offline-experiments-2026-12-27", "commands": ["python3 -I check.py"], "left_out": [], "files": 15}
+{"package": "offline-experiments-2026-12-27", "change": 0, "file": "data/crossover_legal_children.csv", "line": 142, "old": "3035", "new": "8035", "result": "noticed", "by": "", "codes": [1]}
+{"package": "offline-experiments-2026-12-27", "change": 1, "file": "data/teams_pilot.csv", "line": 827, "old": "300", "new": "200", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "offline-experiments-2026-12-27", "change": 2, "file": "data/crossover_same_operator.csv", "line": 24, "old": "0.6896", "new": "0.2896", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "offline-experiments-2026-12-27", "change": 3, "file": "data/part_effects_unseen_kinds.csv", "line": 20729, "old": "36", "new": "76", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "offline-experiments-2026-12-27", "change": 4, "file": "data/context_of_parts.csv", "line": 921, "old": "0.63042", "new": "0.73042", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "offline-experiments-2026-12-27", "change": 5, "file": "data/causes_of_the_gain.csv", "line": 1344, "old": "1", "new": "5", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "repair-questions-and-real-forecasts-2026-12-29", "commands": ["python3 -I check.py", "python3 -I repair/repair.py report", "python3 -I repair/second.py count", "python3 -I elnino/second.py"], "left_out": [["python3 -I dynamics/dynamics.py report", "slow"], ["python3 -I elnino/elnino.py report", "slow"]], "files": 7}
+{"package": "repair-questions-and-real-forecasts-2026-12-29", "change": 0, "file": "dynamics/rows-1.jsonl", "line": 23, "old": "0.13636798444041143", "new": "0.93636798444041143", "result": "not noticed", "by": "", "codes": [0, 0, 0, 0]}
+{"package": "repair-questions-and-real-forecasts-2026-12-29", "change": 1, "file": "repair/rows-0.jsonl", "line": 69, "old": "1", "new": "2", "result": "noticed", "by": "", "codes": [1, 0, 1, 0]}
+{"package": "repair-questions-and-real-forecasts-2026-12-29", "change": 2, "file": "dynamics/rows-0.jsonl", "line": 45, "old": "0.02", "new": "0.03", "result": "not noticed", "by": "", "codes": [0, 0, 0, 0]}
+{"package": "repair-questions-and-real-forecasts-2026-12-29", "change": 3, "file": "elnino/rows.jsonl", "line": 347, "old": "0.1646030946030628", "new": "0.6646030946030628", "result": "not noticed", "by": "", "codes": [0, 0, 0, 0]}
+{"package": "repair-questions-and-real-forecasts-2026-12-29", "change": 4, "file": "repair/rows-0.jsonl", "line": 52, "old": "5", "new": "2", "result": "noticed", "by": "", "codes": [0, 0, 1, 0]}
+{"package": "repair-questions-and-real-forecasts-2026-12-29", "change": 5, "file": "elnino/rows.jsonl", "line": 554, "old": "6", "new": "2", "result": "noticed", "by": "", "codes": [0, 0, 0, 1]}
+{"package": "rule-through-translations-2026-12-30", "commands": [], "left_out": [["python3 check.py", "slow"]], "files": 5}
+{"package": "second-order-audit-2026-12-29", "commands": ["python3 -I recalc_e172.py", "python3 -I recalc_e179.py", "python3 -I recalc_one_generation.py"], "left_out": [], "files": 4}
+{"package": "second-order-audit-2026-12-29", "change": 0, "file": "e179/sealed_rows.jsonl", "line": 1895, "old": "2", "new": "7", "result": "noticed", "by": "", "codes": [0, 1, 0]}
+{"package": "second-order-audit-2026-12-29", "change": 1, "file": "one_generation/campaigns.csv", "line": 35, "old": "-0.078765683", "new": "-0.018765683", "result": "noticed", "by": "", "codes": [0, 0, 1]}
+{"package": "second-order-audit-2026-12-29", "change": 2, "file": "one_generation/programs.csv", "line": 6, "old": "669", "new": "569", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "second-order-audit-2026-12-29", "change": 3, "file": "one_generation/programs.csv", "line": 10, "old": "4", "new": "1", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "second-order-audit-2026-12-29", "change": 4, "file": "e172/campaigns.csv", "line": 593, "old": "0.753328", "new": "0.453328", "result": "noticed", "by": "", "codes": [1, 0, 0]}
+{"package": "second-order-audit-2026-12-29", "change": 5, "file": "one_generation/campaigns.csv", "line": 88, "old": "6", "new": "2", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "strong-rivals-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 5}
+{"package": "strong-rivals-2026-12-29", "change": 0, "file": "textbook.csv", "line": 24, "old": "12", "new": "52", "result": "noticed", "by": "", "codes": [1]}
+{"package": "strong-rivals-2026-12-29", "change": 1, "file": "planning_changed.csv", "line": 58, "old": "48.021835", "new": "38.021835", "result": "noticed", "by": "", "codes": [1]}
+{"package": "strong-rivals-2026-12-29", "change": 2, "file": "textbook.csv", "line": 71, "old": "21", "new": "81", "result": "noticed", "by": "", "codes": [1]}
+{"package": "strong-rivals-2026-12-29", "change": 3, "file": "planning_series.csv", "line": 31, "old": "96.6433", "new": "16.6433", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "strong-rivals-2026-12-29", "change": 4, "file": "generations.csv", "line": 20, "old": "329", "new": "829", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "strong-rivals-2026-12-29", "change": 5, "file": "textbook.csv", "line": 21, "old": "39", "new": "69", "result": "noticed", "by": "", "codes": [1]}
+{"package": "what-our-tests-notice-2026-12-30", "commands": ["python3 -I check.py", "python3 -I malformed.py here"], "left_out": [], "files": 5}
+{"package": "what-our-tests-notice-2026-12-30", "change": 0, "file": "malformed_before.txt", "line": 148, "old": "1.5", "new": "2.5", "result": "not noticed", "by": "", "codes": [0, 0]}
+{"package": "what-our-tests-notice-2026-12-30", "change": 1, "file": "malformed_before.txt", "line": 18, "old": "1", "new": "4", "result": "not noticed", "by": "", "codes": [0, 0]}
+{"package": "what-our-tests-notice-2026-12-30", "change": 2, "file": "planted_before.csv", "line": 34, "old": "32", "new": "82", "result": "noticed", "by": "", "codes": [1, 0]}
+{"package": "what-our-tests-notice-2026-12-30", "change": 3, "file": "malformed_after.txt", "line": 6, "old": "5", "new": "7", "result": "noticed", "by": "", "codes": [1, 0]}
+{"package": "what-our-tests-notice-2026-12-30", "change": 4, "file": "malformed_before.txt", "line": 79, "old": "1", "new": "5", "result": "not noticed", "by": "", "codes": [0, 0]}
+{"package": "what-our-tests-notice-2026-12-30", "change": 5, "file": "malformed_after.txt", "line": 6, "old": "5", "new": "3", "result": "noticed", "by": "", "codes": [1, 0]}
+{"package": "advisers-with-common-errors-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 2}
+{"package": "advisers-with-common-errors-2026-12-29", "change": 0, "file": "rows-264007877.txt.gz", "line": 2865, "old": "7.000", "new": "3.000", "result": "noticed", "by": "", "codes": [1]}
+{"package": "advisers-with-common-errors-2026-12-29", "change": 1, "file": "rows-469504658.txt.gz", "line": 1003, "old": "0.3050", "new": "0.2050", "result": "noticed", "by": "", "codes": [1]}
+{"package": "advisers-with-common-errors-2026-12-29", "change": 2, "file": "rows-264007877.txt.gz", "line": 11485, "old": "484", "new": "284", "result": "noticed", "by": "", "codes": [1]}
+{"package": "advisers-with-common-errors-2026-12-29", "change": 3, "file": "rows-264007877.txt.gz", "line": 26310, "old": "1", "new": "8", "result": "noticed", "by": "", "codes": [1]}
+{"package": "advisers-with-common-errors-2026-12-29", "change": 4, "file": "rows-469504658.txt.gz", "line": 19315, "old": "314", "new": "614", "result": "noticed", "by": "", "codes": [1]}
+{"package": "advisers-with-common-errors-2026-12-29", "change": 5, "file": "rows-264007877.txt.gz", "line": 20434, "old": "1", "new": "6", "result": "noticed", "by": "", "codes": [1]}
+{"package": "audit-scan-13", "commands": [], "left_out": [], "files": 3}
+{"package": "compounding-45-worlds-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 3}
+{"package": "compounding-45-worlds-2026-12-29", "change": 0, "file": "control.csv", "line": 39, "old": "10037", "new": "60037", "result": "noticed", "by": "", "codes": [1]}
+{"package": "compounding-45-worlds-2026-12-29", "change": 1, "file": "worlds.csv", "line": 17, "old": "10015", "new": "30015", "result": "noticed", "by": "", "codes": [1]}
+{"package": "compounding-45-worlds-2026-12-29", "change": 2, "file": "control.csv", "line": 31, "old": "55", "new": "65", "result": "noticed", "by": "", "codes": [1]}
+{"package": "compounding-45-worlds-2026-12-29", "change": 3, "file": "worlds.csv", "line": 35, "old": "50", "new": "80", "result": "noticed", "by": "", "codes": [1]}
+{"package": "compounding-45-worlds-2026-12-29", "change": 4, "file": "control.csv", "line": 36, "old": "17", "new": "57", "result": "noticed", "by": "", "codes": [1]}
+{"package": "compounding-45-worlds-2026-12-29", "change": 5, "file": "control_time.csv", "line": 14, "old": "10012", "new": "40012", "result": "noticed", "by": "", "codes": [1]}
+{"package": "designed-schedules-2026-12-29", "commands": [], "left_out": [["python3 -I recheck.py", "slow"]], "files": 10}
+{"package": "failure-cascades-2026-12-29", "commands": ["python3 -I recheck.py"], "left_out": [], "files": 4}
+{"package": "failure-cascades-2026-12-29", "change": 0, "file": "exam-rows-0.jsonl", "line": 26, "old": "0.5431024861137073", "new": "0.4431024861137073", "result": "noticed", "by": "", "codes": [1]}
+{"package": "failure-cascades-2026-12-29", "change": 1, "file": "exam-rows-0.jsonl", "line": 21, "old": "1.0", "new": "3.0", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "failure-cascades-2026-12-29", "change": 2, "file": "exam-rows-2.jsonl", "line": 13, "old": "0.8615", "new": "0.2615", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "failure-cascades-2026-12-29", "change": 3, "file": "exam-rows-3.jsonl", "line": 22, "old": "16.4956891814899", "new": "56.4956891814899", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "failure-cascades-2026-12-29", "change": 4, "file": "exam-rows-2.jsonl", "line": 6, "old": "0.17779770428351807", "new": "0.37779770428351807", "result": "noticed", "by": "", "codes": [1]}
+{"package": "failure-cascades-2026-12-29", "change": 5, "file": "exam-rows-1.jsonl", "line": 1, "old": "0.23810195013986057", "new": "0.83810195013986057", "result": "noticed", "by": "", "codes": [1]}
+{"package": "first-looks-against-exams-2026-12-30", "commands": ["python3 -I check.py"], "left_out": [], "files": 1}
+{"package": "first-looks-against-exams-2026-12-30", "change": 0, "file": "pairs.csv", "line": 12, "old": "-0.003", "new": "-0.005", "result": "noticed", "by": "", "codes": [1]}
+{"package": "first-looks-against-exams-2026-12-30", "change": 1, "file": "pairs.csv", "line": 9, "old": "0.046", "new": "0.076", "result": "noticed", "by": "", "codes": [1]}
+{"package": "first-looks-against-exams-2026-12-30", "change": 2, "file": "pairs.csv", "line": 6, "old": "30", "new": "20", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "first-looks-against-exams-2026-12-30", "change": 3, "file": "pairs.csv", "line": 14, "old": "2026", "new": "7026", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "first-looks-against-exams-2026-12-30", "change": 4, "file": "pairs.csv", "line": 9, "old": "29", "new": "49", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "first-looks-against-exams-2026-12-30", "change": 5, "file": "pairs.csv", "line": 9, "old": "29", "new": "59", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "forecast-mixtures-2026-12-30", "commands": ["python3 -I check.py"], "left_out": [], "files": 2}
+{"package": "forecast-mixtures-2026-12-30", "change": 0, "file": "rows.csv.gz", "line": 53850, "old": "16.385", "new": "26.385", "result": "noticed", "by": "", "codes": [1]}
+{"package": "forecast-mixtures-2026-12-30", "change": 1, "file": "shares.csv", "line": 117, "old": "0.0675977", "new": "0.0375977", "result": "noticed", "by": "", "codes": [1]}
+{"package": "forecast-mixtures-2026-12-30", "change": 2, "file": "rows.csv.gz", "line": 57879, "old": "26.0991", "new": "36.0991", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "forecast-mixtures-2026-12-30", "change": 3, "file": "shares.csv", "line": 141, "old": "3", "new": "7", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "forecast-mixtures-2026-12-30", "change": 4, "file": "rows.csv.gz", "line": 61998, "old": "1.79655", "new": "7.79655", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "forecast-mixtures-2026-12-30", "change": 5, "file": "shares.csv", "line": 46, "old": "0.00108776", "new": "0.00308776", "result": "noticed", "by": "", "codes": [1]}
+{"package": "generation-history-2026-12-28", "commands": [], "left_out": [["python3 -I verify_generations.py", "output changes"], ["python3 -B test_verify_generations.py", "slow"]], "files": 6}
+{"package": "improver-lines-2026-12-28", "commands": [], "left_out": [["python3 analyse.py results", "1"], ["python3 recheck.py results", "1"]], "files": 13}
+{"package": "memory-of-sources-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 2}
+{"package": "memory-of-sources-2026-12-29", "change": 0, "file": "rows_controls.csv", "line": 2404, "old": "60028", "new": "70028", "result": "noticed", "by": "", "codes": [1]}
+{"package": "memory-of-sources-2026-12-29", "change": 1, "file": "rows_first.csv", "line": 775, "old": "4", "new": "9", "result": "noticed", "by": "", "codes": [1]}
+{"package": "memory-of-sources-2026-12-29", "change": 2, "file": "rows_first.csv", "line": 1121, "old": "0.625", "new": "0.525", "result": "noticed", "by": "", "codes": [1]}
+{"package": "memory-of-sources-2026-12-29", "change": 3, "file": "rows_first.csv", "line": 1196, "old": "30039", "new": "70039", "result": "noticed", "by": "", "codes": [1]}
+{"package": "memory-of-sources-2026-12-29", "change": 4, "file": "rows_controls.csv", "line": 1223, "old": "3", "new": "4", "result": "noticed", "by": "", "codes": [1]}
+{"package": "memory-of-sources-2026-12-29", "change": 5, "file": "rows_first.csv", "line": 568, "old": "0.625", "new": "0.825", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "packing-proofs-lean-2026-12-29", "commands": [], "left_out": [], "files": 2}
+{"package": "rsix-levels-2026-12-29", "commands": ["python3 -I recalc.py"], "left_out": [], "files": 8}
+{"package": "rsix-levels-2026-12-29", "change": 0, "file": "frozen_policy_ablation.json", "line": 8, "old": "0.5872479577322075", "new": "0.9872479577322075", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rsix-levels-2026-12-29", "change": 1, "file": "second_order.json", "line": 19, "old": "0.25484161136347583", "new": "0.95484161136347583", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rsix-levels-2026-12-29", "change": 2, "file": "random_search_control.json", "line": 15, "old": "0.5161268500490088", "new": "0.9161268500490088", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rsix-levels-2026-12-29", "change": 3, "file": "g5_vs_g0.json", "line": 15, "old": "0.10255493350953859", "new": "0.50255493350953859", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "rsix-levels-2026-12-29", "change": 4, "file": "transfer_results.json", "line": 6, "old": "0.48532910951379693", "new": "0.28532910951379693", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rsix-levels-2026-12-29", "change": 5, "file": "generational_comparison.json", "line": 62, "old": "0.6291269671765451", "new": "0.5291269671765451", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "scaling-study-2026-12-28", "commands": [], "left_out": [["python3 analyse.py results", "1"], ["python3 recheck.py scaling .", "1"]], "files": 1}
+{"package": "self-critic-test-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 5}
+{"package": "self-critic-test-2026-12-29", "change": 0, "file": "answers_c2.jsonl", "line": 24, "old": "0.85", "new": "0.35", "result": "noticed", "by": "", "codes": [1]}
+{"package": "self-critic-test-2026-12-29", "change": 1, "file": "packages.jsonl", "line": 31, "old": "800", "new": "500", "result": "noticed", "by": "", "codes": [1]}
+{"package": "self-critic-test-2026-12-29", "change": 2, "file": "packages.jsonl", "line": 17, "old": "1280", "new": "7280", "result": "noticed", "by": "", "codes": [1]}
+{"package": "self-critic-test-2026-12-29", "change": 3, "file": "packages.jsonl", "line": 48, "old": "0.462", "new": "0.262", "result": "noticed", "by": "", "codes": [1]}
+{"package": "self-critic-test-2026-12-29", "change": 4, "file": "key.jsonl", "line": 41, "old": "2", "new": "6", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "self-critic-test-2026-12-29", "change": 5, "file": "key.jsonl", "line": 41, "old": "2", "new": "6", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "textbook-is-enough-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 4}
+{"package": "textbook-is-enough-2026-12-29", "change": 0, "file": "rows_strong_tune12.csv.gz", "line": 8419, "old": "2", "new": "3", "result": "noticed", "by": "", "codes": [1]}
+{"package": "textbook-is-enough-2026-12-29", "change": 1, "file": "rows_strong_test12.csv.gz", "line": 17625, "old": "0.02222", "new": "0.06222", "result": "noticed", "by": "", "codes": [1]}
+{"package": "textbook-is-enough-2026-12-29", "change": 2, "file": "rows_strong_test12.csv.gz", "line": 36522, "old": "0.08000", "new": "0.03000", "result": "noticed", "by": "", "codes": [1]}
+{"package": "textbook-is-enough-2026-12-29", "change": 3, "file": "rows_strong_test12.csv.gz", "line": 25470, "old": "4", "new": "8", "result": "noticed", "by": "", "codes": [1]}
+{"package": "textbook-is-enough-2026-12-29", "change": 4, "file": "rows_strong_tune12.csv.gz", "line": 12891, "old": "9", "new": "6", "result": "noticed", "by": "", "codes": [1]}
+{"package": "textbook-is-enough-2026-12-29", "change": 5, "file": "rows_strong_test12.csv.gz", "line": 6437, "old": "20", "new": "90", "result": "noticed", "by": "", "codes": [1]}
+{"package": "agent-in-a-grid-world-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 4}
+{"package": "agent-in-a-grid-world-2026-12-29", "change": 0, "file": "rows-0.txt.gz", "line": 1172, "old": "629", "new": "729", "result": "noticed", "by": "", "codes": [1]}
+{"package": "agent-in-a-grid-world-2026-12-29", "change": 1, "file": "rows-1.txt.gz", "line": 4348, "old": "76.0000", "new": "46.0000", "result": "noticed", "by": "", "codes": [1]}
+{"package": "agent-in-a-grid-world-2026-12-29", "change": 2, "file": "rows-2.txt.gz", "line": 898, "old": "532", "new": "632", "result": "noticed", "by": "", "codes": [1]}
+{"package": "agent-in-a-grid-world-2026-12-29", "change": 3, "file": "rows-0.txt.gz", "line": 3753, "old": "107", "new": "607", "result": "noticed", "by": "", "codes": [1]}
+{"package": "agent-in-a-grid-world-2026-12-29", "change": 4, "file": "rows-3.txt.gz", "line": 3608, "old": "599", "new": "199", "result": "noticed", "by": "", "codes": [1]}
+{"package": "agent-in-a-grid-world-2026-12-29", "change": 5, "file": "rows-1.txt.gz", "line": 2331, "old": "0.0417", "new": "0.0717", "result": "noticed", "by": "", "codes": [1]}
+{"package": "coordination-and-memory-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 5}
+{"package": "coordination-and-memory-2026-12-29", "change": 0, "file": "exams.csv", "line": 16, "old": "3", "new": "5", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "coordination-and-memory-2026-12-29", "change": 1, "file": "training_and_real.csv", "line": 5, "old": "-0.261742935", "new": "-0.461742935", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "coordination-and-memory-2026-12-29", "change": 2, "file": "exams.csv", "line": 26, "old": "1", "new": "8", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "coordination-and-memory-2026-12-29", "change": 3, "file": "coordination.csv", "line": 67, "old": "-2.0", "new": "-1.0", "result": "noticed", "by": "", "codes": [1]}
+{"package": "coordination-and-memory-2026-12-29", "change": 4, "file": "training_and_real.csv", "line": 91, "old": "0.314254559", "new": "0.514254559", "result": "noticed", "by": "", "codes": [1]}
+{"package": "coordination-and-memory-2026-12-29", "change": 5, "file": "inheriting.csv", "line": 100, "old": "7", "new": "8", "result": "noticed", "by": "", "codes": [1]}
+{"package": "digital-twin-real-job-queues-2026-12-30", "commands": ["python3 -I check.py"], "left_out": [], "files": 4}
+{"package": "digital-twin-real-job-queues-2026-12-30", "change": 0, "file": "real-72.jsonl.gz", "line": 14, "old": "0.59478", "new": "0.99478", "result": "noticed", "by": "", "codes": [1]}
+{"package": "digital-twin-real-job-queues-2026-12-30", "change": 1, "file": "forecasts.csv", "line": 148, "old": "-4.7604", "new": "-9.7604", "result": "noticed", "by": "", "codes": [1]}
+{"package": "digital-twin-real-job-queues-2026-12-30", "change": 2, "file": "forecasts.csv", "line": 120, "old": "2.73642", "new": "5.73642", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "digital-twin-real-job-queues-2026-12-30", "change": 3, "file": "real-72.jsonl.gz", "line": 19, "old": "3", "new": "8", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "digital-twin-real-job-queues-2026-12-30", "change": 4, "file": "real-40.jsonl.gz", "line": 3, "old": "2", "new": "7", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "digital-twin-real-job-queues-2026-12-30", "change": 5, "file": "forecasts.csv", "line": 25, "old": "-4.022003", "new": "-7.022003", "result": "noticed", "by": "", "codes": [1]}
+{"package": "feedback-study-2026-12-28", "commands": [], "left_out": [["python3 analyse.py results", "1"], ["python3 recheck.py feedback .", "1"]], "files": 1}
+{"package": "five-generation-trials-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 6}
+{"package": "five-generation-trials-2026-12-29", "change": 0, "file": "plain_search.csv", "line": 9, "old": "0.609", "new": "0.209", "result": "noticed", "by": "", "codes": [1]}
+{"package": "five-generation-trials-2026-12-29", "change": 1, "file": "chains.csv", "line": 65, "old": "3", "new": "8", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "five-generation-trials-2026-12-29", "change": 2, "file": "chains.csv", "line": 33, "old": "1", "new": "3", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "five-generation-trials-2026-12-29", "change": 3, "file": "search_computing.csv", "line": 3, "old": "43541268", "new": "33541268", "result": "noticed", "by": "", "codes": [1]}
+{"package": "five-generation-trials-2026-12-29", "change": 4, "file": "improver_retest.csv", "line": 106, "old": "0.5209489248692989", "new": "0.4209489248692989", "result": "noticed", "by": "", "codes": [1]}
+{"package": "five-generation-trials-2026-12-29", "change": 5, "file": "plain_search.csv", "line": 16, "old": "2", "new": "5", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "forecasts-against-outcomes-2026-12-29", "commands": ["python3 -I count.py"], "left_out": [], "files": 1}
+{"package": "forecasts-against-outcomes-2026-12-29", "change": 0, "file": "forecasts.csv", "line": 45, "old": "2026", "new": "9026", "result": "noticed", "by": "", "codes": [1]}
+{"package": "forecasts-against-outcomes-2026-12-29", "change": 1, "file": "forecasts.csv", "line": 52, "old": "1", "new": "4", "result": "noticed", "by": "", "codes": [1]}
+{"package": "forecasts-against-outcomes-2026-12-29", "change": 2, "file": "forecasts.csv", "line": 38, "old": "29", "new": "49", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "forecasts-against-outcomes-2026-12-29", "change": 3, "file": "forecasts.csv", "line": 46, "old": "0.70", "new": "0.80", "result": "noticed", "by": "", "codes": [1]}
+{"package": "forecasts-against-outcomes-2026-12-29", "change": 4, "file": "forecasts.csv", "line": 55, "old": "2026", "new": "5026", "result": "noticed", "by": "", "codes": [1]}
+{"package": "forecasts-against-outcomes-2026-12-29", "change": 5, "file": "forecasts.csv", "line": 44, "old": "2026", "new": "6026", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "governed-loop-trials-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 3}
+{"package": "governed-loop-trials-2026-12-29", "change": 0, "file": "record.json", "line": 25, "old": "3872", "new": "4872", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "governed-loop-trials-2026-12-29", "change": 1, "file": "generation_1.json", "line": 1, "old": "22", "new": "32", "result": "noticed", "by": "", "codes": [1]}
+{"package": "governed-loop-trials-2026-12-29", "change": 2, "file": "generation_2.json", "line": 1, "old": "5", "new": "8", "result": "noticed", "by": "", "codes": [1]}
+{"package": "governed-loop-trials-2026-12-29", "change": 3, "file": "generation_2.json", "line": 1, "old": "9", "new": "1", "result": "noticed", "by": "", "codes": [1]}
+{"package": "governed-loop-trials-2026-12-29", "change": 4, "file": "generation_2.json", "line": 1, "old": "1", "new": "3", "result": "noticed", "by": "", "codes": [1]}
+{"package": "governed-loop-trials-2026-12-29", "change": 5, "file": "generation_1.json", "line": 1, "old": "2", "new": "7", "result": "noticed", "by": "", "codes": [1]}
+{"package": "job-queue-unknown-times-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 4}
+{"package": "job-queue-unknown-times-2026-12-29", "change": 0, "file": "rows-0.txt.gz", "line": 8670, "old": "0.000126", "new": "0.000526", "result": "noticed", "by": "", "codes": [1]}
+{"package": "job-queue-unknown-times-2026-12-29", "change": 1, "file": "rows-0.txt.gz", "line": 2582, "old": "0.3855", "new": "0.9855", "result": "noticed", "by": "", "codes": [1]}
+{"package": "job-queue-unknown-times-2026-12-29", "change": 2, "file": "rows-3.txt.gz", "line": 7067, "old": "-0.044", "new": "-0.054", "result": "noticed", "by": "", "codes": [1]}
+{"package": "job-queue-unknown-times-2026-12-29", "change": 3, "file": "rows-0.txt.gz", "line": 2015, "old": "474.056", "new": "374.056", "result": "noticed", "by": "", "codes": [1]}
+{"package": "job-queue-unknown-times-2026-12-29", "change": 4, "file": "rows-1.txt.gz", "line": 5204, "old": "129", "new": "829", "result": "noticed", "by": "", "codes": [1]}
+{"package": "job-queue-unknown-times-2026-12-29", "change": 5, "file": "rows-3.txt.gz", "line": 9429, "old": "8.081", "new": "2.081", "result": "noticed", "by": "", "codes": [1]}
+{"package": "missions-that-survive-crashes-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 1}
+{"package": "missions-that-survive-crashes-2026-12-29", "change": 0, "file": "missions.csv", "line": 8676, "old": "1008674", "new": "9008674", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "missions-that-survive-crashes-2026-12-29", "change": 1, "file": "missions.csv", "line": 7457, "old": "1007455", "new": "8007455", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "missions-that-survive-crashes-2026-12-29", "change": 2, "file": "missions.csv", "line": 6099, "old": "1006097", "new": "4006097", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "missions-that-survive-crashes-2026-12-29", "change": 3, "file": "missions.csv", "line": 17758, "old": "1017756", "new": "5017756", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "missions-that-survive-crashes-2026-12-29", "change": 4, "file": "missions.csv", "line": 14259, "old": "1014257", "new": "4014257", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "missions-that-survive-crashes-2026-12-29", "change": 5, "file": "missions.csv", "line": 17985, "old": "1017983", "new": "3017983", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "parent-rule-recheck-2026-12-28", "commands": [], "left_out": [["python3 recheck.py results/rows.jsonl out.json", "slow"]], "files": 1}
+{"package": "rule-search-2026-12-18", "commands": ["python3 -I recheck.py"], "left_out": [], "files": 4}
+{"package": "rule-search-2026-12-18", "change": 0, "file": "B7_RESULTS.json", "line": 122, "old": "0.5714285714285714", "new": "0.3714285714285714", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rule-search-2026-12-18", "change": 1, "file": "B7_RESULTS.json", "line": 354, "old": "82256", "new": "22256", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rule-search-2026-12-18", "change": 2, "file": "B5_RESULTS.json", "line": 570, "old": "19796", "new": "69796", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rule-search-2026-12-18", "change": 3, "file": "B5_RESULTS.json", "line": 312, "old": "0.5714285714285714", "new": "0.2714285714285714", "result": "noticed", "by": "", "codes": [1]}
+{"package": "rule-search-2026-12-18", "change": 4, "file": "B6_RESULTS.json", "line": 828, "old": "2", "new": "5", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "rule-search-2026-12-18", "change": 5, "file": "B6_RESULTS.json", "line": 831, "old": "20464", "new": "30464", "result": "noticed", "by": "", "codes": [1]}
+{"package": "search-policy-studies-2026-12-29", "commands": ["python3 -I recheck.py"], "left_out": [], "files": 1}
+{"package": "search-policy-studies-2026-12-29", "change": 0, "file": "results/rows.jsonl", "line": 717, "old": "26", "new": "66", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "search-policy-studies-2026-12-29", "change": 1, "file": "results/rows.jsonl", "line": 69, "old": "2914560", "new": "1914560", "result": "noticed", "by": "", "codes": [1]}
+{"package": "search-policy-studies-2026-12-29", "change": 2, "file": "results/rows.jsonl", "line": 68, "old": "2914560", "new": "5914560", "result": "noticed", "by": "", "codes": [1]}
+{"package": "search-policy-studies-2026-12-29", "change": 3, "file": "results/rows.jsonl", "line": 357, "old": "0.367191", "new": "0.967191", "result": "noticed", "by": "", "codes": [1]}
+{"package": "search-policy-studies-2026-12-29", "change": 4, "file": "results/rows.jsonl", "line": 35, "old": "2914560", "new": "8914560", "result": "noticed", "by": "", "codes": [1]}
+{"package": "search-policy-studies-2026-12-29", "change": 5, "file": "results/rows.jsonl", "line": 242, "old": "0.474094411", "new": "0.374094411", "result": "noticed", "by": "", "codes": [1]}
+{"package": "two-abilities-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 1}
+{"package": "two-abilities-2026-12-29", "change": 0, "file": "worlds.csv", "line": 18, "old": "13", "new": "33", "result": "noticed", "by": "", "codes": [1]}
+{"package": "two-abilities-2026-12-29", "change": 1, "file": "worlds.csv", "line": 27, "old": "47", "new": "17", "result": "noticed", "by": "", "codes": [1]}
+{"package": "two-abilities-2026-12-29", "change": 2, "file": "worlds.csv", "line": 20, "old": "65", "new": "15", "result": "noticed", "by": "", "codes": [1]}
+{"package": "two-abilities-2026-12-29", "change": 3, "file": "worlds.csv", "line": 20, "old": "16", "new": "56", "result": "noticed", "by": "", "codes": [1]}
+{"package": "two-abilities-2026-12-29", "change": 4, "file": "worlds.csv", "line": 11, "old": "19", "new": "79", "result": "noticed", "by": "", "codes": [1]}
+{"package": "two-abilities-2026-12-29", "change": 5, "file": "worlds.csv", "line": 8, "old": "17", "new": "27", "result": "noticed", "by": "", "codes": [1]}
+{"package": "which-answers-to-check-2026-12-29", "commands": ["python3 -I check.py"], "left_out": [], "files": 1}
+{"package": "which-answers-to-check-2026-12-29", "change": 0, "file": "days.csv", "line": 19, "old": "0.921474", "new": "0.621474", "result": "noticed", "by": "", "codes": [1]}
+{"package": "which-answers-to-check-2026-12-29", "change": 1, "file": "days.csv", "line": 18, "old": "0.955949", "new": "0.855949", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "which-answers-to-check-2026-12-29", "change": 2, "file": "days.csv", "line": 21, "old": "0.942935", "new": "0.442935", "result": "noticed", "by": "", "codes": [1]}
+{"package": "which-answers-to-check-2026-12-29", "change": 3, "file": "days.csv", "line": 7, "old": "474", "new": "974", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "which-answers-to-check-2026-12-29", "change": 4, "file": "days.csv", "line": 19, "old": "18", "new": "48", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "which-answers-to-check-2026-12-29", "change": 5, "file": "days.csv", "line": 25, "old": "0.929478", "new": "0.429478", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "when-to-stop-an-exam-2026-12-29", "commands": ["python3 second.py", "python3 second_learn.py 0 4"], "left_out": [["python3 voi.py test", "1"], ["python3 learn.py test", "1"]], "files": 29}
+{"package": "when-to-stop-an-exam-2026-12-29", "change": 0, "file": "new/9116.json", "line": 1, "old": "0.511862041", "new": "0.611862041", "result": "not noticed", "by": "", "codes": [0, 0]}
+{"package": "when-to-stop-an-exam-2026-12-29", "change": 1, "file": "new/9103.json", "line": 1, "old": "0.541948104", "new": "0.841948104", "result": "only visible", "by": "", "codes": [0, 0]}
+{"package": "when-to-stop-an-exam-2026-12-29", "change": 2, "file": "new/9113.json", "line": 1, "old": "0.328910514", "new": "0.728910514", "result": "only visible", "by": "", "codes": [0, 0]}
+{"package": "when-to-stop-an-exam-2026-12-29", "change": 3, "file": "new/9121.json", "line": 1, "old": "-0.312924247", "new": "-0.212924247", "result": "not noticed", "by": "", "codes": [0, 0]}
+{"package": "when-to-stop-an-exam-2026-12-29", "change": 4, "file": "new/9105.json", "line": 1, "old": "-0.238453622", "new": "-0.638453622", "result": "not noticed", "by": "", "codes": [0, 0]}
+{"package": "when-to-stop-an-exam-2026-12-29", "change": 5, "file": "new/9121.json", "line": 1, "old": "-0.520154059", "new": "-0.320154059", "result": "not noticed", "by": "", "codes": [0, 0]}
+{"package": "five-tests-no-compounding-2026-12-29", "commands": ["python3 -I recheck.py"], "left_out": [], "files": 4}
+{"package": "five-tests-no-compounding-2026-12-29", "change": 0, "file": "g2/known-rules.jsonl", "line": 327, "old": "0.04343180389692014", "new": "0.05343180389692014", "result": "noticed", "by": "", "codes": [1]}
+{"package": "five-tests-no-compounding-2026-12-29", "change": 1, "file": "compounding/rows.jsonl", "line": 167, "old": "11", "new": "51", "result": "noticed", "by": "", "codes": [1]}
+{"package": "five-tests-no-compounding-2026-12-29", "change": 2, "file": "compounding/rows.jsonl", "line": 35, "old": "2", "new": "3", "result": "noticed", "by": "", "codes": [1]}
+{"package": "five-tests-no-compounding-2026-12-29", "change": 3, "file": "policy-search/rows.jsonl", "line": 199, "old": "0.225753893", "new": "0.425753893", "result": "noticed", "by": "", "codes": [1]}
+{"package": "five-tests-no-compounding-2026-12-29", "change": 4, "file": "compounding/rows.jsonl", "line": 327, "old": "0.010462211118051234", "new": "0.090462211118051234", "result": "not noticed", "by": "", "codes": [0]}
+{"package": "five-tests-no-compounding-2026-12-29", "change": 5, "file": "policy-search/rows.jsonl", "line": 254, "old": "0.069629036", "new": "0.049629036", "result": "noticed", "by": "", "codes": [1]}
+{"package": "hypotheses-proofs-tracing-2026-12-29", "commands": ["python3 -I science/science.py report", "python3 -I science/second.py", "python3 -I conjecture/conjecture.py run"], "left_out": [], "files": 6}
+{"package": "hypotheses-proofs-tracing-2026-12-29", "change": 0, "file": "science/pool-1.jsonl", "line": 3587, "old": "0.052", "new": "0.022", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "hypotheses-proofs-tracing-2026-12-29", "change": 1, "file": "science/pool-1.jsonl", "line": 2896, "old": "8686", "new": "9686", "result": "noticed", "by": "", "codes": [0, 1, 0]}
+{"package": "hypotheses-proofs-tracing-2026-12-29", "change": 2, "file": "trace/plant.txt", "line": 1, "old": "88", "new": "18", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "hypotheses-proofs-tracing-2026-12-29", "change": 3, "file": "trace/plant.txt", "line": 4, "old": "82", "new": "42", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "hypotheses-proofs-tracing-2026-12-29", "change": 4, "file": "trace/plant.txt", "line": 6, "old": "87", "new": "67", "result": "noticed", "by": "checker", "codes": [0, 0, 0]}
+{"package": "hypotheses-proofs-tracing-2026-12-29", "change": 5, "file": "trace/plant.txt", "line": 3, "old": "106", "new": "706", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "causal-methods-known-truth-2026-12-29", "commands": ["python3 -I check.py", "python3 -I truth.py report", "python3 -I test_truth.py"], "left_out": [], "files": 1}
+{"package": "causal-methods-known-truth-2026-12-29", "change": 0, "file": "rows.jsonl", "line": 156, "old": "1", "new": "7", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "causal-methods-known-truth-2026-12-29", "change": 1, "file": "rows.jsonl", "line": 79, "old": "3", "new": "7", "result": "noticed", "by": "", "codes": [1, 0, 0]}
+{"package": "causal-methods-known-truth-2026-12-29", "change": 2, "file": "rows.jsonl", "line": 129, "old": "1", "new": "3", "result": "noticed", "by": "", "codes": [1, 0, 0]}
+{"package": "causal-methods-known-truth-2026-12-29", "change": 3, "file": "rows.jsonl", "line": 72, "old": "4", "new": "1", "result": "noticed", "by": "", "codes": [1, 0, 0]}
+{"package": "causal-methods-known-truth-2026-12-29", "change": 4, "file": "rows.jsonl", "line": 188, "old": "1", "new": "5", "result": "noticed", "by": "", "codes": [1, 0, 0]}
+{"package": "causal-methods-known-truth-2026-12-29", "change": 5, "file": "rows.jsonl", "line": 120, "old": "4", "new": "7", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "small-switch-and-learning-2026-12-29", "commands": ["python3 -I compact/compact.py check", "python3 -I compact/second.py sum", "python3 -I lifelong/second.py"], "left_out": [], "files": 7}
+{"package": "small-switch-and-learning-2026-12-29", "change": 0, "file": "lifelong/exam-rows-0.jsonl", "line": 8, "old": "0.1152", "new": "0.7152", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "small-switch-and-learning-2026-12-29", "change": 1, "file": "lifelong/exam-rows-2.jsonl", "line": 143, "old": "0.155", "new": "0.355", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "small-switch-and-learning-2026-12-29", "change": 2, "file": "lifelong/exam-rows-0.jsonl", "line": 8, "old": "3", "new": "9", "result": "noticed", "by": "", "codes": [0, 0, 1]}
+{"package": "small-switch-and-learning-2026-12-29", "change": 3, "file": "paradigm/rows.json", "line": 1, "old": "0.722", "new": "0.822", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "small-switch-and-learning-2026-12-29", "change": 4, "file": "paradigm/rows.json", "line": 1, "old": "0.19779999999999998", "new": "0.59779999999999998", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
+{"package": "small-switch-and-learning-2026-12-29", "change": 5, "file": "compact/exam-0.jsonl", "line": 83, "old": "2", "new": "6", "result": "not noticed", "by": "", "codes": [0, 0, 0]}
