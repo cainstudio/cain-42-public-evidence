@@ -664,6 +664,58 @@
    "outside_replications": 0
   },
   {
+   "folder": "changed-numbers-do-our-checks-notice-2026-12-30",
+   "id": "changed-numbers-do-our-checks-notice-2026-12-30",
+   "initiative": "Directive 121",
+   "title": "One published number is changed: do our own checks notice?",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "In 79 of 192 cases (41%). After 24 check programs were repaired or added, in 118 of the same 192 (61%). 72 changes still show nothing.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "The repair was made after seeing what was missed, so it shows a closed gap, not strength against new errors.",
+    "One kind of change; 14 of 46 packages could not be tested.",
+    "Unnoticed changes were not sorted; some concern numbers no result uses.",
+    "A check inside a package cannot stop somebody who also changes the page, the stored output and the program.",
+    "Made and checked by sessions on AI models of one family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Before the repair our own check programs missed more than half of the changed numbers.",
+    "72 of 192 changes still show nothing after the repair.",
+    "The first version of the measuring program counted a time-out as an alarm; corrected before publication."
+   ],
+   "related": [
+    "what-our-tests-notice-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "changed-number-noticed",
+     "category": "verification",
+     "question": "Do a package's own checks notice one changed number?",
+     "outcome": "CONTRADICTED",
+     "result": "79 of 192 (41%) before the repair",
+     "file": "before.jsonl",
+     "exploratory": true
+    },
+    {
+     "id": "changed-number-after-repair",
+     "category": "verification",
+     "question": "Do the repaired check programs notice more of the same changes?",
+     "outcome": "SUPPORTED",
+     "result": "118 of 192 (61%), before 79; 72 still show nothing",
+     "file": "after.jsonl",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "e621a854818732a0885c0c25964d74e8fb48818c7fa9cdbb86d19cf6dc834bde",
+   "outside_replications": 0
+  },
+  {
    "folder": "which-answers-to-check-2026-12-29",
    "id": "which-answers-to-check-2026-12-29",
    "initiative": "Directive 51",
