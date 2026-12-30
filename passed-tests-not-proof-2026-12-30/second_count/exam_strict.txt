@@ -1,0 +1,14 @@
+frozen  as published  20.9   right on all inputs  20.7
+wiped   as published  34.1   right on all inputs  33.5
+fixed   as published  69.2   right on all inputs  69.0
+full    as published  69.0   right on all inputs  68.8
+long    as published  40.3   right on all inputs  40.2
+given   as published  66.3   right on all inputs  66.1
+P1 fixed-wiped published +35.12 (+28.59 to +41.65, 99%)
+P1 fixed-wiped strict    +35.52 (+29.17 to +41.86, 99%)
+P3 fixed-long published +28.90 (+23.50 to +34.30, 99%)
+P3 fixed-long strict    +28.84 (+23.28 to +34.40, 99%)
+P4 full-fixed published  -0.17 (-1.35 to +1.00, 99%)
+P4 full-fixed strict     -0.19 (-1.37 to +0.98, 99%)
+P5 given-fixed published  -2.92 (-7.22 to +1.39, 99%)
+P5 given-fixed strict     -2.92 (-7.22 to +1.39, 99%)

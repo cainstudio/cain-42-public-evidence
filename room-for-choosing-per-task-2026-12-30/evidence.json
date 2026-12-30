@@ -1,0 +1,63 @@
+{
+ "id": "room-for-choosing-per-task-2026-12-30",
+ "initiative": "Directive 173",
+ "title": "How much could choosing the way of working per task bring?",
+ "exploratory": true,
+ "category": "benchmark",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "source_revision": null,
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "related": [
+  "five-generations-2026-12-30"
+ ],
+ "outside_checks": [],
+ "question": "How much better could a system get by choosing the best of eight ways of searching for each task?",
+ "result": "At most 2.4 of 100 tasks (1.4 to 3.3) with a perfect choice, 5.4 (3.5 to 7.3) with a quarter of the operations. No fixed schedule was better than the newest library.",
+ "raw_results": [
+  "normal.jsonl.gz",
+  "quarter.jsonl.gz"
+ ],
+ "claims": [
+  {
+   "claim": "perfect choice, normal limit",
+   "file": "check.txt",
+   "contains": "minus g5 +2.35 (+1.37 to +3.33) 95%"
+  },
+  {
+   "claim": "perfect choice, quarter",
+   "file": "check.txt",
+   "contains": "minus g5 +5.40 (+3.54 to +7.26) 95%"
+  }
+ ],
+ "negative_findings": [
+  "None of 280 fixed schedules was shown better than always using the newest library."
+ ],
+ "limitations": [
+  "Exploratory, not planned.",
+  "Eight ways and one made-up world with recurring parts.",
+  "Not counted by a second program; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "room-normal",
+   "category": "benchmark",
+   "question": "What would a perfect choice among eight ways per task gain?",
+   "outcome": "DESCRIPTIVE",
+   "result": "+2.4 of 100 (1.4 to 3.3), an upper limit",
+   "file": "normal.jsonl.gz",
+   "exploratory": true
+  },
+  {
+   "id": "room-quarter",
+   "category": "benchmark",
+   "question": "And with a quarter of the operations?",
+   "outcome": "DESCRIPTIVE",
+   "result": "+5.4 of 100 (3.5 to 7.3), an upper limit",
+   "file": "quarter.jsonl.gz",
+   "exploratory": true
+  }
+ ]
+}

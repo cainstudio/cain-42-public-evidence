@@ -1,0 +1,15 @@
+cycle 1 | solved practice tasks 71799 | different pairs 15703 | same text 10985
+proved equal on all 65536 inputs: 15548 pairs, 71213 solutions
+WRONG on some input although 40 of 40 examples fit: 155 pairs, 586 solutions
+  wrong on 2 of 65536 | shared,level (False, 1) | 0,0,2,2,5,7,6,6 instead of 0,2,0,5,7,6,6
+  wrong on 2 of 65536 | shared,level (True, 1) | 6,0,1,5,2,0 instead of 6,0,1,5,0,2,2
+  wrong on 2 of 65536 | shared,level (False, 1) | 2,6,0,2,2,4,2,4 instead of 2,6,2,0,4,2,4
+  wrong on 2 of 65536 | shared,level (True, 1) | 2,0,1,2,0,0 instead of 2,0,0,1,2,2,0
+  wrong on 2 of 65536 | shared,level (True, 2) | 6,7,7,2,1,0,2,0,7,7,4,0 instead of 6,7,7,2,0,0,1,2,2,7,7,4,0
+  wrong on 2 of 65536 | shared,level (True, 3) | 6,7,7,2,1,0,2,0,7,7,4,1,2,2,7,7,4,1,2,2,7,7,4,0 instead of 6,7,7,2,0,0,1,2,2,7,7,4,1,2,2,7,7,4,1,2,2,7,7,4,0
+  wrong on 2 of 65536 | shared,level (True, 1) | 0,2,2,0,6,4,5,1 instead of 2,0,0,6,4,5,1
+  wrong on 2 of 65536 | shared,level (True, 1) | 5,0,2,2,6,5,0,2 instead of 5,2,0,6,5,0,2
+  wrong on 2 of 65536 | shared,level (False, 2) | 3,4,2,7,0,3,2,5 instead of 3,4,7,0,2,2,1,0,1,1,3,2,5
+  wrong on 2 of 65536 | shared,level (True, 1) | 1,7,1,2,0,3 instead of 1,7,0,1,2,2,3
+  wrong on 2 of 65536 | shared,level (True, 1) | 2,0,3,1,0,3 instead of 0,2,2,3,0,1,3
+  wrong on 2 of 65536 | shared,level (True, 1) | 0,4,2,5,2,0 instead of 0,4,2,5,0,2,2
