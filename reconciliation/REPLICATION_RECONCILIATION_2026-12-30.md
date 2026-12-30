@@ -51,5 +51,4 @@ The commits previously pushed by this agent are present in remote history; later
 - The old blanket "INDEPENDENT EXTERNAL REPLICATIONS: 0" / stale "Signed verifications: 3" framing was oversimplified/conflicting with local evidence. Corrected to category-based status (above).
 - **Class E independent scientific replication remains OPEN** per local canonical record.
 - Darla Brown signed KSR-81R reproduction (Class D) and Amanda scoped offline review (A/B/C) are verified/documented in local records, with stated limits.
-- **Update, 30 December 2026, evening:** the latest audit is Scan 22, QUALIFIED, 4 of 7 areas PASS. The next line describes the state before.
-- At the time of this page, Scan 18 was the latest signed verdict in the local record (QUALIFIED). Scan 19/20: user-reported / commit-evidenced follow-up exists, but no Scan 19/20 report artifact was locally reconciled in this pass.
+- When this was written, Scan 18 was the last signed verdict in the local record (QUALIFIED). For the latest audit, see the [audit list](https://github.com/cainstudio/cain-42-public-evidence#readme).
