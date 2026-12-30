@@ -8,7 +8,7 @@
 |---|---|---|
 | this repository's evidence checker, 35 tests | 172 | 108 (63%) |
 | nine other small libraries of ours, together | 734 | 473 (64%); lowest 41%, highest 79% |
-| **the evidence checker after repair, 65 tests** | **196** | **195 (99%)** |
+| **the evidence checker after repair, 67 tests** | **209** | **208 (99%)** |
 
 Planted errors: a rule switched off, part of a condition dropped, "and" and "or" exchanged, a comparison changed, plus and minus exchanged, true and false exchanged; in the evidence checker also an alarm removed.
 
@@ -21,14 +21,14 @@ The search also led to **real defects in the evidence checker, now repaired.** W
 | after | 355 | 5 | 0 |
 
 - A stop let no package through, but the guilty one was not named and the others got no verdict.
-- **An "outside check" without a real name could be entered.** No published package had used this. A name with at least one letter or digit is now required.
-- **"0 stopped" holds for these 360, not for everything.** A second look at the first repair, with 19 other odd packages, stopped it five more times (null characters, half characters, very deep nesting), and a name made of one invisible character was accepted. These are closed too, and the tables here were counted again afterwards.
+- **An "outside check" without a real name could be entered.** No published package had used this. A name with at least one visible letter or digit is now required.
+- **"0 stopped" holds for these 360, not for everything.** A second look at the first repair, with 19 other odd packages, stopped it five more times (null characters, half characters, very deep nesting), and a name made of one invisible character was accepted. A third look then found the gravest one: **a text could forge an extra row in our registry, for example "externally replicated".** No published package had done this. It also found letters that show nothing and passed as a name. All of these are closed, and the tables here were counted again afterwards.
 - The 5 still accepted are in [malformed_after.txt](malformed_after.txt): three empty lists, which are allowed, and two odd entries for the source revision, a small gap that remains.
 
 All packages in this repository pass the repaired checker, as they did before.
 
 ## Limits
-- **The 30 new tests were written after seeing which errors were missed.** So 99% shows that these gaps are closed, not that the tests find unknown errors.
+- **The 32 new tests were written after seeing which errors were missed.** So 99% shows that these gaps are closed, not that the tests find unknown errors.
 - Not every unnoticed change is a gap: some change nothing that matters. We did not sort them, so the true rates are somewhat higher.
 - Passing says nothing about whether a rule is the right one, only whether somebody would notice if it changed.
 - The nine libraries are not named and only their counts are given, so that part cannot be repeated from here.

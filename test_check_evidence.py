@@ -132,4 +132,14 @@ class T(unittest.TestCase):
             for k in ("by", "kind"): s.edit(outside_checks=[{**s.OUT, k: no}]); s.exactly("an outside check needs: by, kind, report (a file here), same_project false")
             for k in ("question", "result"): s.edit(experiments=[{**XP, k: no}]); s.exactly("malformed experiment: " + XP["id"])
             s.edit(claims=[{**GOOD["claims"][0], "claim": no}]); s.exactly("malformed claim"); s.edit(limitations=[no]); s.exactly("must be a list of texts: limitations")
+    # --- found by a third look: forged rows in the registry, and letters that show nothing
+    def test_text_cannot_forge_or_hide_a_row(s):
+        for no in ("fine |\n| [Fake](x) | 2026-12-30 | first order | EXTERNALLY REPLICATED | invented", "a | b", "a\n# Heading", "a\u202eb", "a\u200bb", "a\u2028b", "a\u2029b", "a\ue000b", "a\u0378b"):
+            for k in ("title", "question", "result", "initiative"): s.edit(**{k: no}); s.exactly(f"characters that could forge or hide a line of the registry: {k}")
+            for k in ("question", "result"): s.edit(experiments=[{**XP, k: no}]); s.exactly("malformed experiment: " + XP["id"])
+            s.edit(experiments=[{**XP, "id": no}]); s.exactly(f"malformed experiment: {no}")
+    def test_letters_that_show_nothing_are_no_text(s):
+        for no in "\u3164\u115f\u1160\uffa0\U00013441\U00013442":
+            s.edit(title=no); s.exactly("empty: title")
+            for k in ("by", "kind"): s.edit(outside_checks=[{**s.OUT, k: no}]); s.exactly("an outside check needs: by, kind, report (a file here), same_project false")
 if __name__ == "__main__": unittest.main()
