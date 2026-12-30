@@ -6,6 +6,7 @@ import fixtures as F
 from classe import checks, decide, ed25519, execute, pipeline, safe
 from classe.frozen import *
 import qualify
+KNOWN = ('CE-df0475b3ca6f3f4766ae5472c2eab449', '2e91e53c7d052d8955612ea5c4a31de6ec3f461004d172fe51cab517bfbc03b2')
 KIT = F.HERE.parent / "class-e-replication-kit"
 class Base(unittest.TestCase):
     def setUp(s): s._t = tempfile.TemporaryDirectory(); s.t = Path(s._t.name); s.k = 0; s.rep = s.t / "attacks.json"; F.dump(s.rep, dict(code_sha256=pipeline.code_digest(), as_expected=True))
@@ -123,6 +124,12 @@ class Damage(Base):
 class Whole(Base):
     def test_same_input_same_bytes(s):
         d, _, _ = s.one(); s.run_(d); a, b = (sorted((p.relative_to(s.t / f"o{i}").as_posix(), p.read_bytes()) for p in (s.t / f"o{i}").rglob("*") if p.is_file()) for i in (1, 2)); s.assertEqual(a, b); s.assertGreater(len(a), 7)
+    def test_incomplete_package_gives_the_same_bytes_too(s):
+        d = F.build(s.t / "s"); s.reg = F.registry(s.t / "r.json"); [(d / n).unlink() for n in ("results.csv", "run.jsonl", "plan.json")]; s.run_(d); s.run_(d); a, b = (sorted((p.relative_to(s.t / f"o{i}").as_posix(), p.read_bytes()) for p in (s.t / f"o{i}").rglob("*") if p.is_file()) for i in (1, 2)); s.assertEqual(a, b)
+        import tempfile as t; s.assertFalse([n for n, x in a if not n.startswith("original/") and t.gettempdir().encode() in x])
+    def test_known_identifier(s):
+        """fixed on 30 December 2026: another Python or C library must give the same package and the same report"""
+        d, D, _ = s.one(); s.assertEqual((D["submission_id"], safe.sha_file(s.t / "o1/statistics.json")), KNOWN)
     def test_folder_zip_and_order_give_the_same_id(s): import attacks; d, D, _ = s.one(); s.assertEqual(s.run_(attacks.as_zip(d))[0]["submission_id"], D["submission_id"])
     def test_the_submission_is_not_touched(s): d = F.build(s.t / "s"); a = pipeline.tree(d); s.reg = F.registry(s.t / "r.json"); s.run_(d); s.assertEqual(pipeline.tree(d), a); s.assertEqual(pipeline.tree(s.t / "o1/original"), a)
     def test_submitted_code_is_never_started(s): d = F.build(s.t / "s", program=f"open({str(s.t / 'started')!r}, 'w')\n"); s.reg = F.registry(s.t / "r.json"); s.run_(d); s.assertFalse((s.t / "started").exists())

@@ -1,6 +1,6 @@
 {
- "tests": 36,
- "passed": 36,
+ "tests": 38,
+ "passed": 38,
  "skipped": [],
  "attacks_as_expected": true,
  "results": {
@@ -36,6 +36,8 @@
   "Whole.test_an_error_in_a_check_blocks": "ok",
   "Whole.test_command_line": "ok",
   "Whole.test_folder_zip_and_order_give_the_same_id": "ok",
+  "Whole.test_incomplete_package_gives_the_same_bytes_too": "ok",
+  "Whole.test_known_identifier": "ok",
   "Whole.test_real_registry_and_offline": "ok",
   "Whole.test_same_input_same_bytes": "ok",
   "Whole.test_submitted_code_is_never_started": "ok",

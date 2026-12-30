@@ -1,4 +1,4 @@
-# Submission CE-be4ece8d6945eac1eec08c1fe73cf877
+# Submission CE-3861ca11601a2aeb5e17e695a29b638f
 **A demonstration with invented data. Not a replication.**
 
 **State: INCOMPLETE.** Designation: none. Independence: I0.
@@ -18,7 +18,7 @@ Result by the rule of the protocol: **INCOMPLETE**. This is about the numbers, n
 |---|---|---|---|---|
 | A02 | All mandatory files are there | INCOMPLETE | missing: run.jsonl, results.csv | submission or infrastructure |
 | A03 | The attestation has every field of the kit template (schema v2) and none is empty or a placeholder | INCOMPLETE | empty: ties.controlled_by_cain_or_firme_ai, ties.other_ties | submission or infrastructure |
-| A06 | run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly | INCOMPLETE | run.jsonl: (Errno 2) No such file or directory: '/tmp/classe-uqasg4dq/opened/run.jsonl'; results.csv: (Errno 2) No such file or directory: '/tmp/classe-uqasg4dq/opened/results.csv' | submission or infrastructure |
+| A06 | run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly | INCOMPLETE | run.jsonl: missing; results.csv: missing | submission or infrastructure |
 | I01 | The replicator declares control, payment, help, ties and access to our programs | INCOMPLETE | not declared: ties.controlled_by_cain_or_firme_ai, ties.other_ties | submission or infrastructure |
 | I02 | The replicator is not controlled by CAIN or FIRME AI | INCOMPLETE | controlled: None; own machines: True | submission or infrastructure |
 | I07 | The results are not our published rows | INCOMPLETE | no rows | submission or infrastructure |
@@ -56,7 +56,7 @@ Result by the rule of the protocol: **INCOMPLETE**. This is about the numbers, n
 | A03 | The attestation has every field of the kit template (schema v2) and none is empty or a placeholder | INCOMPLETE | empty: ties.controlled_by_cain_or_firme_ai, ties.other_ties |
 | A04 | The study identifier is the frozen one, everywhere | PASS | 2 of 2 documents name feedback-study-2026-12-28 |
 | A05 | plan.json and environment.json have their mandatory fields | PASS | complete |
-| A06 | run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly | INCOMPLETE | run.jsonl: (Errno 2) No such file or directory: '/tmp/classe-uqasg4dq/opened/run.jsonl'; results.csv: (Errno 2) No such file or directory: '/tmp/classe-uqasg4dq/opened/results.csv' |
+| A06 | run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly | INCOMPLETE | run.jsonl: missing; results.csv: missing |
 | A07 | There are no unexpected files | PASS | 10 files |
 | A08 | The program is there as source text; nothing in the package is a compiled program or a pickled object | PASS | 1 source files |
 | I01 | The replicator declares control, payment, help, ties and access to our programs | INCOMPLETE | not declared: ties.controlled_by_cain_or_firme_ai, ties.other_ties |

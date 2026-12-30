@@ -241,7 +241,7 @@ D["CLASS_E_QUALIFICATION_TEST_REPORT"] = f"""# Test report
 | Honest packages refused (false positives) | {len(R['controls_wrongly_refused'])} of {R['controls']} |
 | Digest of the tested code | `{R['code_sha256']}` |
 
-**Found by these tests and repaired:** two data tables of the Python library were taken for copies of our code; the numbers in the signed attestation were not compared with the rows; the digest of the plan in the attestation was not checked; copied code could be hidden by wrapping other code around it.
+**Found by these tests and repaired:** two data tables of the Python library were taken for copies of our code; the numbers in the signed attestation were not compared with the rows; the digest of the plan in the attestation was not checked; copied code could be hidden by wrapping other code around it; the first clean-room run showed that reports differed in the last digits of p between C libraries, and that reports on incomplete packages contained a temporary folder name.
 
 ## Every test
 | Test | Result |

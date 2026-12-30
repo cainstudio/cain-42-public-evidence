@@ -239,31 +239,31 @@
  "state": "REJECTED",
  "state_history": [
   {
-   "digest": "f948cad63410043b092168ca18b89da12d3db9738014de563d01926354ef7f79",
+   "digest": "cfb61147eb2e6de4a78d744e0a673846c2863adade88ed7948f1e0221d6867f2",
    "n": 1,
    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
    "reason": "package stored",
    "state": "RECEIVED",
-   "submission_id": "CE-8cadab9b6e9ec1199fb70d63d17d42fe"
+   "submission_id": "CE-f8b66a0f46df9ecde442312a19768db4"
   },
   {
-   "digest": "b567452243efb1d0445f04506119e62bda4ebc6796412d0c17ffa1dc0a4fff87",
+   "digest": "2aaa0b98bf40b5f2afe6f62016456fd6170385cfb34b3235e94216738a6b52f0",
    "n": 2,
-   "prev": "f948cad63410043b092168ca18b89da12d3db9738014de563d01926354ef7f79",
+   "prev": "cfb61147eb2e6de4a78d744e0a673846c2863adade88ed7948f1e0221d6867f2",
    "reason": "intake passed; says nothing about the science",
    "state": "STRUCTURALLY_VALID",
-   "submission_id": "CE-8cadab9b6e9ec1199fb70d63d17d42fe"
+   "submission_id": "CE-f8b66a0f46df9ecde442312a19768db4"
   },
   {
-   "digest": "33377202974e7ba2c452d27fb67310b7ecc7e4f461f61179aa3d08f1173b35ca",
+   "digest": "8623b9ed9d6b458f0c591a7d7c344192b97e131c0d68682dd6b19c65f80ac5d3",
    "n": 3,
-   "prev": "b567452243efb1d0445f04506119e62bda4ebc6796412d0c17ffa1dc0a4fff87",
+   "prev": "2aaa0b98bf40b5f2afe6f62016456fd6170385cfb34b3235e94216738a6b52f0",
    "reason": "failed: E01, E07, R06, S03, S05, S07, S09",
    "state": "REJECTED",
-   "submission_id": "CE-8cadab9b6e9ec1199fb70d63d17d42fe"
+   "submission_id": "CE-f8b66a0f46df9ecde442312a19768db4"
   }
  ],
  "study": "feedback-study-2026-12-28",
- "submission_id": "CE-8cadab9b6e9ec1199fb70d63d17d42fe",
+ "submission_id": "CE-f8b66a0f46df9ecde442312a19768db4",
  "synthetic": true
 }

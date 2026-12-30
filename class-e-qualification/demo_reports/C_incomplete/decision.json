@@ -17,7 +17,7 @@
   {
    "id": "A06",
    "needs": "submission or infrastructure",
-   "observed": "run.jsonl: [Errno 2] No such file or directory: '/tmp/classe-uqasg4dq/opened/run.jsonl'; results.csv: [Errno 2] No such file or directory: '/tmp/classe-uqasg4dq/opened/results.csv'",
+   "observed": "run.jsonl: missing; results.csv: missing",
    "requirement": "run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly",
    "result": "INCOMPLETE"
   },
@@ -345,23 +345,23 @@
  "state": "INCOMPLETE",
  "state_history": [
   {
-   "digest": "335a17e89200ea5b7e85a0364aafb73ece2aff2249c2951418f1c465fdb3fa76",
+   "digest": "04522a7c4c091c68b226e8d97ade2244833f4a5b87b963b5a629f40afb15bbea",
    "n": 1,
    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
    "reason": "package stored",
    "state": "RECEIVED",
-   "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877"
+   "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f"
   },
   {
-   "digest": "424debb0dd7fd158a2a6944efbdfa7058e4afad3e5f4bb956c2e82192f3f30d2",
+   "digest": "a70e628f87edda90685b793f01216bdbbdbe8e1ef994da4ea18995e9dbb24590",
    "n": 2,
-   "prev": "335a17e89200ea5b7e85a0364aafb73ece2aff2249c2951418f1c465fdb3fa76",
+   "prev": "04522a7c4c091c68b226e8d97ade2244833f4a5b87b963b5a629f40afb15bbea",
    "reason": "intake: A02, A03, A06",
    "state": "INCOMPLETE",
-   "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877"
+   "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f"
   }
  ],
  "study": "feedback-study-2026-12-28",
- "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877",
+ "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f",
  "synthetic": true
 }

@@ -72,7 +72,7 @@
    "id": "A06",
    "limitation": "",
    "method": "strict parsers: no double keys, no NaN",
-   "observed": "run.jsonl: [Errno 2] No such file or directory: '/tmp/classe-uqasg4dq/opened/run.jsonl'; results.csv: [Errno 2] No such file or directory: '/tmp/classe-uqasg4dq/opened/results.csv'",
+   "observed": "run.jsonl: missing; results.csv: missing",
    "requirement": "run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly",
    "result": "INCOMPLETE",
    "settled_by": "program"
@@ -670,9 +670,9 @@
    "settled_by": "qualification_adjudicator"
   }
  ],
- "code_sha256": "4bf93b0b38c07892c778f8df89b2106ff6c304f74ff56540039a0e2b4daa7b56",
+ "code_sha256": "58927e99e682c4d1a2695b2a3b6164c2f3f3695f4808496b864fe016e40e59c1",
  "errors": [],
  "registry_sha256": "54914026ac0ef4b2c8d9aeda2a375a7183c5b8decb8abd1a46ba322ff29899e1",
  "standard": "class-e-qualification/1",
- "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877"
+ "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f"
 }

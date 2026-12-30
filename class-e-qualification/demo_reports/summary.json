@@ -3,7 +3,7 @@
  "scenarios": [
   {
    "scenario": "A_valid",
-   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449",
    "state": "UNDER_REVIEW",
    "designation": null,
    "independence": "I1",
@@ -23,7 +23,7 @@
   },
   {
    "scenario": "A_valid_with_invented_reviewers",
-   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449",
    "state": "VERIFIED",
    "designation": null,
    "independence": "I3",
@@ -35,7 +35,7 @@
   },
   {
    "scenario": "B_manipulated",
-   "submission_id": "CE-8cadab9b6e9ec1199fb70d63d17d42fe",
+   "submission_id": "CE-f8b66a0f46df9ecde442312a19768db4",
    "state": "REJECTED",
    "designation": null,
    "independence": "I1",
@@ -65,7 +65,7 @@
   },
   {
    "scenario": "C_incomplete",
-   "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877",
+   "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f",
    "state": "INCOMPLETE",
    "designation": null,
    "independence": "I0",

@@ -2,7 +2,7 @@
 | | Criterion | Met | Evidence |
 |---|---|---|---|
 | A | whole architecture implemented | yes | `classe/`, `qualify.py` |
-| B | every component has tests | yes | 36 of 36 |
+| B | every component has tests | yes | 38 of 38 |
 | C | tampering fixtures found | yes | attacks "evidence": all caught |
 | D | declarations and corroboration kept apart | yes | `Reviewers`: levels I1, I2, I3 |
 | E | statistics recalculated from raw rows | yes | S04, `Compatible` |

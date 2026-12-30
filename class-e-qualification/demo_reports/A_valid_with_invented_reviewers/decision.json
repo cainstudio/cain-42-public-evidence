@@ -146,39 +146,39 @@
  "state": "VERIFIED",
  "state_history": [
   {
-   "digest": "c18309818082e0734078f1a9a4089e1cdcf85b88c28082fa43a08a4c62f6e838",
+   "digest": "fb85c94c14874dfccff1006c11677eda0e287acf1ad330c45460b60ec5405881",
    "n": 1,
    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
    "reason": "package stored",
    "state": "RECEIVED",
-   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e"
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
   },
   {
-   "digest": "4ec9d3ff207c8efd1a3b11dd55850a2131e5c77198f3aae399f3cf2d00b93179",
+   "digest": "74cc8f1570a692ab79aa8d9e89ecfe45e9bc967fbf79a00f165f638532690a38",
    "n": 2,
-   "prev": "c18309818082e0734078f1a9a4089e1cdcf85b88c28082fa43a08a4c62f6e838",
+   "prev": "fb85c94c14874dfccff1006c11677eda0e287acf1ad330c45460b60ec5405881",
    "reason": "intake passed; says nothing about the science",
    "state": "STRUCTURALLY_VALID",
-   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e"
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
   },
   {
-   "digest": "eac263fb860c23c37a0419e8abadcbc16d7f16b0b907fccb1827a58c22501fc3",
+   "digest": "9e2e6a29e8c3e45fee16e3737538dbde5cce6670e27271e4c5a3b370a3487cb5",
    "n": 3,
-   "prev": "4ec9d3ff207c8efd1a3b11dd55850a2131e5c77198f3aae399f3cf2d00b93179",
+   "prev": "74cc8f1570a692ab79aa8d9e89ecfe45e9bc967fbf79a00f165f638532690a38",
    "reason": "machine checks passed; people have to do the rest",
    "state": "UNDER_REVIEW",
-   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e"
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
   },
   {
-   "digest": "cce174f7c62429b97f2a288c15f8c474c5c9616bfb203381e94ac91322353e14",
+   "digest": "110dc729a4da471e735c51e992a557d88211933cd005c3cc5e9636bef9245c73",
    "n": 4,
-   "prev": "eac263fb860c23c37a0419e8abadcbc16d7f16b0b907fccb1827a58c22501fc3",
+   "prev": "9e2e6a29e8c3e45fee16e3737538dbde5cce6670e27271e4c5a3b370a3487cb5",
    "reason": "every requirement except the adjudication is met",
    "state": "VERIFIED",
-   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e"
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
   }
  ],
  "study": "feedback-study-2026-12-28",
- "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e",
+ "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449",
  "synthetic": true
 }

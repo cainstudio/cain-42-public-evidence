@@ -39,7 +39,7 @@ def intake(c):
     c.put("A08", "FAIL" if bins else "PASS" if src else "INCOMPLETE", "binary: " + ", ".join(bins[:5]) if bins else f"{len(src)} source files", src[:5])
     def take(name, f, load):
         try: c.x[name] = load(d / f); return None
-        except (Malformed, OSError) as e: c.x[name] = None; return f"{f}: {e}"
+        except (Malformed, OSError) as e: c.x[name] = None; return f"{f}: {e if isinstance(e, Malformed) else 'missing' if isinstance(e, FileNotFoundError) else e.strerror}"          # never the temporary path: reports must be repeatable
     bad = take("att", "ATTESTATION.json", load_json); A = c.x["att"]
     if A is None: c.put("A03", "INCOMPLETE" if "ATTESTATION.json" in miss else "FAIL", bad)
     else:
@@ -258,7 +258,10 @@ def five(H):
         d = D[k]; n = len(d); top = max(top, min(1.0, raw[k] * (5 - i))); mean, sd = st.fmean(d), st.stdev(d); rng = random.Random(202); b = sorted(st.fmean(rng.choices(d, k=n)) for _ in range(4000)); s = sorted(d)[n // 10: n - n // 10]
         out[k] = dict(n=n, mean=mean, median=st.median(d), sd=sd, low=b[100], high=b[3899], better=sum(x > 0 for x in d), worse=sum(x < 0 for x in d), p_raw=raw[k], p_holm=top, effect_dz=mean / sd if sd else 0.0,
                       smallest_effect_found_in_80_percent=2.8016 * sd / math.sqrt(n), trimmed_mean=st.fmean(s), halves=[st.fmean(d[: n // 2]), st.fmean(d[n // 2:])])
-    return {k: out[k] for k in sorted(out)}
+    return {k: {w: steady(v) for w, v in out[k].items()} for k in sorted(out)}
+def steady(v):
+    """12 significant digits: mathematical libraries differ in the last one or two of 17, and reports must be the same everywhere"""
+    return [steady(x) for x in v] if isinstance(v, list) else float(f"{v:.12g}") if isinstance(v, float) else v
 def rule(Q, lines, whole_study):
     if lines < MIN_LINES or not whole_study: return "INCOMPLETE"
     s = [0 if Q[f]["p_holm"] >= ALPHA else 1 if min(Q[f]["mean"], Q[f]["median"]) > 0 else -1 if max(Q[f]["mean"], Q[f]["median"]) < 0 else 0 for f in ("F1", "F2")]
