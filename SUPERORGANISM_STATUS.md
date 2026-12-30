@@ -59,6 +59,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 - 10 of 25 parts won no planned test. ([which-parts-earned-their-place-2026-12-30](which-parts-earned-their-place-2026-12-30))
 - An improver that improves itself: 2 planned tests won, 12 not won. ([which-parts-earned-their-place-2026-12-30](which-parts-earned-their-place-2026-12-30))
+- Counting common errors found a right minority less often than the best usual method, by 7.7 and 2.0 points. ([when-agreement-misleads-2026-12-30](when-agreement-misleads-2026-12-30))
+- No way of deciding found the right answer in much more than half of the cases when the largest group was wrong. ([when-agreement-misleads-2026-12-30](when-agreement-misleads-2026-12-30))
 - Our existing tests missed about a third of the planted errors. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
 - The public evidence checker accepted malformed packages and could be stopped by them. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
 - A text in a package could forge an extra row in the registry; no published package had done this. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
@@ -87,6 +89,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - An agent built by hand was as good before tuning as five generations at the end. ([inherited-improver-settings-2026-12-30](inherited-improver-settings-2026-12-30))
 - No line improved five times in a row, and none more than three times in all. ([improvements-per-line-2026-12-30](improvements-per-line-2026-12-30))
 - 29 adopted steps were worse than their parent on held-out tasks. ([improvements-per-line-2026-12-30](improvements-per-line-2026-12-30))
+- Far ahead no lead over "same as last season" was shown; for weekly electricity use the average was 41% worse. ([how-far-ahead-forecasting-pays-2026-12-30](how-far-ahead-forecasting-pays-2026-12-30))
+- Ranges meant to hold 80% held only 63 to 71% for electricity. ([how-far-ahead-forecasting-pays-2026-12-30](how-far-ahead-forecasting-pays-2026-12-30))
 - The gain of about 4% disappeared against simple mixtures; our first rivals were too weak. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - With a single teaching data set, one data set became 11.4% worse. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))
 - Ranges meant to hold 80% of the outcomes held 67 to 89%. ([forecast-mixtures-2026-12-30](forecast-mixtures-2026-12-30))

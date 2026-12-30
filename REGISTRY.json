@@ -41,6 +41,47 @@
    "outside_replications": 0
   },
   {
+   "folder": "when-agreement-misleads-2026-12-30",
+   "id": "when-agreement-misleads-2026-12-30",
+   "initiative": "Directive 143",
+   "title": "When does agreement mislead?",
+   "category": "verification",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Made-up advisers in one simulation; the copying was built in.",
+    "Exploratory, many numbers, no correction.",
+    "That copies weaken agreement is long known.",
+    "Repeated only by a second session of the same project."
+   ],
+   "negative_findings": [
+    "Counting common errors found a right minority less often than the best usual method, by 7.7 and 2.0 points.",
+    "No way of deciding found the right answer in much more than half of the cases when the largest group was wrong."
+   ],
+   "related": [
+    "advisers-with-common-errors-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "minority-common-errors",
+     "category": "verification",
+     "question": "Does counting common errors hear a right minority better than the best usual method, known kind?",
+     "outcome": "CONTRADICTED",
+     "result": "-7.7 points (99% -8.6 to -6.8)",
+     "file": "second_session/look2.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "bf2e5a511100f1525cf89a280c3202abf71cffd45efcbc382154e652f74b5314",
+   "outside_replications": 0
+  },
+  {
    "folder": "what-our-tests-notice-2026-12-30",
    "id": "what-our-tests-notice-2026-12-30",
    "initiative": "Directive 113",
@@ -656,6 +697,56 @@
     }
    ],
    "manifest_sha256": "4fb59ae0194ed10079e053a68ebdf89282dc83f8c878d210b7f4ac58ac8ece90",
+   "outside_replications": 0
+  },
+  {
+   "folder": "how-far-ahead-forecasting-pays-2026-12-30",
+   "id": "how-far-ahead-forecasting-pays-2026-12-30",
+   "initiative": "Directive 141",
+   "title": "How far ahead does forecasting still pay?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Against \"nothing changes\" the error was 18 to 24% lower; against \"same as last season\" 29% lower near and not shown far ahead. Easy rivals, old public data, seven sets, exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Old public data; no forecast of the future.",
+    "Easy rivals; against simple mixtures the same data showed no useful gain.",
+    "Seven data sets, many comparisons, not corrected.",
+    "Internal check, nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Far ahead no lead over \"same as last season\" was shown; for weekly electricity use the average was 41% worse.",
+    "Ranges meant to hold 80% held only 63 to 71% for electricity."
+   ],
+   "related": [
+    "forecast-mixtures-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "far-ahead-last-season",
+     "category": "benchmark",
+     "question": "Does the average of seven methods beat \"same as last season\" far ahead?",
+     "outcome": "NOT_SHOWN",
+     "result": "-7.0% error (-28.6 to +14.7), minus is better",
+     "file": "check.txt",
+     "exploratory": true
+    },
+    {
+     "id": "far-ahead-nothing-changes",
+     "category": "benchmark",
+     "question": "Does it beat \"nothing changes\" far ahead?",
+     "outcome": "SUPPORTED",
+     "result": "-17.7% error (-29.9 to -5.6), minus is better",
+     "file": "check.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "69413d62392bcf1e4d3494873716b774c7a1d511e288be7cc46cc339859ff695",
    "outside_replications": 0
   },
   {

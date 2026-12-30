@@ -1,0 +1,64 @@
+{
+ "id": "how-far-ahead-forecasting-pays-2026-12-30",
+ "initiative": "Directive 141",
+ "title": "How far ahead does forecasting still pay?",
+ "category": "benchmark",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "outside_checks": [],
+ "question": "How does the lead of a usual average of forecasts over two simple habits change with distance?",
+ "result": "Against \"nothing changes\" the error was 18 to 24% lower; against \"same as last season\" 29% lower near and not shown far ahead. Easy rivals, old public data, seven sets, exploratory.",
+ "raw_results": [
+  "check.txt"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "near ahead better than last season",
+   "file": "check.txt",
+   "contains": "median against last season, near  :  -29.4 (-52.7 to -6.1)%"
+  },
+  {
+   "claim": "far ahead no lead over last season shown",
+   "file": "check.txt",
+   "contains": "median against last season, far   :   -7.0 (-28.6 to +14.7)%"
+  }
+ ],
+ "negative_findings": [
+  "Far ahead no lead over \"same as last season\" was shown; for weekly electricity use the average was 41% worse.",
+  "Ranges meant to hold 80% held only 63 to 71% for electricity."
+ ],
+ "limitations": [
+  "Old public data; no forecast of the future.",
+  "Easy rivals; against simple mixtures the same data showed no useful gain.",
+  "Seven data sets, many comparisons, not corrected.",
+  "Internal check, nobody outside has repeated it."
+ ],
+ "related": [
+  "forecast-mixtures-2026-12-30"
+ ],
+ "experiments": [
+  {
+   "id": "far-ahead-last-season",
+   "category": "benchmark",
+   "question": "Does the average of seven methods beat \"same as last season\" far ahead?",
+   "outcome": "NOT_SHOWN",
+   "result": "-7.0% error (-28.6 to +14.7), minus is better",
+   "file": "check.txt",
+   "exploratory": true
+  },
+  {
+   "id": "far-ahead-nothing-changes",
+   "category": "benchmark",
+   "question": "Does it beat \"nothing changes\" far ahead?",
+   "outcome": "SUPPORTED",
+   "result": "-17.7% error (-29.9 to -5.6), minus is better",
+   "file": "check.txt",
+   "exploratory": true
+  }
+ ]
+}

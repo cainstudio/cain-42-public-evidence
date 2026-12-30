@@ -25,11 +25,20 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 30 December 2026: warnings and forecasts on new real records
 **Two planned tests on 13 public sources never used before. No advantage over the strongest simple ways was shown.** [Warnings chosen by chances](new-real-records-2026-12-30) cost +0.006 (-0.059 to +0.072) against always or never warning; the better first look did not come back. A learned mixture of forecasts had 1.1% more error (-2.0 to +4.2) than the best simple mixture. Learning from seven older data sets was better than from one.
 
+## New on 30 December 2026: foreseeing change, one system for all problems, thinking as a group
+- **[Directive 141](DIRECTIVE_141.md), foreseeing change:** our forecasts did well in simulations and won no planned test on real records. New look: [how far ahead forecasting still pays](how-far-ahead-forecasting-pays-2026-12-30).
+- **[Directive 142](DIRECTIVE_142.md), one system for all kinds of problems:** not shown. What held in more than one place were textbook ideas, and not everywhere.
+- **[Directive 143](DIRECTIVE_143.md), thinking as a group:** not shown for our engines. New look: [when agreement misleads](when-agreement-misleads-2026-12-30). Four of seven made-up advisers who agreed were right far less often when copies were among them.
+
 ## New on 30 December 2026: should a system improve its own improver with its own product?
 **Not in this test: it made things worse, a little.** [60 planned chains of five generations](fixed-or-replaced-improver-2026-12-30): when each new improver also took over the top level, the final improvers were worse by 0.0098 on a scale from 0 to 1 (0.0055 to 0.0140) than with a fixed textbook method on top. Its search was not short, but it used less processor time. One small made-up world.
 
 ## New on 30 December 2026: does it help to inherit the way of improving? Not shown
 **A planned test in a small made-up world with little room.** [Inheriting the improver's own settings](inherited-improver-settings-2026-12-30) was not shown to help: -0.003 (-0.012 to +0.006). Five generations ended level with one long search of the same length: +0.002 (-0.007 to +0.012). Inheriting the agent did beat starting anew each time, +0.021 (+0.008 to +0.033), but with 1.7 times the processor time. No CAIN-42 engine took part.
+## New on 30 December 2026: a family tree of programs, and noticing that one is wrong
+- **[Directive 144](DIRECTIVE_144.md):** programs that become better at evolving from generation to generation are not shown.
+- **[Directive 145](DIRECTIVE_145.md):** a system that keeps its picture of the world true by itself is not shown. Noticing an error worked in several small tests. Correcting on a wrong or unchecked reason did harm more than once.
+
 ## New on 30 December 2026: joining sound, pictures, tables and notes
 **[A planned exam on 560 made-up scenes](joining-sources-made-up-scenes-2026-12-30).** Looking up a weak trace again in another source was useful. Correcting the clock and naming contradictions was useful only where sources contradict each other. **Settings the program found by its own search were not usefully better than random search.** Two counts agree on all five verdicts. No AI model, no real photographs or speech.
 

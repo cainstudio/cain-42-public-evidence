@@ -1,0 +1,62 @@
+{
+ "id": "when-agreement-misleads-2026-12-30",
+ "initiative": "Directive 143",
+ "title": "When does agreement mislead?",
+ "category": "verification",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "outside_checks": [],
+ "question": "How often is the largest group of made-up advisers right, with and without copies among them, and who hears a right minority?",
+ "result": "Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory.",
+ "raw_results": [
+  "worlds.csv",
+  "look.txt",
+  "second_session/look2.txt"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "four agreeing without copies, known kind",
+   "file": "check.txt",
+   "contains": "4 without copies                          83.1% (82.1 to 84.1)"
+  },
+  {
+   "claim": "four agreeing with copies, known kind",
+   "file": "check.txt",
+   "contains": "4 with copies                             48.7% (47.9 to 49.5)"
+  },
+  {
+   "claim": "our method hears a right minority less often",
+   "file": "second_session/look2.txt",
+   "contains": "MAIN common errors minus best usual method, false majority, right: -7.7 (-8.6 to -6.8)"
+  }
+ ],
+ "negative_findings": [
+  "Counting common errors found a right minority less often than the best usual method, by 7.7 and 2.0 points.",
+  "No way of deciding found the right answer in much more than half of the cases when the largest group was wrong."
+ ],
+ "limitations": [
+  "Made-up advisers in one simulation; the copying was built in.",
+  "Exploratory, many numbers, no correction.",
+  "That copies weaken agreement is long known.",
+  "Repeated only by a second session of the same project."
+ ],
+ "related": [
+  "advisers-with-common-errors-2026-12-29"
+ ],
+ "experiments": [
+  {
+   "id": "minority-common-errors",
+   "category": "verification",
+   "question": "Does counting common errors hear a right minority better than the best usual method, known kind?",
+   "outcome": "CONTRADICTED",
+   "result": "-7.7 points (99% -8.6 to -6.8)",
+   "file": "second_session/look2.txt",
+   "exploratory": true
+  }
+ ]
+}

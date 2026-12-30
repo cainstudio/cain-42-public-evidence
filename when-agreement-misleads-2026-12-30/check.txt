@@ -1,0 +1,32 @@
+known kind
+  3 agree                                   30.0% (29.4 to 30.6), 1000 worlds
+  4 agree                                   54.4% (53.8 to 54.9), 1000 worlds
+  5 agree                                   74.7% (74.2 to 75.3), 1000 worlds
+  6 agree                                   88.8% (88.3 to 89.3), 1000 worlds
+  7 agree                                   95.0% (94.1 to 95.8), 980 worlds
+  4 with copies                             48.7% (47.9 to 49.5), 1000 worlds
+  4 without copies                          83.1% (82.1 to 84.1), 1000 worlds
+  at least 4 wrong                          22.8% (22.5 to 23.2), 1000 worlds
+  largest wrong somebody right              94.0% (93.8 to 94.3), 1000 worlds
+  largest wrong common errors right         43.9% (43.1 to 44.7), 1000 worlds
+  largest wrong best few right              50.1% (49.2 to 50.9), 1000 worlds
+  largest wrong one expert right            42.4% (41.5 to 43.2), 1000 worlds
+  largest right common errors not            9.2% (8.9 to 9.5), 1000 worlds
+  largest right best few not                16.4% (16.0 to 16.8), 1000 worlds
+  largest right one expert not              21.2% (20.8 to 21.6), 1000 worlds
+other kind
+  3 agree                                   23.7% (22.7 to 24.6), 1000 worlds
+  4 agree                                   31.2% (30.6 to 31.9), 1000 worlds
+  5 agree                                   59.8% (59.1 to 60.5), 1000 worlds
+  6 agree                                   81.2% (80.7 to 81.8), 1000 worlds
+  7 agree                                   91.5% (90.8 to 92.2), 999 worlds
+  4 with copies                             28.8% (28.2 to 29.5), 1000 worlds
+  4 without copies                          86.3% (84.8 to 87.9), 932 worlds
+  at least 4 wrong                          40.1% (39.6 to 40.6), 1000 worlds
+  largest wrong somebody right              90.1% (89.9 to 90.4), 1000 worlds
+  largest wrong common errors right         39.3% (38.6 to 40.1), 1000 worlds
+  largest wrong best few right              43.4% (42.5 to 44.4), 1000 worlds
+  largest wrong one expert right            36.3% (35.4 to 37.2), 1000 worlds
+  largest right common errors not           10.3% (10.0 to 10.7), 1000 worlds
+  largest right best few not                16.4% (15.9 to 16.8), 1000 worlds
+  largest right one expert not              18.7% (18.3 to 19.1), 1000 worlds
