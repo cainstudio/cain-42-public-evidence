@@ -1,0 +1,367 @@
+{
+ "blockers": [
+  {
+   "id": "A02",
+   "needs": "submission or infrastructure",
+   "observed": "missing: run.jsonl, results.csv",
+   "requirement": "All mandatory files are there",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "A03",
+   "needs": "submission or infrastructure",
+   "observed": "empty: ties.controlled_by_cain_or_firme_ai, ties.other_ties",
+   "requirement": "The attestation has every field of the kit template (schema v2) and none is empty or a placeholder",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "A06",
+   "needs": "submission or infrastructure",
+   "observed": "run.jsonl: [Errno 2] No such file or directory: '/tmp/classe-uqasg4dq/opened/run.jsonl'; results.csv: [Errno 2] No such file or directory: '/tmp/classe-uqasg4dq/opened/results.csv'",
+   "requirement": "run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "I01",
+   "needs": "submission or infrastructure",
+   "observed": "not declared: ties.controlled_by_cain_or_firme_ai, ties.other_ties",
+   "requirement": "The replicator declares control, payment, help, ties and access to our programs",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "I02",
+   "needs": "submission or infrastructure",
+   "observed": "controlled: None; own machines: True",
+   "requirement": "The replicator is not controlled by CAIN or FIRME AI",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "I07",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "The results are not our published rows",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "I09",
+   "needs": "evidence_verifier",
+   "observed": "level I0",
+   "requirement": "Independence was corroborated by a reviewer, on all eleven topics (level I3)",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "E07",
+   "needs": "submission or infrastructure",
+   "observed": "results.csv: not in the package; run.jsonl: not in the package",
+   "requirement": "The chain names the files that are really there",
+   "result": "FAIL"
+  },
+  {
+   "id": "E09",
+   "needs": "submission or infrastructure",
+   "observed": "times missing",
+   "requirement": "All times fit together: plan before run, run before results, results before signature",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "E11",
+   "needs": "evidence_verifier",
+   "observed": "named service: invented service; a program without network cannot look it up",
+   "requirement": "An outside service shows that the plan existed before the first run",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "E12",
+   "needs": "evidence_verifier",
+   "observed": "named place: invented place",
+   "requirement": "The same package is published in a place CAIN does not control",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "R03",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "Arms, cycles and worlds are those of the specification",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "R04",
+   "needs": "submission or infrastructure",
+   "observed": "60 seeds",
+   "requirement": "Every line has its own seed, planned, used as planned, and none of our published seeds",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "R05",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "The raw values are written with at least 6 decimals",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "R06",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "The four arms of a cycle were scored on the same instances: one whole lower bound explains all four values as whole numbers of bins",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "R09",
+   "needs": "submission or infrastructure",
+   "observed": "no readable log or plan",
+   "requirement": "The run log has a successful run for every line, and every failure is explained",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "R10",
+   "needs": "evidence_verifier",
+   "observed": "the engine never starts submitted programs; needs the rerun of a reviewer",
+   "requirement": "A reviewer ran the submitted program again on some lines and got the same rows",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "S01",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "At least 60 complete lines",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S02",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "No row is missing, none is there twice",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S03",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "Exactly the planned lines: none left out, none added, no early stop",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S04",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "F1 to F5 calculated from the raw rows by two separate programs agree",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S05",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "The numbers in analysis.json and in the signed attestation are those of the raw rows",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S06",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "All five questions are reported, with the planned tests and correction",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S07",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "The arms do not differ in cycle 1, where they are still the same search",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S08",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "No line is a copy of another",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S09",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "The result follows from the rule fixed in the protocol",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S10",
+   "needs": "submission or infrastructure",
+   "observed": "no rows",
+   "requirement": "Lines left out or repeated are declared as they are in the log",
+   "result": "INCOMPLETE"
+  },
+  {
+   "id": "S11",
+   "needs": "statistical_reviewer",
+   "observed": "needs a signed record of the statistical_reviewer",
+   "requirement": "A statistical reviewer checked the analysis and the limits",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "Q01",
+   "needs": "submission or infrastructure",
+   "observed": "no review records",
+   "requirement": "Four different people with four different keys filled the four roles; none is the replicator; CAIN fills at most the administrator",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "Q02",
+   "needs": "qualification_adjudicator",
+   "observed": "no decision",
+   "requirement": "The adjudicator signed a decision for exactly this submission",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "SYNTHETIC",
+   "needs": "nothing: this cannot be lifted",
+   "observed": "marked as synthetic",
+   "requirement": "A demonstration can never qualify",
+   "result": "FAIL"
+  }
+ ],
+ "designation": null,
+ "five_separate_questions": {
+  "independent_replication": false,
+  "infrastructure_ready": true,
+  "replication_verified": false,
+  "scientific_qualification": false,
+  "submission_accepted": false
+ },
+ "independence": {
+  "level": "I0",
+  "limitations": [
+   "not even declared completely",
+   "affiliation: self_declaration, unresolved",
+   "relationship_to_team: self_declaration, unresolved",
+   "ownership: self_declaration, unresolved",
+   "infrastructure: self_declaration, unresolved",
+   "execution_environment: self_declaration, unresolved",
+   "credentials: self_declaration, unresolved",
+   "source_ancestry: self_declaration, unresolved",
+   "access_to_original: self_declaration, unresolved",
+   "collaboration: self_declaration, unresolved",
+   "conflicts: self_declaration, unresolved",
+   "provenance: self_declaration, unresolved"
+  ],
+  "topics": {
+   "access_to_original": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "affiliation": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "collaboration": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "conflicts": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "credentials": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "execution_environment": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "infrastructure": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "ownership": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "provenance": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "relationship_to_team": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "source_ancestry": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   }
+  }
+ },
+ "limitations": [
+  "Digests and signatures show that nothing was changed and who holds a key. They do not show that the experiment took place.",
+  "Statistical significance is not practical importance and not generalisation; F1 to F5 speak about one small search on one kind of task.",
+  "A03: not whether the statements are true",
+  "A08: an unusual binary format could be missed",
+  "I01: a declaration is not evidence",
+  "I02: a declaration is not evidence",
+  "I03: only keys in the registry",
+  "I04: a false name is not seen",
+  "I05: a translation into another language or a thorough rewrite is not seen",
+  "I06: only known traces",
+  "I09: a corroborated statement can still be wrong",
+  "E01: integrity, not truth",
+  "E04: shows who holds the key, not who that is",
+  "E05: as good as the way the key was obtained",
+  "E06: a chain can be built afterwards in one go",
+  "E09: times are statements of the replicator",
+  "R02: whether the program follows them: R10",
+  "R06: a careful forger can invent values that fit",
+  "R07: see I05",
+  "R10: covers only the lines that were run again",
+  "R11: undeclared differences: R10",
+  "S03: lines dropped before the plan was published are not seen",
+  "S04: both were written by CAIN",
+  "S07: one false alarm in about 330 honest studies",
+  "X01: known attacks only",
+  "Q01: two keys can belong to one person"
+ ],
+ "positive_statistical_conclusion_allowed": false,
+ "result_by_the_rule": "INCOMPLETE",
+ "standard": "class-e-qualification/1",
+ "state": "INCOMPLETE",
+ "state_history": [
+  {
+   "digest": "335a17e89200ea5b7e85a0364aafb73ece2aff2249c2951418f1c465fdb3fa76",
+   "n": 1,
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "reason": "package stored",
+   "state": "RECEIVED",
+   "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877"
+  },
+  {
+   "digest": "424debb0dd7fd158a2a6944efbdfa7058e4afad3e5f4bb956c2e82192f3f30d2",
+   "n": 2,
+   "prev": "335a17e89200ea5b7e85a0364aafb73ece2aff2249c2951418f1c465fdb3fa76",
+   "reason": "intake: A02, A03, A06",
+   "state": "INCOMPLETE",
+   "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877"
+  }
+ ],
+ "study": "feedback-study-2026-12-28",
+ "submission_id": "CE-be4ece8d6945eac1eec08c1fe73cf877",
+ "synthetic": true
+}

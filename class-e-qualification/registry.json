@@ -1,0 +1,27 @@
+{
+ "_note": "Kept by the reviewers, outside every submission. Empty lists mean: nobody registered yet, not: nothing to find.",
+ "team_names": [
+  "FIRME AI",
+  "FIRME AI Corporation",
+  "CAIN Studio",
+  "cainstudio",
+  "CAIN-42",
+  "Vincent Noriega",
+  "Vicente Noriega"
+ ],
+ "team_markers": [
+  "class-e-kit-test",
+  "/root/d202-class-e",
+  "/root/.claude/projects/-root"
+ ],
+ "ineligible_keys": [
+  {
+   "key": "7d178abacda486deef3d6f6ff9a886074400320d01e8b02ce0f93dc30c9c8484",
+   "who": "Grokbot, Scan 23: an auditor commissioned by CAIN"
+  }
+ ],
+ "earlier_submitters": [],
+ "machines": [],
+ "replicator_keys": [],
+ "reviewer_keys": []
+}

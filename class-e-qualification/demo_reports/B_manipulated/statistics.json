@@ -1,0 +1,101 @@
+{
+ "result_by_the_rule": "INCOMPLETE",
+ "results": {
+  "F1": {
+   "better": 50,
+   "effect_dz": 17.2009,
+   "halves": [
+    1.41634,
+    1.42118
+   ],
+   "high": 1.44233,
+   "low": 1.39637,
+   "mean": 1.41876,
+   "median": 1.41463,
+   "n": 50,
+   "p_holm": 3.77846e-09,
+   "p_raw": 7.55693e-10,
+   "sd": 0.0824816,
+   "smallest_effect_found_in_80_percent": 0.0326797,
+   "trimmed_mean": 1.41297,
+   "worse": 0
+  },
+  "F2": {
+   "better": 50,
+   "effect_dz": 9.1715,
+   "halves": [
+    1.0728,
+    1.06904
+   ],
+   "high": 1.10319,
+   "low": 1.0391,
+   "mean": 1.07092,
+   "median": 1.06895,
+   "n": 50,
+   "p_holm": 3.77846e-09,
+   "p_raw": 7.55693e-10,
+   "sd": 0.116766,
+   "smallest_effect_found_in_80_percent": 0.0462634,
+   "trimmed_mean": 1.06909,
+   "worse": 0
+  },
+  "F3": {
+   "better": 46,
+   "effect_dz": 1.72484,
+   "halves": [
+    0.401595,
+    0.322285
+   ],
+   "high": 0.419145,
+   "low": 0.302139,
+   "mean": 0.36194,
+   "median": 0.365085,
+   "n": 50,
+   "p_holm": 5.98753e-09,
+   "p_raw": 2.99376e-09,
+   "sd": 0.20984,
+   "smallest_effect_found_in_80_percent": 0.0831399,
+   "trimmed_mean": 0.376019,
+   "worse": 4
+  },
+  "F4": {
+   "better": 28,
+   "effect_dz": 0.167375,
+   "halves": [
+    0.00768464,
+    0.0313543
+   ],
+   "high": 0.0511549,
+   "low": -0.0118041,
+   "mean": 0.0195195,
+   "median": 0.0247645,
+   "n": 50,
+   "p_holm": 0.175008,
+   "p_raw": 0.175008,
+   "sd": 0.116621,
+   "smallest_effect_found_in_80_percent": 0.0462059,
+   "trimmed_mean": 0.0222502,
+   "worse": 22
+  },
+  "F5": {
+   "better": 50,
+   "effect_dz": 3.1985,
+   "halves": [
+    0.922626,
+    0.903761
+   ],
+   "high": 0.995795,
+   "low": 0.835357,
+   "mean": 0.913193,
+   "median": 0.852483,
+   "n": 50,
+   "p_holm": 3.77846e-09,
+   "p_raw": 7.55693e-10,
+   "sd": 0.285507,
+   "smallest_effect_found_in_80_percent": 0.113119,
+   "trimmed_mean": 0.905536,
+   "worse": 0
+  }
+ },
+ "submission_id": "CE-8cadab9b6e9ec1199fb70d63d17d42fe"
+}

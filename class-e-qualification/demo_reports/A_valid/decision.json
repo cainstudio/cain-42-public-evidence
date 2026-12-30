@@ -1,0 +1,213 @@
+{
+ "blockers": [
+  {
+   "id": "I09",
+   "needs": "evidence_verifier",
+   "observed": "level I1",
+   "requirement": "Independence was corroborated by a reviewer, on all eleven topics (level I3)",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "E11",
+   "needs": "evidence_verifier",
+   "observed": "named service: invented service; a program without network cannot look it up",
+   "requirement": "An outside service shows that the plan existed before the first run",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "E12",
+   "needs": "evidence_verifier",
+   "observed": "named place: invented place",
+   "requirement": "The same package is published in a place CAIN does not control",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "R10",
+   "needs": "evidence_verifier",
+   "observed": "the engine never starts submitted programs; needs the rerun of a reviewer",
+   "requirement": "A reviewer ran the submitted program again on some lines and got the same rows",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "S11",
+   "needs": "statistical_reviewer",
+   "observed": "needs a signed record of the statistical_reviewer",
+   "requirement": "A statistical reviewer checked the analysis and the limits",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "Q01",
+   "needs": "submission or infrastructure",
+   "observed": "no review records",
+   "requirement": "Four different people with four different keys filled the four roles; none is the replicator; CAIN fills at most the administrator",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "Q02",
+   "needs": "qualification_adjudicator",
+   "observed": "no decision",
+   "requirement": "The adjudicator signed a decision for exactly this submission",
+   "result": "NOT_VERIFIABLE"
+  },
+  {
+   "id": "SYNTHETIC",
+   "needs": "nothing: this cannot be lifted",
+   "observed": "marked as synthetic",
+   "requirement": "A demonstration can never qualify",
+   "result": "FAIL"
+  }
+ ],
+ "designation": null,
+ "five_separate_questions": {
+  "independent_replication": false,
+  "infrastructure_ready": true,
+  "replication_verified": false,
+  "scientific_qualification": false,
+  "submission_accepted": true
+ },
+ "independence": {
+  "level": "I1",
+  "limitations": [
+   "affiliation: self_declaration, unresolved",
+   "relationship_to_team: self_declaration, unresolved",
+   "ownership: self_declaration, unresolved",
+   "infrastructure: self_declaration, unresolved",
+   "execution_environment: self_declaration, unresolved",
+   "credentials: self_declaration, unresolved",
+   "source_ancestry: self_declaration, unresolved",
+   "access_to_original: self_declaration, unresolved",
+   "collaboration: self_declaration, unresolved",
+   "conflicts: self_declaration, unresolved",
+   "provenance: self_declaration, unresolved"
+  ],
+  "topics": {
+   "access_to_original": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "affiliation": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "collaboration": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "conflicts": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "credentials": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "execution_environment": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "infrastructure": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "ownership": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "provenance": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "relationship_to_team": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   },
+   "source_ancestry": {
+    "evidence": [],
+    "finding": "unresolved",
+    "kind": "self_declaration",
+    "statement": ""
+   }
+  }
+ },
+ "limitations": [
+  "Digests and signatures show that nothing was changed and who holds a key. They do not show that the experiment took place.",
+  "Statistical significance is not practical importance and not generalisation; F1 to F5 speak about one small search on one kind of task.",
+  "A03: not whether the statements are true",
+  "A08: an unusual binary format could be missed",
+  "I01: a declaration is not evidence",
+  "I02: a declaration is not evidence",
+  "I03: only keys in the registry",
+  "I04: a false name is not seen",
+  "I05: a translation into another language or a thorough rewrite is not seen",
+  "I06: only known traces",
+  "I09: a corroborated statement can still be wrong",
+  "E01: integrity, not truth",
+  "E04: shows who holds the key, not who that is",
+  "E05: as good as the way the key was obtained",
+  "E06: a chain can be built afterwards in one go",
+  "E09: times are statements of the replicator",
+  "R02: whether the program follows them: R10",
+  "R06: a careful forger can invent values that fit",
+  "R07: see I05",
+  "R10: covers only the lines that were run again",
+  "R11: undeclared differences: R10",
+  "S03: lines dropped before the plan was published are not seen",
+  "S04: both were written by CAIN",
+  "S07: one false alarm in about 330 honest studies",
+  "X01: known attacks only",
+  "Q01: two keys can belong to one person"
+ ],
+ "positive_statistical_conclusion_allowed": false,
+ "result_by_the_rule": "REPLICATED",
+ "standard": "class-e-qualification/1",
+ "state": "UNDER_REVIEW",
+ "state_history": [
+  {
+   "digest": "c18309818082e0734078f1a9a4089e1cdcf85b88c28082fa43a08a4c62f6e838",
+   "n": 1,
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "reason": "package stored",
+   "state": "RECEIVED",
+   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e"
+  },
+  {
+   "digest": "4ec9d3ff207c8efd1a3b11dd55850a2131e5c77198f3aae399f3cf2d00b93179",
+   "n": 2,
+   "prev": "c18309818082e0734078f1a9a4089e1cdcf85b88c28082fa43a08a4c62f6e838",
+   "reason": "intake passed; says nothing about the science",
+   "state": "STRUCTURALLY_VALID",
+   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e"
+  },
+  {
+   "digest": "eac263fb860c23c37a0419e8abadcbc16d7f16b0b907fccb1827a58c22501fc3",
+   "n": 3,
+   "prev": "4ec9d3ff207c8efd1a3b11dd55850a2131e5c77198f3aae399f3cf2d00b93179",
+   "reason": "machine checks passed; people have to do the rest",
+   "state": "UNDER_REVIEW",
+   "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e"
+  }
+ ],
+ "study": "feedback-study-2026-12-28",
+ "submission_id": "CE-f3ecf7a7cd5265af698216442564e40e",
+ "synthetic": true
+}
