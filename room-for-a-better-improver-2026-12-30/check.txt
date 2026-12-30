@@ -1,0 +1,30 @@
+1. CHOOSING: 20 improvers, 80 runs, 120 tasks
+0.7470 design 1
+0.7411 design 2
+0.7366 design 3
+0.7345 design 4
+0.7304 design 5
+0.7303 design 6
+0.7293 design 7
+0.7250 design 8
+0.7230 design 9
+0.7214 standard
+0.7204 design 10
+0.7203 design 11
+0.7197 design 12
+0.7185 design 13
+0.7180 design 14
+0.7157 design 15
+0.7103 design 16
+0.7103 design 17
+0.7089 design 18
+0.7084 design 19
+2. MEASURING: 24 new runs each, 160 new tasks
+design 1 - standard: -0.0095 (-0.0192 to +0.0002), corrected p 0.111, processor time 1.12 times; needed: at least +0.0150 and interval above 0 and p below 0.05: not reached
+design 2 - standard: -0.0031 (-0.0101 to +0.0040), corrected p 0.379, processor time 1.28 times; needed: at least +0.0150 and interval above 0 and p below 0.05: not reached
+tries per run: 9472 in 151 of 152 runs; others: design 2, 9600 in 1 run
+3. LOOKED AT AFTERWARDS
+standard - start program: +0.0120 (+0.0064 to +0.0175)
+two runs against two, rule 'mean gain at least 0.008', real gain 0.000: kept in 28 of 100 cases
+two runs against two, rule 'mean gain at least 0.008', real gain 0.015: kept in 70 of 100 cases
+two runs against two, rule 'mean gain at least 0.008', real gain 0.030: kept in 95 of 100 cases

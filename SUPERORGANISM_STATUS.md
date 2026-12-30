@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Evolved search programs: no significant improvement over three generations](evolved-search-programs-2026-12-30) |
-| Its result | No significant improvement: +0.0028 (95% interval -0.0032 to +0.0088) for the directed way. No line had two accepted steps, and the changes of the improver itself were never tested. |
+| Newest experiment | [Is there a better improver to find? The two best candidates were not better](room-for-a-better-improver-2026-12-30) |
+| Its result | No. The two best of the choosing step were slightly worse on new runs: -0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040). The planned main test was therefore not run. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -77,6 +77,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - None of 280 fixed schedules was shown better than always using the newest library. ([room-for-choosing-per-task-2026-12-30](room-for-choosing-per-task-2026-12-30))
+- Neither of the two best designs was better than the standard improver. ([room-for-a-better-improver-2026-12-30](room-for-a-better-improver-2026-12-30))
+- The main test of second-order improvement was not run, because no room for it was shown. ([room-for-a-better-improver-2026-12-30](room-for-a-better-improver-2026-12-30))
+- The rule for keeping a changed improver would keep a useless change in 28 of 100 cases. ([room-for-a-better-improver-2026-12-30](room-for-a-better-improver-2026-12-30))
 - No comparison in this look showed a gain. ([right-method-per-kind-2026-12-30](right-method-per-kind-2026-12-30))
 - Our first version called one row shown because it treated the choice as given; that was wrong. ([right-method-per-kind-2026-12-30](right-method-per-kind-2026-12-30))
 - Neither way of correcting confidence helped in really new conditions. ([refusing-in-new-conditions-2026-12-30](refusing-in-new-conditions-2026-12-30))

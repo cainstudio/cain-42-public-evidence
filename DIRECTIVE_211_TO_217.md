@@ -22,7 +22,7 @@ A repaired gate is an internal development version. It passes its 16 own tests; 
 | 203 to 205 | partly built |
 | 206 to 210 | no software |
 | 211 | audit finished |
-| 212 and 217 | one shared test system is being built; no result yet |
+| 212 and 217 | finished: [one shared test system, no better improver found](DIRECTIVE_212_AND_217.md) |
 | 213, 214, 215 | not started: their own rules require the earlier ones first |
 | 216 | audit finished: conditional go |
 

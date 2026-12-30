@@ -12,6 +12,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [A short rule against the full memory, on kinds never seen](short-rule-on-unseen-kinds-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | In a count made after the averages had been seen: 0.96 points fewer wasted bins (0.57 to 1.40) on four unseen kinds, nearly all from two of them. No difference shown on known kinds. Not a clean test of shortness. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
 | [How much could choosing the way of working per task bring?](room-for-choosing-per-task-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | At most 2.4 of 100 tasks (1.4 to 3.3) with a perfect choice, 5.4 (3.5 to 7.3) with a quarter of the operations. No fixed schedule was better than the newest library. |
+| [Is there a better improver to find? The two best candidates were not better](room-for-a-better-improver-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | No. The two best of the choosing step were slightly worse on new runs: -0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040). The planned main test was therefore not run. |
 | [How much could the right method for each kind of problem bring?](right-method-per-kind-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory. |
 | [Can an agent learn to refuse when conditions are really new?](refusing-in-new-conditions-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory. |
 | [40 of 40 examples passed is not proof](passed-tests-not-proof-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | 586 of 71,799 accepted practice solutions (0.8%) are wrong on some input. Scored on all 65,536 inputs, no verdict of the five-generation test changes. |
@@ -102,6 +103,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
 | What would a perfect choice among eight ways per task gain? | benchmark, exploratory | **DESCRIPTIVE** | +2.4 of 100 (1.4 to 3.3), an upper limit | [normal.jsonl.gz](room-for-choosing-per-task-2026-12-30/normal.jsonl.gz) |
 | And with a quarter of the operations? | benchmark, exploratory | **DESCRIPTIVE** | +5.4 of 100 (3.5 to 7.3), an upper limit | [quarter.jsonl.gz](room-for-choosing-per-task-2026-12-30/quarter.jsonl.gz) |
+| Is one of the two best of 19 other improvers better than the standard one? | second order | **NOT SHOWN** | -0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040); +0.015 was needed | [measuring.csv](room-for-a-better-improver-2026-12-30/measuring.csv) |
+| Do the programs of the standard improver beat their start program? | first order, exploratory | **DESCRIPTIVE** | +0.0120 (+0.0064 to +0.0175), looked at afterwards | [measuring.csv](room-for-a-better-improver-2026-12-30/measuring.csv) |
+| How often would a useless change of the improver be kept? | verification, exploratory | **DESCRIPTIVE** | 28 of 100 cases with two runs per side | [measuring.csv](room-for-a-better-improver-2026-12-30/measuring.csv) |
 | Does the best arrangement per kind beat one good method for all? | benchmark, exploratory | **NOT SHOWN** | -0.106 (-0.226 to +0.044), minus is better | [arrangements.csv](right-method-per-kind-2026-12-30/arrangements.csv) |
 | Do organisations of several methods beat the right single method per kind? | benchmark, exploratory | **NOT SHOWN** | +0.059 (-0.089 to +0.212), minus is better | [arrangements.csv](right-method-per-kind-2026-12-30/arrangements.csv) |
 | Does confidence corrected by the answers given help in really new conditions? | negative, exploratory | **NOT SHOWN** | -0.003 points per picture (-0.013 to +0.008) | [rows.csv](refusing-in-new-conditions-2026-12-30/rows.csv) |
@@ -389,9 +393,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 39 |
-| DESCRIPTIVE | 27 |
+| DESCRIPTIVE | 29 |
 | INVALID | 2 |
-| NOT SHOWN | 103 |
+| NOT SHOWN | 104 |
 | SUPPORTED | 132 |
 
 | Kind | Experiments |
@@ -401,19 +405,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
-| first order | 63 |
+| first order | 64 |
 | generations | 13 |
 | governance | 3 |
 | negative | 45 |
-| second order | 23 |
+| second order | 24 |
 | transfer | 20 |
-| verification | 27 |
+| verification | 28 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 66 |
+| REPRODUCIBLE | 67 |
 
 | Kind | Packages |
 |---|---|
@@ -425,7 +429,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |
-| negative | 20 |
+| negative | 21 |
 | second_order | 6 |
 | transfer | 1 |
 | verification | 11 |

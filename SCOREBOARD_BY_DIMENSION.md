@@ -8,7 +8,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
 | Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 11 not shown, 4 contradicted |
-| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 14 not shown, 2 contradicted, 2 described, 1 invalid test |
+| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 15 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
 | Transfer to unseen tasks | **MIXED** | 8 supported, 6 not shown, 5 contradicted, 2 described |
@@ -68,6 +68,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Is one of the two best of 19 other improvers better than the standard one? | **not shown** | -0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040); +0.015 was needed | 24 pairs of runs | [open](room-for-a-better-improver-2026-12-30) |
 | Does inheriting rule and step size beat inheriting nothing, at equal measurements? | **contradicted** | -0.52 (-0.74 to -0.30) percentage points of waste saved | 120 lines | [open](inherited-step-size-2026-12-30) |
 | Does inheriting the step size as well beat inheriting only the rule? | **not shown** | -0.25 (-0.51 to +0.01) | 120 lines | [open](inherited-step-size-2026-12-30) |
 | Does adjusting the adjustment help? | **not shown** | +0.06 (-0.18 to +0.30) | 120 lines | [open](inherited-step-size-2026-12-30) |
@@ -214,12 +215,12 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
-| first_order | 44 | 14 | 3 | 2 | 0 |
+| first_order | 44 | 14 | 3 | 3 | 0 |
 | generations | 2 | 8 | 3 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
-| second_order | 4 | 14 | 2 | 2 | 1 |
+| second_order | 4 | 15 | 2 | 2 | 1 |
 | transfer | 7 | 6 | 5 | 2 | 0 |
-| verification | 13 | 2 | 4 | 8 | 0 |
+| verification | 13 | 2 | 4 | 9 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

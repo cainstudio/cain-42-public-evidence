@@ -259,6 +259,15 @@
    "all_rows_of_category": "second_order",
    "evidence": [
     {
+     "question": "Is one of the two best of 19 other improvers better than the standard one?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0095 (-0.0192 to +0.0002) and -0.0031 (-0.0101 to +0.0040); +0.015 was needed",
+     "size": "24 pairs of runs",
+     "exploratory": false,
+     "package": "room-for-a-better-improver-2026-12-30",
+     "note": null
+    },
+    {
      "question": "Does inheriting rule and step size beat inheriting nothing, at equal measurements?",
      "outcome": "CONTRADICTED",
      "result": "-0.52 (-0.74 to -0.30) percentage points of waste saved",
