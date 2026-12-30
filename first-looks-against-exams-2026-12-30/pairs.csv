@@ -1,0 +1,18 @@
+study,comparison,first,exam,best_of_many,first_look_public,where_the_exam_is
+changing conditions,old condition returns: against remembering without looking,0.743,0.627,no,no,changing-conditions-digits-2026-12-30
+changing conditions,all: against nearest known pictures,0.133,0.165,no,no,changing-conditions-digits-2026-12-30
+changing conditions,old condition returns: against nearest known pictures,-0.007,0.038,no,no,changing-conditions-digits-2026-12-30
+changing conditions,all: against starting again after an alarm,0.088,0.094,no,no,changing-conditions-digits-2026-12-30
+changing conditions,really new: against refusing everything,-0.065,-0.018,no,no,changing-conditions-digits-2026-12-30
+advisers,sees common errors: known kind,0.017,0.019,no,no,advisers-with-common-errors-2026-12-29
+advisers,sees common errors: other kind,0.016,0.013,no,no,advisers-with-common-errors-2026-12-29
+job queue,swapping: known kind,0.048,0.046,no,no,job-queue-unknown-times-2026-12-29
+job queue,swapping: other kind,0.043,0.041,no,no,job-queue-unknown-times-2026-12-29
+job queue,elaborate rule: known kind,-0.003,-0.004,no,no,job-queue-unknown-times-2026-12-29
+job queue,elaborate rule: other kind,-0.004,-0.003,no,no,job-queue-unknown-times-2026-12-29
+acting agent,three against one: other kind,-0.001,0.032,no,no,agent-in-a-grid-world-2026-12-29
+memory of sources,best guess right,0.022,0.004,looked at afterwards,yes,memory-of-sources-2026-12-29
+memory of sources,Brier error saved,0.020,0.018,looked at afterwards,yes,memory-of-sources-2026-12-29
+memory of sources,gain per fact,0.062,0.054,no,yes,memory-of-sources-2026-12-29
+G2 against G1,waste saved in points of percent,0.27,-0.10,best of 18 rules on 30 tasks,yes,five-tests-no-compounding-2026-12-29
+memory of earlier problems,gain over always the best way,0.084,-0.013,best of 18 settings on the same 150 problems,no,coordination-and-memory-2026-12-29

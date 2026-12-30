@@ -1,0 +1,71 @@
+{
+ "id": "first-looks-against-exams-2026-12-30",
+ "initiative": "Directive 121",
+ "title": "How much of a first look survives the locked exam?",
+ "category": "verification",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "When we saw a gain in a first look, how much of it was left in the locked exam?",
+ "result": "Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing.",
+ "raw_results": [
+  "pairs.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "pairs",
+   "file": "check.txt",
+   "contains": "17 pairs from 7 studies; 4 turned their sign"
+  },
+  {
+   "claim": "not the best of many",
+   "file": "check.txt",
+   "contains": "0.28 0.81 0.84 0.87 0.95 0.96 1.07 1.12 1.24"
+  },
+  {
+   "claim": "best of many",
+   "file": "check.txt",
+   "contains": "best of many: 2 pairs, share of the first look left in the exam: -0.37 -0.15"
+  }
+ ],
+ "negative_findings": [
+  "Both gains picked as the best of 18 were gone in the exam.",
+  "Two other first looks shrank to 0.18 and 0.28 of their size."
+ ],
+ "limitations": [
+  "Collected by hand with the outcomes known; first looks dropped without an exam are missing.",
+  "The nine pairs come from four studies, so no interval is given.",
+  "Most first looks were not published, so outsiders cannot check that column."
+ ],
+ "related": [
+  "five-tests-no-compounding-2026-12-29",
+  "coordination-and-memory-2026-12-29",
+  "forecasts-against-outcomes-2026-12-29",
+  "digital-twin-real-job-queues-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "look-exam-plain",
+   "category": "verification",
+   "question": "Do first looks that were not the best of many hold in the exam?",
+   "outcome": "DESCRIPTIVE",
+   "result": "8 of 9 kept at least 81% of their size",
+   "file": "pairs.csv",
+   "exploratory": true
+  },
+  {
+   "id": "look-exam-picked",
+   "category": "verification",
+   "question": "Do first looks picked as the best of many hold in the exam?",
+   "outcome": "DESCRIPTIVE",
+   "result": "0 of 2",
+   "file": "pairs.csv",
+   "exploratory": true
+  }
+ ]
+}

@@ -7,7 +7,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
+| [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
+| [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
 | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) | 2026-12-30 | first order | REPRODUCIBLE | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
 | [Which few answers are worth checking? Three claims, none supported in both worlds](which-answers-to-check-2026-12-29) | 2026-12-29 | negative | REPRODUCIBLE | Choosing the checks helped for flights (+3.66 points against random checks) and not for stocks (-0.18). The plan asked for both, so none of three claims is supported. |
 | [When to stop an exam: a rule that learns the noise beats tuned rules, but not everywhere](when-to-stop-an-exam-2026-12-29) | 2026-12-29 | benchmark | REPRODUCIBLE | Mixed. Learning the noise beat two tuned limits by +0.0037 on 24 new runs over six situations; in three of the six, never changing anything was better. Without learning, the same idea was no better than two limits. |
@@ -61,6 +63,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
 | Do learned shares beat simple fixed mixtures of forecasting methods on a further data set? | negative, exploratory | **NOT SHOWN** | -0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets | [rows.csv.gz](forecast-mixtures-2026-12-30/rows.csv.gz) |
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
+| Do first looks that were not the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 8 of 9 kept at least 81% of their size | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
+| Do first looks picked as the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 0 of 2 | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
 | Does the most similar other data set make a better start than equal weights? | transfer, exploratory | **NOT SHOWN** | +2.4% error [-5.0, +9.8], worst set +19.2% | [rows_teachers.csv](experience-on-real-series-2026-12-30/rows_teachers.csv) |
 | Does learning weights on the own past beat equal weights? | first order, exploratory | **DESCRIPTIVE** | -7.4% error [-12.7, -2.1], better in 7 of 7 sets; equal weights are a weak rival, so no gain is claimed | [rows_teachers.csv](experience-on-real-series-2026-12-30/rows_teachers.csv) |
 | Does a group of seven methods beat one plain method? | negative, exploratory | **NOT SHOWN** | -1.1% error [-9.7, +7.4], better in 5 of 7 sets | [rows_group.csv](experience-on-real-series-2026-12-30/rows_group.csv) |
@@ -68,6 +72,10 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do five signs warn better of a poor forecast than the mean past error? | negative, exploratory | **NOT SHOWN** | -1.6% [-7.3, +4.2] | [rows_warning.csv](experience-on-real-series-2026-12-30/rows_warning.csv) |
 | Does automatic repair of bad last values help on clean data? | negative, exploratory | **DESCRIPTIVE** | no: error 1.196 against 1.144; it helps with large planted faults | [rows_bad_values.csv](experience-on-real-series-2026-12-30/rows_bad_values.csv) |
 | Does any rule for the next skill beat equal shares? | negative, exploratory | **NOT SHOWN** | none beyond doubt; weakest first -2.0 to -5.6 points | [rows_skills.csv](experience-on-real-series-2026-12-30/rows_skills.csv) |
+| Does the simplest twin, started from the measured time, forecast better than "nothing changes"? | first order, exploratory | **SUPPORTED** | -0.250 in error (-0.307 to -0.193), found afterwards | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
+| Does it help when the twin chooses a structure? | first order, exploratory | **NOT SHOWN** | +0.074 in error (-0.019 to +0.167), minus would help | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
+| Does choosing a structure help when the real system has a part the twin does not know? | first order, exploratory | **CONTRADICTED** | +0.625 in error (+0.488 to +0.763) | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
+| Does the twin notice a part it does not know? | first order, exploratory | **DESCRIPTIVE** | alarm in 24 of 24 such systems and in 0 of 72 others; one size of pause | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
 | When an old condition returns, does comparing the pictures help a library of older models? | first order | **SUPPORTED** | +0.627 points per answer (+0.522 to +0.732) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
 | Over all conditions, is it better than the known rule of nearest known pictures? | first order | **SUPPORTED** | +0.165 (+0.099 to +0.230) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
 | When an old condition returns, is it better than the known rule? | first order | **NOT SHOWN** | +0.038 (-0.015 to +0.091) | [rows-0.txt.gz](changing-conditions-digits-2026-12-30/rows-0.txt.gz) |
@@ -274,11 +282,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 27 |
-| DESCRIPTIVE | 13 |
+| CONTRADICTED | 28 |
+| DESCRIPTIVE | 16 |
 | INVALID | 2 |
-| NOT SHOWN | 77 |
-| SUPPORTED | 97 |
+| NOT SHOWN | 78 |
+| SUPPORTED | 98 |
 
 | Kind | Experiments |
 |---|---|
@@ -286,19 +294,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 10 |
 | closed loop | 19 |
 | evolution | 39 |
-| first order | 54 |
+| first order | 58 |
 | generations | 11 |
 | governance | 3 |
 | negative | 42 |
 | second order | 16 |
 | transfer | 10 |
-| verification | 11 |
+| verification | 13 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 39 |
+| REPRODUCIBLE | 41 |
 
 | Kind | Packages |
 |---|---|
@@ -306,12 +314,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 2 |
 | closed_loop | 3 |
 | evolution | 4 |
-| first_order | 8 |
+| first_order | 9 |
 | generations | 2 |
 | governance | 2 |
 | negative | 15 |
 | second_order | 5 |
-| verification | 4 |
+| verification | 5 |
 
 Outside replications: **0**
 

@@ -1,0 +1,22 @@
+changing conditions        old condition returns: against remembering without looking    +0.743 -> +0.627
+changing conditions        all: against nearest known pictures                           +0.133 -> +0.165
+changing conditions        old condition returns: against nearest known pictures         -0.007 -> +0.038  sign turned
+changing conditions        all: against starting again after an alarm                    +0.088 -> +0.094
+changing conditions        really new: against refusing everything                       -0.065 -> -0.018
+advisers                   sees common errors: known kind                                +0.017 -> +0.019
+advisers                   sees common errors: other kind                                +0.016 -> +0.013
+job queue                  swapping: known kind                                          +0.048 -> +0.046
+job queue                  swapping: other kind                                          +0.043 -> +0.041
+job queue                  elaborate rule: known kind                                    -0.003 -> -0.004
+job queue                  elaborate rule: other kind                                    -0.004 -> -0.003
+acting agent               three against one: other kind                                 -0.001 -> +0.032  sign turned
+memory of sources          best guess right                                              +0.022 -> +0.004
+memory of sources          Brier error saved                                             +0.020 -> +0.018
+memory of sources          gain per fact                                                 +0.062 -> +0.054
+G2 against G1              waste saved in points of percent                              +0.270 -> -0.100  sign turned
+memory of earlier problems gain over always the best way                                 +0.084 -> -0.013  sign turned
+
+17 pairs from 7 studies; 4 turned their sign; 4 first looks smaller than .01
+not the best of many: 9 pairs, share of the first look left in the exam: 0.28 0.81 0.84 0.87 0.95 0.96 1.07 1.12 1.24
+looked at afterwards: 2 pairs, share of the first look left in the exam: 0.18 0.90
+best of many: 2 pairs, share of the first look left in the exam: -0.37 -0.15
