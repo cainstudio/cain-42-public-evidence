@@ -8,6 +8,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [When does agreement mislead?](when-agreement-misleads-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory. |
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | [Do two parts together give more than the sum of their gains?](two-parts-together-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Known kind: yes, +0.114 points per mission beyond the sum, for a reason built in. Harder kind: +0.068 in points, not shown for goals reached. Not at equal computing. Exploratory. |
+| [A short rule against the full memory, on kinds never seen](short-rule-on-unseen-kinds-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | In a count made after the averages had been seen: 0.96 points fewer wasted bins (0.57 to 1.40) on four unseen kinds, nearly all from two of them. No difference shown on known kinds. Not a clean test of shortness. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
 | [How much could the right method for each kind of problem bring?](right-method-per-kind-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory. |
 | [Can an agent learn to refuse when conditions are really new?](refusing-in-new-conditions-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory. |
@@ -77,6 +78,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the repaired checker name malformed packages instead of stopping or accepting them? | verification, exploratory | **SUPPORTED** | refused 355 of 360, before 144; stopped 0, before 59 | [malformed_after.txt](what-our-tests-notice-2026-12-30/malformed_after.txt) |
 | Do both parts together give more than the sum, known kind? | benchmark, exploratory | **SUPPORTED** | +0.114 points per mission (+0.099 to +0.129), for a reason built in | [worlds.csv](two-parts-together-2026-12-30/worlds.csv) |
 | Do both parts together give more than the sum in goals reached, harder kind? | benchmark, exploratory | **NOT SHOWN** | +0.029 log odds (-0.050 to +0.103); in points +0.068 (+0.053 to +0.082) | [worlds.csv](two-parts-together-2026-12-30/worlds.csv) |
+| Does the one-line rule waste fewer bins than the full memory on unseen kinds? | benchmark, exploratory | **SUPPORTED** | -0.96 points (-1.40 to -0.57), minus is better, counted afterwards | [count.txt](short-rule-on-unseen-kinds-2026-12-30/count.txt) |
 | Is there room above known protections for a method of our own? | negative, exploratory | **CONTRADICTED** | a known 16-character fingerprint: 100% of ten kinds noticed, 1% false alarms | [run1.txt](rule-through-translations-2026-12-30/run1.txt) |
 | Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
 | Does the best arrangement per kind beat one good method for all? | benchmark, exploratory | **NOT SHOWN** | -0.106 (-0.226 to +0.044), minus is better | [arrangements.csv](right-method-per-kind-2026-12-30/arrangements.csv) |
@@ -333,12 +335,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | DESCRIPTIVE | 20 |
 | INVALID | 2 |
 | NOT SHOWN | 93 |
-| SUPPORTED | 108 |
+| SUPPORTED | 109 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 28 |
+| benchmark | 29 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -354,12 +356,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 55 |
+| REPRODUCIBLE | 56 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 7 |
+| benchmark | 8 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |

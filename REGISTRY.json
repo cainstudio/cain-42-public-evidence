@@ -182,6 +182,47 @@
    "outside_replications": 0
   },
   {
+   "folder": "short-rule-on-unseen-kinds-2026-12-30",
+   "id": "short-rule-on-unseen-kinds-2026-12-30",
+   "initiative": "Directive 147",
+   "title": "A short rule against the full memory, on kinds never seen",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "In a count made after the averages had been seen: 0.96 points fewer wasted bins (0.57 to 1.40) on four unseen kinds, nearly all from two of them. No difference shown on known kinds. Not a clean test of shortness.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I count.py ../small-switch-and-learning-2026-12-29/compact"
+   ],
+   "limitations": [
+    "Asked after the averages had been seen.",
+    "The rule had more search and 96 further streams.",
+    "Made-up streams, four unseen kinds.",
+    "Internal check, nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "On known kinds no difference was shown; on one unseen kind both were exactly equal.",
+    "The rule is worse than the usual one on 902 of 4,851 other ranges of sizes."
+   ],
+   "related": [
+    "small-switch-and-learning-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "short-rule-unseen",
+     "category": "benchmark",
+     "question": "Does the one-line rule waste fewer bins than the full memory on unseen kinds?",
+     "outcome": "SUPPORTED",
+     "result": "-0.96 points (-1.40 to -0.57), minus is better, counted afterwards",
+     "file": "count.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "7f96b15238e31e31ff31f241333db7192bf7e9b7a38a8805aa1bb1288509e221",
+   "outside_replications": 0
+  },
+  {
    "folder": "rule-through-translations-2026-12-30",
    "id": "rule-through-translations-2026-12-30",
    "initiative": "Directive 110",

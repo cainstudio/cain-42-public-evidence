@@ -66,6 +66,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A text in a package could forge an extra row in the registry; no published package had done this. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
 - Learning alone did harm in the harder kind. ([two-parts-together-2026-12-30](two-parts-together-2026-12-30))
 - For goals reached, more than the sum was not shown in the harder kind. ([two-parts-together-2026-12-30](two-parts-together-2026-12-30))
+- On known kinds no difference was shown; on one unseen kind both were exactly equal. ([short-rule-on-unseen-kinds-2026-12-30](short-rule-on-unseen-kinds-2026-12-30))
+- The rule is worse than the usual one on 902 of 4,851 other ranges of sizes. ([short-rule-on-unseen-kinds-2026-12-30](short-rule-on-unseen-kinds-2026-12-30))
 - No room for a method of our own. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - The fingerprint calls a rule changed when it only uses other words, and notices nothing if the faulty translator makes it. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
