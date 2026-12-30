@@ -31,6 +31,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
 | [Does handed-on experience make long missions go better?](experience-on-long-missions-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Yes, in this simulation: score 68.4 with the record of five generations against 59.8 with one generation, +8.7 (6.4 to 10.9). A record from another world did harm. Five generations are here the same as one long record; the rule for learning never changes. 300 worlds, planned, internal. |
+| [Evolved search programs: no significant improvement over three generations](evolved-search-programs-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | No significant improvement: +0.0028 (95% interval -0.0032 to +0.0088) for the directed way. No line had two accepted steps, and the changes of the improver itself were never tested. |
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
 | [When conditions change without notice: does an agent recognise the old, and admit the new?](changing-conditions-digits-2026-12-30) | 2026-12-30 | first order | REPRODUCIBLE | Better when old conditions return (+0.63 points per answer against remembering without looking) and over all (+0.17 against a known rule). In really new conditions it was not shown to beat refusing every question. Known methods, one set of handwritten digits. |
 | [One published number is changed: do our own checks notice?](changed-numbers-do-our-checks-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 79 of 192 cases (41%). After 24 check programs were repaired or added, in 118 of the same 192 (61%). 72 changes still show nothing. |
@@ -164,6 +165,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does a record per tool beat a record not separated by tool? | benchmark | **SUPPORTED** | +14.8 (+12.3 to +17.4) | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
 | Does a record from another world help against knowing only the average tool? | transfer | **CONTRADICTED** | -8.0 (-10.2 to -5.7); planned as average minus foreign, +8.0 | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
 | Does the record foretell late effects better than the average tool does? | benchmark | **SUPPORTED** | error x 100 lower by 4.0 (3.8 to 4.2) | [main.jsonl](experience-on-long-missions-2026-12-30/main.jsonl) |
+| Do changes directed by the system's own records beat the start? | first order | **NOT SHOWN** | +0.0028 (-0.0032 to +0.0088), corrected p 1.00 | [final.csv](evolved-search-programs-2026-12-30/final.csv) |
+| Do changed settings beat the start? | first order | **NOT SHOWN** | +0.0026 (-0.0021 to +0.0072), corrected p 1.00 | [final.csv](evolved-search-programs-2026-12-30/final.csv) |
+| Do random new structures beat the start? | first order | **NOT SHOWN** | +0.0071 (-0.0035 to +0.0177), corrected p 1.00 | [final.csv](evolved-search-programs-2026-12-30/final.csv) |
+| Do directed changes beat random ones? | first order | **NOT SHOWN** | -0.0043 (-0.0120 to +0.0034), corrected p 1.00 | [final.csv](evolved-search-programs-2026-12-30/final.csv) |
+| Is each generation better than the one before? | generations | **NOT SHOWN** | no line had two accepted steps in three generations | [candidates.csv](evolved-search-programs-2026-12-30/candidates.csv) |
+| Does one of five hand-written programs beat the start? | benchmark, exploratory | **DESCRIPTIVE** | best of five +0.0146 (0.0026 to 0.0266), corrected p 0.051, 43 times the processor time | [fixed_programs.csv](evolved-search-programs-2026-12-30/fixed_programs.csv) |
 | Does the simplest twin, started from the measured time, forecast better than "nothing changes"? | first order, exploratory | **SUPPORTED** | -0.250 in error (-0.307 to -0.193), found afterwards | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
 | Does it help when the twin chooses a structure? | first order, exploratory | **NOT SHOWN** | +0.074 in error (-0.019 to +0.167), minus would help | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
 | Does choosing a structure help when the real system has a part the twin does not know? | first order, exploratory | **CONTRADICTED** | +0.625 in error (+0.488 to +0.763) | [forecasts.csv](digital-twin-real-job-queues-2026-12-30/forecasts.csv) |
@@ -382,20 +389,20 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 39 |
-| DESCRIPTIVE | 26 |
+| DESCRIPTIVE | 27 |
 | INVALID | 2 |
-| NOT SHOWN | 98 |
+| NOT SHOWN | 103 |
 | SUPPORTED | 132 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 48 |
+| benchmark | 49 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
-| first order | 59 |
-| generations | 12 |
+| first order | 63 |
+| generations | 13 |
 | governance | 3 |
 | negative | 45 |
 | second order | 23 |
@@ -406,7 +413,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 65 |
+| REPRODUCIBLE | 66 |
 
 | Kind | Packages |
 |---|---|
@@ -418,7 +425,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |
-| negative | 19 |
+| negative | 20 |
 | second_order | 6 |
 | transfer | 1 |
 | verification | 11 |

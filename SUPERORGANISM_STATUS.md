@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Does handed-on experience make long missions go better?](experience-on-long-missions-2026-12-30) |
-| Its result | Yes, in this simulation: score 68.4 with the record of five generations against 59.8 with one generation, +8.7 (6.4 to 10.9). A record from another world did harm. Five generations are here the same as one long record; the rule for learning never changes. 300 worlds, planned, internal. |
+| Newest experiment | [Evolved search programs: no significant improvement over three generations](evolved-search-programs-2026-12-30) |
+| Its result | No significant improvement: +0.0028 (95% interval -0.0032 to +0.0088) for the directed way. No line had two accepted steps, and the changes of the improver itself were never tested. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -129,6 +129,11 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - A record from another world did harm, and more of it did more harm. ([experience-on-long-missions-2026-12-30](experience-on-long-missions-2026-12-30))
 - Most of the gain came in the second generation; after five about one point was left to the upper limit. ([experience-on-long-missions-2026-12-30](experience-on-long-missions-2026-12-30))
 - With little or foreign experience the agent was too sure of itself: repeats were dangerous 4.5% and 7.1% of the time, against limits of 1% and 0.6%. ([experience-on-long-missions-2026-12-30](experience-on-long-missions-2026-12-30))
+- None of the three ways was significantly better than the start. ([evolved-search-programs-2026-12-30](evolved-search-programs-2026-12-30))
+- No accepted step was built on another accepted step. ([evolved-search-programs-2026-12-30](evolved-search-programs-2026-12-30))
+- The improver was changed 32 times at random, without a comparison. ([evolved-search-programs-2026-12-30](evolved-search-programs-2026-12-30))
+- The acceptance check would miss a real gain of 0.015 about 4 times in 5. ([evolved-search-programs-2026-12-30](evolved-search-programs-2026-12-30))
+- Three accepted programs gained nothing when scored elsewhere. ([evolved-search-programs-2026-12-30](evolved-search-programs-2026-12-30))
 - Letting the twin choose a structure was not shown to help over all systems. ([digital-twin-real-job-queues-2026-12-30](digital-twin-real-job-queues-2026-12-30))
 - With a part it does not know, the choosing twin forecasts worse than assuming that nothing changes. ([digital-twin-real-job-queues-2026-12-30](digital-twin-real-job-queues-2026-12-30))
 - The alarm says nothing about the size of errors among the known kinds; the 95% range of the choosing twin holds in 64%. ([digital-twin-real-job-queues-2026-12-30](digital-twin-real-job-queues-2026-12-30))

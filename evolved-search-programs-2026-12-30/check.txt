@@ -1,0 +1,30 @@
+1. FINAL TASKS, last generation, 16 seeds
+settings - start: +0.0026 (-0.0021 to +0.0072), corrected p 1.00; better 6, worse 1, same 9
+random - start: +0.0071 (-0.0035 to +0.0177), corrected p 1.00; better 2, worse 1, same 13
+directed - start: +0.0028 (-0.0032 to +0.0088), corrected p 1.00; better 1, worse 0, same 15
+directed - settings: +0.0002 (-0.0032 to +0.0036), corrected p 1.00; better 2, worse 5, same 9
+directed - random: -0.0043 (-0.0120 to +0.0034), corrected p 1.00; better 1, worse 2, same 13
+2. ACCEPTED STEPS
+candidates 1440, accepted 15, of these made straight from the start program 15, from 7 seeds
+settings: lines with 0 / 1 / 2 or more accepted steps 9 / 7 / 0; accepted 8 of 480; calls 933120
+random: lines with 0 / 1 / 2 or more accepted steps 13 / 3 / 0; accepted 5 of 480; calls 933120
+directed: lines with 0 / 1 / 2 or more accepted steps 15 / 1 / 0; accepted 2 of 480; calls 933120
+changes of the way of improving: {'directed': 32}
+3. HOW OFTEN WOULD A REAL GAIN BE ACCEPTED? (rule: gain at least 0.008 and interval above 0; normal approximation)
+real gain 0.015: 30 tasks 21%, 120 tasks 51%, 300 tasks 80%, 480 tasks 91%
+real gain 0.03: 30 tasks 52%, 120 tasks 91%, 300 tasks 100%, 480 tasks 100%
+4. ACCEPTED PROGRAMS THAT WERE ALSO SCORED IN OTHER SEEDS OR GENERATIONS (looked at afterwards)
+different accepted programs 14, also scored elsewhere 3, 32 times
+  gain where accepted +0.0085, elsewhere -0.0004 (16 times)
+  gain where accepted +0.0346, elsewhere -0.0107 (6 times)
+  gain where accepted +0.0471, elsewhere +0.0001 (10 times)
+5. FIVE HAND-WRITTEN PROGRAMS AGAINST THE START, 480 other tasks (exploratory)
+uses earlier points: -0.0707 (-0.0827 to -0.0587), corrected p 0.000, processor time 2 times the start
+linear model: +0.0043 (-0.0075 to +0.0162), corrected p 0.475, processor time 18 times the start
+quadratic model: +0.0146 (+0.0026 to +0.0266), corrected p 0.051, processor time 43 times the start
+nearest neighbours: -0.0330 (-0.0449 to -0.0210), corrected p 0.000, processor time 32 times the start
+model with a switch: -0.0105 (-0.0227 to +0.0018), corrected p 0.189, processor time 37 times the start
+  quadratic model on pairs tasks: -0.0109 (120 tasks)
+  quadratic model on rugged tasks: +0.0518 (120 tasks)
+  quadratic model on smooth tasks: +0.0133 (120 tasks)
+  quadratic model on traps tasks: +0.0042 (120 tasks)

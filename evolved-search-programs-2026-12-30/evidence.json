@@ -1,0 +1,120 @@
+{
+ "id": "evolved-search-programs-2026-12-30",
+ "initiative": "Directives 195, 211 and 216",
+ "title": "Evolved search programs: no significant improvement over three generations",
+ "category": "negative",
+ "date": "2026-12-30",
+ "question": "Do search programs changed over three generations beat the program they started from?",
+ "result": "No significant improvement: +0.0028 (95% interval -0.0032 to +0.0088) for the directed way. No line had two accepted steps, and the changes of the improver itself were never tested.",
+ "status": "REPRODUCIBLE",
+ "source_revision": null,
+ "raw_results": [
+  "candidates.csv",
+  "final.csv",
+  "fixed_programs.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "related": [
+  "second-order-audit-2026-12-29"
+ ],
+ "outside_checks": [],
+ "exploratory": false,
+ "claims": [
+  {
+   "claim": "directed changes against the start",
+   "file": "check.txt",
+   "contains": "directed - start: +0.0028 (-0.0032 to +0.0088), corrected p 1.00"
+  },
+  {
+   "claim": "directed against random changes",
+   "file": "check.txt",
+   "contains": "directed - random: -0.0043 (-0.0120 to +0.0034), corrected p 1.00"
+  },
+  {
+   "claim": "no line had two accepted steps",
+   "file": "check.txt",
+   "contains": "directed: lines with 0 / 1 / 2 or more accepted steps 15 / 1 / 0"
+  },
+  {
+   "claim": "changes of the improver",
+   "file": "check.txt",
+   "contains": "changes of the way of improving: {'directed': 32}"
+  },
+  {
+   "claim": "weak acceptance check",
+   "file": "check.txt",
+   "contains": "real gain 0.015: 30 tasks 21%"
+  }
+ ],
+ "negative_findings": [
+  "None of the three ways was significantly better than the start.",
+  "No accepted step was built on another accepted step.",
+  "The improver was changed 32 times at random, without a comparison.",
+  "The acceptance check would miss a real gain of 0.015 about 4 times in 5.",
+  "Three accepted programs gained nothing when scored elsewhere."
+ ],
+ "limitations": [
+  "Made-up tasks; the 30 final tasks were the same for all 16 seeds.",
+  "The result does not show that improvement is impossible: good changes may have been refused.",
+  "The program that made the rows is private; the check covers the arithmetic only.",
+  "Counted by several AI sessions of one owner; nobody outside has repeated it."
+ ],
+ "experiments": [
+  {
+   "id": "evolved-search-directed",
+   "category": "first_order",
+   "question": "Do changes directed by the system's own records beat the start?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0028 (-0.0032 to +0.0088), corrected p 1.00",
+   "file": "final.csv",
+   "exploratory": false
+  },
+  {
+   "id": "evolved-search-settings",
+   "category": "first_order",
+   "question": "Do changed settings beat the start?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0026 (-0.0021 to +0.0072), corrected p 1.00",
+   "file": "final.csv",
+   "exploratory": false
+  },
+  {
+   "id": "evolved-search-structure",
+   "category": "first_order",
+   "question": "Do random new structures beat the start?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0071 (-0.0035 to +0.0177), corrected p 1.00",
+   "file": "final.csv",
+   "exploratory": false
+  },
+  {
+   "id": "evolved-search-directed-or-random",
+   "category": "first_order",
+   "question": "Do directed changes beat random ones?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.0043 (-0.0120 to +0.0034), corrected p 1.00",
+   "file": "final.csv",
+   "exploratory": false
+  },
+  {
+   "id": "evolved-search-successive",
+   "category": "generations",
+   "question": "Is each generation better than the one before?",
+   "outcome": "NOT_SHOWN",
+   "result": "no line had two accepted steps in three generations",
+   "file": "candidates.csv",
+   "exploratory": false
+  },
+  {
+   "id": "evolved-search-hand-written",
+   "category": "benchmark",
+   "question": "Does one of five hand-written programs beat the start?",
+   "outcome": "DESCRIPTIVE",
+   "result": "best of five +0.0146 (0.0026 to 0.0266), corrected p 0.051, 43 times the processor time",
+   "file": "fixed_programs.csv",
+   "exploratory": true
+  }
+ ]
+}
