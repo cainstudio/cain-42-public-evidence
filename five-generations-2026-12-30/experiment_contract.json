@@ -1,0 +1,99 @@
+{
+ "experiment_id": "CAIN-157-FIVE-GENERATIONS-1",
+ "directives": [
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164
+ ],
+ "locked_at_utc": "2026-12-30T11:35:35Z",
+ "parent_generation": 0,
+ "target_generation": 5,
+ "hypothesis": "With the same tasks, measurements and operations limit per task, a line that hands its checked library on solves more new tasks after five generations than one that starts empty each time (P1), than plain search with the whole learning budget (P2) and than one learner that gets all data at once (P3).",
+ "falsified_if": "one of the three 99% intervals reaches 0 or below, or a control fails",
+ "primary_bottleneck": "no test in which compounding could have been seen if it were there",
+ "baseline": "frozen: empty library, 20,000 operations per task",
+ "code_sha256": "c6eff5e02f25b27951ccadbef8e23b89cdb5e9ed0e1f191992ed0abcba1b0379",
+ "source_commit": "the commit that contains this file",
+ "conditions": {
+  "A": "frozen",
+  "B": "wiped",
+  "C": "fixed",
+  "D": "full"
+ },
+ "leave_one_out": {
+  "without G2": "frozen",
+  "without G3": "fixed",
+  "without G4": "wiped",
+  "without the gate's measurement": "nogate"
+ },
+ "other_controls": [
+  "long",
+  "moresearch",
+  "placebo",
+  "keepall",
+  "setonly",
+  "randset",
+  "given",
+  "tuned",
+  "worlds without shared parts"
+ ],
+ "data": "made by world.py from the world's name; exam stream from a salt drawn after sealing",
+ "separation": "exam tasks whose behaviour came up in training or validation are replaced",
+ "seeds": "main157-0 onwards (48 shared, 24 none, as many donors)",
+ "budget": {
+  "operations_per_task": 20000,
+  "training_tasks_per_generation": 60,
+  "validation_tasks": 50,
+  "generations": 5,
+  "tokens": 0,
+  "tool_calls": 0
+ },
+ "default_settings": {
+  "maxtok": 3,
+  "topk": 8,
+  "cap": 24,
+  "mincount": 2,
+  "lenexp": 1.0
+ },
+ "tuned_settings": {
+  "maxtok": 5,
+  "topk": 10,
+  "cap": 60,
+  "mincount": 3,
+  "lenexp": 3.0
+ },
+ "primary_metric": "share of 100 new tasks solved at generation 5; unit = world",
+ "primary_test": "P1",
+ "planned_tests": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5"
+ ],
+ "statistics": "paired t interval at 1 - 0.05/5",
+ "smallest_useful_difference_points": 2,
+ "exclusions": "none after the start",
+ "stopping": "one run, no look before sealing; a failed control means the main results are not read",
+ "regression_threshold": "described: depth-1 tasks lost against frozen; no pass or fail was set",
+ "authorization": "Directive 157 section 16 (local tests). Grant signed with a throwaway TEST key of the project; no person approved single generations",
+ "reproduce": [
+  "gcc -O3 -march=native -shared -fPIC -o kernel/search.so kernel/search.c",
+  "python3 -B tests/test_all.py",
+  "python3 experiment/run.py OUT main157 48 20000",
+  "python3 experiment/count.py OUT"
+ ],
+ "reproduce_note": "a new run draws a new exam salt; the chains must come out the same (library, settings, scores)",
+ "environment": {
+  "python": "3.14.4",
+  "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "kernel": "7.0.0-48-generic",
+  "machine": "x86_64"
+ }
+}

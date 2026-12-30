@@ -8,10 +8,10 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
 | Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 10 not shown, 3 contradicted |
-| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 11 not shown, 1 contradicted, 1 described, 1 invalid test |
+| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 14 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
-| Handing knowledge on | **SUPPORTED on related tasks** | 2 supported, 1 not shown |
-| Transfer to unseen tasks | **MIXED** | 3 supported, 5 not shown, 2 contradicted, 2 described |
+| Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
+| Transfer to unseen tasks | **MIXED** | 3 supported, 6 not shown, 3 contradicted, 2 described |
 | Several engines together | **NOT MEASURED** | 1 supported, 1 not shown |
 | Research efficiency | **SMALL GAINS** | 3 supported, 1 contradicted |
 | Finding its own mistakes | **PARTLY** | 1 supported, 2 contradicted |
@@ -36,7 +36,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Does growing knowledge beat one hand-over at half time on new problems? | **supported** | +3.2 points [+0.7, +5.6] | 45 worlds | [open](compounding-45-worlds-2026-12-29) |
 
 ## Compounding over generations
-**NOT ESTABLISHED; most tests speak against it.** In one small study six generations in a row beat their parent, by adding six changes that people had prepared, until they were used up (E181, first row; the programs that made it are private). In the main engine and in the newest trials gains get rarer instead of building on each other.
+**NOT ESTABLISHED; most tests speak against it.** In one small study six generations in a row beat their parent, by adding six changes that people had prepared, until they were used up (E181, first row; the programs that made it are private). In the main engine and in most trials gains get rarer instead of building on each other. In a made-up world built with recurring parts, a growing library kept gaining over five generations (see 'Handing knowledge on'); the improver itself did not get better.
 
 *Every registry row of the category `generations`, plus rows chosen by hand where they belong here.*
 
@@ -66,8 +66,13 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Does inheriting rule and step size beat inheriting nothing, at equal measurements? | **contradicted** | -0.52 (-0.74 to -0.30) percentage points of waste saved | 120 lines | [open](inherited-step-size-2026-12-30) |
+| Does inheriting the step size as well beat inheriting only the rule? | **not shown** | -0.25 (-0.51 to +0.01) | 120 lines | [open](inherited-step-size-2026-12-30) |
+| Does adjusting the adjustment help? | **not shown** | +0.06 (-0.18 to +0.30) | 120 lines | [open](inherited-step-size-2026-12-30) |
+| Does adjusting the step size alone help when each generation starts anew? | **described**, exploratory | -0.52 (-0.73 to -0.31), not planned | 120 lines | [open](inherited-step-size-2026-12-30) |
 | Is an improver of improvers better when it is replaced by its own product? | **contradicted** | -0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful | 60 chains | [open](fixed-or-replaced-improver-2026-12-30) |
 | Does a fixed improver of improvers beat guessing after five generations? | **supported**, exploratory | +0.0169 (+0.0122 to +0.0215) | 60 chains | [open](fixed-or-replaced-improver-2026-12-30) |
+| Does it help when the improver changes and inherits its settings? | **not shown** | -0.2 (-1.4 to +1.0) | 48 worlds | [open](five-generations-2026-12-30) |
 | Does the process CAIN chose make better improvements than its first one? | **supported** | +0.067 [+0.059, +0.076], 40 campaigns; repeat +0.077 | 40 campaigns, and a repeat | [open](second-order-audit-2026-12-29) |
 | Does that carry over to a wording it never saw? | **not shown**, exploratory | 0.000 in 40 of 40 campaigns | 40 campaigns | [open](second-order-audit-2026-12-29) |
 | Is the G5 search policy better than that of G0 at equal compute? | **not shown**, exploratory | -0.0016 [-0.0388, +0.0370], 10 episodes | 10 episodes | [open](rsix-levels-2026-12-29) |
@@ -89,12 +94,15 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 **NOT ESTABLISHED.** Third order means that the improver of the improver gets better. No test shows it. The closest results are the rows on an improver of the improver and on a fixed top level, under second-order improvement.
 
 ## Handing knowledge on
-**SUPPORTED on related tasks.** Checked knowledge helps later work on the same kind of task. A rival with 35% more computing does as well on new problems.
+**SUPPORTED on related tasks.** Checked knowledge helps later work on the same kind of task. A rival with 35% more computing does as well on new problems. The largest gain comes from worlds built with recurring parts; in worlds without them it is zero.
 
 *Rows chosen by hand.*
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Does handing on the library beat starting empty each generation? | **supported** | +35.1 (+28.6 to +41.7) | 48 worlds | [open](five-generations-2026-12-30) |
+| Does it beat one learner with all data at once? | **supported** | +28.9 (+23.5 to +34.3) | 48 worlds | [open](five-generations-2026-12-30) |
+| Does inheritance still beat starting empty with a quarter of the operations? | **supported** | +14.9 (+10.5 to +19.3) | 40 worlds | [open](five-generations-2026-12-30) |
 | Do checked findings help later cycles? | **supported** | +1.10 points [+0.98, +1.22], 59 of 60 lines | 60 lines | [open](feedback-study-2026-12-28) |
 | Is it the evidence and not only starting material? | **supported** | +0.74 points [+0.58, +0.89], 55 of 60 lines | 60 lines | [open](feedback-study-2026-12-28) |
 | Control: does it still win on new problems when the rival has 35% more computing? | **not shown**, exploratory | 0.0 points [-2.5, +2.6] | 45 worlds | [open](compounding-45-worlds-2026-12-29) |
@@ -107,6 +115,8 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
 | Does a mixture learned on older data sets beat simple mixtures on new real records? | **described** | +1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set | 13 sources, 22 records | [open](new-real-records-2026-12-30) |
+| Does starting with inherited rule and step size help in a new world? | **contradicted** | -0.43 (-0.72 to -0.15) | 120 lines | [open](inherited-step-size-2026-12-30) |
+| Do improver settings learned elsewhere help? | **not shown** | -2.9 (-7.2 to +1.4) | 48 worlds | [open](five-generations-2026-12-30) |
 | Does the most similar other data set make a better start than equal weights? | **not shown**, exploratory | +2.4% error [-5.0, +9.8], worst set +19.2% | 7 data sets | [open](experience-on-real-series-2026-12-30) |
 | How does the line score on a new split and budget of the same kinds of task? | **described**, exploratory | 0.485 at G0, 0.672 at G5, random 0.500; no other kind of task | 1 run | [open](rsix-levels-2026-12-29) |
 | Is the best result better than best fit in foreign worlds? | **contradicted** | -11.38 points [-15.41, -7.80], worse on 60 of 60 tasks; median -3.5 | 60 tasks | [open](scaling-study-2026-12-28) |
@@ -165,7 +175,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Governed loop | **described** | QUALIFIED | one audit | [open](audit-scan-13) |
 
 ## Reliability: crashes, and keeping old abilities
-**SIMULATED CRASHES ONLY.** In simulated missions one way of going on after a crash never did anything irreversible twice, but often had to ask a person. No public test yet of crashes during a real campaign, or of whether later generations keep what earlier ones could do.
+**SIMULATED CRASHES ONLY.** In simulated missions one way of going on after a crash never did anything irreversible twice, but often had to ask a person. No public test yet of crashes during a real campaign. Keeping old abilities was only counted afterwards in one made-up world: no loss on the easiest tasks was shown on average, but with a quarter of the operations they were partly forgotten (five-generations-2026-12-30).
 
 *Rows chosen by hand.*
 
@@ -190,16 +200,16 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 15 | 12 | 2 | 2 | 0 |
+| benchmark | 19 | 13 | 3 | 2 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
-| first_order | 43 | 10 | 3 | 2 | 0 |
+| first_order | 44 | 10 | 3 | 2 | 0 |
 | generations | 2 | 7 | 2 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
-| second_order | 4 | 11 | 1 | 1 | 1 |
-| transfer | 2 | 5 | 2 | 2 | 0 |
+| second_order | 4 | 14 | 2 | 2 | 1 |
+| transfer | 2 | 6 | 3 | 2 | 0 |
 | verification | 9 | 2 | 4 | 7 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

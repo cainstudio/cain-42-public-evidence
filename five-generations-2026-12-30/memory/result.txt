@@ -1,0 +1,25 @@
+claims 236 supported 110 packages 59
+Brier base 0.2528
+MAIN memory - base       -0.0040 (-0.0100 to +0.0017), 236 claims, 59 packages
+memory - shuffled memory -0.0053 (-0.0113 to +0.0005), 236 claims, 59 packages
+opponent rule - base     +0.0054 (-0.0016 to +0.0135), 236 claims, 59 packages
+  opponent strong 14 of 33
+  opponent weak 15 of 27
+  opponent other 81 of 176
+lowest third by memory: supported lost 33 of 110 = 0.30; not supported avoided 45 of 126
+lowest third by opponent: supported lost 54 of 110 = 0.49; not supported avoided 24 of 126
+earlier dates only: memory - base   +0.0003 (-0.0049 to +0.0053), 213 claims, 55 packages
+earlier dates only: opponent - base +0.0022 (-0.0041 to +0.0099), 213 claims, 55 packages
+most similar pairs
+0.76 NOT_SHOWN/NOT_SHOWN | improver-lines-2026-12-28/lines-q4: Improved improver better in a world it never saw? || archive-study-2026-12-28/archive-h4: The same in a world it never saw?
+0.75 NOT_SHOWN/SUPPORTED | search-policy-studies-2026-12-29/policy-generations: Are four generations better than one long run? || five-tests-no-compounding-2026-12-29/generations-one-run: Are four generations equal to one long run within 0.05?
+0.66 NOT_SHOWN/NOT_SHOWN | parent-rule-recheck-2026-12-28/parent-rule-greedy: Better than simple greedy search? || archive-study-2026-12-28/archive-h1: Archive better than greedy search?
+0.61 NOT_SHOWN/NOT_SHOWN | search-policy-studies-2026-12-29/policy-generations: Are four generations better than one long run? || coordination-and-memory-2026-12-29/inherit-long-run: Do four generations that inherit beat one long run with the same tasks?
+0.60 NOT_SHOWN/CONTRADICTED | rsix-levels-2026-12-29/rsix-levels-second: Is the G5 search policy better than that of G0 at equal compute? || five-tests-no-compounding-2026-12-29/g2-g1: Is G2 better than its predecessor G1?
+0.57 NOT_SHOWN/SUPPORTED | improver-lines-2026-12-28/lines-q1: Improved improver better than the first one, twelve lines? || archive-study-2026-12-28/archive-h3: Improved improver better than the first, new tasks?
+0.56 NOT_SHOWN/NOT_SHOWN | improvements-per-line-2026-12-30/five-in-a-row-main-engine: Did a line of the main engine improve five times in a row? || five-generation-trials-2026-12-29/d78-five-steps: Does the solver improve five times in a row?
+0.55 NOT_SHOWN/SUPPORTED | joining-sources-made-up-scenes-2026-12-30/joining-own-settings: Are settings found by the program's own search useful? || advisers-with-common-errors-2026-12-29/advisers-found-settings: Do settings found by a program beat settings made by hand?
+0.54 NOT_SHOWN/SUPPORTED | rsix-levels-2026-12-29/rsix-levels-second: Is the G5 search policy better than that of G0 at equal compute? || five-tests-no-compounding-2026-12-29/g2-greedy: Is G2 better than greedy?
+0.52 SUPPORTED/NOT_SHOWN | five-tests-no-compounding-2026-12-29/g2-greedy: Is G2 better than greedy? || parent-rule-recheck-2026-12-28/parent-rule-greedy: Better than simple greedy search?
+0.51 NOT_SHOWN/SUPPORTED | scaling-study-2026-12-28/scaling-p4: Does 16 times the compute help in foreign worlds? || feedback-study-2026-12-28/feedback-f5: Do checked findings help a new search in foreign worlds?
+0.51 CONTRADICTED/SUPPORTED | when-agreement-misleads-2026-12-30/minority-common-errors: Does counting common errors hear a right minority better than the best usual method, known kind? || advisers-with-common-errors-2026-12-29/advisers-common-errors: Does seeing common errors beat the best usual method?

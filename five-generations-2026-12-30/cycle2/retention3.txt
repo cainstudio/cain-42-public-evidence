@@ -1,0 +1,10 @@
+shared worlds: 40 | arm fixed | rows: generation, columns: depth 1 to 5
+0   97.5    0.0    0.0    0.0    0.0
+1   93.8   33.4    0.0    0.0    0.0
+2   93.5   66.0    5.6    0.0    0.0
+3   92.4   79.1   14.0    0.0    0.0
+4   91.0   83.0   16.8    0.0    0.0
+5   90.1   83.1   19.8    0.4    0.0
+depth 1, generation 5 minus frozen: -7.38 (about -12.49 to -2.26, 95%); lower in 11, higher in 8 of 40 worlds
+steps backwards in one depth from one generation to the next: 26 of 1000
+steps backwards in the whole score: 8 of 200

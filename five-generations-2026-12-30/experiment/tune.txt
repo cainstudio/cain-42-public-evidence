@@ -1,0 +1,8 @@
+0.592 {'maxtok': 3, 'topk': 8, 'cap': 24, 'mincount': 2, 'lenexp': 1.0} <- default
+0.588 {'maxtok': 5, 'topk': 10, 'cap': 60, 'mincount': 3, 'lenexp': 3.0} 
+0.582 {'maxtok': 5, 'topk': 22, 'cap': 61, 'mincount': 3, 'lenexp': 0.0} 
+0.550 {'maxtok': 3, 'topk': 9, 'cap': 58, 'mincount': 2, 'lenexp': 2.0} 
+0.512 {'maxtok': 4, 'topk': 24, 'cap': 26, 'mincount': 4, 'lenexp': 0.5} 
+0.505 {'maxtok': 3, 'topk': 22, 'cap': 11, 'mincount': 3, 'lenexp': 3.0} 
+0.483 {'maxtok': 4, 'topk': 7, 'cap': 13, 'mincount': 2, 'lenexp': 0.5} 
+first round: default 0.607, all others from 0.200 to 0.580

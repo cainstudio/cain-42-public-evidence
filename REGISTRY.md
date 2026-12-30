@@ -18,11 +18,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Predicting well is not the same as having found the law](law-or-good-fit-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | 76 of 80 simulated systems foretold well at usual starts; in 23 of these the equations were not exactly the true ones, in 11 by a sizeable error. No test of significance. |
 | [Keep several models of a system, or choose one?](keep-several-models-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Averaging beat choosing by 0.060 to 0.112 in error. With the true reason missing, the plain average was still worse than the simplest model by 0.287. Known methods, 96 small systems, exploratory. |
 | [Joining sound, pictures, a table, a chart and notes: what does each added step bring?](joining-sources-made-up-scenes-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search. |
+| [Does a search get better when each generation inherits how it searches?](inherited-step-size-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | No. It left 0.52 percentage points more waste (0.30 to 0.74) than five searches that inherit nothing; against inheriting only the rule no difference was shown, -0.25 (-0.51 to +0.01). Only the first of five generations gained. One made-up packing task, 120 lines, planned, internal. |
 | [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
 | [How far ahead does forecasting still pay?](how-far-ahead-forecasting-pays-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Against "nothing changes" the error was 18 to 24% lower; against "same as last season" 29% lower near and not shown far ahead. Easy rivals, old public data, seven sets, exploratory. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
 | [Should the top level be replaced by its own product?](fixed-or-replaced-improver-2026-12-30) | 2026-12-30 | second order | REPRODUCIBLE | No. In 60 planned chains the replaced line ended with worse improvers, by 0.0098 (0.0055 to 0.0140) on a scale from 0 to 1, although in 55 of them its top level searched about as much or more. One small made-up world; processor time was not equal. |
+| [Do five joined generations build on each other?](five-generations-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Handing on the library: +35.1 against starting empty, +47.5 against plain search, +28.9 against one learner with all data. Improving the improver: -0.2 (-1.4 to +1.0). A made-up world in which growth was possible by construction. Planned, internal. |
 | [How much of a first look survives the locked exam?](first-looks-against-exams-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Eight of nine first looks that were not the best of many kept at least 81% of their size. Both that were picked as the best of 18 vanished. A hand-made count from our own records that flatters us, because dropped looks are missing. |
 | [Five small tests of experience and group work on real data: mostly no gain](experience-on-real-series-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | Mostly not shown: experience from one other set helped in 26 of 42 cases, worst +19.2% error; the group -1.1% [-9.7, +7.4] against one plain method; the warning -1.6% [-7.3, +4.2] against the usual sign; no skill rule beat equal shares beyond doubt. Repair helps with planted faults and does harm on clean data. |
 | [Can a digital twin foretell what a change does to a real system?](digital-twin-real-job-queues-2026-12-30) | 2026-12-30 | first order, exploratory | REPRODUCIBLE | The simplest twin, started from the measured time, had the smallest average error (0.501, against 0.751 for "nothing changes"). Letting the twin guess the structure was not shown to help, and did harm when the real system had a part it did not know. Exploratory, small systems. |
@@ -103,6 +105,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Is looking up weak traces again useful? | benchmark | **SUPPORTED** | +1.92 points per scene (1.58 to 2.25), second count +1.96 | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
 | Are settings found by the program's own search useful? | benchmark | **NOT SHOWN** | +0.31 (0.19 to 0.42), below the 0.5 called useful | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
 | Are they usefully better than random search? | benchmark | **NOT SHOWN** | +0.21 (0.10 to 0.31), below the 0.5 called useful | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Does inheriting rule and step size beat inheriting nothing, at equal measurements? | second order | **CONTRADICTED** | -0.52 (-0.74 to -0.30) percentage points of waste saved | [result_rows.jsonl](inherited-step-size-2026-12-30/result_rows.jsonl) |
+| Does inheriting the step size as well beat inheriting only the rule? | second order | **NOT SHOWN** | -0.25 (-0.51 to +0.01) | [result_rows.jsonl](inherited-step-size-2026-12-30/result_rows.jsonl) |
+| Does adjusting the adjustment help? | second order | **NOT SHOWN** | +0.06 (-0.18 to +0.30) | [result_rows.jsonl](inherited-step-size-2026-12-30/result_rows.jsonl) |
+| Does a search over five generations beat the textbook rule? | first order | **SUPPORTED** | +0.83 (+0.65 to +1.01) | [result_rows.jsonl](inherited-step-size-2026-12-30/result_rows.jsonl) |
+| Does starting with inherited rule and step size help in a new world? | transfer | **CONTRADICTED** | -0.43 (-0.72 to -0.15) | [result_rows.jsonl](inherited-step-size-2026-12-30/result_rows.jsonl) |
+| Does adjusting the step size alone help when each generation starts anew? | second order, exploratory | **DESCRIPTIVE** | -0.52 (-0.73 to -0.31), not planned | [result_rows.jsonl](inherited-step-size-2026-12-30/result_rows.jsonl) |
 | Do five generations beat one long search with the same limit of runs? | benchmark | **NOT SHOWN** | +0.002 (-0.007 to +0.012) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Does inheriting the agent beat starting anew in each generation? | benchmark | **SUPPORTED** | +0.021 (+0.008 to +0.033); 1.7 times the processor time | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Does inheriting the improver's settings help (second order)? | benchmark | **NOT SHOWN** | -0.003 (-0.012 to +0.006) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
@@ -115,6 +123,14 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does learning from six other data sets beat learning from three? | negative, exploratory | **NOT SHOWN** | better in 4 of 7 sets; six against one: 7 of 7 | [shares.csv](forecast-mixtures-2026-12-30/shares.csv) |
 | Is an improver of improvers better when it is replaced by its own product? | second order | **CONTRADICTED** | -0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful | [scores.csv](fixed-or-replaced-improver-2026-12-30/scores.csv) |
 | Does a fixed improver of improvers beat guessing after five generations? | second order, exploratory | **SUPPORTED** | +0.0169 (+0.0122 to +0.0215) | [scores.csv](fixed-or-replaced-improver-2026-12-30/scores.csv) |
+| Does handing on the library beat starting empty each generation? | benchmark | **SUPPORTED** | +35.1 (+28.6 to +41.7) | [exam.jsonl.gz](five-generations-2026-12-30/run/exam.jsonl.gz) |
+| Does it beat plain search that also spends the learning operations? | benchmark | **SUPPORTED** | +47.5 (+42.1 to +52.8) | [exam.jsonl.gz](five-generations-2026-12-30/run/exam.jsonl.gz) |
+| Does it beat one learner with all data at once? | benchmark | **SUPPORTED** | +28.9 (+23.5 to +34.3) | [exam.jsonl.gz](five-generations-2026-12-30/run/exam.jsonl.gz) |
+| Does it help when the improver changes and inherits its settings? | second order | **NOT SHOWN** | -0.2 (-1.4 to +1.0) | [exam.jsonl.gz](five-generations-2026-12-30/run/exam.jsonl.gz) |
+| Do improver settings learned elsewhere help? | transfer | **NOT SHOWN** | -2.9 (-7.2 to +1.4) | [exam.jsonl.gz](five-generations-2026-12-30/run/exam.jsonl.gz) |
+| Does searching first without the library win back easy tasks? | benchmark | **NOT SHOWN** | -0.5 (-3.1 to +2.1) | [exam.jsonl.gz](five-generations-2026-12-30/cycle2/run2/exam.jsonl.gz) |
+| Does searching first without the library leave the whole result at least as good? | benchmark | **CONTRADICTED** | -3.7 (-6.4 to -1.0) | [exam.jsonl.gz](five-generations-2026-12-30/cycle2/run2/exam.jsonl.gz) |
+| Does inheritance still beat starting empty with a quarter of the operations? | benchmark | **SUPPORTED** | +14.9 (+10.5 to +19.3) | [exam.jsonl.gz](five-generations-2026-12-30/cycle2/run3/exam.jsonl.gz) |
 | Do first looks that were not the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 8 of 9 kept at least 81% of their size | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
 | Do first looks picked as the best of many hold in the exam? | verification, exploratory | **DESCRIPTIVE** | 0 of 2 | [pairs.csv](first-looks-against-exams-2026-12-30/pairs.csv) |
 | Does the most similar other data set make a better start than equal weights? | transfer, exploratory | **NOT SHOWN** | +2.4% error [-5.0, +9.8], worst set +19.2% | [rows_teachers.csv](experience-on-real-series-2026-12-30/rows_teachers.csv) |
@@ -336,44 +352,44 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Outcome | Experiments |
 |---|---|
-| CONTRADICTED | 33 |
-| DESCRIPTIVE | 21 |
+| CONTRADICTED | 36 |
+| DESCRIPTIVE | 22 |
 | INVALID | 2 |
-| NOT SHOWN | 93 |
-| SUPPORTED | 110 |
+| NOT SHOWN | 98 |
+| SUPPORTED | 115 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 31 |
+| benchmark | 37 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
-| first order | 58 |
+| first order | 59 |
 | generations | 11 |
 | governance | 3 |
 | negative | 45 |
-| second order | 18 |
-| transfer | 11 |
+| second order | 23 |
+| transfer | 13 |
 | verification | 22 |
 
 | Status | Packages |
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 58 |
+| REPRODUCIBLE | 60 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 10 |
+| benchmark | 11 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |
-| negative | 18 |
+| negative | 19 |
 | second_order | 6 |
 | verification | 9 |
 

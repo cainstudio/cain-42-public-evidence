@@ -1,0 +1,36 @@
+gate.py 456f904564aec878
+valid run accepted: 11 tasks solved, 8 entries adopted, {'parent': 9, 'proposals': [15, 9], 'of': 50}
+refused     true answers read from the world | entry is not a piece of the solutions it names
+HOLE        true answers in the placebo arm | the control arm took the true answers: 30 of 50
+HOLE        same task named several times | one task counted three times as origin
+HOLE        too few origins for the settings | entry seen in one task although the settings demand two
+HOLE        more entries than the settings allow | 24 new entries although the settings allow 8
+HOLE        settings of the first proposal | first proposal need not have unchanged settings
+HOLE        trying the validation tasks beforehand | validation tasks can be tried in the learner's process without being counted
+HOLE        own solution written into the gate | learner in the same process writes its own 'found' solution
+HOLE        one grant, second run | same grant used twice after deleting two files
+refused     changed first row | chain broken: tmpnhqure6u/g10/chains/8-shared-full.jsonl
+refused     changed last row | chain does not end at its sealed head: tmpnhqure6u/g11/chains/8-shared-full.jsonl
+refused     cut-off chain file | chain does not end at its sealed head: tmpnhqure6u/g12/chains/8-shared-full.jsonl
+HOLE        chain file and head cut together | file and head cut together: scored
+HOLE        unfinished line in the exam | a line that stopped after 2 of 5 generations is scored without a word
+refused     practice after the file was emptied | chain file was changed
+refused     proposal changed after admission
+refused     returned row changed after admission
+refused     proposal without practice | no practice before the proposal
+refused     practice twice | practice was already done
+refused     own score sent along | wrong fields
+refused     grant signed by another key | signature of the grant is not valid
+refused     grant without signature | no authorization
+refused     grant changed after signing | signature of the grant is not valid
+refused     arm not granted | arm not authorized
+refused     world not granted | world not authorized
+refused     budget NaN | grant budget
+refused     budget true | grant budget
+refused     other code | code is not the code that was authorized
+refused     arms as text | grant lists
+refused     config NaN | config lenexp
+refused     config true | config topk
+refused     config too large | config cap
+refused     budget used up | budget used up
+{'HOLE': 10, 'refused': 23}

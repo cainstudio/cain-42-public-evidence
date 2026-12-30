@@ -1,0 +1,157 @@
+{
+ "id": "five-generations-2026-12-30",
+ "initiative": "Directives 157 to 172",
+ "title": "Do five joined generations build on each other?",
+ "category": "benchmark",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": false,
+ "source_revision": null,
+ "question": "Does a checked library, handed on for five generations, beat starting anew, plain search and one learner with all data, and does improving the improver add anything?",
+ "result": "Handing on the library: +35.1 against starting empty, +47.5 against plain search, +28.9 against one learner with all data. Improving the improver: -0.2 (-1.4 to +1.0). A made-up world in which growth was possible by construction. Planned, internal.",
+ "raw_results": [
+  "run/exam.jsonl.gz",
+  "run/chains.jsonl.gz",
+  "cycle2/run2/exam.jsonl.gz",
+  "cycle2/run3/exam.jsonl.gz"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "P1 supported",
+   "file": "experiment/result.txt",
+   "contains": "+35.12 (+28.59 to +41.65)"
+  },
+  {
+   "claim": "P2 supported",
+   "file": "experiment/result.txt",
+   "contains": "+47.47 (+42.12 to +52.81)"
+  },
+  {
+   "claim": "P3 supported",
+   "file": "experiment/result.txt",
+   "contains": "+28.90 (+23.50 to +34.30)"
+  },
+  {
+   "claim": "P4 no useful difference",
+   "file": "experiment/result.txt",
+   "contains": "-0.17 (-1.35 to +1.00)"
+  },
+  {
+   "claim": "P5 not shown",
+   "file": "experiment/result.txt",
+   "contains": "-2.92 (-7.22 to +1.39)"
+  },
+  {
+   "claim": "the second count agrees",
+   "file": "second_count/count_all.txt",
+   "contains": "P1 fixed-wiped       +35.12 (+28.59 to +41.65)"
+  },
+  {
+   "claim": "cycle 2: repair worse",
+   "file": "cycle2/result2.txt",
+   "contains": "-3.69 (-6.36 to -1.02)"
+  },
+  {
+   "claim": "cycle 3: R1 supported",
+   "file": "cycle2/result3.txt",
+   "contains": "+14.90 (+10.49 to +19.31)"
+  }
+ ],
+ "negative_findings": [
+  "Improving the improver's settings added nothing.",
+  "Improver settings learned in another world were not shown to help.",
+  "The repair for easy tasks made the whole result worse.",
+  "Five gains in a row in only 16 of 48 worlds.",
+  "With a quarter of the operations growth nearly stops after generation 3.",
+  "With a quarter of the operations easy tasks were forgotten: -7.4 (about -12.5 to -2.2), counted afterwards."
+ ],
+ "limitations": [
+  "Growth was possible by construction; library learning is a known method.",
+  "One made-up world, one kind of task.",
+  "The exam program crashed after sealing and was repaired before any score existed.",
+  "A test key, not a person, approved the runs.",
+  "No CAIN-42 engine took part.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "inherited-improver-settings-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "library-handed-on-against-empty-start",
+   "category": "benchmark",
+   "question": "Does handing on the library beat starting empty each generation?",
+   "outcome": "SUPPORTED",
+   "result": "+35.1 (+28.6 to +41.7)",
+   "file": "run/exam.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "library-handed-on-against-plain-search",
+   "category": "benchmark",
+   "question": "Does it beat plain search that also spends the learning operations?",
+   "outcome": "SUPPORTED",
+   "result": "+47.5 (+42.1 to +52.8)",
+   "file": "run/exam.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "library-handed-on-against-one-learner",
+   "category": "benchmark",
+   "question": "Does it beat one learner with all data at once?",
+   "outcome": "SUPPORTED",
+   "result": "+28.9 (+23.5 to +34.3)",
+   "file": "run/exam.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "improver-changes-own-settings",
+   "category": "second_order",
+   "question": "Does it help when the improver changes and inherits its settings?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.2 (-1.4 to +1.0)",
+   "file": "run/exam.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "improver-settings-from-another-world",
+   "category": "transfer",
+   "question": "Do improver settings learned elsewhere help?",
+   "outcome": "NOT_SHOWN",
+   "result": "-2.9 (-7.2 to +1.4)",
+   "file": "run/exam.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "plain-search-first-easy-tasks",
+   "category": "benchmark",
+   "question": "Does searching first without the library win back easy tasks?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.5 (-3.1 to +2.1)",
+   "file": "cycle2/run2/exam.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "plain-search-first-all-tasks",
+   "category": "benchmark",
+   "question": "Does searching first without the library leave the whole result at least as good?",
+   "outcome": "CONTRADICTED",
+   "result": "-3.7 (-6.4 to -1.0)",
+   "file": "cycle2/run2/exam.jsonl.gz",
+   "exploratory": false
+  },
+  {
+   "id": "library-handed-on-quarter-operations",
+   "category": "benchmark",
+   "question": "Does inheritance still beat starting empty with a quarter of the operations?",
+   "outcome": "SUPPORTED",
+   "result": "+14.9 (+10.5 to +19.3)",
+   "file": "cycle2/run3/exam.jsonl.gz",
+   "exploratory": false
+  }
+ ]
+}

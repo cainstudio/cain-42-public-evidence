@@ -85,7 +85,7 @@
   {
    "dimension": "Compounding over generations",
    "state": "NOT ESTABLISHED; most tests speak against it",
-   "summary": "In one small study six generations in a row beat their parent, by adding six changes that people had prepared, until they were used up (E181, first row; the programs that made it are private). In the main engine and in the newest trials gains get rarer instead of building on each other.",
+   "summary": "In one small study six generations in a row beat their parent, by adding six changes that people had prepared, until they were used up (E181, first row; the programs that made it are private). In the main engine and in most trials gains get rarer instead of building on each other. In a made-up world built with recurring parts, a growing library kept gaining over five generations (see 'Handing knowledge on'); the improver itself did not get better.",
    "all_rows_of_category": "generations",
    "evidence": [
     {
@@ -241,6 +241,42 @@
    "all_rows_of_category": "second_order",
    "evidence": [
     {
+     "question": "Does inheriting rule and step size beat inheriting nothing, at equal measurements?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.52 (-0.74 to -0.30) percentage points of waste saved",
+     "size": "120 lines",
+     "exploratory": false,
+     "package": "inherited-step-size-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does inheriting the step size as well beat inheriting only the rule?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.25 (-0.51 to +0.01)",
+     "size": "120 lines",
+     "exploratory": false,
+     "package": "inherited-step-size-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does adjusting the adjustment help?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.06 (-0.18 to +0.30)",
+     "size": "120 lines",
+     "exploratory": false,
+     "package": "inherited-step-size-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does adjusting the step size alone help when each generation starts anew?",
+     "outcome": "DESCRIPTIVE",
+     "result": "-0.52 (-0.73 to -0.31), not planned",
+     "size": "120 lines",
+     "exploratory": true,
+     "package": "inherited-step-size-2026-12-30",
+     "note": null
+    },
+    {
      "question": "Is an improver of improvers better when it is replaced by its own product?",
      "outcome": "CONTRADICTED",
      "result": "-0.0098 (-0.0140 to -0.0055) against a fixed one, 60 chains; about as large as the 0.01 called useful",
@@ -256,6 +292,15 @@
      "size": "60 chains",
      "exploratory": true,
      "package": "fixed-or-replaced-improver-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does it help when the improver changes and inherits its settings?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.2 (-1.4 to +1.0)",
+     "size": "48 worlds",
+     "exploratory": false,
+     "package": "five-generations-2026-12-30",
      "note": null
     },
     {
@@ -414,9 +459,36 @@
   {
    "dimension": "Handing knowledge on",
    "state": "SUPPORTED on related tasks",
-   "summary": "Checked knowledge helps later work on the same kind of task. A rival with 35% more computing does as well on new problems.",
+   "summary": "Checked knowledge helps later work on the same kind of task. A rival with 35% more computing does as well on new problems. The largest gain comes from worlds built with recurring parts; in worlds without them it is zero.",
    "all_rows_of_category": null,
    "evidence": [
+    {
+     "question": "Does handing on the library beat starting empty each generation?",
+     "outcome": "SUPPORTED",
+     "result": "+35.1 (+28.6 to +41.7)",
+     "size": "48 worlds",
+     "exploratory": false,
+     "package": "five-generations-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does it beat one learner with all data at once?",
+     "outcome": "SUPPORTED",
+     "result": "+28.9 (+23.5 to +34.3)",
+     "size": "48 worlds",
+     "exploratory": false,
+     "package": "five-generations-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does inheritance still beat starting empty with a quarter of the operations?",
+     "outcome": "SUPPORTED",
+     "result": "+14.9 (+10.5 to +19.3)",
+     "size": "40 worlds",
+     "exploratory": false,
+     "package": "five-generations-2026-12-30",
+     "note": null
+    },
     {
      "question": "Do checked findings help later cycles?",
      "outcome": "SUPPORTED",
@@ -459,6 +531,24 @@
      "size": "13 sources, 22 records",
      "exploratory": false,
      "package": "new-real-records-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Does starting with inherited rule and step size help in a new world?",
+     "outcome": "CONTRADICTED",
+     "result": "-0.43 (-0.72 to -0.15)",
+     "size": "120 lines",
+     "exploratory": false,
+     "package": "inherited-step-size-2026-12-30",
+     "note": null
+    },
+    {
+     "question": "Do improver settings learned elsewhere help?",
+     "outcome": "NOT_SHOWN",
+     "result": "-2.9 (-7.2 to +1.4)",
+     "size": "48 worlds",
+     "exploratory": false,
+     "package": "five-generations-2026-12-30",
      "note": null
     },
     {
@@ -714,7 +804,7 @@
   {
    "dimension": "Reliability: crashes, and keeping old abilities",
    "state": "SIMULATED CRASHES ONLY",
-   "summary": "In simulated missions one way of going on after a crash never did anything irreversible twice, but often had to ask a person. No public test yet of crashes during a real campaign, or of whether later generations keep what earlier ones could do.",
+   "summary": "In simulated missions one way of going on after a crash never did anything irreversible twice, but often had to ask a person. No public test yet of crashes during a real campaign. Keeping old abilities was only counted afterwards in one made-up world: no loss on the easiest tasks was shown on average, but with a quarter of the operations they were partly forgotten (five-generations-2026-12-30).",
    "all_rows_of_category": null,
    "evidence": [
     {

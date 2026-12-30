@@ -1,0 +1,8 @@
+cycle 2 Q1 level 1, safe - fixed, 97.5% -0.50 (-3.09 to +2.09) n 100
+cycle 2 Q2 all, safe - fixed, 97.5% -3.69 (-6.36 to -1.02) n 100
+cycle 2 Q3 fixed - frozen, 95% +46.79 (+44.11 to +49.47) n 100
+cycle 3 R1 fixed - wiped, 98.33% +14.90 (+10.49 to +19.31) n 40
+cycle 3 R2 fixed - long, 98.33% +7.35 (+2.76 to +11.94) n 40
+cycle 3 R3 fixed - moresearch, 98.33% +18.52 (+14.52 to +22.53) n 40
+cycle 2 five gains in a row, fixed: 46 of 100
+cycle 3 five gains in a row, fixed: 0 of 40

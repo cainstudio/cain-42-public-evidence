@@ -1,0 +1,7 @@
+Q1 depth 1, safe - fixed                    -0.50 (-3.09 to +2.09) p 0.66 sd 11.4 n 100
+Q2 all tasks, safe - fixed                  -3.69 (-6.36 to -1.02) p 0.0022 sd 11.7 n 100
+fixed per generation [32.1, 39.5, 49.0, 59.0, 66.9] per depth at 5 [96, 98, 88, 51, 2] learning Mops 13.3 exam Mops 1.0
+safe per generation [32.1, 39.3, 48.0, 56.5, 63.2] per depth at 5 [96, 97, 84, 39, 0] learning Mops 14.5 exam Mops 1.18
+frozen 20.1 depth 1: 98
+Q3 fixed - frozen                          +46.79 (+44.11 to +49.47) p 3.6e-57 sd 13.5 n 100
+five gains in a row, fixed: 46 of 100
