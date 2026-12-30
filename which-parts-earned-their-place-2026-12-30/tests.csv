@@ -1,0 +1,91 @@
+part,test,counts,package,outcome,planned,"what did as well, or where it holds"
+Building on solved parts of earlier problems,compound-t1,normal,compounding-45-worlds-2026-12-29,SUPPORTED,yes,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Building on solved parts of earlier problems,compound-t2,normal,compounding-45-worlds-2026-12-29,SUPPORTED,yes,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Building on solved parts of earlier problems,compound-t3,normal,compounding-45-worlds-2026-12-29,SUPPORTED,yes,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Building on solved parts of earlier problems,compound-t4,normal,compounding-45-worlds-2026-12-29,SUPPORTED,yes,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Building on solved parts of earlier problems,abilities-i3,normal,two-abilities-2026-12-29,SUPPORTED,yes,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Building on solved parts of earlier problems,compound-h1,normal,compounding-45-worlds-2026-12-29,NOT_SHOWN,no,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Building on solved parts of earlier problems,rivals-textbook,normal,strong-rivals-2026-12-29,CONTRADICTED,no,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Building on solved parts of earlier problems,engine-first-unseen,normal,data,CONTRADICTED,no,a textbook method solves far more of these problems; no lead against 35% more computing; harm on an unseen kind
+Checked findings handed to later cycles,feedback-f1,normal,feedback-study-2026-12-28,SUPPORTED,yes,strong in a small packing search; nothing in Stage 13
+Checked findings handed to later cycles,feedback-f2,normal,feedback-study-2026-12-28,SUPPORTED,yes,strong in a small packing search; nothing in Stage 13
+Checked findings handed to later cycles,feedback-f5,normal,feedback-study-2026-12-28,SUPPORTED,yes,strong in a small packing search; nothing in Stage 13
+Checked findings handed to later cycles,generations-inherited-knowledge,normal,generation-history-2026-12-28,NOT_SHOWN,yes,strong in a small packing search; nothing in Stage 13
+Methods hand solutions to each other,coord-t4,normal,coordination-and-memory-2026-12-29,SUPPORTED,yes,one form of problem (choosing bits)
+A coordinator that chooses the method,coord-t1,normal,coordination-and-memory-2026-12-29,NOT_SHOWN,yes,the best single method and a simple fixed rule
+A coordinator that chooses the method,coord-t2,normal,coordination-and-memory-2026-12-29,NOT_SHOWN,yes,the best single method and a simple fixed rule
+A coordinator that chooses the method,coord-t3,normal,coordination-and-memory-2026-12-29,SUPPORTED,yes,the best single method and a simple fixed rule
+A coordinator that chooses the method,coord-t5,normal,coordination-and-memory-2026-12-29,NOT_SHOWN,yes,the best single method and a simple fixed rule
+A coordinator that chooses the method,chooser-fixed-rule,normal,designed-schedules-2026-12-29,NOT_SHOWN,yes,the best single method and a simple fixed rule
+A coordinator that chooses the method,switch-late-choice,normal,designed-schedules-2026-12-29,SUPPORTED,yes,the best single method and a simple fixed rule
+Several searchers side by side,scaling-p5,normal,scaling-study-2026-12-28,CONTRADICTED,yes,one long search with the same computing
+Several searchers side by side,offline-teams,normal,offline-experiments-2026-12-27,NOT_SHOWN,no,one long search with the same computing
+Memory of which method won before,memory-m1,normal,coordination-and-memory-2026-12-29,NOT_SHOWN,yes,a memory with mixed-up entries did as well
+Memory of which method won before,memory-m2,normal,coordination-and-memory-2026-12-29,NOT_SHOWN,yes,a memory with mixed-up entries did as well
+Memory of which method won before,memory-m3,normal,coordination-and-memory-2026-12-29,NOT_SHOWN,yes,a memory with mixed-up entries did as well
+Brain-inspired memory,hyperdimensional-memory,normal,small-switch-and-learning-2026-12-29,CONTRADICTED,yes,ordinary regression
+An improver that improves itself,e172-process,normal,second-order-audit-2026-12-29,SUPPORTED,yes,random settings and racing
+An improver that improves itself,archive-h3,normal,archive-study-2026-12-28,SUPPORTED,yes,random settings and racing
+An improver that improves itself,archive-h4,normal,archive-study-2026-12-28,NOT_SHOWN,yes,random settings and racing
+An improver that improves itself,lines-q1,normal,improver-lines-2026-12-28,NOT_SHOWN,yes,random settings and racing
+An improver that improves itself,lines-q2,normal,improver-lines-2026-12-28,NOT_SHOWN,yes,random settings and racing
+An improver that improves itself,lines-q3,normal,improver-lines-2026-12-28,NOT_SHOWN,yes,random settings and racing
+An improver that improves itself,lines-q4,normal,improver-lines-2026-12-28,NOT_SHOWN,yes,random settings and racing
+An improver that improves itself,engine-recursion,normal,data,NOT_SHOWN,no,random settings and racing
+An improver that improves itself,rsix-levels-second,normal,rsix-levels-2026-12-29,NOT_SHOWN,no,random settings and racing
+An improver that improves itself,policy-random-settings,normal,search-policy-studies-2026-12-29,CONTRADICTED,no,random settings and racing
+An improver that improves itself,policy-choice-against-blind,normal,search-policy-studies-2026-12-29,CONTRADICTED,yes,random settings and racing
+An improver that improves itself,e172-new-wording,normal,second-order-audit-2026-12-29,NOT_SHOWN,no,random settings and racing
+An improver that improves itself,rules-l3,normal,rule-search-2026-12-18,NOT_SHOWN,no,random settings and racing
+An improver that improves itself,cain-racing,normal,five-tests-no-compounding-2026-12-29,CONTRADICTED,yes,random settings and racing
+Several generations instead of one long run,policy-generations,normal,search-policy-studies-2026-12-29,NOT_SHOWN,no,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Several generations instead of one long run,inherit-long-run,normal,coordination-and-memory-2026-12-29,NOT_SHOWN,no,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Several generations instead of one long run,rivals-generations,normal,strong-rivals-2026-12-29,NOT_SHOWN,no,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Several generations instead of one long run,d78-plain-search,normal,five-generation-trials-2026-12-29,NOT_SHOWN,no,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Several generations instead of one long run,compounding-four-gates,normal,five-tests-no-compounding-2026-12-29,NOT_SHOWN,yes,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Several generations instead of one long run,generations-compound,normal,generation-history-2026-12-28,CONTRADICTED,no,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Several generations instead of one long run,generations-one-run,a win speaks against the part,five-tests-no-compounding-2026-12-29,SUPPORTED,yes,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Several generations instead of one long run,e179-one-generation,a contradiction speaks for the part,second-order-audit-2026-12-29,CONTRADICTED,no,one long run with the same computing; in one exploratory test a single generation with HALF the computing was worse
+Archive of different programs,archive-h1,normal,archive-study-2026-12-28,NOT_SHOWN,yes,simple greedy search
+Archive of different programs,archive-h2,normal,archive-study-2026-12-28,SUPPORTED,yes,simple greedy search
+Archive of different programs,policy-archive-credit,normal,search-policy-studies-2026-12-29,NOT_SHOWN,yes,simple greedy search
+Archive of different programs,parent-rule-greedy,normal,parent-rule-recheck-2026-12-28,NOT_SHOWN,no,simple greedy search
+Archive of different programs,parent-rule-fresh,normal,parent-rule-recheck-2026-12-28,NOT_SHOWN,no,simple greedy search
+Archive of different programs,parent-rule-openevolve,normal,parent-rule-recheck-2026-12-28,SUPPORTED,yes,simple greedy search
+Archive of different programs,parent-rule-dgm,normal,parent-rule-recheck-2026-12-28,SUPPORTED,yes,simple greedy search
+Archive of different programs,parent-rule-openevolve-cells,normal,parent-rule-recheck-2026-12-28,SUPPORTED,yes,simple greedy search
+Archive of different programs,parent-rule-dgm-rescaled,normal,parent-rule-recheck-2026-12-28,SUPPORTED,yes,simple greedy search
+Learning which kinds of change work,feedback-f4,normal,feedback-study-2026-12-28,NOT_SHOWN,yes,not learning it
+Learning which kinds of change work,policy-credit-alone,normal,search-policy-studies-2026-12-29,NOT_SHOWN,yes,not learning it
+Learning which kinds of change work,offline-reuse-repair,normal,offline-experiments-2026-12-27,NOT_SHOWN,no,not learning it
+Learning which kinds of change work,offline-part-context,normal,offline-experiments-2026-12-27,NOT_SHOWN,no,not learning it
+A learned way of making programs,offline-learned-way,normal,offline-experiments-2026-12-27,SUPPORTED,yes,gain very small (0.004 and 0.019); does not grow
+A learned way of making programs,engine-learned-search,normal,data,SUPPORTED,no,gain very small (0.004 and 0.019); does not grow
+A learned way of making programs,offline-growth,normal,offline-experiments-2026-12-27,NOT_SHOWN,yes,gain very small (0.004 and 0.019); does not grow
+Crossover of programs,offline-legal-crossover,normal,offline-experiments-2026-12-27,CONTRADICTED,yes,changes without crossover
+Ending an exam by the value of information,exam-voi-against-fixed,normal,when-to-stop-an-exam-2026-12-29,SUPPORTED,yes,"two simple tuned limits, unless it learns the noise"
+Ending an exam by the value of information,exam-voi-against-limits,normal,when-to-stop-an-exam-2026-12-29,NOT_SHOWN,yes,"two simple tuned limits, unless it learns the noise"
+Ending an exam by the value of information,exam-learning-against-static,normal,when-to-stop-an-exam-2026-12-29,SUPPORTED,yes,"two simple tuned limits, unless it learns the noise"
+Ending an exam by the value of information,exam-learning-against-limits,normal,when-to-stop-an-exam-2026-12-29,SUPPORTED,yes,"two simple tuned limits, unless it learns the noise"
+Ending an exam by the value of information,exam-learning-against-never,normal,when-to-stop-an-exam-2026-12-29,SUPPORTED,yes,"two simple tuned limits, unless it learns the noise"
+Trying to refute on new data,refute-against-report,normal,hypotheses-proofs-tracing-2026-12-29,SUPPORTED,yes,a strict search from the beginning
+Trying to refute on new data,refute-against-strict,normal,hypotheses-proofs-tracing-2026-12-29,CONTRADICTED,yes,a strict search from the beginning
+Looking ahead by trying out,lookahead-best-fit,normal,look-ahead-packing-2026-12-29,SUPPORTED,yes,eight times the work; textbook planners equal ours
+Looking ahead by trying out,lookahead-true-information,normal,look-ahead-packing-2026-12-29,SUPPORTED,yes,eight times the work; textbook planners equal ours
+Looking ahead by trying out,lookahead-adapting,normal,look-ahead-packing-2026-12-29,NOT_SHOWN,yes,eight times the work; textbook planners equal ours
+Looking ahead by trying out,lookahead-cheap,normal,look-ahead-packing-2026-12-29,NOT_SHOWN,yes,eight times the work; textbook planners equal ours
+Looking ahead by trying out,rivals-planner,normal,strong-rivals-2026-12-29,NOT_SHOWN,no,eight times the work; textbook planners equal ours
+Choosing experiments by expected information,c1,normal,finding-causes-exam-2026-12-29,SUPPORTED,yes,a known textbook rule; small made-up worlds
+Choosing experiments by expected information,c2,normal,finding-causes-exam-2026-12-29,SUPPORTED,yes,a known textbook rule; small made-up worlds
+Choosing experiments by expected information,offline-research-choice,normal,offline-experiments-2026-12-27,SUPPORTED,yes,a known textbook rule; small made-up worlds
+A learned rule for choosing experiments,c3,normal,finding-causes-exam-2026-12-29,NOT_SHOWN,yes,the textbook rule
+One well chosen question to a person,repair-chosen-question,normal,repair-questions-and-real-forecasts-2026-12-29,SUPPORTED,yes,simulated answers
+A vote among answers,repair-vote,normal,repair-questions-and-real-forecasts-2026-12-29,NOT_SHOWN,yes,no vote
+Choosing which answers to check,checks-t1,normal,which-answers-to-check-2026-12-29,NOT_SHOWN,yes,"helped with flights, not with stocks"
+Choosing which answers to check,checks-t2,normal,which-answers-to-check-2026-12-29,NOT_SHOWN,yes,"helped with flights, not with stocks"
+Choosing which answers to check,checks-t3,normal,which-answers-to-check-2026-12-29,NOT_SHOWN,yes,"helped with flights, not with stocks"
+Going on after a crash (repeat only if safe),crash-twice,normal,missions-that-survive-crashes-2026-12-29,SUPPORTED,yes,simulation; asks a person in 44% of missions
+Going on after a crash (repeat only if safe),crash-asks,normal,missions-that-survive-crashes-2026-12-29,SUPPORTED,yes,simulation; asks a person in 44% of missions
+Kept examples against forgetting,lifelong-replay,normal,small-switch-and-learning-2026-12-29,SUPPORTED,yes,one kind of task
+Schedules designed by evolution,designed-schedules,normal,designed-schedules-2026-12-29,SUPPORTED,yes,idea known since 1999
+More varied experience,varied-experience,normal,designed-schedules-2026-12-29,NOT_SHOWN,yes,less varied experience

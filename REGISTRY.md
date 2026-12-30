@@ -4,10 +4,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [Which parts of our research earned their place?](which-parts-earned-their-place-2026-12-30) | 2026-12-30 | census, exploratory | REPRODUCIBLE | 6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known. |
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
 | [Do two parts together give more than the sum of their gains?](two-parts-together-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Known kind: yes, +0.114 points per mission beyond the sum, for a reason built in. Harder kind: +0.068 in points, not shown for goals reached. Not at equal computing. Exploratory. |
 | [Does a rule survive five translations between programs?](rule-through-translations-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: a known fingerprint of the sorted form, made by the sender, noticed all ten kinds of planted mistakes with 1% false alarms. It sees form, not meaning, and says nothing about free text. |
 | [How much could the right method for each kind of problem bring?](right-method-per-kind-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory. |
+| [Can an agent learn to refuse when conditions are really new?](refusing-in-new-conditions-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory. |
 | [Is sharing still worth it when one member lies?](one-liar-in-a-team-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie. |
 | [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
@@ -63,6 +65,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| How many of 25 parts won a planned test and lost none? | census, exploratory | **DESCRIPTIVE** | 6 earned, 9 mixed, 10 not earned | [tests.csv](which-parts-earned-their-place-2026-12-30/tests.csv) |
 | Do our existing tests notice small planted errors? | verification, exploratory | **CONTRADICTED** | 581 of 906 noticed (64%) | [planted_before.csv](what-our-tests-notice-2026-12-30/planted_before.csv) |
 | Does the repaired checker name malformed packages instead of stopping or accepting them? | verification, exploratory | **SUPPORTED** | refused 355 of 360, before 144; stopped 0, before 59 | [malformed_after.txt](what-our-tests-notice-2026-12-30/malformed_after.txt) |
 | Do both parts together give more than the sum, known kind? | benchmark, exploratory | **SUPPORTED** | +0.114 points per mission (+0.099 to +0.129), for a reason built in | [worlds.csv](two-parts-together-2026-12-30/worlds.csv) |
@@ -71,6 +74,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the fingerprint recognize the same rule in other words? | negative, exploratory | **CONTRADICTED** | false alarm in 300 of 300 | [extra.txt](rule-through-translations-2026-12-30/extra.txt) |
 | Does the best arrangement per kind beat one good method for all? | benchmark, exploratory | **NOT SHOWN** | -0.106 (-0.226 to +0.044), minus is better | [arrangements.csv](right-method-per-kind-2026-12-30/arrangements.csv) |
 | Do organisations of several methods beat the right single method per kind? | benchmark, exploratory | **NOT SHOWN** | +0.059 (-0.089 to +0.212), minus is better | [arrangements.csv](right-method-per-kind-2026-12-30/arrangements.csv) |
+| Does confidence corrected by the answers given help in really new conditions? | negative, exploratory | **NOT SHOWN** | -0.003 points per picture (-0.013 to +0.008) | [rows.csv](refusing-in-new-conditions-2026-12-30/rows.csv) |
+| Does the same, by age of the models, help when a wrong answer costs 3? | negative, exploratory | **NOT SHOWN** | +0.014 (-0.007 to +0.035) | [rows.csv](refusing-in-new-conditions-2026-12-30/rows.csv) |
 | Does sharing still pay with one liar when all is believed, known kind? | verification, exploratory | **CONTRADICTED** | -0.030 points per mission (-0.046 to -0.014) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when members check who said it, known kind? | verification, exploratory | **SUPPORTED** | +0.015 points per mission (+0.002 to +0.027) against three alone, small | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
 | Does sharing still pay with one liar when all is believed, harder kind? | verification, exploratory | **SUPPORTED** | +0.029 points per mission (+0.009 to +0.050) against three alone | [worlds.csv](one-liar-in-a-team-2026-12-30/worlds.csv) |
@@ -303,21 +308,22 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 30 |
-| DESCRIPTIVE | 18 |
+| DESCRIPTIVE | 19 |
 | INVALID | 2 |
-| NOT SHOWN | 83 |
+| NOT SHOWN | 85 |
 | SUPPORTED | 103 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
 | benchmark | 16 |
+| census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
 | first order | 58 |
 | generations | 11 |
 | governance | 3 |
-| negative | 42 |
+| negative | 44 |
 | second order | 16 |
 | transfer | 10 |
 | verification | 21 |
@@ -326,18 +332,19 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 47 |
+| REPRODUCIBLE | 49 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
 | benchmark | 5 |
+| census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |
-| negative | 15 |
+| negative | 16 |
 | second_order | 5 |
 | verification | 8 |
 

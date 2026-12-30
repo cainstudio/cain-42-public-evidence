@@ -1,0 +1,64 @@
+{
+ "id": "refusing-in-new-conditions-2026-12-30",
+ "initiative": "Directive 115",
+ "title": "Can an agent learn to refuse when conditions are really new?",
+ "category": "negative",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Does correcting an agent's confidence by its own given answers help it to refuse in really new conditions?",
+ "result": "No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory.",
+ "raw_results": [
+  "rows.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "no gain in really new conditions",
+   "file": "check.txt",
+   "contains": "corrected by the answers given against the published agent: -0.003 (95% -0.013 to +0.008)"
+  },
+  {
+   "claim": "told the condition gains a lot",
+   "file": "check.txt",
+   "contains": "told the condition against the published agent: +0.211 (95% +0.142 to +0.279)"
+  }
+ ],
+ "negative_findings": [
+  "Neither way of correcting confidence helped in really new conditions.",
+  "The suspected cause was wrong."
+ ],
+ "limitations": [
+  "Exploratory, 12 streams, no locked plan, comparisons not corrected.",
+  "Only two textbook corrections were tried.",
+  "The agent is not public here, so only the count can be repeated.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "changing-conditions-digits-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "refuse-by-calibration",
+   "category": "negative",
+   "question": "Does confidence corrected by the answers given help in really new conditions?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.003 points per picture (-0.013 to +0.008)",
+   "file": "rows.csv",
+   "exploratory": true
+  },
+  {
+   "id": "refuse-by-age",
+   "category": "negative",
+   "question": "Does the same, by age of the models, help when a wrong answer costs 3?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.014 (-0.007 to +0.035)",
+   "file": "rows.csv",
+   "exploratory": true
+  }
+ ]
+}

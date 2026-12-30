@@ -27,6 +27,11 @@ These pages are written by [a program](status/build.py) from data files, and [an
 
 ## New on 30 December 2026: can a program find the right arrangement of its parts?
 **Beforehand, sometimes; while running, mostly not shown.** [Directive 138, answered from the evidence](DIRECTIVE_138.md), no gate complete. Three searches made before the test found something clearly useful. A system that rearranges itself and gets better at it is not shown.
+## New on 30 December 2026: research programmes, and which parts earned their place
+**A system that runs its own research programme is not shown.**
+- **[Directive 140](DIRECTIVE_140.md):** known methods for research helped a little; of two methods that learn, one won very little and one did not.
+- **[Which parts earned their place](which-parts-earned-their-place-2026-12-30):** of 25 parts of our research, 6 did, 9 are mixed, 10 did not.
+- **[Refusing in really new conditions](refusing-in-new-conditions-2026-12-30):** a look that failed. Correcting an agent's confidence gained nothing.
 
 ## New on 30 December 2026: how far do five generations get?
 **Five improvements in a row were never seen in our main engine.** [Directive 136, answered from the evidence](DIRECTIVE_136.md), no gate complete. New count: in [396 lines of six or eight generations](improvements-per-line-2026-12-30) most improved once and then stood still, and none improved more than three times. Whether the engine or the tasks were the limit is not known.

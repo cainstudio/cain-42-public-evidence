@@ -57,6 +57,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- 10 of 25 parts won no planned test. ([which-parts-earned-their-place-2026-12-30](which-parts-earned-their-place-2026-12-30))
+- An improver that improves itself: 2 planned tests won, 12 not won. ([which-parts-earned-their-place-2026-12-30](which-parts-earned-their-place-2026-12-30))
 - Our existing tests missed about a third of the planted errors. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
 - The public evidence checker accepted malformed packages and could be stopped by them. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
 - A text in a package could forge an extra row in the registry; no published package had done this. ([what-our-tests-notice-2026-12-30](what-our-tests-notice-2026-12-30))
@@ -67,6 +69,8 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Our first version overstated what the fingerprint sees and listed two protections that could not raise an alarm. ([rule-through-translations-2026-12-30](rule-through-translations-2026-12-30))
 - No comparison in this look showed a gain. ([right-method-per-kind-2026-12-30](right-method-per-kind-2026-12-30))
 - Our first version called one row shown because it treated the choice as given; that was wrong. ([right-method-per-kind-2026-12-30](right-method-per-kind-2026-12-30))
+- Neither way of correcting confidence helped in really new conditions. ([refusing-in-new-conditions-2026-12-30](refusing-in-new-conditions-2026-12-30))
+- The suspected cause was wrong. ([refusing-in-new-conditions-2026-12-30](refusing-in-new-conditions-2026-12-30))
 - With one liar, a team that believes all did worse than three rovers alone in the known kind of world. ([one-liar-in-a-team-2026-12-30](one-liar-in-a-team-2026-12-30))
 - In the harder kind checking was not shown to help against the liar. ([one-liar-in-a-team-2026-12-30](one-liar-in-a-team-2026-12-30))
 - Longer missions finished less often without a person, by 14.5 points (check first, with key) and 12.6 (repeat only if safe). ([longer-missions-2026-12-30](longer-missions-2026-12-30))
