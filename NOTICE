@@ -5,6 +5,7 @@ The files in this repository are licensed under the Apache License, Version 2.0 
 
 Not covered:
 - the reports, signatures and key in audit-scan-13/, written by the external auditor; they are included as evidence, and their author keeps the rights;
+- forecast-mixtures-2026-12-30/rows.csv.gz, adapted from the Monash Time Series Forecasting Repository (Godahewa and others 2021), under CC BY 4.0;
 - quoted texts and names of other people and projects, which stay under their own terms;
 - CAIN-42 software that is not in this repository, such as the private engines; nothing here licenses it;
 - the names and marks FIRME AI, CAIN-42, CAIN Studio and MCPGate (section 6 of the licence).

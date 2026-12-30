@@ -2,6 +2,56 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "forecast-mixtures-2026-12-30",
+   "id": "forecast-mixtures-2026-12-30",
+   "initiative": "Directive 109",
+   "title": "Forecasts: passing on which methods work brings no useful gain over a simple mixture",
+   "category": "negative",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Old public data, seven sets that also taught each other; the simple mixtures were named after the first table had been seen.",
+    "The program that made the forecasts is not included; the check starts from the forecasts.",
+    "All checks come from sessions of AI models of the same family; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The gain of about 4% disappeared against simple mixtures; our first rivals were too weak.",
+    "With a single teaching data set, one data set became 11.4% worse.",
+    "Ranges meant to hold 80% of the outcomes held 67 to 89%."
+   ],
+   "related": [
+    "textbook-is-enough-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "forecast-shares-simple",
+     "category": "negative",
+     "question": "Do learned shares beat simple fixed mixtures of forecasting methods on a further data set?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets",
+     "file": "rows.csv.gz",
+     "exploratory": true
+    },
+    {
+     "id": "forecast-more-teachers",
+     "category": "negative",
+     "question": "Does learning from six other data sets beat learning from three?",
+     "outcome": "NOT_SHOWN",
+     "result": "better in 4 of 7 sets; six against one: 7 of 7",
+     "file": "shares.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "7aadc98bc7f2ba571a4525c9d41f8b88efa0ed92dc0f00c29fcb074c27d9a8d3",
+   "outside_replications": 0
+  },
+  {
    "folder": "which-answers-to-check-2026-12-29",
    "id": "which-answers-to-check-2026-12-29",
    "initiative": "Directive 51",

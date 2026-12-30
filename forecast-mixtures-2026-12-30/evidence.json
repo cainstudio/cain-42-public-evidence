@@ -1,0 +1,80 @@
+{
+ "id": "forecast-mixtures-2026-12-30",
+ "initiative": "Directive 109",
+ "title": "Forecasts: passing on which methods work brings no useful gain over a simple mixture",
+ "category": "negative",
+ "date": "2026-12-30",
+ "status": "REPRODUCIBLE",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Do shares of forecasting methods, learned on other data sets, beat simple fixed mixtures on a further data set?",
+ "result": "No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory.",
+ "raw_results": [
+  "rows.csv.gz",
+  "shares.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "the first, misleading gain",
+   "file": "check.txt",
+   "contains": "median of the seven: -4.3, better in 6 of 7 sets"
+  },
+  {
+   "claim": "against all but last value",
+   "file": "check.txt",
+   "contains": "simple: all but last value: -0.8, better in 5 of 7 sets"
+  },
+  {
+   "claim": "against season, trend, Theta, pooled",
+   "file": "check.txt",
+   "contains": "simple: season, trend, Theta, pooled: +0.5, better in 4 of 7 sets"
+  },
+  {
+   "claim": "against trend and pooled",
+   "file": "check.txt",
+   "contains": "simple: trend and pooled: +0.3, better in 4 of 7 sets"
+  },
+  {
+   "claim": "more teachers level off",
+   "file": "check.txt",
+   "contains": "six sets against one: better in 7 of 7; six against three: 4 of 7"
+  }
+ ],
+ "negative_findings": [
+  "The gain of about 4% disappeared against simple mixtures; our first rivals were too weak.",
+  "With a single teaching data set, one data set became 11.4% worse.",
+  "Ranges meant to hold 80% of the outcomes held 67 to 89%."
+ ],
+ "limitations": [
+  "Old public data, seven sets that also taught each other; the simple mixtures were named after the first table had been seen.",
+  "The program that made the forecasts is not included; the check starts from the forecasts.",
+  "All checks come from sessions of AI models of the same family; nobody outside has repeated it."
+ ],
+ "related": [
+  "textbook-is-enough-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "forecast-shares-simple",
+   "category": "negative",
+   "question": "Do learned shares beat simple fixed mixtures of forecasting methods on a further data set?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.8, +0.5 and +0.3% error against three simple mixtures, better in 5, 4 and 4 of 7 sets",
+   "file": "rows.csv.gz",
+   "exploratory": true
+  },
+  {
+   "id": "forecast-more-teachers",
+   "category": "negative",
+   "question": "Does learning from six other data sets beat learning from three?",
+   "outcome": "NOT_SHOWN",
+   "result": "better in 4 of 7 sets; six against one: 7 of 7",
+   "file": "shares.csv",
+   "exploratory": true
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+1307 series in 7 sets; scaled error at the last three starting points, mean over the sets, less is better
+  plain mean of the seven: 1.016
+  median of the seven: 1.026
+  shares passed on from six other sets: 0.981
+  shares learned on the set itself: 0.945
+  simple: all but last value: 0.987
+  simple: season, trend, Theta, pooled: 0.975
+  simple: trend and pooled: 0.990
+shares passed on, against ... (percent, minus means the shares are better)
+  plain mean of the seven: -3.3, better in 5 of 7 sets
+  median of the seven: -4.3, better in 6 of 7 sets
+  shares learned on the set itself: +4.7, better in 1 of 7 sets
+  simple: all but last value: -0.8, better in 5 of 7 sets
+  simple: season, trend, Theta, pooled: +0.5, better in 4 of 7 sets
+  simple: trend and pooled: +0.3, better in 4 of 7 sets
+learned from more and more other sets, against the median (percent): 1 sets -0.7, 2 sets -2.9, 3 sets -4.1, 4 sets -3.2, 5 sets -3.9, 6 sets -4.2
+worst set when learning from one other set: +11.4; six sets against one: better in 7 of 7; six against three: 4 of 7
+ranges meant to hold 80% of the outcomes held (percent): tourism_monthly 85, hospital 89, fred_md 88, cif_2016 78, nn5_weekly 84, traffic_weekly 75, electricity_weekly 67
