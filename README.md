@@ -30,6 +30,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **[First looks against locked exams](first-looks-against-exams-2026-12-30)**, a count from our own records: eight of nine plain first looks kept at least 81% of their size, **but both that were picked as the best of 18 vanished.**
 - **[Directive 115, answered from the evidence](DIRECTIVE_115.md):** adapting to unfamiliar conditions over five generations is not shown, and no gate is complete.
 - **Three more directives, answered from the evidence:** [many connected systems (117)](DIRECTIVE_117.md), [knowledge that builds up (119)](DIRECTIVE_119.md), [does the system know itself (124)](DIRECTIVE_124.md). **In none of them is growth over five generations shown, and no gate is complete.**
+- **[Learning together without giving data away (127)](DIRECTIVE_127.md):** hardly begun. No method for it was built or tested here, and we advise against inventing our own.
 
 ## New on 30 December 2026: does an agent recognise the old, and admit the new?
 [A planned test on real handwritten digits](changing-conditions-digits-2026-12-30): conditions change without notice, and answers come late. An agent that keeps its older models and compares new pictures with those they know did better over all than a known rule (+0.17 points per answer) and used its old knowledge again. **In really new conditions it was not shown to beat saying "I do not know" to everything.** Known methods, one data set, no self-improvement.
