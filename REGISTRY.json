@@ -52,6 +52,56 @@
    "outside_replications": 0
   },
   {
+   "folder": "two-parts-together-2026-12-30",
+   "id": "two-parts-together-2026-12-30",
+   "initiative": "Directive 122",
+   "title": "Do two parts together give more than the sum of their gains?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Known kind: yes, +0.114 points per mission beyond the sum, for a reason built in. Harder kind: +0.068 in points, not shown for goals reached. Not at equal computing. Exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Looked at afterwards, without a plan fixed before; many comparisons, not corrected.",
+    "Not at equal computing: the pair uses about a third more processor time.",
+    "The reason for the interaction was built in; this is no new ability.",
+    "One small simulation; nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Learning alone did harm in the harder kind.",
+    "For goals reached, more than the sum was not shown in the harder kind."
+   ],
+   "related": [
+    "agent-in-a-grid-world-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "pair-known",
+     "category": "benchmark",
+     "question": "Do both parts together give more than the sum, known kind?",
+     "outcome": "SUPPORTED",
+     "result": "+0.114 points per mission (+0.099 to +0.129), for a reason built in",
+     "file": "worlds.csv",
+     "exploratory": true
+    },
+    {
+     "id": "pair-harder-goals",
+     "category": "benchmark",
+     "question": "Do both parts together give more than the sum in goals reached, harder kind?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.029 log odds (-0.050 to +0.103); in points +0.068 (+0.053 to +0.082)",
+     "file": "worlds.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "e077f8f5b6ed07280789d75367441ce9f2b05f3d894dc5a1daa7aa1716cbbe5b",
+   "outside_replications": 0
+  },
+  {
    "folder": "rule-through-translations-2026-12-30",
    "id": "rule-through-translations-2026-12-30",
    "initiative": "Directive 110",
@@ -97,6 +147,56 @@
     }
    ],
    "manifest_sha256": "760dfd67e0780a09e6d08cd5da3673a6a7123e5805ca2f051cc7a4820a35c818",
+   "outside_replications": 0
+  },
+  {
+   "folder": "right-method-per-kind-2026-12-30",
+   "id": "right-method-per-kind-2026-12-30",
+   "initiative": "Directive 123",
+   "title": "How much could the right method for each kind of problem bring?",
+   "category": "benchmark",
+   "date": "2026-12-30",
+   "status": "REPRODUCIBLE",
+   "result": "Not shown: -0.106 (-0.226 to +0.044, minus is better), even when told the kind for free. Organising several methods was not shown to beat the right single one. Exploratory.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Looked at afterwards, on rows already used for other tests.",
+    "The choice was told the kind of problem for free.",
+    "One form of problem, classical search methods only.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "No comparison in this look showed a gain.",
+    "Our first version called one row shown because it treated the choice as given; that was wrong."
+   ],
+   "related": [
+    "coordination-and-memory-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "arrangement-per-kind",
+     "category": "benchmark",
+     "question": "Does the best arrangement per kind beat one good method for all?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.106 (-0.226 to +0.044), minus is better",
+     "file": "arrangements.csv",
+     "exploratory": true
+    },
+    {
+     "id": "organisation-against-single",
+     "category": "benchmark",
+     "question": "Do organisations of several methods beat the right single method per kind?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.059 (-0.089 to +0.212), minus is better",
+     "file": "arrangements.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "cacecc3b6bb36a1e9cf08afd6d032247ef50a24f9ba0c2050a732a419835e343",
    "outside_replications": 0
   },
   {

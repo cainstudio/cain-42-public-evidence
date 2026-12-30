@@ -1,0 +1,7 @@
+any arrangement per kind, against tabu        -0.106   99% -0.226 to +0.044   95% -0.196 to +0.011
+right single method per kind, against tabu    -0.079   99% -0.199 to +0.025   95% -0.171 to +0.003
+any arrangement, against right single         -0.027   99% -0.130 to +0.114   95% -0.104 to +0.082
+organisations only, against right single      +0.059   99% -0.089 to +0.212   95% -0.048 to +0.181
+coordinator, against right single             +0.039   99% -0.079 to +0.164   95% -0.049 to +0.139
+coordinator with feedback, against without    -0.015   99% -0.044 to +0.014   (no choice involved, normal interval)
+best arrangement on these rows, by kind: heavy: alone annealing, picture: plan, rules: alone annealing, choice: coordinator, no feedback, two sides: alone tabu, small cut: coordinator, colours: alone tabu, blocks: alone tabu

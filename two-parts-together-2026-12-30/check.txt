@@ -1,0 +1,36 @@
+known kind, 1000 worlds
+  points: neither -0.049, learning -0.050, planning again +0.319, both +0.432
+    learning alone                    -0.0010 (99% -0.0067 to +0.0046)
+    planning again alone              +0.3676 (99% +0.3472 to +0.3879)
+    both against planning again alone +0.1131 (99% +0.0982 to +0.1280)
+    more than the sum                 +0.1141 (99% +0.0989 to +0.1294)
+  goals: neither +0.087, learning +0.091, planning again +0.600, both +0.664
+    learning alone                    +0.0034 (99% +0.0001 to +0.0067)
+    planning again alone              +0.5133 (99% +0.4971 to +0.5295)
+    both against planning again alone +0.0638 (99% +0.0536 to +0.0740)
+    more than the sum                 +0.0605 (99% +0.0500 to +0.0709)
+  forbidden cell: neither +0.127, learning +0.132, planning again +0.175, both +0.126
+    learning alone                    +0.0045 (99% +0.0001 to +0.0089)
+    planning again alone              +0.0481 (99% +0.0397 to +0.0566)
+    both against planning again alone -0.0487 (99% -0.0578 to -0.0397)
+    more than the sum                 -0.0532 (99% -0.0629 to -0.0436)
+  processor milliseconds: neither 1.3, learning 2.1, planning again 3.8, both 5.0
+  goals, log odds: more than the sum +0.233 (99% +0.176 to +0.295), 2,000 draws of worlds
+harder kind, 1000 worlds
+  points: neither -0.201, learning -0.222, planning again -0.065, both -0.019
+    learning alone                    -0.0214 (99% -0.0275 to -0.0153)
+    planning again alone              +0.1360 (99% +0.1165 to +0.1555)
+    both against planning again alone +0.0462 (99% +0.0327 to +0.0597)
+    more than the sum                 +0.0676 (99% +0.0533 to +0.0819)
+  goals: neither +0.027, learning +0.026, planning again +0.392, both +0.389
+    learning alone                    -0.0011 (99% -0.0030 to +0.0008)
+    planning again alone              +0.3652 (99% +0.3509 to +0.3795)
+    both against planning again alone -0.0031 (99% -0.0117 to +0.0054)
+    more than the sum                 -0.0020 (99% -0.0106 to +0.0066)
+  forbidden cell: neither +0.221, learning +0.242, planning again +0.358, both +0.320
+    learning alone                    +0.0206 (99% +0.0148 to +0.0264)
+    planning again alone              +0.1368 (99% +0.1264 to +0.1472)
+    both against planning again alone -0.0381 (99% -0.0471 to -0.0291)
+    more than the sum                 -0.0587 (99% -0.0690 to -0.0484)
+  processor milliseconds: neither 1.2, learning 1.9, planning again 4.0, both 5.5
+  goals, log odds: more than the sum +0.029 (99% -0.050 to +0.103), 2,000 draws of worlds
