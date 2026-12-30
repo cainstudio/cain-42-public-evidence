@@ -12,6 +12,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [Can an agent learn to refuse when conditions are really new?](refusing-in-new-conditions-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No: -0.003 points per picture (-0.013 to +0.008). An agent told the condition would gain +0.211. Exploratory. |
 | [Is sharing still worth it when one member lies?](one-liar-in-a-team-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In the known kind of world one liar turned the gain of sharing into a loss (-0.030) for a team that believes all; a team that checks who said it kept a small gain (+0.015). In the harder kind the harm did not show. Exploratory, one kind of lie. |
 | [What happens when a mission gets longer?](longer-missions-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | From 4 to 8 steps the missions finished without a person fell by 14.5 points (check first, with key) and 12.6 (repeat only if safe). With the same number of faults at every length, the reason was one fixed rule: a step that nobody can check always ends in a question. Exploratory, simulated, faults chosen by us. |
+| [Joining sound, pictures, a table, a chart and notes: what does each added step bring?](joining-sources-made-up-scenes-2026-12-30) | 2026-12-30 | benchmark | REPRODUCIBLE | Looking up weak traces again: useful, +1.92 points per scene (1.58 to 2.25). Correcting the clock and naming contradictions: useful only where sources contradict each other, slightly worse elsewhere. Self-found settings: no useful gain, also not against random search. |
 | [Does a program get better at getting better when it inherits its own way of improving?](inherited-improver-settings-2026-12-30) | 2026-12-30 | negative | REPRODUCIBLE | Neither shown. Inheriting the improver's settings -0.003 (-0.012 to +0.006); five generations against one long search +0.002 (-0.007 to +0.012), in a world with little room. Inheriting the agent beat starting anew, +0.021 (+0.008 to +0.033), with 1.7 times the processor time. Planned, internal. |
 | [How many improvements did one line of generations ever make?](improvements-per-line-2026-12-30) | 2026-12-30 | benchmark, exploratory | REPRODUCIBLE | No. In 396 lines of 6 or 8 generations no line improved more than three times; 267 improved once. No line ended below its start. How much room the tasks had is not known. Exploratory. |
 | [Forecasts: passing on which methods work brings no useful gain over a simple mixture](forecast-mixtures-2026-12-30) | 2026-12-30 | negative, exploratory | REPRODUCIBLE | No useful gain: about 4% better than the median of all methods, but -0.8, +0.5 and +0.3% against three simple mixtures (minus is better). Old public data, seven sets, exploratory. |
@@ -84,6 +85,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Do longer missions need a person more often? | verification, exploratory | **SUPPORTED** | -14.5 points finished alone (-17.1 to -11.9) from 4 to 8 steps | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | Does length cost anything where every step can be checked? | verification, exploratory | **NOT SHOWN** | +0.5 points (-0.9 to +2.0), same number of faults at every length | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
 | How many questions would believing an ok spare? | verification, exploratory | **DESCRIPTIVE** | up to 4,239 of 5,220, wrong in 194 | [missions-by-length.csv](longer-missions-2026-12-30/missions-by-length.csv) |
+| Is correcting the clock and naming contradictions useful in general, against a textbook way of joining? | benchmark | **NOT SHOWN** | useful only where sources contradict each other: +0.74 on average (0.47 to 1.01), but -0.15 in all other scenes | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Is correcting the clock and naming contradictions useful in general, against the stage before? | benchmark | **NOT SHOWN** | useful only where sources contradict each other: +0.75 on average (0.48 to 1.02), but -0.15 in all other scenes | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Is looking up weak traces again useful? | benchmark | **SUPPORTED** | +1.92 points per scene (1.58 to 2.25), second count +1.96 | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Are settings found by the program's own search useful? | benchmark | **NOT SHOWN** | +0.31 (0.19 to 0.42), below the 0.5 called useful | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
+| Are they usefully better than random search? | benchmark | **NOT SHOWN** | +0.21 (0.10 to 0.31), below the 0.5 called useful | [answers.jsonl.gz](joining-sources-made-up-scenes-2026-12-30/raw/answers.jsonl.gz) |
 | Do five generations beat one long search with the same limit of runs? | benchmark | **NOT SHOWN** | +0.002 (-0.007 to +0.012) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Does inheriting the agent beat starting anew in each generation? | benchmark | **SUPPORTED** | +0.021 (+0.008 to +0.033); 1.7 times the processor time | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
 | Does inheriting the improver's settings help (second order)? | benchmark | **NOT SHOWN** | -0.003 (-0.012 to +0.006) | [rows.txt.gz](inherited-improver-settings-2026-12-30/rows.txt.gz) |
@@ -318,13 +324,13 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 31 |
 | DESCRIPTIVE | 19 |
 | INVALID | 2 |
-| NOT SHOWN | 87 |
-| SUPPORTED | 106 |
+| NOT SHOWN | 91 |
+| SUPPORTED | 107 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 20 |
+| benchmark | 25 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -340,12 +346,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|
 | LOCALLY_TESTED | 3 |
 | PARTIAL | 4 |
-| REPRODUCIBLE | 51 |
+| REPRODUCIBLE | 52 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 5 |
+| benchmark | 6 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
