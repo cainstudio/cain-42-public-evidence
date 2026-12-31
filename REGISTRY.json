@@ -2,6 +2,85 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "transfer-and-causes-2026-12-31",
+   "id": "transfer-and-causes-2026-12-31",
+   "initiative": "Directive 229 (generalisation and transfer), first measurements",
+   "title": "What carries over to a new problem, and when old assumptions break: first measurements",
+   "category": "transfer",
+   "date": "2026-12-31",
+   "status": "LOCALLY_TESTED",
+   "result": "Carrying a solver over to an unlike problem mostly hurt (10 of 12 pairs). Simple rules and a fair textbook learner leave little room. Broken assumptions raised the error from 0.016 to 0.137 and 0.161 and were often not noticed. No self-improving system was run.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Exploratory, no plan fixed beforehand.",
+    "Small made-up worlds.",
+    "No self-improving system was run; this is no evidence of recursive self-improvement.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Carrying a solver over to an unlike problem mostly hurt.",
+    "Trying each option briefly is nearly as good as knowing the best one.",
+    "Most of the apparent room above a textbook learner came from our own coarse grid."
+   ],
+   "related": [
+    "improver-of-improvers-pilot-2026-12-31",
+    "textbook-is-enough-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "transfer-unlike-families",
+     "category": "transfer",
+     "question": "Does a solver tuned on one kind of problem help on an unlike one?",
+     "outcome": "DESCRIPTIVE",
+     "result": "below the start rule in 10 of 12 pairs; best pair +0.269",
+     "file": "transfer.txt",
+     "exploratory": true
+    },
+    {
+     "id": "combine-two-foreign-solvers",
+     "category": "transfer",
+     "question": "Do two foreign solvers combined beat one?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0365 (+0.0234 to +0.0497), 13 of 13 rounds",
+     "file": "combinations.txt",
+     "exploratory": true
+    },
+    {
+     "id": "lookalike-carried-over",
+     "category": "transfer",
+     "question": "Does trusting a lookalike cause do harm?",
+     "outcome": "SUPPORTED",
+     "result": "42.8 percent right against 61.2 with nothing carried over, 20 samples",
+     "file": "same-cause-or-lookalike.txt",
+     "exploratory": true
+    },
+    {
+     "id": "room-above-textbook-learner",
+     "category": "benchmark",
+     "question": "How much room does a fair textbook learner leave when rules are hidden?",
+     "outcome": "DESCRIPTIVE",
+     "result": "error 0.0242 against 0.0152 for the limit; 0.0089 left",
+     "file": "hidden-rules-fine.txt",
+     "exploratory": true
+    },
+    {
+     "id": "noticing-broken-assumptions",
+     "category": "verification",
+     "question": "Does a simple monitor notice broken assumptions?",
+     "outcome": "DESCRIPTIVE",
+     "result": "30 and 65 percent after 20 samples, 48 and 88 percent after 40, at 5 percent false alarms",
+     "file": "broken-assumptions.txt",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "31ad2822a12ee7cf219a1d805165d1da8cc2e4de5623d45381921722b814ce0c",
+   "outside_replications": 0
+  },
+  {
    "folder": "improver-of-improvers-pilot-2026-12-31",
    "id": "improver-of-improvers-pilot-2026-12-31",
    "initiative": "Directives 203 to 225 (second-order programme), pilot",

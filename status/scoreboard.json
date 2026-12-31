@@ -579,6 +579,33 @@
    "all_rows_of_category": "transfer",
    "evidence": [
     {
+     "question": "Does a solver tuned on one kind of problem help on an unlike one?",
+     "outcome": "DESCRIPTIVE",
+     "result": "below the start rule in 10 of 12 pairs; best pair +0.269",
+     "size": "12 pairs, 8 rounds",
+     "exploratory": true,
+     "package": "transfer-and-causes-2026-12-31",
+     "note": null
+    },
+    {
+     "question": "Do two foreign solvers combined beat one?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0365 (+0.0234 to +0.0497), 13 of 13 rounds",
+     "size": "13 rounds",
+     "exploratory": true,
+     "package": "transfer-and-causes-2026-12-31",
+     "note": null
+    },
+    {
+     "question": "Does trusting a lookalike cause do harm?",
+     "outcome": "SUPPORTED",
+     "result": "42.8 percent right against 61.2 with nothing carried over, 20 samples",
+     "size": "2,000 worlds",
+     "exploratory": true,
+     "package": "transfer-and-causes-2026-12-31",
+     "note": null
+    },
+    {
      "question": "Does the last improver beat the first on two new kinds of problems, with the same knowledge?",
      "outcome": "NOT_SHOWN",
      "result": "-0.0002 (-0.0038 to +0.0033)",

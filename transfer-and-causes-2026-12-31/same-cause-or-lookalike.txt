@@ -1,0 +1,9 @@
+right network found, percent, 2000 worlds; largest standard error 1.1
+                                             10 samples    20    40    80
+nothing carried over: only watching            11.4   26.4   49.4   68.4
+nothing carried over: random experiments       14.5   34.1   60.2   79.4
+nothing carried over: most informative         33.9   61.2   85.6   95.9
+SAME cause carried over, blind trust          100.0  100.0  100.0  100.0
+SAME cause carried over, half trust            99.4   99.8  100.0  100.0
+LOOKALIKE carried over, blind trust             3.1   42.8   80.6   93.7
+LOOKALIKE carried over, half trust             28.2   59.9   85.0   95.4

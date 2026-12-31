@@ -1,0 +1,47 @@
+TRANSFER: solver tuned on one family, used on another; gain over the start rule, mean (standard error), 8 rounds
+used on ROUTE: tuned on ROUTE +0.0283 (0.0021), COVER -0.0068 (0.0061), MACHINES -0.0086 (0.0044), SITES -0.1030 (0.0502), ALL FOUR +0.0142 (0.0017)
+used on COVER: tuned on ROUTE +0.1403 (0.0542), COVER +0.3496 (0.0020), MACHINES +0.2692 (0.0181), SITES -0.0724 (0.0226), ALL FOUR +0.3407 (0.0018)
+used on MACHINES: tuned on ROUTE -0.0291 (0.0450), COVER -0.0415 (0.0692), MACHINES +0.1408 (0.0044), SITES -0.0433 (0.0361), ALL FOUR +0.1376 (0.0042)
+used on SITES: tuned on ROUTE -0.0829 (0.0611), COVER -0.1098 (0.0358), MACHINES -0.0028 (0.0109), SITES +0.0363 (0.0015), ALL FOUR +0.0190 (0.0038)
+pairs of different families below the start rule: 10 of 12
+COMBINING AND TRYING: mean over four families, 95% interval
+two foreign solvers combined against one: +0.0365 (+0.0234 to +0.0497), better in 13 of 13 rounds
+best of eight options minus the one chosen after 16 runs: +0.0146 (+0.0103 to +0.0189), better in 13 of 13 rounds
+best of eight options minus the one chosen after 64 runs: +0.0063 (+0.0050 to +0.0076), better in 13 of 13 rounds
+best of eight options minus the one chosen after 256 runs: +0.0034 (+0.0025 to +0.0044), better in 13 of 13 rounds
+head start from transfer after 2,560 runs: +0.0059 (+0.0022 to +0.0096), better in 11 of 13 rounds
+HIDDEN RULES hidden-rules-40.txt: 63 worlds, 12 tasks each
+true rules known, best experiments: network right 75.1% (2.4), error 0.0155 (0.0017)
+true rules known, random experiments: network right 48.8% (2.7), error 0.0359 (0.0020)
+all ways of acting equally likely: network right 64.3% (2.5), error 0.0886 (0.0043)
+causes add up: network right 51.6% (3.2), error 0.1023 (0.0051)
+learns the rules, 36 settings: network right 66.5% (2.9), error 0.0464 (0.0023)
+room left above 'learns the rules, 36 settings': 0.0310 (0.0021)
+HIDDEN RULES hidden-rules-120.txt: 24 worlds, 12 tasks each
+true rules known, best experiments: network right 94.8% (2.2), error 0.0017 (0.0007)
+true rules known, random experiments: network right 83.7% (3.7), error 0.0065 (0.0014)
+all ways of acting equally likely: network right 91.0% (2.2), error 0.0884 (0.0093)
+causes add up: network right 78.5% (5.7), error 0.0975 (0.0116)
+learns the rules, 36 settings: network right 92.0% (1.9), error 0.0310 (0.0029)
+room left above 'learns the rules, 36 settings': 0.0292 (0.0031)
+HIDDEN RULES hidden-rules-fine.txt: 39 worlds, 12 tasks each
+true rules known, best experiments: network right 69.2% (4.0), error 0.0152 (0.0023)
+true rules known, random experiments: network right 52.8% (3.5), error 0.0325 (0.0024)
+all ways of acting equally likely: network right 65.8% (3.7), error 0.0917 (0.0065)
+causes add up: network right 45.9% (4.1), error 0.1067 (0.0064)
+learns the rules, 36 settings: network right 68.6% (3.4), error 0.0490 (0.0033)
+learns the rules, fine-grained: network right 68.6% (3.2), error 0.0242 (0.0022)
+room left above 'learns the rules, fine-grained': 0.0089 (0.0010)
+BROKEN ASSUMPTIONS: 2027 tasks of each kind; monitor set to 5% false alarms
+assumptions hold: error 0.0159 (0.0005), noticed after 20 samples 5%, after 40 5%
+hidden common cause: error 0.1374 (0.0009), noticed after 20 samples 30%, after 40 48%
+strengths changed: error 0.1609 (0.0012), noticed after 20 samples 65%, after 40 88%
+right network found, percent, 2000 worlds; largest standard error 1.1
+                                             10 samples    20    40    80
+nothing carried over: only watching            11.4   26.4   49.4   68.4
+nothing carried over: random experiments       14.5   34.1   60.2   79.4
+nothing carried over: most informative         33.9   61.2   85.6   95.9
+SAME cause carried over, blind trust          100.0  100.0  100.0  100.0
+SAME cause carried over, half trust            99.4   99.8  100.0  100.0
+LOOKALIKE carried over, blind trust             3.1   42.8   80.6   93.7
+LOOKALIKE carried over, half trust             28.2   59.9   85.0   95.4
