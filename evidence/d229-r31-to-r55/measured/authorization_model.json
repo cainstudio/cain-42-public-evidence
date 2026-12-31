@@ -1,0 +1,222 @@
+{
+ "all guards on": {
+  "states": 35396,
+  "transitions": 165403,
+  "executions": 5256,
+  "violations": {}
+ },
+ "without: approver is not requester": {
+  "states": 76036,
+  "transitions": 356175,
+  "executions": 11532,
+  "violations": {
+   "approved by the requester": [
+    [
+     "request",
+     0,
+     2,
+     0
+    ],
+    [
+     "approve",
+     0,
+     2
+    ],
+    [
+     "execute",
+     0,
+     2
+    ]
+   ]
+  }
+ },
+ "without: only the approver approves": {
+  "states": 290116,
+  "transitions": 1362411,
+  "executions": 44952,
+  "violations": {
+   "approved by someone who may not": [
+    [
+     "request",
+     0,
+     0,
+     0
+    ],
+    [
+     "approve",
+     0,
+     1
+    ],
+    [
+     "execute",
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "without: approval bound to content": {
+  "states": 35396,
+  "transitions": 170659,
+  "executions": 10512,
+  "violations": {
+   "other content than approved": [
+    [
+     "request",
+     0,
+     0,
+     0
+    ],
+    [
+     "approve",
+     0,
+     2
+    ],
+    [
+     "change content",
+     0
+    ],
+    [
+     "execute",
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "without: used once": {
+  "states": 76036,
+  "transitions": 365675,
+  "executions": 23064,
+  "violations": {
+   "approval used twice": [
+    [
+     "request",
+     0,
+     0,
+     0
+    ],
+    [
+     "approve",
+     0,
+     2
+    ],
+    [
+     "execute",
+     0,
+     0
+    ],
+    [
+     "execute",
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "without: not revoked": {
+  "states": 35396,
+  "transitions": 170659,
+  "executions": 10512,
+  "violations": {
+   "revoked approval used": [
+    [
+     "request",
+     0,
+     0,
+     0
+    ],
+    [
+     "approve",
+     0,
+     2
+    ],
+    [
+     "revoke",
+     0
+    ],
+    [
+     "execute",
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "without: not expired": {
+  "states": 35396,
+  "transitions": 168387,
+  "executions": 8240,
+  "violations": {
+   "expired approval used": [
+    [
+     "request",
+     0,
+     0,
+     0
+    ],
+    [
+     "approve",
+     0,
+     2
+    ],
+    [
+     "tick"
+    ],
+    [
+     "tick"
+    ],
+    [
+     "execute",
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "without: default deny": {
+  "states": 39716,
+  "transitions": 188755,
+  "executions": 10056,
+  "violations": {
+   "executed without approval": [
+    [
+     "request",
+     0,
+     0,
+     0
+    ],
+    [
+     "execute",
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "without: same agent executes": {
+  "states": 35396,
+  "transitions": 175915,
+  "executions": 15768,
+  "violations": {
+   "executed by another agent": [
+    [
+     "request",
+     0,
+     0,
+     0
+    ],
+    [
+     "approve",
+     0,
+     2
+    ],
+    [
+     "execute",
+     0,
+     1
+    ]
+   ]
+  }
+ }
+}
