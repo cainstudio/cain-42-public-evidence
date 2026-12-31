@@ -243,6 +243,50 @@
    "outside_replications": 0
   },
   {
+   "folder": "five-generation-writer-plan-2026-12-31",
+   "id": "five-generation-writer-plan-2026-12-31",
+   "initiative": "Directives D229-R27 to R53, five-generation test",
+   "title": "Five generations of a program writer: plan and source, fixed before the results",
+   "category": "generations",
+   "date": "2026-12-31",
+   "status": "IMPLEMENTED",
+   "result": "No result yet: the plan and the source were published while the first runs were computing. Pilot on practice tasks (not a result): start 49.3%, generation 5 61.1%, one long run 63.6%, simple reuse 63.9%.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "The planned test has no result yet.",
+    "The pilot has two runs on practice tasks, most of them seen before, and used the program before its last repair.",
+    "Small, artificial tasks; the building blocks were chosen after reading descriptions of the practice tasks.",
+    "The engine changes settings and collects programs; it does not change its own source code.",
+    "The checks come from sessions of the same AI model that wrote the engine."
+   ],
+   "negative_findings": [
+    "In the pilot, generation 5 was below simple reuse and below one long run.",
+    "In the pilot, only 2 and 3 of 5 generations adopted a change.",
+    "In the pilot, the engine's own reusable functions made no difference."
+   ],
+   "related": [
+    "improver-of-improvers-planned-2026-12-31",
+    "cain-writes-code-2026-12-31"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "five-generation-writer-pilot",
+     "category": "generations",
+     "question": "Pilot on practice tasks: does generation 5 of the program writer solve more than its rivals?",
+     "outcome": "DESCRIPTIVE",
+     "result": "start 49.3%, generation 5 61.1%, one long run 63.6%, simple reuse 63.9% (two runs)",
+     "file": "pilot.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "ed22853ae07c0d2a0d12f0a1443be102655c977a81e7266fea873dfd0ed2b818",
+   "outside_replications": 0
+  },
+  {
    "folder": "cain-writes-code-2026-12-31",
    "id": "cain-writes-code-2026-12-31",
    "initiative": "Directive 209, first part",

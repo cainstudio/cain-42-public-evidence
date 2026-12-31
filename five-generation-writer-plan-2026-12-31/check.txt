@@ -1,0 +1,25 @@
+13 files are exactly as frozen; not in this folder: run_main.sh, engine/try.py, engine/writer, data/hidden.jsonl, data/delayed.jsonl
+pilot, two runs, 140 practice tasks, share solved (NOT a result):
+  G0                                 49.3%
+  G1                                 57.9%
+  G2                                 59.3%
+  G3                                 59.3%
+  G4                                 61.1%
+  G5                                 61.1%
+  one long run                       63.6%
+  fixed reuse                        63.9%
+  fixed reuse, nothing else          55.0%
+  set by hand                        62.5%
+  G0, 5 times the steps              59.3%
+  G1 settings, G5 experience         57.9%
+  G5 settings, first experience      59.6%
+  G5 settings, no experience         57.9%
+  G5 without decomposition           57.5%
+  G5 without own functions           61.1%
+  G5 with random own functions       61.1%
+  G5 without learned prices          57.9%
+  G5 without own tests               61.1%
+  G5 without task features           60.7%
+  G5 without second engine           61.1%
+  made by fresh improver             57.9%
+  made by improver of G5             57.9%

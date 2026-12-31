@@ -7,6 +7,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [What carries over to a new problem, and when old assumptions break: first measurements](transfer-and-causes-2026-12-31) | 2026-12-31 | transfer, exploratory | LOCALLY TESTED | Carrying a solver over to an unlike problem mostly hurt (10 of 12 pairs). Simple rules and a fair textbook learner leave little room. Broken assumptions raised the error from 0.016 to 0.137 and 0.161 and were often not noticed. No self-improving system was run. |
 | [Does an improver get better at improving? The planned test with 60 lineages](improver-of-improvers-planned-2026-12-31) | 2026-12-31 | second order | LOCALLY TESTED | Not shown. Last against first improver +0.0026 (+0.0004 to +0.0048) with median 0; against fixed reuse +0.0002 (-0.0001 to +0.0005); both were needed. Stored knowledge beat none by +0.0435 in 60 of 60 lineages. Planned, internal. |
 | [Five generations of an improver that improves itself: pilot](improver-of-improvers-pilot-2026-12-31) | 2026-12-31 | second order, exploratory | LOCALLY TESTED | Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal. |
+| [Five generations of a program writer: plan and source, fixed before the results](five-generation-writer-plan-2026-12-31) | 2026-12-31 | generations, exploratory | IMPLEMENTED | No result yet: the plan and the source were published while the first runs were computing. Pilot on practice tasks (not a result): start 49.3%, generation 5 61.1%, one long run 63.6%, simple reuse 63.9%. |
 | [CAIN-42 writes its own Python functions, and its own code helps it write more](cain-writes-code-2026-12-31) | 2026-12-31 | evolution, exploratory | LOCALLY TESTED | +6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89). Generations 2 and 3 added nothing. Short list functions; the practice tasks were chosen by an AI model as useful steps. |
 | [Which parts of our research earned their place?](which-parts-earned-their-place-2026-12-30) | 2026-12-30 | census, exploratory | REPRODUCIBLE | 6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known. |
 | [When does agreement mislead?](when-agreement-misleads-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory. |
@@ -102,6 +103,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the last improver beat the first on two new kinds of problems, with the same knowledge? | transfer, exploratory | **NOT SHOWN** | -0.0002 (-0.0038 to +0.0033) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Do changes chosen from experience beat blind ones, each system with its own knowledge? | second order, exploratory | **NOT SHOWN** | +0.0010 (-0.0006 to +0.0027) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Does more knowledge about changing improvers make better improvers? | second order, exploratory | **NOT SHOWN** | +0.0000 (-0.0011 to +0.0012) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
+| Pilot on practice tasks: does generation 5 of the program writer solve more than its rivals? | generations, exploratory | **DESCRIPTIVE** | start 49.3%, generation 5 61.1%, one long run 63.6%, simple reuse 63.9% (two runs) | [pilot.csv](five-generation-writer-plan-2026-12-31/pilot.csv) |
 | Does code that CAIN-42 wrote earlier help it to write new Python functions? | evolution, exploratory | **SUPPORTED** | +6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89) | [results.jsonl](cain-writes-code-2026-12-31/results.jsonl) |
 | Do the second and third generation of its own functions add anything? | generations, exploratory | **NOT SHOWN** | +0.00 tasks each | [results.jsonl](cain-writes-code-2026-12-31/results.jsonl) |
 | How many of 25 parts won a planned test and lost none? | census, exploratory | **DESCRIPTIVE** | 6 earned, 9 mixed, 10 not earned | [tests.csv](which-parts-earned-their-place-2026-12-30/tests.csv) |
@@ -415,7 +417,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 39 |
-| DESCRIPTIVE | 30 |
+| DESCRIPTIVE | 31 |
 | INVALID | 2 |
 | NOT SHOWN | 113 |
 | SUPPORTED | 140 |
@@ -428,7 +430,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | closed loop | 19 |
 | evolution | 40 |
 | first order | 63 |
-| generations | 17 |
+| generations | 18 |
 | governance | 3 |
 | negative | 45 |
 | second order | 30 |
@@ -437,6 +439,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Status | Packages |
 |---|---|
+| IMPLEMENTED | 1 |
 | LOCALLY_TESTED | 8 |
 | PARTIAL | 4 |
 | REPRODUCIBLE | 66 |
@@ -449,7 +452,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | closed_loop | 3 |
 | evolution | 5 |
 | first_order | 9 |
-| generations | 2 |
+| generations | 3 |
 | governance | 2 |
 | negative | 20 |
 | second_order | 8 |

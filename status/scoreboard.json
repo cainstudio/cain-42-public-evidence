@@ -125,6 +125,15 @@
      "note": null
     },
     {
+     "question": "Pilot on practice tasks: does generation 5 of the program writer solve more than its rivals?",
+     "outcome": "DESCRIPTIVE",
+     "result": "start 49.3%, generation 5 61.1%, one long run 63.6%, simple reuse 63.9% (two runs)",
+     "size": "2 runs, 140 practice tasks",
+     "exploratory": true,
+     "package": "five-generation-writer-plan-2026-12-31",
+     "note": null
+    },
+    {
      "question": "Do the second and third generation of its own functions add anything?",
      "outcome": "NOT_SHOWN",
      "result": "+0.00 tasks each",

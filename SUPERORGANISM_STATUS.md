@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Does an improver get better at improving? The planned test with 60 lineages](improver-of-improvers-planned-2026-12-31) |
-| Its result | Not shown. Last against first improver +0.0026 (+0.0004 to +0.0048) with median 0; against fixed reuse +0.0002 (-0.0001 to +0.0005); both were needed. Stored knowledge beat none by +0.0435 in 60 of 60 lineages. Planned, internal. |
+| Newest experiment | [Five generations of a program writer: plan and source, fixed before the results](five-generation-writer-plan-2026-12-31) |
+| Its result | No result yet: the plan and the source were published while the first runs were computing. Pilot on practice tasks (not a result): start 49.3%, generation 5 61.1%, one long run 63.6%, simple reuse 63.9%. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -69,6 +69,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - No gain on new kinds of problems was shown. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
 - Changes chosen from experience were not shown better than blind ones when each system used its own knowledge. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
 - Remembering failures brought nothing. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
+- In the pilot, generation 5 was below simple reuse and below one long run. ([five-generation-writer-plan-2026-12-31](five-generation-writer-plan-2026-12-31))
+- In the pilot, only 2 and 3 of 5 generations adopted a change. ([five-generation-writer-plan-2026-12-31](five-generation-writer-plan-2026-12-31))
+- In the pilot, the engine's own reusable functions made no difference. ([five-generation-writer-plan-2026-12-31](five-generation-writer-plan-2026-12-31))
 - Generations 2 and 3 added nothing. ([cain-writes-code-2026-12-31](cain-writes-code-2026-12-31))
 - Seven of 12 harder tasks were never solved. ([cain-writes-code-2026-12-31](cain-writes-code-2026-12-31))
 - Two tasks were solved in 6 of 8 repeats without own functions and in none with them. ([cain-writes-code-2026-12-31](cain-writes-code-2026-12-31))

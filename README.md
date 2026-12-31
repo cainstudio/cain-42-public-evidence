@@ -14,7 +14,7 @@
 **Our goal: to lead recursive self-improvement in 2027, and to prove it in the open. Equal compute, fresh tasks, every failure published.** This is a goal, not a result; the status below says what is shown so far.
 
 CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks. In one small test its search also improved its own improvement process, by one step; lasting self-improvement has not been shown.
-This repository holds results that anyone can check, failures included. The engine source code is private and is not here.
+This repository holds results that anyone can check, failures included. The source code of the main engines is private and is not here; that of the [new program writer](five-generation-writer-plan-2026-12-31) is.
 
 **Status:** **AUDIT: [PASSED, Scan 23, 7 of 7](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-23-30-december-2026)** (30 December 2026, public-evidence scope, commissioned). recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. [Signed checks on record](#find-it): 3. Outside reproduction: Class D on record (KSR-81R, an older engine; signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared, raw output not public). Class E, independent scientific replication: open.
 
@@ -45,6 +45,11 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **It held when we repeated it on 31 December with new examples:** +0.1467 (0.1274 to 0.1659), again better in 30 of 30 runs. Both tests are internal; nobody outside has repeated them.
 - **Read this with it:** these are our own problems, and their 40 types were known during development. The opponent is one fixed procedure designed by a person, not people in a contest. An AI model, Claude, designed the earlier version that Stream V2 was built on.
 - **The self-improving version did not beat the human design:** -0.0217 (-0.0676 to +0.0242) in a second test.
+
+## Running now: five generations of a program writer
+**No result yet. The plan and the engine's source code are public before the results,** so anyone can see that nothing was changed afterwards. [Plan, source and pilot](five-generation-writer-plan-2026-12-31), 31 December 2026.
+- **The question:** does CAIN-42 get better over five generations at writing programs for tasks it has never seen, and does its way of improving get better too? 12 runs, 158 unseen tasks, four rivals with equal steps per task.
+- **What we expect:** better than the start version, but not better than simply reusing earlier programs. In a pilot on practice tasks the start version solved 49.3%, generation 5 61.1% and simple reuse 63.9%.
 
 ## New on 31 December 2026: CAIN-42 writes its own code
 **CAIN-42 writes working Python functions from eight examples each, without a language model, and the functions it wrote earlier help it write more.** With them it solved 21.6 of 34 new tasks, without them 15.2: +6.38 (95% interval 5.04 to 7.71), better in 8 of 8 repeats. Even five times the budget without them did not catch up. [All its code, results and checking program](cain-writes-code-2026-12-31).
