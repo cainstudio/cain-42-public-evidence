@@ -31,7 +31,8 @@ This repository holds results that anyone can check, failures included. The engi
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
 ## CAIN-42 beat a human-designed improvement procedure
-**CAIN-42 solved 97.9% of the problems and the human-designed procedure 82.9%, with 32.7% less computing. It was better in 30 of 30 runs:** +0.1500 (95% interval 0.1307 to 0.1693). [Raw runs and checking program](human-design-beaten-2026-12-11), 11 December 2026, internal, not repeated outside.
+**CAIN-42 solved 97.9% of the problems and the human-designed procedure 82.9%, with 32.7% less computing. It was better in 30 of 30 runs:** +0.1500 (95% interval 0.1307 to 0.1693). [Raw runs and checking program](human-design-beaten-2026-12-11), 11 December 2026.
+- **It held when we repeated it on 31 December with new examples:** +0.1467 (0.1274 to 0.1659), again better in 30 of 30 runs. Both tests are internal; nobody outside has repeated them.
 - **Read this with it:** these are our own problems, and their 40 types were known during development. The opponent is one fixed procedure designed by a person, not people in a contest. An AI model, Claude, designed the earlier version that Stream V2 was built on.
 - **The self-improving version did not beat the human design:** -0.0217 (-0.0676 to +0.0242) in a second test.
 

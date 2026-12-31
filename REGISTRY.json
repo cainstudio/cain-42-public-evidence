@@ -5385,7 +5385,7 @@
    "category": "benchmark",
    "date": "2026-12-11",
    "status": "LOCALLY_TESTED",
-   "result": "Yes: 97.9% against 82.9% solved, +0.1500 (+0.1307 to +0.1693), better in 30 of 30 runs, with 32.7% fewer operations. Our own problems, whose 40 types were known during development. The self-improving version did not beat the human design.",
+   "result": "Yes: 97.9% against 82.9% solved, +0.1500 (+0.1307 to +0.1693), better in 30 of 30 runs, with 32.7% fewer operations. Repeated on 31 December with new examples: +0.1467 (+0.1274 to +0.1659), 30 of 30. Our own problems, whose 40 types were known during development. The self-improving version did not beat the human design.",
    "source_revision": null,
    "reproduce": [
     "python3 -I check.py"
@@ -5432,9 +5432,18 @@
      "result": "+0.0967 (+0.0852 to +0.1082)",
      "file": "runs.csv",
      "exploratory": true
+    },
+    {
+     "id": "human-design-repeat",
+     "category": "benchmark",
+     "question": "Does the lead over the human-designed procedure hold with new examples?",
+     "outcome": "SUPPORTED",
+     "result": "+0.1467 (+0.1274 to +0.1659), better in 30 of 30 runs",
+     "file": "repeat-2026-12-31.csv",
+     "exploratory": true
     }
    ],
-   "manifest_sha256": "21a93f0a2fb80646560b8d2273ba2d7bb34cbab42ff7e687dad311ef354f6fff",
+   "manifest_sha256": "1da207a8d63722f4612352e35f99ab7b7fd3e6f098a3e53cb360a7cb25ef84d4",
    "outside_replications": 0
   }
  ]

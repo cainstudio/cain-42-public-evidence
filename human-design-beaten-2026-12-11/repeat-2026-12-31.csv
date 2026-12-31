@@ -1,0 +1,121 @@
+version,seed,solved,solved_unfamiliar_kind,operations,false_positives,set
+CAIN-42 Stream V2,766723,1.0,0.9,12317,0,december examples
+human design,766723,0.8333333333333334,0.8,21385,0,december examples
+CAIN-42 Stream V2,763199,1.0,0.9,13094,0,december examples
+human design,763199,0.8666666666666667,0.8,17974,0,december examples
+CAIN-42 Stream V2,759607,1.0,0.8,13900,0,december examples
+human design,759607,0.8333333333333334,0.7,27387,0,december examples
+CAIN-42 Stream V2,783382,1.0,0.9,11799,0,december examples
+human design,783382,0.8666666666666667,0.6,23847,0,december examples
+CAIN-42 Stream V2,738433,1.0,0.9,13791,0,december examples
+human design,738433,0.7666666666666667,0.8,25876,0,december examples
+CAIN-42 Stream V2,737446,1.0,0.9,13933,0,december examples
+human design,737446,0.9,0.7,22309,0,december examples
+CAIN-42 Stream V2,773848,1.0,1.0,13862,0,december examples
+human design,773848,0.8333333333333334,0.7,20684,0,december examples
+CAIN-42 Stream V2,791968,1.0,0.9,14135,0,december examples
+human design,791968,0.8,0.8,23130,0,december examples
+CAIN-42 Stream V2,723749,1.0,0.9,14024,0,december examples
+human design,723749,0.8,0.8,21341,0,december examples
+CAIN-42 Stream V2,771015,0.966667,0.8,16275,0,december examples
+human design,771015,0.7333333333333333,0.7,26491,0,december examples
+CAIN-42 Stream V2,745694,0.866667,0.9,24534,0,december examples
+human design,745694,0.8,0.8,22718,0,december examples
+CAIN-42 Stream V2,798662,0.966667,0.9,13426,0,december examples
+human design,798662,0.8666666666666667,0.8,20515,0,december examples
+CAIN-42 Stream V2,733067,0.966667,0.9,16360,0,december examples
+human design,733067,0.8666666666666667,0.8,20280,0,december examples
+CAIN-42 Stream V2,711927,1.0,1.0,11199,0,december examples
+human design,711927,0.8,0.6,21629,0,december examples
+CAIN-42 Stream V2,788554,0.966667,0.8,16389,0,december examples
+human design,788554,0.8333333333333334,0.9,21028,0,december examples
+CAIN-42 Stream V2,726694,1.0,0.9,12258,0,december examples
+human design,726694,0.8333333333333334,0.8,22982,0,december examples
+CAIN-42 Stream V2,719064,0.866667,1.0,23259,0,december examples
+human design,719064,0.8333333333333334,0.8,24759,0,december examples
+CAIN-42 Stream V2,770385,1.0,0.9,11237,0,december examples
+human design,770385,0.8666666666666667,0.8,17766,0,december examples
+CAIN-42 Stream V2,743583,1.0,0.9,13113,0,december examples
+human design,743583,0.8,0.8,21708,0,december examples
+CAIN-42 Stream V2,718832,0.966667,0.9,15312,0,december examples
+human design,718832,0.8,0.8,20912,0,december examples
+CAIN-42 Stream V2,742702,1.0,0.9,14980,0,december examples
+human design,742702,0.8,0.7,17770,0,december examples
+CAIN-42 Stream V2,732406,0.866667,1.0,19086,0,december examples
+human design,732406,0.8,0.8,20596,0,december examples
+CAIN-42 Stream V2,793784,1.0,0.9,13459,0,december examples
+human design,793784,0.8333333333333334,0.7,23655,0,december examples
+CAIN-42 Stream V2,769283,1.0,0.8,13957,0,december examples
+human design,769283,0.8333333333333334,0.7,21816,0,december examples
+CAIN-42 Stream V2,766021,1.0,0.9,12008,0,december examples
+human design,766021,0.8333333333333334,0.8,22520,0,december examples
+CAIN-42 Stream V2,728152,1.0,0.9,14135,0,december examples
+human design,728152,0.8333333333333334,0.9,21420,0,december examples
+CAIN-42 Stream V2,769070,1.0,1.0,17997,0,december examples
+human design,769070,0.8,0.7,23122,0,december examples
+CAIN-42 Stream V2,712317,1.0,0.9,14055,0,december examples
+human design,712317,0.8333333333333334,0.8,21583,0,december examples
+CAIN-42 Stream V2,747350,0.966667,0.8,14443,0,december examples
+human design,747350,0.9,0.7,21764,0,december examples
+CAIN-42 Stream V2,762932,0.966667,0.9,15406,0,december examples
+human design,762932,0.8666666666666667,0.7,20600,0,december examples
+CAIN-42 Stream V2,994930,1.0,0.8,13484,0,new examples
+human design,994930,0.8666666666666667,0.7,20145,0,new examples
+CAIN-42 Stream V2,1018694,0.866667,0.9,22982,0,new examples
+human design,1018694,0.8,0.8,22464,0,new examples
+CAIN-42 Stream V2,954762,1.0,0.9,14677,0,new examples
+human design,954762,0.8,0.6,21435,0,new examples
+CAIN-42 Stream V2,940307,1.0,0.9,13233,0,new examples
+human design,940307,0.8333333333333334,0.7,23726,0,new examples
+CAIN-42 Stream V2,1007969,0.866667,0.8,22194,0,new examples
+human design,1007969,0.8333333333333334,0.7,20837,0,new examples
+CAIN-42 Stream V2,931238,0.966667,0.9,17210,0,new examples
+human design,931238,0.7333333333333333,0.8,28665,0,new examples
+CAIN-42 Stream V2,984319,0.866667,0.9,23525,0,new examples
+human design,984319,0.7666666666666667,0.7,25383,0,new examples
+CAIN-42 Stream V2,956212,1.0,0.9,14410,0,new examples
+human design,956212,0.8333333333333334,0.8,23147,0,new examples
+CAIN-42 Stream V2,998223,0.866667,1.0,21106,0,new examples
+human design,998223,0.7666666666666667,0.7,25004,0,new examples
+CAIN-42 Stream V2,1014667,1.0,0.9,13230,0,new examples
+human design,1014667,0.8333333333333334,0.8,21813,0,new examples
+CAIN-42 Stream V2,954264,0.966667,0.9,14145,0,new examples
+human design,954264,0.8666666666666667,0.7,18816,0,new examples
+CAIN-42 Stream V2,933967,1.0,0.8,13472,0,new examples
+human design,933967,0.8333333333333334,0.8,24668,0,new examples
+CAIN-42 Stream V2,997073,0.966667,1.0,16788,0,new examples
+human design,997073,0.7666666666666667,0.7,26927,0,new examples
+CAIN-42 Stream V2,953270,0.966667,1.0,15411,0,new examples
+human design,953270,0.8,0.8,21257,0,new examples
+CAIN-42 Stream V2,1000600,0.833333,1.0,22921,0,new examples
+human design,1000600,0.8,0.7,21614,0,new examples
+CAIN-42 Stream V2,976432,0.966667,1.0,16341,0,new examples
+human design,976432,0.8666666666666667,0.7,21449,0,new examples
+CAIN-42 Stream V2,962032,0.966667,0.9,13424,0,new examples
+human design,962032,0.8666666666666667,0.8,20241,0,new examples
+CAIN-42 Stream V2,947164,1.0,1.0,11368,0,new examples
+human design,947164,0.8666666666666667,0.8,20537,0,new examples
+CAIN-42 Stream V2,938478,1.0,0.8,15563,0,new examples
+human design,938478,0.8,0.6,23261,0,new examples
+CAIN-42 Stream V2,974582,1.0,1.0,16209,0,new examples
+human design,974582,0.9,0.6,23221,0,new examples
+CAIN-42 Stream V2,1011054,1.0,0.9,16537,0,new examples
+human design,1011054,0.8333333333333334,0.8,25720,0,new examples
+CAIN-42 Stream V2,953181,1.0,1.0,12659,0,new examples
+human design,953181,0.8,0.6,27281,0,new examples
+CAIN-42 Stream V2,953279,1.0,0.8,17787,0,new examples
+human design,953279,0.8,0.8,21655,0,new examples
+CAIN-42 Stream V2,999503,1.0,1.0,9465,0,new examples
+human design,999503,0.8333333333333334,0.6,20394,0,new examples
+CAIN-42 Stream V2,1012420,1.0,0.9,14559,0,new examples
+human design,1012420,0.8,0.7,22103,0,new examples
+CAIN-42 Stream V2,1004766,0.966667,0.9,14730,0,new examples
+human design,1004766,0.8333333333333334,0.9,21474,0,new examples
+CAIN-42 Stream V2,971348,0.966667,1.0,13567,0,new examples
+human design,971348,0.7666666666666667,0.7,24662,0,new examples
+CAIN-42 Stream V2,992456,1.0,0.9,12756,0,new examples
+human design,992456,0.8333333333333334,0.8,20696,0,new examples
+CAIN-42 Stream V2,974766,0.966667,0.9,17550,0,new examples
+human design,974766,0.8,0.7,20984,0,new examples
+CAIN-42 Stream V2,949534,1.0,0.9,11105,0,new examples
+human design,949534,0.8666666666666667,0.8,17642,0,new examples
