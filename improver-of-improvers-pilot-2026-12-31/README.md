@@ -1,5 +1,5 @@
 # Five generations of an improver that improves itself: knowledge builds up, better improving is not shown yet
-31 December 2026. **Pilot, exploratory, internal: 10 separate lineages, made to size a larger planned test that is running now.**
+31 December 2026. **Pilot, exploratory, internal: 10 separate lineages, made to size a larger planned test. That test is finished: [the result](../improver-of-improvers-planned-2026-12-31).** A better improver was not shown there either, and the advantage of chosen over blind changes seen below did not hold.
 
 **The knowledge that CAIN-42 RSI-X gathered over five generations made it clearly better at finding solutions to new problems, in 10 of 10 lineages. That the improver also became better at improving itself after the first generation is not shown.**
 
@@ -36,7 +36,7 @@ No single step after the first is shown. **No lineage improved its way of search
 - An earlier pilot was stopped by hand because later generations stood still; an AI model (Claude), not the system itself, found two faults in the design and repaired them. That pilot has no finished lineage and is not counted.
 
 ## The planned test
-60 new lineages, six generations, plan locked before the first one was run: SHA-256 of the plan `1b959924212ff21a3365ae2c3e93a7f94df554dfac6bffa845659227c5d07f6e`. The plan will be published with the result, whatever it shows. Proof of the order is only our own records.
+60 new lineages, six generations, plan locked before the first one was run: SHA-256 of the plan `1b959924212ff21a3365ae2c3e93a7f94df554dfac6bffa845659227c5d07f6e`. [Plan and result](../improver-of-improvers-planned-2026-12-31). Proof of the order is only our own records.
 
 ## Limits
 - One small world of made-up problems. The system tunes settings; it does not write programs or invent new methods.

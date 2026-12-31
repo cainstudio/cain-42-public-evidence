@@ -42,10 +42,11 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **It keeps working:** since the exam it gets new practice tasks round after round. [Its diary so far](cain-writes-code-2026-12-31/work-diary.jsonl).
 - **Read this with it:** the whole gain came in the first generation; the second and third added nothing. Seven of 12 harder tasks were never solved. An AI model, Claude, built the writing program and chose the practice tasks as useful steps. These are short list functions, and nobody compared CAIN-42 with people. Exploratory, internal.
 
-## New on 31 December 2026: five generations of an improver that improves itself
-**Knowledge built up over five generations and made the system better at new problems, in 10 of 10 lineages: +0.0063 on a scale from 0 to 1 (95% interval 0.0042 to 0.0083) over the knowledge of the first generation.** [Pilot with 10 lineages](improver-of-improvers-pilot-2026-12-31), exploratory and internal. Against no knowledge the gain is +0.0422 (0.0347 to 0.0497).
-- **That the improver itself became better at improving after the first generation is not shown:** +0.0035 (-0.0020 to +0.0090), and -0.0002 (-0.0038 to +0.0033) on new kinds of problems. The first generation was a large step, +0.0415 (0.0341 to 0.0489); in the four after it only 6 of 40 tries were adopted.
-- **The planned test is running:** 60 new lineages, six generations, plan locked beforehand. We publish its result whatever it shows.
+## New on 31 December 2026: does an improver get better at improving? The planned test
+**Not shown. After six generations in 60 lineages, the improver was no better than a fixed one that simply reuses earlier solutions: +0.0002 (95% interval -0.0001 to +0.0005).** [Plan, all results and checking program](improver-of-improvers-planned-2026-12-31); internal, plan locked beforehand.
+- **What clearly works is learning:** the whole system was better after generation 6 than after generation 1 in 60 of 60 lineages, +0.0088 on a scale from 0 to 1 (0.0069 to 0.0108). Its stored knowledge beat having none in 60 of 60, +0.0435 (0.0414 to 0.0457).
+- **The first generation is the big step,** +0.0423 (0.0394 to 0.0451). None of the five after it is shown. The last improver beat the first on average, +0.0026 (0.0004 to 0.0048), but in the middle lineage by 0: repairs of a few poor starts.
+- Before it: [the pilot with 10 lineages](improver-of-improvers-pilot-2026-12-31), exploratory.
 
 **Also new: [what carries over to a new problem, and when old assumptions break](transfer-and-causes-2026-12-31).** Five first measurements with test worlds and textbook methods, to learn what a self-improving system must beat. None was run here.
 - **Carrying a solver over to an unlike problem mostly hurt:** below a simple start rule in 10 of 12 pairs. Combining two foreign solvers beat using one, +0.0365 (95% interval 0.0234 to 0.0497).

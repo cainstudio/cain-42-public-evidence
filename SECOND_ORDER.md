@@ -3,7 +3,7 @@ Can a system get better **at getting better**, pass that on, and do it again? He
 
 **In short.** In one test (E172) CAIN's search changed its own improvement process, and the new process made better improvements on new problems: +0.067 on a scale from 0 to 1, better in 39 of 40 campaigns, and again in a repeat. It did not carry over to a wording it had never seen. **A chain in which each generation improves the improving has not been shown.**
 
-**Second-order improvement: NOT ESTABLISHED in general. Second-order compounding: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. Independent replications: 0.**
+**Second-order improvement: NOT ESTABLISHED in general. Second-order compounding: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. Nobody outside has repeated the tests on this page (Class E open).**
 
 ## Seven levels, seven answers
 | | Level | What it needs | Today |
@@ -40,7 +40,8 @@ A higher level never passes because a lower one does.
 | [**Fixed or replaced, 60 chains**](fixed-or-replaced-improver-2026-12-30/README.md) | the top level is replaced by each new improver | -0.0098 [-0.0140, -0.0055] against a fixed top level | **worse than leaving it fixed**; equal search, not equal processor time |
 | [**Five joined generations, 48 worlds**](five-generations-2026-12-30/README.md) | the settings of the learner, tried anew in every generation | -0.17 points of 100 [-1.35, +1.00] (99%) against fixed settings | **no useful difference**; settings found by a large search were not shown better either (-3.6 [-7.4, +0.2]); we found no room for better settings here |
 | [**Inherited step size, 120 lines**](inherited-step-size-2026-12-30/README.md) | the size of the search steps is handed on together with the rule | against handing on the rule alone, the second-order comparison: -0.25 points [-0.51, +0.01]; rule and step size against inheriting nothing: -0.52 [-0.74, -0.30] | **second order not shown**; inheriting both was **worse** than inheriting nothing |
-| [**Improver of improvers, pilot, 10 lineages**](improver-of-improvers-pilot-2026-12-31/README.md) | 19 settings of the search, changed by the system over five generations | last against first generation, same knowledge: +0.0035 [-0.0020, +0.0090]; new kinds of problems -0.0002 [-0.0038, +0.0033] | **not shown** after the first step; exploratory, a planned test with 60 lineages is running |
+| [**Improver of improvers, pilot, 10 lineages**](improver-of-improvers-pilot-2026-12-31/README.md) | 19 settings of the search, changed by the system over five generations | last against first generation, same knowledge: +0.0035 [-0.0020, +0.0090]; new kinds of problems -0.0002 [-0.0038, +0.0033] | **not shown** after the first step; exploratory |
+| [**Improver of improvers, planned test, 60 lineages**](improver-of-improvers-planned-2026-12-31/README.md) | the same over six generations, plan locked beforehand | last against first generation: +0.0026 [+0.0004, +0.0048], median 0; against fixed reuse of earlier solutions: +0.0002 [-0.0001, +0.0005]; as a maker of improvers: +0.0001 [-0.0003, +0.0004] | **main test not passed**; stored knowledge clearly helps, +0.0435, 60 of 60 lineages |
 
 Differences are on the scale of each test and cannot be compared with each other. For this page E172 and E179 were recalculated with new code, and the check programs of E170, E184 and E186 were run again. For the other E and KSR studies and SOP-3 we quote their reports.
 

@@ -77,7 +77,88 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "31ad2822a12ee7cf219a1d805165d1da8cc2e4de5623d45381921722b814ce0c",
+   "manifest_sha256": "de4f54dec25cadba53ab7baaab732d70fe16745c1204ec85114631db62cdebc8",
+   "outside_replications": 0
+  },
+  {
+   "folder": "improver-of-improvers-planned-2026-12-31",
+   "id": "improver-of-improvers-planned-2026-12-31",
+   "initiative": "Directives 203 to 225 (second-order programme), planned test",
+   "title": "Does an improver get better at improving? The planned test with 60 lineages",
+   "category": "second_order",
+   "date": "2026-12-31",
+   "status": "LOCALLY_TESTED",
+   "result": "Not shown. Last against first improver +0.0026 (+0.0004 to +0.0048) with median 0; against fixed reuse +0.0002 (-0.0001 to +0.0005); both were needed. Stored knowledge beat none by +0.0435 in 60 of 60 lineages. Planned, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "One small world of made-up problems; 19 settings, no program writing.",
+    "Development approver: the program approved itself.",
+    "The analysis program left out three planned comparisons; they were counted afterwards from the stored results.",
+    "The engine is private: the numbers can be recounted, not produced again.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The main test was not passed: no advantage over fixed reuse was shown.",
+    "None of the five steps after the first generation was shown.",
+    "The improver was not shown to become better at making improvers.",
+    "Changes chosen from experience were no better than blind ones; the pilot's hint did not hold.",
+    "Four times the computing for generation 1 did as well as all later generations."
+   ],
+   "related": [
+    "improver-of-improvers-pilot-2026-12-31"
+   ],
+   "exploratory": false,
+   "experiments": [
+    {
+     "id": "planned-improver-of-improvers",
+     "category": "second_order",
+     "question": "Planned: does the improver of generation 6 beat both that of generation 1 and fixed reuse of earlier solutions?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0026 (+0.0004 to +0.0048), median 0; and +0.0002 (-0.0001 to +0.0005)",
+     "file": "scores.csv",
+     "exploratory": false
+    },
+    {
+     "id": "planned-maker-of-improvers",
+     "category": "second_order",
+     "question": "Planned: does knowledge about changing improvers from six generations make better improvers?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0001 (-0.0003 to +0.0004)",
+     "file": "scores.csv",
+     "exploratory": false
+    },
+    {
+     "id": "planned-knowledge-against-none",
+     "category": "generations",
+     "question": "Planned: is stored knowledge worth more than none, 60 lineages?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0435 (+0.0414 to +0.0457), 60 of 60 lineages",
+     "file": "scores.csv",
+     "exploratory": false
+    },
+    {
+     "id": "planned-single-generations",
+     "category": "generations",
+     "question": "Planned: does any single generation after the first beat the one before it?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0018 or less, corrected p 0.28 to 0.56",
+     "file": "scores.csv",
+     "exploratory": false
+    },
+    {
+     "id": "planned-chosen-against-blind",
+     "category": "second_order",
+     "question": "Planned: do changes chosen from experience beat blind ones, 60 lineages?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0000 (-0.0004 to +0.0003)",
+     "file": "scores.csv",
+     "exploratory": false
+    }
+   ],
+   "manifest_sha256": "cbcf2f1c64c2f306c0168f3ed7fe2751ad112f9abe282daf1b979ca409855059",
    "outside_replications": 0
   },
   {
@@ -94,7 +175,7 @@
     "python3 -I check.py"
    ],
    "limitations": [
-    "Pilot with 10 lineages, exploratory; a planned test with 60 is running.",
+    "Pilot with 10 lineages, exploratory; the planned test with 60 followed: improver-of-improvers-planned-2026-12-31.",
     "One small world of made-up problems; the system tunes 19 settings and writes no programs.",
     "Development approver: the program approved itself.",
     "The engine is private: the numbers can be recounted, not produced again.",
@@ -158,7 +239,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "5883ab9e3ebb226f2f9d101a78bdf43b3a1e88f775fe3738e6ed5d5b57516292",
+   "manifest_sha256": "554702867330a49717499ee5111144a47d51a414758c569a221ec771b79dfca5",
    "outside_replications": 0
   },
   {

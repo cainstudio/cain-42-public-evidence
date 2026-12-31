@@ -53,7 +53,7 @@ The solver knows the ordinary rules perfectly; in some tasks they no longer hold
 | hidden common cause | **0.137** | 30% | 48% |
 | strengths have changed | **0.161** | 65% | 88% |
 
-A textbook method that is told to look for these two breaks would do better; we have not measured it.
+A textbook method that is told to look for these two breaks does better: in a later local trial its error with a hidden common cause fell from 0.139 to 0.054 with 40 samples. That trial is not public yet.
 
 ## Limits
 - Small made-up worlds, first looks without a plan fixed beforehand. The tests were chosen one after another while we looked at results.

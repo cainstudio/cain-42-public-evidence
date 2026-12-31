@@ -7,8 +7,8 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 | Dimension | State today | Rows below |
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
-| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 4 supported, 12 not shown, 4 contradicted |
-| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 18 not shown, 2 contradicted, 2 described, 1 invalid test |
+| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 5 supported, 13 not shown, 4 contradicted |
+| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 21 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
 | Transfer to unseen tasks | **MIXED** | 10 supported, 7 not shown, 5 contradicted, 3 described |
@@ -43,6 +43,8 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
 | Does each of six generations beat its parent? (E181) | **supported** | 6 of 6 in 3 of 3 chains, together +0.257 to +0.275; about 90% of the gain in generations 1 to 3 | 3 chains | [open](https://github.com/cainstudio/cain-42-study-e181-compounding-chains) |
+| Planned: is stored knowledge worth more than none, 60 lineages? | **supported** | +0.0435 (+0.0414 to +0.0457), 60 of 60 lineages | 60 lineages | [open](improver-of-improvers-planned-2026-12-31) |
+| Planned: does any single generation after the first beat the one before it? | **not shown** | +0.0018 or less, corrected p 0.28 to 0.56 | 60 lineages | [open](improver-of-improvers-planned-2026-12-31) |
 | Is the knowledge of five generations worth more than that of the first? | **supported**, exploratory | +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
 | Do the second and third generation of its own functions add anything? | **not shown**, exploratory | +0.00 tasks each | 8 repeats, 34 tasks | [open](cain-writes-code-2026-12-31) |
 | Do five generations beat one long run with the same search, proofs and learning? | **contradicted** | -1.05 (-1.89 to -0.21) | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
@@ -70,6 +72,9 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Planned: does the improver of generation 6 beat both that of generation 1 and fixed reuse of earlier solutions? | **not shown** | +0.0026 (+0.0004 to +0.0048), median 0; and +0.0002 (-0.0001 to +0.0005) | 60 lineages | [open](improver-of-improvers-planned-2026-12-31) |
+| Planned: does knowledge about changing improvers from six generations make better improvers? | **not shown** | +0.0001 (-0.0003 to +0.0004) | 60 lineages | [open](improver-of-improvers-planned-2026-12-31) |
+| Planned: do changes chosen from experience beat blind ones, 60 lineages? | **not shown** | -0.0000 (-0.0004 to +0.0003) | 60 lineages | [open](improver-of-improvers-planned-2026-12-31) |
 | Does the improver of the last generation beat that of the first, with the same knowledge? | **not shown**, exploratory | +0.0035 (-0.0020 to +0.0090) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
 | Do changes chosen from experience beat blind ones, each system with its own knowledge? | **not shown**, exploratory | +0.0010 (-0.0006 to +0.0027) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
 | Does more knowledge about changing improvers make better improvers? | **not shown**, exploratory | +0.0000 (-0.0011 to +0.0012) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
@@ -225,10 +230,10 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 18 | 15 | 6 | 1 | 0 |
 | first_order | 44 | 14 | 3 | 2 | 0 |
-| generations | 3 | 9 | 3 | 0 | 0 |
+| generations | 4 | 10 | 3 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
-| second_order | 4 | 18 | 2 | 2 | 1 |
+| second_order | 4 | 21 | 2 | 2 | 1 |
 | transfer | 9 | 7 | 5 | 3 | 0 |
 | verification | 13 | 2 | 4 | 9 | 0 |
 
