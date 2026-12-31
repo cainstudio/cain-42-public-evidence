@@ -35,6 +35,6 @@ All of these are internal tests, mostly in small worlds we made ourselves. Nobod
 | Goals, directives and permissions | The owner of FIRME AI Corporation |
 
 ## Next
-CAIN-42 is now being tested on repairing faults in real Python library code over five generations. Two more five-generation tests are under way: writing programs, and finding rules in many kinds of problems. All will be published, whatever they show.
+CAIN-42 is now being tested on repairing faults in real Python library code over five generations. Two more five-generation tests are under way: [writing programs](five-generation-writer-plan-2026-12-31) (plan and source are public, no result yet), and finding rules in many kinds of problems. All will be published, whatever they show.
 
 [Status](SUPERORGANISM_STATUS.md) · [Second-order evidence](SECOND_ORDER.md) · [All packages](REGISTRY.md) · [Latest audit](README.md#external-ai-audit-scan-23-30-december-2026)
