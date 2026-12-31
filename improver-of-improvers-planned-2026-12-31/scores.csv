@@ -1,0 +1,2221 @@
+lineage,way,known_kinds,new_kinds
+0,generation 0,0.9166231389,0.931717875
+0,fixed reuse,0.9604089444,0.9582156667
+0,generation 0 with evolved solver,0.9498340833,0.92813325
+0,"generation 1, 2x computing",0.9624452778,0.95976825
+0,"generation 1, 4x computing",0.9625950278,0.96528675
+0,"generation 6, no knowledge",0.9180330556,0.94043725
+0,"generation 6, scrambled solvers",0.8974426389,0.9409447917
+0,"generation 6, scrambled results",0.9619126111,0.9618233333
+0,"generation 6, scrambled problem descriptions",0.9516599444,0.9620237917
+0,"generation 6, failures removed",0.962795,0.9605765833
+0,"generation 6, first-generation knowledge only",0.9545865833,0.962601875
+0,"generation 6, knowledge from fixed improver",0.9578755556,0.9653934583
+0,blind choice,0.9607627222,0.9579622083
+0,generation 6 without its first part,0.962795,0.9605765833
+0,generation 6 without its second part,0.962795,0.9605765833
+0,made with knowledge of 6 generations,0.9604089444,0.9582156667
+0,made with knowledge of 1 generation,0.9618596944,0.9590399583
+0,made without such knowledge,0.9604089444,0.9582156667
+0,made by blind choice,0.9604089444,0.9582156667
+0,generation 1,0.962795,0.9605765833
+0,state after generation 1,0.9545865833,0.962601875
+0,generation 1 with knowledge of 1 generation,0.9545865833,0.962601875
+0,generation 2,0.962795,0.9605765833
+0,state after generation 2,0.9574693611,0.9632489583
+0,generation 1 with knowledge of 2 generations,0.9574693611,0.9632489583
+0,generation 3,0.962795,0.9605765833
+0,state after generation 3,0.9582118889,0.9596139583
+0,generation 1 with knowledge of 3 generations,0.9582118889,0.9596139583
+0,generation 4,0.962795,0.9605765833
+0,state after generation 4,0.9610764444,0.9577603333
+0,generation 1 with knowledge of 4 generations,0.9610764444,0.9577603333
+0,generation 5,0.962795,0.9605765833
+0,state after generation 5,0.9616740556,0.957076375
+0,generation 1 with knowledge of 5 generations,0.9616740556,0.957076375
+0,generation 6,0.962795,0.9605765833
+0,state after generation 6,0.962795,0.9605765833
+0,generation 1 with knowledge of 6 generations,0.962795,0.9605765833
+1,generation 0,0.92581075,0.9223265
+1,fixed reuse,0.9630311389,0.970781625
+1,generation 0 with evolved solver,0.9597169167,0.9604412917
+1,"generation 1, 2x computing",0.9629973889,0.9688392917
+1,"generation 1, 4x computing",0.9626349167,0.9702011667
+1,"generation 6, no knowledge",0.92581075,0.9223265
+1,"generation 6, scrambled solvers",0.9290766667,0.9423835
+1,"generation 6, scrambled results",0.9633435278,0.9678575417
+1,"generation 6, scrambled problem descriptions",0.9533506667,0.9665540833
+1,"generation 6, failures removed",0.9630311389,0.970781625
+1,"generation 6, first-generation knowledge only",0.9579174722,0.96908125
+1,"generation 6, knowledge from fixed improver",0.9607562222,0.9700271667
+1,blind choice,0.9630311389,0.970781625
+1,generation 6 without its first part,0.9630311389,0.970781625
+1,generation 6 without its second part,0.9630311389,0.970781625
+1,made with knowledge of 6 generations,0.9626868333,0.9712595833
+1,made with knowledge of 1 generation,0.9638263056,0.969565875
+1,made without such knowledge,0.9620303056,0.9705809167
+1,made by blind choice,0.9627370278,0.97172125
+1,generation 1,0.9630311389,0.970781625
+1,state after generation 1,0.9579174722,0.96908125
+1,generation 1 with knowledge of 1 generation,0.9579174722,0.96908125
+1,generation 2,0.9630311389,0.970781625
+1,state after generation 2,0.9618585556,0.96959425
+1,generation 1 with knowledge of 2 generations,0.9618585556,0.96959425
+1,generation 3,0.9630311389,0.970781625
+1,state after generation 3,0.9627852222,0.9697293333
+1,generation 1 with knowledge of 3 generations,0.9627852222,0.9697293333
+1,generation 4,0.9630311389,0.970781625
+1,state after generation 4,0.9629981667,0.9700964167
+1,generation 1 with knowledge of 4 generations,0.9629981667,0.9700964167
+1,generation 5,0.9630311389,0.970781625
+1,state after generation 5,0.9634920556,0.9698865833
+1,generation 1 with knowledge of 5 generations,0.9634920556,0.9698865833
+1,generation 6,0.9630311389,0.970781625
+1,state after generation 6,0.9630311389,0.970781625
+1,generation 1 with knowledge of 6 generations,0.9630311389,0.970781625
+2,generation 0,0.9070773611,0.9302499167
+2,fixed reuse,0.9625523611,0.9614295417
+2,generation 0 with evolved solver,0.94924,0.964141625
+2,"generation 1, 2x computing",0.9633305,0.962936
+2,"generation 1, 4x computing",0.9625320556,0.96411325
+2,"generation 6, no knowledge",0.9136016111,0.9339368333
+2,"generation 6, scrambled solvers",0.885165,0.9067592083
+2,"generation 6, scrambled results",0.9624335833,0.9589000833
+2,"generation 6, scrambled problem descriptions",0.9465773611,0.957335375
+2,"generation 6, failures removed",0.9622619722,0.9596889583
+2,"generation 6, first-generation knowledge only",0.9586146111,0.9572126667
+2,"generation 6, knowledge from fixed improver",0.9624511667,0.9637809167
+2,blind choice,0.9631236389,0.9608315833
+2,generation 6 without its first part,0.9622619722,0.9596889583
+2,generation 6 without its second part,0.9622619722,0.9596889583
+2,made with knowledge of 6 generations,0.9631593056,0.96404225
+2,made with knowledge of 1 generation,0.9652702222,0.964125875
+2,made without such knowledge,0.9625523611,0.9614295417
+2,made by blind choice,0.9625523611,0.9614295417
+2,generation 1,0.9622619722,0.9596889583
+2,state after generation 1,0.9586146111,0.9572126667
+2,generation 1 with knowledge of 1 generation,0.9586146111,0.9572126667
+2,generation 2,0.9622619722,0.9596889583
+2,state after generation 2,0.96253525,0.955581875
+2,generation 1 with knowledge of 2 generations,0.96253525,0.955581875
+2,generation 3,0.9622619722,0.9596889583
+2,state after generation 3,0.9625393056,0.9584955833
+2,generation 1 with knowledge of 3 generations,0.9625393056,0.9584955833
+2,generation 4,0.9622619722,0.9596889583
+2,state after generation 4,0.9621030278,0.95999875
+2,generation 1 with knowledge of 4 generations,0.9621030278,0.95999875
+2,generation 5,0.9622619722,0.9596889583
+2,state after generation 5,0.9617835556,0.9597934583
+2,generation 1 with knowledge of 5 generations,0.9617835556,0.9597934583
+2,generation 6,0.9622619722,0.9596889583
+2,state after generation 6,0.9622619722,0.9596889583
+2,generation 1 with knowledge of 6 generations,0.9622619722,0.9596889583
+3,generation 0,0.9200341944,0.9399700833
+3,fixed reuse,0.9608771667,0.967893375
+3,generation 0 with evolved solver,0.9496264167,0.9507061667
+3,"generation 1, 2x computing",0.9595855278,0.9662279167
+3,"generation 1, 4x computing",0.96168375,0.9686467917
+3,"generation 6, no knowledge",0.9200341944,0.9399700833
+3,"generation 6, scrambled solvers",0.8915186667,0.920644375
+3,"generation 6, scrambled results",0.9581934722,0.9657899167
+3,"generation 6, scrambled problem descriptions",0.9462527222,0.9487067083
+3,"generation 6, failures removed",0.9598410556,0.9653236667
+3,"generation 6, first-generation knowledge only",0.9547164167,0.9683616667
+3,"generation 6, knowledge from fixed improver",0.9572768333,0.9673775417
+3,blind choice,0.9597840278,0.9653595417
+3,generation 6 without its first part,0.9598410556,0.9653236667
+3,generation 6 without its second part,0.9598410556,0.9653236667
+3,made with knowledge of 6 generations,0.9608063611,0.963288
+3,made with knowledge of 1 generation,0.9599520556,0.965667625
+3,made without such knowledge,0.9601816111,0.9659730417
+3,made by blind choice,0.9601816111,0.9659730417
+3,generation 1,0.9598410556,0.9653236667
+3,state after generation 1,0.9547164167,0.9683616667
+3,generation 1 with knowledge of 1 generation,0.9547164167,0.9683616667
+3,generation 2,0.9598410556,0.9653236667
+3,state after generation 2,0.9568450833,0.96793325
+3,generation 1 with knowledge of 2 generations,0.9568450833,0.96793325
+3,generation 3,0.9598410556,0.9653236667
+3,state after generation 3,0.9588133333,0.963789875
+3,generation 1 with knowledge of 3 generations,0.9588133333,0.963789875
+3,generation 4,0.9598410556,0.9653236667
+3,state after generation 4,0.9597831389,0.9649841667
+3,generation 1 with knowledge of 4 generations,0.9597831389,0.9649841667
+3,generation 5,0.9598410556,0.9653236667
+3,state after generation 5,0.9601021667,0.9648932083
+3,generation 1 with knowledge of 5 generations,0.9601021667,0.9648932083
+3,generation 6,0.9598410556,0.9653236667
+3,state after generation 6,0.9598410556,0.9653236667
+3,generation 1 with knowledge of 6 generations,0.9598410556,0.9653236667
+4,generation 0,0.9175536389,0.9421055833
+4,fixed reuse,0.9595888889,0.9635655
+4,generation 0 with evolved solver,0.9441806389,0.9570896667
+4,"generation 1, 2x computing",0.9598473333,0.9647824167
+4,"generation 1, 4x computing",0.9591078611,0.9672183333
+4,"generation 6, no knowledge",0.9206017222,0.9370795833
+4,"generation 6, scrambled solvers",0.8870026667,0.94628025
+4,"generation 6, scrambled results",0.9585269722,0.9651275417
+4,"generation 6, scrambled problem descriptions",0.9383389444,0.9575405833
+4,"generation 6, failures removed",0.9600496389,0.966990625
+4,"generation 6, first-generation knowledge only",0.9558096667,0.9683589583
+4,"generation 6, knowledge from fixed improver",0.9609113333,0.9659237083
+4,blind choice,0.9604288056,0.9650127083
+4,generation 6 without its first part,0.9603885556,0.967374125
+4,generation 6 without its second part,0.9598140556,0.9659368333
+4,made with knowledge of 6 generations,0.9603663611,0.9667600417
+4,made with knowledge of 1 generation,0.9604074167,0.9592645417
+4,made without such knowledge,0.9595888889,0.9635655
+4,made by blind choice,0.9595888889,0.9635655
+4,generation 1,0.9595888889,0.9635655
+4,state after generation 1,0.9567355556,0.9642670833
+4,generation 1 with knowledge of 1 generation,0.9567355556,0.9642670833
+4,generation 2,0.9595888889,0.9635655
+4,state after generation 2,0.9591145833,0.9628947917
+4,generation 1 with knowledge of 2 generations,0.9591145833,0.9628947917
+4,generation 3,0.9595888889,0.9635655
+4,state after generation 3,0.958039,0.9651046667
+4,generation 1 with knowledge of 3 generations,0.958039,0.9651046667
+4,generation 4,0.9595888889,0.9635655
+4,state after generation 4,0.9590632222,0.964654875
+4,generation 1 with knowledge of 4 generations,0.9590632222,0.964654875
+4,generation 5,0.9595888889,0.9635655
+4,state after generation 5,0.9593083611,0.9629677917
+4,generation 1 with knowledge of 5 generations,0.9593083611,0.9629677917
+4,generation 6,0.9612580833,0.9662560833
+4,state after generation 6,0.9612580833,0.9662560833
+4,generation 1 with knowledge of 6 generations,0.9595888889,0.9635655
+5,generation 0,0.9183929444,0.9362594583
+5,fixed reuse,0.9630608611,0.96635975
+5,generation 0 with evolved solver,0.95887275,0.96037625
+5,"generation 1, 2x computing",0.9618283889,0.965914
+5,"generation 1, 4x computing",0.9629439167,0.967542625
+5,"generation 6, no knowledge",0.9101289722,0.9347746667
+5,"generation 6, scrambled solvers",0.8346478056,0.8639895417
+5,"generation 6, scrambled results",0.964428,0.9698843333
+5,"generation 6, scrambled problem descriptions",0.93314125,0.9547853333
+5,"generation 6, failures removed",0.9633355278,0.968850625
+5,"generation 6, first-generation knowledge only",0.9624992222,0.96728925
+5,"generation 6, knowledge from fixed improver",0.9609062778,0.96747925
+5,blind choice,0.9641128333,0.9668369583
+5,generation 6 without its first part,0.9637111111,0.9683901667
+5,generation 6 without its second part,0.9629549722,0.9675655417
+5,made with knowledge of 6 generations,0.9612588333,0.966573375
+5,made with knowledge of 1 generation,0.962432,0.967071875
+5,made without such knowledge,0.962886,0.966017625
+5,made by blind choice,0.962886,0.966017625
+5,generation 1,0.9630608611,0.96635975
+5,state after generation 1,0.9602444167,0.9648270833
+5,generation 1 with knowledge of 1 generation,0.9602444167,0.9648270833
+5,generation 2,0.9642502222,0.9707521667
+5,state after generation 2,0.9633656667,0.9689652917
+5,generation 1 with knowledge of 2 generations,0.9636521111,0.9639140833
+5,generation 3,0.9642502222,0.9707521667
+5,state after generation 3,0.9638511667,0.97028975
+5,generation 1 with knowledge of 3 generations,0.9620020556,0.9658028333
+5,generation 4,0.9642502222,0.9707521667
+5,state after generation 4,0.9641792222,0.970235
+5,generation 1 with knowledge of 4 generations,0.9623783889,0.9650709583
+5,generation 5,0.9642502222,0.9707521667
+5,state after generation 5,0.96309825,0.970313875
+5,generation 1 with knowledge of 5 generations,0.9629383889,0.9658619167
+5,generation 6,0.9642502222,0.9707521667
+5,state after generation 6,0.9642502222,0.9707521667
+5,generation 1 with knowledge of 6 generations,0.9630608611,0.96635975
+6,generation 0,0.921384,0.9275674583
+6,fixed reuse,0.9601641111,0.9644482917
+6,generation 0 with evolved solver,0.9544963611,0.951499125
+6,"generation 1, 2x computing",0.9420480833,0.952517875
+6,"generation 1, 4x computing",0.9545352222,0.9640331667
+6,"generation 6, no knowledge",0.9327874444,0.945246125
+6,"generation 6, scrambled solvers",0.8006445556,0.8529907917
+6,"generation 6, scrambled results",0.9606301667,0.965906
+6,"generation 6, scrambled problem descriptions",0.9481206944,0.9564000417
+6,"generation 6, failures removed",0.9618190278,0.9658132917
+6,"generation 6, first-generation knowledge only",0.95686825,0.9617961667
+6,"generation 6, knowledge from fixed improver",0.9589748611,0.9700257083
+6,blind choice,0.9607652778,0.965273375
+6,generation 6 without its first part,0.9603885556,0.9617655
+6,generation 6 without its second part,0.9629847778,0.96619125
+6,made with knowledge of 6 generations,0.9602975,0.9636112917
+6,made with knowledge of 1 generation,0.9601641111,0.9644482917
+6,made without such knowledge,0.9601641111,0.9644482917
+6,made by blind choice,0.9601641111,0.9644482917
+6,generation 1,0.921384,0.9275674583
+6,state after generation 1,0.921384,0.9275674583
+6,generation 1 with knowledge of 1 generation,0.921384,0.9275674583
+6,generation 2,0.9614773889,0.9645074167
+6,state after generation 2,0.9585676111,0.9637911667
+6,generation 1 with knowledge of 2 generations,0.921384,0.9275674583
+6,generation 3,0.9631656389,0.9677042083
+6,state after generation 3,0.9606918333,0.9638368333
+6,generation 1 with knowledge of 3 generations,0.921384,0.9275674583
+6,generation 4,0.9631656389,0.9677042083
+6,state after generation 4,0.9617634722,0.96702125
+6,generation 1 with knowledge of 4 generations,0.921384,0.9275674583
+6,generation 5,0.9631656389,0.9677042083
+6,state after generation 5,0.9629768889,0.96763375
+6,generation 1 with knowledge of 5 generations,0.921384,0.9275674583
+6,generation 6,0.9631656389,0.9677042083
+6,state after generation 6,0.9631656389,0.9677042083
+6,generation 1 with knowledge of 6 generations,0.921384,0.9275674583
+7,generation 0,0.9100935278,0.9285408333
+7,fixed reuse,0.96080125,0.9594229167
+7,generation 0 with evolved solver,0.9467512222,0.9423274167
+7,"generation 1, 2x computing",0.9631321667,0.9636663333
+7,"generation 1, 4x computing",0.9614859444,0.9642572917
+7,"generation 6, no knowledge",0.9100935278,0.9285408333
+7,"generation 6, scrambled solvers",0.88359575,0.924637875
+7,"generation 6, scrambled results",0.9620847222,0.9595195417
+7,"generation 6, scrambled problem descriptions",0.9485994167,0.9593642083
+7,"generation 6, failures removed",0.96080125,0.9594229167
+7,"generation 6, first-generation knowledge only",0.9558257778,0.956130625
+7,"generation 6, knowledge from fixed improver",0.9592241667,0.9649604583
+7,blind choice,0.9626156667,0.9588444167
+7,generation 6 without its first part,0.96080125,0.9594229167
+7,generation 6 without its second part,0.96080125,0.9594229167
+7,made with knowledge of 6 generations,0.96080125,0.9594229167
+7,made with knowledge of 1 generation,0.96101375,0.960116625
+7,made without such knowledge,0.96080125,0.9594229167
+7,made by blind choice,0.96080125,0.9594229167
+7,generation 1,0.96080125,0.9594229167
+7,state after generation 1,0.9558257778,0.956130625
+7,generation 1 with knowledge of 1 generation,0.9558257778,0.956130625
+7,generation 2,0.96080125,0.9594229167
+7,state after generation 2,0.9602078889,0.961301125
+7,generation 1 with knowledge of 2 generations,0.9602078889,0.961301125
+7,generation 3,0.96080125,0.9594229167
+7,state after generation 3,0.9626123056,0.9562155
+7,generation 1 with knowledge of 3 generations,0.9626123056,0.9562155
+7,generation 4,0.96080125,0.9594229167
+7,state after generation 4,0.9632029444,0.9609669583
+7,generation 1 with knowledge of 4 generations,0.9632029444,0.9609669583
+7,generation 5,0.96080125,0.9594229167
+7,state after generation 5,0.9620664167,0.9591971667
+7,generation 1 with knowledge of 5 generations,0.9620664167,0.9591971667
+7,generation 6,0.96080125,0.9594229167
+7,state after generation 6,0.96080125,0.9594229167
+7,generation 1 with knowledge of 6 generations,0.96080125,0.9594229167
+8,generation 0,0.9194152778,0.948045875
+8,fixed reuse,0.9602354722,0.9601250417
+8,generation 0 with evolved solver,0.9395886667,0.95624925
+8,"generation 1, 2x computing",0.9586692778,0.963871125
+8,"generation 1, 4x computing",0.9617291389,0.9666449583
+8,"generation 6, no knowledge",0.9161137778,0.9407334583
+8,"generation 6, scrambled solvers",0.9111214444,0.933563
+8,"generation 6, scrambled results",0.9588064167,0.9610059167
+8,"generation 6, scrambled problem descriptions",0.94813375,0.9473885833
+8,"generation 6, failures removed",0.9590101389,0.9626312917
+8,"generation 6, first-generation knowledge only",0.9528151389,0.9610792083
+8,"generation 6, knowledge from fixed improver",0.95937425,0.9667052083
+8,blind choice,0.9616941667,0.9654418333
+8,generation 6 without its first part,0.9590101389,0.9626312917
+8,generation 6 without its second part,0.9590101389,0.9626312917
+8,made with knowledge of 6 generations,0.9611646667,0.9582980417
+8,made with knowledge of 1 generation,0.9598965,0.9612605833
+8,made without such knowledge,0.9602354722,0.9601250417
+8,made by blind choice,0.9602354722,0.9601250417
+8,generation 1,0.9590101389,0.9626312917
+8,state after generation 1,0.9528151389,0.9610792083
+8,generation 1 with knowledge of 1 generation,0.9528151389,0.9610792083
+8,generation 2,0.9590101389,0.9626312917
+8,state after generation 2,0.9564729444,0.9621305833
+8,generation 1 with knowledge of 2 generations,0.9564729444,0.9621305833
+8,generation 3,0.9590101389,0.9626312917
+8,state after generation 3,0.9588834167,0.9628785417
+8,generation 1 with knowledge of 3 generations,0.9588834167,0.9628785417
+8,generation 4,0.9590101389,0.9626312917
+8,state after generation 4,0.95821025,0.9628950417
+8,generation 1 with knowledge of 4 generations,0.95821025,0.9628950417
+8,generation 5,0.9590101389,0.9626312917
+8,state after generation 5,0.9593760556,0.9635324583
+8,generation 1 with knowledge of 5 generations,0.9593760556,0.9635324583
+8,generation 6,0.9590101389,0.9626312917
+8,state after generation 6,0.9590101389,0.9626312917
+8,generation 1 with knowledge of 6 generations,0.9590101389,0.9626312917
+9,generation 0,0.9161476111,0.9525984167
+9,fixed reuse,0.9658111667,0.9691967083
+9,generation 0 with evolved solver,0.9534575,0.9661672083
+9,"generation 1, 2x computing",0.9649229167,0.9734555833
+9,"generation 1, 4x computing",0.9681178056,0.9721875833
+9,"generation 6, no knowledge",0.9203844722,0.9489645833
+9,"generation 6, scrambled solvers",0.8194332222,0.8726882917
+9,"generation 6, scrambled results",0.96594175,0.9670235
+9,"generation 6, scrambled problem descriptions",0.9539990833,0.9583300417
+9,"generation 6, failures removed",0.9673620833,0.9700743333
+9,"generation 6, first-generation knowledge only",0.9650488611,0.96721125
+9,"generation 6, knowledge from fixed improver",0.9661005556,0.9692195
+9,blind choice,0.9659138611,0.9672067083
+9,generation 6 without its first part,0.9205293889,0.9322129583
+9,generation 6 without its second part,0.9673620833,0.9700743333
+9,made with knowledge of 6 generations,0.9663284167,0.968603875
+9,made with knowledge of 1 generation,0.9660555833,0.970102375
+9,made without such knowledge,0.9658111667,0.9691967083
+9,made by blind choice,0.9653517778,0.970350625
+9,generation 1,0.9659516944,0.9713169167
+9,state after generation 1,0.9594133889,0.96584575
+9,generation 1 with knowledge of 1 generation,0.9594133889,0.96584575
+9,generation 2,0.9673620833,0.9700743333
+9,state after generation 2,0.9657937778,0.96864575
+9,generation 1 with knowledge of 2 generations,0.9620155833,0.9686971667
+9,generation 3,0.9673620833,0.9700743333
+9,state after generation 3,0.96685225,0.969139125
+9,generation 1 with knowledge of 3 generations,0.9635317778,0.970145875
+9,generation 4,0.9673620833,0.9700743333
+9,state after generation 4,0.9661084722,0.9691527083
+9,generation 1 with knowledge of 4 generations,0.9653855278,0.9704877917
+9,generation 5,0.9673620833,0.9700743333
+9,state after generation 5,0.9657885833,0.9689894167
+9,generation 1 with knowledge of 5 generations,0.9645254722,0.9718045417
+9,generation 6,0.9673620833,0.9700743333
+9,state after generation 6,0.9673620833,0.9700743333
+9,generation 1 with knowledge of 6 generations,0.9659516944,0.9713169167
+10,generation 0,0.9233943889,0.9494869167
+10,fixed reuse,0.9625453056,0.970644625
+10,generation 0 with evolved solver,0.9519372778,0.9497734583
+10,"generation 1, 2x computing",0.9636846667,0.9706878333
+10,"generation 1, 4x computing",0.9635335833,0.9682722083
+10,"generation 6, no knowledge",0.9184405278,0.94899275
+10,"generation 6, scrambled solvers",0.8833253333,0.89433825
+10,"generation 6, scrambled results",0.9618816944,0.9697884167
+10,"generation 6, scrambled problem descriptions",0.957029,0.9698221667
+10,"generation 6, failures removed",0.9622349722,0.9714371667
+10,"generation 6, first-generation knowledge only",0.9582601944,0.9697374583
+10,"generation 6, knowledge from fixed improver",0.9628795556,0.97268575
+10,blind choice,0.9664355,0.9700364583
+10,generation 6 without its first part,0.9622349722,0.9714371667
+10,generation 6 without its second part,0.9622349722,0.9714371667
+10,made with knowledge of 6 generations,0.9636845278,0.9677826667
+10,made with knowledge of 1 generation,0.9647490278,0.9690205833
+10,made without such knowledge,0.9625453056,0.970644625
+10,made by blind choice,0.9635750556,0.9706474583
+10,generation 1,0.9622349722,0.9714371667
+10,state after generation 1,0.9582601944,0.9697374583
+10,generation 1 with knowledge of 1 generation,0.9582601944,0.9697374583
+10,generation 2,0.9622349722,0.9714371667
+10,state after generation 2,0.9588901667,0.9687889167
+10,generation 1 with knowledge of 2 generations,0.9588901667,0.9687889167
+10,generation 3,0.9622349722,0.9714371667
+10,state after generation 3,0.9612067778,0.9709166667
+10,generation 1 with knowledge of 3 generations,0.9612067778,0.9709166667
+10,generation 4,0.9622349722,0.9714371667
+10,state after generation 4,0.9633238056,0.9699306667
+10,generation 1 with knowledge of 4 generations,0.9633238056,0.9699306667
+10,generation 5,0.9622349722,0.9714371667
+10,state after generation 5,0.9626195278,0.9709054167
+10,generation 1 with knowledge of 5 generations,0.9626195278,0.9709054167
+10,generation 6,0.9622349722,0.9714371667
+10,state after generation 6,0.9622349722,0.9714371667
+10,generation 1 with knowledge of 6 generations,0.9622349722,0.9714371667
+11,generation 0,0.9136204722,0.9320107917
+11,fixed reuse,0.9627727778,0.9656625
+11,generation 0 with evolved solver,0.9493805833,0.9527147917
+11,"generation 1, 2x computing",0.9613110833,0.9688304583
+11,"generation 1, 4x computing",0.9619236111,0.9666078333
+11,"generation 6, no knowledge",0.9136204722,0.9320107917
+11,"generation 6, scrambled solvers",0.8781773333,0.9340817917
+11,"generation 6, scrambled results",0.9587013889,0.9613149167
+11,"generation 6, scrambled problem descriptions",0.9480598889,0.9594370417
+11,"generation 6, failures removed",0.9627727778,0.9656625
+11,"generation 6, first-generation knowledge only",0.955107,0.95819875
+11,"generation 6, knowledge from fixed improver",0.9605598333,0.9652465417
+11,blind choice,0.9639839722,0.9639333333
+11,generation 6 without its first part,0.9627727778,0.9656625
+11,generation 6 without its second part,0.9627727778,0.9656625
+11,made with knowledge of 6 generations,0.96205,0.96436725
+11,made with knowledge of 1 generation,0.9630675833,0.9641938333
+11,made without such knowledge,0.9627727778,0.9656625
+11,made by blind choice,0.9627727778,0.9656625
+11,generation 1,0.9627727778,0.9656625
+11,state after generation 1,0.955107,0.95819875
+11,generation 1 with knowledge of 1 generation,0.955107,0.95819875
+11,generation 2,0.9627727778,0.9656625
+11,state after generation 2,0.9608881944,0.965543
+11,generation 1 with knowledge of 2 generations,0.9608881944,0.965543
+11,generation 3,0.9627727778,0.9656625
+11,state after generation 3,0.9625333889,0.963644375
+11,generation 1 with knowledge of 3 generations,0.9625333889,0.963644375
+11,generation 4,0.9627727778,0.9656625
+11,state after generation 4,0.9635832222,0.9651379583
+11,generation 1 with knowledge of 4 generations,0.9635832222,0.9651379583
+11,generation 5,0.9627727778,0.9656625
+11,state after generation 5,0.9625260833,0.9641394167
+11,generation 1 with knowledge of 5 generations,0.9625260833,0.9641394167
+11,generation 6,0.9627727778,0.9656625
+11,state after generation 6,0.9627727778,0.9656625
+11,generation 1 with knowledge of 6 generations,0.9627727778,0.9656625
+12,generation 0,0.9238797778,0.9420594167
+12,fixed reuse,0.9647580556,0.9645425833
+12,generation 0 with evolved solver,0.9503481667,0.9558634583
+12,"generation 1, 2x computing",0.9648520833,0.9669888333
+12,"generation 1, 4x computing",0.9649049167,0.9673208333
+12,"generation 6, no knowledge",0.9238797778,0.9420594167
+12,"generation 6, scrambled solvers",0.9046037778,0.9069152917
+12,"generation 6, scrambled results",0.9661003889,0.962712
+12,"generation 6, scrambled problem descriptions",0.9567808611,0.9564425
+12,"generation 6, failures removed",0.9647580556,0.9645425833
+12,"generation 6, first-generation knowledge only",0.9544510833,0.963897625
+12,"generation 6, knowledge from fixed improver",0.9662114722,0.965894125
+12,blind choice,0.9647580556,0.9645425833
+12,generation 6 without its first part,0.9647580556,0.9645425833
+12,generation 6 without its second part,0.9647580556,0.9645425833
+12,made with knowledge of 6 generations,0.96619775,0.9631983333
+12,made with knowledge of 1 generation,0.9656934444,0.9643874583
+12,made without such knowledge,0.9658761944,0.9687053333
+12,made by blind choice,0.9658761944,0.9687053333
+12,generation 1,0.9647580556,0.9645425833
+12,state after generation 1,0.9544510833,0.963897625
+12,generation 1 with knowledge of 1 generation,0.9544510833,0.963897625
+12,generation 2,0.9647580556,0.9645425833
+12,state after generation 2,0.9637163333,0.9634706667
+12,generation 1 with knowledge of 2 generations,0.9637163333,0.9634706667
+12,generation 3,0.9647580556,0.9645425833
+12,state after generation 3,0.9654375833,0.966619375
+12,generation 1 with knowledge of 3 generations,0.9654375833,0.966619375
+12,generation 4,0.9647580556,0.9645425833
+12,state after generation 4,0.9646886944,0.9623590417
+12,generation 1 with knowledge of 4 generations,0.9646886944,0.9623590417
+12,generation 5,0.9647580556,0.9645425833
+12,state after generation 5,0.9646730833,0.9632676667
+12,generation 1 with knowledge of 5 generations,0.9646730833,0.9632676667
+12,generation 6,0.9647580556,0.9645425833
+12,state after generation 6,0.9647580556,0.9645425833
+12,generation 1 with knowledge of 6 generations,0.9647580556,0.9645425833
+13,generation 0,0.9061251944,0.9491955833
+13,fixed reuse,0.960832,0.962643
+13,generation 0 with evolved solver,0.9464946944,0.9567744167
+13,"generation 1, 2x computing",0.9607689444,0.964126875
+13,"generation 1, 4x computing",0.9616137778,0.96642675
+13,"generation 6, no knowledge",0.89514725,0.9256141667
+13,"generation 6, scrambled solvers",0.63469925,0.7439979583
+13,"generation 6, scrambled results",0.9591259444,0.9587657917
+13,"generation 6, scrambled problem descriptions",0.9224766111,0.9163265
+13,"generation 6, failures removed",0.9585831944,0.962695125
+13,"generation 6, first-generation knowledge only",0.9566975556,0.9617795417
+13,"generation 6, knowledge from fixed improver",0.9617738333,0.962118625
+13,blind choice,0.9595718611,0.9601274583
+13,generation 6 without its first part,0.9602578333,0.957674
+13,generation 6 without its second part,0.96052325,0.9596379583
+13,made with knowledge of 6 generations,0.96003525,0.9599135417
+13,made with knowledge of 1 generation,0.9600995278,0.95862725
+13,made without such knowledge,0.9612098611,0.9634100833
+13,made by blind choice,0.9612098611,0.9634100833
+13,generation 1,0.960832,0.962643
+13,state after generation 1,0.9552443889,0.9624801667
+13,generation 1 with knowledge of 1 generation,0.9552443889,0.9624801667
+13,generation 2,0.9602578333,0.957674
+13,state after generation 2,0.9579100278,0.961844125
+13,generation 1 with knowledge of 2 generations,0.9569555,0.959570125
+13,generation 3,0.9602578333,0.957674
+13,state after generation 3,0.9588981944,0.95877125
+13,generation 1 with knowledge of 3 generations,0.9589837222,0.9607011667
+13,generation 4,0.9602578333,0.957674
+13,state after generation 4,0.9593226389,0.9578310833
+13,generation 1 with knowledge of 4 generations,0.9599823333,0.9639565
+13,generation 5,0.9602578333,0.957674
+13,state after generation 5,0.960769,0.9578404583
+13,generation 1 with knowledge of 5 generations,0.9598994722,0.9622182917
+13,generation 6,0.9602578333,0.957674
+13,state after generation 6,0.9602578333,0.957674
+13,generation 1 with knowledge of 6 generations,0.960832,0.962643
+14,generation 0,0.9157573056,0.930046
+14,fixed reuse,0.9598771111,0.9607687083
+14,generation 0 with evolved solver,0.9510943611,0.9505875417
+14,"generation 1, 2x computing",0.9565954167,0.9645871667
+14,"generation 1, 4x computing",0.96011925,0.965201
+14,"generation 6, no knowledge",0.9239481944,0.939905
+14,"generation 6, scrambled solvers",0.7648358056,0.8549549583
+14,"generation 6, scrambled results",0.9574865833,0.955394875
+14,"generation 6, scrambled problem descriptions",0.9441976944,0.9451454583
+14,"generation 6, failures removed",0.9594330556,0.9590235417
+14,"generation 6, first-generation knowledge only",0.9521388611,0.9598279167
+14,"generation 6, knowledge from fixed improver",0.9560481667,0.9589210417
+14,blind choice,0.9598771111,0.9607687083
+14,generation 6 without its first part,0.9565466389,0.9596635833
+14,generation 6 without its second part,0.9595381944,0.9625722917
+14,made with knowledge of 6 generations,0.9590045278,0.96412075
+14,made with knowledge of 1 generation,0.9608209167,0.96239425
+14,made without such knowledge,0.9598771111,0.9607687083
+14,made by blind choice,0.9598771111,0.9607687083
+14,generation 1,0.9565466389,0.9596635833
+14,state after generation 1,0.9521388611,0.9598279167
+14,generation 1 with knowledge of 1 generation,0.9521388611,0.9598279167
+14,generation 2,0.9565466389,0.9596635833
+14,state after generation 2,0.95569725,0.9574324583
+14,generation 1 with knowledge of 2 generations,0.95569725,0.9574324583
+14,generation 3,0.9565466389,0.9596635833
+14,state after generation 3,0.9559093611,0.9588876667
+14,generation 1 with knowledge of 3 generations,0.9559093611,0.9588876667
+14,generation 4,0.9565466389,0.9596635833
+14,state after generation 4,0.9573544167,0.960110125
+14,generation 1 with knowledge of 4 generations,0.9573544167,0.960110125
+14,generation 5,0.9565466389,0.9596635833
+14,state after generation 5,0.9583119444,0.9596592083
+14,generation 1 with knowledge of 5 generations,0.9583119444,0.9596592083
+14,generation 6,0.9565466389,0.9596635833
+14,state after generation 6,0.9565466389,0.9596635833
+14,generation 1 with knowledge of 6 generations,0.9565466389,0.9596635833
+15,generation 0,0.9114469167,0.9177925417
+15,fixed reuse,0.9655573056,0.9615743333
+15,generation 0 with evolved solver,0.9523523056,0.9585655417
+15,"generation 1, 2x computing",0.964602,0.966815875
+15,"generation 1, 4x computing",0.9640949722,0.9628299167
+15,"generation 6, no knowledge",0.9279532778,0.9356475417
+15,"generation 6, scrambled solvers",0.6768791389,0.730849
+15,"generation 6, scrambled results",0.9649110556,0.9687572083
+15,"generation 6, scrambled problem descriptions",0.9525495278,0.9505765833
+15,"generation 6, failures removed",0.9642160833,0.9662855417
+15,"generation 6, first-generation knowledge only",0.9566273889,0.96424575
+15,"generation 6, knowledge from fixed improver",0.96124525,0.9670429583
+15,blind choice,0.9652465556,0.9643377083
+15,generation 6 without its first part,0.9646956389,0.9654699583
+15,generation 6 without its second part,0.9650158333,0.96696875
+15,made with knowledge of 6 generations,0.9638678333,0.9438816667
+15,made with knowledge of 1 generation,0.9644343611,0.9656157083
+15,made without such knowledge,0.9655573056,0.9615743333
+15,made by blind choice,0.9655573056,0.9615743333
+15,generation 1,0.9662872222,0.96159775
+15,state after generation 1,0.9563416667,0.963702
+15,generation 1 with knowledge of 1 generation,0.9563416667,0.963702
+15,generation 2,0.9645428056,0.96822925
+15,state after generation 2,0.9617936667,0.9675115417
+15,generation 1 with knowledge of 2 generations,0.9591373611,0.9608816667
+15,generation 3,0.9645428056,0.96822925
+15,state after generation 3,0.9651009444,0.9659375
+15,generation 1 with knowledge of 3 generations,0.9628600556,0.9622911667
+15,generation 4,0.9645428056,0.96822925
+15,state after generation 4,0.9640676944,0.965686875
+15,generation 1 with knowledge of 4 generations,0.9625975,0.960665125
+15,generation 5,0.9645428056,0.96822925
+15,state after generation 5,0.9647170833,0.9686772083
+15,generation 1 with knowledge of 5 generations,0.9655933889,0.9628727083
+15,generation 6,0.9645428056,0.96822925
+15,state after generation 6,0.9645428056,0.96822925
+15,generation 1 with knowledge of 6 generations,0.9662872222,0.96159775
+16,generation 0,0.9186665278,0.9314533333
+16,fixed reuse,0.9648786111,0.9577764583
+16,generation 0 with evolved solver,0.9477080278,0.9490706667
+16,"generation 1, 2x computing",0.9622659167,0.9632467083
+16,"generation 1, 4x computing",0.9617980833,0.9624982917
+16,"generation 6, no knowledge",0.9154579444,0.9261952083
+16,"generation 6, scrambled solvers",0.9046449167,0.9247385
+16,"generation 6, scrambled results",0.9612190278,0.9594573333
+16,"generation 6, scrambled problem descriptions",0.9513715556,0.9517744167
+16,"generation 6, failures removed",0.9633393333,0.9566094167
+16,"generation 6, first-generation knowledge only",0.9564515833,0.959080875
+16,"generation 6, knowledge from fixed improver",0.9572829722,0.96423225
+16,blind choice,0.9637747222,0.963605875
+16,generation 6 without its first part,0.9633393333,0.9566094167
+16,generation 6 without its second part,0.9633393333,0.9566094167
+16,made with knowledge of 6 generations,0.9642331389,0.9628925
+16,made with knowledge of 1 generation,0.9621337222,0.957455
+16,made without such knowledge,0.9632056111,0.9586202917
+16,made by blind choice,0.9633515833,0.9569286667
+16,generation 1,0.9633393333,0.9566094167
+16,state after generation 1,0.9564515833,0.959080875
+16,generation 1 with knowledge of 1 generation,0.9564515833,0.959080875
+16,generation 2,0.9633393333,0.9566094167
+16,state after generation 2,0.9601621944,0.9587425
+16,generation 1 with knowledge of 2 generations,0.9601621944,0.9587425
+16,generation 3,0.9633393333,0.9566094167
+16,state after generation 3,0.9611948611,0.958380375
+16,generation 1 with knowledge of 3 generations,0.9611948611,0.958380375
+16,generation 4,0.9633393333,0.9566094167
+16,state after generation 4,0.9621362222,0.9596191667
+16,generation 1 with knowledge of 4 generations,0.9621362222,0.9596191667
+16,generation 5,0.9633393333,0.9566094167
+16,state after generation 5,0.9633661111,0.957160375
+16,generation 1 with knowledge of 5 generations,0.9633661111,0.957160375
+16,generation 6,0.9633393333,0.9566094167
+16,state after generation 6,0.9633393333,0.9566094167
+16,generation 1 with knowledge of 6 generations,0.9633393333,0.9566094167
+17,generation 0,0.9168857778,0.92996025
+17,fixed reuse,0.9665251944,0.9665021667
+17,generation 0 with evolved solver,0.9594500556,0.9602244167
+17,"generation 1, 2x computing",0.9660295,0.9672384583
+17,"generation 1, 4x computing",0.9653879444,0.9694514167
+17,"generation 6, no knowledge",0.92319275,0.951925
+17,"generation 6, scrambled solvers",0.7167480278,0.8118365
+17,"generation 6, scrambled results",0.9659938889,0.9621709583
+17,"generation 6, scrambled problem descriptions",0.9505139722,0.9614349167
+17,"generation 6, failures removed",0.9673246111,0.9656852917
+17,"generation 6, first-generation knowledge only",0.9617376389,0.9674009583
+17,"generation 6, knowledge from fixed improver",0.9659055833,0.9671144583
+17,blind choice,0.9659658056,0.9659611667
+17,generation 6 without its first part,0.9675244167,0.9660595417
+17,generation 6 without its second part,0.9673246111,0.9656852917
+17,made with knowledge of 6 generations,0.9677424444,0.965599
+17,made with knowledge of 1 generation,0.9666828611,0.9675260833
+17,made without such knowledge,0.9665251944,0.9665021667
+17,made by blind choice,0.9665251944,0.9665021667
+17,generation 1,0.9654813056,0.9656347083
+17,state after generation 1,0.960778,0.9648085
+17,generation 1 with knowledge of 1 generation,0.960778,0.9648085
+17,generation 2,0.9654813056,0.9656347083
+17,state after generation 2,0.9626768333,0.96647325
+17,generation 1 with knowledge of 2 generations,0.9626768333,0.96647325
+17,generation 3,0.9654813056,0.9656347083
+17,state after generation 3,0.9649178056,0.9667812917
+17,generation 1 with knowledge of 3 generations,0.9649178056,0.9667812917
+17,generation 4,0.9654813056,0.9656347083
+17,state after generation 4,0.9639086389,0.967306875
+17,generation 1 with knowledge of 4 generations,0.9639086389,0.967306875
+17,generation 5,0.9654813056,0.9656347083
+17,state after generation 5,0.9645627778,0.967998375
+17,generation 1 with knowledge of 5 generations,0.9645627778,0.967998375
+17,generation 6,0.9673246111,0.9656852917
+17,state after generation 6,0.9673246111,0.9656852917
+17,generation 1 with knowledge of 6 generations,0.9654813056,0.9656347083
+18,generation 0,0.9153827778,0.9292069583
+18,fixed reuse,0.9626911111,0.9699800417
+18,generation 0 with evolved solver,0.9568231944,0.956687875
+18,"generation 1, 2x computing",0.9500056944,0.9660541667
+18,"generation 1, 4x computing",0.9602770278,0.9683987083
+18,"generation 6, no knowledge",0.9287300833,0.949777875
+18,"generation 6, scrambled solvers",0.7690687222,0.7549445833
+18,"generation 6, scrambled results",0.9586895833,0.9671147917
+18,"generation 6, scrambled problem descriptions",0.9432875833,0.9579584167
+18,"generation 6, failures removed",0.9628065,0.9701132083
+18,"generation 6, first-generation knowledge only",0.9573527222,0.9680465833
+18,"generation 6, knowledge from fixed improver",0.9598073333,0.9691287083
+18,blind choice,0.96422925,0.9714251667
+18,generation 6 without its first part,0.9617793611,0.969536625
+18,generation 6 without its second part,0.9610087778,0.9687867917
+18,made with knowledge of 6 generations,0.9624188889,0.9701923333
+18,made with knowledge of 1 generation,0.9617781944,0.9705513333
+18,made without such knowledge,0.9625529167,0.9694994583
+18,made by blind choice,0.9625529167,0.9694994583
+18,generation 1,0.9409231944,0.9604812083
+18,state after generation 1,0.9424501111,0.9582379583
+18,generation 1 with knowledge of 1 generation,0.9424501111,0.9582379583
+18,generation 2,0.9495230278,0.9642990833
+18,state after generation 2,0.9470656667,0.9640104167
+18,generation 1 with knowledge of 2 generations,0.9439459722,0.9613566667
+18,generation 3,0.9515643611,0.9643487083
+18,state after generation 3,0.9529718333,0.9657785
+18,generation 1 with knowledge of 3 generations,0.9468510278,0.961627375
+18,generation 4,0.9625203056,0.9676305417
+18,state after generation 4,0.9611563611,0.968663625
+18,generation 1 with knowledge of 4 generations,0.94314625,0.9616678333
+18,generation 5,0.9614719722,0.967750875
+18,state after generation 5,0.9623595278,0.9707245833
+18,generation 1 with knowledge of 5 generations,0.9426046111,0.9614324167
+18,generation 6,0.9614719722,0.967750875
+18,state after generation 6,0.9614719722,0.967750875
+18,generation 1 with knowledge of 6 generations,0.9409231944,0.9604812083
+19,generation 0,0.9223615,0.9315521667
+19,fixed reuse,0.9588339167,0.9669731667
+19,generation 0 with evolved solver,0.9480916944,0.9611985417
+19,"generation 1, 2x computing",0.9621538889,0.96912775
+19,"generation 1, 4x computing",0.9615499722,0.9691085417
+19,"generation 6, no knowledge",0.9173433056,0.9262991667
+19,"generation 6, scrambled solvers",0.7983006389,0.8116503333
+19,"generation 6, scrambled results",0.9592900833,0.9658117083
+19,"generation 6, scrambled problem descriptions",0.9503626111,0.96431275
+19,"generation 6, failures removed",0.96144825,0.9681343333
+19,"generation 6, first-generation knowledge only",0.9553243611,0.9691485417
+19,"generation 6, knowledge from fixed improver",0.9569435278,0.9660135
+19,blind choice,0.9593624444,0.9671935
+19,generation 6 without its first part,0.9620654444,0.968085
+19,generation 6 without its second part,0.96144825,0.9681343333
+19,made with knowledge of 6 generations,0.9630473333,0.9689806667
+19,made with knowledge of 1 generation,0.9611568611,0.9652740833
+19,made without such knowledge,0.9588339167,0.9669731667
+19,made by blind choice,0.9588339167,0.9669731667
+19,generation 1,0.9620570278,0.9685504167
+19,state after generation 1,0.9516874722,0.9665960417
+19,generation 1 with knowledge of 1 generation,0.9516874722,0.9665960417
+19,generation 2,0.96144825,0.9681343333
+19,state after generation 2,0.9578918056,0.9661173333
+19,generation 1 with knowledge of 2 generations,0.9576123889,0.9657848333
+19,generation 3,0.96144825,0.9681343333
+19,state after generation 3,0.9608136944,0.9682530833
+19,generation 1 with knowledge of 3 generations,0.9603264722,0.966139125
+19,generation 4,0.96144825,0.9681343333
+19,state after generation 4,0.9612605833,0.9682970417
+19,generation 1 with knowledge of 4 generations,0.9604260556,0.966353125
+19,generation 5,0.96144825,0.9681343333
+19,state after generation 5,0.9611392778,0.9673640833
+19,generation 1 with knowledge of 5 generations,0.9610724444,0.968708375
+19,generation 6,0.96144825,0.9681343333
+19,state after generation 6,0.96144825,0.9681343333
+19,generation 1 with knowledge of 6 generations,0.9620570278,0.9685504167
+20,generation 0,0.9089455833,0.943753875
+20,fixed reuse,0.9631671389,0.9611282917
+20,generation 0 with evolved solver,0.9585773611,0.9592460417
+20,"generation 1, 2x computing",0.9616134167,0.96560825
+20,"generation 1, 4x computing",0.9633221389,0.9683184583
+20,"generation 6, no knowledge",0.9148315,0.940427125
+20,"generation 6, scrambled solvers",0.8946423611,0.9195987083
+20,"generation 6, scrambled results",0.9582431667,0.9618225
+20,"generation 6, scrambled problem descriptions",0.9512796389,0.9524994167
+20,"generation 6, failures removed",0.9609352222,0.9616671667
+20,"generation 6, first-generation knowledge only",0.9535788889,0.9422878333
+20,"generation 6, knowledge from fixed improver",0.9580715833,0.96462675
+20,blind choice,0.9617326111,0.9634493333
+20,generation 6 without its first part,0.9609352222,0.9616671667
+20,generation 6 without its second part,0.9609352222,0.9616671667
+20,made with knowledge of 6 generations,0.9631671389,0.9611282917
+20,made with knowledge of 1 generation,0.9628504167,0.9650653333
+20,made without such knowledge,0.9631671389,0.9611282917
+20,made by blind choice,0.9647707778,0.9641899167
+20,generation 1,0.9609352222,0.9616671667
+20,state after generation 1,0.9535788889,0.9422878333
+20,generation 1 with knowledge of 1 generation,0.9535788889,0.9422878333
+20,generation 2,0.9609352222,0.9616671667
+20,state after generation 2,0.9573261667,0.9487670833
+20,generation 1 with knowledge of 2 generations,0.9573261667,0.9487670833
+20,generation 3,0.9609352222,0.9616671667
+20,state after generation 3,0.9593947778,0.9603295
+20,generation 1 with knowledge of 3 generations,0.9593947778,0.9603295
+20,generation 4,0.9609352222,0.9616671667
+20,state after generation 4,0.9597841944,0.9626457917
+20,generation 1 with knowledge of 4 generations,0.9597841944,0.9626457917
+20,generation 5,0.9609352222,0.9616671667
+20,state after generation 5,0.9609984722,0.96207825
+20,generation 1 with knowledge of 5 generations,0.9609984722,0.96207825
+20,generation 6,0.9609352222,0.9616671667
+20,state after generation 6,0.9609352222,0.9616671667
+20,generation 1 with knowledge of 6 generations,0.9609352222,0.9616671667
+21,generation 0,0.9058168333,0.9444732917
+21,fixed reuse,0.9580065,0.9698165833
+21,generation 0 with evolved solver,0.9365151667,0.9650677083
+21,"generation 1, 2x computing",0.9575965,0.9698048333
+21,"generation 1, 4x computing",0.9586181944,0.97094725
+21,"generation 6, no knowledge",0.9173132222,0.945037875
+21,"generation 6, scrambled solvers",0.8499601944,0.8925143333
+21,"generation 6, scrambled results",0.9553903333,0.9671653333
+21,"generation 6, scrambled problem descriptions",0.9406259167,0.9669240833
+21,"generation 6, failures removed",0.9582733611,0.9697967917
+21,"generation 6, first-generation knowledge only",0.9520475556,0.9660371667
+21,"generation 6, knowledge from fixed improver",0.9589346389,0.970743125
+21,blind choice,0.9594960278,0.9703395
+21,generation 6 without its first part,0.9589133056,0.9713415833
+21,generation 6 without its second part,0.9562279722,0.9681670417
+21,made with knowledge of 6 generations,0.95630075,0.9717659583
+21,made with knowledge of 1 generation,0.9594860278,0.9684779583
+21,made without such knowledge,0.9586486944,0.970636375
+21,made by blind choice,0.9565053611,0.9695299583
+21,generation 1,0.959073,0.97026975
+21,state after generation 1,0.9510476944,0.966051875
+21,generation 1 with knowledge of 1 generation,0.9510476944,0.966051875
+21,generation 2,0.9585503889,0.9717084167
+21,state after generation 2,0.9531528611,0.9669266667
+21,generation 1 with knowledge of 2 generations,0.9538421667,0.9692650417
+21,generation 3,0.9585503889,0.9717084167
+21,state after generation 3,0.9543581944,0.969105375
+21,generation 1 with knowledge of 3 generations,0.9581954444,0.9689541667
+21,generation 4,0.9585503889,0.9717084167
+21,state after generation 4,0.9555955556,0.9686049583
+21,generation 1 with knowledge of 4 generations,0.9576762222,0.9681000833
+21,generation 5,0.9585503889,0.9717084167
+21,state after generation 5,0.9570108056,0.969097875
+21,generation 1 with knowledge of 5 generations,0.9582076944,0.969078625
+21,generation 6,0.9585503889,0.9717084167
+21,state after generation 6,0.9585503889,0.9717084167
+21,generation 1 with knowledge of 6 generations,0.959073,0.97026975
+22,generation 0,0.9136263611,0.91846575
+22,fixed reuse,0.9604818333,0.9645571667
+22,generation 0 with evolved solver,0.9516625,0.9595812083
+22,"generation 1, 2x computing",0.9621494722,0.9671875
+22,"generation 1, 4x computing",0.9637769444,0.965773125
+22,"generation 6, no knowledge",0.9136263611,0.91846575
+22,"generation 6, scrambled solvers",0.8345514167,0.852534625
+22,"generation 6, scrambled results",0.9599261389,0.9618605417
+22,"generation 6, scrambled problem descriptions",0.9560454722,0.9607587917
+22,"generation 6, failures removed",0.9624933333,0.9631734167
+22,"generation 6, first-generation knowledge only",0.9557424722,0.9647865833
+22,"generation 6, knowledge from fixed improver",0.9596608333,0.963424125
+22,blind choice,0.9604818333,0.9645571667
+22,generation 6 without its first part,0.9624933333,0.9631734167
+22,generation 6 without its second part,0.9624933333,0.9631734167
+22,made with knowledge of 6 generations,0.9604818333,0.9645571667
+22,made with knowledge of 1 generation,0.9604818333,0.9645571667
+22,made without such knowledge,0.9604818333,0.9645571667
+22,made by blind choice,0.9604818333,0.9645571667
+22,generation 1,0.9624933333,0.9631734167
+22,state after generation 1,0.9557424722,0.9647865833
+22,generation 1 with knowledge of 1 generation,0.9557424722,0.9647865833
+22,generation 2,0.9624933333,0.9631734167
+22,state after generation 2,0.9569373889,0.9627531667
+22,generation 1 with knowledge of 2 generations,0.9569373889,0.9627531667
+22,generation 3,0.9624933333,0.9631734167
+22,state after generation 3,0.9595321389,0.96559075
+22,generation 1 with knowledge of 3 generations,0.9595321389,0.96559075
+22,generation 4,0.9624933333,0.9631734167
+22,state after generation 4,0.9620323889,0.964702625
+22,generation 1 with knowledge of 4 generations,0.9620323889,0.964702625
+22,generation 5,0.9624933333,0.9631734167
+22,state after generation 5,0.9610695278,0.9632574167
+22,generation 1 with knowledge of 5 generations,0.9610695278,0.9632574167
+22,generation 6,0.9624933333,0.9631734167
+22,state after generation 6,0.9624933333,0.9631734167
+22,generation 1 with knowledge of 6 generations,0.9624933333,0.9631734167
+23,generation 0,0.9095056389,0.9286012917
+23,fixed reuse,0.9638116944,0.9631982083
+23,generation 0 with evolved solver,0.9533296389,0.9551074167
+23,"generation 1, 2x computing",0.9624311389,0.9654186667
+23,"generation 1, 4x computing",0.9630121389,0.9671093333
+23,"generation 6, no knowledge",0.9095056389,0.9286012917
+23,"generation 6, scrambled solvers",0.88037525,0.88716325
+23,"generation 6, scrambled results",0.9606122222,0.9630259167
+23,"generation 6, scrambled problem descriptions",0.9456815,0.95585325
+23,"generation 6, failures removed",0.9638116944,0.9631982083
+23,"generation 6, first-generation knowledge only",0.9569876667,0.9617092917
+23,"generation 6, knowledge from fixed improver",0.9584708889,0.9651019583
+23,blind choice,0.96302875,0.9647592083
+23,generation 6 without its first part,0.9638116944,0.9631982083
+23,generation 6 without its second part,0.9638116944,0.9631982083
+23,made with knowledge of 6 generations,0.9624649444,0.9642489167
+23,made with knowledge of 1 generation,0.9627740833,0.965498
+23,made without such knowledge,0.9638116944,0.9631982083
+23,made by blind choice,0.9633359722,0.962655
+23,generation 1,0.9638116944,0.9631982083
+23,state after generation 1,0.9569876667,0.9617092917
+23,generation 1 with knowledge of 1 generation,0.9569876667,0.9617092917
+23,generation 2,0.9638116944,0.9631982083
+23,state after generation 2,0.9596083889,0.9656973333
+23,generation 1 with knowledge of 2 generations,0.9596083889,0.9656973333
+23,generation 3,0.9638116944,0.9631982083
+23,state after generation 3,0.9606758889,0.9632474583
+23,generation 1 with knowledge of 3 generations,0.9606758889,0.9632474583
+23,generation 4,0.9638116944,0.9631982083
+23,state after generation 4,0.9622351944,0.9646865
+23,generation 1 with knowledge of 4 generations,0.9622351944,0.9646865
+23,generation 5,0.9638116944,0.9631982083
+23,state after generation 5,0.9636260278,0.9658504167
+23,generation 1 with knowledge of 5 generations,0.9636260278,0.9658504167
+23,generation 6,0.9638116944,0.9631982083
+23,state after generation 6,0.9638116944,0.9631982083
+23,generation 1 with knowledge of 6 generations,0.9638116944,0.9631982083
+24,generation 0,0.9192126389,0.9418048333
+24,fixed reuse,0.9644588333,0.9695551667
+24,generation 0 with evolved solver,0.9436206389,0.9634456667
+24,"generation 1, 2x computing",0.9656081389,0.9692340833
+24,"generation 1, 4x computing",0.9636105,0.970126
+24,"generation 6, no knowledge",0.9183895278,0.9505546667
+24,"generation 6, scrambled solvers",0.9361103333,0.953854125
+24,"generation 6, scrambled results",0.9623060833,0.9693639167
+24,"generation 6, scrambled problem descriptions",0.9471638056,0.9609795
+24,"generation 6, failures removed",0.9639231944,0.9711222917
+24,"generation 6, first-generation knowledge only",0.9622480278,0.9707655
+24,"generation 6, knowledge from fixed improver",0.9578956944,0.9663694583
+24,blind choice,0.9644588333,0.9695551667
+24,generation 6 without its first part,0.9639231944,0.9711222917
+24,generation 6 without its second part,0.9639231944,0.9711222917
+24,made with knowledge of 6 generations,0.9648179722,0.970273125
+24,made with knowledge of 1 generation,0.9647556111,0.9698009583
+24,made without such knowledge,0.9644588333,0.9695551667
+24,made by blind choice,0.9644588333,0.9695551667
+24,generation 1,0.9639231944,0.9711222917
+24,state after generation 1,0.9622480278,0.9707655
+24,generation 1 with knowledge of 1 generation,0.9622480278,0.9707655
+24,generation 2,0.9639231944,0.9711222917
+24,state after generation 2,0.9632673056,0.9707135833
+24,generation 1 with knowledge of 2 generations,0.9632673056,0.9707135833
+24,generation 3,0.9639231944,0.9711222917
+24,state after generation 3,0.9650716111,0.97085125
+24,generation 1 with knowledge of 3 generations,0.9650716111,0.97085125
+24,generation 4,0.9639231944,0.9711222917
+24,state after generation 4,0.9638048889,0.9707069167
+24,generation 1 with knowledge of 4 generations,0.9638048889,0.9707069167
+24,generation 5,0.9639231944,0.9711222917
+24,state after generation 5,0.9631418889,0.970945875
+24,generation 1 with knowledge of 5 generations,0.9631418889,0.970945875
+24,generation 6,0.9639231944,0.9711222917
+24,state after generation 6,0.9639231944,0.9711222917
+24,generation 1 with knowledge of 6 generations,0.9639231944,0.9711222917
+25,generation 0,0.9252523056,0.93617925
+25,fixed reuse,0.9652041389,0.9646715833
+25,generation 0 with evolved solver,0.95304,0.95979075
+25,"generation 1, 2x computing",0.9652803611,0.9652194167
+25,"generation 1, 4x computing",0.9637025833,0.9660430833
+25,"generation 6, no knowledge",0.9252523056,0.93617925
+25,"generation 6, scrambled solvers",0.9222815,0.9262198333
+25,"generation 6, scrambled results",0.9637201944,0.9684249583
+25,"generation 6, scrambled problem descriptions",0.9503164444,0.963045375
+25,"generation 6, failures removed",0.9652041389,0.9646715833
+25,"generation 6, first-generation knowledge only",0.9595106111,0.9648060417
+25,"generation 6, knowledge from fixed improver",0.9619678889,0.9662515833
+25,blind choice,0.9656378056,0.9654484583
+25,generation 6 without its first part,0.9652041389,0.9646715833
+25,generation 6 without its second part,0.9652041389,0.9646715833
+25,made with knowledge of 6 generations,0.9656054167,0.9670861667
+25,made with knowledge of 1 generation,0.9631091111,0.9696964583
+25,made without such knowledge,0.9655129167,0.96705275
+25,made by blind choice,0.9655129167,0.96705275
+25,generation 1,0.9652041389,0.9646715833
+25,state after generation 1,0.9595106111,0.9648060417
+25,generation 1 with knowledge of 1 generation,0.9595106111,0.9648060417
+25,generation 2,0.9652041389,0.9646715833
+25,state after generation 2,0.9626219167,0.9670171667
+25,generation 1 with knowledge of 2 generations,0.9626219167,0.9670171667
+25,generation 3,0.9652041389,0.9646715833
+25,state after generation 3,0.9635923056,0.9652167083
+25,generation 1 with knowledge of 3 generations,0.9635923056,0.9652167083
+25,generation 4,0.9652041389,0.9646715833
+25,state after generation 4,0.9637749444,0.9683090417
+25,generation 1 with knowledge of 4 generations,0.9637749444,0.9683090417
+25,generation 5,0.9652041389,0.9646715833
+25,state after generation 5,0.9640508333,0.9666739167
+25,generation 1 with knowledge of 5 generations,0.9640508333,0.9666739167
+25,generation 6,0.9652041389,0.9646715833
+25,state after generation 6,0.9652041389,0.9646715833
+25,generation 1 with knowledge of 6 generations,0.9652041389,0.9646715833
+26,generation 0,0.9235188333,0.93540325
+26,fixed reuse,0.9668531667,0.965307375
+26,generation 0 with evolved solver,0.9499900278,0.9566019167
+26,"generation 1, 2x computing",0.9651649722,0.9635388333
+26,"generation 1, 4x computing",0.9635540833,0.9652172917
+26,"generation 6, no knowledge",0.9250933611,0.9217937083
+26,"generation 6, scrambled solvers",0.5603946111,0.7186436667
+26,"generation 6, scrambled results",0.9654924444,0.9630585417
+26,"generation 6, scrambled problem descriptions",0.9257815556,0.9398066667
+26,"generation 6, failures removed",0.9667745278,0.9634795
+26,"generation 6, first-generation knowledge only",0.9653445833,0.9608654167
+26,"generation 6, knowledge from fixed improver",0.9594168333,0.964472
+26,blind choice,0.9668531667,0.965307375
+26,generation 6 without its first part,0.9657985278,0.964230375
+26,generation 6 without its second part,0.9664474722,0.9642831667
+26,made with knowledge of 6 generations,0.9668531667,0.965307375
+26,made with knowledge of 1 generation,0.9668531667,0.965307375
+26,made without such knowledge,0.9668531667,0.965307375
+26,made by blind choice,0.9668531667,0.965307375
+26,generation 1,0.9651318611,0.965552375
+26,state after generation 1,0.9629923611,0.9617325833
+26,generation 1 with knowledge of 1 generation,0.9629923611,0.9617325833
+26,generation 2,0.9651318611,0.965552375
+26,state after generation 2,0.9649197778,0.9651930417
+26,generation 1 with knowledge of 2 generations,0.9649197778,0.9651930417
+26,generation 3,0.9651318611,0.965552375
+26,state after generation 3,0.9647130833,0.965417375
+26,generation 1 with knowledge of 3 generations,0.9647130833,0.965417375
+26,generation 4,0.9651318611,0.965552375
+26,state after generation 4,0.9642508889,0.9657231667
+26,generation 1 with knowledge of 4 generations,0.9642508889,0.9657231667
+26,generation 5,0.9657985278,0.964230375
+26,state after generation 5,0.9651075,0.963445125
+26,generation 1 with knowledge of 5 generations,0.9653243889,0.964649375
+26,generation 6,0.9657985278,0.964230375
+26,state after generation 6,0.9657985278,0.964230375
+26,generation 1 with knowledge of 6 generations,0.9651318611,0.965552375
+27,generation 0,0.9211556667,0.9376042917
+27,fixed reuse,0.9640488333,0.9680149583
+27,generation 0 with evolved solver,0.9532308889,0.9501667083
+27,"generation 1, 2x computing",0.9649886389,0.9692020417
+27,"generation 1, 4x computing",0.9618689444,0.9687751667
+27,"generation 6, no knowledge",0.9233300833,0.932898125
+27,"generation 6, scrambled solvers",0.8550235556,0.9370829583
+27,"generation 6, scrambled results",0.9622014722,0.9680510833
+27,"generation 6, scrambled problem descriptions",0.9539848056,0.9650742083
+27,"generation 6, failures removed",0.9643120278,0.9689727917
+27,"generation 6, first-generation knowledge only",0.9606677778,0.9642141667
+27,"generation 6, knowledge from fixed improver",0.9588499167,0.9647834167
+27,blind choice,0.96512425,0.9673020833
+27,generation 6 without its first part,0.9643120278,0.9689727917
+27,generation 6 without its second part,0.9643120278,0.9689727917
+27,made with knowledge of 6 generations,0.9640832778,0.9662994167
+27,made with knowledge of 1 generation,0.9643668889,0.9680439583
+27,made without such knowledge,0.9646414167,0.9681405
+27,made by blind choice,0.9646414167,0.9681405
+27,generation 1,0.9643120278,0.9689727917
+27,state after generation 1,0.9606677778,0.9642141667
+27,generation 1 with knowledge of 1 generation,0.9606677778,0.9642141667
+27,generation 2,0.9643120278,0.9689727917
+27,state after generation 2,0.9619255556,0.967881625
+27,generation 1 with knowledge of 2 generations,0.9619255556,0.967881625
+27,generation 3,0.9643120278,0.9689727917
+27,state after generation 3,0.9626860833,0.9676059167
+27,generation 1 with knowledge of 3 generations,0.9626860833,0.9676059167
+27,generation 4,0.9643120278,0.9689727917
+27,state after generation 4,0.9635918611,0.9669560417
+27,generation 1 with knowledge of 4 generations,0.9635918611,0.9669560417
+27,generation 5,0.9643120278,0.9689727917
+27,state after generation 5,0.96413675,0.9673857083
+27,generation 1 with knowledge of 5 generations,0.96413675,0.9673857083
+27,generation 6,0.9643120278,0.9689727917
+27,state after generation 6,0.9643120278,0.9689727917
+27,generation 1 with knowledge of 6 generations,0.9643120278,0.9689727917
+28,generation 0,0.9080108056,0.9372462917
+28,fixed reuse,0.9626928333,0.9576916667
+28,generation 0 with evolved solver,0.9402976111,0.90993125
+28,"generation 1, 2x computing",0.9643922222,0.9665789583
+28,"generation 1, 4x computing",0.9626083333,0.9638350833
+28,"generation 6, no knowledge",0.9236169444,0.9439124167
+28,"generation 6, scrambled solvers",0.8667970278,0.8304964583
+28,"generation 6, scrambled results",0.9604521944,0.9610700833
+28,"generation 6, scrambled problem descriptions",0.9400306111,0.9302926667
+28,"generation 6, failures removed",0.9623228611,0.9572692917
+28,"generation 6, first-generation knowledge only",0.9585306111,0.960950375
+28,"generation 6, knowledge from fixed improver",0.9609002222,0.963598375
+28,blind choice,0.9620083056,0.9561606667
+28,generation 6 without its first part,0.9631113056,0.9599914583
+28,generation 6 without its second part,0.9620402778,0.9634750833
+28,made with knowledge of 6 generations,0.9634536111,0.9617632917
+28,made with knowledge of 1 generation,0.9627609722,0.9609635417
+28,made without such knowledge,0.9626928333,0.9576916667
+28,made by blind choice,0.9616156944,0.9615879583
+28,generation 1,0.9628946667,0.964167875
+28,state after generation 1,0.9586896944,0.955700625
+28,generation 1 with knowledge of 1 generation,0.9586896944,0.955700625
+28,generation 2,0.9631113056,0.9599914583
+28,state after generation 2,0.9601599167,0.9645842083
+28,generation 1 with knowledge of 2 generations,0.9624520278,0.9602625833
+28,generation 3,0.9631113056,0.9599914583
+28,state after generation 3,0.9607434167,0.963919625
+28,generation 1 with knowledge of 3 generations,0.9631685833,0.9610487917
+28,generation 4,0.9631113056,0.9599914583
+28,state after generation 4,0.9626496667,0.9621751667
+28,generation 1 with knowledge of 4 generations,0.9638839167,0.9619647917
+28,generation 5,0.9631113056,0.9599914583
+28,state after generation 5,0.9627269722,0.9609702083
+28,generation 1 with knowledge of 5 generations,0.9630086111,0.962069625
+28,generation 6,0.9631113056,0.9599914583
+28,state after generation 6,0.9631113056,0.9599914583
+28,generation 1 with knowledge of 6 generations,0.9628946667,0.964167875
+29,generation 0,0.91571425,0.9389280833
+29,fixed reuse,0.9663994722,0.967251
+29,generation 0 with evolved solver,0.9524750556,0.9558695
+29,"generation 1, 2x computing",0.9658233611,0.967599875
+29,"generation 1, 4x computing",0.9647970278,0.9691607917
+29,"generation 6, no knowledge",0.9152763333,0.9353050833
+29,"generation 6, scrambled solvers",0.8794883333,0.9074948333
+29,"generation 6, scrambled results",0.9626666944,0.96689275
+29,"generation 6, scrambled problem descriptions",0.9458957778,0.9503469583
+29,"generation 6, failures removed",0.96595925,0.9685647083
+29,"generation 6, first-generation knowledge only",0.9611855833,0.9658272083
+29,"generation 6, knowledge from fixed improver",0.9607193611,0.9660389167
+29,blind choice,0.9654358611,0.9688412917
+29,generation 6 without its first part,0.96595925,0.9685647083
+29,generation 6 without its second part,0.96595925,0.9685647083
+29,made with knowledge of 6 generations,0.9648420278,0.9651157917
+29,made with knowledge of 1 generation,0.9554966944,0.9626730833
+29,made without such knowledge,0.9663994722,0.967251
+29,made by blind choice,0.9663994722,0.967251
+29,generation 1,0.96595925,0.9685647083
+29,state after generation 1,0.9611855833,0.9658272083
+29,generation 1 with knowledge of 1 generation,0.9611855833,0.9658272083
+29,generation 2,0.96595925,0.9685647083
+29,state after generation 2,0.9631703889,0.968598125
+29,generation 1 with knowledge of 2 generations,0.9631703889,0.968598125
+29,generation 3,0.96595925,0.9685647083
+29,state after generation 3,0.9632536389,0.9659502083
+29,generation 1 with knowledge of 3 generations,0.9632536389,0.9659502083
+29,generation 4,0.96595925,0.9685647083
+29,state after generation 4,0.9642113333,0.9685329167
+29,generation 1 with knowledge of 4 generations,0.9642113333,0.9685329167
+29,generation 5,0.96595925,0.9685647083
+29,state after generation 5,0.9656017222,0.9683176667
+29,generation 1 with knowledge of 5 generations,0.9656017222,0.9683176667
+29,generation 6,0.96595925,0.9685647083
+29,state after generation 6,0.96595925,0.9685647083
+29,generation 1 with knowledge of 6 generations,0.96595925,0.9685647083
+30,generation 0,0.9312296389,0.931058125
+30,fixed reuse,0.9609150833,0.9582200417
+30,generation 0 with evolved solver,0.9461381667,0.9508832083
+30,"generation 1, 2x computing",0.9632110556,0.9607653333
+30,"generation 1, 4x computing",0.9638447778,0.9622942917
+30,"generation 6, no knowledge",0.9309408889,0.93208425
+30,"generation 6, scrambled solvers",0.88867025,0.9047377083
+30,"generation 6, scrambled results",0.9597901944,0.9598179167
+30,"generation 6, scrambled problem descriptions",0.9476111111,0.945556875
+30,"generation 6, failures removed",0.9609365,0.9592724583
+30,"generation 6, first-generation knowledge only",0.9567315833,0.9608635
+30,"generation 6, knowledge from fixed improver",0.95716975,0.9610159167
+30,blind choice,0.9606220278,0.959826
+30,generation 6 without its first part,0.9609365,0.9592724583
+30,generation 6 without its second part,0.9609365,0.9592724583
+30,made with knowledge of 6 generations,0.9612493056,0.960338875
+30,made with knowledge of 1 generation,0.9609150833,0.9582200417
+30,made without such knowledge,0.96126475,0.960873875
+30,made by blind choice,0.96126475,0.960873875
+30,generation 1,0.9609365,0.9592724583
+30,state after generation 1,0.9567315833,0.9608635
+30,generation 1 with knowledge of 1 generation,0.9567315833,0.9608635
+30,generation 2,0.9609365,0.9592724583
+30,state after generation 2,0.9575576111,0.9581995833
+30,generation 1 with knowledge of 2 generations,0.9575576111,0.9581995833
+30,generation 3,0.9609365,0.9592724583
+30,state after generation 3,0.9581661944,0.9580395
+30,generation 1 with knowledge of 3 generations,0.9581661944,0.9580395
+30,generation 4,0.9609365,0.9592724583
+30,state after generation 4,0.9596074167,0.9592227083
+30,generation 1 with knowledge of 4 generations,0.9596074167,0.9592227083
+30,generation 5,0.9609365,0.9592724583
+30,state after generation 5,0.9601006111,0.9584827917
+30,generation 1 with knowledge of 5 generations,0.9601006111,0.9584827917
+30,generation 6,0.9609365,0.9592724583
+30,state after generation 6,0.9609365,0.9592724583
+30,generation 1 with knowledge of 6 generations,0.9609365,0.9592724583
+31,generation 0,0.9120196944,0.9314035
+31,fixed reuse,0.9546859722,0.961735625
+31,generation 0 with evolved solver,0.9364514722,0.9411647083
+31,"generation 1, 2x computing",0.9348588611,0.9499730417
+31,"generation 1, 4x computing",0.9478752222,0.9586232917
+31,"generation 6, no knowledge",0.9068026944,0.92327925
+31,"generation 6, scrambled solvers",0.8574358333,0.8514492083
+31,"generation 6, scrambled results",0.9505593056,0.9598289167
+31,"generation 6, scrambled problem descriptions",0.9280818889,0.9153704167
+31,"generation 6, failures removed",0.9543102222,0.9599065417
+31,"generation 6, first-generation knowledge only",0.9507321111,0.9622315833
+31,"generation 6, knowledge from fixed improver",0.9565209167,0.9679423333
+31,blind choice,0.9536818611,0.9608400833
+31,generation 6 without its first part,0.9491048889,0.9566526667
+31,generation 6 without its second part,0.9544630833,0.963719875
+31,made with knowledge of 6 generations,0.9516514167,0.9578707083
+31,made with knowledge of 1 generation,0.9528725556,0.9560173333
+31,made without such knowledge,0.9546859722,0.961735625
+31,made by blind choice,0.9546859722,0.961735625
+31,generation 1,0.9120196944,0.9314035
+31,state after generation 1,0.9120196944,0.9314035
+31,generation 1 with knowledge of 1 generation,0.9120196944,0.9314035
+31,generation 2,0.9508957222,0.9578250833
+31,state after generation 2,0.9469078889,0.9575252083
+31,generation 1 with knowledge of 2 generations,0.9120196944,0.9314035
+31,generation 3,0.9541070556,0.957971125
+31,state after generation 3,0.9524146944,0.9597251667
+31,generation 1 with knowledge of 3 generations,0.9120196944,0.9314035
+31,generation 4,0.9541070556,0.957971125
+31,state after generation 4,0.9523110278,0.9607302917
+31,generation 1 with knowledge of 4 generations,0.9120196944,0.9314035
+31,generation 5,0.9541070556,0.957971125
+31,state after generation 5,0.9525080278,0.9588797917
+31,generation 1 with knowledge of 5 generations,0.9120196944,0.9314035
+31,generation 6,0.9541070556,0.957971125
+31,state after generation 6,0.9541070556,0.957971125
+31,generation 1 with knowledge of 6 generations,0.9120196944,0.9314035
+32,generation 0,0.9227437778,0.942201
+32,fixed reuse,0.9635526944,0.9668775
+32,generation 0 with evolved solver,0.9462606389,0.9602355417
+32,"generation 1, 2x computing",0.9647615278,0.96724625
+32,"generation 1, 4x computing",0.9629358611,0.9655300833
+32,"generation 6, no knowledge",0.9257079722,0.941950125
+32,"generation 6, scrambled solvers",0.8833316944,0.919899875
+32,"generation 6, scrambled results",0.9603148611,0.9647797917
+32,"generation 6, scrambled problem descriptions",0.9498608889,0.9541557917
+32,"generation 6, failures removed",0.9631979444,0.9657840833
+32,"generation 6, first-generation knowledge only",0.9552778611,0.9664482083
+32,"generation 6, knowledge from fixed improver",0.9568345278,0.9688814583
+32,blind choice,0.9638398056,0.9670510833
+32,generation 6 without its first part,0.9631979444,0.9657840833
+32,generation 6 without its second part,0.9631979444,0.9657840833
+32,made with knowledge of 6 generations,0.9621057222,0.965113875
+32,made with knowledge of 1 generation,0.9620291389,0.9685237917
+32,made without such knowledge,0.9629697222,0.9665692083
+32,made by blind choice,0.9629697222,0.9665692083
+32,generation 1,0.9631979444,0.9657840833
+32,state after generation 1,0.9552778611,0.9664482083
+32,generation 1 with knowledge of 1 generation,0.9552778611,0.9664482083
+32,generation 2,0.9631979444,0.9657840833
+32,state after generation 2,0.9594667222,0.9663809583
+32,generation 1 with knowledge of 2 generations,0.9594667222,0.9663809583
+32,generation 3,0.9631979444,0.9657840833
+32,state after generation 3,0.9609837222,0.9645982083
+32,generation 1 with knowledge of 3 generations,0.9609837222,0.9645982083
+32,generation 4,0.9631979444,0.9657840833
+32,state after generation 4,0.9612078889,0.9659602083
+32,generation 1 with knowledge of 4 generations,0.9612078889,0.9659602083
+32,generation 5,0.9631979444,0.9657840833
+32,state after generation 5,0.9620997222,0.9644878333
+32,generation 1 with knowledge of 5 generations,0.9620997222,0.9644878333
+32,generation 6,0.9631979444,0.9657840833
+32,state after generation 6,0.9631979444,0.9657840833
+32,generation 1 with knowledge of 6 generations,0.9631979444,0.9657840833
+33,generation 0,0.9166231944,0.9377880417
+33,fixed reuse,0.9609500278,0.96103125
+33,generation 0 with evolved solver,0.9566981944,0.9616073333
+33,"generation 1, 2x computing",0.9634540278,0.963282625
+33,"generation 1, 4x computing",0.9623094444,0.9659746667
+33,"generation 6, no knowledge",0.9075188889,0.93558375
+33,"generation 6, scrambled solvers",0.9034585833,0.94669575
+33,"generation 6, scrambled results",0.9564990833,0.9597792917
+33,"generation 6, scrambled problem descriptions",0.9528494444,0.9582947083
+33,"generation 6, failures removed",0.9596716667,0.9628783333
+33,"generation 6, first-generation knowledge only",0.9509161667,0.9561690417
+33,"generation 6, knowledge from fixed improver",0.9601270278,0.9656307083
+33,blind choice,0.9609500278,0.96103125
+33,generation 6 without its first part,0.9617560556,0.959827375
+33,generation 6 without its second part,0.9596716667,0.9628783333
+33,made with knowledge of 6 generations,0.9607180833,0.9624069583
+33,made with knowledge of 1 generation,0.9622611389,0.9618696667
+33,made without such knowledge,0.9603113056,0.9618835417
+33,made by blind choice,0.9603113056,0.9618835417
+33,generation 1,0.9609500278,0.96103125
+33,state after generation 1,0.9484031389,0.9550170833
+33,generation 1 with knowledge of 1 generation,0.9484031389,0.9550170833
+33,generation 2,0.9596716667,0.9628783333
+33,state after generation 2,0.9571836944,0.962882375
+33,generation 1 with knowledge of 2 generations,0.9568689444,0.9566200833
+33,generation 3,0.9596716667,0.9628783333
+33,state after generation 3,0.95926175,0.9615995
+33,generation 1 with knowledge of 3 generations,0.9592745556,0.9611510833
+33,generation 4,0.9596716667,0.9628783333
+33,state after generation 4,0.9596629722,0.9649345417
+33,generation 1 with knowledge of 4 generations,0.9620031667,0.9623651667
+33,generation 5,0.9596716667,0.9628783333
+33,state after generation 5,0.9602254722,0.9630734583
+33,generation 1 with knowledge of 5 generations,0.9601059722,0.963059375
+33,generation 6,0.9596716667,0.9628783333
+33,state after generation 6,0.9596716667,0.9628783333
+33,generation 1 with knowledge of 6 generations,0.9609500278,0.96103125
+34,generation 0,0.9149910556,0.9382247917
+34,fixed reuse,0.9648546944,0.9694541667
+34,generation 0 with evolved solver,0.9525093333,0.9583382083
+34,"generation 1, 2x computing",0.9642857778,0.966992125
+34,"generation 1, 4x computing",0.9631900278,0.9665173333
+34,"generation 6, no knowledge",0.9198570278,0.9316587917
+34,"generation 6, scrambled solvers",0.88065925,0.9028182917
+34,"generation 6, scrambled results",0.9617389167,0.965833
+34,"generation 6, scrambled problem descriptions",0.9496709722,0.960465
+34,"generation 6, failures removed",0.9645176111,0.9692415
+34,"generation 6, first-generation knowledge only",0.9558897222,0.9672137917
+34,"generation 6, knowledge from fixed improver",0.9598738056,0.9680604583
+34,blind choice,0.9636952778,0.96786775
+34,generation 6 without its first part,0.9645176111,0.9692415
+34,generation 6 without its second part,0.9645176111,0.9692415
+34,made with knowledge of 6 generations,0.9651375833,0.9694785417
+34,made with knowledge of 1 generation,0.9650608333,0.9688807917
+34,made without such knowledge,0.9648546944,0.9694541667
+34,made by blind choice,0.9646281944,0.970438625
+34,generation 1,0.9645176111,0.9692415
+34,state after generation 1,0.9558897222,0.9672137917
+34,generation 1 with knowledge of 1 generation,0.9558897222,0.9672137917
+34,generation 2,0.9645176111,0.9692415
+34,state after generation 2,0.9621334167,0.9678434167
+34,generation 1 with knowledge of 2 generations,0.9621334167,0.9678434167
+34,generation 3,0.9645176111,0.9692415
+34,state after generation 3,0.9634432778,0.969353
+34,generation 1 with knowledge of 3 generations,0.9634432778,0.969353
+34,generation 4,0.9645176111,0.9692415
+34,state after generation 4,0.9649316667,0.9682102083
+34,generation 1 with knowledge of 4 generations,0.9649316667,0.9682102083
+34,generation 5,0.9645176111,0.9692415
+34,state after generation 5,0.9634745,0.9698624583
+34,generation 1 with knowledge of 5 generations,0.9634745,0.9698624583
+34,generation 6,0.9645176111,0.9692415
+34,state after generation 6,0.9645176111,0.9692415
+34,generation 1 with knowledge of 6 generations,0.9645176111,0.9692415
+35,generation 0,0.9199418333,0.940782
+35,fixed reuse,0.9644091389,0.96454575
+35,generation 0 with evolved solver,0.9371750556,0.93273125
+35,"generation 1, 2x computing",0.9659264167,0.96634325
+35,"generation 1, 4x computing",0.9639764444,0.9683885
+35,"generation 6, no knowledge",0.9195053333,0.9317490417
+35,"generation 6, scrambled solvers",0.8893489167,0.8825237917
+35,"generation 6, scrambled results",0.9616637222,0.9627282917
+35,"generation 6, scrambled problem descriptions",0.9407806389,0.9490715833
+35,"generation 6, failures removed",0.9639670278,0.9652914583
+35,"generation 6, first-generation knowledge only",0.9574709722,0.954165
+35,"generation 6, knowledge from fixed improver",0.9595235556,0.9641964167
+35,blind choice,0.9652562778,0.9650425417
+35,generation 6 without its first part,0.9639670278,0.9652914583
+35,generation 6 without its second part,0.9639670278,0.9652914583
+35,made with knowledge of 6 generations,0.9643660278,0.9628506667
+35,made with knowledge of 1 generation,0.964951,0.9621900833
+35,made without such knowledge,0.9644091389,0.96454575
+35,made by blind choice,0.9644091389,0.96454575
+35,generation 1,0.9639670278,0.9652914583
+35,state after generation 1,0.9574709722,0.954165
+35,generation 1 with knowledge of 1 generation,0.9574709722,0.954165
+35,generation 2,0.9639670278,0.9652914583
+35,state after generation 2,0.9607378611,0.9601292917
+35,generation 1 with knowledge of 2 generations,0.9607378611,0.9601292917
+35,generation 3,0.9639670278,0.9652914583
+35,state after generation 3,0.9625722778,0.9646217917
+35,generation 1 with knowledge of 3 generations,0.9625722778,0.9646217917
+35,generation 4,0.9639670278,0.9652914583
+35,state after generation 4,0.9627156944,0.9651880833
+35,generation 1 with knowledge of 4 generations,0.9627156944,0.9651880833
+35,generation 5,0.9639670278,0.9652914583
+35,state after generation 5,0.9640017778,0.96539475
+35,generation 1 with knowledge of 5 generations,0.9640017778,0.96539475
+35,generation 6,0.9639670278,0.9652914583
+35,state after generation 6,0.9639670278,0.9652914583
+35,generation 1 with knowledge of 6 generations,0.9639670278,0.9652914583
+36,generation 0,0.9243461667,0.938397125
+36,fixed reuse,0.9604020556,0.9629251667
+36,generation 0 with evolved solver,0.9473124722,0.9497513333
+36,"generation 1, 2x computing",0.95979275,0.9633705833
+36,"generation 1, 4x computing",0.9608796944,0.9672691667
+36,"generation 6, no knowledge",0.89678825,0.91842575
+36,"generation 6, scrambled solvers",0.7236566667,0.7256562917
+36,"generation 6, scrambled results",0.9575909167,0.96280925
+36,"generation 6, scrambled problem descriptions",0.9482256944,0.9328362917
+36,"generation 6, failures removed",0.9621708889,0.9620394583
+36,"generation 6, first-generation knowledge only",0.95127575,0.960486625
+36,"generation 6, knowledge from fixed improver",0.9573535833,0.9631245417
+36,blind choice,0.9604020556,0.9629251667
+36,generation 6 without its first part,0.9599044722,0.960000625
+36,generation 6 without its second part,0.9607681944,0.9623534583
+36,made with knowledge of 6 generations,0.9600736111,0.9644846667
+36,made with knowledge of 1 generation,0.9623834167,0.9627516667
+36,made without such knowledge,0.9604020556,0.9629251667
+36,made by blind choice,0.9612028889,0.9652608333
+36,generation 1,0.9603740833,0.9607474583
+36,state after generation 1,0.93811325,0.9592079583
+36,generation 1 with knowledge of 1 generation,0.93811325,0.9592079583
+36,generation 2,0.9605530278,0.9634957917
+36,state after generation 2,0.9583611111,0.9609654583
+36,generation 1 with knowledge of 2 generations,0.9544011389,0.9609601667
+36,generation 3,0.9605530278,0.9634957917
+36,state after generation 3,0.9596723889,0.9615059167
+36,generation 1 with knowledge of 3 generations,0.9577491944,0.960874125
+36,generation 4,0.9605530278,0.9634957917
+36,state after generation 4,0.9605341667,0.962496125
+36,generation 1 with knowledge of 4 generations,0.9589069444,0.9625232917
+36,generation 5,0.9605530278,0.9634957917
+36,state after generation 5,0.9610113333,0.96230925
+36,generation 1 with knowledge of 5 generations,0.9596223889,0.96254625
+36,generation 6,0.9605530278,0.9634957917
+36,state after generation 6,0.9605530278,0.9634957917
+36,generation 1 with knowledge of 6 generations,0.9603740833,0.9607474583
+37,generation 0,0.9237966389,0.93692925
+37,fixed reuse,0.9604509167,0.9656040417
+37,generation 0 with evolved solver,0.9587238889,0.9557781667
+37,"generation 1, 2x computing",0.9627523056,0.968733375
+37,"generation 1, 4x computing",0.9623946111,0.9688669583
+37,"generation 6, no knowledge",0.9207360556,0.9425379167
+37,"generation 6, scrambled solvers",0.88892975,0.9344630417
+37,"generation 6, scrambled results",0.9614416667,0.9689165417
+37,"generation 6, scrambled problem descriptions",0.9443881111,0.96463175
+37,"generation 6, failures removed",0.9629447222,0.96766875
+37,"generation 6, first-generation knowledge only",0.9562913889,0.9668312917
+37,"generation 6, knowledge from fixed improver",0.9616523333,0.9657027917
+37,blind choice,0.9606104167,0.9644145833
+37,generation 6 without its first part,0.9626223611,0.9668840833
+37,generation 6 without its second part,0.9629447222,0.96766875
+37,made with knowledge of 6 generations,0.9624510556,0.9624167917
+37,made with knowledge of 1 generation,0.9552684167,0.9672565417
+37,made without such knowledge,0.9604509167,0.9656040417
+37,made by blind choice,0.9604509167,0.9656040417
+37,generation 1,0.9629447222,0.96766875
+37,state after generation 1,0.9562913889,0.9668312917
+37,generation 1 with knowledge of 1 generation,0.9562913889,0.9668312917
+37,generation 2,0.9629447222,0.96766875
+37,state after generation 2,0.9610136944,0.969340375
+37,generation 1 with knowledge of 2 generations,0.9610136944,0.969340375
+37,generation 3,0.9629447222,0.96766875
+37,state after generation 3,0.9613949444,0.9673242083
+37,generation 1 with knowledge of 3 generations,0.9613949444,0.9673242083
+37,generation 4,0.9629447222,0.96766875
+37,state after generation 4,0.9631653333,0.967196125
+37,generation 1 with knowledge of 4 generations,0.9631653333,0.967196125
+37,generation 5,0.9629447222,0.96766875
+37,state after generation 5,0.9616460556,0.967631625
+37,generation 1 with knowledge of 5 generations,0.9616460556,0.967631625
+37,generation 6,0.9629447222,0.96766875
+37,state after generation 6,0.9629447222,0.96766875
+37,generation 1 with knowledge of 6 generations,0.9629447222,0.96766875
+38,generation 0,0.9269445833,0.9460685
+38,fixed reuse,0.9638942222,0.967365875
+38,generation 0 with evolved solver,0.9504346389,0.9575674583
+38,"generation 1, 2x computing",0.9641540833,0.9680351667
+38,"generation 1, 4x computing",0.9656049722,0.9671621667
+38,"generation 6, no knowledge",0.9380155278,0.9486587917
+38,"generation 6, scrambled solvers",0.8765186389,0.8925108333
+38,"generation 6, scrambled results",0.9599329444,0.9676356667
+38,"generation 6, scrambled problem descriptions",0.9564757778,0.9528053333
+38,"generation 6, failures removed",0.9645114444,0.9686849167
+38,"generation 6, first-generation knowledge only",0.9585379444,0.9637980417
+38,"generation 6, knowledge from fixed improver",0.9586915833,0.9654942917
+38,blind choice,0.9636338056,0.9680932083
+38,generation 6 without its first part,0.9642031389,0.9677402083
+38,generation 6 without its second part,0.9632562222,0.9668477083
+38,made with knowledge of 6 generations,0.9648319167,0.9463128333
+38,made with knowledge of 1 generation,0.9629082778,0.9676029583
+38,made without such knowledge,0.961471,0.96543025
+38,made by blind choice,0.961471,0.96543025
+38,generation 1,0.9639569444,0.9670687083
+38,state after generation 1,0.9605940278,0.967062125
+38,generation 1 with knowledge of 1 generation,0.9605940278,0.967062125
+38,generation 2,0.9642031389,0.9677402083
+38,state after generation 2,0.96261275,0.9684559583
+38,generation 1 with knowledge of 2 generations,0.9627329167,0.9664755833
+38,generation 3,0.9642031389,0.9677402083
+38,state after generation 3,0.9632985833,0.9664265
+38,generation 1 with knowledge of 3 generations,0.9643943611,0.9667794583
+38,generation 4,0.9642031389,0.9677402083
+38,state after generation 4,0.9640513611,0.966236125
+38,generation 1 with knowledge of 4 generations,0.96405175,0.96722175
+38,generation 5,0.9642031389,0.9677402083
+38,state after generation 5,0.9639051389,0.9671526667
+38,generation 1 with knowledge of 5 generations,0.9634416111,0.9686603333
+38,generation 6,0.9642031389,0.9677402083
+38,state after generation 6,0.9642031389,0.9677402083
+38,generation 1 with knowledge of 6 generations,0.9639569444,0.9670687083
+39,generation 0,0.9233737222,0.9377484167
+39,fixed reuse,0.9666634722,0.9645667083
+39,generation 0 with evolved solver,0.9536338333,0.9633806667
+39,"generation 1, 2x computing",0.9658570833,0.9629221667
+39,"generation 1, 4x computing",0.9666960278,0.96409325
+39,"generation 6, no knowledge",0.93058025,0.9384782083
+39,"generation 6, scrambled solvers",0.8248446667,0.9150164583
+39,"generation 6, scrambled results",0.9644155,0.9583827917
+39,"generation 6, scrambled problem descriptions",0.9510153889,0.9615211667
+39,"generation 6, failures removed",0.9667843611,0.961758875
+39,"generation 6, first-generation knowledge only",0.9592541944,0.9609433333
+39,"generation 6, knowledge from fixed improver",0.9593553611,0.96279575
+39,blind choice,0.9646678889,0.9639577917
+39,generation 6 without its first part,0.9664158333,0.964848625
+39,generation 6 without its second part,0.9667843611,0.961758875
+39,made with knowledge of 6 generations,0.9665629444,0.9623702917
+39,made with knowledge of 1 generation,0.9668450278,0.9607696667
+39,made without such knowledge,0.9671724167,0.9614025
+39,made by blind choice,0.9667234444,0.9636850833
+39,generation 1,0.9667843611,0.961758875
+39,state after generation 1,0.9592541944,0.9609433333
+39,generation 1 with knowledge of 1 generation,0.9592541944,0.9609433333
+39,generation 2,0.9667843611,0.961758875
+39,state after generation 2,0.9634851944,0.9622085417
+39,generation 1 with knowledge of 2 generations,0.9634851944,0.9622085417
+39,generation 3,0.9667843611,0.961758875
+39,state after generation 3,0.9644159444,0.961567
+39,generation 1 with knowledge of 3 generations,0.9644159444,0.961567
+39,generation 4,0.9667843611,0.961758875
+39,state after generation 4,0.965598,0.9625766667
+39,generation 1 with knowledge of 4 generations,0.965598,0.9625766667
+39,generation 5,0.9667843611,0.961758875
+39,state after generation 5,0.9662641667,0.9633460417
+39,generation 1 with knowledge of 5 generations,0.9662641667,0.9633460417
+39,generation 6,0.9667843611,0.961758875
+39,state after generation 6,0.9667843611,0.961758875
+39,generation 1 with knowledge of 6 generations,0.9667843611,0.961758875
+40,generation 0,0.9178912222,0.9500243333
+40,fixed reuse,0.9593894444,0.9675512083
+40,generation 0 with evolved solver,0.9389598333,0.960245
+40,"generation 1, 2x computing",0.9600066111,0.968693625
+40,"generation 1, 4x computing",0.9613447222,0.9685
+40,"generation 6, no knowledge",0.8952925556,0.9226722083
+40,"generation 6, scrambled solvers",0.6935,0.8698505417
+40,"generation 6, scrambled results",0.9565728056,0.954467
+40,"generation 6, scrambled problem descriptions",0.9245056111,0.8693398333
+40,"generation 6, failures removed",0.9591921111,0.9523789167
+40,"generation 6, first-generation knowledge only",0.9456633333,0.9487859167
+40,"generation 6, knowledge from fixed improver",0.9566682222,0.9497228333
+40,blind choice,0.9586675556,0.9683584167
+40,generation 6 without its first part,0.9600423333,0.9570270833
+40,generation 6 without its second part,0.9603072222,0.957459125
+40,made with knowledge of 6 generations,0.95819025,0.9670505833
+40,made with knowledge of 1 generation,0.9601686389,0.96561075
+40,made without such knowledge,0.9593894444,0.9675512083
+40,made by blind choice,0.9593894444,0.9675512083
+40,generation 1,0.9596239444,0.965922125
+40,state after generation 1,0.9532930556,0.9573345833
+40,generation 1 with knowledge of 1 generation,0.9532930556,0.9573345833
+40,generation 2,0.9596239444,0.965922125
+40,state after generation 2,0.9562419722,0.9608869583
+40,generation 1 with knowledge of 2 generations,0.9562419722,0.9608869583
+40,generation 3,0.9596239444,0.965922125
+40,state after generation 3,0.9597378611,0.962665125
+40,generation 1 with knowledge of 3 generations,0.9597378611,0.962665125
+40,generation 4,0.9596239444,0.965922125
+40,state after generation 4,0.9600806389,0.9651062083
+40,generation 1 with knowledge of 4 generations,0.9600806389,0.9651062083
+40,generation 5,0.9612108333,0.9514115417
+40,state after generation 5,0.9599123889,0.9511356667
+40,generation 1 with knowledge of 5 generations,0.959224,0.966009375
+40,generation 6,0.9612108333,0.9514115417
+40,state after generation 6,0.9612108333,0.9514115417
+40,generation 1 with knowledge of 6 generations,0.9596239444,0.965922125
+41,generation 0,0.9228768333,0.937497875
+41,fixed reuse,0.9601191389,0.965573375
+41,generation 0 with evolved solver,0.9450547778,0.957596375
+41,"generation 1, 2x computing",0.9629547778,0.9672607083
+41,"generation 1, 4x computing",0.9643703889,0.9661284167
+41,"generation 6, no knowledge",0.9211297222,0.937497875
+41,"generation 6, scrambled solvers",0.8988140833,0.9339914583
+41,"generation 6, scrambled results",0.9587694167,0.9678068333
+41,"generation 6, scrambled problem descriptions",0.9424726389,0.9322535417
+41,"generation 6, failures removed",0.9605917222,0.964809875
+41,"generation 6, first-generation knowledge only",0.9494127222,0.9653057083
+41,"generation 6, knowledge from fixed improver",0.9619476111,0.9673307083
+41,blind choice,0.9621538889,0.96622875
+41,generation 6 without its first part,0.9605917222,0.964809875
+41,generation 6 without its second part,0.9605917222,0.964809875
+41,made with knowledge of 6 generations,0.96539275,0.9647469583
+41,made with knowledge of 1 generation,0.9635036944,0.9632639167
+41,made without such knowledge,0.9645840833,0.9681065
+41,made by blind choice,0.9645840833,0.9681065
+41,generation 1,0.9605917222,0.964809875
+41,state after generation 1,0.9494127222,0.9653057083
+41,generation 1 with knowledge of 1 generation,0.9494127222,0.9653057083
+41,generation 2,0.9605917222,0.964809875
+41,state after generation 2,0.9566892222,0.9655999583
+41,generation 1 with knowledge of 2 generations,0.9566892222,0.9655999583
+41,generation 3,0.9605917222,0.964809875
+41,state after generation 3,0.9593645556,0.9661874583
+41,generation 1 with knowledge of 3 generations,0.9593645556,0.9661874583
+41,generation 4,0.9605917222,0.964809875
+41,state after generation 4,0.9609796667,0.9638945417
+41,generation 1 with knowledge of 4 generations,0.9609796667,0.9638945417
+41,generation 5,0.9605917222,0.964809875
+41,state after generation 5,0.9618492778,0.9653192083
+41,generation 1 with knowledge of 5 generations,0.9618492778,0.9653192083
+41,generation 6,0.9605917222,0.964809875
+41,state after generation 6,0.9605917222,0.964809875
+41,generation 1 with knowledge of 6 generations,0.9605917222,0.964809875
+42,generation 0,0.9309665833,0.9342221667
+42,fixed reuse,0.9629931111,0.9672577083
+42,generation 0 with evolved solver,0.9529757222,0.9567954167
+42,"generation 1, 2x computing",0.9655723889,0.966938125
+42,"generation 1, 4x computing",0.963825,0.963063875
+42,"generation 6, no knowledge",0.9309665833,0.9342221667
+42,"generation 6, scrambled solvers",0.9107447778,0.93828575
+42,"generation 6, scrambled results",0.9639331111,0.967136
+42,"generation 6, scrambled problem descriptions",0.9495405,0.9614570417
+42,"generation 6, failures removed",0.9629931111,0.9672577083
+42,"generation 6, first-generation knowledge only",0.9601959167,0.9646145
+42,"generation 6, knowledge from fixed improver",0.9622043611,0.9675804167
+42,blind choice,0.9629931111,0.9672577083
+42,generation 6 without its first part,0.9629931111,0.9672577083
+42,generation 6 without its second part,0.9629931111,0.9672577083
+42,made with knowledge of 6 generations,0.963226,0.962772375
+42,made with knowledge of 1 generation,0.9643003333,0.9633724583
+42,made without such knowledge,0.964967,0.9640289167
+42,made by blind choice,0.964967,0.9640289167
+42,generation 1,0.9629931111,0.9672577083
+42,state after generation 1,0.9601959167,0.9646145
+42,generation 1 with knowledge of 1 generation,0.9601959167,0.9646145
+42,generation 2,0.9629931111,0.9672577083
+42,state after generation 2,0.9604560833,0.966599875
+42,generation 1 with knowledge of 2 generations,0.9604560833,0.966599875
+42,generation 3,0.9629931111,0.9672577083
+42,state after generation 3,0.9619544444,0.9653599167
+42,generation 1 with knowledge of 3 generations,0.9619544444,0.9653599167
+42,generation 4,0.9629931111,0.9672577083
+42,state after generation 4,0.9629303056,0.9652246667
+42,generation 1 with knowledge of 4 generations,0.9629303056,0.9652246667
+42,generation 5,0.9629931111,0.9672577083
+42,state after generation 5,0.9640863056,0.9667974583
+42,generation 1 with knowledge of 5 generations,0.9640863056,0.9667974583
+42,generation 6,0.9629931111,0.9672577083
+42,state after generation 6,0.9629931111,0.9672577083
+42,generation 1 with knowledge of 6 generations,0.9629931111,0.9672577083
+43,generation 0,0.9281923611,0.9429334167
+43,fixed reuse,0.9656076389,0.9674693333
+43,generation 0 with evolved solver,0.9586423333,0.9548870833
+43,"generation 1, 2x computing",0.9607374167,0.96613775
+43,"generation 1, 4x computing",0.9652227778,0.9676299167
+43,"generation 6, no knowledge",0.9314494444,0.937453375
+43,"generation 6, scrambled solvers",0.8546790278,0.8592830417
+43,"generation 6, scrambled results",0.918659,0.9546305417
+43,"generation 6, scrambled problem descriptions",0.9528706944,0.9606157917
+43,"generation 6, failures removed",0.9653880278,0.9703654167
+43,"generation 6, first-generation knowledge only",0.9610779444,0.9682997083
+43,"generation 6, knowledge from fixed improver",0.9606234722,0.96747375
+43,blind choice,0.9656076389,0.9674693333
+43,generation 6 without its first part,0.9565346944,0.962049
+43,generation 6 without its second part,0.9640195833,0.9699309583
+43,made with knowledge of 6 generations,0.9654995556,0.969652375
+43,made with knowledge of 1 generation,0.9654805,0.9690180833
+43,made without such knowledge,0.9656076389,0.9674693333
+43,made by blind choice,0.9656076389,0.9674693333
+43,generation 1,0.95073925,0.952623625
+43,state after generation 1,0.9510570556,0.952859
+43,generation 1 with knowledge of 1 generation,0.9510570556,0.952859
+43,generation 2,0.9665240833,0.9701795
+43,state after generation 2,0.9665825278,0.9704525833
+43,generation 1 with knowledge of 2 generations,0.9505406111,0.9526605
+43,generation 3,0.9665240833,0.9701795
+43,state after generation 3,0.9656861111,0.9705053333
+43,generation 1 with knowledge of 3 generations,0.9510153056,0.9525160417
+43,generation 4,0.9665240833,0.9701795
+43,state after generation 4,0.9666224722,0.9690740417
+43,generation 1 with knowledge of 4 generations,0.9502756944,0.9525160417
+43,generation 5,0.9665240833,0.9701795
+43,state after generation 5,0.9662849722,0.9689276667
+43,generation 1 with knowledge of 5 generations,0.9496532778,0.9526432083
+43,generation 6,0.9665240833,0.9701795
+43,state after generation 6,0.9665240833,0.9701795
+43,generation 1 with knowledge of 6 generations,0.95073925,0.952623625
+44,generation 0,0.9283686389,0.9484810417
+44,fixed reuse,0.9612081667,0.9665162083
+44,generation 0 with evolved solver,0.9529414167,0.95996275
+44,"generation 1, 2x computing",0.9623033056,0.957203375
+44,"generation 1, 4x computing",0.9626743611,0.9636985417
+44,"generation 6, no knowledge",0.9163377222,0.9525047083
+44,"generation 6, scrambled solvers",0.7439421389,0.8507189167
+44,"generation 6, scrambled results",0.9592771389,0.962664
+44,"generation 6, scrambled problem descriptions",0.9323245833,0.9479175
+44,"generation 6, failures removed",0.9616316389,0.956650625
+44,"generation 6, first-generation knowledge only",0.9537976944,0.9554736667
+44,"generation 6, knowledge from fixed improver",0.9587280556,0.9669243333
+44,blind choice,0.9620512222,0.9566554583
+44,generation 6 without its first part,0.9605837778,0.9569505417
+44,generation 6 without its second part,0.9597714444,0.9674115833
+44,made with knowledge of 6 generations,0.9614014444,0.959793875
+44,made with knowledge of 1 generation,0.9621322222,0.96298775
+44,made without such knowledge,0.9612081667,0.9665162083
+44,made by blind choice,0.9607932778,0.9643878333
+44,generation 1,0.9610337222,0.955074625
+44,state after generation 1,0.9537976944,0.9554736667
+44,generation 1 with knowledge of 1 generation,0.9537976944,0.9554736667
+44,generation 2,0.9610337222,0.955074625
+44,state after generation 2,0.9584988889,0.9580697083
+44,generation 1 with knowledge of 2 generations,0.9584988889,0.9580697083
+44,generation 3,0.9610337222,0.955074625
+44,state after generation 3,0.95920675,0.9583432083
+44,generation 1 with knowledge of 3 generations,0.95920675,0.9583432083
+44,generation 4,0.9610337222,0.955074625
+44,state after generation 4,0.95961975,0.9576927083
+44,generation 1 with knowledge of 4 generations,0.95961975,0.9576927083
+44,generation 5,0.9610337222,0.955074625
+44,state after generation 5,0.9612290556,0.9551285417
+44,generation 1 with knowledge of 5 generations,0.9612290556,0.9551285417
+44,generation 6,0.9610337222,0.955074625
+44,state after generation 6,0.9610337222,0.955074625
+44,generation 1 with knowledge of 6 generations,0.9610337222,0.955074625
+45,generation 0,0.9217899444,0.952908125
+45,fixed reuse,0.9631096389,0.9680924583
+45,generation 0 with evolved solver,0.9577761667,0.9660598333
+45,"generation 1, 2x computing",0.9628934722,0.9676239583
+45,"generation 1, 4x computing",0.9618683611,0.9689592917
+45,"generation 6, no knowledge",0.9189406944,0.954311
+45,"generation 6, scrambled solvers",0.8890243889,0.929217125
+45,"generation 6, scrambled results",0.9606559444,0.9666937083
+45,"generation 6, scrambled problem descriptions",0.9472957778,0.9520499167
+45,"generation 6, failures removed",0.9625092778,0.9680297083
+45,"generation 6, first-generation knowledge only",0.957873,0.9667047917
+45,"generation 6, knowledge from fixed improver",0.9619251389,0.964814375
+45,blind choice,0.9622549167,0.9685667917
+45,generation 6 without its first part,0.9625092778,0.9680297083
+45,generation 6 without its second part,0.9625092778,0.9680297083
+45,made with knowledge of 6 generations,0.9601575,0.9688132083
+45,made with knowledge of 1 generation,0.9628442222,0.9681331667
+45,made without such knowledge,0.9631096389,0.9680924583
+45,made by blind choice,0.9631096389,0.9680924583
+45,generation 1,0.9625092778,0.9680297083
+45,state after generation 1,0.957873,0.9667047917
+45,generation 1 with knowledge of 1 generation,0.957873,0.9667047917
+45,generation 2,0.9625092778,0.9680297083
+45,state after generation 2,0.9595730556,0.9638493333
+45,generation 1 with knowledge of 2 generations,0.9595730556,0.9638493333
+45,generation 3,0.9625092778,0.9680297083
+45,state after generation 3,0.9611251944,0.9659207917
+45,generation 1 with knowledge of 3 generations,0.9611251944,0.9659207917
+45,generation 4,0.9625092778,0.9680297083
+45,state after generation 4,0.9630628333,0.9669965833
+45,generation 1 with knowledge of 4 generations,0.9630628333,0.9669965833
+45,generation 5,0.9625092778,0.9680297083
+45,state after generation 5,0.9631548611,0.969235125
+45,generation 1 with knowledge of 5 generations,0.9631548611,0.969235125
+45,generation 6,0.9625092778,0.9680297083
+45,state after generation 6,0.9625092778,0.9680297083
+45,generation 1 with knowledge of 6 generations,0.9625092778,0.9680297083
+46,generation 0,0.9125050278,0.9460813333
+46,fixed reuse,0.9631301667,0.9647569167
+46,generation 0 with evolved solver,0.9604125,0.9572254583
+46,"generation 1, 2x computing",0.9617481667,0.9665845
+46,"generation 1, 4x computing",0.9630764167,0.9684518333
+46,"generation 6, no knowledge",0.9160178333,0.9343985833
+46,"generation 6, scrambled solvers",0.8853542222,0.9231261667
+46,"generation 6, scrambled results",0.9630387222,0.965888625
+46,"generation 6, scrambled problem descriptions",0.9553639722,0.9648194167
+46,"generation 6, failures removed",0.9624825278,0.968935625
+46,"generation 6, first-generation knowledge only",0.9592653333,0.9643015833
+46,"generation 6, knowledge from fixed improver",0.9631944722,0.9670414583
+46,blind choice,0.9637952222,0.9647451667
+46,generation 6 without its first part,0.9635223611,0.967340875
+46,generation 6 without its second part,0.9624825278,0.968935625
+46,made with knowledge of 6 generations,0.9643001667,0.9699258333
+46,made with knowledge of 1 generation,0.9630528056,0.9657172083
+46,made without such knowledge,0.9608052778,0.9659705
+46,made by blind choice,0.9608052778,0.9659705
+46,generation 1,0.9618486667,0.9668908333
+46,state after generation 1,0.9570407778,0.9643476667
+46,generation 1 with knowledge of 1 generation,0.9570407778,0.9643476667
+46,generation 2,0.9624825278,0.968935625
+46,state after generation 2,0.9617588611,0.9646134167
+46,generation 1 with knowledge of 2 generations,0.9597355,0.9648979583
+46,generation 3,0.9624825278,0.968935625
+46,state after generation 3,0.9623741389,0.9674462083
+46,generation 1 with knowledge of 3 generations,0.9598494167,0.966364625
+46,generation 4,0.9624825278,0.968935625
+46,state after generation 4,0.9640009167,0.9679805833
+46,generation 1 with knowledge of 4 generations,0.960606,0.9658897917
+46,generation 5,0.9624825278,0.968935625
+46,state after generation 5,0.9625057222,0.9685085
+46,generation 1 with knowledge of 5 generations,0.9607272778,0.9691322083
+46,generation 6,0.9624825278,0.968935625
+46,state after generation 6,0.9624825278,0.968935625
+46,generation 1 with knowledge of 6 generations,0.9618486667,0.9668908333
+47,generation 0,0.9227422778,0.935207125
+47,fixed reuse,0.9600703611,0.9684030833
+47,generation 0 with evolved solver,0.9474036667,0.9624744583
+47,"generation 1, 2x computing",0.9610882222,0.9699638333
+47,"generation 1, 4x computing",0.9615901944,0.968640375
+47,"generation 6, no knowledge",0.9202002222,0.9413911667
+47,"generation 6, scrambled solvers",0.873222,0.8983937917
+47,"generation 6, scrambled results",0.9606021111,0.9669634167
+47,"generation 6, scrambled problem descriptions",0.9514378056,0.961359
+47,"generation 6, failures removed",0.96216225,0.9658727083
+47,"generation 6, first-generation knowledge only",0.9470805,0.9609718333
+47,"generation 6, knowledge from fixed improver",0.9598625278,0.9665334167
+47,blind choice,0.9610620833,0.9713980417
+47,generation 6 without its first part,0.9602151667,0.9665051667
+47,generation 6 without its second part,0.96216225,0.9658727083
+47,made with knowledge of 6 generations,0.9594465278,0.9705511667
+47,made with knowledge of 1 generation,0.9604475556,0.969364875
+47,made without such knowledge,0.9600703611,0.9684030833
+47,made by blind choice,0.9600703611,0.9684030833
+47,generation 1,0.9605622778,0.9689532917
+47,state after generation 1,0.9483162222,0.968112
+47,generation 1 with knowledge of 1 generation,0.9483162222,0.968112
+47,generation 2,0.96216225,0.9658727083
+47,state after generation 2,0.9571838056,0.9661122917
+47,generation 1 with knowledge of 2 generations,0.9563928611,0.9686
+47,generation 3,0.96216225,0.9658727083
+47,state after generation 3,0.9578942778,0.967297875
+47,generation 1 with knowledge of 3 generations,0.9578270833,0.9680717917
+47,generation 4,0.96216225,0.9658727083
+47,state after generation 4,0.9600961389,0.9684105417
+47,generation 1 with knowledge of 4 generations,0.96004175,0.9685392083
+47,generation 5,0.96216225,0.9658727083
+47,state after generation 5,0.9612751111,0.9666539167
+47,generation 1 with knowledge of 5 generations,0.9598433056,0.9687535833
+47,generation 6,0.96216225,0.9658727083
+47,state after generation 6,0.96216225,0.9658727083
+47,generation 1 with knowledge of 6 generations,0.9605622778,0.9689532917
+48,generation 0,0.9199014167,0.9246718333
+48,fixed reuse,0.9642753056,0.9605291667
+48,generation 0 with evolved solver,0.9474101667,0.9445268333
+48,"generation 1, 2x computing",0.964004,0.96609575
+48,"generation 1, 4x computing",0.9651194167,0.963665125
+48,"generation 6, no knowledge",0.9180376667,0.9228102083
+48,"generation 6, scrambled solvers",0.8160155556,0.885615625
+48,"generation 6, scrambled results",0.9599718056,0.9435815
+48,"generation 6, scrambled problem descriptions",0.9508400556,0.9281677917
+48,"generation 6, failures removed",0.9645759722,0.9455275833
+48,"generation 6, first-generation knowledge only",0.9587421667,0.9380104167
+48,"generation 6, knowledge from fixed improver",0.9583786389,0.9428556667
+48,blind choice,0.9631710556,0.960889125
+48,generation 6 without its first part,0.9663881667,0.9493407917
+48,generation 6 without its second part,0.9645759722,0.9455275833
+48,made with knowledge of 6 generations,0.962924,0.9584977083
+48,made with knowledge of 1 generation,0.9640844167,0.9601067917
+48,made without such knowledge,0.9642753056,0.9605291667
+48,made by blind choice,0.9642753056,0.9605291667
+48,generation 1,0.9608977778,0.9625467083
+48,state after generation 1,0.9530076667,0.9556165
+48,generation 1 with knowledge of 1 generation,0.9530076667,0.9556165
+48,generation 2,0.9604019722,0.95995575
+48,state after generation 2,0.9622321944,0.960819
+48,generation 1 with knowledge of 2 generations,0.9574282778,0.9603275833
+48,generation 3,0.9604019722,0.95995575
+48,state after generation 3,0.9625238611,0.961813125
+48,generation 1 with knowledge of 3 generations,0.9590808333,0.96173625
+48,generation 4,0.9604019722,0.95995575
+48,state after generation 4,0.961624,0.9617244167
+48,generation 1 with knowledge of 4 generations,0.9600535833,0.96132625
+48,generation 5,0.9604019722,0.95995575
+48,state after generation 5,0.96212575,0.9611109167
+48,generation 1 with knowledge of 5 generations,0.9603612778,0.9616596667
+48,generation 6,0.9645759722,0.9455275833
+48,state after generation 6,0.9645759722,0.9455275833
+48,generation 1 with knowledge of 6 generations,0.9608977778,0.9625467083
+49,generation 0,0.9225075556,0.9442584583
+49,fixed reuse,0.9619796111,0.968552375
+49,generation 0 with evolved solver,0.95656625,0.9604825
+49,"generation 1, 2x computing",0.9643871944,0.97014875
+49,"generation 1, 4x computing",0.9651698056,0.9683557083
+49,"generation 6, no knowledge",0.9164600833,0.9427580833
+49,"generation 6, scrambled solvers",0.9102948333,0.9404715417
+49,"generation 6, scrambled results",0.9628078611,0.96838175
+49,"generation 6, scrambled problem descriptions",0.9546493889,0.9654355833
+49,"generation 6, failures removed",0.9626009167,0.9686116667
+49,"generation 6, first-generation knowledge only",0.9571670278,0.9688127083
+49,"generation 6, knowledge from fixed improver",0.9638439167,0.9684747083
+49,blind choice,0.9630718611,0.97046425
+49,generation 6 without its first part,0.9626009167,0.9686116667
+49,generation 6 without its second part,0.9626009167,0.9686116667
+49,made with knowledge of 6 generations,0.9633015556,0.966927
+49,made with knowledge of 1 generation,0.9619796111,0.968552375
+49,made without such knowledge,0.9619796111,0.968552375
+49,made by blind choice,0.9619796111,0.968552375
+49,generation 1,0.9626009167,0.9686116667
+49,state after generation 1,0.9571670278,0.9688127083
+49,generation 1 with knowledge of 1 generation,0.9571670278,0.9688127083
+49,generation 2,0.9626009167,0.9686116667
+49,state after generation 2,0.9602541944,0.968210375
+49,generation 1 with knowledge of 2 generations,0.9602541944,0.968210375
+49,generation 3,0.9626009167,0.9686116667
+49,state after generation 3,0.9622322222,0.9686253333
+49,generation 1 with knowledge of 3 generations,0.9622322222,0.9686253333
+49,generation 4,0.9626009167,0.9686116667
+49,state after generation 4,0.962213,0.9681762083
+49,generation 1 with knowledge of 4 generations,0.962213,0.9681762083
+49,generation 5,0.9626009167,0.9686116667
+49,state after generation 5,0.9627150833,0.970249
+49,generation 1 with knowledge of 5 generations,0.9627150833,0.970249
+49,generation 6,0.9626009167,0.9686116667
+49,state after generation 6,0.9626009167,0.9686116667
+49,generation 1 with knowledge of 6 generations,0.9626009167,0.9686116667
+50,generation 0,0.89969425,0.9312895
+50,fixed reuse,0.9592262778,0.9571941667
+50,generation 0 with evolved solver,0.9375644444,0.9528989167
+50,"generation 1, 2x computing",0.9595180833,0.9616695417
+50,"generation 1, 4x computing",0.9591745833,0.9639859583
+50,"generation 6, no knowledge",0.9120606111,0.9314285417
+50,"generation 6, scrambled solvers",0.8979121389,0.9265066667
+50,"generation 6, scrambled results",0.9576531667,0.9556739167
+50,"generation 6, scrambled problem descriptions",0.9481574444,0.950233625
+50,"generation 6, failures removed",0.9600193889,0.957583625
+50,"generation 6, first-generation knowledge only",0.9458233333,0.9501527917
+50,"generation 6, knowledge from fixed improver",0.9559430278,0.9546073333
+50,blind choice,0.9604255833,0.9535626667
+50,generation 6 without its first part,0.958574,0.957500625
+50,generation 6 without its second part,0.9600193889,0.957583625
+50,made with knowledge of 6 generations,0.96081075,0.956861
+50,made with knowledge of 1 generation,0.9593562222,0.9560185417
+50,made without such knowledge,0.9589518056,0.9543930833
+50,made by blind choice,0.9593274167,0.9558024167
+50,generation 1,0.9600193889,0.957583625
+50,state after generation 1,0.9458233333,0.9501527917
+50,generation 1 with knowledge of 1 generation,0.9458233333,0.9501527917
+50,generation 2,0.9600193889,0.957583625
+50,state after generation 2,0.9538518056,0.95615425
+50,generation 1 with knowledge of 2 generations,0.9538518056,0.95615425
+50,generation 3,0.9600193889,0.957583625
+50,state after generation 3,0.9577388889,0.9594322917
+50,generation 1 with knowledge of 3 generations,0.9577388889,0.9594322917
+50,generation 4,0.9600193889,0.957583625
+50,state after generation 4,0.9582267222,0.9602869583
+50,generation 1 with knowledge of 4 generations,0.9582267222,0.9602869583
+50,generation 5,0.9600193889,0.957583625
+50,state after generation 5,0.9592765,0.9600314583
+50,generation 1 with knowledge of 5 generations,0.9592765,0.9600314583
+50,generation 6,0.9600193889,0.957583625
+50,state after generation 6,0.9600193889,0.957583625
+50,generation 1 with knowledge of 6 generations,0.9600193889,0.957583625
+51,generation 0,0.9221423889,0.9260222917
+51,fixed reuse,0.9648409722,0.96854925
+51,generation 0 with evolved solver,0.9525336667,0.96084925
+51,"generation 1, 2x computing",0.96601275,0.9677732083
+51,"generation 1, 4x computing",0.9650506667,0.9678050833
+51,"generation 6, no knowledge",0.9216207222,0.9260222917
+51,"generation 6, scrambled solvers",0.8626083611,0.8670825
+51,"generation 6, scrambled results",0.9644678611,0.9691380833
+51,"generation 6, scrambled problem descriptions",0.9588311111,0.9629529583
+51,"generation 6, failures removed",0.9648455,0.9660854583
+51,"generation 6, first-generation knowledge only",0.9622654444,0.963967
+51,"generation 6, knowledge from fixed improver",0.9623334167,0.9638309167
+51,blind choice,0.9651440556,0.9684192917
+51,generation 6 without its first part,0.9648455,0.9660854583
+51,generation 6 without its second part,0.9648455,0.9660854583
+51,made with knowledge of 6 generations,0.9655703611,0.9677610417
+51,made with knowledge of 1 generation,0.9664961667,0.967473
+51,made without such knowledge,0.9652705556,0.9680847917
+51,made by blind choice,0.9652705556,0.9680847917
+51,generation 1,0.9648455,0.9660854583
+51,state after generation 1,0.9622654444,0.963967
+51,generation 1 with knowledge of 1 generation,0.9622654444,0.963967
+51,generation 2,0.9648455,0.9660854583
+51,state after generation 2,0.9640508333,0.9672375417
+51,generation 1 with knowledge of 2 generations,0.9640508333,0.9672375417
+51,generation 3,0.9648455,0.9660854583
+51,state after generation 3,0.9630795,0.9681320833
+51,generation 1 with knowledge of 3 generations,0.9630795,0.9681320833
+51,generation 4,0.9648455,0.9660854583
+51,state after generation 4,0.9634151111,0.9674404167
+51,generation 1 with knowledge of 4 generations,0.9634151111,0.9674404167
+51,generation 5,0.9648455,0.9660854583
+51,state after generation 5,0.9652545278,0.9660569167
+51,generation 1 with knowledge of 5 generations,0.9652545278,0.9660569167
+51,generation 6,0.9648455,0.9660854583
+51,state after generation 6,0.9648455,0.9660854583
+51,generation 1 with knowledge of 6 generations,0.9648455,0.9660854583
+52,generation 0,0.9138125833,0.9470435
+52,fixed reuse,0.9648731944,0.9661774167
+52,generation 0 with evolved solver,0.9569793056,0.9605970833
+52,"generation 1, 2x computing",0.9628023889,0.96599275
+52,"generation 1, 4x computing",0.9649555,0.9670868333
+52,"generation 6, no knowledge",0.9165526389,0.9384237083
+52,"generation 6, scrambled solvers",0.90885275,0.922560125
+52,"generation 6, scrambled results",0.9654700278,0.962545375
+52,"generation 6, scrambled problem descriptions",0.9519221111,0.9562069167
+52,"generation 6, failures removed",0.9643003333,0.96441625
+52,"generation 6, first-generation knowledge only",0.9604170556,0.9529307083
+52,"generation 6, knowledge from fixed improver",0.9624538611,0.963348375
+52,blind choice,0.9647505,0.9664357917
+52,generation 6 without its first part,0.9643003333,0.96441625
+52,generation 6 without its second part,0.9643003333,0.96441625
+52,made with knowledge of 6 generations,0.9655342222,0.9619599167
+52,made with knowledge of 1 generation,0.9667068611,0.959323125
+52,made without such knowledge,0.9665409444,0.9590685
+52,made by blind choice,0.9665409444,0.9590685
+52,generation 1,0.9643003333,0.96441625
+52,state after generation 1,0.9604170556,0.9529307083
+52,generation 1 with knowledge of 1 generation,0.9604170556,0.9529307083
+52,generation 2,0.9643003333,0.96441625
+52,state after generation 2,0.9634789167,0.9622699167
+52,generation 1 with knowledge of 2 generations,0.9634789167,0.9622699167
+52,generation 3,0.9643003333,0.96441625
+52,state after generation 3,0.9637391667,0.9615346667
+52,generation 1 with knowledge of 3 generations,0.9637391667,0.9615346667
+52,generation 4,0.9643003333,0.96441625
+52,state after generation 4,0.9642305556,0.9608349583
+52,generation 1 with knowledge of 4 generations,0.9642305556,0.9608349583
+52,generation 5,0.9643003333,0.96441625
+52,state after generation 5,0.9652086111,0.9634624583
+52,generation 1 with knowledge of 5 generations,0.9652086111,0.9634624583
+52,generation 6,0.9643003333,0.96441625
+52,state after generation 6,0.9643003333,0.96441625
+52,generation 1 with knowledge of 6 generations,0.9643003333,0.96441625
+53,generation 0,0.9110671111,0.9198895833
+53,fixed reuse,0.9632461389,0.9637336667
+53,generation 0 with evolved solver,0.9461839444,0.9590720417
+53,"generation 1, 2x computing",0.9634886944,0.9652564583
+53,"generation 1, 4x computing",0.9618516111,0.964827875
+53,"generation 6, no knowledge",0.9221598056,0.9324047917
+53,"generation 6, scrambled solvers",0.8701879167,0.8939274167
+53,"generation 6, scrambled results",0.9613634167,0.9656845
+53,"generation 6, scrambled problem descriptions",0.9493542778,0.9587537917
+53,"generation 6, failures removed",0.9641579722,0.9651705
+53,"generation 6, first-generation knowledge only",0.9523658611,0.9644613333
+53,"generation 6, knowledge from fixed improver",0.9586071944,0.96450125
+53,blind choice,0.9636766667,0.9635725833
+53,generation 6 without its first part,0.9634752778,0.9647140833
+53,generation 6 without its second part,0.9641579722,0.9651705
+53,made with knowledge of 6 generations,0.9642799444,0.9647498333
+53,made with knowledge of 1 generation,0.9655999444,0.9669448333
+53,made without such knowledge,0.9632461389,0.9637336667
+53,made by blind choice,0.9632461389,0.9637336667
+53,generation 1,0.9628545278,0.96424325
+53,state after generation 1,0.9524284444,0.9643060417
+53,generation 1 with knowledge of 1 generation,0.9524284444,0.9643060417
+53,generation 2,0.9641579722,0.9651705
+53,state after generation 2,0.9575505556,0.9665717083
+53,generation 1 with knowledge of 2 generations,0.9562956944,0.9642339583
+53,generation 3,0.9641579722,0.9651705
+53,state after generation 3,0.9611986667,0.9640022917
+53,generation 1 with knowledge of 3 generations,0.9602547778,0.9641204167
+53,generation 4,0.9641579722,0.9651705
+53,state after generation 4,0.9628005556,0.9630395417
+53,generation 1 with knowledge of 4 generations,0.9625611111,0.9643667917
+53,generation 5,0.9641579722,0.9651705
+53,state after generation 5,0.9638411667,0.9649502917
+53,generation 1 with knowledge of 5 generations,0.9621700833,0.9643014583
+53,generation 6,0.9641579722,0.9651705
+53,state after generation 6,0.9641579722,0.9651705
+53,generation 1 with knowledge of 6 generations,0.9628545278,0.96424325
+54,generation 0,0.9103548889,0.952181375
+54,fixed reuse,0.9645868611,0.9668497917
+54,generation 0 with evolved solver,0.9441909444,0.9589517917
+54,"generation 1, 2x computing",0.9629366389,0.9645412083
+54,"generation 1, 4x computing",0.96507,0.9664270417
+54,"generation 6, no knowledge",0.9241105833,0.9446239583
+54,"generation 6, scrambled solvers",0.9039256667,0.9180352083
+54,"generation 6, scrambled results",0.9630662222,0.9682057917
+54,"generation 6, scrambled problem descriptions",0.9518481944,0.9586212083
+54,"generation 6, failures removed",0.9649777778,0.9690681667
+54,"generation 6, first-generation knowledge only",0.9576386389,0.9574690417
+54,"generation 6, knowledge from fixed improver",0.9625853889,0.9689848333
+54,blind choice,0.9657935556,0.96642475
+54,generation 6 without its first part,0.9649777778,0.9690681667
+54,generation 6 without its second part,0.9649777778,0.9690681667
+54,made with knowledge of 6 generations,0.9649363889,0.9568546667
+54,made with knowledge of 1 generation,0.9634797778,0.970867875
+54,made without such knowledge,0.9658123333,0.9569702083
+54,made by blind choice,0.9644676944,0.9668269583
+54,generation 1,0.9611515278,0.9609185
+54,state after generation 1,0.9503713056,0.9362109583
+54,generation 1 with knowledge of 1 generation,0.9503713056,0.9362109583
+54,generation 2,0.9649777778,0.9690681667
+54,state after generation 2,0.9610959167,0.9665472083
+54,generation 1 with knowledge of 2 generations,0.9568588333,0.9531599583
+54,generation 3,0.9649777778,0.9690681667
+54,state after generation 3,0.9636314444,0.967877125
+54,generation 1 with knowledge of 3 generations,0.9606226389,0.9568106667
+54,generation 4,0.9649777778,0.9690681667
+54,state after generation 4,0.9633891944,0.9685418333
+54,generation 1 with knowledge of 4 generations,0.9600491111,0.9616182083
+54,generation 5,0.9649777778,0.9690681667
+54,state after generation 5,0.9643971944,0.9688637083
+54,generation 1 with knowledge of 5 generations,0.9614158889,0.9614879583
+54,generation 6,0.9649777778,0.9690681667
+54,state after generation 6,0.9649777778,0.9690681667
+54,generation 1 with knowledge of 6 generations,0.9611515278,0.9609185
+55,generation 0,0.9240158889,0.9453063333
+55,fixed reuse,0.9664256944,0.961500875
+55,generation 0 with evolved solver,0.9602574444,0.9580236667
+55,"generation 1, 2x computing",0.9674437222,0.96820725
+55,"generation 1, 4x computing",0.9661311667,0.9692007917
+55,"generation 6, no knowledge",0.9302119444,0.9349605
+55,"generation 6, scrambled solvers",0.90235025,0.9097511667
+55,"generation 6, scrambled results",0.9633599167,0.9652794167
+55,"generation 6, scrambled problem descriptions",0.9557013333,0.9615793333
+55,"generation 6, failures removed",0.9674744444,0.9671391667
+55,"generation 6, first-generation knowledge only",0.9596969167,0.9638230417
+55,"generation 6, knowledge from fixed improver",0.9615345833,0.966182125
+55,blind choice,0.9676819444,0.964856875
+55,generation 6 without its first part,0.9670123333,0.9633389167
+55,generation 6 without its second part,0.9674744444,0.9671391667
+55,made with knowledge of 6 generations,0.9669981389,0.9645587917
+55,made with knowledge of 1 generation,0.9675878056,0.965495125
+55,made without such knowledge,0.9664256944,0.961500875
+55,made by blind choice,0.9667416111,0.964429875
+55,generation 1,0.9674744444,0.9671391667
+55,state after generation 1,0.9596969167,0.9638230417
+55,generation 1 with knowledge of 1 generation,0.9596969167,0.9638230417
+55,generation 2,0.9674744444,0.9671391667
+55,state after generation 2,0.9631416111,0.967740375
+55,generation 1 with knowledge of 2 generations,0.9631416111,0.967740375
+55,generation 3,0.9674744444,0.9671391667
+55,state after generation 3,0.9651014444,0.9642825
+55,generation 1 with knowledge of 3 generations,0.9651014444,0.9642825
+55,generation 4,0.9674744444,0.9671391667
+55,state after generation 4,0.9657045278,0.967120625
+55,generation 1 with knowledge of 4 generations,0.9657045278,0.967120625
+55,generation 5,0.9674744444,0.9671391667
+55,state after generation 5,0.9670852778,0.9661317083
+55,generation 1 with knowledge of 5 generations,0.9670852778,0.9661317083
+55,generation 6,0.9674744444,0.9671391667
+55,state after generation 6,0.9674744444,0.9671391667
+55,generation 1 with knowledge of 6 generations,0.9674744444,0.9671391667
+56,generation 0,0.9066610833,0.9396323333
+56,fixed reuse,0.9612938056,0.9639903333
+56,generation 0 with evolved solver,0.9440517222,0.958856
+56,"generation 1, 2x computing",0.9602945278,0.9651234583
+56,"generation 1, 4x computing",0.9599360556,0.9689801667
+56,"generation 6, no knowledge",0.9066935278,0.9397496667
+56,"generation 6, scrambled solvers",0.8966234722,0.9231005
+56,"generation 6, scrambled results",0.95987875,0.9609730417
+56,"generation 6, scrambled problem descriptions",0.9402698611,0.942065125
+56,"generation 6, failures removed",0.961203,0.9638345833
+56,"generation 6, first-generation knowledge only",0.9517263611,0.9513180833
+56,"generation 6, knowledge from fixed improver",0.9559076389,0.963827
+56,blind choice,0.9598422778,0.9654054583
+56,generation 6 without its first part,0.961203,0.9638345833
+56,generation 6 without its second part,0.961203,0.9638345833
+56,made with knowledge of 6 generations,0.9601724722,0.9610907083
+56,made with knowledge of 1 generation,0.9590735833,0.9626764583
+56,made without such knowledge,0.9597243889,0.9628754167
+56,made by blind choice,0.9597243889,0.9628754167
+56,generation 1,0.961203,0.9638345833
+56,state after generation 1,0.9517263611,0.9513180833
+56,generation 1 with knowledge of 1 generation,0.9517263611,0.9513180833
+56,generation 2,0.961203,0.9638345833
+56,state after generation 2,0.9563949167,0.9573868333
+56,generation 1 with knowledge of 2 generations,0.9563949167,0.9573868333
+56,generation 3,0.961203,0.9638345833
+56,state after generation 3,0.9597708889,0.9625512083
+56,generation 1 with knowledge of 3 generations,0.9597708889,0.9625512083
+56,generation 4,0.961203,0.9638345833
+56,state after generation 4,0.9604424167,0.962997875
+56,generation 1 with knowledge of 4 generations,0.9604424167,0.962997875
+56,generation 5,0.961203,0.9638345833
+56,state after generation 5,0.9618804444,0.962847875
+56,generation 1 with knowledge of 5 generations,0.9618804444,0.962847875
+56,generation 6,0.961203,0.9638345833
+56,state after generation 6,0.961203,0.9638345833
+56,generation 1 with knowledge of 6 generations,0.961203,0.9638345833
+57,generation 0,0.9216456944,0.9424555833
+57,fixed reuse,0.9619960556,0.9725202917
+57,generation 0 with evolved solver,0.9591953056,0.9648782917
+57,"generation 1, 2x computing",0.9622506389,0.973235625
+57,"generation 1, 4x computing",0.9631860278,0.9717899167
+57,"generation 6, no knowledge",0.91125425,0.9359105833
+57,"generation 6, scrambled solvers",0.7968828333,0.8211339167
+57,"generation 6, scrambled results",0.9623972778,0.9734144583
+57,"generation 6, scrambled problem descriptions",0.9547374167,0.9641810833
+57,"generation 6, failures removed",0.9635879167,0.9725949583
+57,"generation 6, first-generation knowledge only",0.9586684444,0.9724304583
+57,"generation 6, knowledge from fixed improver",0.9640756111,0.9706328333
+57,blind choice,0.9629613056,0.9724925833
+57,generation 6 without its first part,0.9630472778,0.970676
+57,generation 6 without its second part,0.9635879167,0.9725949583
+57,made with knowledge of 6 generations,0.9633876111,0.9701489583
+57,made with knowledge of 1 generation,0.9647657222,0.9727057917
+57,made without such knowledge,0.9629188333,0.972603875
+57,made by blind choice,0.9629188333,0.972603875
+57,generation 1,0.9623769167,0.9704607083
+57,state after generation 1,0.9586438889,0.9705692917
+57,generation 1 with knowledge of 1 generation,0.9586438889,0.9705692917
+57,generation 2,0.9623769167,0.9704607083
+57,state after generation 2,0.9634403333,0.9716352083
+57,generation 1 with knowledge of 2 generations,0.9634403333,0.9716352083
+57,generation 3,0.9623769167,0.9704607083
+57,state after generation 3,0.9616764444,0.9715334583
+57,generation 1 with knowledge of 3 generations,0.9616764444,0.9715334583
+57,generation 4,0.9623769167,0.9704607083
+57,state after generation 4,0.9619455278,0.9716958333
+57,generation 1 with knowledge of 4 generations,0.9619455278,0.9716958333
+57,generation 5,0.9623769167,0.9704607083
+57,state after generation 5,0.9617053611,0.9707164583
+57,generation 1 with knowledge of 5 generations,0.9617053611,0.9707164583
+57,generation 6,0.9635879167,0.9725949583
+57,state after generation 6,0.9635879167,0.9725949583
+57,generation 1 with knowledge of 6 generations,0.9623769167,0.9704607083
+58,generation 0,0.9192736944,0.941928
+58,fixed reuse,0.9665553611,0.962851625
+58,generation 0 with evolved solver,0.9520539722,0.9516131667
+58,"generation 1, 2x computing",0.9664886667,0.9683794167
+58,"generation 1, 4x computing",0.9667331944,0.971255625
+58,"generation 6, no knowledge",0.9444760278,0.9433184583
+58,"generation 6, scrambled solvers",0.8691019444,0.8986465
+58,"generation 6, scrambled results",0.96456575,0.9623675833
+58,"generation 6, scrambled problem descriptions",0.9483751667,0.916926375
+58,"generation 6, failures removed",0.9674245,0.965143625
+58,"generation 6, first-generation knowledge only",0.9613994444,0.949887375
+58,"generation 6, knowledge from fixed improver",0.9640390833,0.9638995417
+58,blind choice,0.9675101667,0.9664435833
+58,generation 6 without its first part,0.9676748056,0.9631259167
+58,generation 6 without its second part,0.9666480833,0.9702650417
+58,made with knowledge of 6 generations,0.9668529722,0.9665075833
+58,made with knowledge of 1 generation,0.9667131111,0.9674142083
+58,made without such knowledge,0.9665553611,0.962851625
+58,made by blind choice,0.9667016944,0.9627707917
+58,generation 1,0.9661258611,0.9673006667
+58,state after generation 1,0.9565380278,0.9490886667
+58,generation 1 with knowledge of 1 generation,0.9565380278,0.9490886667
+58,generation 2,0.9661258611,0.9673006667
+58,state after generation 2,0.9630228889,0.958788
+58,generation 1 with knowledge of 2 generations,0.9630228889,0.958788
+58,generation 3,0.9668517222,0.9673469167
+58,state after generation 3,0.9658344167,0.960206625
+58,generation 1 with knowledge of 3 generations,0.9648227222,0.9630116667
+58,generation 4,0.9668517222,0.9673469167
+58,state after generation 4,0.96592925,0.963234875
+58,generation 1 with knowledge of 4 generations,0.9654747222,0.9648568333
+58,generation 5,0.9668517222,0.9673469167
+58,state after generation 5,0.96729225,0.964310375
+58,generation 1 with knowledge of 5 generations,0.9663257778,0.966887
+58,generation 6,0.9668517222,0.9673469167
+58,state after generation 6,0.9668517222,0.9673469167
+58,generation 1 with knowledge of 6 generations,0.9661258611,0.9673006667
+59,generation 0,0.9145708333,0.9355389167
+59,fixed reuse,0.9635555833,0.9666555
+59,generation 0 with evolved solver,0.9513556667,0.9536794167
+59,"generation 1, 2x computing",0.9536998333,0.9607565417
+59,"generation 1, 4x computing",0.9615263333,0.9652610417
+59,"generation 6, no knowledge",0.927369,0.938479125
+59,"generation 6, scrambled solvers",0.7969115278,0.8763351667
+59,"generation 6, scrambled results",0.9609574444,0.9662135833
+59,"generation 6, scrambled problem descriptions",0.9433483056,0.9592415
+59,"generation 6, failures removed",0.9644181111,0.9679885
+59,"generation 6, first-generation knowledge only",0.9548896667,0.9666559583
+59,"generation 6, knowledge from fixed improver",0.9626485556,0.966187
+59,blind choice,0.9654873611,0.9667077917
+59,generation 6 without its first part,0.9631520278,0.967017125
+59,generation 6 without its second part,0.9642419167,0.968672125
+59,made with knowledge of 6 generations,0.9645782778,0.9672074583
+59,made with knowledge of 1 generation,0.9637707778,0.9677822917
+59,made without such knowledge,0.9635555833,0.9666555
+59,made by blind choice,0.9623390556,0.9681756667
+59,generation 1,0.9447024722,0.95240225
+59,state after generation 1,0.9453236667,0.951589375
+59,generation 1 with knowledge of 1 generation,0.9453236667,0.951589375
+59,generation 2,0.9467988056,0.9587942917
+59,state after generation 2,0.9475252778,0.957223875
+59,generation 1 with knowledge of 2 generations,0.9455141944,0.9506465
+59,generation 3,0.9636328056,0.968232875
+59,state after generation 3,0.9617438056,0.9697349167
+59,generation 1 with knowledge of 3 generations,0.9441420556,0.953077875
+59,generation 4,0.9646712222,0.9695656667
+59,state after generation 4,0.9636095556,0.968188375
+59,generation 1 with knowledge of 4 generations,0.9443370833,0.953627
+59,generation 5,0.9646712222,0.9695656667
+59,state after generation 5,0.9647709167,0.9691323333
+59,generation 1 with knowledge of 5 generations,0.9439871389,0.9528349583
+59,generation 6,0.9646712222,0.9695656667
+59,state after generation 6,0.9646712222,0.9695656667
+59,generation 1 with knowledge of 6 generations,0.9447024722,0.95240225

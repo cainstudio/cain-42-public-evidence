@@ -98,6 +98,24 @@
      "in_registry": false
     },
     {
+     "question": "Planned: is stored knowledge worth more than none, 60 lineages?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0435 (+0.0414 to +0.0457), 60 of 60 lineages",
+     "size": "60 lineages",
+     "exploratory": false,
+     "package": "improver-of-improvers-planned-2026-12-31",
+     "note": null
+    },
+    {
+     "question": "Planned: does any single generation after the first beat the one before it?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0018 or less, corrected p 0.28 to 0.56",
+     "size": "60 lineages",
+     "exploratory": false,
+     "package": "improver-of-improvers-planned-2026-12-31",
+     "note": null
+    },
+    {
      "question": "Is the knowledge of five generations worth more than that of the first?",
      "outcome": "SUPPORTED",
      "result": "+0.0063 (+0.0042 to +0.0083), 10 of 10 lineages",
@@ -276,6 +294,33 @@
    "summary": "Once, a process that CAIN chose made better improvements than its first one; with a new wording of the tasks the gain was exactly zero. Other gains were matched by random settings or could be chance.",
    "all_rows_of_category": "second_order",
    "evidence": [
+    {
+     "question": "Planned: does the improver of generation 6 beat both that of generation 1 and fixed reuse of earlier solutions?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0026 (+0.0004 to +0.0048), median 0; and +0.0002 (-0.0001 to +0.0005)",
+     "size": "60 lineages",
+     "exploratory": false,
+     "package": "improver-of-improvers-planned-2026-12-31",
+     "note": null
+    },
+    {
+     "question": "Planned: does knowledge about changing improvers from six generations make better improvers?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0001 (-0.0003 to +0.0004)",
+     "size": "60 lineages",
+     "exploratory": false,
+     "package": "improver-of-improvers-planned-2026-12-31",
+     "note": null
+    },
+    {
+     "question": "Planned: do changes chosen from experience beat blind ones, 60 lineages?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0000 (-0.0004 to +0.0003)",
+     "size": "60 lineages",
+     "exploratory": false,
+     "package": "improver-of-improvers-planned-2026-12-31",
+     "note": null
+    },
     {
      "question": "Does the improver of the last generation beat that of the first, with the same knowledge?",
      "outcome": "NOT_SHOWN",

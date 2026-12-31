@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Five generations of an improver that improves itself: pilot](improver-of-improvers-pilot-2026-12-31) |
-| Its result | Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal. |
+| Newest experiment | [Does an improver get better at improving? The planned test with 60 lineages](improver-of-improvers-planned-2026-12-31) |
+| Its result | Not shown. Last against first improver +0.0026 (+0.0004 to +0.0048) with median 0; against fixed reuse +0.0002 (-0.0001 to +0.0005); both were needed. Stored knowledge beat none by +0.0435 in 60 of 60 lineages. Planned, internal. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -60,6 +60,11 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - Carrying a solver over to an unlike problem mostly hurt. ([transfer-and-causes-2026-12-31](transfer-and-causes-2026-12-31))
 - Trying each option briefly is nearly as good as knowing the best one. ([transfer-and-causes-2026-12-31](transfer-and-causes-2026-12-31))
 - Most of the apparent room above a textbook learner came from our own coarse grid. ([transfer-and-causes-2026-12-31](transfer-and-causes-2026-12-31))
+- The main test was not passed: no advantage over fixed reuse was shown. ([improver-of-improvers-planned-2026-12-31](improver-of-improvers-planned-2026-12-31))
+- None of the five steps after the first generation was shown. ([improver-of-improvers-planned-2026-12-31](improver-of-improvers-planned-2026-12-31))
+- The improver was not shown to become better at making improvers. ([improver-of-improvers-planned-2026-12-31](improver-of-improvers-planned-2026-12-31))
+- Changes chosen from experience were no better than blind ones; the pilot's hint did not hold. ([improver-of-improvers-planned-2026-12-31](improver-of-improvers-planned-2026-12-31))
+- Four times the computing for generation 1 did as well as all later generations. ([improver-of-improvers-planned-2026-12-31](improver-of-improvers-planned-2026-12-31))
 - The improver was not shown to get better at improving after generation 1. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
 - No gain on new kinds of problems was shown. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
 - Changes chosen from experience were not shown better than blind ones when each system used its own knowledge. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))

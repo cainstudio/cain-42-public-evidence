@@ -5,6 +5,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
 | [What carries over to a new problem, and when old assumptions break: first measurements](transfer-and-causes-2026-12-31) | 2026-12-31 | transfer, exploratory | LOCALLY TESTED | Carrying a solver over to an unlike problem mostly hurt (10 of 12 pairs). Simple rules and a fair textbook learner leave little room. Broken assumptions raised the error from 0.016 to 0.137 and 0.161 and were often not noticed. No self-improving system was run. |
+| [Does an improver get better at improving? The planned test with 60 lineages](improver-of-improvers-planned-2026-12-31) | 2026-12-31 | second order | LOCALLY TESTED | Not shown. Last against first improver +0.0026 (+0.0004 to +0.0048) with median 0; against fixed reuse +0.0002 (-0.0001 to +0.0005); both were needed. Stored knowledge beat none by +0.0435 in 60 of 60 lineages. Planned, internal. |
 | [Five generations of an improver that improves itself: pilot](improver-of-improvers-pilot-2026-12-31) | 2026-12-31 | second order, exploratory | LOCALLY TESTED | Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal. |
 | [CAIN-42 writes its own Python functions, and its own code helps it write more](cain-writes-code-2026-12-31) | 2026-12-31 | evolution, exploratory | LOCALLY TESTED | +6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89). Generations 2 and 3 added nothing. Short list functions; the practice tasks were chosen by an AI model as useful steps. |
 | [Which parts of our research earned their place?](which-parts-earned-their-place-2026-12-30) | 2026-12-30 | census, exploratory | REPRODUCIBLE | 6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known. |
@@ -91,6 +92,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does trusting a lookalike cause do harm? | transfer, exploratory | **SUPPORTED** | 42.8 percent right against 61.2 with nothing carried over, 20 samples | [same-cause-or-lookalike.txt](transfer-and-causes-2026-12-31/same-cause-or-lookalike.txt) |
 | How much room does a fair textbook learner leave when rules are hidden? | benchmark, exploratory | **DESCRIPTIVE** | error 0.0242 against 0.0152 for the limit; 0.0089 left | [hidden-rules-fine.txt](transfer-and-causes-2026-12-31/hidden-rules-fine.txt) |
 | Does a simple monitor notice broken assumptions? | verification, exploratory | **DESCRIPTIVE** | 30 and 65 percent after 20 samples, 48 and 88 percent after 40, at 5 percent false alarms | [broken-assumptions.txt](transfer-and-causes-2026-12-31/broken-assumptions.txt) |
+| Planned: does the improver of generation 6 beat both that of generation 1 and fixed reuse of earlier solutions? | second order | **NOT SHOWN** | +0.0026 (+0.0004 to +0.0048), median 0; and +0.0002 (-0.0001 to +0.0005) | [scores.csv](improver-of-improvers-planned-2026-12-31/scores.csv) |
+| Planned: does knowledge about changing improvers from six generations make better improvers? | second order | **NOT SHOWN** | +0.0001 (-0.0003 to +0.0004) | [scores.csv](improver-of-improvers-planned-2026-12-31/scores.csv) |
+| Planned: is stored knowledge worth more than none, 60 lineages? | generations | **SUPPORTED** | +0.0435 (+0.0414 to +0.0457), 60 of 60 lineages | [scores.csv](improver-of-improvers-planned-2026-12-31/scores.csv) |
+| Planned: does any single generation after the first beat the one before it? | generations | **NOT SHOWN** | +0.0018 or less, corrected p 0.28 to 0.56 | [scores.csv](improver-of-improvers-planned-2026-12-31/scores.csv) |
+| Planned: do changes chosen from experience beat blind ones, 60 lineages? | second order | **NOT SHOWN** | -0.0000 (-0.0004 to +0.0003) | [scores.csv](improver-of-improvers-planned-2026-12-31/scores.csv) |
 | Is the knowledge of five generations worth more than that of the first? | generations, exploratory | **SUPPORTED** | +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Does the improver of the last generation beat that of the first, with the same knowledge? | second order, exploratory | **NOT SHOWN** | +0.0035 (-0.0020 to +0.0090) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Does the last improver beat the first on two new kinds of problems, with the same knowledge? | transfer, exploratory | **NOT SHOWN** | -0.0002 (-0.0038 to +0.0033) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
@@ -411,8 +417,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 39 |
 | DESCRIPTIVE | 30 |
 | INVALID | 2 |
-| NOT SHOWN | 109 |
-| SUPPORTED | 139 |
+| NOT SHOWN | 113 |
+| SUPPORTED | 140 |
 
 | Kind | Experiments |
 |---|---|
@@ -422,16 +428,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | closed loop | 19 |
 | evolution | 40 |
 | first order | 63 |
-| generations | 15 |
+| generations | 17 |
 | governance | 3 |
 | negative | 45 |
-| second order | 27 |
+| second order | 30 |
 | transfer | 24 |
 | verification | 28 |
 
 | Status | Packages |
 |---|---|
-| LOCALLY_TESTED | 7 |
+| LOCALLY_TESTED | 8 |
 | PARTIAL | 4 |
 | REPRODUCIBLE | 66 |
 
@@ -446,7 +452,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | generations | 2 |
 | governance | 2 |
 | negative | 20 |
-| second_order | 7 |
+| second_order | 8 |
 | transfer | 2 |
 | verification | 11 |
 
