@@ -1,0 +1,25 @@
+version: share solved, share solved of an unfamiliar kind, mean operations
+CAIN-42 Stream V2: 0.9789, 0.9000, 14791
+CAIN-42 Stream V2, smaller budget: 0.9622, 0.8567, 13263
+Stream V2 without diagnosis: 0.9500, 0.8133, 26732
+earlier AI design: 0.8967, 0.8933, 40408
+second AI design, twice the budget: 0.8844, 0.8800, 28433
+Stream V2 without new building blocks: 0.8822, 0.8833, 14751
+Stream V2, one generation: 0.8578, 0.8700, 17379
+second AI design: 0.8522, 0.8167, 25559
+human design: 0.8289, 0.7600, 21986
+human design, 4 times the budget: 0.8289, 0.7600, 22026
+Stream V2 in random order: 0.7600, 0.8067, 39670
+false positives in all runs: 0
+Stream V2 against the human design, solved: +0.1500 (95% interval +0.1307 to +0.1693), better in 30, worse in 0 of 30 runs
+Stream V2 against the human design, unfamiliar kind: +0.1400 (95% interval +0.1038 to +0.1762), better in 28, worse in 1 of 30 runs
+Stream V2 against the human design with 4 times the budget, solved: +0.1500 (95% interval +0.1307 to +0.1693), better in 30, worse in 0 of 30 runs
+Stream V2 against Stream V2 without new building blocks, solved: +0.0967 (95% interval +0.0852 to +0.1082), better in 30, worse in 0 of 30 runs
+operations of Stream V2 as a share of the human design: 0.6728
+
+self-improving versions, another test, 20 seeds
+improver that also improves its improving: 0.7933 solved, 44157 operations
+improver with a fixed way of improving: 0.7733 solved, 40674 operations
+human design: 0.8150 solved, 22385 operations
+self-improving version against the human design, solved: -0.0217 (95% interval -0.0676 to +0.0242), better in 9, worse in 10 of 20 runs
+self-improving version against the fixed way of improving, solved: +0.0200 (95% interval -0.0248 to +0.0648), better in 7, worse in 7 of 20 runs

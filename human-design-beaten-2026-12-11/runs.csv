@@ -1,0 +1,331 @@
+version,seed,solved,solved_unfamiliar_kind,operations,false_positives
+CAIN-42 Stream V2,766723,1.0,0.9,12317,0
+CAIN-42 Stream V2,763199,1.0,0.9,13094,0
+CAIN-42 Stream V2,759607,1.0,0.8,13900,0
+CAIN-42 Stream V2,783382,1.0,0.9,11799,0
+CAIN-42 Stream V2,738433,1.0,0.9,13791,0
+CAIN-42 Stream V2,737446,1.0,0.9,13933,0
+CAIN-42 Stream V2,773848,1.0,1.0,13862,0
+CAIN-42 Stream V2,791968,1.0,0.9,14135,0
+CAIN-42 Stream V2,723749,1.0,0.9,14024,0
+CAIN-42 Stream V2,771015,0.966667,0.8,16275,0
+CAIN-42 Stream V2,745694,0.866667,0.9,24534,0
+CAIN-42 Stream V2,798662,0.966667,0.9,13426,0
+CAIN-42 Stream V2,733067,0.966667,0.9,16360,0
+CAIN-42 Stream V2,711927,1.0,1.0,11199,0
+CAIN-42 Stream V2,788554,0.966667,0.8,16389,0
+CAIN-42 Stream V2,726694,1.0,0.9,12258,0
+CAIN-42 Stream V2,719064,0.866667,1.0,23259,0
+CAIN-42 Stream V2,770385,1.0,0.9,11237,0
+CAIN-42 Stream V2,743583,1.0,0.9,13113,0
+CAIN-42 Stream V2,718832,0.966667,0.9,15312,0
+CAIN-42 Stream V2,742702,1.0,0.9,14980,0
+CAIN-42 Stream V2,732406,0.866667,1.0,19086,0
+CAIN-42 Stream V2,793784,1.0,0.9,13459,0
+CAIN-42 Stream V2,769283,1.0,0.8,13957,0
+CAIN-42 Stream V2,766021,1.0,0.9,12008,0
+CAIN-42 Stream V2,728152,1.0,0.9,14135,0
+CAIN-42 Stream V2,769070,1.0,1.0,17997,0
+CAIN-42 Stream V2,712317,1.0,0.9,14055,0
+CAIN-42 Stream V2,747350,0.966667,0.8,14443,0
+CAIN-42 Stream V2,762932,0.966667,0.9,15406,0
+"CAIN-42 Stream V2, smaller budget",766723,1.0,0.7,11765,0
+"CAIN-42 Stream V2, smaller budget",763199,1.0,0.7,12659,0
+"CAIN-42 Stream V2, smaller budget",759607,0.966667,0.8,14011,0
+"CAIN-42 Stream V2, smaller budget",783382,1.0,0.9,12028,0
+"CAIN-42 Stream V2, smaller budget",738433,0.966667,0.9,13188,0
+"CAIN-42 Stream V2, smaller budget",737446,1.0,0.9,13218,0
+"CAIN-42 Stream V2, smaller budget",773848,0.966667,0.9,13036,0
+"CAIN-42 Stream V2, smaller budget",791968,1.0,0.9,12966,0
+"CAIN-42 Stream V2, smaller budget",723749,0.966667,0.9,12589,0
+"CAIN-42 Stream V2, smaller budget",771015,0.933333,0.8,15200,0
+"CAIN-42 Stream V2, smaller budget",745694,0.866667,0.7,18833,0
+"CAIN-42 Stream V2, smaller budget",798662,0.933333,0.9,12533,0
+"CAIN-42 Stream V2, smaller budget",733067,0.933333,0.9,13662,0
+"CAIN-42 Stream V2, smaller budget",711927,0.966667,0.9,11567,0
+"CAIN-42 Stream V2, smaller budget",788554,0.933333,0.9,13704,0
+"CAIN-42 Stream V2, smaller budget",726694,1.0,0.9,10887,0
+"CAIN-42 Stream V2, smaller budget",719064,0.866667,1.0,18069,0
+"CAIN-42 Stream V2, smaller budget",770385,1.0,0.9,10438,0
+"CAIN-42 Stream V2, smaller budget",743583,1.0,0.9,12047,0
+"CAIN-42 Stream V2, smaller budget",718832,0.966667,0.8,13069,0
+"CAIN-42 Stream V2, smaller budget",742702,0.933333,0.9,12839,0
+"CAIN-42 Stream V2, smaller budget",732406,0.866667,0.9,15079,0
+"CAIN-42 Stream V2, smaller budget",793784,1.0,0.8,12958,0
+"CAIN-42 Stream V2, smaller budget",769283,1.0,0.9,12506,0
+"CAIN-42 Stream V2, smaller budget",766021,1.0,0.8,10796,0
+"CAIN-42 Stream V2, smaller budget",728152,0.966667,0.9,12598,0
+"CAIN-42 Stream V2, smaller budget",769070,0.966667,0.8,15166,0
+"CAIN-42 Stream V2, smaller budget",712317,1.0,0.8,13432,0
+"CAIN-42 Stream V2, smaller budget",747350,0.933333,0.8,13171,0
+"CAIN-42 Stream V2, smaller budget",762932,0.933333,0.9,13875,0
+Stream V2 without new building blocks,766723,0.9,0.8,13329,0
+Stream V2 without new building blocks,763199,0.9,0.8,14901,0
+Stream V2 without new building blocks,759607,0.9,0.7,14479,0
+Stream V2 without new building blocks,783382,0.9,0.9,12370,0
+Stream V2 without new building blocks,738433,0.833333,0.9,15663,0
+Stream V2 without new building blocks,737446,0.9,0.9,13101,0
+Stream V2 without new building blocks,773848,0.9,0.9,13372,0
+Stream V2 without new building blocks,791968,0.866667,1.0,14410,0
+Stream V2 without new building blocks,723749,0.9,0.8,14433,0
+Stream V2 without new building blocks,771015,0.8,0.9,16028,0
+Stream V2 without new building blocks,745694,0.833333,0.8,22119,0
+Stream V2 without new building blocks,798662,0.9,1.0,13531,0
+Stream V2 without new building blocks,733067,0.9,0.8,16114,0
+Stream V2 without new building blocks,711927,0.9,0.9,12614,0
+Stream V2 without new building blocks,788554,0.833333,0.8,17084,0
+Stream V2 without new building blocks,726694,0.9,0.9,13228,0
+Stream V2 without new building blocks,719064,0.833333,0.9,21756,0
+Stream V2 without new building blocks,770385,0.9,1.0,11176,0
+Stream V2 without new building blocks,743583,0.9,0.9,12972,0
+Stream V2 without new building blocks,718832,0.866667,0.9,15051,0
+Stream V2 without new building blocks,742702,0.9,0.9,12940,0
+Stream V2 without new building blocks,732406,0.833333,0.9,15926,0
+Stream V2 without new building blocks,793784,0.9,0.8,16203,0
+Stream V2 without new building blocks,769283,0.9,0.9,13638,0
+Stream V2 without new building blocks,766021,0.9,0.9,12344,0
+Stream V2 without new building blocks,728152,0.9,1.0,14085,0
+Stream V2 without new building blocks,769070,0.9,0.9,18561,0
+Stream V2 without new building blocks,712317,0.9,0.9,15232,0
+Stream V2 without new building blocks,747350,0.9,0.9,12507,0
+Stream V2 without new building blocks,762932,0.866667,0.9,13352,0
+Stream V2 without diagnosis,766723,1.0,0.7,25238,0
+Stream V2 without diagnosis,763199,0.966667,0.7,24125,0
+Stream V2 without diagnosis,759607,1.0,0.7,28618,0
+Stream V2 without diagnosis,783382,1.0,0.7,20384,0
+Stream V2 without diagnosis,738433,0.9,0.8,29676,0
+Stream V2 without diagnosis,737446,1.0,0.7,26850,0
+Stream V2 without diagnosis,773848,1.0,0.8,26590,0
+Stream V2 without diagnosis,791968,0.966667,0.8,29990,0
+Stream V2 without diagnosis,723749,0.9,0.9,31527,0
+Stream V2 without diagnosis,771015,0.9,0.8,30080,0
+Stream V2 without diagnosis,745694,0.866667,0.8,33219,0
+Stream V2 without diagnosis,798662,0.933333,0.8,25653,0
+Stream V2 without diagnosis,733067,0.966667,0.8,31175,0
+Stream V2 without diagnosis,711927,0.966667,0.7,22150,0
+Stream V2 without diagnosis,788554,0.9,0.9,28933,0
+Stream V2 without diagnosis,726694,1.0,0.9,24267,0
+Stream V2 without diagnosis,719064,0.866667,0.8,35959,0
+Stream V2 without diagnosis,770385,1.0,0.9,19921,0
+Stream V2 without diagnosis,743583,0.966667,0.8,25399,0
+Stream V2 without diagnosis,718832,0.933333,0.9,24298,0
+Stream V2 without diagnosis,742702,0.966667,0.9,23721,0
+Stream V2 without diagnosis,732406,0.866667,0.9,28463,0
+Stream V2 without diagnosis,793784,0.933333,0.9,28239,0
+Stream V2 without diagnosis,769283,1.0,0.8,20851,0
+Stream V2 without diagnosis,766021,0.933333,0.8,21022,0
+Stream V2 without diagnosis,728152,0.933333,0.7,28721,0
+Stream V2 without diagnosis,769070,1.0,1.0,27413,0
+Stream V2 without diagnosis,712317,0.9,0.8,31009,0
+Stream V2 without diagnosis,747350,0.966667,0.9,25626,0
+Stream V2 without diagnosis,762932,0.966667,0.8,22842,0
+"Stream V2, one generation",766723,0.933333,0.8,15055,0
+"Stream V2, one generation",763199,0.833333,0.7,20127,0
+"Stream V2, one generation",759607,0.866667,0.8,22284,0
+"Stream V2, one generation",783382,0.766667,0.9,18209,0
+"Stream V2, one generation",738433,0.866667,0.8,15352,0
+"Stream V2, one generation",737446,0.933333,0.9,16325,0
+"Stream V2, one generation",773848,0.8,1.0,20106,0
+"Stream V2, one generation",791968,0.833333,0.8,17707,0
+"Stream V2, one generation",723749,0.833333,0.8,18765,0
+"Stream V2, one generation",771015,0.833333,0.8,18203,0
+"Stream V2, one generation",745694,0.833333,0.8,20050,0
+"Stream V2, one generation",798662,0.833333,1.0,17975,0
+"Stream V2, one generation",733067,0.833333,0.7,20724,0
+"Stream V2, one generation",711927,0.933333,0.9,13946,0
+"Stream V2, one generation",788554,0.8,0.8,19706,0
+"Stream V2, one generation",726694,0.966667,0.9,13047,0
+"Stream V2, one generation",719064,0.8,1.0,20275,0
+"Stream V2, one generation",770385,0.933333,1.0,12601,0
+"Stream V2, one generation",743583,0.9,0.9,14244,0
+"Stream V2, one generation",718832,0.833333,0.9,18520,0
+"Stream V2, one generation",742702,0.833333,0.9,15917,0
+"Stream V2, one generation",732406,0.833333,1.0,17111,0
+"Stream V2, one generation",793784,0.933333,1.0,15553,0
+"Stream V2, one generation",769283,0.866667,0.9,14611,0
+"Stream V2, one generation",766021,0.933333,0.8,12472,0
+"Stream V2, one generation",728152,0.9,1.0,15509,0
+"Stream V2, one generation",769070,0.8,0.7,18316,0
+"Stream V2, one generation",712317,0.8,0.9,19935,0
+"Stream V2, one generation",747350,0.833333,0.8,22563,0
+"Stream V2, one generation",762932,0.833333,0.9,16155,0
+Stream V2 in random order,766723,0.766667,0.8,41278,0
+Stream V2 in random order,763199,0.8,0.7,35939,0
+Stream V2 in random order,759607,0.8,0.7,38437,0
+Stream V2 in random order,783382,0.8,0.9,31417,0
+Stream V2 in random order,738433,0.8,0.9,34718,0
+Stream V2 in random order,737446,0.766667,0.9,42306,0
+Stream V2 in random order,773848,0.733333,1.0,39637,0
+Stream V2 in random order,791968,0.766667,0.8,36495,0
+Stream V2 in random order,723749,0.8,0.8,38495,0
+Stream V2 in random order,771015,0.766667,0.8,39020,0
+Stream V2 in random order,745694,0.733333,0.8,46151,0
+Stream V2 in random order,798662,0.7,0.9,46975,0
+Stream V2 in random order,733067,0.7,0.8,45970,0
+Stream V2 in random order,711927,0.766667,0.7,36827,0
+Stream V2 in random order,788554,0.8,0.8,37889,0
+Stream V2 in random order,726694,0.8,0.8,39364,0
+Stream V2 in random order,719064,0.7,0.8,46069,0
+Stream V2 in random order,770385,0.8,0.9,31685,0
+Stream V2 in random order,743583,0.733333,0.7,44660,0
+Stream V2 in random order,718832,0.766667,0.7,40547,0
+Stream V2 in random order,742702,0.733333,0.8,34657,0
+Stream V2 in random order,732406,0.7,0.8,38456,0
+Stream V2 in random order,793784,0.733333,0.8,41306,0
+Stream V2 in random order,769283,0.766667,0.7,42827,0
+Stream V2 in random order,766021,0.7,0.8,44049,0
+Stream V2 in random order,728152,0.733333,0.8,40990,0
+Stream V2 in random order,769070,0.8,0.7,32548,0
+Stream V2 in random order,712317,0.8,1.0,42680,0
+Stream V2 in random order,747350,0.8,0.8,38885,0
+Stream V2 in random order,762932,0.733333,0.8,39832,0
+human design,766723,0.8333333333333334,0.8,21385,0
+human design,763199,0.8666666666666667,0.8,17974,0
+human design,759607,0.8333333333333334,0.7,27387,0
+human design,783382,0.8666666666666667,0.6,23847,0
+human design,738433,0.7666666666666667,0.8,25876,0
+human design,737446,0.9,0.7,22309,0
+human design,773848,0.8333333333333334,0.7,20684,0
+human design,791968,0.8,0.8,23130,0
+human design,723749,0.8,0.8,21341,0
+human design,771015,0.7333333333333333,0.7,26491,0
+human design,745694,0.8,0.8,22718,0
+human design,798662,0.8666666666666667,0.8,20515,0
+human design,733067,0.8666666666666667,0.8,20280,0
+human design,711927,0.8,0.6,21629,0
+human design,788554,0.8333333333333334,0.9,21028,0
+human design,726694,0.8333333333333334,0.8,22982,0
+human design,719064,0.8333333333333334,0.8,24759,0
+human design,770385,0.8666666666666667,0.8,17766,0
+human design,743583,0.8,0.8,21708,0
+human design,718832,0.8,0.8,20912,0
+human design,742702,0.8,0.7,17770,0
+human design,732406,0.8,0.8,20596,0
+human design,793784,0.8333333333333334,0.7,23655,0
+human design,769283,0.8333333333333334,0.7,21816,0
+human design,766021,0.8333333333333334,0.8,22520,0
+human design,728152,0.8333333333333334,0.9,21420,0
+human design,769070,0.8,0.7,23122,0
+human design,712317,0.8333333333333334,0.8,21583,0
+human design,747350,0.9,0.7,21764,0
+human design,762932,0.8666666666666667,0.7,20600,0
+"human design, 4 times the budget",766723,0.8333333333333334,0.8,21385,0
+"human design, 4 times the budget",763199,0.8666666666666667,0.8,18014,0
+"human design, 4 times the budget",759607,0.8333333333333334,0.7,27387,0
+"human design, 4 times the budget",783382,0.8666666666666667,0.6,24139,0
+"human design, 4 times the budget",738433,0.7666666666666667,0.8,26026,0
+"human design, 4 times the budget",737446,0.9,0.7,22309,0
+"human design, 4 times the budget",773848,0.8333333333333334,0.7,20684,0
+"human design, 4 times the budget",791968,0.8,0.8,23130,0
+"human design, 4 times the budget",723749,0.8,0.8,21341,0
+"human design, 4 times the budget",771015,0.7333333333333333,0.7,26491,0
+"human design, 4 times the budget",745694,0.8,0.8,22810,0
+"human design, 4 times the budget",798662,0.8666666666666667,0.8,20515,0
+"human design, 4 times the budget",733067,0.8666666666666667,0.8,20280,0
+"human design, 4 times the budget",711927,0.8,0.6,21629,0
+"human design, 4 times the budget",788554,0.8333333333333334,0.9,21028,0
+"human design, 4 times the budget",726694,0.8333333333333334,0.8,22982,0
+"human design, 4 times the budget",719064,0.8333333333333334,0.8,24759,0
+"human design, 4 times the budget",770385,0.8666666666666667,0.8,17766,0
+"human design, 4 times the budget",743583,0.8,0.8,21708,0
+"human design, 4 times the budget",718832,0.8,0.8,20912,0
+"human design, 4 times the budget",742702,0.8,0.7,17770,0
+"human design, 4 times the budget",732406,0.8,0.8,20596,0
+"human design, 4 times the budget",793784,0.8333333333333334,0.7,23655,0
+"human design, 4 times the budget",769283,0.8333333333333334,0.7,22251,0
+"human design, 4 times the budget",766021,0.8333333333333334,0.8,22520,0
+"human design, 4 times the budget",728152,0.8333333333333334,0.9,21420,0
+"human design, 4 times the budget",769070,0.8,0.7,23122,0
+"human design, 4 times the budget",712317,0.8333333333333334,0.8,21583,0
+"human design, 4 times the budget",747350,0.9,0.7,21959,0
+"human design, 4 times the budget",762932,0.8666666666666667,0.7,20600,0
+second AI design,766723,0.8666666666666667,0.8,24933,0
+second AI design,763199,0.8666666666666667,0.7,20783,0
+second AI design,759607,0.8666666666666667,0.8,30344,0
+second AI design,783382,0.9,0.8,26367,0
+second AI design,738433,0.8,0.9,30834,0
+second AI design,737446,0.8666666666666667,0.8,25776,0
+second AI design,773848,0.8666666666666667,0.8,25385,0
+second AI design,791968,0.8666666666666667,0.9,27404,0
+second AI design,723749,0.8666666666666667,0.8,23974,0
+second AI design,771015,0.8,0.8,30767,0
+second AI design,745694,0.8,0.8,27456,0
+second AI design,798662,0.8333333333333334,0.8,25320,0
+second AI design,733067,0.9,0.9,23628,0
+second AI design,711927,0.8666666666666667,0.8,23798,0
+second AI design,788554,0.8666666666666667,0.8,23967,0
+second AI design,726694,0.9,0.7,23451,0
+second AI design,719064,0.8333333333333334,0.8,30438,0
+second AI design,770385,0.8333333333333334,0.9,20675,0
+second AI design,743583,0.8333333333333334,0.9,26052,0
+second AI design,718832,0.8333333333333334,0.7,25725,0
+second AI design,742702,0.8666666666666667,0.9,19097,0
+second AI design,732406,0.8,0.8,24224,0
+second AI design,793784,0.8666666666666667,0.8,27874,0
+second AI design,769283,0.9,0.9,22965,0
+second AI design,766021,0.8333333333333334,0.8,27586,0
+second AI design,728152,0.8666666666666667,0.9,25062,0
+second AI design,769070,0.8,0.8,28159,0
+second AI design,712317,0.8666666666666667,0.8,25882,0
+second AI design,747350,0.8666666666666667,0.8,24605,0
+second AI design,762932,0.8333333333333334,0.8,24239,0
+"second AI design, twice the budget",766723,0.9,0.8,30126,0
+"second AI design, twice the budget",763199,0.9,0.9,24654,0
+"second AI design, twice the budget",759607,0.9,0.8,31135,0
+"second AI design, twice the budget",783382,0.9,0.9,25681,0
+"second AI design, twice the budget",738433,0.8333333333333334,0.9,31759,0
+"second AI design, twice the budget",737446,0.9,0.8,31094,0
+"second AI design, twice the budget",773848,0.9,0.9,24504,0
+"second AI design, twice the budget",791968,0.8666666666666667,0.9,29476,0
+"second AI design, twice the budget",723749,0.9,0.8,26591,0
+"second AI design, twice the budget",771015,0.8333333333333334,0.9,30995,0
+"second AI design, twice the budget",745694,0.8333333333333334,0.9,35920,0
+"second AI design, twice the budget",798662,0.9,1.0,29372,0
+"second AI design, twice the budget",733067,0.9,0.9,26907,0
+"second AI design, twice the budget",711927,0.9,0.9,25670,0
+"second AI design, twice the budget",788554,0.8666666666666667,0.9,25613,0
+"second AI design, twice the budget",726694,0.9,0.8,25347,0
+"second AI design, twice the budget",719064,0.8333333333333334,0.9,39608,0
+"second AI design, twice the budget",770385,0.9,0.9,21282,0
+"second AI design, twice the budget",743583,0.9,0.9,27096,0
+"second AI design, twice the budget",718832,0.9,0.8,29753,0
+"second AI design, twice the budget",742702,0.9,0.9,21318,0
+"second AI design, twice the budget",732406,0.8333333333333334,1.0,29725,0
+"second AI design, twice the budget",793784,0.8666666666666667,0.9,32504,0
+"second AI design, twice the budget",769283,0.9,0.9,25326,0
+"second AI design, twice the budget",766021,0.9,0.9,29966,0
+"second AI design, twice the budget",728152,0.9,0.9,27679,0
+"second AI design, twice the budget",769070,0.9,0.9,29657,0
+"second AI design, twice the budget",712317,0.9,0.8,29488,0
+"second AI design, twice the budget",747350,0.9,0.9,26463,0
+"second AI design, twice the budget",762932,0.8666666666666667,0.8,28289,0
+earlier AI design,766723,0.9,0.8,41371,0
+earlier AI design,763199,0.9,0.9,38304,0
+earlier AI design,759607,0.9,0.9,39248,0
+earlier AI design,783382,0.9333333333333333,0.9,37182,0
+earlier AI design,738433,0.9,0.9,37917,0
+earlier AI design,737446,0.9,0.9,35499,0
+earlier AI design,773848,0.9,0.9,39661,0
+earlier AI design,791968,0.9,0.9,35305,0
+earlier AI design,723749,0.9,0.9,40321,0
+earlier AI design,771015,0.9,0.8,40615,0
+earlier AI design,745694,0.8333333333333334,1.0,49864,0
+earlier AI design,798662,0.9,0.9,41132,0
+earlier AI design,733067,0.9,0.9,43824,0
+earlier AI design,711927,0.9,1.0,34075,0
+earlier AI design,788554,0.9,0.9,39967,0
+earlier AI design,726694,0.9,1.0,40688,0
+earlier AI design,719064,0.8666666666666667,0.9,55022,0
+earlier AI design,770385,0.9,0.9,36272,0
+earlier AI design,743583,0.9,0.9,38797,0
+earlier AI design,718832,0.9,0.9,40140,0
+earlier AI design,742702,0.9,0.9,32256,0
+earlier AI design,732406,0.8666666666666667,0.9,38847,0
+earlier AI design,793784,0.9,0.9,43033,0
+earlier AI design,769283,0.9,0.9,40008,0
+earlier AI design,766021,0.9,0.8,41720,0
+earlier AI design,728152,0.9,0.8,45139,0
+earlier AI design,769070,0.9,0.9,39772,0
+earlier AI design,712317,0.9,0.8,42282,0
+earlier AI design,747350,0.9,0.9,41841,0
+earlier AI design,762932,0.9,0.9,42127,0

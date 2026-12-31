@@ -30,6 +30,11 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## CAIN-42 beat a human-designed improvement procedure
+**CAIN-42 solved 97.9% of the problems and the human-designed procedure 82.9%, with 32.7% less computing. It was better in 30 of 30 runs:** +0.1500 (95% interval 0.1307 to 0.1693). [Raw runs and checking program](human-design-beaten-2026-12-11), 11 December 2026, internal, not repeated outside.
+- **Read this with it:** these are our own problems, and their 40 types were known during development. The opponent is one fixed procedure designed by a person, not people in a contest. An AI model, Claude, designed the earlier version that Stream V2 was built on.
+- **The self-improving version did not beat the human design:** -0.0217 (-0.0676 to +0.0242) in a second test.
+
 ## New on 31 December 2026: five generations of an improver that improves itself
 **Knowledge built up over five generations and made the system better at new problems, in 10 of 10 lineages: +0.0063 on a scale from 0 to 1 (95% interval 0.0042 to 0.0083) over the knowledge of the first generation.** [Pilot with 10 lineages](improver-of-improvers-pilot-2026-12-31), exploratory and internal. Against no knowledge the gain is +0.0422 (0.0347 to 0.0497).
 - **That the improver itself became better at improving after the first generation is not shown:** +0.0035 (-0.0020 to +0.0090), and -0.0002 (-0.0038 to +0.0033) on new kinds of problems. The first generation was a large step, +0.0415 (0.0341 to 0.0489); in the four after it only 6 of 40 tries were adopted.

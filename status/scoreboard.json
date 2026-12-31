@@ -500,6 +500,15 @@
      "exploratory": true,
      "package": "rule-search-2026-12-18",
      "note": null
+    },
+    {
+     "question": "Does the self-improving version beat the human-designed procedure?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0217 (-0.0676 to +0.0242), about twice the operations",
+     "size": "20 runs",
+     "exploratory": true,
+     "package": "human-design-beaten-2026-12-11",
+     "note": null
     }
    ]
   },

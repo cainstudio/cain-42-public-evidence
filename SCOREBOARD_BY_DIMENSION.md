@@ -8,7 +8,7 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
 | Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 4 supported, 11 not shown, 4 contradicted |
-| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 17 not shown, 2 contradicted, 2 described, 1 invalid test |
+| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 18 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
 | Transfer to unseen tasks | **MIXED** | 10 supported, 7 not shown, 5 contradicted, 3 described |
@@ -95,6 +95,7 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 | Is changing the rules better than tuning settings? | **not shown**, exploratory | 0.446 against 0.482 of held-out tasks | 8 seeds, 7 tasks | [open](rule-search-2026-12-18) |
 | Does trying missing rules first find the removed rule? | **supported**, exploratory | 8 of 8 seeds; 0.571 against 0.429 for tuning | 8 seeds, 7 tasks | [open](rule-search-2026-12-18) |
 | Is another pre-test better than the default? | **not shown**, exploratory | seven settings, none better, one dearer | 8 seeds, 7 tasks | [open](rule-search-2026-12-18) |
+| Does the self-improving version beat the human-designed procedure? | **not shown**, exploratory | -0.0217 (-0.0676 to +0.0242), about twice the operations | 20 runs | [open](human-design-beaten-2026-12-11) |
 
 ## Higher-order improvement
 **NOT ESTABLISHED.** Third order means that the improver of the improver gets better. No test shows it. The closest results are the rows on an improver of the improver and on a fixed top level, under second-order improvement.
@@ -218,7 +219,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 27 | 13 | 3 | 7 | 0 |
+| benchmark | 29 | 13 | 3 | 7 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
@@ -226,7 +227,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | generations | 3 | 8 | 3 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
-| second_order | 4 | 17 | 2 | 2 | 1 |
+| second_order | 4 | 18 | 2 | 2 | 1 |
 | transfer | 9 | 7 | 5 | 3 | 0 |
 | verification | 13 | 2 | 4 | 9 | 0 |
 

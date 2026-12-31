@@ -5376,6 +5376,66 @@
    ],
    "manifest_sha256": "44083586278a50b045112f9316931ea235321a5e2233e18cce1fd7b77f6ecfc2",
    "outside_replications": 0
+  },
+  {
+   "folder": "human-design-beaten-2026-12-11",
+   "id": "human-design-beaten-2026-12-11",
+   "initiative": "HDA-1 and Stream V2 (11 December 2026), published again without engine code",
+   "title": "CAIN-42 beat a human-designed improvement procedure",
+   "category": "benchmark",
+   "date": "2026-12-11",
+   "status": "LOCALLY_TESTED",
+   "result": "Yes: 97.9% against 82.9% solved, +0.1500 (+0.1307 to +0.1693), better in 30 of 30 runs, with 32.7% fewer operations. Our own problems, whose 40 types were known during development. The self-improving version did not beat the human design.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Our own problems; their 40 types were known during development, only the examples were new.",
+    "The opponent is one fixed procedure designed by a person, not people in a contest.",
+    "No timestamped plan was found for the Stream V2 comparison.",
+    "The engine is private, so the runs cannot be repeated from here.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The self-improving version did not beat the human design.",
+    "The human design stopped early because its list of candidates has a fixed length."
+   ],
+   "related": [
+    "second-order-audit-2026-12-29"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "human-design-stream-v2",
+     "category": "benchmark",
+     "question": "Does CAIN-42 Stream V2 solve more than a human-designed improvement procedure?",
+     "outcome": "SUPPORTED",
+     "result": "+0.1500 (+0.1307 to +0.1693), 32.7% fewer operations",
+     "file": "runs.csv",
+     "exploratory": true
+    },
+    {
+     "id": "human-design-self-improving",
+     "category": "second_order",
+     "question": "Does the self-improving version beat the human-designed procedure?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0217 (-0.0676 to +0.0242), about twice the operations",
+     "file": "self-improving-runs.csv",
+     "exploratory": true
+    },
+    {
+     "id": "human-design-building-blocks",
+     "category": "benchmark",
+     "question": "Do self-made building blocks raise the share solved by Stream V2?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0967 (+0.0852 to +0.1082)",
+     "file": "runs.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "21a93f0a2fb80646560b8d2273ba2d7bb34cbab42ff7e687dad311ef354f6fff",
+   "outside_replications": 0
   }
  ]
 }
