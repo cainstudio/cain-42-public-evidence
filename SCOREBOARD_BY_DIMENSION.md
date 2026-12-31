@@ -1,17 +1,17 @@
 # Scoreboard by dimension
 
-Built from the evidence registry; newest package 2026-12-30. Built by [a program](status/scoreboard.py). **There is no total score:** a good row must not hide a bad one.
+Built from the evidence registry; newest package 2026-12-31. Built by [a program](status/scoreboard.py). **There is no total score:** a good row must not hide a bad one.
 
 **AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. OUTSIDE REPRODUCTION: CLASS D ON RECORD (KSR-81R, an older engine; signed by Darla Brown; independence self-declared). CLASS E: OPEN.** All results are our own, mostly on made-up tasks.
 
 | Dimension | State today | Rows below |
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
-| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 3 supported, 11 not shown, 4 contradicted |
-| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 14 not shown, 2 contradicted, 2 described, 1 invalid test |
+| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 4 supported, 11 not shown, 4 contradicted |
+| Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 17 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
-| Transfer to unseen tasks | **MIXED** | 8 supported, 6 not shown, 5 contradicted, 2 described |
+| Transfer to unseen tasks | **MIXED** | 8 supported, 7 not shown, 5 contradicted, 2 described |
 | Several engines together | **NOT MEASURED** | 1 supported, 1 not shown |
 | Research efficiency | **SMALL GAINS** | 3 supported, 1 contradicted |
 | Finding its own mistakes | **PARTLY** | 1 supported, 2 contradicted |
@@ -43,6 +43,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
 | Does each of six generations beat its parent? (E181) | **supported** | 6 of 6 in 3 of 3 chains, together +0.257 to +0.275; about 90% of the gain in generations 1 to 3 | 3 chains | [open](https://github.com/cainstudio/cain-42-study-e181-compounding-chains) |
+| Is the knowledge of five generations worth more than that of the first? | **supported**, exploratory | +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
 | Do five generations beat one long run with the same search, proofs and learning? | **contradicted** | -1.05 (-1.89 to -0.21) | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
 | Is each generation better than the one before? | **not shown** | no line had two accepted steps in three generations | 48 lines, 16 seeds | [open](evolved-search-programs-2026-12-30) |
 | Is each of two generations better than its parent? | **supported** | +0.081, then +0.180, 4 of 4 chains | 4 chains | [open](second-order-audit-2026-12-29) |
@@ -68,6 +69,9 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Does the improver of the last generation beat that of the first, with the same knowledge? | **not shown**, exploratory | +0.0035 (-0.0020 to +0.0090) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
+| Do changes chosen from experience beat blind ones, each system with its own knowledge? | **not shown**, exploratory | +0.0010 (-0.0006 to +0.0027) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
+| Does more knowledge about changing improvers make better improvers? | **not shown**, exploratory | +0.0000 (-0.0011 to +0.0012) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
 | Does inheriting rule and step size beat inheriting nothing, at equal measurements? | **contradicted** | -0.52 (-0.74 to -0.30) percentage points of waste saved | 120 lines | [open](inherited-step-size-2026-12-30) |
 | Does inheriting the step size as well beat inheriting only the rule? | **not shown** | -0.25 (-0.51 to +0.01) | 120 lines | [open](inherited-step-size-2026-12-30) |
 | Does adjusting the adjustment help? | **not shown** | +0.06 (-0.18 to +0.30) | 120 lines | [open](inherited-step-size-2026-12-30) |
@@ -116,6 +120,7 @@ Built from the evidence registry; newest package 2026-12-30. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Does the last improver beat the first on two new kinds of problems, with the same knowledge? | **not shown**, exploratory | -0.0002 (-0.0038 to +0.0033) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
 | Do counterexamples of other tasks help more than other random inputs? | **supported** | +2.31 (+1.34 to +3.28); not better than textbook corner values | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
 | Does a mixture learned on older data sets beat simple mixtures on new real records? | **described** | +1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set | 13 sources, 22 records | [open](new-real-records-2026-12-30) |
 | Does starting with inherited rule and step size help in a new world? | **contradicted** | -0.43 (-0.72 to -0.15) | 120 lines | [open](inherited-step-size-2026-12-30) |
@@ -215,11 +220,11 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
 | first_order | 44 | 14 | 3 | 2 | 0 |
-| generations | 2 | 8 | 3 | 0 | 0 |
+| generations | 3 | 8 | 3 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
-| second_order | 4 | 14 | 2 | 2 | 1 |
-| transfer | 7 | 6 | 5 | 2 | 0 |
+| second_order | 4 | 17 | 2 | 2 | 1 |
+| transfer | 7 | 7 | 5 | 2 | 0 |
 | verification | 13 | 2 | 4 | 8 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

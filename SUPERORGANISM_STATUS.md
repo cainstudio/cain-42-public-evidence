@@ -7,8 +7,8 @@
 
 | Question | Answer |
 | --- | --- |
-| Newest experiment | [Evolved search programs: no significant improvement over three generations](evolved-search-programs-2026-12-30) |
-| Its result | No significant improvement: +0.0028 (95% interval -0.0032 to +0.0088) for the directed way. No line had two accepted steps, and the changes of the improver itself were never tested. |
+| Newest experiment | [Five generations of an improver that improves itself: pilot](improver-of-improvers-pilot-2026-12-31) |
+| Its result | Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal. |
 | Do the programs get better? | **SUPPORTED** (477 of 3,024 scored generations; tasks made by us) |
 | Does learning beat the original search? | **SUPPORTED** (+0.0186 [+0.0139, +0.0233]; exploratory; twice the compute does better) |
 | Does it carry over to new kinds of task? | **SUPPORTED** (+0.0146 [+0.0104, +0.0187]; the new kinds were made by us) |
@@ -57,6 +57,10 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- The improver was not shown to get better at improving after generation 1. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
+- No gain on new kinds of problems was shown. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
+- Changes chosen from experience were not shown better than blind ones when each system used its own knowledge. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
+- Remembering failures brought nothing. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
 - 10 of 25 parts won no planned test. ([which-parts-earned-their-place-2026-12-30](which-parts-earned-their-place-2026-12-30))
 - An improver that improves itself: 2 planned tests won, 12 not won. ([which-parts-earned-their-place-2026-12-30](which-parts-earned-their-place-2026-12-30))
 - Counting common errors found a right minority less often than the best usual method, by 7.7 and 2.0 points. ([when-agreement-misleads-2026-12-30](when-agreement-misleads-2026-12-30))

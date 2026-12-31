@@ -30,6 +30,11 @@ This repository holds results that anyone can check, failures included. The engi
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
 
+## New on 31 December 2026: five generations of an improver that improves itself
+**Knowledge built up over five generations and made the system better at new problems, in 10 of 10 lineages: +0.0063 on a scale from 0 to 1 (95% interval 0.0042 to 0.0083) over the knowledge of the first generation.** [Pilot with 10 lineages](improver-of-improvers-pilot-2026-12-31), exploratory and internal. Against no knowledge the gain is +0.0422 (0.0347 to 0.0497).
+- **That the improver itself became better at improving after the first generation is not shown:** +0.0035 (-0.0020 to +0.0090), and -0.0002 (-0.0038 to +0.0033) on new kinds of problems. The first generation was a large step, +0.0415 (0.0341 to 0.0489); in the four after it only 6 of 40 tries were adopted.
+- **The planned test is running:** 60 new lineages, six generations, plan locked beforehand. We publish its result whatever it shows.
+
 ## New on 30 December 2026: five generations joined in one chain
 **Handing knowledge on paid off in every generation on average. Improving the improver added nothing.** [A planned test in 72 made-up worlds](five-generations-2026-12-30): with a library of program parts grown over five generations, a system solved 69 of 100 new tasks. It solved 34 when the library was thrown away each time (difference +35.1, 99% interval 28.6 to 41.7), and 21 without learning.
 - **Read this with it:** 48 of the worlds were built so that parts recur, so growth was possible by construction, and storing parts is a known method. In the 24 worlds where nothing recurs the gain was exactly 0. Learning needs extra computing; spent on plain search instead, it brought 22 of 100.

@@ -7,6 +7,8 @@ What we mean by compounding, what the experiments show, and where to check it. W
 
 **Added on 30 December 2026:** [five generations joined in one chain](five-generations-2026-12-30/README.md). A library grown over five generations solved 69.2 of 100 new tasks, against 34.1 when it was wiped each time (+35.1, 99% interval 28.6 to 41.7), with gains in every generation on average. The worlds were built with recurring parts; without them the gain was 0. This supports claim D in one more kind of simulated world. It does not support F: changing the improver itself added nothing.
 
+**Added on 31 December 2026:** [a pilot of CAIN-42 RSI-X with 10 lineages](improver-of-improvers-pilot-2026-12-31/README.md). Knowledge gathered over five generations beat that of the first generation by +0.0063 on a scale from 0 to 1 (95% interval 0.0042 to 0.0083), in 10 of 10 lineages. This is exploratory support for D. It does not support F: the improver itself was not shown to get better after its first step.
+
 ## Eight different claims
 | | Claim | Status | Evidence |
 |---|---|---|---|

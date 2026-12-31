@@ -1,0 +1,25 @@
+whole gain: +0.0415 (+0.0341 to +0.0489), median +0.0414, better 10, worse 0, p 0.0000, corrected 0.0000
+last against first generation: +0.0035 (-0.0020 to +0.0090), median +0.0013, better 6, worse 0, p 0.1853, corrected 1.0000
+the same, new kinds of problems: -0.0002 (-0.0038 to +0.0033), median +0.0000, better 4, worse 2, p 0.8965, corrected 1.0000
+last generation against fixed reuse: +0.0011 (+0.0004 to +0.0018), median +0.0013, better 7, worse 1, p 0.0077, corrected 0.1231
+the same, new kinds of problems (reuse): -0.0009 (-0.0041 to +0.0023), median +0.0000, better 5, worse 3, p 0.5585, corrected 1.0000
+step 1 to 2: +0.0030 (-0.0027 to +0.0086), median +0.0000, better 3, worse 0, p 0.2646, corrected 1.0000
+step 2 to 3: +0.0004 (-0.0003 to +0.0010), median +0.0000, better 2, worse 0, p 0.2196, corrected 1.0000
+step 3 to 4: +0.0000 (+0.0000 to +0.0000), median +0.0000, better 0, worse 0, p 1.0000, corrected 1.0000
+step 4 to 5: +0.0002 (-0.0002 to +0.0006), median +0.0000, better 1, worse 0, p 0.3434, corrected 1.0000
+knowledge against none: +0.0422 (+0.0347 to +0.0497), median +0.0398, better 10, worse 0, p 0.0000, corrected 0.0000
+against scrambled solvers: +0.1254 (+0.0747 to +0.1761), median +0.0966, better 10, worse 0, p 0.0003, corrected 0.0060
+against scrambled results: +0.0027 (+0.0010 to +0.0044), median +0.0023, better 9, worse 1, p 0.0051, corrected 0.0875
+against scrambled descriptions: +0.0153 (+0.0112 to +0.0194), median +0.0130, better 10, worse 0, p 0.0000, corrected 0.0003
+all knowledge against that of generation 1: +0.0063 (+0.0042 to +0.0083), median +0.0065, better 10, worse 0, p 0.0001, corrected 0.0015
+knowledge from evolving against from fixed improver: +0.0020 (+0.0003 to +0.0037), median +0.0025, better 7, worse 3, p 0.0262, corrected 0.3936
+failures kept against removed: -0.0000 (-0.0003 to +0.0002), median +0.0000, better 3, worse 2, p 0.7591, corrected 1.0000
+learned against blind choice: +0.0015 (+0.0009 to +0.0021), median +0.0016, better 10, worse 0, p 0.0003, corrected 0.0060
+learned against blind choice, each with its own knowledge: +0.0010 (-0.0006 to +0.0027), median +0.0006, better 6, worse 4, p 0.1881, corrected 1.0000
+against generation 1 with 2x computing: +0.0020 (+0.0001 to +0.0040), median +0.0017, better 8, worse 2, p 0.0453, corrected 0.6208
+against generation 1 with 4x computing: +0.0009 (-0.0005 to +0.0023), median +0.0007, better 8, worse 2, p 0.1651, corrected 1.0000
+maker: 5 generations of knowledge against none: +0.0008 (+0.0000 to +0.0016), median +0.0012, better 7, worse 3, p 0.0443, corrected 0.6208
+maker: 5 generations against 1: +0.0000 (-0.0011 to +0.0012), median +0.0005, better 6, worse 4, p 0.9413, corrected 1.0000
+maker: learned against blind: +0.0005 (-0.0002 to +0.0011), median +0.0004, better 7, worse 3, p 0.1516, corrected 1.0000
+learned: adopted by generation [10, 3, 2, 0, 1] of 10; after generation 1: 35 exams, 6 passed; task runs per chain 1658085
+blind: adopted by generation [10, 1, 0, 2, 3] of 10; after generation 1: 18 exams, 6 passed; task runs per chain 1355315
