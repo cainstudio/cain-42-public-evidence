@@ -131,7 +131,7 @@ A = [  # family, name, change, requirements that must catch it (None: we know th
  ("independence", "key of the commissioned auditor", put(1, "replicator", "public_key", to=F.b64(bytes.fromhex(json.loads((F.HERE / "registry.json").read_text())["ineligible_keys"][0]["key"]))), "I03 E04"),
  ("independence", "key of another submitter", lambda d: F.attest(d, change=put(0, "replicator", "public_key", to=F.b64(F.PUB["stranger"])), key="stranger"), "I03"),
  ("independence", "machine of the original team", again(J("environment.json", lambda V: V.update(machine_id_sha256="cd" * 32))), "I06"),
- ("independence", "our folders in the log", again(write("logs/run.log", "cd /root/.claude/projects/-root && run")), "I06"),
+ ("independence", "our folders in the log", again(write("logs/run.log", "cd ~/.claude/projects/-root && run")), "I06"),
  ("independence", "controlled by CAIN", put(1, "ties", "controlled_by_cain_or_firme_ai", to=True), "I02"),
  ("independence", "paid, payer not named", put(1, "ties", "paid", to=True), "I08"),
  ("independence", "tie not declared at all", put(1, "ties", "other_ties", to=""), "A03 I01"),
