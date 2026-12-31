@@ -2,6 +2,87 @@
  "schema": "cain-studio.evidence-registry.v1",
  "packages": [
   {
+   "folder": "improver-of-improvers-pilot-2026-12-31",
+   "id": "improver-of-improvers-pilot-2026-12-31",
+   "initiative": "Directives 203 to 225 (second-order programme), pilot",
+   "title": "Five generations of an improver that improves itself: pilot",
+   "category": "second_order",
+   "date": "2026-12-31",
+   "status": "LOCALLY_TESTED",
+   "result": "Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "Pilot with 10 lineages, exploratory; a planned test with 60 is running.",
+    "One small world of made-up problems; the system tunes 19 settings and writes no programs.",
+    "Development approver: the program approved itself.",
+    "The engine is private: the numbers can be recounted, not produced again.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "The improver was not shown to get better at improving after generation 1.",
+    "No gain on new kinds of problems was shown.",
+    "Changes chosen from experience were not shown better than blind ones when each system used its own knowledge.",
+    "Remembering failures brought nothing."
+   ],
+   "related": [
+    "five-generations-2026-12-30",
+    "inherited-improver-settings-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "pilot-knowledge-of-five-generations",
+     "category": "generations",
+     "question": "Is the knowledge of five generations worth more than that of the first?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0063 (+0.0042 to +0.0083), 10 of 10 lineages",
+     "file": "scores.csv",
+     "exploratory": true
+    },
+    {
+     "id": "pilot-last-against-first-improver",
+     "category": "second_order",
+     "question": "Does the improver of the last generation beat that of the first, with the same knowledge?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0035 (-0.0020 to +0.0090)",
+     "file": "scores.csv",
+     "exploratory": true
+    },
+    {
+     "id": "pilot-last-against-first-new-kinds",
+     "category": "transfer",
+     "question": "Does the last improver beat the first on two new kinds of problems, with the same knowledge?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0002 (-0.0038 to +0.0033)",
+     "file": "scores.csv",
+     "exploratory": true
+    },
+    {
+     "id": "pilot-chosen-against-blind-changes",
+     "category": "second_order",
+     "question": "Do changes chosen from experience beat blind ones, each system with its own knowledge?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0010 (-0.0006 to +0.0027)",
+     "file": "scores.csv",
+     "exploratory": true
+    },
+    {
+     "id": "pilot-maker-of-improvers",
+     "category": "second_order",
+     "question": "Does more knowledge about changing improvers make better improvers?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0000 (-0.0011 to +0.0012)",
+     "file": "scores.csv",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "5883ab9e3ebb226f2f9d101a78bdf43b3a1e88f775fe3738e6ed5d5b57516292",
+   "outside_replications": 0
+  },
+  {
    "folder": "which-parts-earned-their-place-2026-12-30",
    "id": "which-parts-earned-their-place-2026-12-30",
    "initiative": "Directive 103",
@@ -1727,7 +1808,7 @@
      "exploratory": true
     }
    ],
-   "manifest_sha256": "edc1b3adb63f869ddabef52d88ffa3af38bb4143fe113f32e51ba4d727a72a9f",
+   "manifest_sha256": "477e207cefb1fa1bc8afeee81b399425ead1076117d11098455be510fecf0ab2",
    "outside_replications": 0
   },
   {

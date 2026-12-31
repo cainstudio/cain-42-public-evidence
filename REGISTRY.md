@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [Five generations of an improver that improves itself: pilot](improver-of-improvers-pilot-2026-12-31) | 2026-12-31 | second order, exploratory | LOCALLY TESTED | Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal. |
 | [Which parts of our research earned their place?](which-parts-earned-their-place-2026-12-30) | 2026-12-30 | census, exploratory | REPRODUCIBLE | 6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known. |
 | [When does agreement mislead?](when-agreement-misleads-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory. |
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
@@ -82,6 +83,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Is the knowledge of five generations worth more than that of the first? | generations, exploratory | **SUPPORTED** | +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
+| Does the improver of the last generation beat that of the first, with the same knowledge? | second order, exploratory | **NOT SHOWN** | +0.0035 (-0.0020 to +0.0090) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
+| Does the last improver beat the first on two new kinds of problems, with the same knowledge? | transfer, exploratory | **NOT SHOWN** | -0.0002 (-0.0038 to +0.0033) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
+| Do changes chosen from experience beat blind ones, each system with its own knowledge? | second order, exploratory | **NOT SHOWN** | +0.0010 (-0.0006 to +0.0027) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
+| Does more knowledge about changing improvers make better improvers? | second order, exploratory | **NOT SHOWN** | +0.0000 (-0.0011 to +0.0012) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | How many of 25 parts won a planned test and lost none? | census, exploratory | **DESCRIPTIVE** | 6 earned, 9 mixed, 10 not earned | [tests.csv](which-parts-earned-their-place-2026-12-30/tests.csv) |
 | Does counting common errors hear a right minority better than the best usual method, known kind? | verification, exploratory | **CONTRADICTED** | -7.7 points (99% -8.6 to -6.8) | [look2.txt](when-agreement-misleads-2026-12-30/second_session/look2.txt) |
 | Do our existing tests notice small planted errors? | verification, exploratory | **CONTRADICTED** | 581 of 906 noticed (64%) | [planted_before.csv](what-our-tests-notice-2026-12-30/planted_before.csv) |
@@ -391,8 +397,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 39 |
 | DESCRIPTIVE | 27 |
 | INVALID | 2 |
-| NOT SHOWN | 103 |
-| SUPPORTED | 132 |
+| NOT SHOWN | 107 |
+| SUPPORTED | 133 |
 
 | Kind | Experiments |
 |---|---|
@@ -402,16 +408,16 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | closed loop | 19 |
 | evolution | 39 |
 | first order | 63 |
-| generations | 13 |
+| generations | 14 |
 | governance | 3 |
 | negative | 45 |
-| second order | 23 |
-| transfer | 20 |
+| second order | 26 |
+| transfer | 21 |
 | verification | 27 |
 
 | Status | Packages |
 |---|---|
-| LOCALLY_TESTED | 3 |
+| LOCALLY_TESTED | 4 |
 | PARTIAL | 4 |
 | REPRODUCIBLE | 66 |
 
@@ -426,7 +432,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | generations | 2 |
 | governance | 2 |
 | negative | 20 |
-| second_order | 6 |
+| second_order | 7 |
 | transfer | 1 |
 | verification | 11 |
 

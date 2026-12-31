@@ -1,0 +1,111 @@
+{
+ "id": "improver-of-improvers-pilot-2026-12-31",
+ "initiative": "Directives 203 to 225 (second-order programme), pilot",
+ "title": "Five generations of an improver that improves itself: pilot",
+ "category": "second_order",
+ "date": "2026-12-31",
+ "status": "LOCALLY_TESTED",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Does an improver that changes its own way of improving get better over five generations, and is it the improver or the knowledge?",
+ "result": "Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal.",
+ "raw_results": [
+  "scores.csv",
+  "generations.csv"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "knowledge builds up",
+   "file": "check.txt",
+   "contains": "all knowledge against that of generation 1: +0.0063 (+0.0042 to +0.0083)"
+  },
+  {
+   "claim": "last against first generation not shown",
+   "file": "check.txt",
+   "contains": "last against first generation: +0.0035 (-0.0020 to +0.0090)"
+  },
+  {
+   "claim": "no gain on new kinds of problems",
+   "file": "check.txt",
+   "contains": "the same, new kinds of problems: -0.0002 (-0.0038 to +0.0033)"
+  },
+  {
+   "claim": "learned against blind not shown in the fair comparison",
+   "file": "check.txt",
+   "contains": "each with its own knowledge: +0.0010 (-0.0006 to +0.0027)"
+  },
+  {
+   "claim": "maker of improvers not better",
+   "file": "check.txt",
+   "contains": "maker: 5 generations against 1: +0.0000 (-0.0011 to +0.0012)"
+  }
+ ],
+ "negative_findings": [
+  "The improver was not shown to get better at improving after generation 1.",
+  "No gain on new kinds of problems was shown.",
+  "Changes chosen from experience were not shown better than blind ones when each system used its own knowledge.",
+  "Remembering failures brought nothing."
+ ],
+ "limitations": [
+  "Pilot with 10 lineages, exploratory; a planned test with 60 is running.",
+  "One small world of made-up problems; the system tunes 19 settings and writes no programs.",
+  "Development approver: the program approved itself.",
+  "The engine is private: the numbers can be recounted, not produced again.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "five-generations-2026-12-30",
+  "inherited-improver-settings-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "pilot-knowledge-of-five-generations",
+   "category": "generations",
+   "question": "Is the knowledge of five generations worth more than that of the first?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0063 (+0.0042 to +0.0083), 10 of 10 lineages",
+   "file": "scores.csv",
+   "exploratory": true
+  },
+  {
+   "id": "pilot-last-against-first-improver",
+   "category": "second_order",
+   "question": "Does the improver of the last generation beat that of the first, with the same knowledge?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0035 (-0.0020 to +0.0090)",
+   "file": "scores.csv",
+   "exploratory": true
+  },
+  {
+   "id": "pilot-last-against-first-new-kinds",
+   "category": "transfer",
+   "question": "Does the last improver beat the first on two new kinds of problems, with the same knowledge?",
+   "outcome": "NOT_SHOWN",
+   "result": "-0.0002 (-0.0038 to +0.0033)",
+   "file": "scores.csv",
+   "exploratory": true
+  },
+  {
+   "id": "pilot-chosen-against-blind-changes",
+   "category": "second_order",
+   "question": "Do changes chosen from experience beat blind ones, each system with its own knowledge?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0010 (-0.0006 to +0.0027)",
+   "file": "scores.csv",
+   "exploratory": true
+  },
+  {
+   "id": "pilot-maker-of-improvers",
+   "category": "second_order",
+   "question": "Does more knowledge about changing improvers make better improvers?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.0000 (-0.0011 to +0.0012)",
+   "file": "scores.csv",
+   "exploratory": true
+  }
+ ]
+}

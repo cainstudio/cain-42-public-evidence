@@ -1,5 +1,5 @@
 {
- "newest_package": "2026-12-30",
+ "newest_package": "2026-12-31",
  "total_score": null,
  "dimensions": [
   {
@@ -96,6 +96,15 @@
      "exploratory": false,
      "package": "https://github.com/cainstudio/cain-42-study-e181-compounding-chains",
      "in_registry": false
+    },
+    {
+     "question": "Is the knowledge of five generations worth more than that of the first?",
+     "outcome": "SUPPORTED",
+     "result": "+0.0063 (+0.0042 to +0.0083), 10 of 10 lineages",
+     "size": "10 lineages",
+     "exploratory": true,
+     "package": "improver-of-improvers-pilot-2026-12-31",
+     "note": null
     },
     {
      "question": "Do five generations beat one long run with the same search, proofs and learning?",
@@ -258,6 +267,33 @@
    "summary": "Once, a process that CAIN chose made better improvements than its first one; with a new wording of the tasks the gain was exactly zero. Other gains were matched by random settings or could be chance.",
    "all_rows_of_category": "second_order",
    "evidence": [
+    {
+     "question": "Does the improver of the last generation beat that of the first, with the same knowledge?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0035 (-0.0020 to +0.0090)",
+     "size": "10 lineages",
+     "exploratory": true,
+     "package": "improver-of-improvers-pilot-2026-12-31",
+     "note": null
+    },
+    {
+     "question": "Do changes chosen from experience beat blind ones, each system with its own knowledge?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0010 (-0.0006 to +0.0027)",
+     "size": "10 lineages",
+     "exploratory": true,
+     "package": "improver-of-improvers-pilot-2026-12-31",
+     "note": null
+    },
+    {
+     "question": "Does more knowledge about changing improvers make better improvers?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.0000 (-0.0011 to +0.0012)",
+     "size": "10 lineages",
+     "exploratory": true,
+     "package": "improver-of-improvers-pilot-2026-12-31",
+     "note": null
+    },
     {
      "question": "Does inheriting rule and step size beat inheriting nothing, at equal measurements?",
      "outcome": "CONTRADICTED",
@@ -542,6 +578,15 @@
    "summary": "Some gains carry over to new kinds of task made by us. Others vanish or turn into a loss. A stored library helped much in related made-up worlds and did great harm in unrelated ones.",
    "all_rows_of_category": "transfer",
    "evidence": [
+    {
+     "question": "Does the last improver beat the first on two new kinds of problems, with the same knowledge?",
+     "outcome": "NOT_SHOWN",
+     "result": "-0.0002 (-0.0038 to +0.0033)",
+     "size": "10 lineages",
+     "exploratory": true,
+     "package": "improver-of-improvers-pilot-2026-12-31",
+     "note": null
+    },
     {
      "question": "Do counterexamples of other tasks help more than other random inputs?",
      "outcome": "SUPPORTED",
