@@ -1,0 +1,101 @@
+{
+ "result_by_the_rule": "REPLICATED",
+ "results": {
+  "F1": {
+   "better": 60,
+   "effect_dz": 9.01985,
+   "halves": [
+    0.972093,
+    0.972373
+   ],
+   "high": 0.999518,
+   "low": 0.944529,
+   "mean": 0.972233,
+   "median": 0.96278,
+   "n": 60,
+   "p_holm": 8.14778e-11,
+   "p_raw": 1.62956e-11,
+   "sd": 0.107788,
+   "smallest_effect_found_in_80_percent": 0.0389853,
+   "trimmed_mean": 0.974717,
+   "worse": 0
+  },
+  "F2": {
+   "better": 60,
+   "effect_dz": 5.87168,
+   "halves": [
+    0.652534,
+    0.65553
+   ],
+   "high": 0.682369,
+   "low": 0.626225,
+   "mean": 0.654032,
+   "median": 0.644084,
+   "n": 60,
+   "p_holm": 8.14778e-11,
+   "p_raw": 1.62956e-11,
+   "sd": 0.111388,
+   "smallest_effect_found_in_80_percent": 0.0402872,
+   "trimmed_mean": 0.650797,
+   "worse": 0
+  },
+  "F3": {
+   "better": 55,
+   "effect_dz": 1.6654,
+   "halves": [
+    0.384668,
+    0.317847
+   ],
+   "high": 0.403561,
+   "low": 0.297661,
+   "mean": 0.351257,
+   "median": 0.360038,
+   "n": 60,
+   "p_holm": 1.94908e-10,
+   "p_raw": 9.74538e-11,
+   "sd": 0.210915,
+   "smallest_effect_found_in_80_percent": 0.0762849,
+   "trimmed_mean": 0.3664,
+   "worse": 5
+  },
+  "F4": {
+   "better": 30,
+   "effect_dz": 0.0233511,
+   "halves": [
+    -0.0029726,
+    0.00842548
+   ],
+   "high": 0.0316876,
+   "low": -0.0267441,
+   "mean": 0.00272644,
+   "median": -0.00344517,
+   "n": 60,
+   "p_holm": 0.808057,
+   "p_raw": 0.808057,
+   "sd": 0.116759,
+   "smallest_effect_found_in_80_percent": 0.0422298,
+   "trimmed_mean": 0.00365903,
+   "worse": 30
+  },
+  "F5": {
+   "better": 59,
+   "effect_dz": 1.87836,
+   "halves": [
+    0.506701,
+    0.519044
+   ],
+   "high": 0.581363,
+   "low": 0.44545,
+   "mean": 0.512872,
+   "median": 0.452417,
+   "n": 60,
+   "p_holm": 8.14778e-11,
+   "p_raw": 1.71415e-11,
+   "sd": 0.273043,
+   "smallest_effect_found_in_80_percent": 0.0987556,
+   "trimmed_mean": 0.508777,
+   "worse": 1
+  }
+ },
+ "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
+}

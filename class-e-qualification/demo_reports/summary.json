@@ -1,0 +1,112 @@
+{
+ "note": "Invented submissions. Not replications.",
+ "scenarios": [
+  {
+   "scenario": "A_valid",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449",
+   "state": "UNDER_REVIEW",
+   "designation": null,
+   "independence": "I1",
+   "passed": 47,
+   "of": 54,
+   "failed": [],
+   "incomplete": [],
+   "not_verifiable": [
+    "I09",
+    "E11",
+    "E12",
+    "R10",
+    "S11",
+    "Q01",
+    "Q02"
+   ]
+  },
+  {
+   "scenario": "A_valid_with_invented_reviewers",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449",
+   "state": "VERIFIED",
+   "designation": null,
+   "independence": "I3",
+   "passed": 54,
+   "of": 54,
+   "failed": [],
+   "incomplete": [],
+   "not_verifiable": []
+  },
+  {
+   "scenario": "B_manipulated",
+   "submission_id": "CE-f8b66a0f46df9ecde442312a19768db4",
+   "state": "REJECTED",
+   "designation": null,
+   "independence": "I1",
+   "passed": 39,
+   "of": 54,
+   "failed": [
+    "E01",
+    "E07",
+    "R06",
+    "S03",
+    "S05",
+    "S07",
+    "S09"
+   ],
+   "incomplete": [
+    "S01"
+   ],
+   "not_verifiable": [
+    "I09",
+    "E11",
+    "E12",
+    "R10",
+    "S11",
+    "Q01",
+    "Q02"
+   ]
+  },
+  {
+   "scenario": "C_incomplete",
+   "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f",
+   "state": "INCOMPLETE",
+   "designation": null,
+   "independence": "I0",
+   "passed": 24,
+   "of": 54,
+   "failed": [
+    "E07"
+   ],
+   "incomplete": [
+    "A02",
+    "A03",
+    "A06",
+    "I01",
+    "I02",
+    "I07",
+    "E09",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R09",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "not_verifiable": [
+    "I09",
+    "E11",
+    "E12",
+    "R10",
+    "S11",
+    "Q01",
+    "Q02"
+   ]
+  }
+ ]
+}

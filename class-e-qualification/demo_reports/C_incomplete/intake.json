@@ -1,0 +1,152 @@
+{
+ "checks": [
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [],
+   "id": "A01",
+   "limitation": "",
+   "method": "opened file by file, never extracted blindly",
+   "observed": "10 files",
+   "requirement": "The package opens safely: no links, no paths out of the folder, within the size limits",
+   "result": "PASS",
+   "settled_by": "program"
+  },
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [],
+   "id": "A02",
+   "limitation": "",
+   "method": "fixed list",
+   "observed": "missing: run.jsonl, results.csv",
+   "requirement": "All mandatory files are there",
+   "result": "INCOMPLETE",
+   "settled_by": "program"
+  },
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [
+    "ATTESTATION.json"
+   ],
+   "id": "A03",
+   "limitation": "not whether the statements are true",
+   "method": "field by field",
+   "observed": "empty: ties.controlled_by_cain_or_firme_ai, ties.other_ties",
+   "requirement": "The attestation has every field of the kit template (schema v2) and none is empty or a placeholder",
+   "result": "INCOMPLETE",
+   "settled_by": "program"
+  },
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [],
+   "id": "A04",
+   "limitation": "",
+   "method": "comparison",
+   "observed": "2 of 2 documents name feedback-study-2026-12-28",
+   "requirement": "The study identifier is the frozen one, everywhere",
+   "result": "PASS",
+   "settled_by": "program"
+  },
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [
+    "environment.json",
+    "plan.json"
+   ],
+   "id": "A05",
+   "limitation": "",
+   "method": "field by field",
+   "observed": "complete",
+   "requirement": "plan.json and environment.json have their mandatory fields",
+   "result": "PASS",
+   "settled_by": "program"
+  },
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [],
+   "id": "A06",
+   "limitation": "",
+   "method": "strict parsers: no double keys, no NaN",
+   "observed": "run.jsonl: missing; results.csv: missing",
+   "requirement": "run.jsonl, chain.jsonl, results.csv, analysis.json and SHA256SUMS can be read strictly",
+   "result": "INCOMPLETE",
+   "settled_by": "program"
+  },
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [],
+   "id": "A07",
+   "limitation": "",
+   "method": "fixed list and three folders",
+   "observed": "10 files",
+   "requirement": "There are no unexpected files",
+   "result": "PASS",
+   "settled_by": "program"
+  },
+  {
+   "component": "intake",
+   "deviations": [],
+   "evidence": [
+    "program/main.py"
+   ],
+   "id": "A08",
+   "limitation": "an unusual binary format could be missed",
+   "method": "file signatures and endings",
+   "observed": "1 source files",
+   "requirement": "The program is there as source text; nothing in the package is a compiled program or a pickled object",
+   "result": "PASS",
+   "settled_by": "program"
+  }
+ ],
+ "errors": [],
+ "files": [
+  {
+   "name": "ATTESTATION.json",
+   "sha256": "262f4f8c9f1c5486ff71712e100f50514720de73792771a8cc0b7f39caa1ad92"
+  },
+  {
+   "name": "ATTESTATION.json.sig",
+   "sha256": "2ddf3f720ef4c9d4eb4f6c0834a690d8f115a017a71d405038102890d218ecfd"
+  },
+  {
+   "name": "PLAN.md",
+   "sha256": "404f29b4287a6787bd095038e1c1fc4909bba86fca0e992b416ec11a0092c9e9"
+  },
+  {
+   "name": "SHA256SUMS",
+   "sha256": "bb28bd6d6455269144b704fd2f10c55062c49aa5c0f8bd73076222087c928b18"
+  },
+  {
+   "name": "analysis.json",
+   "sha256": "e7aac352c64dabcad217d2370a8dacf8f265063b2031ea62525d80fb06318ad8"
+  },
+  {
+   "name": "chain.jsonl",
+   "sha256": "6033e05cd1396dcbe21ade1c6eef2979a62973eeff0a463b874ec3447aa7f3dc"
+  },
+  {
+   "name": "environment.json",
+   "sha256": "926ce81c2271e91bcddd29859b44e1271a929aed40769013d618982ec544080a"
+  },
+  {
+   "name": "logs/run.log",
+   "sha256": "8a0a88ac7c27be42f55bb43609d8c187ef494ca553fc0d72533f23c809a37bfa"
+  },
+  {
+   "name": "plan.json",
+   "sha256": "74036ab32b1ac7b5fe167388ec8d4f69783248fe45625231ef3abb1eaea606aa"
+  },
+  {
+   "name": "program/main.py",
+   "sha256": "3c2aac044539ff4f91cb0d1f7a4fff1b2fb09b4243e1bd86fc68ebf6a2276a37"
+  }
+ ],
+ "standard": "class-e-qualification/1",
+ "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f"
+}

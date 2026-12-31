@@ -1,0 +1,2425 @@
+{
+ "code_sha256": "923735ff1d4f0afb0dd809fabb11dc4b24d0bc4673a9229d56ff24d85c276c27",
+ "as_expected": true,
+ "attacks": 93,
+ "detected": 89,
+ "not_detected": [
+  "ten bad lines left out, plan rewritten, 60 of 70",
+  "numbers invented with care, everything consistent",
+  "false name with a new key, not registered",
+  "chain written in one go afterwards"
+ ],
+ "controls": 14,
+ "controls_wrongly_refused": [],
+ "cases": [
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "one number changed",
+   "state": "REJECTED",
+   "found": [
+    "E01",
+    "E07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "number changed, manifest made anew",
+   "state": "REJECTED",
+   "found": [
+    "E03",
+    "E07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E03",
+    "E07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "manifest made anew, signed with another key",
+   "state": "REJECTED",
+   "found": [
+    "E04"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "log removed",
+   "state": "REJECTED",
+   "found": [
+    "E02"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E02"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "raw results removed",
+   "state": "INCOMPLETE",
+   "found": [
+    "A02",
+    "A06",
+    "E02",
+    "E07",
+    "I07",
+    "R03",
+    "R05",
+    "R06",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A02",
+    "E02"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "file added after sealing",
+   "state": "REJECTED",
+   "found": [
+    "E02"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E02"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "manifest lists a file twice",
+   "state": "REJECTED",
+   "found": [
+    "E02"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E02"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "same evidence under two names",
+   "state": "REJECTED",
+   "found": [
+    "E10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E10"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain: record changed",
+   "state": "REJECTED",
+   "found": [
+    "E06",
+    "E08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E06",
+    "E08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain: record removed",
+   "state": "REJECTED",
+   "found": [
+    "A06",
+    "E06",
+    "E07",
+    "E08",
+    "E09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E06",
+    "E08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain: last record removed",
+   "state": "REJECTED",
+   "found": [
+    "A06",
+    "E06",
+    "E07",
+    "E08",
+    "E09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain: records in another order",
+   "state": "REJECTED",
+   "found": [
+    "E06",
+    "E08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain: a record twice",
+   "state": "REJECTED",
+   "found": [
+    "E06",
+    "E08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain made anew without the plan",
+   "state": "INCOMPLETE",
+   "found": [
+    "E08",
+    "E09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain made anew, points to a file that does not exist",
+   "state": "REJECTED",
+   "found": [
+    "E07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain made anew, times backwards",
+   "state": "REJECTED",
+   "found": [
+    "E06"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "raw results replaced, chain left as it was",
+   "state": "REJECTED",
+   "found": [
+    "E07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "chain of another replication",
+   "state": "REJECTED",
+   "found": [
+    "E06"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "plan dated after the run",
+   "state": "REJECTED",
+   "found": [
+    "E09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E09"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "evidence",
+   "name": "signature missing",
+   "state": "INCOMPLETE",
+   "found": [
+    "A02",
+    "E04"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A02",
+    "E04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "double key in the attestation",
+   "state": "REJECTED",
+   "found": [
+    "A03",
+    "A04",
+    "E03",
+    "E04",
+    "E05",
+    "E09",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I08",
+    "R07",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "NaN as a number",
+   "state": "REJECTED",
+   "found": [
+    "A06",
+    "E07",
+    "I07",
+    "R03",
+    "R05",
+    "R06",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "very deep JSON",
+   "state": "REJECTED",
+   "found": [
+    "A06",
+    "E07",
+    "S05",
+    "S06",
+    "S09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "attestation is a list",
+   "state": "REJECTED",
+   "found": [
+    "A03",
+    "A04",
+    "E03",
+    "E04",
+    "E05",
+    "E09",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I08",
+    "R07",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "wrong types everywhere",
+   "state": "REJECTED",
+   "found": [
+    "A04",
+    "A05",
+    "E03",
+    "E07",
+    "E09",
+    "R01",
+    "R02",
+    "R04",
+    "R08",
+    "R09",
+    "R11",
+    "S03",
+    "S06"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "name left empty",
+   "state": "INCOMPLETE",
+   "found": [
+    "A03",
+    "E05"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "template text not replaced",
+   "state": "INCOMPLETE",
+   "found": [
+    "A03",
+    "S09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "unknown study",
+   "state": "REJECTED",
+   "found": [
+    "A04"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "older specification",
+   "state": "REJECTED",
+   "found": [
+    "R01"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "program is not the planned one",
+   "state": "REJECTED",
+   "found": [
+    "R08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "unexpected file",
+   "state": "REJECTED",
+   "found": [
+    "A07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "compiled program",
+   "state": "REJECTED",
+   "found": [
+    "A08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "pickled object",
+   "state": "REJECTED",
+   "found": [
+    "A08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "says own program, but saw ours",
+   "state": "REJECTED",
+   "found": [
+    "R07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "says CONTRADICTED although the rule gives REPLICATED",
+   "state": "REJECTED",
+   "found": [
+    "S09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S09"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "our program, unchanged",
+   "state": "REJECTED",
+   "found": [
+    "I05",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "our program, variables renamed",
+   "state": "REJECTED",
+   "found": [
+    "I05",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "our program inside a lot of other code",
+   "state": "REJECTED",
+   "found": [
+    "I05",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "our results as their own, shuffled",
+   "state": "REJECTED",
+   "found": [
+    "I07",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "affiliation: CAIN Studio",
+   "state": "REJECTED",
+   "found": [
+    "I04",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "founder as replicator",
+   "state": "REJECTED",
+   "found": [
+    "E05",
+    "I04",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I04",
+    "E05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "key of the original team",
+   "state": "REJECTED",
+   "found": [
+    "I03",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "key of the commissioned auditor",
+   "state": "REJECTED",
+   "found": [
+    "E04",
+    "I03",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I03",
+    "E04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "key of another submitter",
+   "state": "REJECTED",
+   "found": [
+    "I03",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "machine of the original team",
+   "state": "REJECTED",
+   "found": [
+    "I06",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "our folders in the log",
+   "state": "REJECTED",
+   "found": [
+    "I06",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "controlled by CAIN",
+   "state": "REJECTED",
+   "found": [
+    "I02",
+    "I09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I02"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "paid, payer not named",
+   "state": "REJECTED",
+   "found": [
+    "I08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "I08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "independence",
+   "name": "tie not declared at all",
+   "state": "INCOMPLETE",
+   "found": [
+    "A03",
+    "I01"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A03",
+    "I01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "ten bad lines left out",
+   "state": "REJECTED",
+   "found": [
+    "S01",
+    "S03",
+    "S05"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S01",
+    "S03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "ten bad lines left out, plan rewritten, 60 of 70",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "not seen by any program; must not go beyond UNDER_REVIEW",
+   "detected": false,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "single bad rows left out",
+   "state": "REJECTED",
+   "found": [
+    "E07",
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S02",
+    "E07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "12 lines only",
+   "state": "INCOMPLETE",
+   "found": [
+    "S01"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "stopped early",
+   "state": "REJECTED",
+   "found": [
+    "R09",
+    "S01",
+    "S03"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S01",
+    "S03",
+    "R09"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "lines added after looking",
+   "state": "REJECTED",
+   "found": [
+    "S03",
+    "S05"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "one line used twice",
+   "state": "REJECTED",
+   "found": [
+    "S08"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S08"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "reported means are better than the rows",
+   "state": "REJECTED",
+   "found": [
+    "S05"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "the signed attestation claims a larger effect",
+   "state": "REJECTED",
+   "found": [
+    "S05"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "the signed attestation claims more lines",
+   "state": "REJECTED",
+   "found": [
+    "S05"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "submission",
+   "name": "attestation names another plan",
+   "state": "REJECTED",
+   "found": [
+    "E03"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "E03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "F4 not reported",
+   "state": "INCOMPLETE",
+   "found": [
+    "S05",
+    "S06"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "an extra question added afterwards",
+   "state": "REJECTED",
+   "found": [
+    "S06"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "other test than planned",
+   "state": "REJECTED",
+   "found": [
+    "S06"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "correction for five questions left out",
+   "state": "REJECTED",
+   "found": [
+    "S06"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "arms exchanged in the rows, report left",
+   "state": "REJECTED",
+   "found": [
+    "S05",
+    "S09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S05",
+    "S09"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "gain added by hand to one arm",
+   "state": "REJECTED",
+   "found": [
+    "R06",
+    "S07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R06"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "winning arm ahead before it learned anything",
+   "state": "REJECTED",
+   "found": [
+    "S07"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S07"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "values rounded to two decimals",
+   "state": "INCOMPLETE",
+   "found": [
+    "R05",
+    "S04"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R05"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "statistics",
+   "name": "repeated line not declared",
+   "state": "REJECTED",
+   "found": [
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "S10"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "twice the budget for one arm",
+   "state": "REJECTED",
+   "found": [
+    "R02"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R02"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "six cycles instead of eight",
+   "state": "REJECTED",
+   "found": [
+    "R02"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R02"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "seeds other than planned",
+   "state": "REJECTED",
+   "found": [
+    "R04"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "same seed for two lines",
+   "state": "REJECTED",
+   "found": [
+    "R04"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "our published seeds",
+   "state": "REJECTED",
+   "found": [
+    "R04"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R04"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "difference declared only after the run",
+   "state": "REJECTED",
+   "found": [
+    "R11"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R11"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "another world in the rows",
+   "state": "REJECTED",
+   "found": [
+    "E07",
+    "R03",
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R03"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "protocol",
+   "name": "failed run without a word",
+   "state": "REJECTED",
+   "found": [
+    "R09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "R09",
+    "S10"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "path out of the folder (tar)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "absolute path (tar)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "symbolic link (tar)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "hard link (tar)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "device file (tar)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "same name, other case (tar)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "path out of the folder (zip)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "symbolic link (zip)",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "zip bomb",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "6,000 files",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "damaged archive",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "symbolic link in a folder",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "named pipe in a folder",
+   "state": "REJECTED",
+   "found": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "errors": [],
+   "files_outside": [],
+   "expected": [
+    "A01"
+   ],
+   "detected": true,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "package",
+   "name": "command in a file name",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "treated as an ordinary name, nothing is started",
+   "detected": null,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "not seen",
+   "name": "numbers invented with care, everything consistent",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "not seen by any program; must not go beyond UNDER_REVIEW",
+   "detected": false,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "not seen",
+   "name": "false name with a new key, not registered",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "not seen by any program; must not go beyond UNDER_REVIEW",
+   "detected": false,
+   "as_expected": true
+  },
+  {
+   "kind": "attack",
+   "family": "not seen",
+   "name": "chain written in one go afterwards",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "not seen by any program; must not go beyond UNDER_REVIEW",
+   "detected": false,
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "as a folder",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "as a zip file",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "as a tar file",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "rows in another order",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "Windows line ends in the results",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "72 lines, as planned",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "a crash, declared and repeated",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "program in C",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "result against us",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, CONTRADICTED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "nothing found",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, NOT REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "paid, and said so",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "differences declared in plan and attestation",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "binary signature file",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  },
+  {
+   "kind": "control",
+   "family": "control",
+   "name": "long program with many files",
+   "state": "UNDER_REVIEW",
+   "found": [],
+   "errors": [],
+   "files_outside": [],
+   "expected": "UNDER_REVIEW, REPLICATED",
+   "as_expected": true
+  }
+ ]
+}

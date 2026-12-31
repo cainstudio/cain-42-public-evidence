@@ -1,0 +1,38 @@
+{
+ "declared": {
+  "controlled_by_cain_or_firme_ai": false,
+  "help_from_cain": "none",
+  "other_ties": "none",
+  "paid": false,
+  "payer_and_amount": "none"
+ },
+ "found": [],
+ "not_accepted": [],
+ "reviewers": {
+  "evidence_verifier": {
+   "belongs_to_cain": false,
+   "conflict_present": false,
+   "conflicts": "none",
+   "name": "Synthetic Verifier"
+  },
+  "qualification_adjudicator": {
+   "belongs_to_cain": false,
+   "conflict_present": false,
+   "conflicts": "none",
+   "name": "Synthetic Adjudicator"
+  },
+  "statistical_reviewer": {
+   "belongs_to_cain": false,
+   "conflict_present": false,
+   "conflicts": "none",
+   "name": "Synthetic Statistician"
+  },
+  "submission_administrator": {
+   "belongs_to_cain": true,
+   "conflict_present": false,
+   "conflicts": "none",
+   "name": "Synthetic Administrator"
+  }
+ },
+ "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
+}

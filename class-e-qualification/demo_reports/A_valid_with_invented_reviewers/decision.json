@@ -1,0 +1,184 @@
+{
+ "blockers": [
+  {
+   "id": "SYNTHETIC",
+   "needs": "nothing: this cannot be lifted",
+   "observed": "marked as synthetic",
+   "requirement": "A demonstration can never qualify",
+   "result": "FAIL"
+  }
+ ],
+ "designation": null,
+ "five_separate_questions": {
+  "independent_replication": false,
+  "infrastructure_ready": true,
+  "replication_verified": false,
+  "scientific_qualification": false,
+  "submission_accepted": true
+ },
+ "independence": {
+  "level": "I3",
+  "limitations": [
+   "covers the documents that were looked at, not everything that could exist"
+  ],
+  "topics": {
+   "access_to_original": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "affiliation": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "collaboration": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "conflicts": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "credentials": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "execution_environment": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "infrastructure": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "ownership": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "provenance": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "relationship_to_team": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   },
+   "source_ancestry": {
+    "evidence": [
+     "94d940aede9b8cbdd33b11b485d1ef2052976bf1f6183fcb84805d2e8fad65ba"
+    ],
+    "finding": "clear",
+    "kind": "independent_corroboration",
+    "statement": "SYNTHETIC"
+   }
+  }
+ },
+ "limitations": [
+  "Digests and signatures show that nothing was changed and who holds a key. They do not show that the experiment took place.",
+  "Statistical significance is not practical importance and not generalisation; F1 to F5 speak about one small search on one kind of task.",
+  "A03: not whether the statements are true",
+  "A08: an unusual binary format could be missed",
+  "I01: a declaration is not evidence",
+  "I02: a declaration is not evidence",
+  "I03: only keys in the registry",
+  "I04: a false name is not seen",
+  "I05: a translation into another language or a thorough rewrite is not seen",
+  "I06: only known traces",
+  "I09: a corroborated statement can still be wrong",
+  "E01: integrity, not truth",
+  "E04: shows who holds the key, not who that is",
+  "E05: as good as the way the key was obtained",
+  "E06: a chain can be built afterwards in one go",
+  "E09: times are statements of the replicator",
+  "R02: whether the program follows them: R10",
+  "R06: a careful forger can invent values that fit",
+  "R07: see I05",
+  "R10: covers only the lines that were run again",
+  "R11: undeclared differences: R10",
+  "S03: lines dropped before the plan was published are not seen",
+  "S04: both were written by CAIN",
+  "S07: one false alarm in about 330 honest studies",
+  "X01: known attacks only",
+  "Q01: two keys can belong to one person"
+ ],
+ "positive_statistical_conclusion_allowed": false,
+ "result_by_the_rule": "REPLICATED",
+ "standard": "class-e-qualification/1",
+ "state": "VERIFIED",
+ "state_history": [
+  {
+   "digest": "fb85c94c14874dfccff1006c11677eda0e287acf1ad330c45460b60ec5405881",
+   "n": 1,
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "reason": "package stored",
+   "state": "RECEIVED",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
+  },
+  {
+   "digest": "74cc8f1570a692ab79aa8d9e89ecfe45e9bc967fbf79a00f165f638532690a38",
+   "n": 2,
+   "prev": "fb85c94c14874dfccff1006c11677eda0e287acf1ad330c45460b60ec5405881",
+   "reason": "intake passed; says nothing about the science",
+   "state": "STRUCTURALLY_VALID",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
+  },
+  {
+   "digest": "9e2e6a29e8c3e45fee16e3737538dbde5cce6670e27271e4c5a3b370a3487cb5",
+   "n": 3,
+   "prev": "74cc8f1570a692ab79aa8d9e89ecfe45e9bc967fbf79a00f165f638532690a38",
+   "reason": "machine checks passed; people have to do the rest",
+   "state": "UNDER_REVIEW",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
+  },
+  {
+   "digest": "110dc729a4da471e735c51e992a557d88211933cd005c3cc5e9636bef9245c73",
+   "n": 4,
+   "prev": "9e2e6a29e8c3e45fee16e3737538dbde5cce6670e27271e4c5a3b370a3487cb5",
+   "reason": "every requirement except the adjudication is met",
+   "state": "VERIFIED",
+   "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449"
+  }
+ ],
+ "study": "feedback-study-2026-12-28",
+ "submission_id": "CE-df0475b3ca6f3f4766ae5472c2eab449",
+ "synthetic": true
+}
