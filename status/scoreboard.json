@@ -107,6 +107,15 @@
      "note": null
     },
     {
+     "question": "Do the second and third generation of its own functions add anything?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.00 tasks each",
+     "size": "8 repeats, 34 tasks",
+     "exploratory": true,
+     "package": "cain-writes-code-2026-12-31",
+     "note": null
+    },
+    {
      "question": "Do five generations beat one long run with the same search, proofs and learning?",
      "outcome": "CONTRADICTED",
      "result": "-1.05 (-1.89 to -0.21)",

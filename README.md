@@ -36,6 +36,12 @@ These pages are written by [a program](status/build.py) from data files, and [an
 - **Read this with it:** these are our own problems, and their 40 types were known during development. The opponent is one fixed procedure designed by a person, not people in a contest. An AI model, Claude, designed the earlier version that Stream V2 was built on.
 - **The self-improving version did not beat the human design:** -0.0217 (-0.0676 to +0.0242) in a second test.
 
+## New on 31 December 2026: CAIN-42 writes its own code
+**CAIN-42 writes working Python functions from eight examples each, without a language model, and the functions it wrote earlier help it write more.** With them it solved 21.6 of 34 new tasks, without them 15.2: +6.38 (95% interval 5.04 to 7.71), better in 8 of 8 repeats. Even five times the budget without them did not catch up. [All its code, results and checking program](cain-writes-code-2026-12-31).
+- **Among them is Kadane's algorithm,** a known method from algorithms courses for the largest sum of neighbouring numbers: `max(list(accumulate(xs, lambda b, v: max(v, (b + v)))))`. CAIN-42 found it in all 8 repeats.
+- **It keeps working:** since the exam it gets new practice tasks round after round. [Its diary so far](cain-writes-code-2026-12-31/work-diary.jsonl).
+- **Read this with it:** the whole gain came in the first generation; the second and third added nothing. Seven of 12 harder tasks were never solved. An AI model, Claude, built the writing program and chose the practice tasks as useful steps. These are short list functions, and nobody compared CAIN-42 with people. Exploratory, internal.
+
 ## New on 31 December 2026: five generations of an improver that improves itself
 **Knowledge built up over five generations and made the system better at new problems, in 10 of 10 lineages: +0.0063 on a scale from 0 to 1 (95% interval 0.0042 to 0.0083) over the knowledge of the first generation.** [Pilot with 10 lineages](improver-of-improvers-pilot-2026-12-31), exploratory and internal. Against no knowledge the gain is +0.0422 (0.0347 to 0.0497).
 - **That the improver itself became better at improving after the first generation is not shown:** +0.0035 (-0.0020 to +0.0090), and -0.0002 (-0.0038 to +0.0033) on new kinds of problems. The first generation was a large step, +0.0415 (0.0341 to 0.0489); in the four after it only 6 of 40 tries were adopted.

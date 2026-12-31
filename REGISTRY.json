@@ -162,6 +162,59 @@
    "outside_replications": 0
   },
   {
+   "folder": "cain-writes-code-2026-12-31",
+   "id": "cain-writes-code-2026-12-31",
+   "initiative": "Directive 209, first part",
+   "title": "CAIN-42 writes its own Python functions, and its own code helps it write more",
+   "category": "evolution",
+   "date": "2026-12-31",
+   "status": "LOCALLY_TESTED",
+   "result": "+6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89). Generations 2 and 3 added nothing. Short list functions; the practice tasks were chosen by an AI model as useful steps.",
+   "source_revision": null,
+   "reproduce": [
+    "python3 -I check.py"
+   ],
+   "limitations": [
+    "An AI model, Claude, built the writing program and chose the practice tasks as useful steps towards the harder ones.",
+    "Short functions on lists of whole numbers only.",
+    "The tasks had been used in trials before the exam; no plan was published beforehand.",
+    "No comparison with people.",
+    "The program that writes the functions is private.",
+    "Nobody outside has repeated it."
+   ],
+   "negative_findings": [
+    "Generations 2 and 3 added nothing.",
+    "Seven of 12 harder tasks were never solved.",
+    "Two tasks were solved in 6 of 8 repeats without own functions and in none with them."
+   ],
+   "related": [
+    "five-generations-2026-12-30"
+   ],
+   "exploratory": true,
+   "experiments": [
+    {
+     "id": "own-code-helps",
+     "category": "evolution",
+     "question": "Does code that CAIN-42 wrote earlier help it to write new Python functions?",
+     "outcome": "SUPPORTED",
+     "result": "+6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89)",
+     "file": "results.jsonl",
+     "exploratory": true
+    },
+    {
+     "id": "own-code-later-generations",
+     "category": "generations",
+     "question": "Do the second and third generation of its own functions add anything?",
+     "outcome": "NOT_SHOWN",
+     "result": "+0.00 tasks each",
+     "file": "results.jsonl",
+     "exploratory": true
+    }
+   ],
+   "manifest_sha256": "b96b7f2815c172f03f27c11bcb3fce10773c16dde2ed5dd34d4c1be4afcee804",
+   "outside_replications": 0
+  },
+  {
    "folder": "which-parts-earned-their-place-2026-12-30",
    "id": "which-parts-earned-their-place-2026-12-30",
    "initiative": "Directive 103",
