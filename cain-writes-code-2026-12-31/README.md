@@ -37,7 +37,7 @@ All its practice functions are in `written-0.py` to `written-7.py`, all its answ
 - That a library of own programs helps was already shown for a made-up world in [five-generations-2026-12-30](../five-generations-2026-12-30). New here: real Python functions.
 
 ## Continuous work
-After the exam we started a program that gives CAIN new tasks round after round, harder ones when it solves most of them. When this page was made it had finished 5 rounds, with 41 of 60 functions correct by its own check. [Its diary up to then](work-diary.jsonl). Most of these tasks are made up at random; they are practice, not projects.
+After the exam we started a program that gives CAIN new tasks round after round, harder ones when it solves most of them. When this page was made it had finished 5 rounds, with 41 of 60 functions correct by its own check. [Its diary up to then](work-diary.jsonl). Most of these tasks are made up at random; they are practice, not projects. **We stopped it later the same day:** a second version, which kept a function as a building block only if a trial showed that it helps, ran 87 rounds (419 of 1,037 correct) and ended with no such building block.
 
 ## Check it
 `python3 -I check.py` (about half a minute, Python only) tests every kept function and every solution again on 300 new inputs and on all 3,875 lists of three to five numbers from -2 to 2, and counts the results. That is thorough testing, not a proof for all lists. Solutions that use random helpers are counted but not tested again. The program that writes the functions is not public.
