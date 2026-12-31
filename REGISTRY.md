@@ -6,6 +6,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 |---|---|---|---|---|
 | [What carries over to a new problem, and when old assumptions break: first measurements](transfer-and-causes-2026-12-31) | 2026-12-31 | transfer, exploratory | LOCALLY TESTED | Carrying a solver over to an unlike problem mostly hurt (10 of 12 pairs). Simple rules and a fair textbook learner leave little room. Broken assumptions raised the error from 0.016 to 0.137 and 0.161 and were often not noticed. No self-improving system was run. |
 | [Five generations of an improver that improves itself: pilot](improver-of-improvers-pilot-2026-12-31) | 2026-12-31 | second order, exploratory | LOCALLY TESTED | Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal. |
+| [CAIN-42 writes its own Python functions, and its own code helps it write more](cain-writes-code-2026-12-31) | 2026-12-31 | evolution, exploratory | LOCALLY TESTED | +6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89). Generations 2 and 3 added nothing. Short list functions; the practice tasks were chosen by an AI model as useful steps. |
 | [Which parts of our research earned their place?](which-parts-earned-their-place-2026-12-30) | 2026-12-30 | census, exploratory | REPRODUCIBLE | 6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known. |
 | [When does agreement mislead?](when-agreement-misleads-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory. |
 | [What do our own tests notice?](what-our-tests-notice-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | In 581 of 906 cases (64%). In the repaired evidence checker 208 of 209, with tests written after seeing what was missed. Real defects of the checker were found and repaired. |
@@ -95,6 +96,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Does the last improver beat the first on two new kinds of problems, with the same knowledge? | transfer, exploratory | **NOT SHOWN** | -0.0002 (-0.0038 to +0.0033) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Do changes chosen from experience beat blind ones, each system with its own knowledge? | second order, exploratory | **NOT SHOWN** | +0.0010 (-0.0006 to +0.0027) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Does more knowledge about changing improvers make better improvers? | second order, exploratory | **NOT SHOWN** | +0.0000 (-0.0011 to +0.0012) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
+| Does code that CAIN-42 wrote earlier help it to write new Python functions? | evolution, exploratory | **SUPPORTED** | +6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89) | [results.jsonl](cain-writes-code-2026-12-31/results.jsonl) |
+| Do the second and third generation of its own functions add anything? | generations, exploratory | **NOT SHOWN** | +0.00 tasks each | [results.jsonl](cain-writes-code-2026-12-31/results.jsonl) |
 | How many of 25 parts won a planned test and lost none? | census, exploratory | **DESCRIPTIVE** | 6 earned, 9 mixed, 10 not earned | [tests.csv](which-parts-earned-their-place-2026-12-30/tests.csv) |
 | Does counting common errors hear a right minority better than the best usual method, known kind? | verification, exploratory | **CONTRADICTED** | -7.7 points (99% -8.6 to -6.8) | [look2.txt](when-agreement-misleads-2026-12-30/second_session/look2.txt) |
 | Do our existing tests notice small planted errors? | verification, exploratory | **CONTRADICTED** | 581 of 906 noticed (64%) | [planted_before.csv](what-our-tests-notice-2026-12-30/planted_before.csv) |
@@ -408,8 +411,8 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | CONTRADICTED | 39 |
 | DESCRIPTIVE | 30 |
 | INVALID | 2 |
-| NOT SHOWN | 108 |
-| SUPPORTED | 138 |
+| NOT SHOWN | 109 |
+| SUPPORTED | 139 |
 
 | Kind | Experiments |
 |---|---|
@@ -417,9 +420,9 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 53 |
 | census | 1 |
 | closed loop | 19 |
-| evolution | 39 |
+| evolution | 40 |
 | first order | 63 |
-| generations | 14 |
+| generations | 15 |
 | governance | 3 |
 | negative | 45 |
 | second order | 27 |
@@ -428,7 +431,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Status | Packages |
 |---|---|
-| LOCALLY_TESTED | 6 |
+| LOCALLY_TESTED | 7 |
 | PARTIAL | 4 |
 | REPRODUCIBLE | 66 |
 
@@ -438,7 +441,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | benchmark | 14 |
 | census | 1 |
 | closed_loop | 3 |
-| evolution | 4 |
+| evolution | 5 |
 | first_order | 9 |
 | generations | 2 |
 | governance | 2 |

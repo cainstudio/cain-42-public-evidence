@@ -7,7 +7,7 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 | Dimension | State today | Rows below |
 |---|---|---|
 | Capability | **SUPPORTED against our own start; not against simple or textbook methods** | 4 supported, 1 not shown, 3 contradicted |
-| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 4 supported, 11 not shown, 4 contradicted |
+| Compounding over generations | **NOT ESTABLISHED; most tests speak against it** | 4 supported, 12 not shown, 4 contradicted |
 | Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 18 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
@@ -44,6 +44,7 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 |---|---|---|---|---|
 | Does each of six generations beat its parent? (E181) | **supported** | 6 of 6 in 3 of 3 chains, together +0.257 to +0.275; about 90% of the gain in generations 1 to 3 | 3 chains | [open](https://github.com/cainstudio/cain-42-study-e181-compounding-chains) |
 | Is the knowledge of five generations worth more than that of the first? | **supported**, exploratory | +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
+| Do the second and third generation of its own functions add anything? | **not shown**, exploratory | +0.00 tasks each | 8 repeats, 34 tasks | [open](cain-writes-code-2026-12-31) |
 | Do five generations beat one long run with the same search, proofs and learning? | **contradicted** | -1.05 (-1.89 to -0.21) | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
 | Is each generation better than the one before? | **not shown** | no line had two accepted steps in three generations | 48 lines, 16 seeds | [open](evolved-search-programs-2026-12-30) |
 | Is each of two generations better than its parent? | **supported** | +0.081, then +0.180, 4 of 4 chains | 4 chains | [open](second-order-audit-2026-12-29) |
@@ -222,9 +223,9 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | benchmark | 30 | 13 | 3 | 7 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
-| evolution | 17 | 15 | 6 | 1 | 0 |
+| evolution | 18 | 15 | 6 | 1 | 0 |
 | first_order | 44 | 14 | 3 | 2 | 0 |
-| generations | 3 | 8 | 3 | 0 | 0 |
+| generations | 3 | 9 | 3 | 0 | 0 |
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
 | second_order | 4 | 18 | 2 | 2 | 1 |

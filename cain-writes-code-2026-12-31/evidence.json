@@ -1,0 +1,78 @@
+{
+ "id": "cain-writes-code-2026-12-31",
+ "initiative": "Directive 209, first part",
+ "title": "CAIN-42 writes its own Python functions, and its own code helps it write more",
+ "category": "evolution",
+ "date": "2026-12-31",
+ "status": "LOCALLY_TESTED",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "Does code that CAIN-42 wrote earlier help it to write new Python functions?",
+ "result": "+6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89). Generations 2 and 3 added nothing. Short list functions; the practice tasks were chosen by an AI model as useful steps.",
+ "raw_results": [
+  "results.jsonl",
+  "work-diary.jsonl"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "own functions help",
+   "file": "check.txt",
+   "contains": "generation 3 against no own functions: +6.38 tasks (+5.04 to +7.71), better in 8, worse in 0"
+  },
+  {
+   "claim": "more than five times the budget",
+   "file": "check.txt",
+   "contains": "generation 3 against no own functions, 5 times the budget: +5.00 tasks (+4.11 to +5.89), better in 8, worse in 0"
+  },
+  {
+   "claim": "later generations add nothing",
+   "file": "check.txt",
+   "contains": "generation 3 against generation 2: +0.00 tasks"
+  },
+  {
+   "claim": "every solution tested again is right",
+   "file": "check.txt",
+   "contains": "solutions counted as correct and tested again: 845; wrong on fresh inputs: 0"
+  }
+ ],
+ "negative_findings": [
+  "Generations 2 and 3 added nothing.",
+  "Seven of 12 harder tasks were never solved.",
+  "Two tasks were solved in 6 of 8 repeats without own functions and in none with them."
+ ],
+ "limitations": [
+  "An AI model, Claude, built the writing program and chose the practice tasks as useful steps towards the harder ones.",
+  "Short functions on lists of whole numbers only.",
+  "The tasks had been used in trials before the exam; no plan was published beforehand.",
+  "No comparison with people.",
+  "The program that writes the functions is private.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "five-generations-2026-12-30"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "own-code-helps",
+   "category": "evolution",
+   "question": "Does code that CAIN-42 wrote earlier help it to write new Python functions?",
+   "outcome": "SUPPORTED",
+   "result": "+6.38 of 34 tasks (+5.04 to +7.71), better in 8 of 8 repeats; against five times the budget +5.00 (+4.11 to +5.89)",
+   "file": "results.jsonl",
+   "exploratory": true
+  },
+  {
+   "id": "own-code-later-generations",
+   "category": "generations",
+   "question": "Do the second and third generation of its own functions add anything?",
+   "outcome": "NOT_SHOWN",
+   "result": "+0.00 tasks each",
+   "file": "results.jsonl",
+   "exploratory": true
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+practice functions kept by CAIN: 206 in 8 repeats; wrong on fresh inputs: 0
+solutions counted as correct and tested again: 845; wrong on fresh inputs: 0
+different solutions per repeat: 251, each tried on every small list; solutions wrong on one: 0
+
+functions written correctly, mean of 8 repeats
+no own functions: new tasks 11.62 of 22, advanced 3.62 of 12, wrong although the examples fit 1.12
+generation 1: new tasks 16.62 of 22, advanced 5.00 of 12, wrong although the examples fit 0.50
+generation 2: new tasks 16.62 of 22, advanced 5.00 of 12, wrong although the examples fit 0.50
+generation 3: new tasks 16.62 of 22, advanced 5.00 of 12, wrong although the examples fit 0.50
+random helpers: new tasks 7.12 of 22, advanced 1.88 of 12, wrong although the examples fit 0.38
+no own functions, 5 times the budget: new tasks 13.00 of 22, advanced 3.62 of 12, wrong although the examples fit 1.62
+
+differences, 95% interval
+generation 3 against no own functions: +6.38 tasks (+5.04 to +7.71), better in 8, worse in 0
+generation 3 against no own functions, 5 times the budget: +5.00 tasks (+4.11 to +5.89), better in 8, worse in 0
+generation 3 against random helpers: +12.62 tasks (+11.86 to +13.39), better in 8, worse in 0
+generation 1 against no own functions: +6.38 tasks (+5.04 to +7.71), better in 8, worse in 0
+generation 2 against generation 1: +0.00 tasks (+0.00 to +0.00), better in 0, worse in 0
+generation 3 against generation 2: +0.00 tasks (+0.00 to +0.00), better in 0, worse in 0
+
+advanced tasks: solved in how many repeats by generation 3, and one solution
+trapped_rain_water: 0 of 8
+best_single_trade: 8 of 8: max(above_low(xs))
+largest_subarray_sum: 8 of 8: max(list(accumulate(xs, lambda b, v: max(v, (b + v)))))
+largest_drawdown_of_total: 8 of 8: max(below_peak(list(accumulate(xs))))
+smallest_subarray_sum: 8 of 8: min(list(accumulate(xs, lambda b, v: min(v, (b + v)))))
+deepest_water: 8 of 8: max(below_peak(below_peak(xs)))
+worst_loss: 0 of 8
+water_after_removing_repeats_twice: 0 of 8
+trade_minus_drawdown: 0 of 8
+longest_rising_run: 0 of 8
+number_of_inversions: 0 of 8
+best_two_far_apart: 0 of 8
+
+programs tried, mean per repeat
+no own functions: 586,235
+generation 1: 404,415
+generation 2: 404,415
+generation 3: 404,415
+random helpers: 781,570
+no own functions, 5 times the budget: 2,636,132
+practice in all three generations: 209,622
+practice functions added in generation 1, 2, 3: 206 0 0
+
+work diary: 5 rounds, 2026-12-31T12:41:11+00:00 to 2026-12-31T12:42:21+00:00, 41 of 60 functions correct as recorded, 4 of them use CAIN's own earlier functions (not tested again here)
