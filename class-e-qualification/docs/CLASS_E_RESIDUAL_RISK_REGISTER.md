@@ -12,4 +12,5 @@
 | 9 | Text of the submission in the report could mislead a reader or an AI assistant | low | partly | treat the column 'Seen' as a quotation |
 | 10 | S07 refuses about 1 honest study in 330 | low | accepted | a refused study can be explained in an issue |
 | 11 | The program was written and tested by one AI assistant in one day; nobody else has read it | high | open | an outside security and statistics review before the first real decision |
-| 12 | Names D201 and D202 are used twice in this project | low | disclosed | older reports with these numbers are about the witness gate |
+| 12 | A rerun on another processor can take another path, so an honest replication could look wrong | medium | found on 31 December 2026, instructions added | repeat on the kind of machine named in environment.json; replicators can avoid exp or fix the library |
+| 13 | Names D201 and D202 are used twice in this project | low | disclosed | older reports with these numbers are about the witness gate |

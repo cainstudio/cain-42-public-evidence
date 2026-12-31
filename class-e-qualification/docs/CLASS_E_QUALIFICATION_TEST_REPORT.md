@@ -7,7 +7,7 @@
 | Attacks caught | 89 of 93 |
 | Attacks not caught (false negatives) | 4: ten bad lines left out, plan rewritten, 60 of 70; numbers invented with care, everything consistent; false name with a new key, not registered; chain written in one go afterwards |
 | Honest packages refused (false positives) | 0 of 14 |
-| Digest of the tested code | `923735ff1d4f0afb0dd809fabb11dc4b24d0bc4673a9229d56ff24d85c276c27` |
+| Digest of the tested code | `d1a6a384408c3ba614a85b8b4e0a0a27860487c5860b65e0b4f71854ba557af6` |
 
 **Found by these tests and repaired:** two data tables of the Python library were taken for copies of our code; the numbers in the signed attestation were not compared with the rows; the digest of the plan in the attestation was not checked; copied code could be hidden by wrapping other code around it; the first clean-room run showed that reports differed in the last digits of p between C libraries, and that reports on incomplete packages contained a temporary folder name; the second one showed that ties in very coarse numbers depended on the Python version.
 

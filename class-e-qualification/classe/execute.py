@@ -15,4 +15,5 @@ def run(command, workdir, sid, authorize, cpu=7200, memory=4 * 2 ** 30, size=2 *
 def compare(submitted, rerun):
     """Every row of the rerun must be in the submission with the same value. Few lines are enough, an empty rerun is not."""
     a, b = rows(Path(submitted))[0], rows(Path(rerun))[0]; off = [k for k in b if k not in a or abs(a[k] - b[k]) > TOL_RERUN]
-    return dict(result="INCOMPLETE" if len(b) < 40 else "FAIL" if off else "PASS", rows=len(b), lines=len({k[0] for k in b}), different=[list(k) for k in off[:10]])
+    return dict(result="INCOMPLETE" if len(b) < 40 else "FAIL" if off else "PASS", rows=len(b), lines=len({k[0] for k in b}), different=[list(k) for k in off[:10]],
+                note="Another processor or mathematical library can change the last digit and with it the path of a search. Before calling this a failure, repeat it on the kind of machine named in environment.json." if off else "")
