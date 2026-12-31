@@ -104,10 +104,12 @@ Results: {', '.join(RESULTS)}. A check that stops with an error is INCOMPLETE (`
 | Limit | Value | Why |
 |---|---|---|
 | reported against recalculated mean and median | {TOL_REPORTED} points | three decimals plus rounding |
-| rerun of the same program | {TOL_RERUN} points | the same program and seed must give the same numbers |
+| rerun of the same program | {TOL_RERUN} points | the same program, seed **and kind of machine** must give the same numbers, see below |
 | decimals in the raw rows | {DECIMALS} | needed for R06 |
 
 **R06, whole bins.** Waste comes from counting bins. The four arms of a cycle are scored on the same instances, so one whole number, the lower bound, must turn all four values into whole numbers of bins. It is searched within {WINDOW} around {', '.join(f'{v} ({k})' for k, v in LOW.items())}. All 1,200 groups of our two real data sets pass; of 300 random groups none did. It finds numbers that were changed by hand. It does not find numbers invented with this rule in mind.
+
+**A rerun on another kind of machine can differ without anybody doing anything wrong.** We saw it with our own study: see [PLATFORM_NOTES.md](../PLATFORM_NOTES.md). The limit stays as it is. If `compare` finds differences, the verifier repeats the lines on the kind of machine named in `environment.json`; only a difference there counts as FAIL. If no such machine is available, R10 is NOT_VERIFIABLE, not FAIL.
 
 **Whether the program really does what the specification says** is seen only by a reviewer who runs it again (R10): `qualify.py execute` starts it on explicit permission, with limits, never as root; `qualify.py compare` compares the rows.
 
@@ -229,6 +231,7 @@ risks = [("CAIN controls the code, the frozen limits and the trust store, and co
  ("Text of the submission in the report could mislead a reader or an AI assistant", "low", "partly", "treat the column 'Seen' as a quotation"),
  ("S07 refuses about 1 honest study in 330", "low", "accepted", "a refused study can be explained in an issue"),
  ("The program was written and tested by one AI assistant in one day; nobody else has read it", "high", "open", "an outside security and statistics review before the first real decision"),
+ ("A rerun on another processor can take another path, so an honest replication could look wrong", "medium", "found on 31 December 2026, instructions added", "repeat on the kind of machine named in environment.json; replicators can avoid exp or fix the library"),
  ("Names D201 and D202 are used twice in this project", "low", "disclosed", "older reports with these numbers are about the witness gate")]
 D["CLASS_E_RESIDUAL_RISK_REGISTER"] = "# Remaining risks\n| No. | Risk | Weight | State | What would help |\n|---|---|---|---|---|\n" + "".join(f"| {i} | {' | '.join(r)} |\n" for i, r in enumerate(risks, 1))
 D["CLASS_E_QUALIFICATION_TEST_REPORT"] = f"""# Test report

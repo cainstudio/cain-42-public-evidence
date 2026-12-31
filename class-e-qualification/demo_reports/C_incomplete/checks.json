@@ -670,9 +670,9 @@
    "settled_by": "qualification_adjudicator"
   }
  ],
- "code_sha256": "923735ff1d4f0afb0dd809fabb11dc4b24d0bc4673a9229d56ff24d85c276c27",
+ "code_sha256": "d1a6a384408c3ba614a85b8b4e0a0a27860487c5860b65e0b4f71854ba557af6",
  "errors": [],
- "registry_sha256": "54914026ac0ef4b2c8d9aeda2a375a7183c5b8decb8abd1a46ba322ff29899e1",
+ "registry_sha256": "f50eeee405dfdbf90189da949a471a23bd69663933c40616f0af08005cd511f2",
  "standard": "class-e-qualification/1",
  "submission_id": "CE-3861ca11601a2aeb5e17e695a29b638f"
 }

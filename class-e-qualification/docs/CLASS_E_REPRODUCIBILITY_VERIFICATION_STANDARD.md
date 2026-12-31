@@ -7,10 +7,12 @@ Results: PASS, FAIL, INCOMPLETE, NOT_APPLICABLE, NOT_VERIFIABLE. A check that st
 | Limit | Value | Why |
 |---|---|---|
 | reported against recalculated mean and median | 0.0015 points | three decimals plus rounding |
-| rerun of the same program | 1e-06 points | the same program and seed must give the same numbers |
+| rerun of the same program | 1e-06 points | the same program, seed **and kind of machine** must give the same numbers, see below |
 | decimals in the raw rows | 6 | needed for R06 |
 
 **R06, whole bins.** Waste comes from counting bins. The four arms of a cycle are scored on the same instances, so one whole number, the lower bound, must turn all four values into whole numbers of bins. It is searched within 400 around 15870 (home), 16010 (foreign_1), 16510 (foreign_2). All 1,200 groups of our two real data sets pass; of 300 random groups none did. It finds numbers that were changed by hand. It does not find numbers invented with this rule in mind.
+
+**A rerun on another kind of machine can differ without anybody doing anything wrong.** We saw it with our own study: see [PLATFORM_NOTES.md](../PLATFORM_NOTES.md). The limit stays as it is. If `compare` finds differences, the verifier repeats the lines on the kind of machine named in `environment.json`; only a difference there counts as FAIL. If no such machine is available, R10 is NOT_VERIFIABLE, not FAIL.
 
 **Whether the program really does what the specification says** is seen only by a reviewer who runs it again (R10): `qualify.py execute` starts it on explicit permission, with limits, never as root; `qualify.py compare` compares the rows.
 

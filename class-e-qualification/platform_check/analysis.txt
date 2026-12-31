@@ -1,0 +1,5 @@
+F1 verified programs against no feedback: mean +1.089 [+0.969, +1.206], median +1.083, 59:1, Holm p=9.02e-11 YES
+F2 verified programs against the same memory with results ignored: mean +0.733 [+0.577, +0.884], median +0.762, 55:5, Holm p=3.59e-09 YES
+F3 the advantage grows (cycles 6-8 against 2-4): mean +0.336 [+0.124, +0.553], median +0.400, 38:22, Holm p=0.0121 YES
+F4 learned strategy against no feedback: mean -0.107 [-0.222, +0.009], median -0.116, 21:39, Holm p=0.0933 NOT SHOWN
+F5 verified programs in foreign worlds against no feedback: mean +0.586 [+0.468, +0.707], median +0.473, 53:7, Holm p=1.18e-09 YES

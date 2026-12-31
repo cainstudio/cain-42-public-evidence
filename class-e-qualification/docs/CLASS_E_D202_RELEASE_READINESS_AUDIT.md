@@ -10,7 +10,7 @@
 | G | demonstration runs | yes | `demo.py` |
 | H | works offline in a clean place | yes | below |
 | I | kit unchanged | yes | `D201_BASELINE.txt` |
-| J | boundaries and risks documented | yes | threat model, 12 risks |
+| J | boundaries and risks documented | yes | threat model, 13 risks |
 | K | all documents present | yes | 15 |
 | L | manifest written and checked | yes | `SHA256SUMS`, checked with sha256sum |
 | M | no hidden critical defects | yes, as far as we know | 0 skipped tests; open risks are listed |
