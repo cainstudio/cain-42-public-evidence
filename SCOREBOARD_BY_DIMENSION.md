@@ -11,7 +11,7 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 | Second-order improvement | **ONE STEP in a small world, internal; it did not carry over** | 4 supported, 17 not shown, 2 contradicted, 2 described, 1 invalid test |
 | Higher-order improvement | **NOT ESTABLISHED** | none |
 | Handing knowledge on | **SUPPORTED on related tasks** | 5 supported, 1 not shown |
-| Transfer to unseen tasks | **MIXED** | 8 supported, 7 not shown, 5 contradicted, 2 described |
+| Transfer to unseen tasks | **MIXED** | 10 supported, 7 not shown, 5 contradicted, 3 described |
 | Several engines together | **NOT MEASURED** | 1 supported, 1 not shown |
 | Research efficiency | **SMALL GAINS** | 3 supported, 1 contradicted |
 | Finding its own mistakes | **PARTLY** | 1 supported, 2 contradicted |
@@ -120,6 +120,9 @@ Built from the evidence registry; newest package 2026-12-31. Built by [a program
 
 | Question | Outcome | Result | Size | Package |
 |---|---|---|---|---|
+| Does a solver tuned on one kind of problem help on an unlike one? | **described**, exploratory | below the start rule in 10 of 12 pairs; best pair +0.269 | 12 pairs, 8 rounds | [open](transfer-and-causes-2026-12-31) |
+| Do two foreign solvers combined beat one? | **supported**, exploratory | +0.0365 (+0.0234 to +0.0497), 13 of 13 rounds | 13 rounds | [open](transfer-and-causes-2026-12-31) |
+| Does trusting a lookalike cause do harm? | **supported**, exploratory | 42.8 percent right against 61.2 with nothing carried over, 20 samples | 2,000 worlds | [open](transfer-and-causes-2026-12-31) |
 | Does the last improver beat the first on two new kinds of problems, with the same knowledge? | **not shown**, exploratory | -0.0002 (-0.0038 to +0.0033) | 10 lineages | [open](improver-of-improvers-pilot-2026-12-31) |
 | Do counterexamples of other tasks help more than other random inputs? | **supported** | +2.31 (+1.34 to +3.28); not better than textbook corner values | 240 tasks | [open](tests-or-proof-as-gate-2026-12-30) |
 | Does a mixture learned on older data sets beat simple mixtures on new real records? | **described** | +1.1% error (-2.0 to +4.2) against the best simple mixture; -3.7% (-5.0 to -2.3) against learning from one data set | 13 sources, 22 records | [open](new-real-records-2026-12-30) |
@@ -215,7 +218,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | Category | supported | not shown | contradicted | described | invalid test |
 |---|---|---|---|---|---|
 | audit | 0 | 0 | 0 | 1 | 0 |
-| benchmark | 27 | 13 | 3 | 6 | 0 |
+| benchmark | 27 | 13 | 3 | 7 | 0 |
 | census | 0 | 0 | 0 | 1 | 0 |
 | closed_loop | 14 | 3 | 0 | 2 | 0 |
 | evolution | 17 | 15 | 6 | 1 | 0 |
@@ -224,7 +227,7 @@ So that nobody has to trust our choice of rows. [The registry](REGISTRY.md) list
 | governance | 3 | 0 | 0 | 0 | 0 |
 | negative | 1 | 28 | 13 | 2 | 1 |
 | second_order | 4 | 17 | 2 | 2 | 1 |
-| transfer | 7 | 7 | 5 | 2 | 0 |
-| verification | 13 | 2 | 4 | 8 | 0 |
+| transfer | 9 | 7 | 5 | 3 | 0 |
+| verification | 13 | 2 | 4 | 9 | 0 |
 
 Numbers in square brackets are intervals from the linked package, where the unit is explained.

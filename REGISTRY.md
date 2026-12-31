@@ -4,6 +4,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Package | Date | Kind | Status | Result |
 |---|---|---|---|---|
+| [What carries over to a new problem, and when old assumptions break: first measurements](transfer-and-causes-2026-12-31) | 2026-12-31 | transfer, exploratory | LOCALLY TESTED | Carrying a solver over to an unlike problem mostly hurt (10 of 12 pairs). Simple rules and a fair textbook learner leave little room. Broken assumptions raised the error from 0.016 to 0.137 and 0.161 and were often not noticed. No self-improving system was run. |
 | [Five generations of an improver that improves itself: pilot](improver-of-improvers-pilot-2026-12-31) | 2026-12-31 | second order, exploratory | LOCALLY TESTED | Knowledge of five generations beat that of the first by +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages. A better improver after generation 1 is not shown: +0.0035 (-0.0020 to +0.0090), new kinds of problems -0.0002 (-0.0038 to +0.0033). Pilot, internal. |
 | [Which parts of our research earned their place?](which-parts-earned-their-place-2026-12-30) | 2026-12-30 | census, exploratory | REPRODUCIBLE | 6 earned their place, 9 are mixed, 10 did not. A judgement from 90 finished tests, made with the outcomes known. |
 | [When does agreement mislead?](when-agreement-misleads-2026-12-30) | 2026-12-30 | verification, exploratory | REPRODUCIBLE | Four of seven agreeing were right in 83 to 86% of cases without copies and in 29 to 49% with copies. Our method of counting common errors heard a right minority less often than the best usual method. Made-up worlds, exploratory. |
@@ -83,6 +84,11 @@ Written by `check_evidence.py` after every package passed. One line per package;
 
 | Question | Kind | Outcome | Result | Raw data |
 |---|---|---|---|---|
+| Does a solver tuned on one kind of problem help on an unlike one? | transfer, exploratory | **DESCRIPTIVE** | below the start rule in 10 of 12 pairs; best pair +0.269 | [transfer.txt](transfer-and-causes-2026-12-31/transfer.txt) |
+| Do two foreign solvers combined beat one? | transfer, exploratory | **SUPPORTED** | +0.0365 (+0.0234 to +0.0497), 13 of 13 rounds | [combinations.txt](transfer-and-causes-2026-12-31/combinations.txt) |
+| Does trusting a lookalike cause do harm? | transfer, exploratory | **SUPPORTED** | 42.8 percent right against 61.2 with nothing carried over, 20 samples | [same-cause-or-lookalike.txt](transfer-and-causes-2026-12-31/same-cause-or-lookalike.txt) |
+| How much room does a fair textbook learner leave when rules are hidden? | benchmark, exploratory | **DESCRIPTIVE** | error 0.0242 against 0.0152 for the limit; 0.0089 left | [hidden-rules-fine.txt](transfer-and-causes-2026-12-31/hidden-rules-fine.txt) |
+| Does a simple monitor notice broken assumptions? | verification, exploratory | **DESCRIPTIVE** | 30 and 65 percent after 20 samples, 48 and 88 percent after 40, at 5 percent false alarms | [broken-assumptions.txt](transfer-and-causes-2026-12-31/broken-assumptions.txt) |
 | Is the knowledge of five generations worth more than that of the first? | generations, exploratory | **SUPPORTED** | +0.0063 (+0.0042 to +0.0083), 10 of 10 lineages | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Does the improver of the last generation beat that of the first, with the same knowledge? | second order, exploratory | **NOT SHOWN** | +0.0035 (-0.0020 to +0.0090) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
 | Does the last improver beat the first on two new kinds of problems, with the same knowledge? | transfer, exploratory | **NOT SHOWN** | -0.0002 (-0.0038 to +0.0033) | [scores.csv](improver-of-improvers-pilot-2026-12-31/scores.csv) |
@@ -395,15 +401,15 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 39 |
-| DESCRIPTIVE | 27 |
+| DESCRIPTIVE | 30 |
 | INVALID | 2 |
 | NOT SHOWN | 107 |
-| SUPPORTED | 133 |
+| SUPPORTED | 135 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 49 |
+| benchmark | 50 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -412,12 +418,12 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 3 |
 | negative | 45 |
 | second order | 26 |
-| transfer | 21 |
-| verification | 27 |
+| transfer | 24 |
+| verification | 28 |
 
 | Status | Packages |
 |---|---|
-| LOCALLY_TESTED | 4 |
+| LOCALLY_TESTED | 5 |
 | PARTIAL | 4 |
 | REPRODUCIBLE | 66 |
 
@@ -433,7 +439,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | governance | 2 |
 | negative | 20 |
 | second_order | 7 |
-| transfer | 1 |
+| transfer | 2 |
 | verification | 11 |
 
 Outside replications: **0**

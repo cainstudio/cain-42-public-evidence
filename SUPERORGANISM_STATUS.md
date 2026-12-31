@@ -57,6 +57,9 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 
 ## Failed and negative results
 
+- Carrying a solver over to an unlike problem mostly hurt. ([transfer-and-causes-2026-12-31](transfer-and-causes-2026-12-31))
+- Trying each option briefly is nearly as good as knowing the best one. ([transfer-and-causes-2026-12-31](transfer-and-causes-2026-12-31))
+- Most of the apparent room above a textbook learner came from our own coarse grid. ([transfer-and-causes-2026-12-31](transfer-and-causes-2026-12-31))
 - The improver was not shown to get better at improving after generation 1. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
 - No gain on new kinds of problems was shown. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))
 - Changes chosen from experience were not shown better than blind ones when each system used its own knowledge. ([improver-of-improvers-pilot-2026-12-31](improver-of-improvers-pilot-2026-12-31))

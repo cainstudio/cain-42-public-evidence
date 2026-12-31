@@ -1,0 +1,109 @@
+{
+ "id": "transfer-and-causes-2026-12-31",
+ "initiative": "Directive 229 (generalisation and transfer), first measurements",
+ "title": "What carries over to a new problem, and when old assumptions break: first measurements",
+ "category": "transfer",
+ "date": "2026-12-31",
+ "status": "LOCALLY_TESTED",
+ "exploratory": true,
+ "source_revision": null,
+ "question": "What would a self-improving system have to beat when it carries knowledge over to new problems?",
+ "result": "Carrying a solver over to an unlike problem mostly hurt (10 of 12 pairs). Simple rules and a fair textbook learner leave little room. Broken assumptions raised the error from 0.016 to 0.137 and 0.161 and were often not noticed. No self-improving system was run.",
+ "raw_results": [
+  "transfer.txt",
+  "combinations.txt",
+  "same-cause-or-lookalike.txt",
+  "hidden-rules-40.txt",
+  "hidden-rules-120.txt",
+  "hidden-rules-fine.txt",
+  "broken-assumptions.txt"
+ ],
+ "reproduce": [
+  "python3 -I check.py"
+ ],
+ "claims": [
+  {
+   "claim": "transfer mostly hurts",
+   "file": "check.txt",
+   "contains": "below the start rule: 10 of 12"
+  },
+  {
+   "claim": "combining two beats one",
+   "file": "check.txt",
+   "contains": "two foreign solvers combined against one: +0.0365 (+0.0234 to +0.0497)"
+  },
+  {
+   "claim": "little room above the fine-grained textbook learner",
+   "file": "check.txt",
+   "contains": "room left above 'learns the rules, fine-grained': 0.0089"
+  },
+  {
+   "claim": "hidden common cause often unnoticed",
+   "file": "check.txt",
+   "contains": "hidden common cause: error 0.1374 (0.0009), noticed after 20 samples 30%, after 40 48%"
+  }
+ ],
+ "negative_findings": [
+  "Carrying a solver over to an unlike problem mostly hurt.",
+  "Trying each option briefly is nearly as good as knowing the best one.",
+  "Most of the apparent room above a textbook learner came from our own coarse grid."
+ ],
+ "limitations": [
+  "Exploratory, no plan fixed beforehand.",
+  "Small made-up worlds.",
+  "No self-improving system was run; this is no evidence of recursive self-improvement.",
+  "Nobody outside has repeated it."
+ ],
+ "related": [
+  "improver-of-improvers-pilot-2026-12-31",
+  "textbook-is-enough-2026-12-29"
+ ],
+ "outside_checks": [],
+ "experiments": [
+  {
+   "id": "transfer-unlike-families",
+   "category": "transfer",
+   "question": "Does a solver tuned on one kind of problem help on an unlike one?",
+   "outcome": "DESCRIPTIVE",
+   "result": "below the start rule in 10 of 12 pairs; best pair +0.269",
+   "file": "transfer.txt",
+   "exploratory": true
+  },
+  {
+   "id": "combine-two-foreign-solvers",
+   "category": "transfer",
+   "question": "Do two foreign solvers combined beat one?",
+   "outcome": "SUPPORTED",
+   "result": "+0.0365 (+0.0234 to +0.0497), 13 of 13 rounds",
+   "file": "combinations.txt",
+   "exploratory": true
+  },
+  {
+   "id": "lookalike-carried-over",
+   "category": "transfer",
+   "question": "Does trusting a lookalike cause do harm?",
+   "outcome": "SUPPORTED",
+   "result": "42.8 percent right against 61.2 with nothing carried over, 20 samples",
+   "file": "same-cause-or-lookalike.txt",
+   "exploratory": true
+  },
+  {
+   "id": "room-above-textbook-learner",
+   "category": "benchmark",
+   "question": "How much room does a fair textbook learner leave when rules are hidden?",
+   "outcome": "DESCRIPTIVE",
+   "result": "error 0.0242 against 0.0152 for the limit; 0.0089 left",
+   "file": "hidden-rules-fine.txt",
+   "exploratory": true
+  },
+  {
+   "id": "noticing-broken-assumptions",
+   "category": "verification",
+   "question": "Does a simple monitor notice broken assumptions?",
+   "outcome": "DESCRIPTIVE",
+   "result": "30 and 65 percent after 20 samples, 48 and 88 percent after 40, at 5 percent false alarms",
+   "file": "broken-assumptions.txt",
+   "exploratory": true
+  }
+ ]
+}
