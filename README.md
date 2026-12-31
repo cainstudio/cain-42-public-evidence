@@ -8,8 +8,8 @@
 >
 > These are signed checks, not independent scientific replications (Class E), which remain open.
 
-**FIRME AI Corporation. CAIN-42: governed AI research and experimental recursive self-improvement system.**
-*Building the governance infrastructure for recursive self-improvement.*
+**FIRME AI Corporation. CAIN-42: governed autonomous learning, research, and engineering system.** This is what we are building; [what is shown so far](IDENTITY.md).
+*RSI-X is its research engine for recursive self-improvement.*
 
 **Our goal: to lead recursive self-improvement in 2027, and to prove it in the open. Equal compute, fresh tasks, every failure published.** This is a goal, not a result; the status below says what is shown so far.
 
@@ -21,6 +21,7 @@ This repository holds results that anyone can check, failures included. The engi
 ## Start here
 | You want to know | Page |
 |---|---|
+| **What is CAIN-42, and which of its abilities are shown?** | **[Identity](IDENTITY.md)** |
 | Where does the research stand, failures and open audit findings included? | **[Status](SUPERORGANISM_STATUS.md)** |
 | **Does it get better at getting better? Wins and losses** | **[Second-order evidence](SECOND_ORDER.md)** |
 | Third order: what it means and where we stand | [Third order](THIRD_ORDER.md) |
@@ -29,6 +30,15 @@ This repository holds results that anyone can check, failures included. The engi
 | Which of our 795 public repositories holds what? | **[Repository map](FIRME_AI_REPOSITORY_MAP.md)** |
 
 These pages are written by [a program](status/build.py) from data files, and [an automatic check](.github/workflows/evidence.yml) refuses a claim without a test or a dead link.
+
+## The CAIN-42 identity transition: December 31, 2026
+**CAIN-42 began as a platform for recursive self-improvement. From today we build it as a governed autonomous learning, research, and engineering system.** This names the direction. It is not a claim that the system is finished or that AGI has been reached. [Evidence and gaps for each area](IDENTITY.md).
+- **Learner:** its stored knowledge beat having none in 60 of 60 lineages. It cannot yet learn a subject from text.
+- **Researcher:** it tests its own ideas on new data, with fewer false findings than plain reporting but more than one strict search.
+- **Engineer:** it writes small Python functions, helped by its own earlier code. Whole products are not shown.
+- **Problem solver:** in simulation its missions survive crashes without doing anything irreversible twice. Real long projects are not tested.
+- **Recursive improver:** one step of a better way of improving is shown, five in a row are not.
+- **Still missing:** one joined system. Today these are separate programs, tested one by one.
 
 ## CAIN-42 beat a human-designed improvement procedure
 **CAIN-42 solved 97.9% of the problems and the human-designed procedure 82.9%, with 32.7% less computing. It was better in 30 of 30 runs:** +0.1500 (95% interval 0.1307 to 0.1693). [Raw runs and checking program](human-design-beaten-2026-12-11), 11 December 2026.
@@ -39,7 +49,7 @@ These pages are written by [a program](status/build.py) from data files, and [an
 ## New on 31 December 2026: CAIN-42 writes its own code
 **CAIN-42 writes working Python functions from eight examples each, without a language model, and the functions it wrote earlier help it write more.** With them it solved 21.6 of 34 new tasks, without them 15.2: +6.38 (95% interval 5.04 to 7.71), better in 8 of 8 repeats. Even five times the budget without them did not catch up. [All its code, results and checking program](cain-writes-code-2026-12-31).
 - **Among them is Kadane's algorithm,** a known method from algorithms courses for the largest sum of neighbouring numbers: `max(list(accumulate(xs, lambda b, v: max(v, (b + v)))))`. CAIN-42 found it in all 8 repeats.
-- **It keeps working:** since the exam it gets new practice tasks round after round. [Its diary so far](cain-writes-code-2026-12-31/work-diary.jsonl).
+- **Random daily practice did not help:** after the exam it worked through 87 rounds of new practice tasks and wrote 419 of 1,037 functions correctly. By its own trials none of them ended up as a lasting help for new code, so we stopped on 31 December; repairing real library code comes next. [Diary of the first rounds](cain-writes-code-2026-12-31/work-diary.jsonl).
 - **Read this with it:** the whole gain came in the first generation; the second and third added nothing. Seven of 12 harder tasks were never solved. An AI model, Claude, built the writing program and chose the practice tasks as useful steps. These are short list functions, and nobody compared CAIN-42 with people. Exploratory, internal.
 
 ## New on 31 December 2026: does an improver get better at improving? The planned test
