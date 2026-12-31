@@ -1,0 +1,70 @@
+{
+ "fit": {
+  "0": {
+   "never move": 1.0,
+   "small fixed step": 0.3967,
+   "grow or shrink the step": 0.3683,
+   "decreasing step": 0.3616,
+   "Cauchy step": 0.4336,
+   "the true parameters": 0.1936
+  },
+  "1": {
+   "never move": 1.0,
+   "small fixed step": 0.5932,
+   "grow or shrink the step": 0.595,
+   "decreasing step": 0.6042,
+   "Cauchy step": 0.6258,
+   "the true parameters": 0.4615
+  },
+  "2": {
+   "never move": 1.0,
+   "small fixed step": 0.354,
+   "grow or shrink the step": 0.3306,
+   "decreasing step": 0.3341,
+   "Cauchy step": 0.3909,
+   "the true parameters": 0.1289
+  },
+  "3": {
+   "never move": 1.0,
+   "small fixed step": 0.7244,
+   "grow or shrink the step": 0.7114,
+   "decreasing step": 0.7212,
+   "Cauchy step": 0.7184,
+   "the true parameters": 0.5899
+  }
+ },
+ "network": {
+  "0": {
+   "no information": 0.8568,
+   "correlation": 0.8461,
+   "partial correlation": 0.8599,
+   "correlation minus strongest other": 0.8535,
+   "partial minus half the strongest other": 0.8432,
+   "the true network": 0.0
+  },
+  "1": {
+   "no information": 0.8353,
+   "correlation": 0.9199,
+   "partial correlation": 0.9296,
+   "correlation minus strongest other": 0.9153,
+   "partial minus half the strongest other": 0.9209,
+   "the true network": 0.0
+  },
+  "2": {
+   "no information": 0.8577,
+   "correlation": 0.8737,
+   "partial correlation": 0.8742,
+   "correlation minus strongest other": 0.8615,
+   "partial minus half the strongest other": 0.8711,
+   "the true network": 0.0
+  },
+  "3": {
+   "no information": 0.8601,
+   "correlation": 0.753,
+   "partial correlation": 0.7676,
+   "correlation minus strongest other": 0.7579,
+   "partial minus half the strongest other": 0.7674,
+   "the true network": 0.0
+  }
+ }
+}

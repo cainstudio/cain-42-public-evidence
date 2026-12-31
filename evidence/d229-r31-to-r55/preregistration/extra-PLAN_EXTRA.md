@@ -1,0 +1,3 @@
+# Extra test on three families written after the engine was frozen and before any chain had started
+model_choice (R38: competing models, true process hidden, held-out error), intervene (R40: which intervention finds the hidden causal graph), sources (R40: contradictory, outdated and copied sources, abstaining allowed).
+Written by the author of the engine, so weaker evidence than the sealed suite. Same program, same arms, 6 chains, 12 discoveries per family: `python3 -B exam.py run runs/exam-extra extra/cainx 8000000 hidden runs/main 2 12`. Secondary: it cannot change the verdict of the primary test.

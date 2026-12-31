@@ -1,0 +1,8 @@
+# D229-R47 (decisions, games, mechanism design): two more unseen problem families
+Written by Claude on 31 December 2026, after the engine was frozen and while the first main chains were running; no chain has seen these families and no chain result had been looked at.
+- `auction` (mechanism design): the search designs the score rule of a one-object auction. The simulator charges the lowest winning value, so truth-telling is best by construction; the search does NOT prove or discover truthfulness. The optimum in expected revenue is known (Myerson, 1981), so u above 1 can only be luck of the instances.
+- `repeated_game` (strategy): cooperate or defect against a mix of six kinds of unknown players, with errors. Rivals: tit for tat, generous tit for tat, win stay lose shift, always defect, always cooperate. Fixed opponents: no equilibrium is claimed.
+Checks: `check_auction.c`: lying never paid in 60,000 tries; none of 60 random rules above the optimum.
+History: in a trial the search found a hole in the first auction version (a tie made the winner pay its full bid, so constant scores beat the optimum). Closed before this freeze. Six trial searches were seen with G0 plus DEDUP and NORM.
+Test: same arms as the main exam, 6 chains, 12 searches per family: `exam.py run runs/exam-games extra2/cainy 9000000 hidden runs/main 2 12`. Main figure: G5 minus G0. Secondary evidence: families written by the author of the engine; it cannot change the verdict of the primary test.
+Already covered elsewhere, not counted again: project, commit, changing, experiment (R35); team study (R41); cache and graph (allocation). NOT RUN: equilibrium computation, Pareto fronts, linear and integer programming. BLOCKED: turning text into formal problems (no language model).

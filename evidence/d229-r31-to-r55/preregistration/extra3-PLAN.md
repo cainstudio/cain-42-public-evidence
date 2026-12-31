@@ -1,0 +1,9 @@
+# D229-R49 (robotics): three simulated robot tasks as unseen problem families
+Simulation only; no hardware, no claim about real robots. Written by Claude on 31 December 2026 after the engine was frozen, while the first main chains were running; no chain has seen these families and no chain result had been looked at.
+- `balance` (control): pole on a cart with unknown masses and length, pushes, sensor noise. Rivals: full force against the fall, PD, LQR for the average cart; outside the slot: LQR that knows the cart.
+- `navigate`: unknown map seen 3 cells far, moving obstacles, slipping wheels, replanning at every new wall. Path search is given to the robot (feature path_left); the rule decides the step. Rivals: shortest known path, with and without distance to moving obstacles; outside: knows the map.
+- `handle`: objects lying on each other, some wanted, grasps can fail. Rivals: nearest useful, wanted below per expected time and others.
+Checks in check_robots.c, all passed: energy, linear theory, LQR optimal among changed gains, exact shortest paths, exact optimum of small handling tasks never beaten.
+Seen before the freeze: the table of rivals on 300 instances and one trial search per task with G0 plus DEDUP and NORM. That search failed at `balance` (loss 0.58 against 0.011 for LQR). Nothing was changed because of it.
+Test: same arms as the main exam, 6 chains, 12 searches per family: `exam.py run runs/exam-robots extra3/cainz 10000000 hidden runs/main 2 12`. Main figure G5 minus G0. Secondary evidence, own families; it cannot change the verdict of the primary test.
+NOT RUN: model predictive control, reinforcement learning, map building with uncertain position, one robot doing all three tasks, a separate five-generation chain on robots. Stability is observed, not proven.
