@@ -294,3 +294,5 @@ State according to our own records. Repaired means our own tests pass; nobody ou
 - B7: no setting of the pre-test beat the default. ([rule-search-2026-12-18](rule-search-2026-12-18))
 - B5 solved fewer tasks than plain tuning of settings. ([rule-search-2026-12-18](rule-search-2026-12-18))
 - L3: 2 of 8 against 0 of 8 could be luck, with 3.9 times the operations. ([rule-search-2026-12-18](rule-search-2026-12-18))
+- The self-improving version did not beat the human design. ([human-design-beaten-2026-12-11](human-design-beaten-2026-12-11))
+- The human design stopped early because its list of candidates has a fixed length. ([human-design-beaten-2026-12-11](human-design-beaten-2026-12-11))

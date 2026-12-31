@@ -79,6 +79,7 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | [The stricter adoption rule](adoption-rule) | 2026-12-26 | governance | LOCALLY TESTED | Worse champions fell from 54.3% to 3.0% in simulation; that number cannot be checked here. |
 | [External AI audit, Scan 13](audit-scan-13) | 2026-12-25 | audit | PARTIAL | QUALIFIED on every certificate; one recursion result was not confirmed. |
 | [Can the improver find a better way of producing candidates?](rule-search-2026-12-18) | 2026-12-18 | second order, exploratory | LOCALLY TESTED | Narrow gains: the removed rule was found again in 8 of 8 seeds; no better pre-test was found; the improver of the improver chose the better exam in 2 of 8 seeds. |
+| [CAIN-42 beat a human-designed improvement procedure](human-design-beaten-2026-12-11) | 2026-12-11 | benchmark, exploratory | LOCALLY TESTED | Yes: 97.9% against 82.9% solved, +0.1500 (+0.1307 to +0.1693), better in 30 of 30 runs, with 32.7% fewer operations. Our own problems, whose 40 types were known during development. The self-improving version did not beat the human design. |
 
 ## Experiments and checks
 
@@ -397,19 +398,22 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | Is changing the rules better than tuning settings? | second order, exploratory | **NOT SHOWN** | 0.446 against 0.482 of held-out tasks | [B5_RESULTS.json](rule-search-2026-12-18/B5_RESULTS.json) |
 | Does trying missing rules first find the removed rule? | second order, exploratory | **SUPPORTED** | 8 of 8 seeds; 0.571 against 0.429 for tuning | [B6_RESULTS.json](rule-search-2026-12-18/B6_RESULTS.json) |
 | Is another pre-test better than the default? | second order, exploratory | **NOT SHOWN** | seven settings, none better, one dearer | [B7_RESULTS.json](rule-search-2026-12-18/B7_RESULTS.json) |
+| Does CAIN-42 Stream V2 solve more than a human-designed improvement procedure? | benchmark, exploratory | **SUPPORTED** | +0.1500 (+0.1307 to +0.1693), 32.7% fewer operations | [runs.csv](human-design-beaten-2026-12-11/runs.csv) |
+| Does the self-improving version beat the human-designed procedure? | second order, exploratory | **NOT SHOWN** | -0.0217 (-0.0676 to +0.0242), about twice the operations | [self-improving-runs.csv](human-design-beaten-2026-12-11/self-improving-runs.csv) |
+| Do self-made building blocks raise the share solved by Stream V2? | benchmark, exploratory | **SUPPORTED** | +0.0967 (+0.0852 to +0.1082) | [runs.csv](human-design-beaten-2026-12-11/runs.csv) |
 
 | Outcome | Experiments |
 |---|---|
 | CONTRADICTED | 39 |
 | DESCRIPTIVE | 30 |
 | INVALID | 2 |
-| NOT SHOWN | 107 |
-| SUPPORTED | 135 |
+| NOT SHOWN | 108 |
+| SUPPORTED | 137 |
 
 | Kind | Experiments |
 |---|---|
 | audit | 1 |
-| benchmark | 50 |
+| benchmark | 52 |
 | census | 1 |
 | closed loop | 19 |
 | evolution | 39 |
@@ -417,20 +421,20 @@ Written by `check_evidence.py` after every package passed. One line per package;
 | generations | 14 |
 | governance | 3 |
 | negative | 45 |
-| second order | 26 |
+| second order | 27 |
 | transfer | 24 |
 | verification | 28 |
 
 | Status | Packages |
 |---|---|
-| LOCALLY_TESTED | 5 |
+| LOCALLY_TESTED | 6 |
 | PARTIAL | 4 |
 | REPRODUCIBLE | 66 |
 
 | Kind | Packages |
 |---|---|
 | audit | 1 |
-| benchmark | 13 |
+| benchmark | 14 |
 | census | 1 |
 | closed_loop | 3 |
 | evolution | 4 |
