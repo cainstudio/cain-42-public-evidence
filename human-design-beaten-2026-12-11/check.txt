@@ -23,3 +23,11 @@ improver with a fixed way of improving: 0.7733 solved, 40674 operations
 human design: 0.8150 solved, 22385 operations
 self-improving version against the human design, solved: -0.0217 (95% interval -0.0676 to +0.0242), better in 9, worse in 10 of 20 runs
 self-improving version against the fixed way of improving, solved: +0.0200 (95% interval -0.0248 to +0.0648), better in 7, worse in 7 of 20 runs
+
+repeat of 31 December 2026 with the same engine
+runs with the December examples that gave exactly the December result: 60 of 60
+new examples, CAIN-42 Stream V2: 0.9667, 0.9167, 15747
+new examples, human design: 0.8200, 0.7300, 22574
+new examples, solved: +0.1467 (95% interval +0.1274 to +0.1659), better in 30, worse in 0 of 30 runs
+new examples, unfamiliar kind: +0.1867 (95% interval +0.1431 to +0.2302), better in 27, worse in 0 of 30 runs
+new examples, operations as a share of the human design: 0.6976; false positives 0
