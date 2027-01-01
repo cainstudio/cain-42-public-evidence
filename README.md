@@ -7,13 +7,13 @@ CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
 
 The research changelog separates internal benchmark observations, fixture tests, CI verification, commissioned external audit, external frozen-engine rerun and independent scientific replication.
 
-Grokbot's owner-commissioned Scan 23 passed 7/7 on December 30, 2026, on the public-evidence scope only. It is not a security or release certification or scientific replication. Private engines were not tested. Class E independent scientific replication remains open; the signed external KSR-81R frozen-engine rerun is Class D.
+The owner-commissioned [Scan 24 report](#external-audit-scan-24-1-january-2027) records a **PASS on all 7 items** on January 1, 2027, for the narrowed public-evidence scope only. This is not security or release certification or scientific replication. Private engines were not tested. Class E independent scientific replication remains open; the signed external KSR-81R frozen-engine rerun is Class D.
 
 Directive 004 reached **Level 3 witness-observed completion** for one harmless MCPGate operation using scoped permits, authenticated witness communication, signed receipts and offline verification. The witness and evaluator shared one administrator. Directive 005 added local checkpoint, trust revision, revocation and replay checks. Neither established independent administration, cross-host trust, Level 4, or a customer production deployment. Compromised-executor and out-of-band execution risks remain unresolved.
 
 [Dated evidence, benchmark conditions, limitations and reproduction commands](evidence/2027-01-01-research-and-engineering.md).
 
-> **CAIN-42 has passed its Scan 23 forensic audit: 7 of 7 items PASS.** On December 30, 2026, the external AI auditor Grokbot tested CAIN-42's public evidence across 15 locked repositories. 386 of 386 open-core tests passed, 73 evidence packages were verified with none refused, and nothing changed during the audit. The audit was commissioned by FIRME AI Corporation and covers the public-evidence scope. It is not a security certification or an independent scientific replication. Private engines were not tested. [Full result](#external-ai-audit-scan-23-30-december-2026)
+> **Scan 24 reports PASS, 7 of 7, with zero active defects on the narrowed public-evidence scope.** FIRME AI Corporation commissioned the audit. The auditor reports 15 locked repositories with zero drift during the audit, 386/386 open-core tests, 37/37 isolation tests as root and non-root, and 79 evidence packages verified with none refused. [Audit summary and limitations](#external-audit-scan-24-1-january-2027)
 >
 > **Credit to the people who checked CAIN-42 before this audit, and signed their results:**
 > - **Darla Brown** ran the frozen KSR-81R engine on their own device and signed the result on December 15, 2026: REPRODUCED, 14 of 14 primary results. [Record](https://zenodo.org/records/25246277). Independence is self-declared; the raw output is not public yet.
@@ -29,7 +29,7 @@ Directive 004 reached **Level 3 witness-observed completion** for one harmless M
 CAIN-42 invents and tests algorithms under recorded rules, and checks whether the inventing process itself gets better. So far it has found better algorithms on its own test tasks. In one small test its search also improved its own improvement process, by one step; lasting self-improvement has not been shown.
 This repository holds results that anyone can check, failures included. The source code of the main engines is private and is not here; that of the [new program writer](five-generation-writer-plan-2026-12-31) is.
 
-**Status:** **AUDIT: [PASSED, Scan 23, 7 of 7](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-23-30-december-2026)** (30 December 2026, public-evidence scope, commissioned). recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. [Signed checks on record](#find-it): 3. Outside reproduction: Class D on record (KSR-81R, an older engine; signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared, raw output not public). Class E, independent scientific replication: open.
+**Status:** **AUDIT: [SCAN 24 REPORTS PASS, 7 OF 7](#external-audit-scan-24-1-january-2027)** (1 January 2027, narrowed public-evidence scope, owner-commissioned). Recursive self-improvement: EXPERIMENTAL. Second-order improvement: NOT ESTABLISHED. AGI: NOT ESTABLISHED. [Signed checks on record](#find-it): 3. Outside reproduction: Class D on record (KSR-81R, an older engine; signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared, raw output not public). Class E, independent scientific replication: open.
 
 ## Start here
 | You want to know | Page |
@@ -388,8 +388,18 @@ In the pilot, a worse program became champion because any gain on nine reused ta
 The price: more real gains are left undecided. These three numbers come from the private engine, use the programs of one pilot, and cannot be checked here. The rule itself can: `python3 -m pytest adoption-rule`.
 The fix makes adoption safer. It does not show that the search improves itself, and the comparison above has not been repeated with it.
 
+## External audit, Scan 24 (1 January 2027)
+
+**The CAIN-42 Scan 24 Forensic Audit Report records PASS on all 7 items, with zero active defects, on the narrowed public-evidence scope.** FIRME AI Corporation commissioned the audit; the report states that the auditor set the rules and verdict. Findings are limited to the audited commits.
+
+- **Scope and lock:** 11 of 15 repositories changed since Scan 23. All 15 locked commits showed zero drift during the audit.
+- **Checks and new studies:** The auditor reports 386/386 open-core tests, 37/37 isolation tests as root and non-root, and 79 evidence packages verified with zero refusals. The six new studies passed their package checks, and the reported recounts matched the headline values checked. Private study generators were not rerun. The two cited public-evidence CI runs, [53156286906](https://github.com/cainstudio/cain-42-public-evidence/actions/runs/53156286906) and [53156284035](https://github.com/cainstudio/cain-42-public-evidence/actions/runs/53156284035), succeeded on the locked public-evidence commit.
+- **Live surfaces and findings:** The report says `cainstudio.online` was unchanged and the Hugging Face Space remained deleted. It lists five new non-blocking INFO notes (S24-01–S24-05) and two carried over from Scan 23.
+- **Limits:** Private engines and study generators, RSI-X, the prompt firewall, MCPGate, and withheld bundles were not tested. ClawX and the architecture-evidence repository were outside the lock. The result is not security or release certification, not evidence that RSI or AGI is established, and not a Class E replication. Class E remains open; [Darla Brown's signed KSR-81R frozen-engine rerun](https://zenodo.org/records/25246277) is separately classified as Class D.
+- **Attestation as reported:** Archive SHA-256 `50125336fa380904ecfa941a1b54ec9d57b6bc789aa342dc35bcffa41a5873b3`; public-key SHA-256 `463541e77446686ef0cf299d70b0a225bdf22f30ea2fb0ba761c5866360790de`. The report records 4/4 Ed25519 signatures and 254/254 manifest entries verified. The archive is not included here; those checks were not repeated for this README update.
+
 ## External AI audit, Scan 23 (30 December 2026)
-**CAIN-42 passed: 7 of 7 items PASS. This is the latest audit. Overall verdict: PASS, for the public-evidence scope.** Grokbot, an external AI auditor commissioned by us, checked 15 repositories at locked commits. The auditor alone set the rules, signed before the first test, and the verdict.
+**CAIN-42 passed: 7 of 7 items PASS for the public-evidence scope at the Scan 23 lock.** Grokbot, an external AI auditor commissioned by us, checked 15 repositories at locked commits. The auditor alone set the rules, signed before the first test, and set the verdict.
 
 | Item | Verdict |
 |---|---|
