@@ -594,3 +594,10 @@ The [NOTICE](NOTICE) names what is not covered: the external auditor's reports, 
 ## January 1, 2027 — Directive 004 evidence
 
 [Authenticated witness and local evaluator](evidence/2027-01-01-directive-004/README.md): Level 3 on one owner-controlled host; cross-host trust and Level 4 remain blocked. The dated package contains the signed fixture, checksums and offline checks. No new RSI-X candidate results.
+
+
+## January 1, 2027 — Directive 005 evidence
+
+Directive 004 achieved Level 3 witness-observed completion, not Level 4. The witness and evaluator shared one administrator. MCPGate demonstrated one harmless governed operation, not a customer production deployment. The compromised-executor and out-of-band execution risks remain unresolved.
+
+The new local fixture adds signed checkpoints, key lifecycle checks and replay rejection; it does not establish independent trust. [Directive 005 fixture and reproduction instructions](evidence/2027-01-01-directive-005/README.md). Local source seal `496036fe06841e425b0c22d835351b7795b93f88` (code not included); public evidence manifest SHA-256 `06ad398b2c22ed38dee955c9f63a909a08b84043fe1980843e5a927dd57d849e`.
