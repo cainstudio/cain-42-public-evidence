@@ -607,3 +607,12 @@ The [NOTICE](NOTICE) names what is not covered: the external auditor's reports, 
 ## January 1, 2027 — Directive 004 evidence
 
 [Authenticated witness and local evaluator](evidence/2027-01-01-directive-004/README.md): Level 3 on one owner-controlled host; cross-host trust and Level 4 remain blocked. The dated package contains the signed fixture, checksums and offline checks. No new RSI-X candidate results.
+
+
+## January 1, 2027 — ClawX and governed research contracts
+
+ClawX verification of the already-published D004 base artifacts adds a data-interface check, not a new research result or a higher execution evidence level.
+
+[ClawX prototype and local reproduction](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/README.md) · [Engineering and acceptance report](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/docs/directive-007.md) · [Evidence and status registries](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/institutional/CURRENT_STATUS.json) · [GRSI draft](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/standards/GRSI-1.0.json).
+
+AGI and sustained second-order RSI are not established. RSI is experimental; Class E remains open. Governed execution remains at Level 3, not Level 4.
