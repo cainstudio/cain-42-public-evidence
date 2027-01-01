@@ -630,3 +630,8 @@ AGI and sustained second-order RSI are not established. RSI is experimental; Cla
 ## CAIN-42 RSI Research Program
 
 [D016–D021: verified development evidence](research/d016-d021/README.md) links six reports, negative findings, provenance and a public numerical verification tool. See the [2027 research roadmap](research/d016-d021/RSI_RESEARCH_ROADMAP_2027.md). This release is distinct from Scan 23 and is not independent replication.
+
+
+## CAIN-42 ecosystem and public evidence
+
+[Three-site evidence archive](ecosystem/README.md). The archive includes byte-identical public indexes from CAIN Studio, MCPGate and ClawX, SHA-pinned study documents, disposition notes, and a product and evidence inventory. The bundle index is not a complete payload mirror.

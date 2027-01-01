@@ -1,0 +1,251 @@
+{
+  "agentic75_recorded_matches": 259,
+  "agentic75_recorded_trials": 259,
+  "catalog_counts": {
+    "agentic75_included": 75,
+    "annual_ids_not_summed": 18,
+    "evidence_catalog_rows": 1212,
+    "product_offer_ids": 100,
+    "public_evidence_reference_rows": 1212,
+    "service_ids": 105
+  },
+  "crawl_status_at_export_not_final": {
+    "-1": 26244,
+    "200": 720,
+    "404": 527
+  },
+  "page_observations": [
+    {
+      "content_type": "application/octet-stream",
+      "final_url": "https://cainstudio.online/proof",
+      "sha256": "03b4e8068195ed77fb02b14920a80cb70c6c521890f11acd6ec6ae1e29722968",
+      "status": 200,
+      "url": "https://cainstudio.online/proof"
+    },
+    {
+      "content_type": "text/plain",
+      "final_url": "https://mcpgate.online/.well-known/security.txt",
+      "sha256": "fd84a56014a819ee21c495a1c5033448a97035f686c5173e44adc6179f43da56",
+      "status": 200,
+      "url": "https://mcpgate.online/.well-known/security.txt"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/explore",
+      "sha256": "f876b60eb83bf8e9766151b9c3bd6257ef0a1aaa84ac32ac05170dfb6b22a073",
+      "status": 200,
+      "url": "https://mcpgate.online/explore"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/agent-factory",
+      "sha256": "d0fde168f0f7f1d5dcb800dc4516e1222fe68bc54c84cbc33114d47095af9b82",
+      "status": 200,
+      "url": "https://mcpgate.online/products/agent-factory"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/catalog",
+      "sha256": "48d95542741dfbb1472707247c5c04109eb5420519cb92ced1eb9ce029f0dead",
+      "status": 200,
+      "url": "https://mcpgate.online/products/catalog"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/compliance",
+      "sha256": "ceabc9799e6308e9b45a3a92ca97460a5840727ad07ed5c697c33b56a6f59b6e",
+      "status": 200,
+      "url": "https://mcpgate.online/products/compliance"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/edge",
+      "sha256": "620e5cbe9c42797e2ce4a5493eedf75dd768cde3588b003993ae0963ba3ca858",
+      "status": 200,
+      "url": "https://mcpgate.online/products/edge"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/governance-certificates",
+      "sha256": "33d32231d07411aae3014dde7f9ec380322b205e60e1fe2760d2b60b4a951bce",
+      "status": 200,
+      "url": "https://mcpgate.online/products/governance-certificates"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/mcp-explorer",
+      "sha256": "0c5731b1f088d0660b6b3899e74a62eb23ba9c65078bef63cb4179907595635f",
+      "status": 200,
+      "url": "https://mcpgate.online/products/mcp-explorer"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/meshrouter",
+      "sha256": "542000f34b45b32a3cafffd99e6f715ccd237a79ed8b39bd7764a01f0f91d9b1",
+      "status": 200,
+      "url": "https://mcpgate.online/products/meshrouter"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/mission-digital-twin",
+      "sha256": "d8f61ae296e8408d76869f3187b10bc0401a460542e77a60faa11c27c7a84b13",
+      "status": 200,
+      "url": "https://mcpgate.online/products/mission-digital-twin"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/products/service-exchange",
+      "sha256": "ffe100be06df52ce2b261a2b451ded3b5a026bea05b8ded43c162643e958623c",
+      "status": 200,
+      "url": "https://mcpgate.online/products/service-exchange"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/service/agent-id",
+      "sha256": "8bb2a3c5513f7209e1e357e99424ae2cb2dd6934b012e1a34dbfce2147869f09",
+      "status": 200,
+      "url": "https://mcpgate.online/service/agent-id"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/service/causal-intelligence",
+      "sha256": "24fa858cccfcc63871fe2296e83c5766c65b2ac4dba96c03612890a3515bcd2b",
+      "status": 200,
+      "url": "https://mcpgate.online/service/causal-intelligence"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/service/nexusmind",
+      "sha256": "ab22342b099f42b62480faf32204b9e101f639d8d8d5e919ebafb6298a50ad87",
+      "status": 200,
+      "url": "https://mcpgate.online/service/nexusmind"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/service/shadow-agent-scanner",
+      "sha256": "066fc3eb490591197bc7803e7ad9b76d822e10013b3c2aa23bef8d08b2ea91f1",
+      "status": 200,
+      "url": "https://mcpgate.online/service/shadow-agent-scanner"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/service/swarm-orchestrator",
+      "sha256": "b363f61c45d197ee003b9e0d0d821b42a698dc3440969debbb3a07075ba71755",
+      "status": 200,
+      "url": "https://mcpgate.online/service/swarm-orchestrator"
+    },
+    {
+      "content_type": "text/html",
+      "final_url": "https://mcpgate.online/service/visual-ide",
+      "sha256": "ccced8a601b7efcecd4f493fc4cceb90e2d989c5aba63283168f2169d77e8ccb",
+      "status": 200,
+      "url": "https://mcpgate.online/service/visual-ide"
+    }
+  ],
+  "public_repositories_at_enumeration": 802,
+  "search_records": 10193,
+  "sitemaps": {
+    "clawx-sitemap.xml": {
+      "path_overlap_only": false,
+      "unique_urls": 3020
+    },
+    "mcp-explore-sitemap.xml": {
+      "path_overlap_only": false,
+      "unique_urls": 10191
+    },
+    "mcp-sitemap.xml": {
+      "path_overlap_only": false,
+      "unique_urls": 15
+    },
+    "studio-sitemap.xml": {
+      "path_overlap_only": false,
+      "unique_urls": 3175
+    }
+  },
+  "sources": {
+    "a75-catalog.json": {
+      "sha256": "2fcd3f098e4f258910dd2e3f4a859dfc24f14b1a641f626e3ea3d5debe147e79",
+      "url": "https://github.com/cainstudio/cain-42-agentic-75/blob/0206ae42e9f9e0a960453418467361685aa56d28/evidence/agentic-75-products-2026-11-12/CATALOG.json"
+    },
+    "a75-eval.json": {
+      "sha256": "d2c9d718cedcb93be82ff37daa55bcffc4516ccf55149d5728a832db280cf46b",
+      "url": "https://github.com/cainstudio/cain-42-agentic-75-live-sweep/blob/d7e052f2740ad777f0c7f9af92b8dd77db2db19d/EVAL_RECORD.json"
+    },
+    "a75-repos.json": {
+      "sha256": "a7d5741cdccc3b2237bb229494f6d3147497ba50c3d5b7a09df967e25aa6b781",
+      "url": "https://github.com/cainstudio/cain-42-agentic-75/blob/0206ae42e9f9e0a960453418467361685aa56d28/PRODUCT_REPOS.json"
+    },
+    "clawx-catalog.json": {
+      "sha256": "88fb8c2d95f8df6e24a49ed24e4bf732d8f54bfb560a588be352ed2bfea27544",
+      "url": "https://clawx.click/evidence-catalog.json"
+    },
+    "clawx-llms.txt": {
+      "sha256": "f9cac8ba3b0f264e0c1051777bd6382967590000d2114050dbf1ac5902fa2b78",
+      "url": "https://clawx.click/llms.txt"
+    },
+    "clawx-research.json": {
+      "sha256": "38411c83c228902a2addc17be53eb2ff3e882056949ed095527ecad4602aeec8",
+      "url": "https://clawx.click/cain42-evidence-index.json"
+    },
+    "clawx-review.json": {
+      "sha256": "8c8af0e64d76df18465d5ea0811bd8928cdd45aeb5a6523640652bc025822a3d",
+      "url": "https://clawx.click/REVIEW_STATUS.json"
+    },
+    "clawx-sitemap.xml": {
+      "sha256": "a63921cdb84d973e2218a1defdbcd6c9544a331e3522201207598f02e071158e",
+      "url": "https://clawx.click/sitemap.xml"
+    },
+    "mcp-2027.json": {
+      "sha256": "c70e939d49981a1b611348c0f7f0c77158dded62767056faeb258b9e837e3b85",
+      "url": "https://mcpgate.online/2027-catalog.json"
+    },
+    "mcp-catalog.json": {
+      "sha256": "8d7738be8171b698a4524cca2d2ea57dd4cea895554d271c5e68d362320d9d6a",
+      "url": "https://mcpgate.online/sellable.json"
+    },
+    "mcp-explore-llms.txt": {
+      "sha256": "75b785b09961134f07cf0f67689161b4069da1e879d2d847faccf05a29829ee4",
+      "url": "https://mcpgate.online/explore/llms.txt"
+    },
+    "mcp-explore-sitemap.xml": {
+      "sha256": "e18ba68fbee24c8378fec91dc068722d9917e638a4f2d467dba3daad50c5d9c7",
+      "url": "https://mcpgate.online/explore/sitemap.xml"
+    },
+    "mcp-llms.txt": {
+      "sha256": "8f04b1c2e41e27f81b8f0ce8bb5726d5c92baf4a19d5d56a046208718326bfd5",
+      "url": "https://mcpgate.online/llms.txt"
+    },
+    "mcp-portal.json": {
+      "sha256": "2ef9144d5b06014035ef73a1c12b793cb756db8d2c32d01bedd9fcdb28fcaa83",
+      "url": "https://mcpgate.online/agi-rsi-portal.json"
+    },
+    "mcp-review.json": {
+      "sha256": "8c8af0e64d76df18465d5ea0811bd8928cdd45aeb5a6523640652bc025822a3d",
+      "url": "https://mcpgate.online/REVIEW_STATUS.json"
+    },
+    "mcp-search.json": {
+      "sha256": "8dadeb91754632afd1af10deeea784d1bf96bd17b3fd7860a260e7b8ac979f86",
+      "url": "https://mcpgate.online/explore/search.json"
+    },
+    "mcp-sitemap.xml": {
+      "sha256": "040d2f6418fc1cc6561ce9a98562ebe287d21efc57a422872697d43f8ba2c881",
+      "url": "https://mcpgate.online/sitemap.xml"
+    },
+    "studio-evidence.html": {
+      "sha256": "65c721efeaa7a59828cf2bca3ecab25f4fdba61753b044a65a6ce3b31cd355c8",
+      "url": "https://cainstudio.online/agi-evidence-index.html"
+    },
+    "studio-llms.txt": {
+      "sha256": "a8e68e923e960042670ada76a97c609eb5738d4d5cf3d2e0d9cb42c6a11245eb",
+      "url": "https://cainstudio.online/llms.txt"
+    },
+    "studio-rsi.html": {
+      "sha256": "311d1be5d00dea1380324c996b507516fe107ea390a1def5a8a24b06132aba7b",
+      "url": "https://cainstudio.online/rsi-evidence-index.html"
+    },
+    "studio-sitemap.xml": {
+      "sha256": "e5a1c3190b4ed69c6a4a6f4efd589e44cfab5b59f2c7c213158f6a285d24408d",
+      "url": "https://cainstudio.online/sitemap.xml"
+    }
+  }
+}
