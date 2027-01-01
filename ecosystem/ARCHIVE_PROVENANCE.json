@@ -1,0 +1,3452 @@
+{
+  "complete_bundle_payloads_copied": 0,
+  "excluded": "No private engines, unsigned credentials, arbitrary archive binaries, sealed tasks, raw rows, or unclear artifacts copied.",
+  "manifest_dispositions": [
+    {
+      "bundle": "e356r-superorganism-replication-2026-12-04",
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e356r-superorganism-replication-2026-12-04/MANIFEST.json",
+      "publisher_merkle_root": "0ab2d7bde3f99b0ec67c72b699872548e6594ee7a1aaa990bcbe5f245055e6c8",
+      "status": "indexed-only: out of approved manifest scope"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e247-representation-escape-2026-12-01/MANIFEST.json",
+      "bundle": "e247-representation-escape-2026-12-01",
+      "bytes": 1331,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "f0a7e1fc0cdabd0372decd615d603b76586aa86219d676277f7ee4a8d01a8c7d",
+      "sha256": "4a556d76b60dafffcb69d751a7a35322dfafbda97a9f7d9e8a03c2f10347303e",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246y-level-e-selector-2026-12-01/MANIFEST.json",
+      "bundle": "e246y-level-e-selector-2026-12-01",
+      "bytes": 1536,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "9481351005bc1038ce9316c1dae0fb56bce98227df235c75cf6750798818a49f",
+      "sha256": "46d9e6bde61ea47e17380968ccc0450f7e64482b4fff916710c2337b6e8ba61d",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246x-meta-method-transfer-2026-12-01/MANIFEST.json",
+      "bundle": "e246x-meta-method-transfer-2026-12-01",
+      "bytes": 1617,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "c3d37231adea868a934199fa74207a713c313272de312c9c62f44f980c4063ad",
+      "sha256": "64099be1b6191fa4d09b5cf43c95352372f002923cdde7bf07ab34947ea8a13d",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e488-csp1-cost-selection-2026-12-01/MANIFEST.json",
+      "bundle": "e488-csp1-cost-selection-2026-12-01",
+      "bytes": 1381,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "8cfc9c2cd5547551b9d99e061dd9cc4920c2d9bfbfa3b5ee04c7d2eb7e922077",
+      "sha256": "0fb161153fbb20028f06583a85577c45723d47e546af0637d59343bc46209787",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e513-blind-grammar-transfer-2026-12-01/MANIFEST.json",
+      "bundle": "e513-blind-grammar-transfer-2026-12-01",
+      "bytes": 1596,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "5a849dd432087cd82503ed66bd54100dbb55d882cccbdd909f3926fb6355e5a3",
+      "sha256": "2d804a819c815d72a36bc647b4b3660c98b69a7e526cbd02b49e3964fa28a4c5",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e487-rdx2-hard-family-2026-12-01/MANIFEST.json",
+      "bundle": "e487-rdx2-hard-family-2026-12-01",
+      "bytes": 1372,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "eb8a594d5c40970209c35a65b83def297bcb725e39a0a805227e0cdfedb99954",
+      "sha256": "d67e72407ac9d20c3258d455a459f8a1cebe8556efc0d4bd6bdc24c53f7f7e83",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e486-lev3-selection-fidelity-2026-12-01/MANIFEST.json",
+      "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+      "bytes": 1408,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "2bde9cae19b448a1ebb7a950feef671fca6e19d088d0ca8f476f12ac4f56268f",
+      "sha256": "978f4bccffd7bb177e09934f811f466c201cba297cb2eb1dfeb69f040178c1e9",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e485-pdi1-primitive-identification-2026-12-01/MANIFEST.json",
+      "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+      "bytes": 1423,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "2a5610ad90d74e50d2bdb1148254b8f8425534907a54b929722307df1e548a33",
+      "sha256": "cd71bea30e5dfd889fae3946ba743613a1189400e3649371a0ad825afec278dc",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e135-real-tier12-2026-12-01/MANIFEST.json",
+      "bundle": "e135-real-tier12-2026-12-01",
+      "bytes": 1629,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/MANIFEST.json",
+      "publisher_merkle_root": "ab83287798965a69bbe22861ff0d0e482217b927b579f93f778a4fbba86ccd87",
+      "sha256": "c04bdb2505c20b383b5ea5b94caf9f145595255c0a1e3c6354587594e2e56c54",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e484-oel-joint-identification-2026-11-30/MANIFEST.json",
+      "bundle": "e484-oel-joint-identification-2026-11-30",
+      "bytes": 1619,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/MANIFEST.json",
+      "publisher_merkle_root": "0bf50ce98ba2cc406fb6b62881960e7e0286666639643603448d2cacff0c3148",
+      "sha256": "0f7a38eac2e049521df22e87b3d79c4cef021ce8a92e2a9ffa67f1429bce986e",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e483-oel-invented-macro-2026-11-30/MANIFEST.json",
+      "bundle": "e483-oel-invented-macro-2026-11-30",
+      "bytes": 1431,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/MANIFEST.json",
+      "publisher_merkle_root": "40950ecf1f17749b139b4944bf686fe9d7802bd925e15cf93fa70e24b5243c5a",
+      "sha256": "34ebda7fa572dcb5bc5aa72e6ff8752650ab5c537372ee7eea63f03a536c12f3",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e482-oel-fresh-salt-2026-11-30/MANIFEST.json",
+      "bundle": "e482-oel-fresh-salt-2026-11-30",
+      "bytes": 1825,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/MANIFEST.json",
+      "publisher_merkle_root": "28b3fef145e461b8cfe719bebce6cba1ddccbaa748ef1178762d49be98abe674",
+      "sha256": "018b472ba2fdb9259393189a8eeebb21c89d8cd2471f661c745a9174ccba10bb",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e481-oel-open-ended-lineage-2026-11-30/MANIFEST.json",
+      "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+      "bytes": 2493,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/MANIFEST.json",
+      "publisher_merkle_root": "ffb7d4c0d05c249c903c194a31e643fad6bb734040955c601a7dcc341c20dd31",
+      "sha256": "729049216eb2c03ecfef3b92664d9483969a156df17d2cf488b3a361234bf50b",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e479-cdx-capability-dominance-2026-11-29/MANIFEST.json",
+      "bundle": "e479-cdx-capability-dominance-2026-11-29",
+      "bytes": 856,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e479-cdx-capability-dominance-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "549d536d3076dbac453bad0a0e54ee2d9ac2356519cb679428ca9191d89fe067",
+      "sha256": "5d0d08989a9afb456b1e9993597404aa70de8b0415a8029273ac8c9d460bb100",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e478-srs-shift-robust-selection-2026-11-29/MANIFEST.json",
+      "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+      "bytes": 858,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e478-srs-shift-robust-selection-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "df109dabe504381b87ae1c4bff7dad9346577f1fba91c942ceb2d946e9cded03",
+      "sha256": "61a47983e71e16b62af43197b070b8a77dec229fd959c4473f7defa552cde342",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e477-rsn-resolution-2026-11-29/MANIFEST.json",
+      "bundle": "e477-rsn-resolution-2026-11-29",
+      "bytes": 846,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e477-rsn-resolution-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "00a928b9b3555c7ffd47896269b22cdfee6cef98044e9ac76c2a80d021006fce",
+      "sha256": "864b96b85af5df4557f9ae717d804483b292ad12bc3127b8589597cda3b86823",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e476-ico-intelligence-compounding-2026-11-29/MANIFEST.json",
+      "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+      "bytes": 1045,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e476-ico-intelligence-compounding-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "a8ed6e2d716e4e187d0da44146116c303cf4de4d54010b5a59ba9039b159ffc5",
+      "sha256": "3fcd7218c21dd51ad1e44825b8d5392b74099002edc1f2141d58d8fb460b4336",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e475-pvr-partial-verification-2026-11-29/MANIFEST.json",
+      "bundle": "e475-pvr-partial-verification-2026-11-29",
+      "bytes": 1878,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "b60155e8cbcca65901192bc5695e21a84f15ba8604148ad807de1e35050cd4e8",
+      "sha256": "add5b836ca4b2ad9ea99234e03439314731841eca60158df42851ec20bcf3f0a",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e474-vbi-value-of-information-2026-11-29/MANIFEST.json",
+      "bundle": "e474-vbi-value-of-information-2026-11-29",
+      "bytes": 1878,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e474-vbi-value-of-information-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "63551e303e0191d0bf4db20e49cf8596de9736409bab171ec499814e537170f6",
+      "sha256": "04dd5061259f665e121ecef32ece78800f3a85d2707a0af1aa8ac5d3903a1b8d",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e473-gbx-succession-verifier-2026-11-29/MANIFEST.json",
+      "bundle": "e473-gbx-succession-verifier-2026-11-29",
+      "bytes": 1470,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e473-gbx-succession-verifier-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "11ec318dbf7fb58aabf968d872441eebe02fc5175fb6b7957ca6a449ee32ad12",
+      "sha256": "45793105aaa3e7479f31d05df6cd0398e2ab3d7b0f534d7a6169dc7022f9068c",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e472-gmx-certificate-succession-2026-11-29/MANIFEST.json",
+      "bundle": "e472-gmx-certificate-succession-2026-11-29",
+      "bytes": 1203,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "c77198bf9fa5414a24ea36e41fc938a1d494f6c0b17cc324678aaf41b7f1575e",
+      "sha256": "65c6977edc773a0d5fe9a494564eca5f4f1e3fc39e73d90f29c6c7b3fbdae21e",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e471-gmc-browser-verify-2026-11-29/MANIFEST.json",
+      "bundle": "e471-gmc-browser-verify-2026-11-29",
+      "bytes": 1551,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "c982ca6f70c059b1a4fc6c3da0e88c2d5c417603c1813f543256741b0b3fc7c2",
+      "sha256": "c8e9514ee178fff13b3f21eb08825ba18c8a51dfd14318f73d4b1a0436c194bd",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e470-gma-assurance-certificate-2026-11-29/MANIFEST.json",
+      "bundle": "e470-gma-assurance-certificate-2026-11-29",
+      "bytes": 1292,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/MANIFEST.json",
+      "publisher_merkle_root": "ebfd72a062fbc27de4e5f82a7a02fd2e73c4ee52fc1dde38b70e9a812aa29e53",
+      "sha256": "603af12593a137429810ae7d82feeac037d9c925ed5561be5b36499ae867a137",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e469-ebq-experiment-queue-2026-11-28/MANIFEST.json",
+      "bundle": "e469-ebq-experiment-queue-2026-11-28",
+      "bytes": 1874,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "6f8d5e64b70419401b460d6887ede5973d41fdf1e2072c2d766ac0aa07a96907",
+      "sha256": "4bc50068de711ef19ef563ea802788541ea4b6d190a32d5e737875a13707e286",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e468-evs-evaluation-commitment-2026-11-28/MANIFEST.json",
+      "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+      "bytes": 2054,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "d7e97949c6c7bdc353bba0b811e368d8633bba0d6e3e7163df52a7e9fe986f52",
+      "sha256": "3889f6bf1c0a38a15b3afe9cc67b8b61e58b52a57045c1cda5e70383473d01fc",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-nfc-nonstationary-forecast-2026-11-28/MANIFEST.json",
+      "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+      "bytes": 1879,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "57bb4a084da09cf86da6a6d8fc1a9bbd3ff4be788bd0533597070de5602be20d",
+      "sha256": "affdf8fc074750733f43e8bbeef1c19bd28d11bc59c920a0707a898d615a5919",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-rpl-reproduction-gate-2026-11-28/MANIFEST.json",
+      "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+      "bytes": 2050,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "f2a64f445debd7f5034a682681091834fd17e563afff745e70f1031d4373714c",
+      "sha256": "1a14ab6df8bea1dc3d1dcfd675a2a366eb7d086431ab8adc9763440f6f79e411",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-esr-escrow-lifecycle-2026-11-28/MANIFEST.json",
+      "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+      "bytes": 2143,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "1e21b3aecca23fd1c14f540f1726be14ab07af437fb6c76df4ce2f6fadb65a75",
+      "sha256": "62f5043dd7843946b0b4066252d392b76254697536bf518621d922419ab3e0b1",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-prc-experiment-contract-2026-11-28/MANIFEST.json",
+      "bundle": "e466-prc-experiment-contract-2026-11-28",
+      "bytes": 2052,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "6ad0cd322db58f1eed882e327909b9969fcb95b95210472841ce31caab42a759",
+      "sha256": "59285bf25beed32d86ae55cd58a2ff15d9733d9b147385568b42ce9c0d33ad49",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-evg-bounded-memory-2026-11-28/MANIFEST.json",
+      "bundle": "e464-evg-bounded-memory-2026-11-28",
+      "bytes": 2080,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "57e75dc630711d94f2489b99ce5561f698d3ba2a9e8d486fdd85d9fb54908039",
+      "sha256": "4bbe55366574125426c90899062f6f6b3ac7f419a653be2ca49b9bcef4579f9d",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-cfs-calibrated-forecast-2026-11-28/MANIFEST.json",
+      "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+      "bytes": 1876,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "94de42eea2ac3a9e56373d5b7650d15b9315a7424a1a8ff08c80daf2d25fb768",
+      "sha256": "87f4e0efedd27fa32a61a07ebfc28f23e4b2f4decb0faa6925d7ab7cb1e00c8f",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-tse-test-set-escrow-2026-11-28/MANIFEST.json",
+      "bundle": "e465-tse-test-set-escrow-2026-11-28",
+      "bytes": 2230,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "4a589930c8b1dbf9c6e8d0c37b3c4315ea7eeb83b73794f3f51eef29bc3bac51",
+      "sha256": "b00b1b3847effd1bbbc7fba0c172acff93011af26eaecf0d66a4d16c46897389",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-ebl-experiment-budget-ledger-2026-11-28/MANIFEST.json",
+      "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+      "bytes": 2057,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "13808b7d8c3aedeae539fc570bb50b33a225db989eea6fdaf2fa95761c47ea6a",
+      "sha256": "8ca9884a3ef64b3c3f071ab1005a88ed409ddacb5d2c8b8ad998e6cc84f98acf",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-promotion-gate-2026-11-28/MANIFEST.json",
+      "bundle": "e464-promotion-gate-2026-11-28",
+      "bytes": 1788,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "d2e152bc62fd0ee72e682abc103329bd702db55dd65838d7a6f44708c6845982",
+      "sha256": "62c1f9043ec2d7958469f19f8417a71f06ff06380ef06102959facadc500b3ab",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-tcl-team-contract-lease-2026-11-28/MANIFEST.json",
+      "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+      "bytes": 2141,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "a3fe72fa551749682f56c5ecc1084e35d6ae07d17a9bc55622c7ee8e59b789d8",
+      "sha256": "7b134e7a7bfd9b679156e8d399575aa59a4b1244492aabcb051979f948b871bf",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-hdo-handoff-dividend-2026-11-28/MANIFEST.json",
+      "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+      "bytes": 1873,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "6ce0a83c57c5723a9417ca9898b419148f7a8c9a2f8b0749d9177019b13c992f",
+      "sha256": "4c620dc381472cfc3d664223312b2f7c2f3e0c8c14d06ea16dcfde19b8f3277d",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-truth-maintenance-2026-11-28/MANIFEST.json",
+      "bundle": "e464-truth-maintenance-2026-11-28",
+      "bytes": 1901,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "5f287ab92412b04212471bc2c40baf5cf41c9d28cf96ca5685e5b5026bcf9001",
+      "sha256": "11e409147d71755448ac0ae8371014240467c398edfb59b5e34163c053649c02",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-discovery-ledger-2026-11-28/MANIFEST.json",
+      "bundle": "e463-discovery-ledger-2026-11-28",
+      "bytes": 1790,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "a01d0377148b4d46de24a97c793a74bde5e68f852dd63bd6b950c31ba3a5e96b",
+      "sha256": "a10ae4226c2f01996a964d159536eadb588c70326448b6622176cc818d19feec",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-selective-action-2026-11-28/MANIFEST.json",
+      "bundle": "e463-selective-action-2026-11-28",
+      "bytes": 2298,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e463-selective-action-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "2654a6c705649921a1752b7f66a3e1216b8cb0a0bbfa0c7e8df0957b91465c32",
+      "sha256": "bc0ba37cde455a5961f8d722ffdca768f5161c77d58cd774c42765142456b822",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-cdm-coverage-dividend-2026-11-28/MANIFEST.json",
+      "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+      "bytes": 1874,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "0ea8ff1ff0719e417694739ec2417ce2a7bf419a662511531f0471f3688ccd3b",
+      "sha256": "8c2d98acc565ccaf002fa794e96ab2cbf37b0fa140ff6c4451adf9c8093cdebd",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-halo-hedged-alignment-2026-11-28/MANIFEST.json",
+      "bundle": "e461-halo-hedged-alignment-2026-11-28",
+      "bytes": 2402,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "93f46e9f566275b89ac957bc0a5f88436d7d9e6df60433ddaa1da8a8c6a88ac0",
+      "sha256": "7852a833255b64bbef7552ee1aee96ba08ab67eec9fe5d5ecfd59203171f6854",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-tct-team-contract-2026-11-28/MANIFEST.json",
+      "bundle": "e463-tct-team-contract-2026-11-28",
+      "bytes": 2135,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "aef94bb5bfffc11be3e6985644726507bf0220f336b96378c85f2a2a1be81908",
+      "sha256": "04bd5aceef558de23f071b9a1cbe42ae245faa982ebd99529b74062f46e591bd",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e462-alpha-ledger-2026-11-28/MANIFEST.json",
+      "bundle": "e462-alpha-ledger-2026-11-28",
+      "bytes": 1786,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "a84582dc110b641fa1e845ad048f2cd5b5f7416fae5b2c93404b805ac9d19908",
+      "sha256": "088fd40d02aa36697829ae724dd872ca62dffb44061924e03d421d98f8d93121",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461m-budget-routing-2026-11-28/MANIFEST.json",
+      "bundle": "e461m-budget-routing-2026-11-28",
+      "bytes": 1899,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "c2fbf8b747ae45fce18e86d01115209651679254e339364a7c377f862ed88c8e",
+      "sha256": "d773b1ed38498cef299d8b737478cebdb2ed4eebb3863e3da952dab21a50ca2c",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-osr-open-set-routing-2026-11-28/MANIFEST.json",
+      "bundle": "e461-osr-open-set-routing-2026-11-28",
+      "bytes": 2140,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "4735349f07965459d7b58bec7d8feb5bcfbc7b6ce5f19bca56cdfdc4dc33ec45",
+      "sha256": "937dd334e00a9d0fb1c1bd225fbc657f8dc2c7f3b85d782cf3ce645a69545e90",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-credit-ledger-2026-11-28/MANIFEST.json",
+      "bundle": "e461-credit-ledger-2026-11-28",
+      "bytes": 1897,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "24b95903dada9277c117002ef65bed7aeaac5d9aa21ac3b8323a412f0b6af2fe",
+      "sha256": "1947c6d06f532afd91b81026097b2702644aca31b3b8add23da5e9b2e8be7269",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459m-nonstationary-routing-2026-11-28/MANIFEST.json",
+      "bundle": "e459m-nonstationary-routing-2026-11-28",
+      "bytes": 1816,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "25338f72aab6f6205d1a4648328e8aa4299edf39ce3e7de2a66448b6a33b3e82",
+      "sha256": "309e3a0366a6012ee9eea01cc234dfef7bcfe256f37f34ec22658fb864b4758c",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460-aln-two-sided-alignment-2026-11-28/MANIFEST.json",
+      "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+      "bytes": 2057,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "98bf84b489bd4d6825d169786cd5419779cfd43fa2105ab9c496640820ce48d8",
+      "sha256": "d4474d92fd9824b74eee862a927514c61f4940c9ec76c4e640901c74e4bb78a3",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460m-memory-conformance-2026-11-28/MANIFEST.json",
+      "bundle": "e460m-memory-conformance-2026-11-28",
+      "bytes": 1909,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "ce607a8107cd0b0af1715fcf281cc4dbcb2df8c42e98c7cd203c918f46f398fa",
+      "sha256": "6b52fc635d9cd64822ae9db5d56bb6454169e34fbd5a63c31f0870e2d0973a91",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459c-contrast-set-2026-11-28/MANIFEST.json",
+      "bundle": "e459c-contrast-set-2026-11-28",
+      "bytes": 1807,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "e3a96c0207809fdbb37c8952b38d2dc5db9a066b5f188922b0263cfa42f43ee7",
+      "sha256": "90a00bf55aca60a6615eb94ef656a073854492f621303a844b5fe14926495ade",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458-xfr-abstraction-transfer-2026-11-28/MANIFEST.json",
+      "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+      "bytes": 1964,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "1077b26cde4775b2c1b1b975bf734f5efb2a6a4d2f580982ff3400a137b80992",
+      "sha256": "62ef001eff2549745cc689845d56220891e6226f85398c5f3c9cce6295b093fd",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457m-scope-certified-repair-2026-11-28/MANIFEST.json",
+      "bundle": "e457m-scope-certified-repair-2026-11-28",
+      "bytes": 1817,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "45b1c1c09c5453e6e7ed84359f698aa74cbf46b523ef0079e5c6155449b39d2b",
+      "sha256": "b1b6c49f8ad618ed707f9a2ce9c975ad3c91a164887309f073bf2920b5bd4efb",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458p-cause-set-2026-11-28/MANIFEST.json",
+      "bundle": "e458p-cause-set-2026-11-28",
+      "bytes": 1804,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "bde380a68ffd1f77ba2203cba39081f02790c7b12c56b315696ce18ff55e58ec",
+      "sha256": "539e1f81615828aa707c3cad297324e57171b423747d14fff37135f9ed5507cd",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457c-skill-card-2026-11-28/MANIFEST.json",
+      "bundle": "e457c-skill-card-2026-11-28",
+      "bytes": 1805,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "a49546ade8e8789f6c7f7214be219c41993c1fca146572f1a6ee5d40910afa3e",
+      "sha256": "496f32a8dbf180a8fc034f5225b1b446233f0b516c2cc8bd0f0d651a04d4a0cd",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e456s-organism-scheduler-2026-11-28/MANIFEST.json",
+      "bundle": "e456s-organism-scheduler-2026-11-28",
+      "bytes": 1975,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "110a5618fec927b4bc83bb4644d24e725c497ecb9570016ea27fbbb44be83a38",
+      "sha256": "fd190142887495ca9124841d1f5c2f8f296cbc806723cf980a426896bb5ea70b",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455r-stopping-rule-2026-11-28/MANIFEST.json",
+      "bundle": "e455r-stopping-rule-2026-11-28",
+      "bytes": 1808,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/MANIFEST.json",
+      "publisher_merkle_root": "792c7eca820e175ec3163ca2ccee9eed47176bf24419f69687c122d3d12a16e5",
+      "sha256": "c6f3b46d3b83387abdeeb2f43500bf8101179c7506c3cf5283af09305dbf5ba9",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455m-derivational-repair-2026-11-27/MANIFEST.json",
+      "bundle": "e455m-derivational-repair-2026-11-27",
+      "bytes": 1814,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/MANIFEST.json",
+      "publisher_merkle_root": "8f3c318d2779943fc0969e5aed2410f6c31913dd0d6340cc76bfe32908efdee3",
+      "sha256": "ce2aabab54036b5cca0472ef23fcacc92260e5ed04dc4618078296bfd653f216",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e454n-vote-action-binding-2026-11-27/MANIFEST.json",
+      "bundle": "e454n-vote-action-binding-2026-11-27",
+      "bytes": 2212,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/MANIFEST.json",
+      "publisher_merkle_root": "ff161475d6f3050a03dc280fedd001439488da3f96d6e5deefad70e6cdd49645",
+      "sha256": "04c3cc1a9ce3313770ad677dd93756290de885c44c3420780d9478aef60772b5",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e451m-dominant-oracle-2026-11-27/MANIFEST.json",
+      "bundle": "e451m-dominant-oracle-2026-11-27",
+      "bytes": 1737,
+      "http": 200,
+      "original_filename": "MANIFEST.json",
+      "original_url": "https://clawx.click/evidence/e451m-dominant-oracle-2026-11-27/MANIFEST.json",
+      "publisher_merkle_root": "2b928c0924503bb23adb461a4aed617605676bd2290beedb91d90bd74ad85dcb",
+      "sha256": "e3c39d623f245b41b8439841aec131acb0bd1f8ce4c8b5ba4f3d648f7e85d95d",
+      "signature_status": "preserved, not independently authenticated",
+      "status": "mirrored byte-for-byte"
+    }
+  ],
+  "mirrored_indexes": [
+    {
+      "archive_path": "originals/cainstudio/research-record.txt",
+      "bytes": 89531,
+      "original_url": "https://cainstudio.online/llms.txt",
+      "sha256": "a8e68e923e960042670ada76a97c609eb5738d4d5cf3d2e0d9cb42c6a11245eb",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/mcpgate/agi-rsi-portal.json",
+      "bytes": 313355,
+      "original_url": "https://mcpgate.online/agi-rsi-portal.json",
+      "sha256": "2ef9144d5b06014035ef73a1c12b793cb756db8d2c32d01bedd9fcdb28fcaa83",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/evidence-catalog.json",
+      "bytes": 552159,
+      "original_url": "https://clawx.click/evidence-catalog.json",
+      "sha256": "88fb8c2d95f8df6e24a49ed24e4bf732d8f54bfb560a588be352ed2bfea27544",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/cain42-evidence-index.json",
+      "bytes": 277558,
+      "original_url": "https://clawx.click/cain42-evidence-index.json",
+      "sha256": "38411c83c228902a2addc17be53eb2ff3e882056949ed095527ecad4602aeec8",
+      "status": "mirrored byte-for-byte"
+    }
+  ],
+  "sample_file_dispositions": [
+    {
+      "bundle": "e356r-superorganism-replication-2026-12-04",
+      "original_filename": "E356R_ROWS.jsonl",
+      "publisher_bytes": 260482,
+      "publisher_sha256": "be5ea4f9674d5951cfe77a044a0685f21d72c661cd621bd3bd52fe9062a27333",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e356r-superorganism-replication-2026-12-04",
+      "original_filename": "E356R_SALTS.json",
+      "original_url": "https://clawx.click/evidence/e356r-superorganism-replication-2026-12-04/E356R_SALTS.json",
+      "publisher_bytes": 166,
+      "publisher_sha256": "0a197248b12fd5802e2bd5c6afc1db47fe5d4176068ec6363825c32034652c43",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e356r-superorganism-replication-2026-12-04",
+      "original_filename": "E356_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e356r-superorganism-replication-2026-12-04/E356_PREREGISTRATION.json",
+      "publisher_bytes": 3888,
+      "publisher_sha256": "6f1f03972653709ceab76774a158c3fa2a69e6fdcc5f4f05358331b7eff4c323",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e356r-superorganism-replication-2026-12-04",
+      "original_filename": "E356_PREREGISTRATION_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e356r-superorganism-replication-2026-12-04/E356_PREREGISTRATION_FREEZE.json",
+      "publisher_bytes": 272,
+      "publisher_sha256": "161cecbc77bd7afdaaccf272e76829f1a5439ae3085e49bb46a020d2a17c81c3",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e356r-superorganism-replication-2026-12-04",
+      "original_filename": "E356_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e356r-superorganism-replication-2026-12-04/E356_RUN_REPORT.json",
+      "publisher_bytes": 320310,
+      "publisher_sha256": "8f50ee48ff354f37e6292bc1716d8089d350bf974323e2b855d5c6c4e6089e8c",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e247-representation-escape-2026-12-01",
+      "original_filename": "E247_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/E247_ENGINE_FREEZE.json",
+      "publisher_bytes": 554,
+      "publisher_sha256": "c2fb3b52c40bd74d685400911f3247b516f32e2501389ce5f94e8bff67f63d53",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e247-representation-escape-2026-12-01/E247_PREREGISTRATION.json",
+      "bundle": "e247-representation-escape-2026-12-01",
+      "http": 200,
+      "original_filename": "E247_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/E247_PREREGISTRATION.json",
+      "publisher_bytes": 2380,
+      "publisher_sha256": "5f14dc74c93f211c603128397e7aea54196b96c7eb22e0d9c1e0b166e2688b2b",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e247-representation-escape-2026-12-01/E247_RUN_REPORT.json",
+      "bundle": "e247-representation-escape-2026-12-01",
+      "http": 200,
+      "original_filename": "E247_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/E247_RUN_REPORT.json",
+      "publisher_bytes": 37934,
+      "publisher_sha256": "7ac670386b912051611b1c1f86751ef36a482c3012128bc247c57eeb2a6582b8",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e247-representation-escape-2026-12-01/REPORT.md",
+      "bundle": "e247-representation-escape-2026-12-01",
+      "http": 200,
+      "original_filename": "REPORT.md",
+      "original_url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/REPORT.md",
+      "publisher_bytes": 1417,
+      "publisher_sha256": "84a063768710c5488012551baca58001ea9aceabb55d3b465afa8efe7064ac54",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e247-representation-escape-2026-12-01",
+      "original_filename": "SALT.revealed.json",
+      "original_url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/SALT.revealed.json",
+      "publisher_bytes": 44,
+      "publisher_sha256": "fc081dd788c0b2a2b66726bb6070f3736c38f28a1a117731347b3c17203b167d",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246y-level-e-selector-2026-12-01/E246Y_DEVIATIONS.json",
+      "bundle": "e246y-level-e-selector-2026-12-01",
+      "http": 200,
+      "original_filename": "E246Y_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/E246Y_DEVIATIONS.json",
+      "publisher_bytes": 789,
+      "publisher_sha256": "e5ea7db6869bac74ee6ebaddf1451587d72ae4ff53273bb75af59567a96e4c83",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e246y-level-e-selector-2026-12-01",
+      "original_filename": "E246Y_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/E246Y_ENGINE_FREEZE.json",
+      "publisher_bytes": 845,
+      "publisher_sha256": "92ce75613b7987362ff3a6cc70c4215732141cfbc44002cbf0a73060d2906cca",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246y-level-e-selector-2026-12-01/E246Y_PREREGISTRATION.json",
+      "bundle": "e246y-level-e-selector-2026-12-01",
+      "http": 200,
+      "original_filename": "E246Y_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/E246Y_PREREGISTRATION.json",
+      "publisher_bytes": 3667,
+      "publisher_sha256": "9abd01683706002ef546c76425cc76a2c882a075580819aa48afa37856c58f6e",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e246y-level-e-selector-2026-12-01",
+      "original_filename": "E246Y_ROWS.json",
+      "original_url": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/E246Y_ROWS.json",
+      "publisher_bytes": 201432,
+      "publisher_sha256": "9406a34af18fa07ea1a71f609c4e2addd560d87378746267367f426eed3531cc",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e246y-level-e-selector-2026-12-01",
+      "original_filename": "E246Y_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/E246Y_RUN_REPORT.json",
+      "publisher_bytes": 301639,
+      "publisher_sha256": "922807c59a7ad8cacf214d173e7de154875b815d644b81f46dcc2251b005401b",
+      "status": "indexed-only: invalid or oversized documentation record"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246x-meta-method-transfer-2026-12-01/E246X_DEVIATIONS.json",
+      "bundle": "e246x-meta-method-transfer-2026-12-01",
+      "http": 200,
+      "original_filename": "E246X_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/E246X_DEVIATIONS.json",
+      "publisher_bytes": 21,
+      "publisher_sha256": "bedfea01c88dceb96b3871cf7fa5ebb156b7399d7b28a8722d08076af6a8a6c2",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e246x-meta-method-transfer-2026-12-01",
+      "original_filename": "E246X_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/E246X_ENGINE_FREEZE.json",
+      "publisher_bytes": 759,
+      "publisher_sha256": "5eb7390291e1faa3a36b7e1be0d6ab2fbc541da05b81d3b1e68d6fd71268d7a5",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246x-meta-method-transfer-2026-12-01/E246X_PREREGISTRATION.json",
+      "bundle": "e246x-meta-method-transfer-2026-12-01",
+      "http": 200,
+      "original_filename": "E246X_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/E246X_PREREGISTRATION.json",
+      "publisher_bytes": 3415,
+      "publisher_sha256": "1eae6b4d11353faeb63f278b85ded722a055194bf60598e25d90d4acba2e199b",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e246x-meta-method-transfer-2026-12-01",
+      "original_filename": "E246X_SALT_REVEALED.json",
+      "original_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/E246X_SALT_REVEALED.json",
+      "publisher_bytes": 105,
+      "publisher_sha256": "0d56a3c844ae8430a87389ad000543842175cf653ef639ae6b4f79b673cf1718",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246x-meta-method-transfer-2026-12-01/LIMITATIONS.md",
+      "bundle": "e246x-meta-method-transfer-2026-12-01",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/LIMITATIONS.md",
+      "publisher_bytes": 860,
+      "publisher_sha256": "4c72a236d557b0720772291511d6e949a2f74d01a07dcb096a6a360a3d1d759a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e488-csp1-cost-selection-2026-12-01/CSP1_PREREGISTRATION.json",
+      "bundle": "e488-csp1-cost-selection-2026-12-01",
+      "http": 200,
+      "original_filename": "CSP1_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/CSP1_PREREGISTRATION.json",
+      "publisher_bytes": 2435,
+      "publisher_sha256": "4e55486b7c3be083fba303f7860d92986296aae44b462a49f4344ad78224c37a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e488-csp1-cost-selection-2026-12-01/CSP1_RUN_REPORT.json",
+      "bundle": "e488-csp1-cost-selection-2026-12-01",
+      "http": 200,
+      "original_filename": "CSP1_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/CSP1_RUN_REPORT.json",
+      "publisher_bytes": 8890,
+      "publisher_sha256": "c53a7f871e46f51f5913ef3007d8f1e5791df9546dbc9304206ad4bc1542a2e5",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e488-csp1-cost-selection-2026-12-01/LIMITATIONS.md",
+      "bundle": "e488-csp1-cost-selection-2026-12-01",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/LIMITATIONS.md",
+      "publisher_bytes": 343,
+      "publisher_sha256": "c23ef4ccc41085555e45815dcbcecbf1755fa0d32cd8e750ff938734b11b157c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e488-csp1-cost-selection-2026-12-01/REPORT.md",
+      "bundle": "e488-csp1-cost-selection-2026-12-01",
+      "http": 200,
+      "original_filename": "REPORT.md",
+      "original_url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/REPORT.md",
+      "publisher_bytes": 2656,
+      "publisher_sha256": "f5513ca97258773afed1be6e3056530041f7d053abd878fe3ff198aa0872f674",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e488-csp1-cost-selection-2026-12-01",
+      "original_filename": "SALTS_REVEALED.json",
+      "original_url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/SALTS_REVEALED.json",
+      "publisher_bytes": 184,
+      "publisher_sha256": "d8be2d211802266cd682f890b180104385d36874f1c43f4ecf4d1112b698adf6",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_DEVIATIONS.json",
+      "bundle": "e513-blind-grammar-transfer-2026-12-01",
+      "http": 200,
+      "original_filename": "BLIND_GRAMMAR_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_DEVIATIONS.json",
+      "publisher_bytes": 860,
+      "publisher_sha256": "4fed2d57ed412055586058d6c781c1d25e301c285fc203bef9ecd6433e6d1adb",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e513-blind-grammar-transfer-2026-12-01",
+      "original_filename": "BLIND_GRAMMAR_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_ENGINE_FREEZE.json",
+      "publisher_bytes": 386,
+      "publisher_sha256": "48c667214168ac8a852457cb6ff105787b5d525354a793972a90e22f2ee78168",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_PREREGISTRATION.json",
+      "bundle": "e513-blind-grammar-transfer-2026-12-01",
+      "http": 200,
+      "original_filename": "BLIND_GRAMMAR_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_PREREGISTRATION.json",
+      "publisher_bytes": 1461,
+      "publisher_sha256": "86d13990ab1770458244cc84b2e1b4f118c80dcea08da2d881231cc1e125539f",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e513-blind-grammar-transfer-2026-12-01",
+      "original_filename": "BLIND_GRAMMAR_ROWS.json",
+      "original_url": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_ROWS.json",
+      "publisher_bytes": 90451,
+      "publisher_sha256": "75cf6c9183b5061c8dbba525103c9e665d7a1e1ca4b342b5bdb3549ebe1cc16d",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_RUN_REPORT.json",
+      "bundle": "e513-blind-grammar-transfer-2026-12-01",
+      "http": 200,
+      "original_filename": "BLIND_GRAMMAR_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/BLIND_GRAMMAR_RUN_REPORT.json",
+      "publisher_bytes": 7706,
+      "publisher_sha256": "b14b944a867aa3b9db29c7fe18276855c6528e43ac550a1d3a58b73cf4204011",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e487-rdx2-hard-family-2026-12-01/LIMITATIONS.md",
+      "bundle": "e487-rdx2-hard-family-2026-12-01",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/LIMITATIONS.md",
+      "publisher_bytes": 584,
+      "publisher_sha256": "7199acf6d381486bc95a1beca87361cf10d1d5a4874ea6fee695340d419d98cc",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e487-rdx2-hard-family-2026-12-01/RDX2_PREREGISTRATION.json",
+      "bundle": "e487-rdx2-hard-family-2026-12-01",
+      "http": 200,
+      "original_filename": "RDX2_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/RDX2_PREREGISTRATION.json",
+      "publisher_bytes": 3240,
+      "publisher_sha256": "4b1fbb0d351a16a44e4d0c712fad008787631f35e2060c0bf24d8b2a5e860d15",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e487-rdx2-hard-family-2026-12-01/RDX2_RUN_REPORT.json",
+      "bundle": "e487-rdx2-hard-family-2026-12-01",
+      "http": 200,
+      "original_filename": "RDX2_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/RDX2_RUN_REPORT.json",
+      "publisher_bytes": 50561,
+      "publisher_sha256": "18c5d4c2fb67e02a4839c816c7d29ed79c03ef8fdb5b65a1fda7ac6e0a9a974f",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e487-rdx2-hard-family-2026-12-01/REPORT.md",
+      "bundle": "e487-rdx2-hard-family-2026-12-01",
+      "http": 200,
+      "original_filename": "REPORT.md",
+      "original_url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/REPORT.md",
+      "publisher_bytes": 3372,
+      "publisher_sha256": "b533bfc579e1cac5aba234ffbe6741ee5387163dcd9b1f70afdcc5f96045c50e",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e487-rdx2-hard-family-2026-12-01",
+      "original_filename": "SALTS_REVEALED.json",
+      "original_url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/SALTS_REVEALED.json",
+      "publisher_bytes": 184,
+      "publisher_sha256": "8a410b65b89e798ec504f1aa52ab146c765efd5cfd5f64e21dfec7e43de5aee4",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e486-lev3-selection-fidelity-2026-12-01/LEV3_LIMITATIONS.md",
+      "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+      "http": 200,
+      "original_filename": "LEV3_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/LEV3_LIMITATIONS.md",
+      "publisher_bytes": 721,
+      "publisher_sha256": "331c93e1eb8925ac115d9da80c6f9574c283a9b4fb796e482ef2632073e3a44f",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e486-lev3-selection-fidelity-2026-12-01/LEV3_PREREGISTRATION.json",
+      "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+      "http": 200,
+      "original_filename": "LEV3_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/LEV3_PREREGISTRATION.json",
+      "publisher_bytes": 2816,
+      "publisher_sha256": "4a71d66ba6980a3cb5de45743593fc6bf4acb60c7fb1570a726431959abb24b2",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e486-lev3-selection-fidelity-2026-12-01/LEV3_REPORT.md",
+      "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+      "http": 200,
+      "original_filename": "LEV3_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/LEV3_REPORT.md",
+      "publisher_bytes": 2258,
+      "publisher_sha256": "29b4b946a5a05770e910dcb4754a9859f5d6642ef23eb08af1e4f66d732d81dc",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+      "original_filename": "LEV3_RESULT.json",
+      "original_url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/LEV3_RESULT.json",
+      "publisher_bytes": 1385,
+      "publisher_sha256": "fb16cb695e633d797870eb4a04f89312259f72440c567892f733e484b420d821",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+      "original_filename": "LEV3_ROWS.json",
+      "original_url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/LEV3_ROWS.json",
+      "publisher_bytes": 132014,
+      "publisher_sha256": "2819564f26ef0ec0c0df749a0f6a41208b2a46f2c40ff223760d92ae92fdf8f3",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e485-pdi1-primitive-identification-2026-12-01/LIMITATIONS.md",
+      "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/LIMITATIONS.md",
+      "publisher_bytes": 694,
+      "publisher_sha256": "c790ac891f57ece17ba46ca1f467bbfe83c3b1b49ef1c0e201e885d4d0f98908",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e485-pdi1-primitive-identification-2026-12-01/PDI1_PREREGISTRATION.json",
+      "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+      "http": 200,
+      "original_filename": "PDI1_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/PDI1_PREREGISTRATION.json",
+      "publisher_bytes": 3404,
+      "publisher_sha256": "cd585823b0150ad944dfd74442a7af0f2b8535b26c45c7241f75e69985a7af90",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e485-pdi1-primitive-identification-2026-12-01/REPORT.md",
+      "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+      "http": 200,
+      "original_filename": "REPORT.md",
+      "original_url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/REPORT.md",
+      "publisher_bytes": 2522,
+      "publisher_sha256": "ab2ad454440c8e6b95f2176fb250c99779eb062c97af4054ac29eefa85eaadb8",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+      "original_filename": "SALTS_REVEALED.json",
+      "original_url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/SALTS_REVEALED.json",
+      "publisher_bytes": 76,
+      "publisher_sha256": "d3ca42c591d9fdafa6e9d993da4544196dae1cdd4e88e6534366a1017d368e78",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+      "original_filename": "verify_pdi1_offline.py",
+      "publisher_bytes": 14405,
+      "publisher_sha256": "7001593a69a87127d425278b1c2a0ceb555e4a3b1978ebbb4a443d546546c4c0",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e135-real-tier12-2026-12-01",
+      "original_filename": "E135_REAL_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/E135_REAL_ENGINE_FREEZE.json",
+      "publisher_bytes": 599,
+      "publisher_sha256": "17b225d56ef9b5cc8f8818c9336424f0544c6a0fa92bdc5bdc1cf85614684b21",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e135-real-tier12-2026-12-01/E135_REAL_PREREGISTRATION.json",
+      "bundle": "e135-real-tier12-2026-12-01",
+      "http": 200,
+      "original_filename": "E135_REAL_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/E135_REAL_PREREGISTRATION.json",
+      "publisher_bytes": 2129,
+      "publisher_sha256": "8028c369e7536f450230517b1e0a26d5f134dcec0f6ded9ea3fc66daf8a99be9",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e135-real-tier12-2026-12-01",
+      "original_filename": "E135_REAL_ROWS.json",
+      "original_url": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/E135_REAL_ROWS.json",
+      "publisher_bytes": 24594,
+      "publisher_sha256": "a3c047702b49814161206dd51b93fbba090e8a77ba8c07cd8ea9f93ed6ac971c",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e135-real-tier12-2026-12-01/E135_REAL_RUN_REPORT.json",
+      "bundle": "e135-real-tier12-2026-12-01",
+      "http": 200,
+      "original_filename": "E135_REAL_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/E135_REAL_RUN_REPORT.json",
+      "publisher_bytes": 24594,
+      "publisher_sha256": "a3c047702b49814161206dd51b93fbba090e8a77ba8c07cd8ea9f93ed6ac971c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e135-real-tier12-2026-12-01",
+      "original_filename": "FRESH_SEED.private.json",
+      "original_url": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/FRESH_SEED.private.json",
+      "publisher_bytes": 79,
+      "publisher_sha256": "9015f7d0af8437cee22c00ea57282903a94714904a4095c0bd18861d714b7c27",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e484-oel-joint-identification-2026-11-30",
+      "original_filename": "OEL4_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/OEL4_ENGINE_FREEZE.json",
+      "publisher_bytes": 655,
+      "publisher_sha256": "ce47dc5ef0d8b7c02c9858506cee1fec825fc2003bc88af68b8bff5af795f45b",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e484-oel-joint-identification-2026-11-30/OEL4_FINAL_REPORT.md",
+      "bundle": "e484-oel-joint-identification-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL4_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/OEL4_FINAL_REPORT.md",
+      "publisher_bytes": 1622,
+      "publisher_sha256": "1053e712df8d25313080d879645dd8fa6b911ceb9875f1edc6d9f4d3ae0621ec",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e484-oel-joint-identification-2026-11-30/OEL4_LIMITATIONS.md",
+      "bundle": "e484-oel-joint-identification-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL4_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/OEL4_LIMITATIONS.md",
+      "publisher_bytes": 718,
+      "publisher_sha256": "bf4163fe6f7d5dd863859dd2f977689c2a6de78662f813b575134b93616e63e3",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e484-oel-joint-identification-2026-11-30/OEL4_PREREGISTRATION.json",
+      "bundle": "e484-oel-joint-identification-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL4_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/OEL4_PREREGISTRATION.json",
+      "publisher_bytes": 1534,
+      "publisher_sha256": "86965c59906d5e228b2fe8697abc4b57fc501b196462c3a64815854e98070fc8",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e484-oel-joint-identification-2026-11-30",
+      "original_filename": "OEL4_ROWS.json",
+      "original_url": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/OEL4_ROWS.json",
+      "publisher_bytes": 134011,
+      "publisher_sha256": "6045b76ef87510d8efb355f7f6650049c3a91073aa5d0ae5e41982a86eef5b64",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e483-oel-invented-macro-2026-11-30",
+      "original_filename": "OEL3_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/OEL3_ENGINE_FREEZE.json",
+      "publisher_bytes": 474,
+      "publisher_sha256": "86568abf0c23eae24185c434e73f96624c70a6ac4ac04f3224915723507094e7",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e483-oel-invented-macro-2026-11-30/OEL3_FINAL_REPORT.md",
+      "bundle": "e483-oel-invented-macro-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL3_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/OEL3_FINAL_REPORT.md",
+      "publisher_bytes": 1018,
+      "publisher_sha256": "8f92a9c985c39835681ac77131f9a80f07db0d354db5386c4f11050f13daa9f3",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e483-oel-invented-macro-2026-11-30/OEL3_LIMITATIONS.md",
+      "bundle": "e483-oel-invented-macro-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL3_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/OEL3_LIMITATIONS.md",
+      "publisher_bytes": 281,
+      "publisher_sha256": "47b139514a06e620fbf0240cb11aa07daf87615b8fedffa97c7b796280b80559",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e483-oel-invented-macro-2026-11-30/OEL3_PREREGISTRATION.json",
+      "bundle": "e483-oel-invented-macro-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL3_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/OEL3_PREREGISTRATION.json",
+      "publisher_bytes": 1139,
+      "publisher_sha256": "c27a40a60647ea5c1a30db3356b9cbdec377eef073a66fad2c808cd1ab385cb5",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e483-oel-invented-macro-2026-11-30/OEL3_RUN_REPORT.json",
+      "bundle": "e483-oel-invented-macro-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL3_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/OEL3_RUN_REPORT.json",
+      "publisher_bytes": 35072,
+      "publisher_sha256": "ee2bd2465adcec4707e1079d5f494fbd60b512d3ceee1e046969e6c3603dcb3a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e482-oel-fresh-salt-2026-11-30",
+      "original_filename": "OEL2_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/OEL2_ENGINE_FREEZE.json",
+      "publisher_bytes": 471,
+      "publisher_sha256": "5fae72bca7e4be53f1eba73884a2ba94fe249318917c145bcb3b7b3c065005ee",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e482-oel-fresh-salt-2026-11-30/OEL2_FINAL_REPORT.md",
+      "bundle": "e482-oel-fresh-salt-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL2_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/OEL2_FINAL_REPORT.md",
+      "publisher_bytes": 1212,
+      "publisher_sha256": "25c5a529e23b4a8e7b6af7bb7c90d73573e850af659871f428a8114e36024181",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e482-oel-fresh-salt-2026-11-30/OEL2_LIMITATIONS.md",
+      "bundle": "e482-oel-fresh-salt-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL2_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/OEL2_LIMITATIONS.md",
+      "publisher_bytes": 375,
+      "publisher_sha256": "d3e653f39fd320a99ca788d3c9b98967e82b2479647fd3f731463a9d784de37b",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e482-oel-fresh-salt-2026-11-30/OEL2_PREREGISTRATION.json",
+      "bundle": "e482-oel-fresh-salt-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL2_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/OEL2_PREREGISTRATION.json",
+      "publisher_bytes": 1512,
+      "publisher_sha256": "652e4c40dfd67c9828e8742bde39dc71fe990cb8d434a46caa475238812d0e70",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e482-oel-fresh-salt-2026-11-30",
+      "original_filename": "SALTS.revealed.json",
+      "original_url": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/SALTS.revealed.json",
+      "publisher_bytes": 64,
+      "publisher_sha256": "295756a2f11340f7a189cf41ed55d9b10f2f6496da7393863c70a4f5b34904bc",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e481-oel-open-ended-lineage-2026-11-30/OEL_DEVIATIONS.json",
+      "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/OEL_DEVIATIONS.json",
+      "publisher_bytes": 4181,
+      "publisher_sha256": "c231185285927e88300a2fd5fec68023a3f9d63452ed55f44529fde5ca00dc13",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+      "original_filename": "OEL_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/OEL_ENGINE_FREEZE.json",
+      "publisher_bytes": 551,
+      "publisher_sha256": "3d917a89e5a71e7b554815286fcc4e250cdf61fa11f6656c7127fe93d46276d4",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e481-oel-open-ended-lineage-2026-11-30/OEL_FINAL_REPORT.md",
+      "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/OEL_FINAL_REPORT.md",
+      "publisher_bytes": 2033,
+      "publisher_sha256": "3922296e898a7c7cbcbd2fae51a5b01919b5953718b9a8618d66699b5cb05739",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e481-oel-open-ended-lineage-2026-11-30/OEL_LIMITATIONS.md",
+      "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/OEL_LIMITATIONS.md",
+      "publisher_bytes": 767,
+      "publisher_sha256": "76af80562c4731a5cc937d46d2339ac536b158c45b4bd8010a40b98c96f35fb5",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e481-oel-open-ended-lineage-2026-11-30/OEL_PREREGISTRATION.json",
+      "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+      "http": 200,
+      "original_filename": "OEL_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/OEL_PREREGISTRATION.json",
+      "publisher_bytes": 3991,
+      "publisher_sha256": "c22c9b1551021af2bf147f38348241db1c1aaab4bc8e80bf28e3f02c8ed8e445",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e479-cdx-capability-dominance-2026-11-29/CDX_PREREGISTRATION.json",
+      "bundle": "e479-cdx-capability-dominance-2026-11-29",
+      "http": 200,
+      "original_filename": "CDX_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e479-cdx-capability-dominance-2026-11-29/CDX_PREREGISTRATION.json",
+      "publisher_bytes": 1297,
+      "publisher_sha256": "07572a9074d9148653120876f189590428eb4b0a17ffd5465fac30edc8527897",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e479-cdx-capability-dominance-2026-11-29/CDX_RUN_REPORT.json",
+      "bundle": "e479-cdx-capability-dominance-2026-11-29",
+      "http": 200,
+      "original_filename": "CDX_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e479-cdx-capability-dominance-2026-11-29/CDX_RUN_REPORT.json",
+      "publisher_bytes": 24922,
+      "publisher_sha256": "31dd40c958c693da17381124a5aeeee9af08bb25751d73bc668e2b09d352b445",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e479-cdx-capability-dominance-2026-11-29/LIMITATIONS.md",
+      "bundle": "e479-cdx-capability-dominance-2026-11-29",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e479-cdx-capability-dominance-2026-11-29/LIMITATIONS.md",
+      "publisher_bytes": 448,
+      "publisher_sha256": "570c7ee05721ef0cf1b7f9edd4e32da43056ff8159525ed935e10269e6fce7a8",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e479-cdx-capability-dominance-2026-11-29",
+      "original_filename": "verify_cdx_offline.py",
+      "publisher_bytes": 1928,
+      "publisher_sha256": "923086d55a1ab7dcd508247123442ff0554e8e2dfe7a922757eadb59f3283d26",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e478-srs-shift-robust-selection-2026-11-29/LIMITATIONS.md",
+      "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e478-srs-shift-robust-selection-2026-11-29/LIMITATIONS.md",
+      "publisher_bytes": 496,
+      "publisher_sha256": "a5386fe8afde57575965954f58c704a6bdfcdcd9275c0d22face40413907f488",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e478-srs-shift-robust-selection-2026-11-29/SRS_PREREGISTRATION.json",
+      "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+      "http": 200,
+      "original_filename": "SRS_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e478-srs-shift-robust-selection-2026-11-29/SRS_PREREGISTRATION.json",
+      "publisher_bytes": 1727,
+      "publisher_sha256": "78427572d0a1f82739371b037ec59d0fa1fa1a7aea3528cca740135c0d106b16",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e478-srs-shift-robust-selection-2026-11-29/SRS_RUN_REPORT.json",
+      "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+      "http": 200,
+      "original_filename": "SRS_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e478-srs-shift-robust-selection-2026-11-29/SRS_RUN_REPORT.json",
+      "publisher_bytes": 240814,
+      "publisher_sha256": "c0840061ae1188d90a00583894624b461338a4143724c54aeffdfbbc612ca1eb",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+      "original_filename": "verify_srs_offline.py",
+      "publisher_bytes": 2660,
+      "publisher_sha256": "dbb169367d43add236b9082df00f42867b98f9fbfb8cba1b562193de298e4948",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e477-rsn-resolution-2026-11-29/LIMITATIONS.md",
+      "bundle": "e477-rsn-resolution-2026-11-29",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e477-rsn-resolution-2026-11-29/LIMITATIONS.md",
+      "publisher_bytes": 514,
+      "publisher_sha256": "3ca24e8da55fae8778f9a69f561737da48f2b9ab77dd9038a69f7f5f7c47a2b6",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e477-rsn-resolution-2026-11-29/RSN_PREREGISTRATION.json",
+      "bundle": "e477-rsn-resolution-2026-11-29",
+      "http": 200,
+      "original_filename": "RSN_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e477-rsn-resolution-2026-11-29/RSN_PREREGISTRATION.json",
+      "publisher_bytes": 1419,
+      "publisher_sha256": "f260c3b36885916ec91e0d903eb55adf46456da695d1574d20041efb96d43a8b",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e477-rsn-resolution-2026-11-29/RSN_RUN_REPORT.json",
+      "bundle": "e477-rsn-resolution-2026-11-29",
+      "http": 200,
+      "original_filename": "RSN_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e477-rsn-resolution-2026-11-29/RSN_RUN_REPORT.json",
+      "publisher_bytes": 116560,
+      "publisher_sha256": "a68e5ad7156480477e407bca632c0ef0fde3c117a7b65b875126f9ec63239a82",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e477-rsn-resolution-2026-11-29",
+      "original_filename": "verify_rsn_offline.py",
+      "publisher_bytes": 2353,
+      "publisher_sha256": "3e03e679f9b658d120aa5f615c56c96f23e5951f251c475f5e1cafde2f9d82db",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+      "original_filename": "ICO_ENGINE_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e476-ico-intelligence-compounding-2026-11-29/ICO_ENGINE_FREEZE.json",
+      "publisher_bytes": 335,
+      "publisher_sha256": "a478b2ac416794bdfa9c6aa6307f44286f8b82aa85276640ceb7adf1367cdb04",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+      "original_filename": "ICO_MEMORY.json",
+      "original_url": "https://clawx.click/evidence/e476-ico-intelligence-compounding-2026-11-29/ICO_MEMORY.json",
+      "publisher_bytes": 1129,
+      "publisher_sha256": "1eab3da910c9a9ed470fcfb3133a3658964d6094c5b7466c1ea01061663e9e8c",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e476-ico-intelligence-compounding-2026-11-29/ICO_PREREGISTRATION.json",
+      "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+      "http": 200,
+      "original_filename": "ICO_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e476-ico-intelligence-compounding-2026-11-29/ICO_PREREGISTRATION.json",
+      "publisher_bytes": 2762,
+      "publisher_sha256": "ee41ae83ab770c323a0adc022def2be37e56ef1e5f4210eb54aa8b57068e5328",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e476-ico-intelligence-compounding-2026-11-29/ICO_RUN_REPORT.json",
+      "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+      "http": 200,
+      "original_filename": "ICO_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e476-ico-intelligence-compounding-2026-11-29/ICO_RUN_REPORT.json",
+      "publisher_bytes": 61436,
+      "publisher_sha256": "7a1c9305cf1552475393f8b8de70abe45d3ac8790ddd231ae2eb3da8124c2754",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e476-ico-intelligence-compounding-2026-11-29/LIMITATIONS.md",
+      "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+      "http": 200,
+      "original_filename": "LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e476-ico-intelligence-compounding-2026-11-29/LIMITATIONS.md",
+      "publisher_bytes": 739,
+      "publisher_sha256": "5dca0aa6e9f483d4811dc488ca785fa455c790ec2e1a4d0c4f93d1b61ae397b6",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e475-pvr-partial-verification-2026-11-29",
+      "original_filename": "PVR_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/PVR_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 404,
+      "publisher_sha256": "ee95afe73b52e52c0d85552821d0b888dca0d50525cf6b24e767a29379b80f87",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e475-pvr-partial-verification-2026-11-29/PVR_DEVIATIONS.json",
+      "bundle": "e475-pvr-partial-verification-2026-11-29",
+      "http": 200,
+      "original_filename": "PVR_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/PVR_DEVIATIONS.json",
+      "publisher_bytes": 269,
+      "publisher_sha256": "d263735327128f26f2f8fe0bc0110955ea6b6423a3415465da1115333b81953a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e475-pvr-partial-verification-2026-11-29",
+      "original_filename": "PVR_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/PVR_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 125,
+      "publisher_sha256": "a7399e7c0c0002096f4d886ffe441ff71314c24fe1ef1829e455147c1ccd98f6",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e475-pvr-partial-verification-2026-11-29/PVR_FINAL_REPORT.md",
+      "bundle": "e475-pvr-partial-verification-2026-11-29",
+      "http": 200,
+      "original_filename": "PVR_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/PVR_FINAL_REPORT.md",
+      "publisher_bytes": 1473,
+      "publisher_sha256": "21af575958219cb7524a3cb4e81a814db57132e4bfce37dee0585d8870562fbb",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e475-pvr-partial-verification-2026-11-29/PVR_LIMITATIONS.md",
+      "bundle": "e475-pvr-partial-verification-2026-11-29",
+      "http": 200,
+      "original_filename": "PVR_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/PVR_LIMITATIONS.md",
+      "publisher_bytes": 811,
+      "publisher_sha256": "0e05e7d77c315e9ffa54d2d44eb7aae98cbd588312f1d82e684789308538cf00",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e474-vbi-value-of-information-2026-11-29",
+      "original_filename": "SALTS.json",
+      "original_url": "https://clawx.click/evidence/e474-vbi-value-of-information-2026-11-29/SALTS.json",
+      "publisher_bytes": 158,
+      "publisher_sha256": "13e3a9cb5e06f5aa67e6dd0a14704677292ba4fce67062441ffe5e96926d2ed0",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e474-vbi-value-of-information-2026-11-29",
+      "original_filename": "VBI_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e474-vbi-value-of-information-2026-11-29/VBI_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 410,
+      "publisher_sha256": "3b223e61831e2441564c215980dce1873f90909bcb273f9d7501d8c5c4e6e1b2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e474-vbi-value-of-information-2026-11-29/VBI_DEVIATIONS.json",
+      "bundle": "e474-vbi-value-of-information-2026-11-29",
+      "http": 200,
+      "original_filename": "VBI_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e474-vbi-value-of-information-2026-11-29/VBI_DEVIATIONS.json",
+      "publisher_bytes": 542,
+      "publisher_sha256": "2eb75b26fc0341af21141f979f6285f1f7bafbcd946ca85a6cb0cc3385e55a12",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e474-vbi-value-of-information-2026-11-29",
+      "original_filename": "VBI_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e474-vbi-value-of-information-2026-11-29/VBI_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 125,
+      "publisher_sha256": "876a43d9f5dfe98692093cc1a6f139ac4f815b8f1f6b85c1960a836ecbf7ee5c",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e474-vbi-value-of-information-2026-11-29/VBI_FINAL_REPORT.md",
+      "bundle": "e474-vbi-value-of-information-2026-11-29",
+      "http": 200,
+      "original_filename": "VBI_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e474-vbi-value-of-information-2026-11-29/VBI_FINAL_REPORT.md",
+      "publisher_bytes": 1388,
+      "publisher_sha256": "3d60b172c70152cc66d5b5051413890031839a3f9794fd2e12a7ecb1b6efa216",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e473-gbx-succession-verifier-2026-11-29",
+      "original_filename": "GBX_README.md",
+      "original_url": "https://clawx.click/evidence/e473-gbx-succession-verifier-2026-11-29/GBX_README.md",
+      "publisher_bytes": 554,
+      "publisher_sha256": "467f6e9458a49f129e6c140263ed8fa4f6348233d5bf276fd15c579329a7072d",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e473-gbx-succession-verifier-2026-11-29/GBX_REPORT.json",
+      "bundle": "e473-gbx-succession-verifier-2026-11-29",
+      "http": 200,
+      "original_filename": "GBX_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e473-gbx-succession-verifier-2026-11-29/GBX_REPORT.json",
+      "publisher_bytes": 1276,
+      "publisher_sha256": "827f25ca5d5a75fe9306339ff3125de60180a6fe831059b9a75d026518d84a76",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e473-gbx-succession-verifier-2026-11-29",
+      "original_filename": "GMA_PREDECESSOR.json",
+      "original_url": "https://clawx.click/evidence/e473-gbx-succession-verifier-2026-11-29/GMA_PREDECESSOR.json",
+      "publisher_bytes": 9019,
+      "publisher_sha256": "3746227b8b6ada317f3da4a75b47461aa695c7dd459b8e032599cbb8ef65ad06",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e473-gbx-succession-verifier-2026-11-29",
+      "original_filename": "GMX_CERTIFICATE.json",
+      "original_url": "https://clawx.click/evidence/e473-gbx-succession-verifier-2026-11-29/GMX_CERTIFICATE.json",
+      "publisher_bytes": 13357,
+      "publisher_sha256": "040f4df33f1de9109ad11f2750fc0567b91b29485ad871502a24f63114d9493d",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e473-gbx-succession-verifier-2026-11-29",
+      "original_filename": "verify_gbx_offline.py",
+      "publisher_bytes": 3047,
+      "publisher_sha256": "68d6ec952c5a6a5b48f6f5db62246706e1634bbf24be16f0f09b48f6e0da8095",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e472-gmx-certificate-succession-2026-11-29",
+      "original_filename": "GMA_PREDECESSOR.json",
+      "original_url": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/GMA_PREDECESSOR.json",
+      "publisher_bytes": 9019,
+      "publisher_sha256": "3746227b8b6ada317f3da4a75b47461aa695c7dd459b8e032599cbb8ef65ad06",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e472-gmx-certificate-succession-2026-11-29",
+      "original_filename": "GMX_CERTIFICATE.json",
+      "original_url": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/GMX_CERTIFICATE.json",
+      "publisher_bytes": 13357,
+      "publisher_sha256": "040f4df33f1de9109ad11f2750fc0567b91b29485ad871502a24f63114d9493d",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e472-gmx-certificate-succession-2026-11-29/GMX_LIMITATIONS.md",
+      "bundle": "e472-gmx-certificate-succession-2026-11-29",
+      "http": 200,
+      "original_filename": "GMX_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/GMX_LIMITATIONS.md",
+      "publisher_bytes": 508,
+      "publisher_sha256": "72214283f3d609e871178eaa0df49c9dbc0b1d97ba36ae55bb56938b9e55020c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e472-gmx-certificate-succession-2026-11-29",
+      "original_filename": "GMX_PUBLIC_SUMMARY.md",
+      "original_url": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/GMX_PUBLIC_SUMMARY.md",
+      "publisher_bytes": 338,
+      "publisher_sha256": "516f278e1e3e491002bdec3730df4cd0bc901e93b04c735f95d1cd7ccb6f776c",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e472-gmx-certificate-succession-2026-11-29",
+      "original_filename": "GMX_README.md",
+      "original_url": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/GMX_README.md",
+      "publisher_bytes": 1169,
+      "publisher_sha256": "e96b684ddcce03fb01467810f2f9652928c57897dc32b97849829e7b870921cb",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e471-gmc-browser-verify-2026-11-29",
+      "original_filename": "GMA_CERTIFICATE.json",
+      "original_url": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/GMA_CERTIFICATE.json",
+      "publisher_bytes": 9019,
+      "publisher_sha256": "3746227b8b6ada317f3da4a75b47461aa695c7dd459b8e032599cbb8ef65ad06",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e471-gmc-browser-verify-2026-11-29",
+      "original_filename": "GMA_SCOPE.json",
+      "original_url": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/GMA_SCOPE.json",
+      "publisher_bytes": 662,
+      "publisher_sha256": "e51bb7aa81eef2c095cd76deda4de1161aeb725b594fe47a1a966a4071687551",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e471-gmc-browser-verify-2026-11-29",
+      "original_filename": "GMA_SEAL_SNAPSHOT.json",
+      "original_url": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/GMA_SEAL_SNAPSHOT.json",
+      "publisher_bytes": 3177,
+      "publisher_sha256": "487f051998d2c84a0119ee0e1edaeeb09640e144c346298022b332ec6c486fff",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e471-gmc-browser-verify-2026-11-29",
+      "original_filename": "GMC_README.md",
+      "original_url": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/GMC_README.md",
+      "publisher_bytes": 654,
+      "publisher_sha256": "47304e4e58e8caa2aeacdfb0079b67c691575fb679f0242a48244bfd53e9607e",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e471-gmc-browser-verify-2026-11-29/GMC_REPORT.json",
+      "bundle": "e471-gmc-browser-verify-2026-11-29",
+      "http": 200,
+      "original_filename": "GMC_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/GMC_REPORT.json",
+      "publisher_bytes": 739,
+      "publisher_sha256": "97981428717134f54fb8f80f431522139f66b18423498b7cf6318c4940b18fb1",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e470-gma-assurance-certificate-2026-11-29",
+      "original_filename": "GMA_CERTIFICATE.json",
+      "original_url": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/GMA_CERTIFICATE.json",
+      "publisher_bytes": 9019,
+      "publisher_sha256": "3746227b8b6ada317f3da4a75b47461aa695c7dd459b8e032599cbb8ef65ad06",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e470-gma-assurance-certificate-2026-11-29/GMA_LIMITATIONS.md",
+      "bundle": "e470-gma-assurance-certificate-2026-11-29",
+      "http": 200,
+      "original_filename": "GMA_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/GMA_LIMITATIONS.md",
+      "publisher_bytes": 779,
+      "publisher_sha256": "5899d36a0e8ae25e6ebaeac48f67d78ee4cda50f3962f4e26caed90c68297a21",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e470-gma-assurance-certificate-2026-11-29",
+      "original_filename": "GMA_PUBLIC_SUMMARY.md",
+      "original_url": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/GMA_PUBLIC_SUMMARY.md",
+      "publisher_bytes": 537,
+      "publisher_sha256": "ebb6140a21f868e3a83b168595e570c67b4a994120e7e03877c13a6679ec1baa",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e470-gma-assurance-certificate-2026-11-29",
+      "original_filename": "GMA_README.md",
+      "original_url": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/GMA_README.md",
+      "publisher_bytes": 915,
+      "publisher_sha256": "00a3600b063e2e4d9ec30b4e0c3b5aa25c8ba7ef1aac84f61625a9e8a6e72419",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e470-gma-assurance-certificate-2026-11-29",
+      "original_filename": "GMA_SCOPE.json",
+      "original_url": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/GMA_SCOPE.json",
+      "publisher_bytes": 662,
+      "publisher_sha256": "e51bb7aa81eef2c095cd76deda4de1161aeb725b594fe47a1a966a4071687551",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e469-ebq-experiment-queue-2026-11-28",
+      "original_filename": "EBQ_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/EBQ_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 433,
+      "publisher_sha256": "c84ba0a8ee0042113aec4b671faa9cd040f85db8a45ec8ca56b727d2e9b2d37e",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e469-ebq-experiment-queue-2026-11-28/EBQ_DEVIATIONS.json",
+      "bundle": "e469-ebq-experiment-queue-2026-11-28",
+      "http": 200,
+      "original_filename": "EBQ_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/EBQ_DEVIATIONS.json",
+      "publisher_bytes": 569,
+      "publisher_sha256": "24ce4efb5fa25a2a9fb79f3ef183e8ff83a11541ce8f11227c95c620a1bb3aad",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e469-ebq-experiment-queue-2026-11-28",
+      "original_filename": "EBQ_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/EBQ_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 125,
+      "publisher_sha256": "d318768abb1e54920efb2d147fd4e1ccb7d8edf773cc714d864f4b88821b20c8",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e469-ebq-experiment-queue-2026-11-28/EBQ_FINAL_REPORT.md",
+      "bundle": "e469-ebq-experiment-queue-2026-11-28",
+      "http": 200,
+      "original_filename": "EBQ_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/EBQ_FINAL_REPORT.md",
+      "publisher_bytes": 1542,
+      "publisher_sha256": "bc0c2453c2204b1b0b7f761c0bab80d31bb0f9da01a14d7538537e7c4c494ece",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e469-ebq-experiment-queue-2026-11-28/EBQ_LIMITATIONS.md",
+      "bundle": "e469-ebq-experiment-queue-2026-11-28",
+      "http": 200,
+      "original_filename": "EBQ_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/EBQ_LIMITATIONS.md",
+      "publisher_bytes": 742,
+      "publisher_sha256": "229a4f06d5ab0ba1371612d1e0287a51195c0ed753bfba883576ccd16660721a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+      "original_filename": "EVS_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/EVS_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 429,
+      "publisher_sha256": "e5dfa1383abef02aa29d31e968eb2ac096660fe763e05653f6f31f7a2b9942f1",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e468-evs-evaluation-commitment-2026-11-28/EVS_DEVIATIONS.json",
+      "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+      "http": 200,
+      "original_filename": "EVS_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/EVS_DEVIATIONS.json",
+      "publisher_bytes": 813,
+      "publisher_sha256": "d4796f1a8d22e7f0a80bd21040ba607c2b43a180b6d78efdd789668c4d3be7c6",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+      "original_filename": "EVS_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/EVS_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "94ecd2c6183d2597c76e876d745f050e243d995f3b03b6db7f5e33adbfea8929",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e468-evs-evaluation-commitment-2026-11-28/EVS_FINAL_REPORT.md",
+      "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+      "http": 200,
+      "original_filename": "EVS_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/EVS_FINAL_REPORT.md",
+      "publisher_bytes": 1682,
+      "publisher_sha256": "06078e0aa08055639da631cae787bdc6f501ae399b5b4212d9b85ddd72b289f7",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e468-evs-evaluation-commitment-2026-11-28/EVS_LIMITATIONS.md",
+      "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+      "http": 200,
+      "original_filename": "EVS_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/EVS_LIMITATIONS.md",
+      "publisher_bytes": 982,
+      "publisher_sha256": "a7f311fb4e69ce39266428571aeac3fdd08a8742ed0ad42b7b113bd6c69e67fd",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+      "original_filename": "NFC_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/NFC_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 337,
+      "publisher_sha256": "80c5005766439c9b3f406cdeb0dbebe37159b72ac3283f7b33e541365698f1f8",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-nfc-nonstationary-forecast-2026-11-28/NFC_DEVIATIONS.json",
+      "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+      "http": 200,
+      "original_filename": "NFC_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/NFC_DEVIATIONS.json",
+      "publisher_bytes": 544,
+      "publisher_sha256": "9a8438bc0819d50b908f1a6e09dac4e6390e32ea034aa7cadfb42b0fbdc14095",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+      "original_filename": "NFC_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/NFC_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 73,
+      "publisher_sha256": "e297bf84bff44643e63fff6abf55ce59d7e48cc3542cd2b957b9bad30028415e",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-nfc-nonstationary-forecast-2026-11-28/NFC_FINAL_REPORT.md",
+      "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+      "http": 200,
+      "original_filename": "NFC_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/NFC_FINAL_REPORT.md",
+      "publisher_bytes": 1668,
+      "publisher_sha256": "47d38b264bd61ae8204593252e725e81e4da34bd44b8f75e1c3e2655aac36a2f",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-nfc-nonstationary-forecast-2026-11-28/NFC_LIMITATIONS.md",
+      "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+      "http": 200,
+      "original_filename": "NFC_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/NFC_LIMITATIONS.md",
+      "publisher_bytes": 1266,
+      "publisher_sha256": "cc71e538c02478940b228135c5ba368ba1b13c38dd64bc67c47f3d6b3eb97c90",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+      "original_filename": "RPL_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/RPL_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 498,
+      "publisher_sha256": "c9f38edc18138ae50d4b0bc498b6a183ec5d393ca24e39df98c7cbc78a63c3f9",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-rpl-reproduction-gate-2026-11-28/RPL_DEVIATIONS.json",
+      "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+      "http": 200,
+      "original_filename": "RPL_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/RPL_DEVIATIONS.json",
+      "publisher_bytes": 401,
+      "publisher_sha256": "43d09206ce739bd645d7c16546abcb6e65944307f7a2d8d9588037c658b02f2d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+      "original_filename": "RPL_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/RPL_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "89685b5cd453aaf774ca4209f07a0e1911b785657529ada9ea547d9bb8b1d233",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-rpl-reproduction-gate-2026-11-28/RPL_FINAL_REPORT.md",
+      "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+      "http": 200,
+      "original_filename": "RPL_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/RPL_FINAL_REPORT.md",
+      "publisher_bytes": 1954,
+      "publisher_sha256": "63cb583894ddf47d5b8ce8de427e91384784ffcb78e29ca69aa43f622b42ab4a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-rpl-reproduction-gate-2026-11-28/RPL_LIMITATIONS.md",
+      "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+      "http": 200,
+      "original_filename": "RPL_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/RPL_LIMITATIONS.md",
+      "publisher_bytes": 1059,
+      "publisher_sha256": "f755dfe575caebe8659256789583fa88584dd0e64734a8ba1008b21df42419b3",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+      "original_filename": "ESR_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/ESR_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 457,
+      "publisher_sha256": "3d797dff8042c5905d56c2fd5699a65a2fd707a5ae163d555bd3046e3617bbb3",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-esr-escrow-lifecycle-2026-11-28/ESR_DEVIATIONS.json",
+      "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+      "http": 200,
+      "original_filename": "ESR_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/ESR_DEVIATIONS.json",
+      "publisher_bytes": 919,
+      "publisher_sha256": "a2c361f68373fce47f38d189284178a2c0df9f168676fc18b2d9ea7213e7f5aa",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+      "original_filename": "ESR_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/ESR_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "358b1510bedb20895b6cd655e3cbcfec058bfe47e490e6294cf79991dd321db8",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-esr-escrow-lifecycle-2026-11-28/ESR_FINAL_REPORT.md",
+      "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+      "http": 200,
+      "original_filename": "ESR_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/ESR_FINAL_REPORT.md",
+      "publisher_bytes": 2068,
+      "publisher_sha256": "7c07a9fab91240b3857cd487833205f42e21a3acb51a2d62288176e47f0076ad",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-esr-escrow-lifecycle-2026-11-28/ESR_LIMITATIONS.md",
+      "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+      "http": 200,
+      "original_filename": "ESR_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/ESR_LIMITATIONS.md",
+      "publisher_bytes": 1482,
+      "publisher_sha256": "00b9a8c2022b8d8db5567be01791f21f4b12de905619db52fae73444197291b7",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e466-prc-experiment-contract-2026-11-28",
+      "original_filename": "PRC_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/PRC_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 425,
+      "publisher_sha256": "f1c9960863e28811c60caf369f614b761f6b1c15e403c1727e30b9522c8058d1",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-prc-experiment-contract-2026-11-28/PRC_DEVIATIONS.json",
+      "bundle": "e466-prc-experiment-contract-2026-11-28",
+      "http": 200,
+      "original_filename": "PRC_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/PRC_DEVIATIONS.json",
+      "publisher_bytes": 385,
+      "publisher_sha256": "4d47e33f4450a989c73555e9e0a72f589cef87c3cc3e61ebdb7d860a93f07259",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e466-prc-experiment-contract-2026-11-28",
+      "original_filename": "PRC_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/PRC_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "93bb399b25bfbb06e8d8544cb30ce2c44024fc56f9c8bf6b214b70e0fa24c131",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-prc-experiment-contract-2026-11-28/PRC_FINAL_REPORT.md",
+      "bundle": "e466-prc-experiment-contract-2026-11-28",
+      "http": 200,
+      "original_filename": "PRC_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/PRC_FINAL_REPORT.md",
+      "publisher_bytes": 1899,
+      "publisher_sha256": "1edf91ff4cc796582890959dedefef037ad5167b470d3e356902a6ee3d284305",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-prc-experiment-contract-2026-11-28/PRC_LIMITATIONS.md",
+      "bundle": "e466-prc-experiment-contract-2026-11-28",
+      "http": 200,
+      "original_filename": "PRC_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/PRC_LIMITATIONS.md",
+      "publisher_bytes": 1129,
+      "publisher_sha256": "37ef340656c1d6402247d6d2ddd7eb108f47697c8bb57f3815236cc7f91f1768",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-evg-bounded-memory-2026-11-28",
+      "original_filename": "EVG_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/EVG_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 552,
+      "publisher_sha256": "394896b9a2913f7fdd872f0288681ae9f96fff8df91ba092c4a0dc54e1a06b94",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-evg-bounded-memory-2026-11-28/EVG_DEVIATIONS.json",
+      "bundle": "e464-evg-bounded-memory-2026-11-28",
+      "http": 200,
+      "original_filename": "EVG_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/EVG_DEVIATIONS.json",
+      "publisher_bytes": 1997,
+      "publisher_sha256": "b913fd998ff33ea4746a7e0e1065880402285b92c8e7e58af816d39b10e2e420",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-evg-bounded-memory-2026-11-28",
+      "original_filename": "EVG_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/EVG_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "a23ac3af6235963f77a7cb4cb51523abb546249007fae938998457177ff96901",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-evg-bounded-memory-2026-11-28/EVG_FINAL_REPORT.md",
+      "bundle": "e464-evg-bounded-memory-2026-11-28",
+      "http": 200,
+      "original_filename": "EVG_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/EVG_FINAL_REPORT.md",
+      "publisher_bytes": 2062,
+      "publisher_sha256": "68526aed8616ec5717bbc9f9e5048e67e0fda72bf3c2ea52b09f478a7c2778f4",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-evg-bounded-memory-2026-11-28/EVG_LIMITATIONS.md",
+      "bundle": "e464-evg-bounded-memory-2026-11-28",
+      "http": 200,
+      "original_filename": "EVG_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/EVG_LIMITATIONS.md",
+      "publisher_bytes": 1197,
+      "publisher_sha256": "e3faa812a80cc5a4174f288f5221bd2262ce63d96c6c2a7109c1578647caf63c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+      "original_filename": "CFS_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/CFS_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 369,
+      "publisher_sha256": "39fb4a32a37058a668f33a7de71068a96bdb05d29e6e7db218896b83b91dd369",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-cfs-calibrated-forecast-2026-11-28/CFS_DEVIATIONS.json",
+      "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+      "http": 200,
+      "original_filename": "CFS_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/CFS_DEVIATIONS.json",
+      "publisher_bytes": 60,
+      "publisher_sha256": "20547a76af06a5168c3668059c559ec3cb83de1961f3663372463fee51bd14ed",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+      "original_filename": "CFS_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/CFS_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 73,
+      "publisher_sha256": "3fd5ddfe1768b7654d0487338efcb388764ad2cfc860c93da2d020c211f1a1df",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-cfs-calibrated-forecast-2026-11-28/CFS_FINAL_REPORT.md",
+      "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+      "http": 200,
+      "original_filename": "CFS_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/CFS_FINAL_REPORT.md",
+      "publisher_bytes": 1970,
+      "publisher_sha256": "953cab8009d438429becf7652b0d86a7f69e3512647765cdd7fa394e7510893e",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-cfs-calibrated-forecast-2026-11-28/CFS_LIMITATIONS.md",
+      "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+      "http": 200,
+      "original_filename": "CFS_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/CFS_LIMITATIONS.md",
+      "publisher_bytes": 1581,
+      "publisher_sha256": "7a0de40fb1a1754a2aa87f9e8e8395cabc797bf4710448625cbe3e87aefc0029",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e465-tse-test-set-escrow-2026-11-28",
+      "original_filename": "SALTS.json",
+      "original_url": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/SALTS.json",
+      "publisher_bytes": 158,
+      "publisher_sha256": "f638c6483636710c7a10839db4beefa2004bc46baf34705c333a05cd39b14fc2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e465-tse-test-set-escrow-2026-11-28",
+      "original_filename": "TSE_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/TSE_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 524,
+      "publisher_sha256": "45b0edb8cabf19cd35d30bfe3f66f01263463f3d20589625e0b626ebc0b66537",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e465-tse-test-set-escrow-2026-11-28",
+      "original_filename": "TSE_CONFIRM.json",
+      "original_url": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/TSE_CONFIRM.json",
+      "publisher_bytes": 3671,
+      "publisher_sha256": "319ef1327a402b0de97db19eef6bade20910707b00b9e8e6395db5a51b88bb5d",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-tse-test-set-escrow-2026-11-28/TSE_DEVIATIONS.json",
+      "bundle": "e465-tse-test-set-escrow-2026-11-28",
+      "http": 200,
+      "original_filename": "TSE_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/TSE_DEVIATIONS.json",
+      "publisher_bytes": 1074,
+      "publisher_sha256": "ef9ee20388fc8f71c4257bf9d81b7847861f0b594a1a6e9c9b0a916d47af098f",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e465-tse-test-set-escrow-2026-11-28",
+      "original_filename": "TSE_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/TSE_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "2f906b32939e9b186ecb74e0abc31e94ad003b4875a5218316211e0ffe36c02b",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+      "original_filename": "EBL_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 389,
+      "publisher_sha256": "6215e98daf823831da2b972544d226e5ea0a1f5f7e7bd75d984d60349c66e63f",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_DEVIATIONS.json",
+      "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "EBL_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_DEVIATIONS.json",
+      "publisher_bytes": 1003,
+      "publisher_sha256": "d7c39258399fedd516ebe943e6b3a6b2671cbfaeaab8b3691a50103c89bac00a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+      "original_filename": "EBL_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "c9d70b15e727226e714f89b0e47dcfd4e4143216f9ad24ec8b59a69a6dcdeb43",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_FINAL_REPORT.md",
+      "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "EBL_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_FINAL_REPORT.md",
+      "publisher_bytes": 2035,
+      "publisher_sha256": "fd1f89814c40c60ea08c4d169766f640cadf7ab0d4b007412fb30ce6f4ffa51d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_LIMITATIONS.md",
+      "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "EBL_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_LIMITATIONS.md",
+      "publisher_bytes": 1513,
+      "publisher_sha256": "c666134a1b2805eded3f716ed5a11a32c8f68c53f1f1d253f95ab0bf489cc517",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-promotion-gate-2026-11-28",
+      "original_filename": "PGL_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/PGL_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 441,
+      "publisher_sha256": "be7265fa3a7503aa07adc4e67adf4cee5967821f6c78824cad93100511a7e7f3",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-promotion-gate-2026-11-28/PGL_DEVIATIONS.json",
+      "bundle": "e464-promotion-gate-2026-11-28",
+      "http": 200,
+      "original_filename": "PGL_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/PGL_DEVIATIONS.json",
+      "publisher_bytes": 60,
+      "publisher_sha256": "f1db650de6e7c85927baad13c3b417291b58f35ebcd7c07f71911a9a1bf3f98a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-promotion-gate-2026-11-28",
+      "original_filename": "PGL_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/PGL_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 73,
+      "publisher_sha256": "40b6050111adb4aa8cc5afb0bfca344092a1c157783f4eb8d66ff4b620805625",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-promotion-gate-2026-11-28/PGL_FINAL_REPORT.md",
+      "bundle": "e464-promotion-gate-2026-11-28",
+      "http": 200,
+      "original_filename": "PGL_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/PGL_FINAL_REPORT.md",
+      "publisher_bytes": 1904,
+      "publisher_sha256": "df6c019642890d162eff43484d97f0154bbab991e7cdf7ab138112ef28c6bec8",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-promotion-gate-2026-11-28/PGL_LIMITATIONS.md",
+      "bundle": "e464-promotion-gate-2026-11-28",
+      "http": 200,
+      "original_filename": "PGL_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/PGL_LIMITATIONS.md",
+      "publisher_bytes": 984,
+      "publisher_sha256": "a8b4c395eb23122eafbfd9d3e40d69ab99ef2aa951cf073d38e65e3382da773b",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+      "original_filename": "SALTS.json",
+      "original_url": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/SALTS.json",
+      "publisher_bytes": 158,
+      "publisher_sha256": "3027775d45c79aefc5cd047faa03804021bef8d7069d831da41ac9dd74e6395f",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+      "original_filename": "TCL_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/TCL_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 347,
+      "publisher_sha256": "b7c00cf1e2c958803d6c22dc708fa5d9c465f5e4a37f42e32dfb9a41d0421f09",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-tcl-team-contract-lease-2026-11-28/TCL_DEVIATIONS.json",
+      "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+      "http": 200,
+      "original_filename": "TCL_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/TCL_DEVIATIONS.json",
+      "publisher_bytes": 1057,
+      "publisher_sha256": "6c86553d0f96cde196f08d6c2950d0ab79736e30763f279b01e34a222d5dad09",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+      "original_filename": "TCL_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/TCL_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "1199137ec403992b10c97d59668a497bd863c0da93c300fe2692809ce6ea87d2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-tcl-team-contract-lease-2026-11-28/TCL_FINAL_REPORT.md",
+      "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+      "http": 200,
+      "original_filename": "TCL_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/TCL_FINAL_REPORT.md",
+      "publisher_bytes": 1910,
+      "publisher_sha256": "34f4b22bf39e2569618c1e05ce54d5a5706f7f8706270e4a55b116f0fce5acef",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+      "original_filename": "HDO_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/HDO_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 378,
+      "publisher_sha256": "cb8c9655f5d005b62961b51d313ac02cde7ca9b7dd3581e4b515371600cc2efa",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-hdo-handoff-dividend-2026-11-28/HDO_DEVIATIONS.json",
+      "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+      "http": 200,
+      "original_filename": "HDO_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/HDO_DEVIATIONS.json",
+      "publisher_bytes": 526,
+      "publisher_sha256": "a9b638fa66c8edb458d3938bc643eac64743917647e6959e6b31d9a45d402f25",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+      "original_filename": "HDO_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/HDO_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 73,
+      "publisher_sha256": "edc33fdd0d31b12bd65f9330aef81bc6211e74a42b6a4285518d7f54bee0169d",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-hdo-handoff-dividend-2026-11-28/HDO_FINAL_REPORT.md",
+      "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+      "http": 200,
+      "original_filename": "HDO_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/HDO_FINAL_REPORT.md",
+      "publisher_bytes": 1686,
+      "publisher_sha256": "79eef5a5081a1b8a1f6e1808058240af83ce87b6dd9ccd5687ab8dab1b5117f1",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-hdo-handoff-dividend-2026-11-28/HDO_LIMITATIONS.md",
+      "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+      "http": 200,
+      "original_filename": "HDO_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/HDO_LIMITATIONS.md",
+      "publisher_bytes": 1065,
+      "publisher_sha256": "44ed81f1b3ac9c092d9c5914cd9dfcaebf5651903819366b4dc1bb53023c602c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-truth-maintenance-2026-11-28",
+      "original_filename": "E464T_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/E464T_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 458,
+      "publisher_sha256": "04d274164b8af268c24b49aa695a25943f9d7e4e7a3bd5be5c95e22ad6fca8f8",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-truth-maintenance-2026-11-28/E464T_DEVIATIONS.json",
+      "bundle": "e464-truth-maintenance-2026-11-28",
+      "http": 200,
+      "original_filename": "E464T_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/E464T_DEVIATIONS.json",
+      "publisher_bytes": 383,
+      "publisher_sha256": "278e407c5acb8fc3a532603c1706f036340e90137a2a64e3a893761a6526c659",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e464-truth-maintenance-2026-11-28",
+      "original_filename": "E464T_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/E464T_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "72451e16335999909dfa644e33e4053e9309edb162f85cb2307fabe446d409e2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-truth-maintenance-2026-11-28/E464T_FINAL_REPORT.md",
+      "bundle": "e464-truth-maintenance-2026-11-28",
+      "http": 200,
+      "original_filename": "E464T_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/E464T_FINAL_REPORT.md",
+      "publisher_bytes": 1834,
+      "publisher_sha256": "723662c6612a0be3d5be8262586f18c6037f3c5535ffaaf64605c441764a73e6",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-truth-maintenance-2026-11-28/E464T_LIMITATIONS.md",
+      "bundle": "e464-truth-maintenance-2026-11-28",
+      "http": 200,
+      "original_filename": "E464T_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/E464T_LIMITATIONS.md",
+      "publisher_bytes": 835,
+      "publisher_sha256": "1a2622d4d5316d1d04f10c2594538fa9360b4294f069d939da66c9542511b732",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-discovery-ledger-2026-11-28",
+      "original_filename": "DPL_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/DPL_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 486,
+      "publisher_sha256": "30fb939f5588e7e37f049a3346276c1908c03cc1778f098daa0d897d7e70b9c2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-discovery-ledger-2026-11-28/DPL_DEVIATIONS.json",
+      "bundle": "e463-discovery-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "DPL_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/DPL_DEVIATIONS.json",
+      "publisher_bytes": 60,
+      "publisher_sha256": "08cb108433f9ee775216c314524f780bb6b90976ca2622156f4a4d06741087b2",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-discovery-ledger-2026-11-28",
+      "original_filename": "DPL_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/DPL_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 73,
+      "publisher_sha256": "eef5d224b5966e70d3b310e3ce3d81996f8270c81f1c3c4c16db8e6736c55bc8",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-discovery-ledger-2026-11-28/DPL_FINAL_REPORT.md",
+      "bundle": "e463-discovery-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "DPL_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/DPL_FINAL_REPORT.md",
+      "publisher_bytes": 2006,
+      "publisher_sha256": "8f5b6e3fd587ada240c5bef6a9af875760529efa85cab7d37eb7b04f4de17b49",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-discovery-ledger-2026-11-28/DPL_LIMITATIONS.md",
+      "bundle": "e463-discovery-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "DPL_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/DPL_LIMITATIONS.md",
+      "publisher_bytes": 974,
+      "publisher_sha256": "fe03c60b9fca953d7362fe8cf00a065e164209b148eecf96ac0c2715efa4c2b6",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-selective-action-2026-11-28",
+      "original_filename": "E463S_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e463-selective-action-2026-11-28/E463S_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 406,
+      "publisher_sha256": "16a6279ac03df145dcadb9417e40a0b5b6e1d84afff27454ede97b5e25af4fb2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-selective-action-2026-11-28/E463S_DEVIATIONS.json",
+      "bundle": "e463-selective-action-2026-11-28",
+      "http": 200,
+      "original_filename": "E463S_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e463-selective-action-2026-11-28/E463S_DEVIATIONS.json",
+      "publisher_bytes": 1193,
+      "publisher_sha256": "63201d7babca5bdc2145fc574bb6496387829eb066e7e5eaf36136206cf9ef4c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-selective-action-2026-11-28",
+      "original_filename": "E463S_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e463-selective-action-2026-11-28/E463S_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "4df0f32f3c644be0372471292e7909fade9d2677a14aeafe16d3a2471a648fd1",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-selective-action-2026-11-28/E463S_FINAL_REPORT.md",
+      "bundle": "e463-selective-action-2026-11-28",
+      "http": 200,
+      "original_filename": "E463S_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e463-selective-action-2026-11-28/E463S_FINAL_REPORT.md",
+      "publisher_bytes": 1741,
+      "publisher_sha256": "81bc340fec23733f4e245de1fbdd336e45a1330cda0574e1b54f8957f176010a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-selective-action-2026-11-28/E463S_LIMITATIONS.md",
+      "bundle": "e463-selective-action-2026-11-28",
+      "http": 200,
+      "original_filename": "E463S_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e463-selective-action-2026-11-28/E463S_LIMITATIONS.md",
+      "publisher_bytes": 852,
+      "publisher_sha256": "a74c092234223eb442db038acdd9650bfc7957617dc0ae3a69133da3ed94a492",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+      "original_filename": "CDM_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/CDM_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 380,
+      "publisher_sha256": "6ff35276660aee4d27e0f9d94405416efe3b19097ed1e0279e45360fb8764983",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-cdm-coverage-dividend-2026-11-28/CDM_DEVIATIONS.json",
+      "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+      "http": 200,
+      "original_filename": "CDM_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/CDM_DEVIATIONS.json",
+      "publisher_bytes": 60,
+      "publisher_sha256": "b489be7751ba5c1005cf74226c98a6c0e0e17c6eceaf42b1ec2f1c8f995b8d9a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+      "original_filename": "CDM_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/CDM_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 73,
+      "publisher_sha256": "f8af7b81bfbb6ecf122bd966a99c9a4623475e7d1d507fa652bff1601396e288",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-cdm-coverage-dividend-2026-11-28/CDM_FINAL_REPORT.md",
+      "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+      "http": 200,
+      "original_filename": "CDM_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/CDM_FINAL_REPORT.md",
+      "publisher_bytes": 1819,
+      "publisher_sha256": "1b7f8772702af56b666c20023f482b9ec8cfcb904cd6cffbdf4cc3d9593074e6",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-cdm-coverage-dividend-2026-11-28/CDM_LIMITATIONS.md",
+      "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+      "http": 200,
+      "original_filename": "CDM_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/CDM_LIMITATIONS.md",
+      "publisher_bytes": 1085,
+      "publisher_sha256": "202a3f50fb0115e46c55c9e30c8070928c0e9fe9a77876db71ef615476abc5e3",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461-halo-hedged-alignment-2026-11-28",
+      "original_filename": "HALO_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/HALO_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 489,
+      "publisher_sha256": "cc846d8347cf3a6a5b20e90581cf7107212489e6ee71d3d55efe873123c0cecc",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-halo-hedged-alignment-2026-11-28/HALO_DEVIATIONS.json",
+      "bundle": "e461-halo-hedged-alignment-2026-11-28",
+      "http": 200,
+      "original_filename": "HALO_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/HALO_DEVIATIONS.json",
+      "publisher_bytes": 2220,
+      "publisher_sha256": "d95fbe7aada2f9c9bcde11f3276c04609ec61720cf847cc861e08c6aa289822d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461-halo-hedged-alignment-2026-11-28",
+      "original_filename": "HALO_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/HALO_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 165,
+      "publisher_sha256": "9139d0a7653f0adc967798a09b38cf26950c4c66fca80eb13d0c624b21a61667",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-halo-hedged-alignment-2026-11-28/HALO_FINAL_REPORT.md",
+      "bundle": "e461-halo-hedged-alignment-2026-11-28",
+      "http": 200,
+      "original_filename": "HALO_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/HALO_FINAL_REPORT.md",
+      "publisher_bytes": 1979,
+      "publisher_sha256": "5ba16578d7aa7743c75234db3047d484c3354b9e3e92af56f24632f90d411b29",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-halo-hedged-alignment-2026-11-28/HALO_LIMITATIONS.md",
+      "bundle": "e461-halo-hedged-alignment-2026-11-28",
+      "http": 200,
+      "original_filename": "HALO_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/HALO_LIMITATIONS.md",
+      "publisher_bytes": 1274,
+      "publisher_sha256": "82af6ef69fc663c4ff824a9c4981943743bd8828863bc732e750d251a4cb1fd3",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-tct-team-contract-2026-11-28",
+      "original_filename": "SALTS.json",
+      "original_url": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/SALTS.json",
+      "publisher_bytes": 158,
+      "publisher_sha256": "344f66ec50904bb0f356fb36ed1d3756d4e29dce15393bb2bc9a9f588f1cad95",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e463-tct-team-contract-2026-11-28",
+      "original_filename": "TCT_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/TCT_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 391,
+      "publisher_sha256": "65bdadbedc91564f6baa2100ddbb9ee462247c3e530ba1acab3c94801300ac48",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-tct-team-contract-2026-11-28/TCT_DEVIATIONS.json",
+      "bundle": "e463-tct-team-contract-2026-11-28",
+      "http": 200,
+      "original_filename": "TCT_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/TCT_DEVIATIONS.json",
+      "publisher_bytes": 1056,
+      "publisher_sha256": "be9d5558ccafe6c8bf7428c260b0541cbc0ba8fbd2616197fb2673335b3a53bf",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e463-tct-team-contract-2026-11-28",
+      "original_filename": "TCT_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/TCT_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "0a5a1549957513aa4f8e7c293a3501eb849314bcf3db9066a7f47cca7a7e1563",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-tct-team-contract-2026-11-28/TCT_FINAL_REPORT.md",
+      "bundle": "e463-tct-team-contract-2026-11-28",
+      "http": 200,
+      "original_filename": "TCT_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/TCT_FINAL_REPORT.md",
+      "publisher_bytes": 1949,
+      "publisher_sha256": "97410cd823ddefd892760567429637a7a0721a747e35f9f42d34142a1d1aa44d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e462-alpha-ledger-2026-11-28",
+      "original_filename": "ABP_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/ABP_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 462,
+      "publisher_sha256": "09f8456677f876a9ec60673644977118d9b9ef5905f7b6c6dcc97432420f2d4f",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e462-alpha-ledger-2026-11-28/ABP_DEVIATIONS.json",
+      "bundle": "e462-alpha-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "ABP_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/ABP_DEVIATIONS.json",
+      "publisher_bytes": 60,
+      "publisher_sha256": "a422b3157bfa4f6724f64a66786cfb0e9dd3f298036ee28892715d42b855b539",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e462-alpha-ledger-2026-11-28",
+      "original_filename": "ABP_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/ABP_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 73,
+      "publisher_sha256": "4ce65b2f4a0b72e493c32accf59e1f94963e1a0ea50576abde68242015865151",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e462-alpha-ledger-2026-11-28/ABP_FINAL_REPORT.md",
+      "bundle": "e462-alpha-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "ABP_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/ABP_FINAL_REPORT.md",
+      "publisher_bytes": 2032,
+      "publisher_sha256": "cbb68f6fcf8070f2d6f71f1d38997b5c489a6d056306f50ed1cfa6fe9f241c0e",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e462-alpha-ledger-2026-11-28/ABP_LIMITATIONS.md",
+      "bundle": "e462-alpha-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "ABP_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/ABP_LIMITATIONS.md",
+      "publisher_bytes": 994,
+      "publisher_sha256": "5cde277f3378b1ed8654889bceeb6e7ee873916df3aa628b1e07d0b97b6167ad",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461m-budget-routing-2026-11-28",
+      "original_filename": "E461M_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/E461M_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 413,
+      "publisher_sha256": "b8b8d67d7b01f352444fae8cb7a2ae72897416912535c6457f2e53dfdb3313f0",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461m-budget-routing-2026-11-28/E461M_DEVIATIONS.json",
+      "bundle": "e461m-budget-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "E461M_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/E461M_DEVIATIONS.json",
+      "publisher_bytes": 62,
+      "publisher_sha256": "3d7599ae0a0cb095290925de0989b8b5025110228a2d5d4c6c35668bb962b8e0",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461m-budget-routing-2026-11-28",
+      "original_filename": "E461M_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/E461M_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "a18f51b5ea136a3c3981e97efe5aa8853448d586047ea7f2da8a3de36330f02b",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461m-budget-routing-2026-11-28/E461M_FINAL_REPORT.md",
+      "bundle": "e461m-budget-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "E461M_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/E461M_FINAL_REPORT.md",
+      "publisher_bytes": 1800,
+      "publisher_sha256": "7b3f663c8101126f0135106ac7c0c5ce410ce8a6b1c5d751ab54b39b1a068a94",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461m-budget-routing-2026-11-28/E461M_LIMITATIONS.md",
+      "bundle": "e461m-budget-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "E461M_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/E461M_LIMITATIONS.md",
+      "publisher_bytes": 950,
+      "publisher_sha256": "574912a7e446fae1407427c8f59834d51aa548bba55b69b15122dd1c6946e8fa",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461-osr-open-set-routing-2026-11-28",
+      "original_filename": "OSR_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/OSR_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 407,
+      "publisher_sha256": "2e307684b8604c99f57afc96f03f6322b56f756dc97f2c822686582adcf02cfc",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-osr-open-set-routing-2026-11-28/OSR_DEVIATIONS.json",
+      "bundle": "e461-osr-open-set-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "OSR_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/OSR_DEVIATIONS.json",
+      "publisher_bytes": 1476,
+      "publisher_sha256": "78190f1f465b11bd068ef3abdeaf08a81123b907b505e8036143199a81188888",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461-osr-open-set-routing-2026-11-28",
+      "original_filename": "OSR_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/OSR_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "abec7c110346b9f937d7052d28e776e4abd02563ab756b545441735dd7930986",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-osr-open-set-routing-2026-11-28/OSR_FINAL_REPORT.md",
+      "bundle": "e461-osr-open-set-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "OSR_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/OSR_FINAL_REPORT.md",
+      "publisher_bytes": 1943,
+      "publisher_sha256": "8cb10d178d61ce761ea3632c9668df50d894809ba00d50e302a32707431793e2",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-osr-open-set-routing-2026-11-28/OSR_LIMITATIONS.md",
+      "bundle": "e461-osr-open-set-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "OSR_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/OSR_LIMITATIONS.md",
+      "publisher_bytes": 1531,
+      "publisher_sha256": "8220d8fdec2bf16373b14bb884566b9f2c439fa5fafed669058d1ed30d77d485",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461-credit-ledger-2026-11-28",
+      "original_filename": "E461C_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/E461C_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 434,
+      "publisher_sha256": "1161ad41b702fa58dde700733cd9a0654cceb79768a5b168e454ce348c088b9a",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-credit-ledger-2026-11-28/E461C_DEVIATIONS.json",
+      "bundle": "e461-credit-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "E461C_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/E461C_DEVIATIONS.json",
+      "publisher_bytes": 837,
+      "publisher_sha256": "1696eb707e1c0d5867ad43b384764666b81b2fec578e31fe6869a1bca50b277a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e461-credit-ledger-2026-11-28",
+      "original_filename": "E461C_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/E461C_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "86ea911c59661a34e36c854f4d14161bf6457a5667a4faa22c01834aba3d00c2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-credit-ledger-2026-11-28/E461C_FINAL_REPORT.md",
+      "bundle": "e461-credit-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "E461C_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/E461C_FINAL_REPORT.md",
+      "publisher_bytes": 1760,
+      "publisher_sha256": "241f712cef1f050b20717ad44bc6ed6587893cfe0d9e1be57e25fd7db559fc1e",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-credit-ledger-2026-11-28/E461C_LIMITATIONS.md",
+      "bundle": "e461-credit-ledger-2026-11-28",
+      "http": 200,
+      "original_filename": "E461C_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/E461C_LIMITATIONS.md",
+      "publisher_bytes": 865,
+      "publisher_sha256": "03582ced3e79654869d51d51043103829532363e09be19ee2064221448a1ebb3",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e459m-nonstationary-routing-2026-11-28",
+      "original_filename": "E459M_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/E459M_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 400,
+      "publisher_sha256": "ac7629d09318cc34ce447cd0ee3a882146a8afb7ebac62955a10a56d5444e902",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459m-nonstationary-routing-2026-11-28/E459M_DEVIATIONS.json",
+      "bundle": "e459m-nonstationary-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "E459M_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/E459M_DEVIATIONS.json",
+      "publisher_bytes": 62,
+      "publisher_sha256": "45d814ddd932000fc95c0042549520113a9ce93c2f91b692e2ac227ce2cbe570",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e459m-nonstationary-routing-2026-11-28",
+      "original_filename": "E459M_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/E459M_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "594af60e347f3fd08e0400f33eaada8fd60f3bbf25dbb6b95223a9363d762c56",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459m-nonstationary-routing-2026-11-28/E459M_FINAL_REPORT.md",
+      "bundle": "e459m-nonstationary-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "E459M_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/E459M_FINAL_REPORT.md",
+      "publisher_bytes": 1692,
+      "publisher_sha256": "63a7dd5aedf439d53124e10ffaa797996948d820fbcbc3722abf9b471230c33d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459m-nonstationary-routing-2026-11-28/E459M_LIMITATIONS.md",
+      "bundle": "e459m-nonstationary-routing-2026-11-28",
+      "http": 200,
+      "original_filename": "E459M_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/E459M_LIMITATIONS.md",
+      "publisher_bytes": 835,
+      "publisher_sha256": "d9ab1759af7ad4d54c74a1f0e982404049cd551adbb015f7522d277dea398782",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+      "original_filename": "ALN_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/ALN_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 414,
+      "publisher_sha256": "7b0799baad2af95c9ef6437786ef3fc65435c2adf1ab820d0b3d5e0787c4ad83",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460-aln-two-sided-alignment-2026-11-28/ALN_DEVIATIONS.json",
+      "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+      "http": 200,
+      "original_filename": "ALN_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/ALN_DEVIATIONS.json",
+      "publisher_bytes": 947,
+      "publisher_sha256": "e2b04f684e826d14226d20d0116e2f32c0654d69dab5c39450790cd2f041e886",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+      "original_filename": "ALN_EXPLORATORY.json",
+      "original_url": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/ALN_EXPLORATORY.json",
+      "publisher_bytes": 959,
+      "publisher_sha256": "317a287b25368ac82b9a28c908eb51df66b828b3f577cae868e4fd782fc39f69",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+      "original_filename": "ALN_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/ALN_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "19f1a75a59604e032eb7beb6a44d62681493e9a69ac022551723d6dc119c1085",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460-aln-two-sided-alignment-2026-11-28/ALN_FINAL_REPORT.md",
+      "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+      "http": 200,
+      "original_filename": "ALN_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/ALN_FINAL_REPORT.md",
+      "publisher_bytes": 1682,
+      "publisher_sha256": "8a8ed868d458efcac65a6e93e9fb3809503d08db2bb6684ecd7c8b00419d1e32",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e460m-memory-conformance-2026-11-28",
+      "original_filename": "E460M_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/E460M_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 390,
+      "publisher_sha256": "df07f1ea6874d132a318dfeaaa4e2fafe2efe1b888cccb1214746942e2f9ed3e",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e460m-memory-conformance-2026-11-28",
+      "original_filename": "E460M_CERTIFICATE.json",
+      "original_url": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/E460M_CERTIFICATE.json",
+      "publisher_bytes": 8207,
+      "publisher_sha256": "09f2f5f399dc185b4828dfefa5807d1a917b4c7ff066f3cfd25bf159f1f781e0",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460m-memory-conformance-2026-11-28/E460M_DEVIATIONS.json",
+      "bundle": "e460m-memory-conformance-2026-11-28",
+      "http": 200,
+      "original_filename": "E460M_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/E460M_DEVIATIONS.json",
+      "publisher_bytes": 545,
+      "publisher_sha256": "ec60d4715c855a9e0cbe662348d87aafefae28e1486930a2c6be398bbfd6a7a4",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e460m-memory-conformance-2026-11-28",
+      "original_filename": "E460M_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/E460M_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "5e6c3789863eed9863d57fbaa04ade357399a5741a75eb71d32217eb3de86754",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460m-memory-conformance-2026-11-28/E460M_FINAL_REPORT.md",
+      "bundle": "e460m-memory-conformance-2026-11-28",
+      "http": 200,
+      "original_filename": "E460M_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/E460M_FINAL_REPORT.md",
+      "publisher_bytes": 1766,
+      "publisher_sha256": "a8b27d302f468b4be45bbb68d989b945a8e6bf79a0b8cbec8c7ab9c0f8efbfa6",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e459c-contrast-set-2026-11-28",
+      "original_filename": "E459C_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/E459C_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 403,
+      "publisher_sha256": "e1adc26cd15b920c798211da5bdf5e0176e0fa584dc03bf38994ce72f4ecd0af",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459c-contrast-set-2026-11-28/E459C_DEVIATIONS.json",
+      "bundle": "e459c-contrast-set-2026-11-28",
+      "http": 200,
+      "original_filename": "E459C_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/E459C_DEVIATIONS.json",
+      "publisher_bytes": 62,
+      "publisher_sha256": "67e7e2d5c8a389a82bf4f2ccc3585b6ab7ba65d6acea8f8c69ba72d96d776a0b",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e459c-contrast-set-2026-11-28",
+      "original_filename": "E459C_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/E459C_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "69aa5e78487c34030e1c45687081932c9143d316c57c31b63c525beb5f76346e",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459c-contrast-set-2026-11-28/E459C_FINAL_REPORT.md",
+      "bundle": "e459c-contrast-set-2026-11-28",
+      "http": 200,
+      "original_filename": "E459C_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/E459C_FINAL_REPORT.md",
+      "publisher_bytes": 1406,
+      "publisher_sha256": "f195666e377e4e059280b751fa6d736a36e9fd8aa89c3f488dd37e33fd76c63d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459c-contrast-set-2026-11-28/E459C_LIMITATIONS.md",
+      "bundle": "e459c-contrast-set-2026-11-28",
+      "http": 200,
+      "original_filename": "E459C_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/E459C_LIMITATIONS.md",
+      "publisher_bytes": 740,
+      "publisher_sha256": "2e432a604234621b4de63738ca3f9bf915ec4afd15ff0db3a6b752c5d44e7ee1",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+      "original_filename": "SALTS.json",
+      "original_url": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/SALTS.json",
+      "publisher_bytes": 158,
+      "publisher_sha256": "bf513235fea6fe55c6adb1fc4d8b5ef874d005f4264cd3677b5005df23932e55",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+      "original_filename": "XFR_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/XFR_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 386,
+      "publisher_sha256": "ded17a1c0833986e52fee54c7162487294eb21aeaa935e9cae3483edb84fa2c2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458-xfr-abstraction-transfer-2026-11-28/XFR_DEVIATIONS.json",
+      "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+      "http": 200,
+      "original_filename": "XFR_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/XFR_DEVIATIONS.json",
+      "publisher_bytes": 985,
+      "publisher_sha256": "e29010edb798590128c8b152d975c16873afccd4c609fc9c287c25ae3c7f53b4",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+      "original_filename": "XFR_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/XFR_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 164,
+      "publisher_sha256": "756aa49da85cfa02776d26f9c8567bcfa856cdab3183aa3ccafe38491733e4d2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458-xfr-abstraction-transfer-2026-11-28/XFR_FINAL_REPORT.md",
+      "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+      "http": 200,
+      "original_filename": "XFR_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/XFR_FINAL_REPORT.md",
+      "publisher_bytes": 1503,
+      "publisher_sha256": "7cf4343dc7d18883ae9e0fdb9b68a1d1d92661d93ac151bcdf70cad625838f6f",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e457m-scope-certified-repair-2026-11-28",
+      "original_filename": "E457M_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/E457M_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 394,
+      "publisher_sha256": "b952c76722972ffa9e99d6aa3087633b0608dad48521b7a7f21f0b00d25430b6",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457m-scope-certified-repair-2026-11-28/E457M_DEVIATIONS.json",
+      "bundle": "e457m-scope-certified-repair-2026-11-28",
+      "http": 200,
+      "original_filename": "E457M_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/E457M_DEVIATIONS.json",
+      "publisher_bytes": 62,
+      "publisher_sha256": "1e3714cfc1833e54633f4b1900d4abbaf30289eed88b416cdf086600af00e869",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e457m-scope-certified-repair-2026-11-28",
+      "original_filename": "E457M_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/E457M_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "8462a51d868f8a0c98169d2d571bac4cc812dd5d863e1fb2a9188120bfe9e253",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457m-scope-certified-repair-2026-11-28/E457M_FINAL_REPORT.md",
+      "bundle": "e457m-scope-certified-repair-2026-11-28",
+      "http": 200,
+      "original_filename": "E457M_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/E457M_FINAL_REPORT.md",
+      "publisher_bytes": 1930,
+      "publisher_sha256": "317c2d7df6511a6a433471f2e09bca3d31687233fca29823581b8a755f1174d4",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457m-scope-certified-repair-2026-11-28/E457M_LIMITATIONS.md",
+      "bundle": "e457m-scope-certified-repair-2026-11-28",
+      "http": 200,
+      "original_filename": "E457M_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/E457M_LIMITATIONS.md",
+      "publisher_bytes": 902,
+      "publisher_sha256": "9a67a2c64af207a60177f77444b0b6b91ca51f4edf3280fc386a95fed0486e95",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e458p-cause-set-2026-11-28",
+      "original_filename": "E458P_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/E458P_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 358,
+      "publisher_sha256": "7bc6521d794588454fb2494936280c5c49eb7a3550f45a57230e53d139261de8",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458p-cause-set-2026-11-28/E458P_DEVIATIONS.json",
+      "bundle": "e458p-cause-set-2026-11-28",
+      "http": 200,
+      "original_filename": "E458P_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/E458P_DEVIATIONS.json",
+      "publisher_bytes": 62,
+      "publisher_sha256": "adf1cac806e6727b6341327b94cc4fc5f61d6a7fb620c4562907f39772e4e07a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e458p-cause-set-2026-11-28",
+      "original_filename": "E458P_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/E458P_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "6bb58bb89f902b73dd418041047df40e9640aa526094f2daed243fccfd68615b",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458p-cause-set-2026-11-28/E458P_FINAL_REPORT.md",
+      "bundle": "e458p-cause-set-2026-11-28",
+      "http": 200,
+      "original_filename": "E458P_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/E458P_FINAL_REPORT.md",
+      "publisher_bytes": 1320,
+      "publisher_sha256": "d014c4b578252ea7f8f47510ef324e0b9eabcfa28739cf85ad617cb0897daf7c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458p-cause-set-2026-11-28/E458P_LIMITATIONS.md",
+      "bundle": "e458p-cause-set-2026-11-28",
+      "http": 200,
+      "original_filename": "E458P_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/E458P_LIMITATIONS.md",
+      "publisher_bytes": 803,
+      "publisher_sha256": "06e625bcbe6cf42c9888fe1f90053b973147d28bfb576a11c7d97a6fa038dab4",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e457c-skill-card-2026-11-28",
+      "original_filename": "E457C_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/E457C_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 374,
+      "publisher_sha256": "5c1d7b7329de4e927a99c93d124d0d9349724db16471c49f80ee6e3080ddc9c6",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457c-skill-card-2026-11-28/E457C_DEVIATIONS.json",
+      "bundle": "e457c-skill-card-2026-11-28",
+      "http": 200,
+      "original_filename": "E457C_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/E457C_DEVIATIONS.json",
+      "publisher_bytes": 62,
+      "publisher_sha256": "871b9bb094892a54957edfd9a4c486ae23282c373cdb72915cfe25d596fac61a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e457c-skill-card-2026-11-28",
+      "original_filename": "E457C_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/E457C_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "29e366fc7cff621541436c8033753b7ac1a08906a23a88efb88c0b4758150214",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457c-skill-card-2026-11-28/E457C_FINAL_REPORT.md",
+      "bundle": "e457c-skill-card-2026-11-28",
+      "http": 200,
+      "original_filename": "E457C_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/E457C_FINAL_REPORT.md",
+      "publisher_bytes": 1234,
+      "publisher_sha256": "7135a722fcb2042fcaa0f555ea0e8898727421497ca1cdda175c81dee590d364",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457c-skill-card-2026-11-28/E457C_LIMITATIONS.md",
+      "bundle": "e457c-skill-card-2026-11-28",
+      "http": 200,
+      "original_filename": "E457C_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/E457C_LIMITATIONS.md",
+      "publisher_bytes": 811,
+      "publisher_sha256": "3290f9ce86f7de6f6d15ea5195585f4b032489d0783b9323c51c3e5e3a2529d1",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e456s-organism-scheduler-2026-11-28",
+      "original_filename": "OSCH_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/OSCH_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 501,
+      "publisher_sha256": "ea696ce8bc5116f081bb103842302c62354df3a2cf9978ee65aa4935aad47721",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e456s-organism-scheduler-2026-11-28/OSCH_DEVIATIONS.json",
+      "bundle": "e456s-organism-scheduler-2026-11-28",
+      "http": 200,
+      "original_filename": "OSCH_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/OSCH_DEVIATIONS.json",
+      "publisher_bytes": 679,
+      "publisher_sha256": "0f576fac2c26d653206bc5d0cc4783ece5786a3c1583a623387ddf2658b4db5d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e456s-organism-scheduler-2026-11-28",
+      "original_filename": "OSCH_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/OSCH_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 165,
+      "publisher_sha256": "d18533e71288baeacd7afe45f4a549a04c553671c287220173968efbdea5e108",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e456s-organism-scheduler-2026-11-28/OSCH_FINAL_REPORT.md",
+      "bundle": "e456s-organism-scheduler-2026-11-28",
+      "http": 200,
+      "original_filename": "OSCH_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/OSCH_FINAL_REPORT.md",
+      "publisher_bytes": 1689,
+      "publisher_sha256": "16698b217a6aff41ed8620bd54f6c44ad0251b3515411ccfbbf8c9e8d621ae2e",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e456s-organism-scheduler-2026-11-28/OSCH_LIMITATIONS.md",
+      "bundle": "e456s-organism-scheduler-2026-11-28",
+      "http": 200,
+      "original_filename": "OSCH_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/OSCH_LIMITATIONS.md",
+      "publisher_bytes": 958,
+      "publisher_sha256": "76a399c07675aa9322599988a094fef9bcc14f18e523de655accc8a9fd6b3233",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e455r-stopping-rule-2026-11-28",
+      "original_filename": "E455R_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/E455R_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 440,
+      "publisher_sha256": "1448e88fcadda454c862b01141111e0e0cefe64c4d845538281a9236564996a7",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455r-stopping-rule-2026-11-28/E455R_DEVIATIONS.json",
+      "bundle": "e455r-stopping-rule-2026-11-28",
+      "http": 200,
+      "original_filename": "E455R_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/E455R_DEVIATIONS.json",
+      "publisher_bytes": 2249,
+      "publisher_sha256": "e356abe228d77ad20f8b2d36801295c2a8f915d3bff828b6466959ec30d0f79b",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e455r-stopping-rule-2026-11-28",
+      "original_filename": "E455R_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/E455R_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "d3af783ec3f98564afc39a97e4404ecf8c7c5780ab4e757047e58af5881b49a2",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455r-stopping-rule-2026-11-28/E455R_FINAL_REPORT.md",
+      "bundle": "e455r-stopping-rule-2026-11-28",
+      "http": 200,
+      "original_filename": "E455R_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/E455R_FINAL_REPORT.md",
+      "publisher_bytes": 1613,
+      "publisher_sha256": "7da9e82723e50556688bf74c5866967d004441809bfdddef9e426c5eb81511ac",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455r-stopping-rule-2026-11-28/E455R_LIMITATIONS.md",
+      "bundle": "e455r-stopping-rule-2026-11-28",
+      "http": 200,
+      "original_filename": "E455R_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/E455R_LIMITATIONS.md",
+      "publisher_bytes": 1046,
+      "publisher_sha256": "7f26b3753d101a19a61ec9a66b907435e72972206c00c1318000a2795e06ca4d",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e455m-derivational-repair-2026-11-27",
+      "original_filename": "E455M_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/E455M_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 423,
+      "publisher_sha256": "8862361d29048f9134d082ef570354e66bf7cb29eafa70877748d1dbeca2b601",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455m-derivational-repair-2026-11-27/E455M_DEVIATIONS.json",
+      "bundle": "e455m-derivational-repair-2026-11-27",
+      "http": 200,
+      "original_filename": "E455M_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/E455M_DEVIATIONS.json",
+      "publisher_bytes": 62,
+      "publisher_sha256": "650513a0d6c589fb9247fc007b87b61aa64e6ee4c279e96c1422ef9d6368f275",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e455m-derivational-repair-2026-11-27",
+      "original_filename": "E455M_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/E455M_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 75,
+      "publisher_sha256": "8acee4b5a365190004796b99fcb0d5a3e56094c090b079621fde151e0a920628",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455m-derivational-repair-2026-11-27/E455M_FINAL_REPORT.md",
+      "bundle": "e455m-derivational-repair-2026-11-27",
+      "http": 200,
+      "original_filename": "E455M_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/E455M_FINAL_REPORT.md",
+      "publisher_bytes": 1941,
+      "publisher_sha256": "456e96a2d7d266754c3783f9d65ecf350e1b45583345931a8d6f91a5714f8496",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455m-derivational-repair-2026-11-27/E455M_LIMITATIONS.md",
+      "bundle": "e455m-derivational-repair-2026-11-27",
+      "http": 200,
+      "original_filename": "E455M_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/E455M_LIMITATIONS.md",
+      "publisher_bytes": 1036,
+      "publisher_sha256": "ee3ab2d24ceb9c7573eb7375a31482388a7695648e478559afa718ae7230a89c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e454n-vote-action-binding-2026-11-27",
+      "original_filename": "E454N_ACCEPTANCE_REGISTRY.json",
+      "original_url": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/E454N_ACCEPTANCE_REGISTRY.json",
+      "publisher_bytes": 304,
+      "publisher_sha256": "65242ded24b3db4c8779dae856540729995615e4bd57859f4395ed33345d6184",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e454n-vote-action-binding-2026-11-27/E454N_DEVIATIONS.json",
+      "bundle": "e454n-vote-action-binding-2026-11-27",
+      "http": 200,
+      "original_filename": "E454N_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/E454N_DEVIATIONS.json",
+      "publisher_bytes": 496,
+      "publisher_sha256": "a1f8cf0692165ce8117aab20b29bcbaecc36236150fbcfda37fc6a599f0d1a9a",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e454n-vote-action-binding-2026-11-27",
+      "original_filename": "E454N_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/E454N_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 88,
+      "publisher_sha256": "de2d51cc7182b41c03be3309d877b46f541f2b0f61eb380cacdcff3262d45de3",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e454n-vote-action-binding-2026-11-27/E454N_FINAL_REPORT.md",
+      "bundle": "e454n-vote-action-binding-2026-11-27",
+      "http": 200,
+      "original_filename": "E454N_FINAL_REPORT.md",
+      "original_url": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/E454N_FINAL_REPORT.md",
+      "publisher_bytes": 1228,
+      "publisher_sha256": "eb6ea4bb8b877f229430b59171b748ca1f6f80b95d19a7b92e3f92fae32bc95c",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e454n-vote-action-binding-2026-11-27/E454N_LIMITATIONS.md",
+      "bundle": "e454n-vote-action-binding-2026-11-27",
+      "http": 200,
+      "original_filename": "E454N_LIMITATIONS.md",
+      "original_url": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/E454N_LIMITATIONS.md",
+      "publisher_bytes": 972,
+      "publisher_sha256": "9e3e8e420c1507294f8da62d868780658eb6f0f2e46e50d4726949d5a9215a64",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e451m-dominant-oracle-2026-11-27/E451-M_DEVIATIONS.json",
+      "bundle": "e451m-dominant-oracle-2026-11-27",
+      "http": 200,
+      "original_filename": "E451-M_DEVIATIONS.json",
+      "original_url": "https://clawx.click/evidence/e451m-dominant-oracle-2026-11-27/E451-M_DEVIATIONS.json",
+      "publisher_bytes": 80,
+      "publisher_sha256": "c66c8d19623402d2b1e81ee16ab23dfd9d1a34ca6ef08f46e398eb0d25151234",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "bundle": "e451m-dominant-oracle-2026-11-27",
+      "original_filename": "E451-M_EXTERNAL_REVIEW_STATUS.json",
+      "original_url": "https://clawx.click/evidence/e451m-dominant-oracle-2026-11-27/E451-M_EXTERNAL_REVIEW_STATUS.json",
+      "publisher_bytes": 61,
+      "publisher_sha256": "e72b78e838ae28f810e038f14252aaa568a40edf332a05f666f52411268a8453",
+      "status": "indexed-only: not in approved public documentation allowlist"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e451m-dominant-oracle-2026-11-27/E451-M_PREREGISTRATION.json",
+      "bundle": "e451m-dominant-oracle-2026-11-27",
+      "http": 200,
+      "original_filename": "E451-M_PREREGISTRATION.json",
+      "original_url": "https://clawx.click/evidence/e451m-dominant-oracle-2026-11-27/E451-M_PREREGISTRATION.json",
+      "publisher_bytes": 2033,
+      "publisher_sha256": "fad0e0fed266ed7f08858471d2f4d7e4be79dd86733731522fe5def487f277e2",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e451m-dominant-oracle-2026-11-27/E451-M_PREREGISTRATION_FREEZE.json",
+      "bundle": "e451m-dominant-oracle-2026-11-27",
+      "http": 200,
+      "original_filename": "E451-M_PREREGISTRATION_FREEZE.json",
+      "original_url": "https://clawx.click/evidence/e451m-dominant-oracle-2026-11-27/E451-M_PREREGISTRATION_FREEZE.json",
+      "publisher_bytes": 288,
+      "publisher_sha256": "f4423834a9f63ed2041b48fb7a7748c1da217c3e18970fb7440c04adf807a4fa",
+      "status": "mirrored byte-for-byte"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e451m-dominant-oracle-2026-11-27/E451-M_RUN_REPORT.json",
+      "bundle": "e451m-dominant-oracle-2026-11-27",
+      "http": 200,
+      "original_filename": "E451-M_RUN_REPORT.json",
+      "original_url": "https://clawx.click/evidence/e451m-dominant-oracle-2026-11-27/E451-M_RUN_REPORT.json",
+      "publisher_bytes": 18869,
+      "publisher_sha256": "476bcace1c17fe4206c57d4b89c3b23de331423bc6daf8ece8736c68289fb6b8",
+      "status": "mirrored byte-for-byte"
+    }
+  ],
+  "scope": "Website originals and selected public research documentation. A matching publisher hash does not prove scientific validity."
+}

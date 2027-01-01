@@ -1,0 +1,301 @@
+{
+  "checks": [
+    {
+      "archive_path": "originals/clawx/studies/e135-real-tier12-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246x-meta-method-transfer-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e246y-level-e-selector-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e247-representation-escape-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e451m-dominant-oracle-2026-11-27/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e454n-vote-action-binding-2026-11-27/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455m-derivational-repair-2026-11-27/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e455r-stopping-rule-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e456s-organism-scheduler-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457c-skill-card-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e457m-scope-certified-repair-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458-xfr-abstraction-transfer-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e458p-cause-set-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459c-contrast-set-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e459m-nonstationary-routing-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460-aln-two-sided-alignment-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e460m-memory-conformance-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-credit-ledger-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-halo-hedged-alignment-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461-osr-open-set-routing-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e461m-budget-routing-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e462-alpha-ledger-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-cdm-coverage-dividend-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-discovery-ledger-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-selective-action-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e463-tct-team-contract-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-evg-bounded-memory-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-hdo-handoff-dividend-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-promotion-gate-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-tcl-team-contract-lease-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e464-truth-maintenance-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-cfs-calibrated-forecast-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-ebl-experiment-budget-ledger-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e465-tse-test-set-escrow-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-nfc-nonstationary-forecast-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e466-prc-experiment-contract-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-esr-escrow-lifecycle-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e467-rpl-reproduction-gate-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e468-evs-evaluation-commitment-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e469-ebq-experiment-queue-2026-11-28/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e470-gma-assurance-certificate-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e471-gmc-browser-verify-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e472-gmx-certificate-succession-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e473-gbx-succession-verifier-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e474-vbi-value-of-information-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e475-pvr-partial-verification-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e476-ico-intelligence-compounding-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": false,
+      "signature": "UNVERIFIED: this canonical JSON procedure did not verify the signature"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e477-rsn-resolution-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": false,
+      "signature": "UNVERIFIED: this canonical JSON procedure did not verify the signature"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e478-srs-shift-robust-selection-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": false,
+      "signature": "UNVERIFIED: this canonical JSON procedure did not verify the signature"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e479-cdx-capability-dominance-2026-11-29/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": false,
+      "signature": "UNVERIFIED: this canonical JSON procedure did not verify the signature"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e481-oel-open-ended-lineage-2026-11-30/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e482-oel-fresh-salt-2026-11-30/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e483-oel-invented-macro-2026-11-30/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e484-oel-joint-identification-2026-11-30/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e485-pdi1-primitive-identification-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e486-lev3-selection-fidelity-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": false,
+      "signature": "UNVERIFIED: this canonical JSON procedure did not verify the signature"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e487-rdx2-hard-family-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "UNVERIFIED: this canonical JSON procedure did not verify the signature"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e488-csp1-cost-selection-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "UNVERIFIED: this canonical JSON procedure did not verify the signature"
+    },
+    {
+      "archive_path": "originals/clawx/studies/e513-blind-grammar-transfer-2026-12-01/MANIFEST.json",
+      "digest_tree_matches_tested_scheme": true,
+      "signature": "PASS: signature matches embedded publisher key"
+    }
+  ],
+  "procedure": "Ed25519 verification of UTF-8 sorted-key compact JSON without the signature field, using the manifest's embedded public key. Tree uses sorted SHA-256 hex leaves, duplicates an odd last leaf, and hashes concatenated hex pairs.",
+  "scope": "Embedded keys only: this is not external authentication. Tree computation uses listed digests, not all underlying files; schema variants may differ."
+}

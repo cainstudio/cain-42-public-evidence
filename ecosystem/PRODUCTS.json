@@ -1,0 +1,3179 @@
+{
+  "agentic75": [
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/full-day-autonomous-software-engineering",
+      "catalog_offer_id": "a75-001",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-001",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Long-Run Engineering Attestation",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-001-long-run-engineering-attestation",
+      "published_cases": 27,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-001/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agent-operated-molecular-biology-labs",
+      "catalog_offer_id": "a75-002",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-002",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Physical Autonomy Assurance Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-002-physical-autonomy-assurance-review",
+      "published_cases": 31,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-002/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/closed-loop-experimental-discovery",
+      "catalog_offer_id": "a75-003",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-003",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Discovery Loop Evidence Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-003-discovery-loop-evidence-review",
+      "published_cases": 33,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-003/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/machine-checkable-security-proofs",
+      "catalog_offer_id": "a75-004",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-004",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Proof-Carrying Change Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-004-proof-carrying-change-review",
+      "published_cases": 16,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-004/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/open-world-multi-agent-mathematics",
+      "catalog_offer_id": "a75-005",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-005",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Research Provenance Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-005-research-provenance-review",
+      "published_cases": 24,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-005/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/single-prompt-specialized-agent-teams",
+      "catalog_offer_id": "a75-006",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-006",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Swarm Delegation Audit",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-006-swarm-delegation-audit",
+      "published_cases": 26,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-006/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/digital-twins-for-physical-actions",
+      "catalog_offer_id": "a75-007",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-007",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Physical Action Twin Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-007-physical-action-twin-review",
+      "published_cases": 23,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-007/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/robot-programming-through-agent-teams",
+      "catalog_offer_id": "a75-008",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-008",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Robotics Release Gate Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-008-robotics-release-gate-review",
+      "published_cases": 20,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-008/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/end-to-end-autonomous-r-and-d",
+      "catalog_offer_id": "a75-009",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-009",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Autonomous R&D Change Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-009-autonomous-r-d-change-review",
+      "published_cases": 22,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-009/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/failure-driven-agent-improvement",
+      "catalog_offer_id": "a75-010",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-010",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Failure-Driven Improvement Audit",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-010-failure-driven-improvement-audit",
+      "published_cases": 19,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-010/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/self-supervised-theorem-discovery",
+      "catalog_offer_id": "a75-011",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-011",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Formal Artifact Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-011-formal-artifact-review",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-011/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/validated-biological-binder-discovery",
+      "catalog_offer_id": "a75-012",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-012",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Research Evidence Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-012-research-evidence-review",
+      "published_cases": 21,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-012/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/multi-model-workflow-orchestration",
+      "catalog_offer_id": "a75-013",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-013",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Multi-Model Orchestration Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-013-multi-model-orchestration-review",
+      "published_cases": 20,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-013/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/persistent-correction-aware-memory",
+      "catalog_offer_id": "a75-014",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-014",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Memory Authority Audit",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-014-memory-authority-audit",
+      "published_cases": 26,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-014/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/retained-reasoning-context-compaction",
+      "catalog_offer_id": "a75-015",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-015",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Context Integrity Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-015-context-integrity-review",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-015/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/offline-memory-consolidation",
+      "catalog_offer_id": "a75-016",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-016",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Memory Consolidation Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-016-memory-consolidation-review",
+      "published_cases": 20,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-016/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agent-skills-portable-standard",
+      "catalog_offer_id": "a75-017",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-017",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Portable Skill Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-017-portable-skill-review",
+      "published_cases": 25,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-017/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/full-stack-agent-safety-infrastructure",
+      "catalog_offer_id": "a75-018",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-018",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Enterprise Agent Governance Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-018-enterprise-agent-governance-review",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-018/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/runtime-agent-quarantine",
+      "catalog_offer_id": "a75-019",
+      "category": "Retainer",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-019",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Runtime Containment Audit",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-019-runtime-containment-audit",
+      "published_cases": 15,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-019/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/os-enforced-agent-containment",
+      "catalog_offer_id": "a75-020",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-020",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "OS Containment Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-020-os-containment-review",
+      "published_cases": 21,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-020/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/task-scoped-short-lived-credentials",
+      "catalog_offer_id": "a75-021",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-021",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent Credential Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-021-agent-credential-review",
+      "published_cases": 25,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-021/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/bounded-agent-identities-and-wallets",
+      "catalog_offer_id": "a75-022",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-022",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent Wallet Mandate Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-022-agent-wallet-mandate-review",
+      "published_cases": 25,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-022/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/autonomous-vulnerability-investigation",
+      "catalog_offer_id": "a75-023",
+      "category": "Fix + Prove",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-023",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Vulnerability-to-Patch Proof",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-023-vulnerability-to-patch-proof",
+      "published_cases": 26,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-023/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/coding-agents-in-xcode",
+      "catalog_offer_id": "a75-024",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-024",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Coding-Agent Action Gate",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-024-coding-agent-action-gate",
+      "published_cases": 22,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-024/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/ten-thousand-concurrent-agents",
+      "catalog_offer_id": "a75-025",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-025",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Fleet Governance Design Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-025-fleet-governance-design-review",
+      "published_cases": 20,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-025/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/finished-knowledge-work-deliverables",
+      "catalog_offer_id": "a75-026",
+      "category": "Evidence Pack",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-026",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Signed Deliverable Pack",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-026-signed-deliverable-pack",
+      "published_cases": 21,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-026/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/always-on-workplace-teammates",
+      "catalog_offer_id": "a75-027",
+      "category": "Retainer",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-027",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent Lease Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-027-agent-lease-review",
+      "published_cases": 18,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-027/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/cross-application-mobile-task-execution",
+      "catalog_offer_id": "a75-028",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-028",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Mobile Agent Action Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-028-mobile-agent-action-review",
+      "published_cases": 18,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-028/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/personal-context-mobile-actions",
+      "catalog_offer_id": "a75-029",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-029",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Personal Context Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-029-personal-context-review",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-029/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agent-communication-across-business-systems",
+      "catalog_offer_id": "a75-030",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-030",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Business-System Connector Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-030-business-system-connector-review",
+      "published_cases": 12,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-030/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/shared-organizational-context-graphs",
+      "catalog_offer_id": "a75-031",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-031",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Context Graph Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-031-context-graph-review",
+      "published_cases": 16,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-031/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agent-assisted-biological-archive-search",
+      "catalog_offer_id": "a75-032",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-032",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Research Retrieval Provenance",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-032-research-retrieval-provenance",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-032/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/pathology-agents-as-mcp-tools",
+      "catalog_offer_id": "a75-033",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-033",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Clinical Tool Boundary Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-033-clinical-tool-boundary-review",
+      "published_cases": 21,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-033/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/clinical-trial-oversight-agents",
+      "catalog_offer_id": "a75-034",
+      "category": "Evidence Pack",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-034",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Regulated Workflow Evidence Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-034-regulated-workflow-evidence-review",
+      "published_cases": 18,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-034/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/voice-agents-reasoning-while-listening",
+      "catalog_offer_id": "a75-035",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-035",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Real-Time Agent Gate Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-035-real-time-agent-gate-review",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-035/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/evidence-grounded-threat-investigation",
+      "catalog_offer_id": "a75-036",
+      "category": "Evidence Pack",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-036",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Threat Investigation Evidence Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-036-threat-investigation-evidence-review",
+      "published_cases": 15,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-036/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/enterprise-agent-execution-with-governance",
+      "catalog_offer_id": "a75-037",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-037",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Enterprise Execution Governance",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-037-enterprise-execution-governance",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-037/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/multi-agent-desktop-supervision",
+      "catalog_offer_id": "a75-038",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-038",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Parallel Agent Run Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-038-parallel-agent-run-review",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-038/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/faster-models-for-subagents",
+      "catalog_offer_id": "a75-039",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-039",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Fast-Path Authority Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-039-fast-path-authority-review",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-039/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/creative-project-editing-through-mcp",
+      "catalog_offer_id": "a75-040",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-040",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Creative Tool Boundary Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-040-creative-tool-boundary-review",
+      "published_cases": 12,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-040/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/multistep-creative-agents",
+      "catalog_offer_id": "a75-041",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-041",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Creative Workflow Provenance",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-041-creative-workflow-provenance",
+      "published_cases": 17,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-041/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/continuous-creative-production-agents",
+      "catalog_offer_id": "a75-042",
+      "category": "Retainer",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-042",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Background Agent Lease Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-042-background-agent-lease-review",
+      "published_cases": 15,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-042/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agentic-construction-scheduling",
+      "catalog_offer_id": "a75-043",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-043",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Physical Schedule Assurance Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-043-physical-schedule-assurance-review",
+      "published_cases": 15,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-043/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/evidence-based-construction-change-orders",
+      "catalog_offer_id": "a75-044",
+      "category": "Evidence Pack",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-044",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Contract Evidence Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-044-contract-evidence-review",
+      "published_cases": 15,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-044/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/it-investigation-approval-gated-remediation",
+      "catalog_offer_id": "a75-045",
+      "category": "Retainer",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-045",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Approval-Gated Remediation Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-045-approval-gated-remediation-review",
+      "published_cases": 24,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-045/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/business-ontologies-for-regulated-agents",
+      "catalog_offer_id": "a75-046",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-046",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Ontology & Policy Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-046-ontology-policy-review",
+      "published_cases": 20,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-046/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/universal-commerce-protocol",
+      "catalog_offer_id": "a75-047",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-047",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Commerce Protocol Authority Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-047-commerce-protocol-authority-review",
+      "published_cases": 24,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-047/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/browser-payments-without-card-details",
+      "catalog_offer_id": "a75-048",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-048",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent Checkout Mandate Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-048-agent-checkout-mandate-review",
+      "published_cases": 27,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-048/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/structured-website-actions-webmcp",
+      "catalog_offer_id": "a75-049",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-049",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Web Tool Definition Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-049-web-tool-definition-review",
+      "published_cases": 21,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-049/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/banking-detection-of-agent-activity",
+      "catalog_offer_id": "a75-050",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-050",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent Interaction Risk Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-050-agent-interaction-risk-review",
+      "published_cases": 20,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-050/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/know-your-agent-identity-intelligence",
+      "catalog_offer_id": "a75-051",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-051",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent Identity Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-051-agent-identity-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-051/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/controlled-agent-to-agent-commerce",
+      "catalog_offer_id": "a75-052",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-052",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent-to-Agent Deal Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-052-agent-to-agent-deal-review",
+      "published_cases": 22,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-052/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/consumer-agents-connected-to-services",
+      "catalog_offer_id": "a75-053",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-053",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Consumer Agent Authority Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-053-consumer-agent-authority-review",
+      "published_cases": 21,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-053/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/deployment-driven-agent-benchmarks",
+      "catalog_offer_id": "a75-054",
+      "category": "Evaluation",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-054",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Deployment Trace Evaluation",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-054-deployment-trace-evaluation",
+      "published_cases": 22,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-054/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/multi-session-memory-evaluation",
+      "catalog_offer_id": "a75-055",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-055",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Memory Evaluation Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-055-memory-evaluation-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-055/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/visually-complex-knowledge-work-evaluation",
+      "catalog_offer_id": "a75-056",
+      "category": "Evaluation",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-056",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Benchmark Evidence Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-056-benchmark-evidence-review",
+      "published_cases": 23,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-056/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/shopping-benchmarks-that-reward-refusal",
+      "catalog_offer_id": "a75-057",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-057",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Commerce Refusal Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-057-commerce-refusal-review",
+      "published_cases": 25,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-057/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/repeated-run-framework-comparisons",
+      "catalog_offer_id": "a75-058",
+      "category": "Evaluation",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-058",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Framework Evaluation Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-058-framework-evaluation-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-058/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/efficient-browser-action-loops",
+      "catalog_offer_id": "a75-059",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-059",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Browser Agent Control Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-059-browser-agent-control-review",
+      "published_cases": 23,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-059/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/composable-web-research-toolchains",
+      "catalog_offer_id": "a75-060",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-060",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Research Toolchain Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-060-research-toolchain-review",
+      "published_cases": 12,
+      "recorded_matches": 3,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 3,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-060/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/crm-specialized-reasoning-models",
+      "catalog_offer_id": "a75-061",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-061",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Domain Model Authority Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-061-domain-model-authority-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-061/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/local-ai-coding-on-personal-computers",
+      "catalog_offer_id": "a75-062",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-062",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Local Agent Containment Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-062-local-agent-containment-review",
+      "published_cases": 25,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-062/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agent-permission-review-in-collaboration-tools",
+      "catalog_offer_id": "a75-063",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-063",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Chat Approval Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-063-chat-approval-review",
+      "published_cases": 24,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-063/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/enterprise-agent-inventory-and-cost",
+      "catalog_offer_id": "a75-064",
+      "category": "Retainer",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-064",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Agent Inventory Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-064-agent-inventory-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-064/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/work-personal-data-separation",
+      "catalog_offer_id": "a75-065",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-065",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Mobile Data Boundary Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-065-mobile-data-boundary-review",
+      "published_cases": 26,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-065/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/mobile-browser-agents-for-errands",
+      "catalog_offer_id": "a75-066",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-066",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Browser Errand Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-066-browser-errand-review",
+      "published_cases": 23,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-066/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agent-to-agent-advertising-execution",
+      "catalog_offer_id": "a75-067",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-067",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Campaign Authority Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-067-campaign-authority-review",
+      "published_cases": 23,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-067/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/bring-your-own-agent-advertising",
+      "catalog_offer_id": "a75-068",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-068",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Third-Party Agent Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-068-third-party-agent-review",
+      "published_cases": 23,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-068/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/agentic-advertising-interoperability",
+      "catalog_offer_id": "a75-069",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-069",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Interop Authority Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-069-interop-authority-review",
+      "published_cases": 23,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-069/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/retailer-controlled-agents-in-search",
+      "catalog_offer_id": "a75-070",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-070",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Brand Agent Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-070-brand-agent-review",
+      "published_cases": 21,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-070/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/proactive-personal-assistants",
+      "catalog_offer_id": "a75-071",
+      "category": "Retainer",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-071",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Proactive Agent Lease Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-071-proactive-agent-lease-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-071/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/reusable-user-defined-workflow-skills",
+      "catalog_offer_id": "a75-072",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-072",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Saved Workflow Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-072-saved-workflow-review",
+      "published_cases": 25,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-072/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/industrial-expertise-captured-as-agents",
+      "catalog_offer_id": "a75-073",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-073",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Industrial Knowledge Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-073-industrial-knowledge-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-073/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/international-mobile-agent-deployment",
+      "catalog_offer_id": "a75-074",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-074",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Mobile Expansion Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-074-mobile-expansion-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-074/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    },
+    {
+      "canonical_page": "https://mcpgate.online/agentic-75/observational-evidence-of-task-delegation",
+      "catalog_offer_id": "a75-075",
+      "category": "Assessment",
+      "commercial_status_source_value": "DELIVERABLE",
+      "documented_function": "A bounded engine run on the buyer's sample: findings, a written report, and a SHA-256 artifact manifest. The manifest is unsigned: it is not a signature and not an attestation.",
+      "evidence_classes": [
+        "DOCUMENTED",
+        "LIVE_VERIFIED"
+      ],
+      "id": "CAIN-A75-075",
+      "latest_functional_evidence": "2026-12-04T03:45:57Z",
+      "limitations": "Historical publisher-authored cases, independently re-tallied here; no new live test, no independent validation of rules or commercial delivery.",
+      "maturity": "LIVE, LIMITED VERIFICATION",
+      "name": "Delegation Measurement Review",
+      "public_repository": "https://github.com/cainstudio/cain-42-a75-075-delegation-measurement-review",
+      "published_cases": 22,
+      "recorded_matches": 4,
+      "recorded_signed_trials": 0,
+      "recorded_trials": 4,
+      "sample_evidence_url": "https://clawx.click/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-075/signed-sample/",
+      "sample_page_http": null,
+      "source_disclosure": "Live engine implementation withheld; delivery evidence is public where linked."
+    }
+  ],
+  "annual_offers_not_summed": [
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-01",
+      "marketed_domain": "cain42.memorymesh",
+      "name": "CAIN Memory Mesh",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Hosted API + on-prem",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-01.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-02",
+      "marketed_domain": "cain42.mcc",
+      "name": "Memory Conformance Certificate (MCC)",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Certification + badge",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-02.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-03",
+      "marketed_domain": "cain42.reconcile",
+      "name": "State Reconciliation Sprint",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "5-day productized service",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-03.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-04",
+      "marketed_domain": "cain42.poisonir",
+      "name": "Memory Poison Incident Response",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "72-hour retainer service",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-04.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-05",
+      "marketed_domain": "cain42.superorganism",
+      "name": "Superorganism Efficiency Audit",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Assessment + quarterly retainer",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-05.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-06",
+      "marketed_domain": "cain42.quorum",
+      "name": "Quorum Law Audit",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Assessment",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-06.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-07",
+      "marketed_domain": "cain42.receipts",
+      "name": "Agent Action Receipts API",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Developer API",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-07.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-08",
+      "marketed_domain": "cain42.breaker",
+      "name": "Swarm Circuit Breaker",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "SDK + proxy",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-08.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-09",
+      "marketed_domain": "cain42.regression",
+      "name": "Multi-Agent Regression Lab",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Eval-as-a-service",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-09.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-10",
+      "marketed_domain": "cain42.vendordd",
+      "name": "Agent Vendor Due Diligence Pack",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Procurement productized service",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-10.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-11",
+      "marketed_domain": "cain42.euaiact",
+      "name": "EU AI Act Evidence Engine",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Compliance SaaS",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-11.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-12",
+      "marketed_domain": "cain42.underwriting",
+      "name": "Agent Risk Underwriting API",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "API / white-label",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-12.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-13",
+      "marketed_domain": "cain42.sovereign",
+      "name": "Sovereign Agent Trust Fabric",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "On-prem / air-gapped license",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-13.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-14",
+      "marketed_domain": "cain42.boardpack",
+      "name": "Board Agent Governance Pack",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Quarterly attestation service",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-14.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-15",
+      "marketed_domain": "cain42.aiemployee",
+      "name": "Proof-Working AI Employee",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Done-for-you SMB service",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-15.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-16",
+      "marketed_domain": "cain42.creatorproof",
+      "name": "Creator Provenance Studio",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Creator SaaS",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-16.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-17",
+      "marketed_domain": "cain42.onememory",
+      "name": "OneMemory Personal Vault",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Consumer app",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-17.html"
+    },
+    {
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "C42-2027-18",
+      "marketed_domain": "cain42.scamshield",
+      "name": "AgentScam Shield",
+      "status": "Separate annual catalog; cross-catalog identity and commercial readiness not certified",
+      "type_as_listed": "Consumer app / browser extension",
+      "url_as_listed": "https://mcpgate.online/pages/C42-2027-18.html"
+    }
+  ],
+  "other_offers": [
+    {
+      "category": "Memory authority",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "aether33",
+      "name": "AETHER-33 Governed-Memory Review"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "agent-ci",
+      "name": "Agent-CI Regression Gate Report"
+    },
+    {
+      "category": "Identity fabric",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "agent-identity",
+      "name": "Agent Identity Review"
+    },
+    {
+      "category": "Trust control",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "argus",
+      "name": "ARGUS Continuous-Assurance Certificate Review"
+    },
+    {
+      "category": "Enforcement boundary",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "black-box",
+      "name": "Black Box: Agent Incident Reconstruction"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "codeguard",
+      "name": "CODEGUARD: Coding-Agent Action Audit"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "evidence-pack",
+      "name": "Signed Evidence Pack"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "fabrication-audit",
+      "name": "Fabrication Audit"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "fix-prove",
+      "name": "Fix + Prove"
+    },
+    {
+      "category": "Enforcement boundary",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "fleet-passport",
+      "name": "Fleet Passport"
+    },
+    {
+      "category": "Evidence fabric",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "guarded-metering",
+      "name": "Guarded-Action Usage Statement"
+    },
+    {
+      "category": "Evidence fabric",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "insurability-brief",
+      "name": "Insurability Brief"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "keystone-ci",
+      "name": "KEYSTONE for CI: Pull-Request Gate Report"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "longrun-attestation",
+      "name": "Long-Run Engineering Attestation"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "mcp-security-review",
+      "name": "AI Agent / MCP Security Review"
+    },
+    {
+      "category": "Enforcement boundary",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "mcpgate-appliance",
+      "name": "MCPGate Boundary Readiness Review"
+    },
+    {
+      "category": "Memory authority",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "memguard",
+      "name": "MemGuard Contradiction Audit"
+    },
+    {
+      "category": "Evidence fabric",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "nullius",
+      "name": "NULLIUS Independent Evidence Re-Check"
+    },
+    {
+      "category": "Enforcement boundary",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "policy-redteam",
+      "name": "Agent Policy Red Team"
+    },
+    {
+      "category": "Evidence fabric",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "quorum-qaas",
+      "name": "Quorum Notarization (QaaS)"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "trust-desk",
+      "name": "Trust Desk"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "vericoding",
+      "name": "VeriCoding Formal Property Review"
+    },
+    {
+      "category": "Identity fabric",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "wallet-mandates",
+      "name": "Agent Wallet Mandate Review"
+    },
+    {
+      "category": "Trust control",
+      "commercial_status": "Listed in publisher catalog; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "workforce-aos",
+      "name": "Governed Mission Run (Workforce / AOS)"
+    },
+    {
+      "category": "Proof loop",
+      "commercial_status": "Listed separately; purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "proofloop",
+      "name": "PROOFLOOP"
+    }
+  ],
+  "scope": "Source-listed identities, not a claim of exhaustive or functioning products.",
+  "services": [
+    {
+      "canonical_page": "https://mcpgate.online/service/a2a-guard",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "a2a-guard",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/action-firewall",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "action-firewall",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/actionproof",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "actionproof",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/adversarial-fuzzer",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "adversarial-fuzzer",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/agent-debugger",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "agent-debugger",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/agent-id",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "agent-id",
+      "page_http": 200
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/agent-marketplace",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "agent-marketplace",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/arbitrage",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "arbitrage",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/attestation",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "attestation",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/autonomous-task-engine",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "autonomous-task-engine",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/bias-detector",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "bias-detector",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/blizzard-governance",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "blizzard-governance",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainaccounts",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainaccounts",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainbench",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainbench",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainbudget",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainbudget",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/caindrift",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "caindrift",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/caingovern",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "caingovern",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/caingrid",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "caingrid",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainloan",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainloan",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainpay",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainpay",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainroute",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainroute",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainschema",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainschema",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/cainwitness",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "cainwitness",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/causal-intelligence",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "causal-intelligence",
+      "page_http": 200
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/causal-network",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "causal-network",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/compliance-engine",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "compliance-engine",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/contamination-scanner",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "contamination-scanner",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/content-provenance",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "content-provenance",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/context-health",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "context-health",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/counterfactual-intelligence",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "counterfactual-intelligence",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/crucible",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "crucible",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/decision-intelligence",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "decision-intelligence",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/derivation-copilot",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "derivation-copilot",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/echoworkforce",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "echoworkforce",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/edge-optimizer",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "edge-optimizer",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/experimentation-notebook",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "experimentation-notebook",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/feedback-engine",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "feedback-engine",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/guardian-scorecard",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "guardian-scorecard",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/hallucination-firewall",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "hallucination-firewall",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/human-in-loop",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "human-in-loop",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/knowledge-graph",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "knowledge-graph",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/latent-inspector",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "latent-inspector",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/legal-auditor",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "legal-auditor",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/lexisguardian",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "lexisguardian",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/mcts-engine",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "mcts-engine",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/memory-integrity",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "memory-integrity",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/memorymesh",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "memorymesh",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/metacognitive-enhancer",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "metacognitive-enhancer",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/model-compressor",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "model-compressor",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/multi-agent-failure-tracer",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "multi-agent-failure-tracer",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/nexusmind",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "nexusmind",
+      "page_http": 200
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/observability",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "observability",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/omegarouter",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "omegarouter",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/pii-redactor",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "pii-redactor",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/quorum-i18n",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "quorum-i18n",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/quorum-oaas",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "quorum-oaas",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/rag-verifier",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "rag-verifier",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/secops-patcher",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "secops-patcher",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/sentinel",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "sentinel",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/shadow-agent-scanner",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "shadow-agent-scanner",
+      "page_http": 200
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/sparselogic-compiler",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "sparselogic-compiler",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/spatial-synthesizer",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "spatial-synthesizer",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/stcn",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "stcn",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/swarm-orchestrator",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "swarm-orchestrator",
+      "page_http": 200
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/synthetic-fine-tuner",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "synthetic-fine-tuner",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talos-coder",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talos-coder",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talos-evolve",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talos-evolve",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talos-rag",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talos-rag",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talos-redteam",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talos-redteam",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talos-shield",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talos-shield",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talos-vectorsearch",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talos-vectorsearch",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talos-verify",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talos-verify",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosai-quantize",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosai-quantize",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscode-migrate",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscode-migrate",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscode-review",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscode-review",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscode-security",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscode-security",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscrypt-audit",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscrypt-audit",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscrypt-keymgmt",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscrypt-keymgmt",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscrypt-mesh",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscrypt-mesh",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscrypt-pqc",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscrypt-pqc",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscrypt-store",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscrypt-store",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloscrypt-vault",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloscrypt-vault",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosdata-quality",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosdata-quality",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosdev-archdiff",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosdev-archdiff",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosdev-refactor",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosdev-refactor",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosdoc-contract",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosdoc-contract",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosfin-earningsai",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosfin-earningsai",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosfin-statarb",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosfin-statarb",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosguard-intel",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosguard-intel",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosguard-logiq",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosguard-logiq",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosguard-siem",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosguard-siem",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloslegal-caselaw",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloslegal-caselaw",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/taloslogic-proof",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "taloslogic-proof",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosops-governance",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosops-governance",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/talosops-selfheal",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "talosops-selfheal",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/tee-verifier",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "tee-verifier",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/topological-data-analysis",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "topological-data-analysis",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/training-sandbox",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "training-sandbox",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/trajectorygate",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "trajectorygate",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/trust-state-engine",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "trust-state-engine",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/vericoding-gate",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "vericoding-gate",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/veritasengine",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "veritasengine",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/visual-ide",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "visual-ide",
+      "page_http": 200
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/weight-alchemist",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "weight-alchemist",
+      "page_http": null
+    },
+    {
+      "canonical_page": "https://mcpgate.online/service/zkproofvault",
+      "commercial_status": "Listed; operation and purchase not tested",
+      "evidence_classes": [
+        "DOCUMENTED"
+      ],
+      "id": "zkproofvault",
+      "page_http": null
+    }
+  ]
+}
