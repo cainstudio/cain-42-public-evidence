@@ -626,3 +626,7 @@ ClawX verification of the already-published D004 base artifacts adds a data-inte
 [ClawX prototype and local reproduction](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/README.md) · [Engineering and acceptance report](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/docs/directive-007.md) · [Evidence and status registries](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/institutional/CURRENT_STATUS.json) · [GRSI draft](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/standards/GRSI-1.0.json).
 
 AGI and sustained second-order RSI are not established. RSI is experimental; Class E remains open. Governed execution remains at Level 3, not Level 4.
+
+## CAIN-42 RSI Research Program
+
+[D016–D021: verified development evidence](research/d016-d021/README.md) links six reports, negative findings, provenance and a public numerical verification tool. See the [2027 research roadmap](research/d016-d021/RSI_RESEARCH_ROADMAP_2027.md). This release is distinct from Scan 23 and is not independent replication.

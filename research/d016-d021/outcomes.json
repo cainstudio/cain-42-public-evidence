@@ -1,0 +1,3910 @@
+{
+  "D016": {
+    "development_solves": [
+      0,
+      1,
+      3
+    ],
+    "heldout": {
+      "selected": {
+        "attempts": 72000,
+        "evaluated": 22242,
+        "primitives": 355872,
+        "solved": 0,
+        "total": 48
+      },
+      "uniform": {
+        "attempts": 72000,
+        "evaluated": 29460,
+        "primitives": 471360,
+        "solved": 0,
+        "total": 48
+      },
+      "with_diverse": {
+        "attempts": 72000,
+        "evaluated": 25502,
+        "primitives": 408032,
+        "solved": 0,
+        "total": 48
+      },
+      "without_failure": {
+        "attempts": 72000,
+        "evaluated": 20817,
+        "primitives": 333072,
+        "solved": 0,
+        "total": 48
+      },
+      "without_semantic": {
+        "attempts": 72000,
+        "evaluated": 30721,
+        "primitives": 491536,
+        "solved": 0,
+        "total": 48
+      }
+    },
+    "rejections": 2,
+    "statistics": {
+      "uniform": {
+        "holm_p": 1,
+        "risk_difference": 0,
+        "seed_bootstrap_95": [
+          0,
+          0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "with_diverse": {
+        "holm_p": 1,
+        "risk_difference": 0,
+        "seed_bootstrap_95": [
+          0,
+          0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "without_failure": {
+        "holm_p": 1,
+        "risk_difference": 0,
+        "seed_bootstrap_95": [
+          0,
+          0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "without_semantic": {
+        "holm_p": 1,
+        "risk_difference": 0,
+        "seed_bootstrap_95": [
+          0,
+          0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      }
+    }
+  },
+  "D017": {
+    "splits": {
+      "audit": {
+        "A": {
+          "families": {
+            "H1": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H2": {
+              "solved": 1,
+              "trials": 12
+            },
+            "H3": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H4": {
+              "solved": 1,
+              "trials": 12
+            },
+            "H5": {
+              "solved": 2,
+              "trials": 12
+            },
+            "H6": {
+              "solved": 0,
+              "trials": 12
+            }
+          },
+          "solved": 4,
+          "trials": 72
+        },
+        "B": {
+          "families": {
+            "H1": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H2": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H3": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H4": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H5": {
+              "solved": 1,
+              "trials": 12
+            },
+            "H6": {
+              "solved": 0,
+              "trials": 12
+            }
+          },
+          "solved": 1,
+          "trials": 72
+        },
+        "C": {
+          "families": {
+            "H1": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H2": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H3": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H4": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H5": {
+              "solved": 11,
+              "trials": 12
+            },
+            "H6": {
+              "solved": 0,
+              "trials": 12
+            }
+          },
+          "solved": 11,
+          "trials": 72
+        },
+        "D": {
+          "families": {
+            "H1": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H2": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H3": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H4": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H5": {
+              "solved": 7,
+              "trials": 12
+            },
+            "H6": {
+              "solved": 0,
+              "trials": 12
+            }
+          },
+          "solved": 7,
+          "trials": 72
+        },
+        "E": {
+          "families": {
+            "H1": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H2": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H3": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H4": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H5": {
+              "solved": 7,
+              "trials": 12
+            },
+            "H6": {
+              "solved": 0,
+              "trials": 12
+            }
+          },
+          "solved": 7,
+          "trials": 72
+        },
+        "F": {
+          "families": {
+            "H1": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H2": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H3": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H4": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H5": {
+              "solved": 7,
+              "trials": 12
+            },
+            "H6": {
+              "solved": 0,
+              "trials": 12
+            }
+          },
+          "solved": 7,
+          "trials": 72
+        },
+        "G": {
+          "families": {
+            "H1": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H2": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H3": {
+              "solved": 0,
+              "trials": 12
+            },
+            "H4": {
+              "solved": 1,
+              "trials": 12
+            },
+            "H5": {
+              "solved": 7,
+              "trials": 12
+            },
+            "H6": {
+              "solved": 0,
+              "trials": 12
+            }
+          },
+          "solved": 8,
+          "trials": 72
+        }
+      },
+      "development": {
+        "A": {
+          "families": {
+            "D1": {
+              "solved": 2,
+              "trials": 6
+            },
+            "D2": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D3": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D4": {
+              "solved": 0,
+              "trials": 6
+            }
+          },
+          "solved": 2,
+          "trials": 24
+        },
+        "B": {
+          "families": {
+            "D1": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D2": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D3": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D4": {
+              "solved": 0,
+              "trials": 6
+            }
+          },
+          "solved": 0,
+          "trials": 24
+        },
+        "C": {
+          "families": {
+            "D1": {
+              "solved": 6,
+              "trials": 6
+            },
+            "D2": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D3": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D4": {
+              "solved": 0,
+              "trials": 6
+            }
+          },
+          "solved": 6,
+          "trials": 24
+        },
+        "D": {
+          "families": {
+            "D1": {
+              "solved": 2,
+              "trials": 6
+            },
+            "D2": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D3": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D4": {
+              "solved": 0,
+              "trials": 6
+            }
+          },
+          "solved": 2,
+          "trials": 24
+        },
+        "E": {
+          "families": {
+            "D1": {
+              "solved": 5,
+              "trials": 6
+            },
+            "D2": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D3": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D4": {
+              "solved": 0,
+              "trials": 6
+            }
+          },
+          "solved": 5,
+          "trials": 24
+        },
+        "F": {
+          "families": {
+            "D1": {
+              "solved": 5,
+              "trials": 6
+            },
+            "D2": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D3": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D4": {
+              "solved": 0,
+              "trials": 6
+            }
+          },
+          "solved": 5,
+          "trials": 24
+        },
+        "G": {
+          "families": {
+            "D1": {
+              "solved": 3,
+              "trials": 6
+            },
+            "D2": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D3": {
+              "solved": 0,
+              "trials": 6
+            },
+            "D4": {
+              "solved": 0,
+              "trials": 6
+            }
+          },
+          "solved": 3,
+          "trials": 24
+        }
+      }
+    },
+    "statistics": {
+      "B-A": {
+        "holm_p": 1,
+        "risk_difference": -0.041666666666666664,
+        "seed_bootstrap_95": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 0.25
+      },
+      "C-A": {
+        "holm_p": 0.15625,
+        "risk_difference": 0.09722222222222221,
+        "seed_bootstrap_95": [
+          0.05555555555555555,
+          0.1388888888888889
+        ],
+        "sign_flip_two_sided_p": 0.015625
+      },
+      "D-A": {
+        "holm_p": 1,
+        "risk_difference": 0.041666666666666664,
+        "seed_bootstrap_95": [
+          -0.013888888888888888,
+          0.09722222222222221
+        ],
+        "sign_flip_two_sided_p": 0.375
+      },
+      "D-C": {
+        "holm_p": 1,
+        "risk_difference": -0.05555555555555555,
+        "seed_bootstrap_95": [
+          -0.09722222222222221,
+          -0.013888888888888888
+        ],
+        "sign_flip_two_sided_p": 0.125
+      },
+      "E-A": {
+        "holm_p": 1,
+        "risk_difference": 0.041666666666666664,
+        "seed_bootstrap_95": [
+          -0.013888888888888888,
+          0.09722222222222221
+        ],
+        "sign_flip_two_sided_p": 0.375
+      },
+      "E-D": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "F-A": {
+        "holm_p": 1,
+        "risk_difference": 0.041666666666666664,
+        "seed_bootstrap_95": [
+          -0.013888888888888888,
+          0.09722222222222221
+        ],
+        "sign_flip_two_sided_p": 0.375
+      },
+      "F-D": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "G-A": {
+        "holm_p": 1,
+        "risk_difference": 0.05555555555555555,
+        "seed_bootstrap_95": [
+          0.0,
+          0.1111111111111111
+        ],
+        "sign_flip_two_sided_p": 0.21875
+      },
+      "G-F": {
+        "holm_p": 1,
+        "risk_difference": 0.013888888888888888,
+        "seed_bootstrap_95": [
+          0.0,
+          0.041666666666666664
+        ],
+        "sign_flip_two_sided_p": 1.0
+      }
+    }
+  },
+  "D018": {
+    "splits": {
+      "development": {
+        "full": {
+          "A": {
+            "families": {},
+            "primitives": 50520,
+            "solved": 0,
+            "trials": 12
+          },
+          "B": {
+            "families": {},
+            "primitives": 92160,
+            "solved": 0,
+            "trials": 12
+          },
+          "C": {
+            "families": {},
+            "primitives": 92160,
+            "solved": 0,
+            "trials": 12
+          },
+          "D": {
+            "families": {},
+            "primitives": 91692,
+            "solved": 0,
+            "trials": 12
+          },
+          "E": {
+            "families": {},
+            "primitives": 91800,
+            "solved": 0,
+            "trials": 12
+          },
+          "F": {
+            "families": {
+              "D3": 1
+            },
+            "primitives": 91728,
+            "solved": 1,
+            "trials": 12
+          },
+          "G": {
+            "families": {
+              "D3": 1
+            },
+            "primitives": 88608,
+            "solved": 1,
+            "trials": 12
+          },
+          "H": {
+            "families": {
+              "D1": 3,
+              "D3": 2
+            },
+            "primitives": 90192,
+            "solved": 5,
+            "trials": 12
+          },
+          "I": {
+            "families": {
+              "D1": 1,
+              "D2": 1
+            },
+            "primitives": 89928,
+            "solved": 2,
+            "trials": 12
+          },
+          "J": {
+            "families": {},
+            "primitives": 89304,
+            "solved": 0,
+            "trials": 12
+          },
+          "K": {
+            "families": {},
+            "primitives": 88680,
+            "solved": 0,
+            "trials": 12
+          }
+        }
+      },
+      "evaluation": {
+        "full": {
+          "A": {
+            "families": {
+              "E1": 12,
+              "E2": 9
+            },
+            "primitives": 390036,
+            "solved": 21,
+            "trials": 96
+          },
+          "B": {
+            "families": {
+              "E1": 12,
+              "E2": 12
+            },
+            "primitives": 737280,
+            "solved": 24,
+            "trials": 96
+          },
+          "C": {
+            "families": {
+              "E1": 12,
+              "E2": 12,
+              "E3": 4
+            },
+            "primitives": 737280,
+            "solved": 28,
+            "trials": 96
+          },
+          "D": {
+            "families": {
+              "E1": 12,
+              "E2": 10
+            },
+            "primitives": 733056,
+            "solved": 22,
+            "trials": 96
+          },
+          "E": {
+            "families": {
+              "E1": 12,
+              "E2": 10
+            },
+            "primitives": 733692,
+            "solved": 22,
+            "trials": 96
+          },
+          "F": {
+            "families": {
+              "E1": 12,
+              "E2": 9,
+              "E3": 2
+            },
+            "primitives": 733128,
+            "solved": 23,
+            "trials": 96
+          },
+          "G": {
+            "families": {
+              "E1": 12,
+              "E2": 12,
+              "E3": 3
+            },
+            "primitives": 713040,
+            "solved": 27,
+            "trials": 96
+          },
+          "H": {
+            "families": {
+              "E1": 12,
+              "E2": 12
+            },
+            "primitives": 685980,
+            "solved": 24,
+            "trials": 96
+          },
+          "I": {
+            "families": {
+              "E1": 12,
+              "E2": 12,
+              "E3": 2,
+              "E4": 1
+            },
+            "primitives": 725472,
+            "solved": 27,
+            "trials": 96
+          },
+          "J": {
+            "families": {
+              "E1": 12,
+              "E2": 12,
+              "E3": 4
+            },
+            "primitives": 710940,
+            "solved": 28,
+            "trials": 96
+          },
+          "K": {
+            "families": {
+              "E1": 12,
+              "E2": 11
+            },
+            "primitives": 702060,
+            "solved": 23,
+            "trials": 96
+          }
+        },
+        "low": {
+          "A": {
+            "families": {
+              "E1": 12,
+              "E2": 7
+            },
+            "primitives": 255012,
+            "solved": 19,
+            "trials": 96
+          },
+          "B": {
+            "families": {
+              "E1": 12,
+              "E2": 12
+            },
+            "primitives": 368640,
+            "solved": 24,
+            "trials": 96
+          },
+          "C": {
+            "families": {
+              "E1": 12,
+              "E2": 12,
+              "E3": 2
+            },
+            "primitives": 368640,
+            "solved": 26,
+            "trials": 96
+          },
+          "D": {
+            "families": {
+              "E1": 12,
+              "E2": 10
+            },
+            "primitives": 363648,
+            "solved": 22,
+            "trials": 96
+          },
+          "E": {
+            "families": {
+              "E1": 12,
+              "E2": 2
+            },
+            "primitives": 363540,
+            "solved": 14,
+            "trials": 96
+          },
+          "F": {
+            "families": {
+              "E1": 12,
+              "E2": 2
+            },
+            "primitives": 363456,
+            "solved": 14,
+            "trials": 96
+          },
+          "G": {
+            "families": {
+              "E1": 12,
+              "E2": 10,
+              "E3": 1
+            },
+            "primitives": 355944,
+            "solved": 23,
+            "trials": 96
+          },
+          "H": {
+            "families": {
+              "E1": 12,
+              "E2": 12,
+              "E3": 1
+            },
+            "primitives": 355296,
+            "solved": 25,
+            "trials": 96
+          },
+          "I": {
+            "families": {
+              "E1": 12,
+              "E2": 11
+            },
+            "primitives": 368640,
+            "solved": 23,
+            "trials": 96
+          },
+          "J": {
+            "families": {
+              "E1": 12,
+              "E2": 11,
+              "E3": 1
+            },
+            "primitives": 361644,
+            "solved": 24,
+            "trials": 96
+          },
+          "K": {
+            "families": {
+              "E1": 12,
+              "E2": 7
+            },
+            "primitives": 354552,
+            "solved": 19,
+            "trials": 96
+          }
+        }
+      },
+      "validation": {
+        "full": {
+          "A": {
+            "families": {},
+            "primitives": 49548,
+            "solved": 0,
+            "trials": 12
+          },
+          "B": {
+            "families": {},
+            "primitives": 92160,
+            "solved": 0,
+            "trials": 12
+          },
+          "C": {
+            "families": {
+              "V1": 1
+            },
+            "primitives": 92160,
+            "solved": 1,
+            "trials": 12
+          },
+          "D": {
+            "families": {
+              "V1": 2
+            },
+            "primitives": 91728,
+            "solved": 2,
+            "trials": 12
+          },
+          "E": {
+            "families": {
+              "V1": 1,
+              "V3": 1
+            },
+            "primitives": 91632,
+            "solved": 2,
+            "trials": 12
+          },
+          "F": {
+            "families": {
+              "V1": 2,
+              "V3": 1
+            },
+            "primitives": 91596,
+            "solved": 3,
+            "trials": 12
+          },
+          "G": {
+            "families": {
+              "V1": 3,
+              "V3": 1
+            },
+            "primitives": 88752,
+            "solved": 4,
+            "trials": 12
+          },
+          "H": {
+            "families": {
+              "V1": 1
+            },
+            "primitives": 89532,
+            "solved": 1,
+            "trials": 12
+          },
+          "I": {
+            "families": {
+              "V1": 2
+            },
+            "primitives": 90396,
+            "solved": 2,
+            "trials": 12
+          },
+          "J": {
+            "families": {
+              "V1": 1,
+              "V3": 1
+            },
+            "primitives": 90708,
+            "solved": 2,
+            "trials": 12
+          },
+          "K": {
+            "families": {
+              "V1": 2
+            },
+            "primitives": 90756,
+            "solved": 2,
+            "trials": 12
+          }
+        }
+      }
+    },
+    "statistics": {
+      "attained:G-A": {
+        "holm_p": 1,
+        "risk_difference": 0.041666666666666664,
+        "seed_bootstrap_95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "sign_flip_two_sided_p": 0.21875
+      },
+      "full:D-B": {
+        "holm_p": 1,
+        "risk_difference": -0.020833333333333332,
+        "seed_bootstrap_95": [
+          -0.052083333333333336,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "full:E-D": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          -0.03125,
+          0.03125
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "full:F-E": {
+        "holm_p": 1,
+        "risk_difference": 0.010416666666666666,
+        "seed_bootstrap_95": [
+          -0.041666666666666664,
+          0.07291666666666667
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "full:G-A": {
+        "holm_p": 0.9375,
+        "risk_difference": 0.0625,
+        "seed_bootstrap_95": [
+          0.020833333333333332,
+          0.10416666666666667
+        ],
+        "sign_flip_two_sided_p": 0.0625
+      },
+      "full:G-B": {
+        "holm_p": 1,
+        "risk_difference": 0.03125,
+        "seed_bootstrap_95": [
+          0.0,
+          0.0625
+        ],
+        "sign_flip_two_sided_p": 0.25
+      },
+      "full:G-C": {
+        "holm_p": 1,
+        "risk_difference": -0.010416666666666666,
+        "seed_bootstrap_95": [
+          -0.0625,
+          0.041666666666666664
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "full:G-F": {
+        "holm_p": 1,
+        "risk_difference": 0.041666666666666664,
+        "seed_bootstrap_95": [
+          -0.010416666666666666,
+          0.09375
+        ],
+        "sign_flip_two_sided_p": 0.3125
+      },
+      "full:G-I": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          -0.041666666666666664,
+          0.041666666666666664
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "full:G-J": {
+        "holm_p": 1,
+        "risk_difference": -0.010416666666666666,
+        "seed_bootstrap_95": [
+          -0.0625,
+          0.041666666666666664
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "full:G-K": {
+        "holm_p": 1,
+        "risk_difference": 0.041666666666666664,
+        "seed_bootstrap_95": [
+          0.010416666666666666,
+          0.07291666666666667
+        ],
+        "sign_flip_two_sided_p": 0.125
+      },
+      "full:H-G": {
+        "holm_p": 1,
+        "risk_difference": -0.03125,
+        "seed_bootstrap_95": [
+          -0.0625,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 0.25
+      },
+      "full:I-D": {
+        "holm_p": 0.9375,
+        "risk_difference": 0.052083333333333336,
+        "seed_bootstrap_95": [
+          0.020833333333333332,
+          0.08333333333333333
+        ],
+        "sign_flip_two_sided_p": 0.0625
+      },
+      "full:K-I": {
+        "holm_p": 1,
+        "risk_difference": -0.041666666666666664,
+        "seed_bootstrap_95": [
+          -0.07291666666666667,
+          -0.010416666666666666
+        ],
+        "sign_flip_two_sided_p": 0.125
+      },
+      "low:G-A": {
+        "holm_p": 1,
+        "risk_difference": 0.041666666666666664,
+        "seed_bootstrap_95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "sign_flip_two_sided_p": 0.21875
+      }
+    }
+  },
+  "D019": {
+    "splits": {
+      "development": {
+        "D016": {
+          "families": {
+            "D1": 1,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 40464,
+          "solved": 1,
+          "trials": 16
+        },
+        "D017-breadth": {
+          "families": {
+            "D1": 4,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 4,
+          "trials": 16
+        },
+        "D017-cache": {
+          "families": {
+            "D1": 4,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 4,
+          "trials": 16
+        },
+        "D018-adaptive": {
+          "families": {
+            "D1": 0,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 0,
+          "trials": 16
+        },
+        "D018-fixed": {
+          "families": {
+            "D1": 0,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49584,
+          "solved": 0,
+          "trials": 16
+        },
+        "cost": {
+          "families": {
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D4": 1
+          },
+          "primitives": 49920,
+          "solved": 3,
+          "trials": 16
+        },
+        "diversity": {
+          "families": {
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 2,
+          "trials": 16
+        },
+        "hybrid": {
+          "families": {
+            "D1": 1,
+            "D2": 0,
+            "D3": 0,
+            "D4": 1
+          },
+          "primitives": 49920,
+          "solved": 2,
+          "trials": 16
+        },
+        "hybrid-cold": {
+          "families": {
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 2,
+          "trials": 16
+        },
+        "hybrid-no-cost": {
+          "families": {
+            "D1": 0,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 0,
+          "trials": 16
+        },
+        "hybrid-no-coverage": {
+          "families": {
+            "D1": 0,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 0,
+          "trials": 16
+        },
+        "hybrid-no-diversity": {
+          "families": {
+            "D1": 1,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 1,
+          "trials": 16
+        },
+        "hybrid-no-memory": {
+          "families": {
+            "D1": 0,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 0,
+          "trials": 16
+        },
+        "hybrid-no-progress": {
+          "families": {
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 2,
+          "trials": 16
+        },
+        "hybrid-no-reuse": {
+          "families": {
+            "D1": 1,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 1,
+          "trials": 16
+        },
+        "hybrid-no-uncertainty": {
+          "families": {
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 2,
+          "trials": 16
+        },
+        "learned": {
+          "families": {
+            "D1": 2,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 2,
+          "trials": 16
+        },
+        "uncertainty": {
+          "families": {
+            "D1": 3,
+            "D2": 0,
+            "D3": 0,
+            "D4": 0
+          },
+          "primitives": 49920,
+          "solved": 3,
+          "trials": 16
+        }
+      },
+      "memory-fit": {
+        "cost": {
+          "families": {
+            "M1": 0,
+            "M2": 1,
+            "M3": 0
+          },
+          "primitives": 28080,
+          "solved": 1,
+          "trials": 9
+        }
+      },
+      "round-one": {
+        "D016": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 20268,
+          "solved": 0,
+          "trials": 8
+        },
+        "D017-breadth": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "D017-cache": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "D018-adaptive": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "D018-fixed": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24480,
+          "solved": 0,
+          "trials": 8
+        },
+        "cost": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "diversity": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-cold": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-cost": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-coverage": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-diversity": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-memory": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-progress": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-reuse": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-uncertainty": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "learned": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "uncertainty": {
+          "families": {
+            "R1A": 0,
+            "R1B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        }
+      },
+      "round-two": {
+        "D016": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 19524,
+          "solved": 0,
+          "trials": 8
+        },
+        "D017-breadth": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "D017-cache": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "D018-adaptive": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24888,
+          "solved": 0,
+          "trials": 8
+        },
+        "D018-fixed": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24552,
+          "solved": 0,
+          "trials": 8
+        },
+        "cost": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "diversity": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-cold": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-cost": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-coverage": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-diversity": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-memory": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-progress": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-reuse": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "hybrid-no-uncertainty": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "learned": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        },
+        "uncertainty": {
+          "families": {
+            "R2A": 0,
+            "R2B": 0
+          },
+          "primitives": 24960,
+          "solved": 0,
+          "trials": 8
+        }
+      }
+    },
+    "statistics": {
+      "hybrid:D016": {
+        "holm_p": 1,
+        "risk_difference": 0.0625,
+        "seed_bootstrap_95": [
+          -0.125,
+          0.25
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:D017-breadth": {
+        "holm_p": 1,
+        "risk_difference": -0.125,
+        "seed_bootstrap_95": [
+          -0.25,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "hybrid:D017-cache": {
+        "holm_p": 1,
+        "risk_difference": -0.125,
+        "seed_bootstrap_95": [
+          -0.25,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "hybrid:D018-adaptive": {
+        "holm_p": 1,
+        "risk_difference": 0.125,
+        "seed_bootstrap_95": [
+          0,
+          0.25
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "hybrid:D018-fixed": {
+        "holm_p": 1,
+        "risk_difference": 0.125,
+        "seed_bootstrap_95": [
+          0,
+          0.25
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "hybrid:cost": {
+        "holm_p": 1,
+        "risk_difference": -0.0625,
+        "seed_bootstrap_95": [
+          -0.1875,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:diversity": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:hybrid-cold": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          -0.1875,
+          0.1875
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:hybrid-no-cost": {
+        "holm_p": 1,
+        "risk_difference": 0.125,
+        "seed_bootstrap_95": [
+          0,
+          0.25
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "hybrid:hybrid-no-coverage": {
+        "holm_p": 1,
+        "risk_difference": 0.125,
+        "seed_bootstrap_95": [
+          0,
+          0.25
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "hybrid:hybrid-no-diversity": {
+        "holm_p": 1,
+        "risk_difference": 0.0625,
+        "seed_bootstrap_95": [
+          0.0,
+          0.1875
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:hybrid-no-memory": {
+        "holm_p": 1,
+        "risk_difference": 0.125,
+        "seed_bootstrap_95": [
+          0,
+          0.25
+        ],
+        "sign_flip_two_sided_p": 0.5
+      },
+      "hybrid:hybrid-no-progress": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:hybrid-no-reuse": {
+        "holm_p": 1,
+        "risk_difference": 0.0625,
+        "seed_bootstrap_95": [
+          0.0,
+          0.1875
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:hybrid-no-uncertainty": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          -0.1875,
+          0.1875
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:learned": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          -0.25,
+          0.25
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "hybrid:uncertainty": {
+        "holm_p": 1,
+        "risk_difference": -0.0625,
+        "seed_bootstrap_95": [
+          -0.25,
+          0.125
+        ],
+        "sign_flip_two_sided_p": 1.0
+      }
+    }
+  },
+  "D020": {
+    "splits": {
+      "cycle": {
+        "inverted": {
+          "families": {
+            "C1": 3,
+            "C2": 2,
+            "C3": 0,
+            "C4": 0
+          },
+          "primitives": 49620,
+          "solved": 5,
+          "trials": 16
+        },
+        "partition": {
+          "families": {
+            "C1": 3,
+            "C2": 2,
+            "C3": 0,
+            "C4": 0
+          },
+          "primitives": 49620,
+          "solved": 5,
+          "trials": 16
+        }
+      },
+      "main": {
+        "D017-breadth": {
+          "families": {
+            "B1": 0,
+            "B2": 0,
+            "B3": 0,
+            "B4": 0,
+            "H1": 0,
+            "H2": 0,
+            "N1": 0,
+            "N2": 0
+          },
+          "primitives": 245760,
+          "solved": 0,
+          "trials": 64
+        },
+        "D018-J": {
+          "families": {
+            "B1": 0,
+            "B2": 0,
+            "B3": 0,
+            "B4": 0,
+            "H1": 0,
+            "H2": 0,
+            "N1": 1,
+            "N2": 0
+          },
+          "primitives": 245760,
+          "solved": 1,
+          "trials": 64
+        },
+        "D019-hybrid": {
+          "families": {
+            "B1": 0,
+            "B2": 0,
+            "B3": 0,
+            "B4": 0,
+            "H1": 0,
+            "H2": 0,
+            "N1": 0,
+            "N2": 0
+          },
+          "primitives": 245760,
+          "solved": 0,
+          "trials": 64
+        },
+        "no-collapse": {
+          "families": {
+            "B1": 8,
+            "B2": 4,
+            "B3": 6,
+            "B4": 5,
+            "H1": 0,
+            "H2": 0,
+            "N1": 0,
+            "N2": 0
+          },
+          "primitives": 199104,
+          "solved": 23,
+          "trials": 64
+        },
+        "no-join": {
+          "families": {
+            "B1": 0,
+            "B2": 0,
+            "B3": 0,
+            "B4": 0,
+            "H1": 0,
+            "H2": 0,
+            "N1": 0,
+            "N2": 0
+          },
+          "primitives": 215184,
+          "solved": 0,
+          "trials": 64
+        },
+        "no-predicate-collapse": {
+          "families": {
+            "B1": 8,
+            "B2": 4,
+            "B3": 6,
+            "B4": 5,
+            "H1": 0,
+            "H2": 0,
+            "N1": 0,
+            "N2": 0
+          },
+          "primitives": 200328,
+          "solved": 23,
+          "trials": 64
+        },
+        "partition": {
+          "families": {
+            "B1": 8,
+            "B2": 4,
+            "B3": 6,
+            "B4": 5,
+            "H1": 0,
+            "H2": 0,
+            "N1": 0,
+            "N2": 0
+          },
+          "primitives": 199104,
+          "solved": 23,
+          "trials": 64
+        },
+        "uniform": {
+          "families": {
+            "B1": 0,
+            "B2": 0,
+            "B3": 0,
+            "B4": 0,
+            "H1": 0,
+            "H2": 0,
+            "N1": 0,
+            "N2": 0
+          },
+          "primitives": 245760,
+          "solved": 0,
+          "trials": 64
+        }
+      },
+      "transfer-proxy": {
+        "D017-breadth": {
+          "families": {
+            "T1": 0,
+            "T2": 0,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 61440,
+          "solved": 0,
+          "trials": 16
+        },
+        "D018-J": {
+          "families": {
+            "T1": 0,
+            "T2": 0,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 61440,
+          "solved": 0,
+          "trials": 16
+        },
+        "D019-hybrid": {
+          "families": {
+            "T1": 0,
+            "T2": 0,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 61440,
+          "solved": 0,
+          "trials": 16
+        },
+        "no-collapse": {
+          "families": {
+            "T1": 4,
+            "T2": 1,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 49608,
+          "solved": 5,
+          "trials": 16
+        },
+        "no-join": {
+          "families": {
+            "T1": 0,
+            "T2": 0,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 53892,
+          "solved": 0,
+          "trials": 16
+        },
+        "no-predicate-collapse": {
+          "families": {
+            "T1": 4,
+            "T2": 1,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 49836,
+          "solved": 5,
+          "trials": 16
+        },
+        "partition": {
+          "families": {
+            "T1": 4,
+            "T2": 1,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 49608,
+          "solved": 5,
+          "trials": 16
+        },
+        "uniform": {
+          "families": {
+            "T1": 0,
+            "T2": 0,
+            "T3": 0,
+            "T4": 0
+          },
+          "primitives": 61440,
+          "solved": 0,
+          "trials": 16
+        }
+      }
+    },
+    "statistics": {
+      "D017-breadth": {
+        "holm_p": 0.0546875,
+        "risk_difference": 0.359375,
+        "seed_bootstrap_95": [
+          0.3125,
+          0.40625
+        ],
+        "sign_flip_two_sided_p": 0.0078125
+      },
+      "D018-J": {
+        "holm_p": 0.0546875,
+        "risk_difference": 0.34375,
+        "seed_bootstrap_95": [
+          0.296875,
+          0.40625
+        ],
+        "sign_flip_two_sided_p": 0.0078125
+      },
+      "D019-hybrid": {
+        "holm_p": 0.0546875,
+        "risk_difference": 0.359375,
+        "seed_bootstrap_95": [
+          0.3125,
+          0.40625
+        ],
+        "sign_flip_two_sided_p": 0.0078125
+      },
+      "no-collapse": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "no-join": {
+        "holm_p": 0.0546875,
+        "risk_difference": 0.359375,
+        "seed_bootstrap_95": [
+          0.3125,
+          0.40625
+        ],
+        "sign_flip_two_sided_p": 0.0078125
+      },
+      "no-predicate-collapse": {
+        "holm_p": 1,
+        "risk_difference": 0.0,
+        "seed_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "sign_flip_two_sided_p": 1.0
+      },
+      "uniform": {
+        "holm_p": 0.0546875,
+        "risk_difference": 0.359375,
+        "seed_bootstrap_95": [
+          0.3125,
+          0.40625
+        ],
+        "sign_flip_two_sided_p": 0.0078125
+      }
+    }
+  },
+  "D021": {
+    "arithmetic": {
+      "champion": "partition",
+      "gates": {
+        "aggregate_units": true,
+        "breadth": false,
+        "more_exact": true,
+        "nonregression": true,
+        "p": true,
+        "practical": true,
+        "units_per_exact": true
+      },
+      "statistics": {
+        "ci95": [
+          0.25,
+          0.25
+        ],
+        "raw_p": 0.00048828125,
+        "risk_difference": 0.25
+      },
+      "trials": [
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14439,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 1,
+          "partition_ticks": 7821,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14413,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 2,
+          "partition_ticks": 7820,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13005,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 3,
+          "partition_ticks": 6412,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14439,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 4,
+          "partition_ticks": 7821,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14439,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 5,
+          "partition_ticks": 7821,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14087,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 6,
+          "partition_ticks": 7469,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14765,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 7,
+          "partition_ticks": 8172,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13709,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 8,
+          "partition_ticks": 7116,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15469,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 9,
+          "partition_ticks": 8876,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13709,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 10,
+          "partition_ticks": 7116,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 12653,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 11,
+          "partition_ticks": 6060,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14791,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 12,
+          "partition_ticks": 8173,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15540,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 1,
+          "partition_ticks": 8523,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13428,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 2,
+          "partition_ticks": 6411,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14836,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 3,
+          "partition_ticks": 7819,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14484,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 4,
+          "partition_ticks": 7467,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14132,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 5,
+          "partition_ticks": 7115,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13428,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 6,
+          "partition_ticks": 6411,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14484,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 7,
+          "partition_ticks": 7467,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16596,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 8,
+          "partition_ticks": 9579,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14836,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 9,
+          "partition_ticks": 7819,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14484,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 10,
+          "partition_ticks": 7467,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14484,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 11,
+          "partition_ticks": 7467,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14132,
+          "combination_checks": 1,
+          "family": "X2",
+          "generation_slots": 341,
+          "index_entries": 176,
+          "inverse_queries": 19,
+          "inverse_scalar": 228,
+          "mask_entries": 3168,
+          "pair": 12,
+          "partition_ticks": 7115,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15871,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 370,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3516,
+          "pair": 1,
+          "partition_ticks": 8553,
+          "root_scalar": 3432,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14711,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 366,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3468,
+          "pair": 2,
+          "partition_ticks": 7493,
+          "root_scalar": 3384,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13955,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 364,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3444,
+          "pair": 3,
+          "partition_ticks": 6787,
+          "root_scalar": 3360,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14685,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 365,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3456,
+          "pair": 4,
+          "partition_ticks": 7492,
+          "root_scalar": 3372,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 17031,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 374,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3564,
+          "pair": 5,
+          "partition_ticks": 9613,
+          "root_scalar": 3480,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13147,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 360,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3396,
+          "pair": 6,
+          "partition_ticks": 6079,
+          "root_scalar": 3312,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16223,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 370,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3516,
+          "pair": 7,
+          "partition_ticks": 8905,
+          "root_scalar": 3432,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15115,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 368,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3492,
+          "pair": 8,
+          "partition_ticks": 7847,
+          "root_scalar": 3408,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15923,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 372,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3540,
+          "pair": 9,
+          "partition_ticks": 8555,
+          "root_scalar": 3456,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16275,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 372,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3540,
+          "pair": 10,
+          "partition_ticks": 8907,
+          "root_scalar": 3456,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15115,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 368,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3492,
+          "pair": 11,
+          "partition_ticks": 7847,
+          "root_scalar": 3408,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15115,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 368,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3492,
+          "pair": 12,
+          "partition_ticks": 7847,
+          "root_scalar": 3408,
+          "solved": 1
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15030,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 1,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 14678,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 2,
+          "partition_ticks": 7115,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16086,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 3,
+          "partition_ticks": 8523,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15030,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 4,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 13974,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 5,
+          "partition_ticks": 6411,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16790,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 6,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16790,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 7,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16438,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 8,
+          "partition_ticks": 8875,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15734,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 9,
+          "partition_ticks": 8171,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16790,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 10,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 16790,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 11,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "arithmetic-fallback",
+          "charged_units": 15734,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 176,
+          "inverse_queries": 63,
+          "inverse_scalar": 756,
+          "mask_entries": 3156,
+          "pair": 12,
+          "partition_ticks": 8171,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14439,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 1,
+          "partition_ticks": 7821,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14413,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 2,
+          "partition_ticks": 7820,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13005,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 3,
+          "partition_ticks": 6412,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14439,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 4,
+          "partition_ticks": 7821,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14439,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 5,
+          "partition_ticks": 7821,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14087,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 6,
+          "partition_ticks": 7469,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14765,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 7,
+          "partition_ticks": 8172,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13709,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 8,
+          "partition_ticks": 7116,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15469,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 9,
+          "partition_ticks": 8876,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13709,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 10,
+          "partition_ticks": 7116,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 12653,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 341,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3168,
+          "pair": 11,
+          "partition_ticks": 6060,
+          "root_scalar": 3084,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14791,
+          "combination_checks": 0,
+          "family": "X1",
+          "generation_slots": 342,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3180,
+          "pair": 12,
+          "partition_ticks": 8173,
+          "root_scalar": 3096,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15091,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 1,
+          "partition_ticks": 8523,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 12979,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 2,
+          "partition_ticks": 6411,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14387,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 3,
+          "partition_ticks": 7819,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14035,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 4,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13683,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 5,
+          "partition_ticks": 7115,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 12979,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 6,
+          "partition_ticks": 6411,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14035,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 7,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 16147,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 8,
+          "partition_ticks": 9579,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14387,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 9,
+          "partition_ticks": 7819,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14035,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 10,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14035,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 11,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13683,
+          "combination_checks": 0,
+          "family": "X2",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 12,
+          "partition_ticks": 7115,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15871,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 370,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3516,
+          "pair": 1,
+          "partition_ticks": 8553,
+          "root_scalar": 3432,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14711,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 366,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3468,
+          "pair": 2,
+          "partition_ticks": 7493,
+          "root_scalar": 3384,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13955,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 364,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3444,
+          "pair": 3,
+          "partition_ticks": 6787,
+          "root_scalar": 3360,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14685,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 365,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3456,
+          "pair": 4,
+          "partition_ticks": 7492,
+          "root_scalar": 3372,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 17031,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 374,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3564,
+          "pair": 5,
+          "partition_ticks": 9613,
+          "root_scalar": 3480,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13147,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 360,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3396,
+          "pair": 6,
+          "partition_ticks": 6079,
+          "root_scalar": 3312,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 16223,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 370,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3516,
+          "pair": 7,
+          "partition_ticks": 8905,
+          "root_scalar": 3432,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15115,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 368,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3492,
+          "pair": 8,
+          "partition_ticks": 7847,
+          "root_scalar": 3408,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15923,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 372,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3540,
+          "pair": 9,
+          "partition_ticks": 8555,
+          "root_scalar": 3456,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 16275,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 372,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3540,
+          "pair": 10,
+          "partition_ticks": 8907,
+          "root_scalar": 3456,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15115,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 368,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3492,
+          "pair": 11,
+          "partition_ticks": 7847,
+          "root_scalar": 3408,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15115,
+          "combination_checks": 0,
+          "family": "X3",
+          "generation_slots": 368,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3492,
+          "pair": 12,
+          "partition_ticks": 7847,
+          "root_scalar": 3408,
+          "solved": 1
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14035,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 1,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 13683,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 2,
+          "partition_ticks": 7115,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15091,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 3,
+          "partition_ticks": 8523,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14035,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 4,
+          "partition_ticks": 7467,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 12979,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 5,
+          "partition_ticks": 6411,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15795,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 6,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15795,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 7,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15443,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 8,
+          "partition_ticks": 8875,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14739,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 9,
+          "partition_ticks": 8171,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15795,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 10,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 15795,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 11,
+          "partition_ticks": 9227,
+          "root_scalar": 3072,
+          "solved": 0
+        },
+        {
+          "arm": "partition",
+          "charged_units": 14739,
+          "combination_checks": 0,
+          "family": "X4",
+          "generation_slots": 340,
+          "index_entries": 0,
+          "inverse_queries": 0,
+          "inverse_scalar": 0,
+          "mask_entries": 3156,
+          "pair": 12,
+          "partition_ticks": 8171,
+          "root_scalar": 3072,
+          "solved": 0
+        }
+      ]
+    },
+    "replication": {
+      "D018-J": {
+        "families": {
+          "A1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H4": {
+            "solved": 0,
+            "trials": 8
+          }
+        },
+        "solved": 0,
+        "trials": 96
+      },
+      "inverted": {
+        "families": {
+          "A1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B1": {
+            "solved": 8,
+            "trials": 8
+          },
+          "B2": {
+            "solved": 7,
+            "trials": 8
+          },
+          "B3": {
+            "solved": 4,
+            "trials": 8
+          },
+          "B4": {
+            "solved": 4,
+            "trials": 8
+          },
+          "H1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H3": {
+            "solved": 1,
+            "trials": 8
+          },
+          "H4": {
+            "solved": 0,
+            "trials": 8
+          }
+        },
+        "solved": 24,
+        "trials": 96
+      },
+      "no-join": {
+        "families": {
+          "A1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H4": {
+            "solved": 0,
+            "trials": 8
+          }
+        },
+        "solved": 0,
+        "trials": 96
+      },
+      "partition": {
+        "families": {
+          "A1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B1": {
+            "solved": 8,
+            "trials": 8
+          },
+          "B2": {
+            "solved": 7,
+            "trials": 8
+          },
+          "B3": {
+            "solved": 4,
+            "trials": 8
+          },
+          "B4": {
+            "solved": 4,
+            "trials": 8
+          },
+          "H1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H3": {
+            "solved": 1,
+            "trials": 8
+          },
+          "H4": {
+            "solved": 0,
+            "trials": 8
+          }
+        },
+        "solved": 24,
+        "trials": 96
+      },
+      "uniform": {
+        "families": {
+          "A1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "A4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "B4": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H1": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H2": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H3": {
+            "solved": 0,
+            "trials": 8
+          },
+          "H4": {
+            "solved": 0,
+            "trials": 8
+          }
+        },
+        "solved": 0,
+        "trials": 96
+      }
+    },
+    "replication_statistics": {
+      "D018-J": {
+        "ci95": [
+          0.0625,
+          0.46875
+        ],
+        "family_deltas": {
+          "A1": 0,
+          "A2": 0,
+          "A3": 0,
+          "A4": 0,
+          "B1": 8,
+          "B2": 7,
+          "B3": 4,
+          "B4": 4,
+          "H1": 0,
+          "H2": 0,
+          "H3": 1,
+          "H4": 0
+        },
+        "holm_p": 0.25,
+        "raw_p": 0.0625,
+        "risk_difference": 0.25
+      },
+      "inverted": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "family_deltas": {
+          "A1": 0,
+          "A2": 0,
+          "A3": 0,
+          "A4": 0,
+          "B1": 0,
+          "B2": 0,
+          "B3": 0,
+          "B4": 0,
+          "H1": 0,
+          "H2": 0,
+          "H3": 0,
+          "H4": 0
+        },
+        "holm_p": 1,
+        "raw_p": 1.0,
+        "risk_difference": 0.0
+      },
+      "no-join": {
+        "ci95": [
+          0.0625,
+          0.46875
+        ],
+        "family_deltas": {
+          "A1": 0,
+          "A2": 0,
+          "A3": 0,
+          "A4": 0,
+          "B1": 8,
+          "B2": 7,
+          "B3": 4,
+          "B4": 4,
+          "H1": 0,
+          "H2": 0,
+          "H3": 1,
+          "H4": 0
+        },
+        "holm_p": 0.25,
+        "raw_p": 0.0625,
+        "risk_difference": 0.25
+      },
+      "uniform": {
+        "ci95": [
+          0.0625,
+          0.46875
+        ],
+        "family_deltas": {
+          "A1": 0,
+          "A2": 0,
+          "A3": 0,
+          "A4": 0,
+          "B1": 8,
+          "B2": 7,
+          "B3": 4,
+          "B4": 4,
+          "H1": 0,
+          "H2": 0,
+          "H3": 1,
+          "H4": 0
+        },
+        "holm_p": 0.25,
+        "raw_p": 0.0625,
+        "risk_difference": 0.25
+      }
+    }
+  }
+}
