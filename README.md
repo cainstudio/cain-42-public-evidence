@@ -589,3 +589,8 @@ The scores of the first three tables come from a repeat run in December 2026 tha
 ## Use
 Copyright 2026 FIRME AI Corporation. The files in this repository are licensed under the [Apache License 2.0](LICENSE).
 The [NOTICE](NOTICE) names what is not covered: the external auditor's reports, and CAIN-42 software that is not in this repository.
+
+
+## January 1, 2027 — Directive 004 evidence
+
+[Authenticated witness and local evaluator](evidence/2027-01-01-directive-004/README.md): Level 3 on one owner-controlled host; cross-host trust and Level 4 remain blocked. The dated package contains the signed fixture, checksums and offline checks. No new RSI-X candidate results.
