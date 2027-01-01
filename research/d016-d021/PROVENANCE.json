@@ -1,0 +1,576 @@
+{
+  "D016": {
+    "artifacts": {
+      ".gitignore": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+      },
+      "D016_ARCHITECTURE_AUDIT.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "4acfa6a9a1bf9e2a6bfeff035616d8b0800cee5661384aa899f74afe17d973eb"
+      },
+      "D016_AUTONOMOUS_EXPERIMENT_DESIGN.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "efa95fb1aebe641d0e558d6a67090e8c7e157fd5f4bbf2f7b38f7cec28ceae40"
+      },
+      "D016_BENCHMARK_PROTOCOL.md": {
+        "disposition": "Original omitted; protocol summarized in the public report",
+        "sha256": "9dccf5ee1eca9a2c518a5064d600f58f58cb8557538fccb1f6bfea73dc5fcf66"
+      },
+      "D016_COMPETITIVE_BENCHMARK_REPORT.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "07b7ac5157fea0a1533b88db2f8a69824039b106bd8e3a06ad047f410d489b2e"
+      },
+      "D016_COMPOSITIONAL_ALGORITHM_ENGINE.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "4275f4748129bb323ca1c247b542c1ec68423a30790bd0c5d5b13eaf0549e5a8"
+      },
+      "D016_DASHBOARD.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "10c4be385c2d6975fcb6580194153d4eb260d4b1647fa34a78b0a9fbd7decd6f"
+      },
+      "D016_DIAGNOSTIC.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "76f2916196c79de6a99df5a9976ddc79832ab81aec50caf55c79464aa46cb77b"
+      },
+      "D016_FINAL_REPORT.md": {
+        "disposition": "Sanitized public report: D016.md",
+        "sha256": "04577f63b9430c68c4f66c3b289e5dced9256e547e2da751507e6fff4f96c5d3"
+      },
+      "D016_GENERALIZATION_REPORT.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "e5b42198ff29f0b7b982bb89b30b31884610a55bbd2aa78d20c3fb880d739868"
+      },
+      "D016_GENERATION_LEDGER.json": {
+        "disposition": "Allowlisted numeric projection in outcomes.json; original omitted",
+        "sha256": "456e7b0a48850bac64dcb4c52e6fc8ed2c169ec84b363d4b986de7b0decc8b4f"
+      },
+      "D016_LIMITATIONS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "7ba23a7e5397e504333ff541f7f0f7d01acb6b53e36059e02e4824b395828bab"
+      },
+      "D016_OPEN_ENDED_EVOLUTION_RESULTS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "0f149649fb0ae6b8704895031281317db5c270d32993687c1efa0365e13020aa"
+      },
+      "D016_PREDECESSORS.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "51aee0450f32146d68778b4974e771d7180d186702d8a60bb667d3542699f2e9"
+      },
+      "D016_PUBLICATION_PROPOSAL.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "5ef0c2346dc6b493d80edd98b5e05e4edf4659341d7353300206582a055fb4dd"
+      },
+      "D016_RECURSIVE_MEMORY_RESULTS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "b5942462265c64b4c6ce81b1856aa347835df8a73df6d7910f46827b728cb95f"
+      },
+      "D016_RSI_RESEARCH_ROADMAP.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "06ff833fca125695eb90e989c8bca40574340776d15c6c9e29771785a3ce003d"
+      },
+      "D016_SECOND_ORDER_RSI_RESULTS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "5a36a7e5f734c25c4e51f7ffb22e034b04d1663bc8b7934dafbbf01ac78ab587"
+      },
+      "diagnose_d016.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "bd34a592e01550858a27ff3029122d4f4d318a1f08d8c8d8a81a1e3a84e81b11"
+      },
+      "frontier.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1a9413ade74ab3c3d8cd218534ad768a627e0533498801e859ed51fc03e0ad73"
+      },
+      "run_d016.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "12605f80cf75ae5a6eacdce83137f8e6f8ae62dbb9039c200158a1c6bee669b5"
+      },
+      "test_frontier.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "4b8b04095686b474d9a0bb63b5ba77188d288e882b3a25fbd1ea3aa1b4b7fe0d"
+      },
+      "verify_d016.sh": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "a4724f8e71642cc02f5aa0aa469f3e42ac205041770aeaff50597f1c8d4901f2"
+      }
+    },
+    "source_commit": "03bf5bf408088e9d592649cba95187c54ec175ad",
+    "source_manifest_sha256": "468186a7dabffe6f5b7704ad4589569322b3f37b5233a0d66ff7b6c71f3decc1",
+    "verification": "local SHA-256 verified, not independent replication"
+  },
+  "D017": {
+    "artifacts": {
+      ".gitignore": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+      },
+      "D017_COMPETITIVE_RESEARCH.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "97663978e2a2235e823d673ba7c2ee133880baaa3bf880cdd0a636644515cb32"
+      },
+      "D017_D016_DIAGNOSTIC.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "a99d9c1cdddbd33a0d12203a108760a9b547dee79235a58e3029ed0a671284fb"
+      },
+      "D017_D016_SEARCH_FAILURE_ANALYSIS.md": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "34ac3b98f9b7f92d590638f0a27cb4117f9d37d6da654e157fb973dbba019565"
+      },
+      "D017_DISCOVERY_BENCHMARK.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "cac030c08bfd14ff8a805c3f9b003dcc81b0cff9a47b3a1307c23783930376b5"
+      },
+      "D017_FAILURE_AND_COUNTEREXAMPLE_LEDGER.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "8ff8406640dc2ed791606bc3bae3a779f529c50dcea1b04c36aecf34e2599723"
+      },
+      "D017_FINAL_REPORT.md": {
+        "disposition": "Sanitized public report: D017.md",
+        "sha256": "9b4ef237cd69c5a212399b85fc114bad10d52ba24358d92ffa45cca15f04990d"
+      },
+      "D017_FROZEN_EXPERIMENT_PROTOCOL.md": {
+        "disposition": "Original omitted; protocol summarized in the public report",
+        "sha256": "5b6f06c85b023b05769b4bb1ccca78bfe4b07373486c9c1937ddca343e5908bb"
+      },
+      "D017_GENERALIZATION_RESULTS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "4b00d3efab3647f2ea8bf95230a6616da0e3c079c0032b169e891f6af4b8b6db"
+      },
+      "D017_GENERATION_LEDGER.json": {
+        "disposition": "Allowlisted numeric projection in outcomes.json; original omitted",
+        "sha256": "0fcf8d9a8ea626368e642c7886504175e14b5df0adc960936c6d53460f9c628e"
+      },
+      "D017_LIMITATIONS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "36210bfe323fa10009dd66118fc99f18c1442afcab99ed3d40aa04f729a73e02"
+      },
+      "D017_PREDECESSOR_PINS.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "b34f37536fb124495e986224b40fc6eabc6c1a3262ab705fbe2865b2be4f24c8"
+      },
+      "D017_PUBLICATION_PROPOSAL.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "fd90ccac8190eaf36dfca11e90ae8e485c157568106ccc45b2542ff831f41b5c"
+      },
+      "D017_RUNTIME_PROFILE.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "2befe2d5f8301e856223a94db5ae71401a27c087b14ba22134fdb994e8db43c6"
+      },
+      "D017_SEARCH_COMPARISON_RESULTS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "2ec41fcda0473e27b15ebfc6822646ca3f7fa85133c954f38f53221df95358a3"
+      },
+      "D017_SECOND_ORDER_RSI_ANALYSIS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "56ee358d34e41a6068391b554f804d489b34dc4cbef94e5f75156859fd8de03a"
+      },
+      "D017_STATISTICAL_ANALYSIS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "165a518aa9a997d9d8eeec8baa153c288de1d60a74ea97bc59470cdc57cf3b75"
+      },
+      "D017_TYPED_ENUMERATION_ARCHITECTURE.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "736d171e537fecefa682fc7b3e8d3b74e0f550346c4defddc066ae35f56d85d8"
+      },
+      "d016_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1a9413ade74ab3c3d8cd218534ad768a627e0533498801e859ed51fc03e0ad73"
+      },
+      "diagnose_d016.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1b9a5b534230c2071a3558c27667ea2e4edfebcb55e26eb6c9838dc69b68379f"
+      },
+      "experiment.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "68d80492c45fe768f62061b6e8fba77c0c1986cac01c1ac3ff7aa7e8d7c5767f"
+      },
+      "search.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "63370fa4ee313d33ca8857f84a832b6ff52fbaccd6e97a89c0e452a35b540468"
+      },
+      "tasks.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "a44e03e778ae965b0d6f0de18dcc23907fa09ea78ea898dd845ca3cb8d486a31"
+      },
+      "test_d017.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "9f22bb828ca7c1ab66e3a906054c4982d2b215c90692166a954d2e172d0f2634"
+      },
+      "verify_d017.sh": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "a89357eeb50a2cfe1d51ec38d6a5afe8d6e77ec88d14603232c0bf8d26285639"
+      }
+    },
+    "source_commit": "15d428a8c47c423927d65fd083a4f6110c41f877",
+    "source_manifest_sha256": "6cfb862dd1e4786d5942a2f1bb059fa841b7cb66692fb4739f00df5afbf1d521",
+    "verification": "local SHA-256 verified, not independent replication"
+  },
+  "D018": {
+    "artifacts": {
+      ".gitignore": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+      },
+      "D018_COMPETITIVE_AND_PUBLICATION.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "70dd8e9c28efafa50af0e45aeb7c5548d4388cbb668b2f91ad1d7db78192ade7"
+      },
+      "D018_FAILURES.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "994a2467bcd4b449baae8379897b8c00f7350ac357c8f8f41ba3c251e8fffa8d"
+      },
+      "D018_FINAL_REPORT.md": {
+        "disposition": "Sanitized public report: D018.md",
+        "sha256": "8196b1a4cdd0a2c4170b987fc622692f68f08145028aba83034d50fbcabf2ebe"
+      },
+      "D018_LEDGER.json": {
+        "disposition": "Allowlisted numeric projection in outcomes.json; original omitted",
+        "sha256": "4616b5710ab31c8c3a1b22b0d4c15e4f8c84525d5ecff9c5d59bb0376d5a6df9"
+      },
+      "D018_PINS.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "c69dffdc0e063b376535c59396ee29c01a3d212772c5a897485dbed51d93be80"
+      },
+      "D018_PREREGISTRATION.md": {
+        "disposition": "Original omitted; protocol summarized in the public report",
+        "sha256": "05955314483ab8da0ea872ffe98d23f192a82a77a00657329cbd0a1605d4bdd1"
+      },
+      "D018_TECHNICAL_ARCHITECTURE.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "205c3277a636808f83cbab8e10023bb229953535af0170adfab3307504b90d4e"
+      },
+      "D018_TIMINGS.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "9f94bdadf2b7048c58e69ebb05116c2b64db859d2e504c4e36289706aa9ddd90"
+      },
+      "campaign.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "adf2c2a401b492b864cbda24539ab06469e5ccc3cad80d9f9880d528462278af"
+      },
+      "corpus.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "ec41d2b2789847138bac6c3675313685731161fb8db05109a2501f18a4573ff2"
+      },
+      "d016_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1a9413ade74ab3c3d8cd218534ad768a627e0533498801e859ed51fc03e0ad73"
+      },
+      "d017_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "63370fa4ee313d33ca8857f84a832b6ff52fbaccd6e97a89c0e452a35b540468"
+      },
+      "engine.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "6e8256a69252ddf496b906e16c2ae0c2e20d8e5b3bb6d3d03c7ad6516d7a95c0"
+      },
+      "forensics.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "bfc8239957901013f48359f89705f7d1b85c8653583e9bc6397256a8145eeabf"
+      },
+      "report_tables.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "6ba882f60c1fa5e1082243d3c7c77b65771dcfe5b65f920ced09f2e548ee0134"
+      },
+      "test_accounting.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "faa6971f30ce9d815db475d8bff425554e5ada3afac05b28ca408470205a5c2d"
+      },
+      "test_d018.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "a00cdc8b08c349ba7d4fa1d84ea5a4a243406217c495db2285c89444da83c638"
+      },
+      "verify_d018.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "9aa8c9dd78afd543f5ce00a99aed7141208c80a93fccf8e2689dcfc596a93737"
+      }
+    },
+    "source_commit": "72cd2fa6a220b4095569a848f80b32d730c1724f",
+    "source_manifest_sha256": "e7e4e15446cf20ab2dc45ecaba7b112444e2f353209fc1100eba6a5ee2e25fc9",
+    "verification": "local SHA-256 verified, not independent replication"
+  },
+  "D019": {
+    "artifacts": {
+      ".gitignore": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b"
+      },
+      "D019_COMPETITIVE_AND_PUBLICATION.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "8cb251e773644e7fcfa6e539b798c5a0d1e7c47017a87909e1c6ed452d84a87a"
+      },
+      "D019_DEVELOPMENT_LEDGER.json": {
+        "disposition": "Allowlisted numeric projection in outcomes.json; original omitted",
+        "sha256": "1c7fcb6b77916421e6c8d83e1c5ded3d14efba302426f25b2ccb76de02cb8022"
+      },
+      "D019_DEVELOPMENT_PROTOCOL.md": {
+        "disposition": "Original omitted; protocol summarized in the public report",
+        "sha256": "5ee7b27ddffcf25bb1c9396e4a5f78addbdc55e5ea22ba6267988d5134438f73"
+      },
+      "D019_DEVELOPMENT_REPORT.md": {
+        "disposition": "Sanitized public report: D019.md",
+        "sha256": "85da4182f9f75de537dabb2748c8bccc38644c1ccc04c41975878f2309d79e7c"
+      },
+      "D019_EVALUATOR_HANDOFF.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "5952f1fcb64a317d05ba39a9a6d5ee4838fc121e53149a76f05243361317898f"
+      },
+      "D019_FAILURES.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "325a0e0f2e8173ab97f8e6cf76050f2d5317b53a8910ec734fd1bea0e1e70ab7"
+      },
+      "D019_PREFLIGHT.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "f47195f1cbf6e205b7cad74409be9d6bd3f7e3be6039b3c6dda461aa8a5980ee"
+      },
+      "D019_TIMINGS.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "c6a4f072b305896bb86571ca6d4019dd81701b8f1b26b83f7b79f3d17efaafe6"
+      },
+      "controller.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "0fd0061036dfd777fbc0c58c9a8b9e5dd81dfe9ab9918b64030b95ffe98f3139"
+      },
+      "d016_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1a9413ade74ab3c3d8cd218534ad768a627e0533498801e859ed51fc03e0ad73"
+      },
+      "d017_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "63370fa4ee313d33ca8857f84a832b6ff52fbaccd6e97a89c0e452a35b540468"
+      },
+      "dev_campaign.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "71ecd41307868439a4a62aed8bd4fff1c5709568a6ec1a9300dcdf0eb1463779"
+      },
+      "development.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "88dfb3e49ac59bb5f55d0b9e86c0c3f798fb4dc890e427abe74aea0900287912"
+      },
+      "engine.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "6e8256a69252ddf496b906e16c2ae0c2e20d8e5b3bb6d3d03c7ad6516d7a95c0"
+      },
+      "test_development.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "648cee1612f1a097a9df4dac94c649bea69a2638c50349e73ed845a0f7a6e470"
+      },
+      "verify_d019.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "81833111e55c03fef906fa02c7ecbcbec8299442b113b94f4233dc1c7699e75a"
+      }
+    },
+    "source_commit": "848932636432cb0b79ac073caba51c45215ba1cd",
+    "source_manifest_sha256": "275e7216750d8d50f7ea2ef21bb372e84596741677e0f88a2e9786cdd3e0e335",
+    "verification": "local SHA-256 verified, not independent replication"
+  },
+  "D020": {
+    "artifacts": {
+      ".gitignore": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b"
+      },
+      "D019_CONTROL_PRIOR.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "b818620fec650d5faf6968e0151aa33debd620b88c45ddf7e3de802e2d71b0bc"
+      },
+      "D020_FAILURES.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "764d68fa6deaf58e9c3060b795ca170775c9d43ba0464705fe30266fe3d1a459"
+      },
+      "D020_FORENSICS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "4be5a15408c71890058fdc321f5d85328536deb9db214dff93b8644a05ab244e"
+      },
+      "D020_LEDGER.json": {
+        "disposition": "Allowlisted numeric projection in outcomes.json; original omitted",
+        "sha256": "7d0b3cc65e57775892486200e40d9b1acd0abbd605285968e1ce89f84314f687"
+      },
+      "D020_PROTOCOL.md": {
+        "disposition": "Original omitted; protocol summarized in the public report",
+        "sha256": "51666fc9466abded2921055a603ca0a28501602f2937632b1086a1790a775270"
+      },
+      "D020_REPORT.md": {
+        "disposition": "Sanitized public report: D020.md",
+        "sha256": "527c451c258bd42e9af77d01de537eddaf4613c06796d63375aea931f527171e"
+      },
+      "D020_RESEARCH_AND_RELEASE_PROPOSAL.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "123da6bc750c47fbbeaa8f145e7a65260a106d7be413490f2a8265a4ab2f43cc"
+      },
+      "D020_TIMINGS.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "fbc0beb9262ed44e71640900a8a5755e883fee1dad65c589aa2ed78650d92c84"
+      },
+      "bench.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "31d259cb2806646c0a08e16940e09bfb69357af5f1e4a7d8bd93d098391661da"
+      },
+      "campaign.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "9189dbcf3bbb85ac8d53a8f783a452a62c2c14504d04381c59f4f243f6b4f679"
+      },
+      "controller.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "0fd0061036dfd777fbc0c58c9a8b9e5dd81dfe9ab9918b64030b95ffe98f3139"
+      },
+      "d016_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1a9413ade74ab3c3d8cd218534ad768a627e0533498801e859ed51fc03e0ad73"
+      },
+      "d017_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "63370fa4ee313d33ca8857f84a832b6ff52fbaccd6e97a89c0e452a35b540468"
+      },
+      "engine.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "6e8256a69252ddf496b906e16c2ae0c2e20d8e5b3bb6d3d03c7ad6516d7a95c0"
+      },
+      "partition.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "f1bbbdc0a817992689ff01d50e0a4c77e36e97d12e656af6fb661035a7a95510"
+      },
+      "score.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "6a6ab99ed7f706f894518578ba2547703a3a656837e642d19b6cee94b39a87a4"
+      },
+      "test_d020.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "f19240df5d2a56d69f31ae7c7c2135629b1dfd6c5987c3b8d7bc04f5903dde4c"
+      },
+      "verify_d020.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "8422e31922abf851c0c853744f4489d39d5268b8cb304dfd41a568fadaa6ea44"
+      }
+    },
+    "source_commit": "2015fc4a3f85e2e88f100bdf4c49336674090e5f",
+    "source_manifest_sha256": "4e5ef61d06554a13e51325f4fb81a461b93d1a2b73bc2e2b5b12c8348195c438",
+    "verification": "local SHA-256 verified, not independent replication"
+  },
+  "D021": {
+    "artifacts": {
+      ".gitignore": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b"
+      },
+      "D019_CONTROL_PRIOR.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "b818620fec650d5faf6968e0151aa33debd620b88c45ddf7e3de802e2d71b0bc"
+      },
+      "D021_ARITHMETIC.json": {
+        "disposition": "Allowlisted numeric projection in outcomes.json; original omitted",
+        "sha256": "ac59f6bb34dcb041f743a8bdd6aac94da7731d08c36caeb0915a207fa71d8657"
+      },
+      "D021_ARITHMETIC_NEGATIVES.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "9854e106a69dd5e63fde630c1eabfd2c297c23694c5f4f6f18a2a04b611a2f7e"
+      },
+      "D021_ARITHMETIC_PROTOCOL.md": {
+        "disposition": "Original omitted; protocol summarized in the public report",
+        "sha256": "78cc2e191d167269e4bf2683dbc258f1c938e88744d123f60ab2f177ac481215"
+      },
+      "D021_ARITHMETIC_TIMING.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "908a030685fa3ecd91b711b5b26cb1ce97befd4325a50ba41bc644d5d4fc0690"
+      },
+      "D021_D020_FORENSICS.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "3e1ae3174be386233740a4f71b990cb9687ac57ae19cfe70f3659524faf6ba84"
+      },
+      "D021_DIAGNOSTICS.json": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "dfceb8f3546c889f785f183d5f3e73d93da835dfdac087f044d412f00b2c51ec"
+      },
+      "D021_HANDOFF.md": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "a8c32e15fbe08f731841961d74bbe664cbf14f27b40f6e3c6582fcadc6de3a52"
+      },
+      "D021_PROTOCOL.md": {
+        "disposition": "Original omitted; protocol summarized in the public report",
+        "sha256": "a95c511d8c149e6b2af1692284016a08774feef543df1c801b69fd4cb0dcf360"
+      },
+      "D021_REPLICATION.json": {
+        "disposition": "Allowlisted numeric projection in outcomes.json; original omitted",
+        "sha256": "fef36c95778b48d4b578ddc70d066f235fd326553ad1810b9896328ebfb6cc94"
+      },
+      "D021_REPLICATION_NEGATIVES.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "7552f41c117d896e54fe1c6f5ee14ee1284d4ecb70420d84627c49ecdd47b735"
+      },
+      "D021_REPLICATION_TIMING.json": {
+        "disposition": "Original omitted; aggregate findings discussed without raw traces or host measurements",
+        "sha256": "b44973a63700ee6565b93b27f34d6de1221f8077d7c1845450ef91d077bf9e99"
+      },
+      "D021_REPORT.md": {
+        "disposition": "Sanitized public report: D021.md",
+        "sha256": "fe3f508103c2520d68951fed3e2536c676d88d100efdf4cf64c86c1e437219bd"
+      },
+      "arithmetic_split.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1c0d1debc590b02f635631c8875eda4d538d82ed1c45913df24b25d0eee08f56"
+      },
+      "bench.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "31d259cb2806646c0a08e16940e09bfb69357af5f1e4a7d8bd93d098391661da"
+      },
+      "campaign.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "9189dbcf3bbb85ac8d53a8f783a452a62c2c14504d04381c59f4f243f6b4f679"
+      },
+      "controller.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "0fd0061036dfd777fbc0c58c9a8b9e5dd81dfe9ab9918b64030b95ffe98f3139"
+      },
+      "d016_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1a9413ade74ab3c3d8cd218534ad768a627e0533498801e859ed51fc03e0ad73"
+      },
+      "d017_reference.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "63370fa4ee313d33ca8857f84a832b6ff52fbaccd6e97a89c0e452a35b540468"
+      },
+      "dataset.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "d8c434f2f7f815322eb3ecdea5b9b4f13fc05a2e2e6e95399b1c86adf78a8846"
+      },
+      "diagnose.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "2faac64f7e8afdf70ab848d6d07553fb76d721166a0dd0d7365fb7cb86e464c6"
+      },
+      "engine.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "6e8256a69252ddf496b906e16c2ae0c2e20d8e5b3bb6d3d03c7ad6516d7a95c0"
+      },
+      "fallback.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "2c53bb045375587cc2856cbaf777eec33f3d63f18494a1b1c1eea69bb841aeda"
+      },
+      "partition.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "f1bbbdc0a817992689ff01d50e0a4c77e36e97d12e656af6fb661035a7a95510"
+      },
+      "replicate.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "15f528d886873abd72cacd835d1402d34b4eb1228089d5f12cd363f7adc5c78c"
+      },
+      "score.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "6a6ab99ed7f706f894518578ba2547703a3a656837e642d19b6cee94b39a87a4"
+      },
+      "test_d021.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "246750b1f6051a7bbca663f9b4142b167f9dcc1a3f6664161f801f506fb1365f"
+      },
+      "test_fallback.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "11ceb102d07574316c4a9418858f8a6b6e2b18fea668fe6c5dbabda2bea95bb4"
+      },
+      "verify_d021.py": {
+        "disposition": "Original not exported; may contain code, detailed task material or internal context",
+        "sha256": "1e7cfbe45d158de32dd882231526880669131f75d990a4ebb724ad016beede0d"
+      }
+    },
+    "source_commit": "0dc483b1083aa71705c7772d8257480d13328db4",
+    "source_manifest_sha256": "9a718c4f66b924ed60139d5214ca0c24b624e9ced158861457fa05ec9616cbe6",
+    "verification": "local SHA-256 verified, not independent replication"
+  }
+}

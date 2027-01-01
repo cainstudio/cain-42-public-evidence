@@ -1,0 +1,17 @@
+# CAIN-42 2027 RSI research roadmap
+
+Planning baseline: [D016–D021](README.md). No date or planned result constitutes authorization to run an experiment. Status below reflects this series, not the status of unrelated CAIN-42 products or audits.
+
+| Workstream | Milestone and acceptance criterion | Status |
+| --- | --- | --- |
+| A. Search and composition | Preregister at least three distinct recombination families and at least two negative-control/hard families. Report exact solves and typed depth/diversity coverage at common attained work, including every zero; require a preregistered improvement in more than one family with no registered control regression before promotion. | Planned; D021 fallback rejected. |
+| B. Resource-efficient discovery | Publish an audited meter for generation, discarded candidates, failed scans, cache/index work, scalar evaluation and final scoring, with component counts and CPU separately. Compare matched attained work and require a preregistered solve advantage and cost guard, not just a cheaper intermediate operation. | Partial: local meters exist; superiority not established. |
+| C. Second-order RSI | Separate parameter tuning from changes to the search improvement policy. Register the latter with frozen policy and human-fixed/no-meta controls, independently replay a governed admission, and show repeat improvement in at least two such cycles on separate families without manual champion substitution. | Not established. |
+| D. Generalization | Enroll new development and hard/transfer families before tuning; register a powered family-level comparison and nonregression checks. Final evaluation requires evaluator-created, separately held tasks, blinded submission, and a signed exposure record. | Development planned; final evaluation blocked pending custody. |
+| E. Governance | Require an owner-scoped CAIN authorization, testable MCPGate enforcement, ClawX evidence preservation with digest export, PROOFLOOP replay/tamper checks, and separately verified evaluator custody. Demonstrate rejection on a deliberately invalid package and retain both logs. | Proposed integration; not a production-trust claim. |
+| F. Independent scientific validation | Recruit a disinterested evaluator and publish the accepted custody/COI terms, preregister before evaluation, and request an unaffiliated reimplementation on evaluator-held fresh families. Publish estimates, all negative results, deviations and artifact digests regardless of verdict. | Not performed for D016–D021. |
+| G. Public research ecosystem | Version benchmark specs and work units, publish contributor verification steps and a negative-results register, and maintain linked reports and Discussions. Before asserting adoption, document external reproducible use or extension of a versioned spec. | Started with this release; external adoption not established. |
+
+## What would justify a leadership claim
+
+Require original contributions with reproducible packages, consistent matched-budget benchmark performance and independent family-level transfer, genuine repeatable second-order cycles, auditable governance and provenance, unaffiliated replication, and documented external adoption and extensions. Keep failed experiments and negative results accessible. Use public metrics with clearly comparable baselines and declare scope and uncertainty. Repository, star, commit or Discussion counts are not scientific evidence. FIRME AI does not claim to have met this standard.
