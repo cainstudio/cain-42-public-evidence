@@ -1,6 +1,6 @@
 # Directive 6: three-domain public portfolio and evidence archive
 
-**Publication snapshot prepared. The public PR and delivery receipt are recorded after the package reaches GitHub.**
+**PUBLISHED WITH EXPLICIT UNRESOLVED RECORDS — ALL ELIGIBLE MATERIAL IS PUBLISHED, BUT SOME OFFERING IDENTITIES, AVAILABILITY, OR CLASSIFICATIONS REMAIN UNVERIFIED.**
 
 ## Preserved and reproduced baseline
 
@@ -70,7 +70,9 @@ under [evidence](../EVIDENCE/EVIDENCE_INDEX.json).
 
 Repository: `cainstudio/cain-42-public-evidence`; base `7159e3b3aed7140f7015fc4cbcbe6a47555f5914`.
 Branch: `archive/three-domain-complete-public-portfolio-2027-01-01`.
-No PR URL or publication commit is asserted by this pre-publication snapshot.
+Initial published package commit: `bfe98638cf491c301807c590cc374c654119f647`. [Publication PR](https://github.com/cainstudio/cain-42-public-evidence/pull/126) records the current head and manifest digest. This report is a later additive receipt on the same branch; a file cannot embed its own commit or manifest checksum.
+
+The initial package manifest SHA-256 was `7a605587315e5c0f88ee9d6cb51fe8b8b05086a06e3d69e49068ab60b3d0a251`. A full clean local clone passed the archive verifier, all seven baseline workflow commands, ten archive mutation tests, ten Directive 5 negative tests and ten original archive tests. A fresh GitHub clone then reproduced the same package verifier result and passed the ten archive mutation tests. The current receipt tip and its new checksum are recorded in the PR.
 
 [Verification procedure and scope](../EVIDENCE/VERIFICATION_REPORT.md)
 and [detached checksums](../EVIDENCE/SHA256SUMS). The PR records exact
