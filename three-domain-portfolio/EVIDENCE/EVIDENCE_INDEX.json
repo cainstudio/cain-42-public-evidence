@@ -1,0 +1,1037 @@
+{
+  "d5-baseline": {
+    "provenance": "Sealed predecessor review; raw captures and private inputs not distributed.",
+    "public_sources": [],
+    "seal_sha256": "6e018ab1049f7b69bb3aef2f2ccbd207713992d77b449769f69c34a0b3c1a579"
+  },
+  "mcpgate-listing": {
+    "provenance": "Operator listing; not proof of delivery.",
+    "public_sources": [
+      "https://mcpgate.online/sellable.json"
+    ]
+  },
+  "mcpgate-pricing": {
+    "observed_response_sha256": "173da2068995d7a8ea8f94743a4939ebe328c87ecd49417dd19093247ad930ff",
+    "provenance": "Named rates from a read-only public response.",
+    "public_sources": [
+      "https://mcpgate.online/pricing"
+    ]
+  },
+  "platform-cain-42": {
+    "observed": [
+      {
+        "date": "2027-01-02T00:58:52+00:00",
+        "sha256": "847316d1b0cd05c5c9af676c01d64ca55aaf7f0dfd358ca352595a167e3f481a",
+        "url": "https://cainstudio.online/"
+      },
+      {
+        "date": "2027-01-02T00:58:52+00:00",
+        "sha256": "5c0bf69642b8a5a1a0f61ed5cfd6f07ba1a977c07946be203b2ec2fc3766efb4",
+        "url": "https://mcpgate.online/"
+      },
+      {
+        "date": "2027-01-02T00:58:52+00:00",
+        "sha256": "4755372f76e94db082c66b9fbd9de93eade11bb5a1caf4fd7fcab7dbb49c04c0",
+        "url": "https://clawx.click/"
+      }
+    ],
+    "provenance": "Official public page observations for platform identity only.",
+    "public_sources": [
+      "https://cainstudio.online/",
+      "https://mcpgate.online/",
+      "https://clawx.click/"
+    ]
+  },
+  "platform-cain-studio": {
+    "observed": [
+      {
+        "date": "2027-01-02T00:58:52+00:00",
+        "sha256": "847316d1b0cd05c5c9af676c01d64ca55aaf7f0dfd358ca352595a167e3f481a",
+        "url": "https://cainstudio.online/"
+      }
+    ],
+    "provenance": "Official public page observations for platform identity only.",
+    "public_sources": [
+      "https://cainstudio.online/"
+    ]
+  },
+  "platform-clawx": {
+    "observed": [
+      {
+        "date": "2027-01-02T00:58:52+00:00",
+        "sha256": "4755372f76e94db082c66b9fbd9de93eade11bb5a1caf4fd7fcab7dbb49c04c0",
+        "url": "https://clawx.click/"
+      }
+    ],
+    "provenance": "Official public page observations for platform identity only.",
+    "public_sources": [
+      "https://clawx.click/"
+    ]
+  },
+  "platform-mcp-gate": {
+    "observed": [
+      {
+        "date": "2027-01-02T00:58:52+00:00",
+        "sha256": "5c0bf69642b8a5a1a0f61ed5cfd6f07ba1a977c07946be203b2ec2fc3766efb4",
+        "url": "https://mcpgate.online/"
+      }
+    ],
+    "provenance": "Official public page observations for platform identity only.",
+    "public_sources": [
+      "https://mcpgate.online/"
+    ]
+  },
+  "public-navigation": {
+    "provenance": "Public HTML and earlier static script observations; dynamic behaviour not established.",
+    "public_sources": [
+      "https://cainstudio.online/",
+      "https://mcpgate.online/",
+      "https://clawx.click/"
+    ]
+  },
+  "service-a2a-guard": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "13b5487c4c8d13ac887d73e63bc6abcc0127d69f893fbc2537d287d9007dff94",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/a2a-guard"
+    ]
+  },
+  "service-action-firewall": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "e945c4e37dd19f68978a2431be23668343a24791356f6c6203809cb48ca5ee71",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/action-firewall"
+    ]
+  },
+  "service-actionproof": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "a3d4e33e313172b6416ad1948c7b7fa01e1f852dd429ff6ec51d6e629b416761",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/actionproof"
+    ]
+  },
+  "service-adversarial-fuzzer": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "434b5932bfccd966fb7806932bbb3bfebbbf7b4e96b1f1f1348866492a749aee",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/adversarial-fuzzer"
+    ]
+  },
+  "service-agent-debugger": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "fb5268b4a446da4af9cd62d2fbd52db5f1e27ea07414349c5acb60fa3c6e5ffe",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/agent-debugger"
+    ]
+  },
+  "service-agent-id": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "8bb2a3c5513f7209e1e357e99424ae2cb2dd6934b012e1a34dbfce2147869f09",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/agent-id"
+    ]
+  },
+  "service-agent-marketplace": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "4503ac60df1198bdefbd126ccde47d65e21bceeba3fef9a5bc651701f1c41e02",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/agent-marketplace"
+    ]
+  },
+  "service-arbitrage": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "c164905ae2f79ba3c825e56c5d6a5233c763130753471a0a0b4b9387452f8648",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/arbitrage"
+    ]
+  },
+  "service-attestation": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "eae0262d7a1191abad92e35f0614c769599aa0025ac6ce897f222ddaaed557de",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/attestation"
+    ]
+  },
+  "service-autonomous-task-engine": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "bf4f178849b92e65d1b6fa869bc8dfe2a0146593dd8020e8d088d1678dfb5427",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/autonomous-task-engine"
+    ]
+  },
+  "service-bias-detector": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "d630a3f970d04c65d53ece126a65c004cdec3a163a7e12f07b341d669f3b0262",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/bias-detector"
+    ]
+  },
+  "service-blizzard-governance": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "f319f78952ec48d868c28f9fbed92fd0d11bd47a57d9ea16f7e34d10d51f5ff9",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/blizzard-governance"
+    ]
+  },
+  "service-cainaccounts": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "ff9c7c8c7ba1eb439c933073dce1ec76d1ddc2bd7372e94abc4843b209cff4d9",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainaccounts"
+    ]
+  },
+  "service-cainbench": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "a918b9b562d6d3fcce1e12b5c5d8b309dc3fe6b85700c3ebccfcb4a5d644261f",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainbench"
+    ]
+  },
+  "service-cainbudget": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "52d8238665e15b84ed6af9d95bf11a46b235fa99bee8dab4bb604cb8b2c0eb60",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainbudget"
+    ]
+  },
+  "service-caindrift": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "0d781da1680f4b11ecbc161b0439a6d3b0604ca68c6c9a54d85d084e7b0973b0",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/caindrift"
+    ]
+  },
+  "service-caingovern": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "42a820c942e91c1d99c1db56aa07189a1bc891c1de8d5adbd2e846d299caf664",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/caingovern"
+    ]
+  },
+  "service-caingrid": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "9139b9b7fe51b4e09c420e0294e2e11dab694ca0467bdb890f62f231145d9fb7",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/caingrid"
+    ]
+  },
+  "service-cainloan": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "2459699caaeb7005131b39f5e8fd03dc8b447df1def90b9fc48105ce7cdfb728",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainloan"
+    ]
+  },
+  "service-cainpay": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "0a33b8d7dc071ead4c2cabe711662c974b2bf0bdbed1dfee9595fc6527fe7945",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainpay"
+    ]
+  },
+  "service-cainroute": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "c332166ee67c4ab256a156041c2a288d409464c89f3b0287546d32a4503e11db",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainroute"
+    ]
+  },
+  "service-cainschema": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "de06da03b28361740474468f60faaf0abcf131e97a61825c23eeb3fde82aff22",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainschema"
+    ]
+  },
+  "service-cainwitness": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "c747ffffa3bd801f752923d7740a5a86399594582a110b71727cb7d22922fd44",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/cainwitness"
+    ]
+  },
+  "service-causal-intelligence": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "24fa858cccfcc63871fe2296e83c5766c65b2ac4dba96c03612890a3515bcd2b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/causal-intelligence"
+    ]
+  },
+  "service-causal-network": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "8d901faa55a092686655214ddc3d267dda6a7a3742c4ab993e45ab8da5933f50",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/causal-network"
+    ]
+  },
+  "service-compliance-engine": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "605af5d66f2ff622d5ab7bd02d35bcb3ad3a6dd6508906ebe1eb8f9ccdb6681d",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/compliance-engine"
+    ]
+  },
+  "service-contamination-scanner": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "d7ce86d4cd842308c3279715f470cde7f3000ba7331337df98f4ec85ca7c939f",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/contamination-scanner"
+    ]
+  },
+  "service-content-provenance": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "15c3a33e129138d101b59f46d8a9232b8c3791b503ba77f860c2efd66331ba46",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/content-provenance"
+    ]
+  },
+  "service-context-health": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "20e93e09479903319939d1497d703627934a4f785bd008028d6ca4652686bb23",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/context-health"
+    ]
+  },
+  "service-counterfactual-intelligence": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "cc604eda89ac8a659a696eaec9408858df80f198d4cf9bec31aac3c58a366888",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/counterfactual-intelligence"
+    ]
+  },
+  "service-crucible": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "1ff329ab448f4741083df781601867704be5210e2e7fb08a2032cd0312923ecc",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/crucible"
+    ]
+  },
+  "service-decision-intelligence": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "2a5e9a283afd11e8c178d06e1b4a5ba87f7557bc1e16324367e06dbbdf175f57",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/decision-intelligence"
+    ]
+  },
+  "service-derivation-copilot": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "eb5fa3c7fb1eaa76193b4c0a18ae07024d0ad960cb405d2888a2d7f87356d9a4",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/derivation-copilot"
+    ]
+  },
+  "service-echoworkforce": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "9365eb16f4d386ed1ec15c4f94d0d4d1ba74665d86421ec10e070397e833a2a9",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/echoworkforce"
+    ]
+  },
+  "service-edge-optimizer": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "56030600faee893a9a75b9ebb68d744e636f4d669737eb137475999b8687be38",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/edge-optimizer"
+    ]
+  },
+  "service-experimentation-notebook": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "9474854535cb360569b4eefb539ffd7289d735ab06c95150f231ce48e25c982e",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/experimentation-notebook"
+    ]
+  },
+  "service-feedback-engine": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "baa252839aa5924c6ed466007dafd21febe390a09fc8f48e86e52573174715d6",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/feedback-engine"
+    ]
+  },
+  "service-guardian-scorecard": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "142d254f680172f448f004f80cd65a08c99751f02653a532cf1e11f45454b7c2",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/guardian-scorecard"
+    ]
+  },
+  "service-hallucination-firewall": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "5e9a92dc09921bc986611326e27b02cde09ab2099f7ca1786b64e7c69f0ee7c3",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/hallucination-firewall"
+    ]
+  },
+  "service-human-in-loop": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "cf14b9fa266a4c67259e96401c40e48121441f6cd724a52c4cf0d2e060e5a72b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/human-in-loop"
+    ]
+  },
+  "service-knowledge-graph": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "e91c687ce7b7086d4deacb961bc4f6afa4bf55de69aa2e108dee411fc3891a25",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/knowledge-graph"
+    ]
+  },
+  "service-latent-inspector": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "9cc4db8b1cdd011d82859ac89a4d882a6d9e57f72ffbb318781fb64f6b44073b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/latent-inspector"
+    ]
+  },
+  "service-legal-auditor": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "55c59897d7d0862aef64187836baf98dd8ec300323952c23c5afd518a0dd2b4d",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/legal-auditor"
+    ]
+  },
+  "service-lexisguardian": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "d7f2a0a441c617a6bbcf444fd8c979c100ccb2a6c0bce74679669606fc7af7d1",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/lexisguardian"
+    ]
+  },
+  "service-mcts-engine": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "da234111ec1421faedc4ecb6fca11fe1f32a78f2b07e71fd31e420a37e8cf851",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/mcts-engine"
+    ]
+  },
+  "service-memory-integrity": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "6461fbc8273be6b175d036144a1af1cf056aa21246407016fa149fc1a6dda5f2",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/memory-integrity"
+    ]
+  },
+  "service-memorymesh": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "21b476963ec68ea351645c72ced6eb43d11792d7df7ba4b0edbfbef38dfafd7c",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/memorymesh"
+    ]
+  },
+  "service-metacognitive-enhancer": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "87c3895df2276524b84c683c7764a3a1502304798e3fe7e7f78e82f04fd7254d",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/metacognitive-enhancer"
+    ]
+  },
+  "service-model-compressor": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "98753b050b8f083b4b04bcb299f31aa8e8f3d38ba7eae6dd640d0ddf2ccc24e2",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/model-compressor"
+    ]
+  },
+  "service-multi-agent-failure-tracer": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "2a512e8309df51d92e13603b55eebf8d700f949212f03034a4166fbd19b13f2b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/multi-agent-failure-tracer"
+    ]
+  },
+  "service-nexusmind": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "ab22342b099f42b62480faf32204b9e101f639d8d8d5e919ebafb6298a50ad87",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/nexusmind"
+    ]
+  },
+  "service-observability": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "9fe013e224c25468866996780ab4f6d45ac4ae5beff9be9bd446f214cec99b6f",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/observability"
+    ]
+  },
+  "service-omegarouter": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "983afd53fa3922bb69c2515e8d1852556e9897296d47ce10372dcd0d6bdb806e",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/omegarouter"
+    ]
+  },
+  "service-pii-redactor": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "c5ca8d85868659edabc8567400c6b4132a5ae1394bc310958bbcb7432dcce29a",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/pii-redactor"
+    ]
+  },
+  "service-quorum-i18n": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "b824d042c1288047e2e4d58fead1787d579e1d2cf4526ed7566f1f2e5f9591d7",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/quorum-i18n"
+    ]
+  },
+  "service-quorum-oaas": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "ccf22a324779ea98f92c487d2cd88cd009572d86fc82b156c433475008d27f4d",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/quorum-oaas"
+    ]
+  },
+  "service-rag-verifier": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "fbabe8b7e028327d12c094618b8ea53be66f7e93bc25149873f98b1314152a95",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/rag-verifier"
+    ]
+  },
+  "service-secops-patcher": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "7dae6b7d0471efd88a205743e9f475ad81466112932aec11bf4e0fefbe934d6b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/secops-patcher"
+    ]
+  },
+  "service-sentinel": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "a140eb5a134ad197f4b2dd26c0cb4233f657075ab59501af18eac440b87ac5ea",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/sentinel"
+    ]
+  },
+  "service-shadow-agent-scanner": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "066fc3eb490591197bc7803e7ad9b76d822e10013b3c2aa23bef8d08b2ea91f1",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/shadow-agent-scanner"
+    ]
+  },
+  "service-sparselogic-compiler": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "4e78ee123f4fade6780b2fe56fc94a07817d12d2231b7628c0cbb27ca4a2a16f",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/sparselogic-compiler"
+    ]
+  },
+  "service-spatial-synthesizer": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "ee2196693716713f2b3daeb1795b03e30c9264f5f2ccff1495f1bc24b7cf348c",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/spatial-synthesizer"
+    ]
+  },
+  "service-stcn": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "54ebcc46326447a813a939ed197941cbd14477031062fc38f4f75077218d1f80",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/stcn"
+    ]
+  },
+  "service-swarm-orchestrator": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "b363f61c45d197ee003b9e0d0d821b42a698dc3440969debbb3a07075ba71755",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/swarm-orchestrator"
+    ]
+  },
+  "service-synthetic-fine-tuner": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "95e9946ac7e33e69e7b4e0857ae4b84e9ed68449c86a788d33f742e8403d94ef",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/synthetic-fine-tuner"
+    ]
+  },
+  "service-talos-coder": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "eb88571b62b1de9fc6e268164d5c1cba46009597260a621d3773f4be7fed911b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talos-coder"
+    ]
+  },
+  "service-talos-evolve": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "07d654d3a9be2bb1141a31e58ab169476ddd168c5b0ad5c056d182d9ee60dbb7",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talos-evolve"
+    ]
+  },
+  "service-talos-rag": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "babee266038b7c891050992a0bd51b34a9d64e351960029ac0a5c6b4f26204b4",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talos-rag"
+    ]
+  },
+  "service-talos-redteam": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "629dbef63bb0e1c427c4574a19658c320c9dc60910e033b30e9d387bc6c5dd03",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talos-redteam"
+    ]
+  },
+  "service-talos-shield": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "c225c8be3745b4b0e424d6185bab785b1b8fcc8cb4e9ee43d1e5087d257ab54e",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talos-shield"
+    ]
+  },
+  "service-talos-vectorsearch": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "194e56724f961432ae57a189733a8f72c022bc5993cf579b76b9bfe17adb57ed",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talos-vectorsearch"
+    ]
+  },
+  "service-talos-verify": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "4c546de644c3457970c6ae4835288ad0a1b09bc6bf57ff5f73aa5758fbe9d795",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talos-verify"
+    ]
+  },
+  "service-talosai-quantize": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "1f03a7e7d16cdce90f681becd51e11713ab99c5b01ffeff299bf14b897f62893",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosai-quantize"
+    ]
+  },
+  "service-taloscode-migrate": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "cf41b32527c567c25b855ecdc576b132b9ac082d291ce1d1d89d135c6dcbf0a4",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscode-migrate"
+    ]
+  },
+  "service-taloscode-review": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "5f639e41a2638da98ff359c013be1dfb4f27075e2fba2fbdae6a32fb839fadaf",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscode-review"
+    ]
+  },
+  "service-taloscode-security": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "0d14244bff2b930c0242c49a64a4e4cc553af4f685c6fbec744bc94d89be9fb8",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscode-security"
+    ]
+  },
+  "service-taloscrypt-audit": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "6995c238895a6e9ba1b173f95730362053ecfe9499afee6af7291af6e5f0cb44",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscrypt-audit"
+    ]
+  },
+  "service-taloscrypt-keymgmt": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "d45994c82dea5d1b29e65d0a8bc7c9b3a60eb34150e848d1dd07b6b44dc4f14b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscrypt-keymgmt"
+    ]
+  },
+  "service-taloscrypt-mesh": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "8ad3dcbd42f6057c986aca21f4f9d9d7f3b8a46201a9959311dee79243f2f1ee",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscrypt-mesh"
+    ]
+  },
+  "service-taloscrypt-pqc": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "0f4acbe0e45b0d8d89fa0db3e25cc82ec2819f0c016557c3900e0bd78599833c",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscrypt-pqc"
+    ]
+  },
+  "service-taloscrypt-store": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "9a81227487281660afc36f5e84a35518bcf57f5dc27d61821e7cbf464b027b52",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscrypt-store"
+    ]
+  },
+  "service-taloscrypt-vault": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "1b6a1770ed8b94acd9b387fca7b1c999e4a5840ce6da26c8cf4774e58842513d",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloscrypt-vault"
+    ]
+  },
+  "service-talosdata-quality": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "0a2bebc9e0b1159b775c396652eabf0d28c242993b3e6fa3bde553708b45b02c",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosdata-quality"
+    ]
+  },
+  "service-talosdev-archdiff": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "252050f3932526cee5e6b0cac2d85fbe6d8790842e9f390589a8232ddb809f40",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosdev-archdiff"
+    ]
+  },
+  "service-talosdev-refactor": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "3b7b1a19547c5e1ea795faefea8731cfd261dde0bee22d6af5300890063b0b64",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosdev-refactor"
+    ]
+  },
+  "service-talosdoc-contract": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "5180df41858a960ed8ce1a4f2a29717cda28078f0b27ac804d4324ee3beeb9a9",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosdoc-contract"
+    ]
+  },
+  "service-talosfin-earningsai": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "6d2db75d8a3ccbb28c2c480775c102908bfacf161797b5aed568bee10906469a",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosfin-earningsai"
+    ]
+  },
+  "service-talosfin-statarb": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "4f5705260588ef1d73b20a4f2668a13d7dc0f15b2909c714e9b9feb1f60dd202",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosfin-statarb"
+    ]
+  },
+  "service-talosguard-intel": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "2ac0f17a5152b469e4455960d27fbcfa4990cedbc91b89fe2337a39c2412dfc0",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosguard-intel"
+    ]
+  },
+  "service-talosguard-logiq": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "14271b5ec81c71ddec10ad35dd78a437e1cb032be1997a1fb9597f18cffa7d97",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosguard-logiq"
+    ]
+  },
+  "service-talosguard-siem": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "180e9c70a32e827093c4d4d488917a49b449f70e1c2d82d1783ad4ecfff9e452",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosguard-siem"
+    ]
+  },
+  "service-taloslegal-caselaw": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "8ccee68fcdc8474760abf4599f757850ea5340329d76f123f37e17259ff29ffd",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloslegal-caselaw"
+    ]
+  },
+  "service-taloslogic-proof": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "04960a989697a2334e8fba442057b3f2748b25a036157da227c1e22822bdd7df",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/taloslogic-proof"
+    ]
+  },
+  "service-talosops-governance": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "17369f6aa11d9978601eb67b0c79b04e062c7f892790c6d82046a7ddc1446eeb",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosops-governance"
+    ]
+  },
+  "service-talosops-selfheal": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "7b0ebad32a7e3d23bd359a12565adfa8667d85ddf0e5229f557c5a6de90961d8",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/talosops-selfheal"
+    ]
+  },
+  "service-tee-verifier": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "17e9a1217c3fc8ba05e494424d6a5032aa89d01709e8ad6cbb5fdabb5587ca8a",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/tee-verifier"
+    ]
+  },
+  "service-topological-data-analysis": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "7fa83eee87f3107e7c9c801fb79cb095dca3eb735a5f938b463a6bdf66089af9",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/topological-data-analysis"
+    ]
+  },
+  "service-training-sandbox": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "60ed08b05be4b73cb89116cdf6719a13fc7fe1b2f16e727af3cb7d421f5b3c60",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/training-sandbox"
+    ]
+  },
+  "service-trajectorygate": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "d2f3c9340c88e515c342d5537343e1d9bc997d8f318bb154ef5a8c6c05980b1c",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/trajectorygate"
+    ]
+  },
+  "service-trust-state-engine": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "99b60cfec0b11b8e1b23d7fadb9324499f0770bef70525511c3ebeaab843490b",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/trust-state-engine"
+    ]
+  },
+  "service-vericoding-gate": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "1132a5c6c4ca78a83ae957d4943acd39e568333709915f1abeec4f7836a8f0cb",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/vericoding-gate"
+    ]
+  },
+  "service-veritasengine": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "bcae5e6a0ddbf26a899a3aa9332998c0c86b4f832b7848c8aa42aa31cb5d2f62",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/veritasengine"
+    ]
+  },
+  "service-visual-ide": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "ccced8a601b7efcecd4f493fc4cceb90e2d989c5aba63283168f2169d77e8ccb",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/visual-ide"
+    ]
+  },
+  "service-weight-alchemist": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "3919472160c76a97057195a893d781c135c20d4881c671a59559aed9f40e8735",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/weight-alchemist"
+    ]
+  },
+  "service-zkproofvault": {
+    "http_status": 200,
+    "observed_date": "2027-01-02",
+    "observed_response_sha256": "4f74d56e555e4f5cee8aeca40dfb7a52320d9bdf1daf8f9a137690e20c6455aa",
+    "provenance": "Public operator detail; read-only HTML. No service use tested.",
+    "public_sources": [
+      "https://mcpgate.online/service/zkproofvault"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "document": "PLATFORMS/CAIN_42/README.md",
+    "evidence": "platform-cain-42",
+    "id": "firme-research-platform",
+    "identity_status": "VERIFIED_PUBLIC_PLATFORM_IDENTITY",
+    "name": "CAIN-42",
+    "original_review_id": "cain-42",
+    "primary_domain": "cainstudio.online",
+    "sources": [
+      "https://cainstudio.online/",
+      "https://mcpgate.online/",
+      "https://clawx.click/"
+    ],
+    "supported_availability": "EXPERIMENTAL"
+  },
+  {
+    "document": "PLATFORMS/CAIN_STUDIO/README.md",
+    "evidence": "platform-cain-studio",
+    "id": "firme-portfolio-site",
+    "identity_status": "VERIFIED_PUBLIC_PLATFORM_IDENTITY",
+    "name": "CAIN Studio",
+    "original_review_id": "cain-studio",
+    "primary_domain": "cainstudio.online",
+    "sources": [
+      "https://cainstudio.online/"
+    ],
+    "supported_availability": "AVAILABLE"
+  },
+  {
+    "document": "PLATFORMS/CLAWX/README.md",
+    "evidence": "platform-clawx",
+    "id": "firme-evidence-registry",
+    "identity_status": "VERIFIED_PUBLIC_PLATFORM_IDENTITY",
+    "name": "ClawX Evidence Registry",
+    "original_review_id": "clawx",
+    "primary_domain": "clawx.click",
+    "sources": [
+      "https://clawx.click/"
+    ],
+    "supported_availability": "AVAILABLE"
+  },
+  {
+    "document": "PLATFORMS/MCPGATE/README.md",
+    "evidence": "platform-mcp-gate",
+    "id": "firme-mcpgate",
+    "identity_status": "VERIFIED_PUBLIC_PLATFORM_IDENTITY",
+    "name": "MCPGate",
+    "original_review_id": "mcp-gate",
+    "primary_domain": "mcpgate.online",
+    "sources": [
+      "https://mcpgate.online/"
+    ],
+    "supported_availability": "UNVERIFIED"
+  }
+]

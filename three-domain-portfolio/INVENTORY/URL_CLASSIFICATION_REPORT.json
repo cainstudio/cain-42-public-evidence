@@ -1,0 +1,159 @@
+{
+  "baseline": {
+    "assets_cleared": 0,
+    "catalog_records": 231,
+    "classified": 71743,
+    "human_review_records": 11,
+    "in_domain": 81441,
+    "mcp_routes": 105,
+    "newly_classified_in_d5": 52536,
+    "platforms": 4,
+    "unclassified": 9698,
+    "unverified_catalog_records": 216,
+    "verified_products": 0,
+    "verified_services": 0
+  },
+  "domains": {
+    "cainstudio.online": {
+      "classifications": {
+        "APPLICATION": 3,
+        "COMPANY": 3,
+        "DOCUMENTATION": 1,
+        "DUPLICATE": 2,
+        "INTEGRATION": 1,
+        "MARKETING": 1,
+        "NON_CONTENT_ROUTE": 1,
+        "PLATFORM": 2,
+        "PRICING": 1,
+        "RESOURCE": 50,
+        "RESTRICTED": 1629,
+        "SERVICE": 2,
+        "UNAVAILABLE": 12015,
+        "UNCLASSIFIED": 2965
+      },
+      "confidence": {
+        "HIGH": 12017,
+        "LOW": 2965,
+        "MEDIUM": 1694
+      },
+      "redaction_reasons": {
+        "EXACT_URL_NOT_IN_DISCLOSURE_ALLOWLIST": 9724,
+        "PRESERVED_SECURITY_EXCLUSION": 2,
+        "PRIOR_DISCLOSURE_WITHHOLDING": 21,
+        "RESEARCH_PATH_NOT_CLEARED": 2067,
+        "RESTRICTED_OR_SENSITIVE_ROUTE": 1691
+      },
+      "unresolved_reasons": {
+        "HISTORICAL_RESPONSE_WITHOUT_SEMANTIC_EVIDENCE": 2921,
+        "NO_DECISIVE_PUBLIC_RESPONSE": 1,
+        "NO_PUBLIC_HTTP_RECEIPT": 7,
+        "STATIC_PAGE_PURPOSE_NOT_ESTABLISHED": 36
+      },
+      "urls_disclosed": 3171
+    },
+    "clawx.click": {
+      "classifications": {
+        "DUPLICATE": 21,
+        "MARKETING": 1,
+        "NON_CONTENT_ROUTE": 1,
+        "PLATFORM": 1,
+        "REDIRECT": 1437,
+        "RESOURCE": 40240,
+        "RESTRICTED": 1956,
+        "UNAVAILABLE": 441,
+        "UNCLASSIFIED": 3616
+      },
+      "confidence": {
+        "HIGH": 1878,
+        "LOW": 3616,
+        "MEDIUM": 42220
+      },
+      "redaction_reasons": {
+        "EXACT_URL_NOT_IN_DISCLOSURE_ALLOWLIST": 682,
+        "PRIOR_DISCLOSURE_WITHHOLDING": 40,
+        "RESEARCH_PATH_NOT_CLEARED": 42028,
+        "RESTRICTED_OR_SENSITIVE_ROUTE": 2064
+      },
+      "unresolved_reasons": {
+        "HISTORICAL_RESPONSE_WITHOUT_SEMANTIC_EVIDENCE": 3409,
+        "NO_DECISIVE_PUBLIC_RESPONSE": 14,
+        "NO_PUBLIC_HTTP_RECEIPT": 177,
+        "STATIC_PAGE_PURPOSE_NOT_ESTABLISHED": 16
+      },
+      "urls_disclosed": 2900
+    },
+    "mcpgate.online": {
+      "classifications": {
+        "DOCUMENTATION": 12,
+        "DUPLICATE": 90,
+        "MARKETING": 1,
+        "PLATFORM": 1,
+        "PRICING": 2,
+        "REDIRECT": 15,
+        "RESOURCE": 12239,
+        "RESTRICTED": 1063,
+        "SERVICE": 177,
+        "UNAVAILABLE": 348,
+        "UNCLASSIFIED": 3103
+      },
+      "confidence": {
+        "HIGH": 365,
+        "LOW": 3103,
+        "MEDIUM": 13583
+      },
+      "redaction_reasons": {
+        "EXACT_URL_NOT_IN_DISCLOSURE_ALLOWLIST": 10927,
+        "PRESERVED_SECURITY_EXCLUSION": 3,
+        "PRIOR_DISCLOSURE_WITHHOLDING": 7,
+        "RESEARCH_PATH_NOT_CLEARED": 4366,
+        "RESTRICTED_OR_SENSITIVE_ROUTE": 1119
+      },
+      "unresolved_reasons": {
+        "HISTORICAL_RESPONSE_WITHOUT_SEMANTIC_EVIDENCE": 2756,
+        "NO_DECISIVE_PUBLIC_RESPONSE": 16,
+        "NO_PUBLIC_HTTP_RECEIPT": 39,
+        "OFFER_OR_DOCUMENTATION_IDENTITY_UNRESOLVED": 257,
+        "STATIC_PAGE_PURPOSE_NOT_ESTABLISHED": 35
+      },
+      "urls_disclosed": 629
+    }
+  },
+  "followup": [
+    {
+      "all_previously_unresolved_reviewed_by_family": 2979,
+      "browser_rendering": false,
+      "families": {
+        "EVIDENCE_OR_DISCOVERY_FAMILY": 16,
+        "GENERAL_ROUTE_FAMILY": 2883,
+        "OFFER_OR_DOCUMENTATION_FAMILY": 80
+      },
+      "host": "cainstudio.online",
+      "html_parsed": 39,
+      "targeted_observations": 55
+    },
+    {
+      "all_previously_unresolved_reviewed_by_family": 3103,
+      "browser_rendering": false,
+      "families": {
+        "EVIDENCE_OR_DISCOVERY_FAMILY": 190,
+        "GENERAL_ROUTE_FAMILY": 2555,
+        "OFFER_OR_DOCUMENTATION_FAMILY": 358
+      },
+      "host": "mcpgate.online",
+      "html_parsed": 37,
+      "targeted_observations": 56
+    },
+    {
+      "all_previously_unresolved_reviewed_by_family": 3616,
+      "browser_rendering": false,
+      "families": {
+        "EVIDENCE_OR_DISCOVERY_FAMILY": 407,
+        "GENERAL_ROUTE_FAMILY": 3205,
+        "OFFER_OR_DOCUMENTATION_FAMILY": 4
+      },
+      "host": "clawx.click",
+      "html_parsed": 18,
+      "targeted_observations": 37
+    }
+  ]
+}
