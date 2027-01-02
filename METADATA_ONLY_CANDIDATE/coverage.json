@@ -1,0 +1,48 @@
+{
+  "domains": {
+    "cainstudio.online": {
+      "attempted": 37,
+      "discovered": 3480,
+      "metadata_capture_receipts": 24,
+      "private_captures": 26,
+      "published_bodies": 0,
+      "rows_included": 3176,
+      "rows_withheld": 304,
+      "unresolved": 3193,
+      "withheld_reasons": {
+        "WITHHELD_PATTERN_FLAGGED_ARTIFACT": 2,
+        "WITHHELD_ROUTE_OR_IDENTIFIER": 302
+      }
+    },
+    "clawx.click": {
+      "attempted": 37,
+      "discovered": 3473,
+      "metadata_capture_receipts": 36,
+      "private_captures": 36,
+      "published_bodies": 0,
+      "rows_included": 2901,
+      "rows_withheld": 572,
+      "unresolved": 2900,
+      "withheld_reasons": {
+        "WITHHELD_ROUTE_OR_IDENTIFIER": 572
+      }
+    },
+    "mcpgate.online": {
+      "attempted": 37,
+      "discovered": 816,
+      "metadata_capture_receipts": 34,
+      "private_captures": 37,
+      "published_bodies": 0,
+      "rows_included": 517,
+      "rows_withheld": 299,
+      "unresolved": 485,
+      "withheld_reasons": {
+        "WITHHELD_PATTERN_FLAGGED_ARTIFACT": 3,
+        "WITHHELD_ROUTE_OR_IDENTIFIER": 296
+      }
+    }
+  },
+  "limits": "Bounded discovery, not site completeness. Counts include source rows withheld from the detail ledgers.",
+  "publication": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+  "source_byte_verification": "Not possible from this package: captures are deliberately omitted."
+}
