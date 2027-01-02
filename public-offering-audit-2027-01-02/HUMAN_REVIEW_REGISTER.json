@@ -1,0 +1,138 @@
+{
+  "records": [
+    {
+      "evidence_references": [
+        "ev-ede7151fd9bc9cfa",
+        "ev-b94d41a928833b5c",
+        "ev-5e1a4904bab32a4c",
+        "ev-beb51d1c69cb9c06"
+      ],
+      "open_decision": "Determine whether a75-001 and store-longrun-attestation are aliases or distinct deliverables using written scope and terms.",
+      "original_catalog_id": "a75-001",
+      "possible_alias": "store-longrun-attestation",
+      "prior_reason": "Potential storefront and Agentic-75 overlap.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-ede7151fd9bc9cfa",
+        "ev-b94d41a928833b5c",
+        "ev-ef137b53dfbe572d",
+        "ev-c624bc139e906b7f"
+      ],
+      "open_decision": "Determine whether a75-022 and store-wallet-mandates are aliases or distinct deliverables using written scope and terms.",
+      "original_catalog_id": "a75-022",
+      "possible_alias": "store-wallet-mandates",
+      "prior_reason": "Potential storefront and Agentic-75 overlap.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-ede7151fd9bc9cfa",
+        "ev-b94d41a928833b5c",
+        "ev-ea99f60b205ed79d",
+        "ev-c9ac442458dcbc3f"
+      ],
+      "open_decision": "Determine whether a75-051 and store-agent-identity are aliases or distinct deliverables using written scope and terms.",
+      "original_catalog_id": "a75-051",
+      "possible_alias": "store-agent-identity",
+      "prior_reason": "Potential storefront and Agentic-75 overlap.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-e84e044e2caa8d18"
+      ],
+      "open_decision": "Verify enrollment, delivery and credential terms; a public Academy page does not prove a running program.",
+      "original_catalog_id": "cain-academy",
+      "possible_alias": null,
+      "prior_reason": "Public named surface; offering boundary and availability were not established.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-e0cd68603cabfcd9"
+      ],
+      "open_decision": "Decide whether Context is a distinct deliverable or a feature; identify the supported access path.",
+      "original_catalog_id": "cain-context",
+      "possible_alias": null,
+      "prior_reason": "Public named surface; offering boundary and availability were not established.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-bb9e730d498a5df9"
+      ],
+      "open_decision": "Decide whether Eval is a distinct product or a platform interface; identify a supported evaluation workflow.",
+      "original_catalog_id": "cain-eval",
+      "possible_alias": null,
+      "prior_reason": "Public named surface; offering boundary and availability were not established.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-67cb801951bb9af0",
+        "ev-1bb733311ea341c7"
+      ],
+      "open_decision": "Confirm whether the architecture name denotes a separately supported product or an umbrella design.",
+      "original_catalog_id": "cain-trust-fabric",
+      "possible_alias": null,
+      "prior_reason": "Public named surface; offering boundary and availability were not established.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-2a8ab06144568205",
+        "ev-ede7151fd9bc9cfa",
+        "ev-9ae67d8a7b34758f"
+      ],
+      "open_decision": "Map the hosted cockpit and commercial bundle to the open-core release; confirm independent delivery and applicable terms.",
+      "original_catalog_id": "proofloop",
+      "possible_alias": null,
+      "prior_reason": "Public named surface; offering boundary and availability were not established.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "open_decision": "Determine whether store-agent-identity and a75-051 are aliases or distinct deliverables using written scope and terms.",
+      "original_catalog_id": "store-agent-identity",
+      "possible_alias": "a75-051",
+      "prior_reason": "Potential storefront and Agentic-75 overlap.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "open_decision": "Determine whether store-longrun-attestation and a75-001 are aliases or distinct deliverables using written scope and terms.",
+      "original_catalog_id": "store-longrun-attestation",
+      "possible_alias": "a75-001",
+      "prior_reason": "Potential storefront and Agentic-75 overlap.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    },
+    {
+      "evidence_references": [
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "open_decision": "Determine whether store-wallet-mandates and a75-022 are aliases or distinct deliverables using written scope and terms.",
+      "original_catalog_id": "store-wallet-mandates",
+      "possible_alias": "a75-022",
+      "prior_reason": "Potential storefront and Agentic-75 overlap.",
+      "public_product_or_service_claim": "EXCLUDE",
+      "resolution_without_owner_authorization": "POSSIBLE_WITH_CURRENT_PUBLIC_DOCUMENTATION_NOT_FOUND"
+    }
+  ],
+  "schema_version": 1
+}

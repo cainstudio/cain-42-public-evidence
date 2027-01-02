@@ -1,0 +1,25 @@
+name: public offering audit
+on:
+  push:
+    paths:
+      - public-offering-audit-2027-01-02/**
+      - .github/workflows/public-offering-audit.yml
+  pull_request:
+    paths:
+      - public-offering-audit-2027-01-02/**
+      - .github/workflows/public-offering-audit.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: public-offering-audit-2027-01-02
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -IB verify_public_offering_registry.py
+      - run: python3 -B -m unittest -v test_verify_public_offering_registry

@@ -1,0 +1,1819 @@
+{
+  "named_rate_count": 11,
+  "route_count": 105,
+  "routes": [
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-0a75a09216bedac7",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-a2a-guard",
+      "original_url_record_id": "url-0a75a09216bedac7195146f6a84e750451b0d8e1fbb4b4541a41a601065e95f8",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "a2a-guard",
+      "source_url": "https://mcpgate.online/service/a2a-guard"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-7dd8bfd22cc2d18d",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-action-firewall",
+      "original_url_record_id": "url-7dd8bfd22cc2d18d5c0b3182d74be6eeb9d105f0f1bede9acc75c056b066c271",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "action-firewall",
+      "source_url": "https://mcpgate.online/service/action-firewall"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-d136a425fda5001c",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-actionproof",
+      "original_url_record_id": "url-d136a425fda5001ca3dd42517da320d60711bc24d5da8f6bc6d56a419818ed2a",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "actionproof",
+      "source_url": "https://mcpgate.online/service/actionproof"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-937047ec12db6f82",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-adversarial-fuzzer",
+      "original_url_record_id": "url-937047ec12db6f82d39391babf5c935349f4176d8b69bf50c3715b74688cadc7",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "adversarial-fuzzer",
+      "source_url": "https://mcpgate.online/service/adversarial-fuzzer"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-881d5da40012d77b",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-agent-debugger",
+      "original_url_record_id": "url-881d5da40012d77b27d02376cad86e6ef05833a40dd0c3f5527f5894ca44f04a",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 2.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "agent-debugger",
+      "source_url": "https://mcpgate.online/service/agent-debugger"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-fcc6410da141d771",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-agent-id",
+      "original_url_record_id": "url-fcc6410da141d771047e5d64a49dfae9651fa6663c323d97dacd794b05bc91e0",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "agent-id",
+      "source_url": "https://mcpgate.online/service/agent-id"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-5b5b47ad4b62d79d",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-agent-marketplace",
+      "original_url_record_id": "url-5b5b47ad4b62d79df56d8b7109850a2084e88a537f6740420241cad415d55d96",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "agent-marketplace",
+      "source_url": "https://mcpgate.online/service/agent-marketplace"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-21372cfdb05565f2",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-arbitrage",
+      "original_url_record_id": "url-21372cfdb05565f2b45dcf4997fbcb5173fddaefda0a15a46d40d94b6f7044e9",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 10.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "arbitrage",
+      "source_url": "https://mcpgate.online/service/arbitrage"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-bf7de36ba6b35f91",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-attestation",
+      "original_url_record_id": "url-bf7de36ba6b35f919cbea8a73206887cb092c54f09564e9a01aa0ba8f168b5b0",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "attestation",
+      "source_url": "https://mcpgate.online/service/attestation"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-5c4f22865a86b5bd",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-autonomous-task-engine",
+      "original_url_record_id": "url-5c4f22865a86b5bd9f9c519dbfc7f40167823de12246a9de5c5d5930fde919ee",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 3.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "autonomous-task-engine",
+      "source_url": "https://mcpgate.online/service/autonomous-task-engine"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-237f8d0d874dad78",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-bias-detector",
+      "original_url_record_id": "url-237f8d0d874dad7834047b7ae7db70374a63902cc726ed8cee03dfaf2de97774",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "bias-detector",
+      "source_url": "https://mcpgate.online/service/bias-detector"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-20bc5383c29097b7",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-blizzard-governance",
+      "original_url_record_id": "url-20bc5383c29097b70cb5471d0c9813012b21083ceef5aace6d92f506f4b444e8",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 1.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "blizzard-governance",
+      "source_url": "https://mcpgate.online/service/blizzard-governance"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-52276d4e3b2456dc",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainaccounts",
+      "original_url_record_id": "url-52276d4e3b2456dc4a673b965a43bec096682f62fe08d0d0f55325b7497acaaa",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainaccounts",
+      "source_url": "https://mcpgate.online/service/cainaccounts"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-16b36bb4d93b0ecb",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainbench",
+      "original_url_record_id": "url-16b36bb4d93b0ecb8660c2dea33c5dc13787fe67b110cdeff5b12b87900ae847",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainbench",
+      "source_url": "https://mcpgate.online/service/cainbench"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-a41c3d2562d1e8e8",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainbudget",
+      "original_url_record_id": "url-a41c3d2562d1e8e8c31734ba5c240e1ae9490da70bfd31dc0673df2a3f141554",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainbudget",
+      "source_url": "https://mcpgate.online/service/cainbudget"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-ada0852a10759903",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-caindrift",
+      "original_url_record_id": "url-ada0852a10759903b06d56a076ffcf3dddc5392a119d48e9ece595ef5ef2307d",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "caindrift",
+      "source_url": "https://mcpgate.online/service/caindrift"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-4b5ca3fd851c4cba",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-caingovern",
+      "original_url_record_id": "url-4b5ca3fd851c4cba427b3925bf1bf46060dc9e23b6a7d37e110dac83efec20ac",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "caingovern",
+      "source_url": "https://mcpgate.online/service/caingovern"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-6bf2ddeff6b440ad",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-caingrid",
+      "original_url_record_id": "url-6bf2ddeff6b440ad96bf94e57313a2257f189aa0260e16909428e7ce58f8ccfa",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "caingrid",
+      "source_url": "https://mcpgate.online/service/caingrid"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-b24838c740cde167",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainloan",
+      "original_url_record_id": "url-b24838c740cde16747648f6a403e66be265117ae6967aec0a580b5a5f5dc389c",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainloan",
+      "source_url": "https://mcpgate.online/service/cainloan"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-8ae6fb17f9f60981",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainpay",
+      "original_url_record_id": "url-8ae6fb17f9f6098118b6949665c4599f3c8c997763cf4af7beaa3705d7ba133a",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainpay",
+      "source_url": "https://mcpgate.online/service/cainpay"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-f5a9cf3f7397bfe6",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainroute",
+      "original_url_record_id": "url-f5a9cf3f7397bfe680ef263b26a572e691107caca2318e32c8dcd1733578d0fd",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainroute",
+      "source_url": "https://mcpgate.online/service/cainroute"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-9939423fb60c9710",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainschema",
+      "original_url_record_id": "url-9939423fb60c9710631fbc53060619c7c491e7dbfd60bb56e136180af3172672",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainschema",
+      "source_url": "https://mcpgate.online/service/cainschema"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-b26ea589b1c474bd",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-cainwitness",
+      "original_url_record_id": "url-b26ea589b1c474bdef15dbfe74dc5b93d458009dfe745b6115b0ceb86bcf63f0",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "cainwitness",
+      "source_url": "https://mcpgate.online/service/cainwitness"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-fea9f4e31ebaaadd",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-causal-intelligence",
+      "original_url_record_id": "url-fea9f4e31ebaaadd21a98ce4531da8006dbe3acb6f15d45a8741ee4fcb9cac09",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "causal-intelligence",
+      "source_url": "https://mcpgate.online/service/causal-intelligence"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-e7da4b3bae36e796",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-causal-network",
+      "original_url_record_id": "url-e7da4b3bae36e796bed9d7fa9bf924e639ef61bfd6acb133f0e6788f3ccff0e8",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "causal-network",
+      "source_url": "https://mcpgate.online/service/causal-network"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-225145bca1cf3032",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-compliance-engine",
+      "original_url_record_id": "url-225145bca1cf3032f1f928f47884fa7a396c719b9249c4be13d72674b56773fc",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "compliance-engine",
+      "source_url": "https://mcpgate.online/service/compliance-engine"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-607a758a29420be2",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-contamination-scanner",
+      "original_url_record_id": "url-607a758a29420be209ea69ef382f2505c9d2e93c6675edbc4ca3afc8c8609a0f",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "contamination-scanner",
+      "source_url": "https://mcpgate.online/service/contamination-scanner"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-a96baebd15d05669",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-content-provenance",
+      "original_url_record_id": "url-a96baebd15d056699ad0a19a2bbf29e2382ddec1f92143b669e0c414617cc90a",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "content-provenance",
+      "source_url": "https://mcpgate.online/service/content-provenance"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-cb1f3b096ad39ac8",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-context-health",
+      "original_url_record_id": "url-cb1f3b096ad39ac86b98c335f1daab69a9945f8657e4aef2993250cc2788825c",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "context-health",
+      "source_url": "https://mcpgate.online/service/context-health"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-7fbc71d1290228be",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-counterfactual-intelligence",
+      "original_url_record_id": "url-7fbc71d1290228be77c7ff51b03c541123a4727e129f658c32bf8b33eee5689f",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "counterfactual-intelligence",
+      "source_url": "https://mcpgate.online/service/counterfactual-intelligence"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-7a8afa358d777e26",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-crucible",
+      "original_url_record_id": "url-7a8afa358d777e26fc1374c82fd22be7b3f2c4a8d37f2e33caa53c327f7fdf70",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "crucible",
+      "source_url": "https://mcpgate.online/service/crucible"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-ba867fdf4aaaf891",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-decision-intelligence",
+      "original_url_record_id": "url-ba867fdf4aaaf891492c791ce8d8fb8aaba7bde09fd2d3b80f76e1ed93ae6c51",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "decision-intelligence",
+      "source_url": "https://mcpgate.online/service/decision-intelligence"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-ca5da55ebf3f27ca",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-derivation-copilot",
+      "original_url_record_id": "url-ca5da55ebf3f27caf22dc663704db4cd3b3a8d479f0da9481cd9fd572175e7c6",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "derivation-copilot",
+      "source_url": "https://mcpgate.online/service/derivation-copilot"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-c0d8a0c587894538",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-echoworkforce",
+      "original_url_record_id": "url-c0d8a0c5878945386bb7531730db0ca09c53a882e85ccab42e03d95b88786055",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "echoworkforce",
+      "source_url": "https://mcpgate.online/service/echoworkforce"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-7c8de403aba78967",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-edge-optimizer",
+      "original_url_record_id": "url-7c8de403aba78967bbf578b463dde590d87e186f83e5f5c80c67923b4a4a55e9",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "edge-optimizer",
+      "source_url": "https://mcpgate.online/service/edge-optimizer"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-3986d8d732b658f7",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-experimentation-notebook",
+      "original_url_record_id": "url-3986d8d732b658f77c252ca22b42edee6374a5a631c4c6a0e021e848bcf975af",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "experimentation-notebook",
+      "source_url": "https://mcpgate.online/service/experimentation-notebook"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-d094d9e3bce41479",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-feedback-engine",
+      "original_url_record_id": "url-d094d9e3bce414799a524294d3c4ee4b7db942900e28aa515555187d2168e111",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "feedback-engine",
+      "source_url": "https://mcpgate.online/service/feedback-engine"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-f27803befbf70c25",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-guardian-scorecard",
+      "original_url_record_id": "url-f27803befbf70c25df1028b6b7a94070f51a28da31f8be5db8a7154c5bca41d7",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "guardian-scorecard",
+      "source_url": "https://mcpgate.online/service/guardian-scorecard"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-95b0cb1b4c9e4eb3",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-hallucination-firewall",
+      "original_url_record_id": "url-95b0cb1b4c9e4eb338940f0f6078aadb4280a138eac21dbf233c72b2111236c5",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "hallucination-firewall",
+      "source_url": "https://mcpgate.online/service/hallucination-firewall"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-7fe1578e25cb2b6a",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-human-in-loop",
+      "original_url_record_id": "url-7fe1578e25cb2b6a2790ef52c737760aed6efee6333df0b46599ff66bb733386",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "human-in-loop",
+      "source_url": "https://mcpgate.online/service/human-in-loop"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-ad3b24c838c91b6f",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-knowledge-graph",
+      "original_url_record_id": "url-ad3b24c838c91b6ffbdc1acbff5f326ad90ac4c326d2afe046c09d0ab7c1ebcc",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "knowledge-graph",
+      "source_url": "https://mcpgate.online/service/knowledge-graph"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-a74b8e43ada65416",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-latent-inspector",
+      "original_url_record_id": "url-a74b8e43ada6541664e4bebb1fb2a0e7275e51691497a773bc9a80b9866cdbd5",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "latent-inspector",
+      "source_url": "https://mcpgate.online/service/latent-inspector"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-756722f1550aa803",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-legal-auditor",
+      "original_url_record_id": "url-756722f1550aa8030446d110ddb420ba060222cface77e5de7c48c216ab5ffa6",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 5.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "legal-auditor",
+      "source_url": "https://mcpgate.online/service/legal-auditor"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-40bf973b52bb5628",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-lexisguardian",
+      "original_url_record_id": "url-40bf973b52bb5628861cac27142e5f660e3c47c7ae001ba49be967dcbeb42117",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "lexisguardian",
+      "source_url": "https://mcpgate.online/service/lexisguardian"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-fe534b2e709ced42",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-mcts-engine",
+      "original_url_record_id": "url-fe534b2e709ced4284f216ce9b7e3008d386b2c75ab3836657b0b69ba4043f42",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "mcts-engine",
+      "source_url": "https://mcpgate.online/service/mcts-engine"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-df002c6180a54824",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-memory-integrity",
+      "original_url_record_id": "url-df002c6180a548245f6c63c6129c7fefb633d02646d14569739cccc269b39741",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "memory-integrity",
+      "source_url": "https://mcpgate.online/service/memory-integrity"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-2bdad1aa0efcddc7",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-memorymesh",
+      "original_url_record_id": "url-2bdad1aa0efcddc72255e57fc56716d87eed2ae3f52edf82f9d8dc2f3d7046c5",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "memorymesh",
+      "source_url": "https://mcpgate.online/service/memorymesh"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-e7e648adf3f1dfc8",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-metacognitive-enhancer",
+      "original_url_record_id": "url-e7e648adf3f1dfc85cec6cf572407848669b4b315d35f69f5a70a0d7ee1699a6",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "metacognitive-enhancer",
+      "source_url": "https://mcpgate.online/service/metacognitive-enhancer"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-ab397a00405c612c",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-model-compressor",
+      "original_url_record_id": "url-ab397a00405c612c2b3132ee9f6d287ad7b26519130109b9ddcbc62e748061aa",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 6.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "model-compressor",
+      "source_url": "https://mcpgate.online/service/model-compressor"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-22c029df2982d8e3",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-multi-agent-failure-tracer",
+      "original_url_record_id": "url-22c029df2982d8e3d208d36f700db60e36100fccbb39d8379fc1570816c43ecb",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "multi-agent-failure-tracer",
+      "source_url": "https://mcpgate.online/service/multi-agent-failure-tracer"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-9e567125ba551466",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-nexusmind",
+      "original_url_record_id": "url-9e567125ba5514667077c42e616f8c43593db66f384815b8f0e0ced547ff7c57",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "nexusmind",
+      "source_url": "https://mcpgate.online/service/nexusmind"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-6a202e76e703bb14",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-observability",
+      "original_url_record_id": "url-6a202e76e703bb1497d5b02f4a9697bd3b5fd6707fd44b2f573163c79bf03016",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "observability",
+      "source_url": "https://mcpgate.online/service/observability"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-3693829a8b8b7b16",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-omegarouter",
+      "original_url_record_id": "url-3693829a8b8b7b16fd5bdb7d1c96bdece89483c48e69cc8dba1bf5620302c3a9",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "omegarouter",
+      "source_url": "https://mcpgate.online/service/omegarouter"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-8b08e20c2685fd13",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-pii-redactor",
+      "original_url_record_id": "url-8b08e20c2685fd1353ef4f59114a2b2160f3c91f3c6a088ba29f5bd1ee12ccd8",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "pii-redactor",
+      "source_url": "https://mcpgate.online/service/pii-redactor"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-6865f237b17521ad",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-quorum-i18n",
+      "original_url_record_id": "url-6865f237b17521ad6b9153ee62e269e2c69b5fb9ff6aed6232adff06f2304a83",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "quorum-i18n",
+      "source_url": "https://mcpgate.online/service/quorum-i18n"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-00ae777b4a7a2612",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-quorum-oaas",
+      "original_url_record_id": "url-00ae777b4a7a2612a56a12ee1fa377c534c60e0ddd6c577cb0d55d0d08aafe6d",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "quorum-oaas",
+      "source_url": "https://mcpgate.online/service/quorum-oaas"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-d92861d4f89a8346",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-rag-verifier",
+      "original_url_record_id": "url-d92861d4f89a834601f32a72436e1f541c140ab5384f4464e51523cb0d069ee6",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 3.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "rag-verifier",
+      "source_url": "https://mcpgate.online/service/rag-verifier"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-11630f2c122b9984",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-secops-patcher",
+      "original_url_record_id": "url-11630f2c122b9984836caff469bee71c32aca2af71682796fa521359c968be26",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 8.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "secops-patcher",
+      "source_url": "https://mcpgate.online/service/secops-patcher"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-10745e431211afb8",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-sentinel",
+      "original_url_record_id": "url-10745e431211afb81b23ff1337b94a7d679dfb655bf6c2103f17427a3da1c43d",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "sentinel",
+      "source_url": "https://mcpgate.online/service/sentinel"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-224613d7240c7fd6",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-shadow-agent-scanner",
+      "original_url_record_id": "url-224613d7240c7fd6d9e8fe274190b9e2d0c723b4b9a7b7e0e1dc8abeefb597d5",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "shadow-agent-scanner",
+      "source_url": "https://mcpgate.online/service/shadow-agent-scanner"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-43df9b2c3f34b5ba",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-sparselogic-compiler",
+      "original_url_record_id": "url-43df9b2c3f34b5bab588a377129375014301821a24f7b4567f65f209474ea74c",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "sparselogic-compiler",
+      "source_url": "https://mcpgate.online/service/sparselogic-compiler"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-4813c9bc2a935473",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-spatial-synthesizer",
+      "original_url_record_id": "url-4813c9bc2a9354736fa5b0544c9464387122bcd3d103ed8c1c5d6058c379d96b",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 4.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "spatial-synthesizer",
+      "source_url": "https://mcpgate.online/service/spatial-synthesizer"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-6a1692ca0c6f5a05",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-stcn",
+      "original_url_record_id": "url-6a1692ca0c6f5a05e1b6b699d3ba155e26258fd27ead9fd15b25fa614b05ce76",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "stcn",
+      "source_url": "https://mcpgate.online/service/stcn"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-c22f0a3a8b34992b",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-swarm-orchestrator",
+      "original_url_record_id": "url-c22f0a3a8b34992b244b37a2ab8c6e05a1d1ff775a8b660fd125be53fb88bbc6",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "swarm-orchestrator",
+      "source_url": "https://mcpgate.online/service/swarm-orchestrator"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-6ec11504fe9fedc6",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-synthetic-fine-tuner",
+      "original_url_record_id": "url-6ec11504fe9fedc647ce33be86241ffdec9e1f9643236d6974f7ace52ea81f73",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 4.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "synthetic-fine-tuner",
+      "source_url": "https://mcpgate.online/service/synthetic-fine-tuner"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-209bba05df892229",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talos-coder",
+      "original_url_record_id": "url-209bba05df8922297257597d31fd110140671ab4df464656d70ddb08c7fe0be2",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talos-coder",
+      "source_url": "https://mcpgate.online/service/talos-coder"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-3696ca0d4123c922",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talos-evolve",
+      "original_url_record_id": "url-3696ca0d4123c922a5c7dc4312ed9b102a95f847ba0b3f72fc439a7c8d0809df",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talos-evolve",
+      "source_url": "https://mcpgate.online/service/talos-evolve"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-3f0cd72ba7f06361",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talos-rag",
+      "original_url_record_id": "url-3f0cd72ba7f06361a7010925bb4c0e9a7618766f7f13e434a69cab750962875b",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talos-rag",
+      "source_url": "https://mcpgate.online/service/talos-rag"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-04395887a2148ea8",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talos-redteam",
+      "original_url_record_id": "url-04395887a2148ea8163f740fb3f0f7e3b0b6499637c5111eaaa163687f807109",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talos-redteam",
+      "source_url": "https://mcpgate.online/service/talos-redteam"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-766416a68f2b2725",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talos-shield",
+      "original_url_record_id": "url-766416a68f2b2725edd7dce8e61f7d0a08d1ace99640f69cd404351f34c6e665",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talos-shield",
+      "source_url": "https://mcpgate.online/service/talos-shield"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-12921bfe6c71c6e3",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talos-vectorsearch",
+      "original_url_record_id": "url-12921bfe6c71c6e381426286162a370bfabfbdfb305d949a56b561dc7cc9c619",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talos-vectorsearch",
+      "source_url": "https://mcpgate.online/service/talos-vectorsearch"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-e202a0e41fb1457d",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talos-verify",
+      "original_url_record_id": "url-e202a0e41fb1457de37bdd9035ec14a49e38d4bf38b53341122ff95b8ca7dfd2",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talos-verify",
+      "source_url": "https://mcpgate.online/service/talos-verify"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-1f56ad654d9e13f1",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosai-quantize",
+      "original_url_record_id": "url-1f56ad654d9e13f10ed0bed6e55c02e115cc734a0f9f4cf723bfba3b299926c8",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosai-quantize",
+      "source_url": "https://mcpgate.online/service/talosai-quantize"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-b349537ec5b04fbf",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscode-migrate",
+      "original_url_record_id": "url-b349537ec5b04fbf61a65f1f719211ba6ef37fa6cb2a473fd15bd52672526181",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscode-migrate",
+      "source_url": "https://mcpgate.online/service/taloscode-migrate"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-cd288a7d02050c3d",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscode-review",
+      "original_url_record_id": "url-cd288a7d02050c3d4663effa8b3dd9987cf7853a72f05d25fa1b457357fb2d68",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscode-review",
+      "source_url": "https://mcpgate.online/service/taloscode-review"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-4e8eeee42b4ed8e8",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscode-security",
+      "original_url_record_id": "url-4e8eeee42b4ed8e851d1a4529d085ee1f65eb8511784596374a8b09ccf408603",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscode-security",
+      "source_url": "https://mcpgate.online/service/taloscode-security"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-352a542f0c264b90",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscrypt-audit",
+      "original_url_record_id": "url-352a542f0c264b90ebc0c9f5db6ea582689b0579e5af9cc79bacc7a97ea38d77",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscrypt-audit",
+      "source_url": "https://mcpgate.online/service/taloscrypt-audit"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-030296674785c49c",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscrypt-keymgmt",
+      "original_url_record_id": "url-030296674785c49c26d2ef5755777e24e881b88a44c68965e2c9e6d47025ebdb",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscrypt-keymgmt",
+      "source_url": "https://mcpgate.online/service/taloscrypt-keymgmt"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-c631c5ba081c42ef",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscrypt-mesh",
+      "original_url_record_id": "url-c631c5ba081c42efb61a6d058a138e30e921cee7e1f931c203006094e28fa90a",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscrypt-mesh",
+      "source_url": "https://mcpgate.online/service/taloscrypt-mesh"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-5ea2f004a5017e53",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscrypt-pqc",
+      "original_url_record_id": "url-5ea2f004a5017e53b0636587f335e9d3f1f781bad68e00b94d209745f42ba9ad",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscrypt-pqc",
+      "source_url": "https://mcpgate.online/service/taloscrypt-pqc"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-0d6124d77aed30b9",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscrypt-store",
+      "original_url_record_id": "url-0d6124d77aed30b90430b1d06880b043f69085d1f8d34510d4cfe93310e27dc6",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscrypt-store",
+      "source_url": "https://mcpgate.online/service/taloscrypt-store"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-be97d61b5fb9da8c",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloscrypt-vault",
+      "original_url_record_id": "url-be97d61b5fb9da8c3cc7ab7a9afe133227a4f82df7d45783f6a32d50b402a946",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloscrypt-vault",
+      "source_url": "https://mcpgate.online/service/taloscrypt-vault"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-a4e474e29d6afec2",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosdata-quality",
+      "original_url_record_id": "url-a4e474e29d6afec2594c46784dbfc92dfd03595acdddae25867113c8c888c02b",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosdata-quality",
+      "source_url": "https://mcpgate.online/service/talosdata-quality"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-d29cd91913545e42",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosdev-archdiff",
+      "original_url_record_id": "url-d29cd91913545e42f5f8718e3e11bb5f720106b2d229276942a8a034101902fd",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosdev-archdiff",
+      "source_url": "https://mcpgate.online/service/talosdev-archdiff"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-55e1c7c78f21843f",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosdev-refactor",
+      "original_url_record_id": "url-55e1c7c78f21843f43d89c97a8364a6d0c23ec89f7561991b59d19075d1f8a05",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosdev-refactor",
+      "source_url": "https://mcpgate.online/service/talosdev-refactor"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-38db8eaae6941595",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosdoc-contract",
+      "original_url_record_id": "url-38db8eaae6941595d081eaa451caf515ebba6cbadacc33feab38b18ae526389e",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosdoc-contract",
+      "source_url": "https://mcpgate.online/service/talosdoc-contract"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-5de3b438a2926bc5",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosfin-earningsai",
+      "original_url_record_id": "url-5de3b438a2926bc50d7bc708a8c66d6df7b76c47e34f876fc63182816b307a69",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosfin-earningsai",
+      "source_url": "https://mcpgate.online/service/talosfin-earningsai"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-e0eb2516d9610fa5",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosfin-statarb",
+      "original_url_record_id": "url-e0eb2516d9610fa57d26e7de9fb039ec5800237f00d5a335cb6d23d21c08eeb3",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosfin-statarb",
+      "source_url": "https://mcpgate.online/service/talosfin-statarb"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-ddf7d23a307d5a86",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosguard-intel",
+      "original_url_record_id": "url-ddf7d23a307d5a86adfcbb4c6d5e8a98a37bec678b3e983bc0b065f86e6c0cc0",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosguard-intel",
+      "source_url": "https://mcpgate.online/service/talosguard-intel"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-e0d7dac58de33291",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosguard-logiq",
+      "original_url_record_id": "url-e0d7dac58de33291823204ea610e3c457c4ae4f1091fb407366c5e969e597865",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosguard-logiq",
+      "source_url": "https://mcpgate.online/service/talosguard-logiq"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-30b6948d60dce8b0",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosguard-siem",
+      "original_url_record_id": "url-30b6948d60dce8b00f78c98664daf3e0c0171b230bd115758d8710cae2562aea",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosguard-siem",
+      "source_url": "https://mcpgate.online/service/talosguard-siem"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-92e8c770fa3b9bea",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloslegal-caselaw",
+      "original_url_record_id": "url-92e8c770fa3b9beae6337c73c4728af34847481e675ee88be603c5027959e230",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloslegal-caselaw",
+      "source_url": "https://mcpgate.online/service/taloslegal-caselaw"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-a057471765d2705f",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-taloslogic-proof",
+      "original_url_record_id": "url-a057471765d2705faa4b811384bec1a8c4e0872f991b4d1fde1341a5264e275f",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "taloslogic-proof",
+      "source_url": "https://mcpgate.online/service/taloslogic-proof"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-24edf7c0e7b4984d",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosops-governance",
+      "original_url_record_id": "url-24edf7c0e7b4984db456a03cff0a702ee9df312b012eeb6df85d9a384e14b0bf",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosops-governance",
+      "source_url": "https://mcpgate.online/service/talosops-governance"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-71333de620b28e39",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-talosops-selfheal",
+      "original_url_record_id": "url-71333de620b28e39a4042b3bf95faedb97f5c8c24bfa49f24807e9d2463eb759",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "talosops-selfheal",
+      "source_url": "https://mcpgate.online/service/talosops-selfheal"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-7f59d2532a265578",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-tee-verifier",
+      "original_url_record_id": "url-7f59d2532a2655785ad7145ae3e95082300168f58539e36de668d677013319f7",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "tee-verifier",
+      "source_url": "https://mcpgate.online/service/tee-verifier"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-e846ac56f05232ac",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-topological-data-analysis",
+      "original_url_record_id": "url-e846ac56f05232acbfb96a2744bb4a161e09c2390f7f62f2be132a5abd18e86f",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "topological-data-analysis",
+      "source_url": "https://mcpgate.online/service/topological-data-analysis"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-e50afb4f3288c646",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-training-sandbox",
+      "original_url_record_id": "url-e50afb4f3288c6464c9ea1874582da2796b936a43ae41047266312ef31fc8da7",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": false,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "training-sandbox",
+      "source_url": "https://mcpgate.online/service/training-sandbox"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-f395df8be682be78",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-trajectorygate",
+      "original_url_record_id": "url-f395df8be682be788745da66e28454b489abcb8611660d17f0328113bdb8ca4d",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "trajectorygate",
+      "source_url": "https://mcpgate.online/service/trajectorygate"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-f0287c54c8551fed",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-trust-state-engine",
+      "original_url_record_id": "url-f0287c54c8551fede15ff44f0c20155a2f1141fe2059220ca65443e16f8b97a3",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "trust-state-engine",
+      "source_url": "https://mcpgate.online/service/trust-state-engine"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-6fa9cf4d7ccf3a9e",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-vericoding-gate",
+      "original_url_record_id": "url-6fa9cf4d7ccf3a9e03a23dec22c6ba28c88137826898c32c4fd03951aef8afe2",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "vericoding-gate",
+      "source_url": "https://mcpgate.online/service/vericoding-gate"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-397e8d8f6c69435f",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-veritasengine",
+      "original_url_record_id": "url-397e8d8f6c69435f9a952277a315efd66ba01dea54e4530f63003547157150b5",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "veritasengine",
+      "source_url": "https://mcpgate.online/service/veritasengine"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-a1d9b81058f150d1",
+        "ev-ede7151fd9bc9cfa",
+        "ev-6d6ecbf64368f5f5"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-visual-ide",
+      "original_url_record_id": "url-a1d9b81058f150d12c26a53b0469f6ecca8a7eaab006cb1b0db2fd4e7beae8ee",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": {
+        "amount": 2.0,
+        "currency": "USD",
+        "evidence_reference": "ev-6d6ecbf64368f5f5",
+        "kind": "PUBLISHED_METERED_RATE",
+        "matches_pr126_observation": true,
+        "per_calls": 1000,
+        "purchase_price_verified": false,
+        "quota_verified": false,
+        "rate_limit_verified": false,
+        "usage_allowance_verified": false
+      },
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "visual-ide",
+      "source_url": "https://mcpgate.online/service/visual-ide"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-0e6c8e9228750eea",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-weight-alchemist",
+      "original_url_record_id": "url-0e6c8e9228750eeae348a4fa7050bc29df4da99add26c85a7bedb7ea2b476bbe",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "weight-alchemist",
+      "source_url": "https://mcpgate.online/service/weight-alchemist"
+    },
+    {
+      "commercial_availability_status": "ADVERTISED_NOT_VERIFIED",
+      "evidence_references": [
+        "ev-82693dac3cd506b3",
+        "ev-ede7151fd9bc9cfa"
+      ],
+      "operational_access_status": "UNVERIFIED",
+      "original_catalog_id": "surface-zkproofvault",
+      "original_url_record_id": "url-82693dac3cd506b3f63ec6d947b676c1a12216b3634fb6b91e3c348b595085be",
+      "owner_claims_live": true,
+      "predecessor_offering_cited_route_url_record": true,
+      "rate": null,
+      "route_class": "DOCUMENTED_CAPABILITY_PAGE",
+      "route_id": "zkproofvault",
+      "source_url": "https://mcpgate.online/service/zkproofvault"
+    }
+  ],
+  "schema_version": 1
+}
