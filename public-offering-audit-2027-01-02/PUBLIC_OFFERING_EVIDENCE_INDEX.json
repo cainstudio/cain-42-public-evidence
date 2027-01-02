@@ -1,0 +1,4521 @@
+{
+  "evidence": {
+    "ev-00ae777b4a7a2612": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ccf22a324779ea98f92c487d2cd88cd009572d86fc82b156c433475008d27f4d",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/quorum-oaas",
+      "subjects": {
+        "surface-quorum-oaas": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-00d45a4407ae664e": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ce1e47504f649b11bb475bfe4e89cb7dbf1d337e1b7be0c791a088dda0c70fe0",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/persistent-correction-aware-memory",
+      "subjects": {
+        "a75-014": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-018b5215a85360b4": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-073-industrial-knowledge-review",
+      "subjects": {
+        "a75-073": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-030296674785c49c": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d45994c82dea5d1b29e65d0a8bc7c9b3a60eb34150e848d1dd07b6b44dc4f14b",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/taloscrypt-keymgmt",
+      "subjects": {
+        "surface-taloscrypt-keymgmt": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-04395887a2148ea8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "629dbef63bb0e1c427c4574a19658c320c9dc60910e033b30e9d387bc6c5dd03",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/talos-redteam",
+      "subjects": {
+        "surface-talos-redteam": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-06e910a2cc326ca8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "5133df44237e1c7b47083c7fd91b9e4a4a197ee438ea061924f798ed4656092d",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://clawx.click/",
+      "subjects": {
+        "clawx": {
+          "PLATFORM_IDENTITY": "HTML title and public site identity"
+        }
+      }
+    },
+    "ev-0824550df053c0ce": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-042-background-agent-lease-review",
+      "subjects": {
+        "a75-042": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-08cc8ff81f038038": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "6fe2473f888536580e6173d1446e455d5ee7ac6d9f0dfd57a586ce77eddc27d9",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/multi-agent-desktop-supervision",
+      "subjects": {
+        "a75-038": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-0924170d12ad05ba": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "514a879dfa660b90e60904ec9317103121effa1d5654bf26e9066d6129150428",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/multi-model-workflow-orchestration",
+      "subjects": {
+        "a75-013": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-0a75a09216bedac7": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "13b5487c4c8d13ac887d73e63bc6abcc0127d69f893fbc2537d287d9007dff94",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/service/a2a-guard",
+      "subjects": {
+        "surface-a2a-guard": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-0b35d76b0fce51f1": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-070-brand-agent-review",
+      "subjects": {
+        "a75-070": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-0c7a25a8e745d382": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-015-context-integrity-review",
+      "subjects": {
+        "a75-015": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-0d48b97c1b0b25db": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "91aa1c7d69c888fc4c9be5983005f2b52db70842a3457e2820020eb434d2595f",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/robot-programming-through-agent-teams",
+      "subjects": {
+        "a75-008": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-0d6124d77aed30b9": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9a81227487281660afc36f5e84a35518bcf57f5dc27d61821e7cbf464b027b52",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/taloscrypt-store",
+      "subjects": {
+        "surface-taloscrypt-store": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-0dc6a1fc83b7a419": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-069-interop-authority-review",
+      "subjects": {
+        "a75-069": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-0e6c8e9228750eea": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "3919472160c76a97057195a893d781c135c20d4881c671a59559aed9f40e8735",
+      "retrieved_at": "2027-01-02T10:20:03+00:00",
+      "source_url": "https://mcpgate.online/service/weight-alchemist",
+      "subjects": {
+        "surface-weight-alchemist": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-0f4379e33e5ad4f3": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "86ab287e85996e72a65d8f7c2fd5efbf85ae1b4ab8e257d7dadd5885a982b98d",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/shared-organizational-context-graphs",
+      "subjects": {
+        "a75-031": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-10745e431211afb8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "a140eb5a134ad197f4b2dd26c0cb4233f657075ab59501af18eac440b87ac5ea",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/sentinel",
+      "subjects": {
+        "surface-sentinel": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-11630f2c122b9984": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "7dae6b7d0471efd88a205743e9f475ad81466112932aec11bf4e0fefbe934d6b",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/secops-patcher",
+      "subjects": {
+        "surface-secops-patcher": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-1172775d4d762692": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-074-mobile-expansion-review",
+      "subjects": {
+        "a75-074": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-12921bfe6c71c6e3": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "194e56724f961432ae57a189733a8f72c022bc5993cf579b76b9bfe17adb57ed",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/talos-vectorsearch",
+      "subjects": {
+        "surface-talos-vectorsearch": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-14d0d8c4c8c61f8f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "bc834ebdbdb046403aa921504743a45bbe14edfd5e38653d699b5e91680f531e",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/mobile-browser-agents-for-errands",
+      "subjects": {
+        "a75-066": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-169ad50f30a9c2b1": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-027-agent-lease-review",
+      "subjects": {
+        "a75-027": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-16b36bb4d93b0ecb": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "a918b9b562d6d3fcce1e12b5c5d8b309dc3fe6b85700c3ebccfcb4a5d644261f",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainbench",
+      "subjects": {
+        "surface-cainbench": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-19fdaacabed34e1e": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "application/json",
+      "response_sha256": "c70e939d49981a1b611348c0f7f0c77158dded62767056faeb258b9e837e3b85",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://mcpgate.online/2027-catalog.json",
+      "subjects": {
+        "2027-c42-2027-01": {
+          "FORWARD_LISTING": "products[sku=C42-2027-01]"
+        },
+        "2027-c42-2027-02": {
+          "FORWARD_LISTING": "products[sku=C42-2027-02]"
+        },
+        "2027-c42-2027-03": {
+          "FORWARD_LISTING": "products[sku=C42-2027-03]"
+        },
+        "2027-c42-2027-04": {
+          "FORWARD_LISTING": "products[sku=C42-2027-04]"
+        },
+        "2027-c42-2027-05": {
+          "FORWARD_LISTING": "products[sku=C42-2027-05]"
+        },
+        "2027-c42-2027-06": {
+          "FORWARD_LISTING": "products[sku=C42-2027-06]"
+        },
+        "2027-c42-2027-07": {
+          "FORWARD_LISTING": "products[sku=C42-2027-07]"
+        },
+        "2027-c42-2027-08": {
+          "FORWARD_LISTING": "products[sku=C42-2027-08]"
+        },
+        "2027-c42-2027-09": {
+          "FORWARD_LISTING": "products[sku=C42-2027-09]"
+        },
+        "2027-c42-2027-10": {
+          "FORWARD_LISTING": "products[sku=C42-2027-10]"
+        },
+        "2027-c42-2027-11": {
+          "FORWARD_LISTING": "products[sku=C42-2027-11]"
+        },
+        "2027-c42-2027-12": {
+          "FORWARD_LISTING": "products[sku=C42-2027-12]"
+        },
+        "2027-c42-2027-13": {
+          "FORWARD_LISTING": "products[sku=C42-2027-13]"
+        },
+        "2027-c42-2027-14": {
+          "FORWARD_LISTING": "products[sku=C42-2027-14]"
+        },
+        "2027-c42-2027-15": {
+          "FORWARD_LISTING": "products[sku=C42-2027-15]"
+        },
+        "2027-c42-2027-16": {
+          "FORWARD_LISTING": "products[sku=C42-2027-16]"
+        },
+        "2027-c42-2027-17": {
+          "FORWARD_LISTING": "products[sku=C42-2027-17]"
+        },
+        "2027-c42-2027-18": {
+          "FORWARD_LISTING": "products[sku=C42-2027-18]"
+        }
+      }
+    },
+    "ev-1bb733311ea341c7": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-architecture-docs",
+      "subjects": {
+        "cain-trust-fabric": {
+          "FIRST_PARTY_SUPPORT": "Related public repository metadata; not proof of deployment or delivery"
+        }
+      }
+    },
+    "ev-1bbf82bcb033f1a7": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-020-os-containment-review",
+      "subjects": {
+        "a75-020": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-1e0799d2a7c0c8cf": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "3c8a17d8d9307340f5dc043f7e6d0dcaca62a2750b3b948a0968b3c14f7b9e7c",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/consumer-agents-connected-to-services",
+      "subjects": {
+        "a75-053": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-1f56ad654d9e13f1": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "1f03a7e7d16cdce90f681becd51e11713ab99c5b01ffeff299bf14b897f62893",
+      "retrieved_at": "2027-01-02T10:19:59+00:00",
+      "source_url": "https://mcpgate.online/service/talosai-quantize",
+      "subjects": {
+        "surface-talosai-quantize": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-1f822b309d942f26": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "f23de9d76a4092b17c02f4dde38c3bcf2d7784c0fcfe45e7c4bd634c028ed1a6",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/machine-checkable-security-proofs",
+      "subjects": {
+        "a75-004": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-1f9a947730095818": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-017-portable-skill-review",
+      "subjects": {
+        "a75-017": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-1fef970801d4c3f0": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-064-agent-inventory-review",
+      "subjects": {
+        "a75-064": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-2006ca73a40fbc00": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-public-evidence",
+      "subjects": {
+        "cain-42": {
+          "FIRST_PARTY_SUPPORT": "Public repository identity"
+        }
+      }
+    },
+    "ev-209bba05df892229": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "eb88571b62b1de9fc6e268164d5c1cba46009597260a621d3773f4be7fed911b",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/talos-coder",
+      "subjects": {
+        "surface-talos-coder": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-20bc5383c29097b7": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "f319f78952ec48d868c28f9fbed92fd0d11bd47a57d9ea16f7e34d10d51f5ff9",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/blizzard-governance",
+      "subjects": {
+        "surface-blizzard-governance": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-21372cfdb05565f2": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c164905ae2f79ba3c825e56c5d6a5233c763130753471a0a0b4b9387452f8648",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/arbitrage",
+      "subjects": {
+        "surface-arbitrage": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-224613d7240c7fd6": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "066fc3eb490591197bc7803e7ad9b76d822e10013b3c2aa23bef8d08b2ea91f1",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/shadow-agent-scanner",
+      "subjects": {
+        "surface-shadow-agent-scanner": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-225145bca1cf3032": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "605af5d66f2ff622d5ab7bd02d35bcb3ad3a6dd6508906ebe1eb8f9ccdb6681d",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/compliance-engine",
+      "subjects": {
+        "surface-compliance-engine": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-2261d05340779072": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "fec651d452f5b09943949bc06a9aa4491fd471c5adf099643b7250b9e5fabe16",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/personal-context-mobile-actions",
+      "subjects": {
+        "a75-029": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-22c029df2982d8e3": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "2a512e8309df51d92e13603b55eebf8d700f949212f03034a4166fbd19b13f2b",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/multi-agent-failure-tracer",
+      "subjects": {
+        "surface-multi-agent-failure-tracer": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-237f8d0d874dad78": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d630a3f970d04c65d53ece126a65c004cdec3a163a7e12f07b341d669f3b0262",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/bias-detector",
+      "subjects": {
+        "surface-bias-detector": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-241b61a2acc6448a": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "12cb130d87e12754319170de9d17a47ea697cff14d100d8bb3941a54ac7f9ea8",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/industrial-expertise-captured-as-agents",
+      "subjects": {
+        "a75-073": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-24edf7c0e7b4984d": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "17369f6aa11d9978601eb67b0c79b04e062c7f892790c6d82046a7ddc1446eeb",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/talosops-governance",
+      "subjects": {
+        "surface-talosops-governance": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-252f97aa3d6ee356": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-031-context-graph-review",
+      "subjects": {
+        "a75-031": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-281817aae6641631": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "2e75694a9d9afecf11aa73de7671e0fa69b799f23b4cc1cda3f59151ac48b36b",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/controlled-agent-to-agent-commerce",
+      "subjects": {
+        "a75-052": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-29d1651c8c95d7b0": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-048-agent-checkout-mandate-review",
+      "subjects": {
+        "a75-048": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-2a8ab06144568205": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ed88c6f01776ae85d3e8d08532b3a2aa2c5b4effd5d727902d39a25a68f4a913",
+      "retrieved_at": "2027-01-02T10:22:56+00:00",
+      "source_url": "https://mcpgate.online/proofloop-live.html",
+      "subjects": {
+        "proofloop": {
+          "DESCRIPTION_PAGE": "Public cockpit heading; no operation performed"
+        }
+      }
+    },
+    "ev-2bdad1aa0efcddc7": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "21b476963ec68ea351645c72ced6eb43d11792d7df7ba4b0edbfbef38dfafd7c",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/memorymesh",
+      "subjects": {
+        "surface-memorymesh": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-309a28063dd0b51f": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-014-memory-authority-audit",
+      "subjects": {
+        "a75-014": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-30b6948d60dce8b0": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "180e9c70a32e827093c4d4d488917a49b449f70e1c2d82d1783ad4ecfff9e452",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosguard-siem",
+      "subjects": {
+        "surface-talosguard-siem": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-30d7d7bfbd0e5b66": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0007006999058468ec887bd014bdc9a03a62947b0e7c85594ef64b9ef8c72b76",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/crm-specialized-reasoning-models",
+      "subjects": {
+        "a75-061": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-352a542f0c264b90": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "6995c238895a6e9ba1b173f95730362053ecfe9499afee6af7291af6e5f0cb44",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/taloscrypt-audit",
+      "subjects": {
+        "surface-taloscrypt-audit": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3693829a8b8b7b16": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "983afd53fa3922bb69c2515e8d1852556e9897296d47ce10372dcd0d6bdb806e",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/omegarouter",
+      "subjects": {
+        "surface-omegarouter": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3696ca0d4123c922": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "07d654d3a9be2bb1141a31e58ab169476ddd168c5b0ad5c056d182d9ee60dbb7",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/talos-evolve",
+      "subjects": {
+        "surface-talos-evolve": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-38db8eaae6941595": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "5180df41858a960ed8ce1a4f2a29717cda28078f0b27ac804d4324ee3beeb9a9",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosdoc-contract",
+      "subjects": {
+        "surface-talosdoc-contract": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-397e8d8f6c69435f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "bcae5e6a0ddbf26a899a3aa9332998c0c86b4f832b7848c8aa42aa31cb5d2f62",
+      "retrieved_at": "2027-01-02T10:20:03+00:00",
+      "source_url": "https://mcpgate.online/service/veritasengine",
+      "subjects": {
+        "surface-veritasengine": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3986d8d732b658f7": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9474854535cb360569b4eefb539ffd7289d735ab06c95150f231ce48e25c982e",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/experimentation-notebook",
+      "subjects": {
+        "surface-experimentation-notebook": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3a9a87f4e021dc3f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "f62142b138da2d22d8201b46c6a85eac61f23c0fc0afa9aeee862bdb0f94eecd",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/visually-complex-knowledge-work-evaluation",
+      "subjects": {
+        "a75-056": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3cd753b4aea954eb": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "f75fbd74e7aedb12fcf46b422a37d30a36ac99aaff977865134a6e22849e4d97",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/end-to-end-autonomous-r-and-d",
+      "subjects": {
+        "a75-009": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3dca388da551f274": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "fad7f8e25cbe4e3d833cad48f37f53eee9e29cfdd696654c6983d675c9548ea8",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/cross-application-mobile-task-execution",
+      "subjects": {
+        "a75-028": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3de20a3a017a6a51": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "480076e2ecd149a46aefb5d34531b7922448cc910ef4f1e5659485f383b87d51",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/work-personal-data-separation",
+      "subjects": {
+        "a75-065": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-3f0cd72ba7f06361": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "babee266038b7c891050992a0bd51b34a9d64e351960029ac0a5c6b4f26204b4",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/talos-rag",
+      "subjects": {
+        "surface-talos-rag": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-4012e2edce196309": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "54e4e73ec56f348d50accec7c05ce1b86ba6239ba779298d22bb175409de197f",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/full-stack-agent-safety-infrastructure",
+      "subjects": {
+        "a75-018": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-409d6428266fd691": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain42-swarm-circuit-breaker",
+      "subjects": {
+        "2027-c42-2027-08": {
+          "FIRST_PARTY_SUPPORT": "Related public repository metadata; not proof of deployment or delivery"
+        }
+      }
+    },
+    "ev-40bf973b52bb5628": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d7f2a0a441c617a6bbcf444fd8c979c100ccb2a6c0bce74679669606fc7af7d1",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/lexisguardian",
+      "subjects": {
+        "surface-lexisguardian": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-42c1281d572ea4c4": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-021-agent-credential-review",
+      "subjects": {
+        "a75-021": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-43df9b2c3f34b5ba": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "4e78ee123f4fade6780b2fe56fc94a07817d12d2231b7628c0cbb27ca4a2a16f",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/sparselogic-compiler",
+      "subjects": {
+        "surface-sparselogic-compiler": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-47411141c58f8111": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-050-agent-interaction-risk-review",
+      "subjects": {
+        "a75-050": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-47aac7dbc9b713aa": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "3cb023d31d36b45f2469deac3fb2f1b0ddc79526bb9265cea4b1eeaf74d47d63",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/efficient-browser-action-loops",
+      "subjects": {
+        "a75-059": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-4813c9bc2a935473": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ee2196693716713f2b3daeb1795b03e30c9264f5f2ccff1495f1bc24b7cf348c",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/spatial-synthesizer",
+      "subjects": {
+        "surface-spatial-synthesizer": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-48f544a1ce5aec30": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "cee06e19186ecbc2d0f05f50306e2e096182ee321350cccf195c0aa4b0e3904a",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/runtime-agent-quarantine",
+      "subjects": {
+        "a75-019": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-4a475ded41f6628a": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "e311aaaf296a316f68409ff8144c2e8b7c26e817b135287a11ac613e083e2af2",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/it-investigation-approval-gated-remediation",
+      "subjects": {
+        "a75-045": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-4b12d1736276fdfb": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-035-real-time-agent-gate-review",
+      "subjects": {
+        "a75-035": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-4b5ca3fd851c4cba": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "42a820c942e91c1d99c1db56aa07189a1bc891c1de8d5adbd2e846d299caf664",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/caingovern",
+      "subjects": {
+        "surface-caingovern": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-4c1349cb5b0ac651": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-057-commerce-refusal-review",
+      "subjects": {
+        "a75-057": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-4dca0acca43c00ee": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "67f09613c70731c7934849e48904b9c619c2cd70cbf0ea08f21ef845ee0ef12f",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/offline-memory-consolidation",
+      "subjects": {
+        "a75-016": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-4e6d7c9e93408e45": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "89f8fadad86454c293bc9e285280b45ddcb1de06fabc8ac824e72177919d9e08",
+      "retrieved_at": "2027-01-02T10:19:47+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/agent-permission-review-in-collaboration-tools",
+      "subjects": {
+        "a75-063": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-4e8eeee42b4ed8e8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0d14244bff2b930c0242c49a64a4e4cc553af4f685c6fbec744bc94d89be9fb8",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/taloscode-security",
+      "subjects": {
+        "surface-taloscode-security": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-52276d4e3b2456dc": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ff9c7c8c7ba1eb439c933073dce1ec76d1ddc2bd7372e94abc4843b209cff4d9",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainaccounts",
+      "subjects": {
+        "surface-cainaccounts": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-526f950b28fe9ea2": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d2eb9bf08f1bcc988c15c3a89e23010fc75befac56c8d5df54e23da4e5dfed7a",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/self-supervised-theorem-discovery",
+      "subjects": {
+        "a75-011": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-54b3bdcb1369a851": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-029-personal-context-review",
+      "subjects": {
+        "a75-029": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-55e1c7c78f21843f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "3b7b1a19547c5e1ea795faefea8731cfd261dde0bee22d6af5300890063b0b64",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosdev-refactor",
+      "subjects": {
+        "surface-talosdev-refactor": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-57c448a7809e2d9d": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-008-robotics-release-gate-review",
+      "subjects": {
+        "a75-008": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-5850739fb8180acc": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-010-failure-driven-improvement-audit",
+      "subjects": {
+        "a75-010": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-5b5b47ad4b62d79d": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "4503ac60df1198bdefbd126ccde47d65e21bceeba3fef9a5bc651701f1c41e02",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/agent-marketplace",
+      "subjects": {
+        "surface-agent-marketplace": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-5c2517d8a6731d54": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-046-ontology-policy-review",
+      "subjects": {
+        "a75-046": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-5c4f22865a86b5bd": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "bf4f178849b92e65d1b6fa869bc8dfe2a0146593dd8020e8d088d1678dfb5427",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/autonomous-task-engine",
+      "subjects": {
+        "surface-autonomous-task-engine": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-5de3b438a2926bc5": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "6d2db75d8a3ccbb28c2c480775c102908bfacf161797b5aed568bee10906469a",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosfin-earningsai",
+      "subjects": {
+        "surface-talosfin-earningsai": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-5e1a4904bab32a4c": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-001-long-run-engineering-attestation",
+      "subjects": {
+        "a75-001": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-5ea2f004a5017e53": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0f4acbe0e45b0d8d89fa0db3e25cc82ec2819f0c016557c3900e0bd78599833c",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/taloscrypt-pqc",
+      "subjects": {
+        "surface-taloscrypt-pqc": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-607a758a29420be2": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d7ce86d4cd842308c3279715f470cde7f3000ba7331337df98f4ec85ca7c939f",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/contamination-scanner",
+      "subjects": {
+        "surface-contamination-scanner": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-60f160d1ef921170": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "e6de1de161cad44123fee95c00cd79bcc39326d1b9ea59d315bc61c66c87f6f6",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/evidence-based-construction-change-orders",
+      "subjects": {
+        "a75-044": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-617cfb819f450901": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-052-agent-to-agent-deal-review",
+      "subjects": {
+        "a75-052": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-61fd9033b261dce3": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "a65c52bbc3fb3f6e88678ab36bd55912e20c9dd0a87012837622069d58426e9d",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/browser-payments-without-card-details",
+      "subjects": {
+        "a75-048": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-6231215ba5261201": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-036-threat-investigation-evidence-review",
+      "subjects": {
+        "a75-036": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-67cb801951bb9af0": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "3448c924f62ec3b7056758476cc5e6747255f8595cb7818a477f52a033132185",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://cainstudio.online/architecture",
+      "subjects": {
+        "cain-trust-fabric": {
+          "DESCRIPTION_PAGE": "Named public HTML page and heading"
+        }
+      }
+    },
+    "ev-6865f237b17521ad": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "b824d042c1288047e2e4d58fead1787d579e1d2cf4526ed7566f1f2e5f9591d7",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/quorum-i18n",
+      "subjects": {
+        "surface-quorum-i18n": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-69f0f3e126316ecb": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-024-coding-agent-action-gate",
+      "subjects": {
+        "a75-024": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-6a1692ca0c6f5a05": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "54ebcc46326447a813a939ed197941cbd14477031062fc38f4f75077218d1f80",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/stcn",
+      "subjects": {
+        "surface-stcn": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-6a202e76e703bb14": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9fe013e224c25468866996780ab4f6d45ac4ae5beff9be9bd446f214cec99b6f",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/observability",
+      "subjects": {
+        "surface-observability": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-6bf2ddeff6b440ad": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9139b9b7fe51b4e09c420e0294e2e11dab694ca0467bdb890f62f231145d9fb7",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/caingrid",
+      "subjects": {
+        "surface-caingrid": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-6cc04a019f1dcf8c": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-026-signed-deliverable-pack",
+      "subjects": {
+        "a75-026": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-6d6ecbf64368f5f5": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "application/json",
+      "rate_values_usd_per_1000_calls": {
+        "surface-agent-debugger": 2.0,
+        "surface-arbitrage": 10.0,
+        "surface-autonomous-task-engine": 3.0,
+        "surface-blizzard-governance": 1.0,
+        "surface-legal-auditor": 5.0,
+        "surface-model-compressor": 6.0,
+        "surface-rag-verifier": 3.0,
+        "surface-secops-patcher": 8.0,
+        "surface-spatial-synthesizer": 4.0,
+        "surface-synthetic-fine-tuner": 4.0,
+        "surface-visual-ide": 2.0
+      },
+      "response_sha256": "173da2068995d7a8ea8f94743a4939ebe328c87ecd49417dd19093247ad930ff",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/pricing",
+      "subjects": {
+        "surface-agent-debugger": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=agent-debugger]"
+        },
+        "surface-arbitrage": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=arbitrage]"
+        },
+        "surface-autonomous-task-engine": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=autonomous-task-engine]"
+        },
+        "surface-blizzard-governance": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=blizzard-governance]"
+        },
+        "surface-legal-auditor": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=legal-auditor]"
+        },
+        "surface-model-compressor": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=model-compressor]"
+        },
+        "surface-rag-verifier": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=rag-verifier]"
+        },
+        "surface-secops-patcher": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=secops-patcher]"
+        },
+        "surface-spatial-synthesizer": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=spatial-synthesizer]"
+        },
+        "surface-synthetic-fine-tuner": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=synthetic-fine-tuner]"
+        },
+        "surface-visual-ide": {
+          "PUBLISHED_METERED_RATE": "metered_services[slug=visual-ide]"
+        }
+      }
+    },
+    "ev-6ec11504fe9fedc6": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "95e9946ac7e33e69e7b4e0857ae4b84e9ed68449c86a788d33f742e8403d94ef",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/synthetic-fine-tuner",
+      "subjects": {
+        "surface-synthetic-fine-tuner": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-6fa9cf4d7ccf3a9e": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "1132a5c6c4ca78a83ae957d4943acd39e568333709915f1abeec4f7836a8f0cb",
+      "retrieved_at": "2027-01-02T10:20:03+00:00",
+      "source_url": "https://mcpgate.online/service/vericoding-gate",
+      "subjects": {
+        "surface-vericoding-gate": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-70d50af5a599238c": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "53a1b441d93556d4ca4c707e15f8be101a211f516bad5bf5801ee5b946a867d9",
+      "retrieved_at": "2027-01-02T10:19:47+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/agentic-advertising-interoperability",
+      "subjects": {
+        "a75-069": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-71333de620b28e39": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "7b0ebad32a7e3d23bd359a12565adfa8667d85ddf0e5229f557c5a6de90961d8",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/talosops-selfheal",
+      "subjects": {
+        "surface-talosops-selfheal": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-713c0239c1fbfd21": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ead04a489da0771f1258205ec81768ce4fcda112faf2865bb5765aaba4febea9",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/single-prompt-specialized-agent-teams",
+      "subjects": {
+        "a75-006": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-71d95b3f87fbef1c": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-004-proof-carrying-change-review",
+      "subjects": {
+        "a75-004": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-71f8158fdbd8333e": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-041-creative-workflow-provenance",
+      "subjects": {
+        "a75-041": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-71fdf6fd11664707": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-049-web-tool-definition-review",
+      "subjects": {
+        "a75-049": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-72a5694a721468da": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-007-physical-action-twin-review",
+      "subjects": {
+        "a75-007": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-756722f1550aa803": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "55c59897d7d0862aef64187836baf98dd8ec300323952c23c5afd518a0dd2b4d",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/legal-auditor",
+      "subjects": {
+        "surface-legal-auditor": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-75a52bd056361496": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "54990474fa56a4564b45ebc2f06337a315a9697d122bf6d6452a1efb2b369e1d",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/international-mobile-agent-deployment",
+      "subjects": {
+        "a75-074": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-766416a68f2b2725": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c225c8be3745b4b0e424d6185bab785b1b8fcc8cb4e9ee43d1e5087d257ab54e",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/talos-shield",
+      "subjects": {
+        "surface-talos-shield": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-77cfb6e3f4ad2d0e": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-011-formal-artifact-review",
+      "subjects": {
+        "a75-011": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-77e9b67108bbdd88": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "035129e385fc77a3410dce33ec4df20de7ba930ee10da61480739c472d2fb83b",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/agent-communication-across-business-systems",
+      "subjects": {
+        "a75-030": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-782df8f76a113ec6": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "b1ad8d6137b17253b751aeaaec0f642e47280c676184c4912abdde2f1810b04d",
+      "retrieved_at": "2027-01-02T10:19:47+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/banking-detection-of-agent-activity",
+      "subjects": {
+        "a75-050": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-797bf671f81873a8": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-072-saved-workflow-review",
+      "subjects": {
+        "a75-072": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-79e7fa533beacee4": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-055-memory-evaluation-review",
+      "subjects": {
+        "a75-055": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-7a43e18746d1e347": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_RELEASE_ASSET",
+      "http_status": 200,
+      "response_sha256": "3d9b4c95ee0fdc8c01d94b21d7d3315bde12cf312a705004afeeef76e92985c4",
+      "retrieved_at": "2027-01-02T10:24:27+00:00",
+      "source_url": "https://github.com/cainstudio/cain42-proofloop/releases/download/v0.1.0/cain42_proofloop-0.1.0-py3-none-any.whl",
+      "subjects": {
+        "supplement-proofloop-open-core": {
+          "VERIFIED_PUBLIC_DISTRIBUTION": "Release v0.1.0 wheel; digest matched GitHub release metadata"
+        }
+      }
+    },
+    "ev-7a8afa358d777e26": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "1ff329ab448f4741083df781601867704be5210e2e7fb08a2032cd0312923ecc",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/crucible",
+      "subjects": {
+        "surface-crucible": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-7ac061854facb870": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-065-mobile-data-boundary-review",
+      "subjects": {
+        "a75-065": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-7c8de403aba78967": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "56030600faee893a9a75b9ebb68d744e636f4d669737eb137475999b8687be38",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/edge-optimizer",
+      "subjects": {
+        "surface-edge-optimizer": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-7d2c56bab83efacf": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-013-multi-model-orchestration-review",
+      "subjects": {
+        "a75-013": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-7d7a3ef17787b0a5": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-067-campaign-authority-review",
+      "subjects": {
+        "a75-067": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-7dd8bfd22cc2d18d": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "e945c4e37dd19f68978a2431be23668343a24791356f6c6203809cb48ca5ee71",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/service/action-firewall",
+      "subjects": {
+        "surface-action-firewall": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-7f59d2532a265578": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "17e9a1217c3fc8ba05e494424d6a5032aa89d01709e8ad6cbb5fdabb5587ca8a",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/tee-verifier",
+      "subjects": {
+        "surface-tee-verifier": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-7fbc71d1290228be": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "cc604eda89ac8a659a696eaec9408858df80f198d4cf9bec31aac3c58a366888",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/counterfactual-intelligence",
+      "subjects": {
+        "surface-counterfactual-intelligence": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-7fe1578e25cb2b6a": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "cf14b9fa266a4c67259e96401c40e48121441f6cd724a52c4cf0d2e060e5a72b",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/human-in-loop",
+      "subjects": {
+        "surface-human-in-loop": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-82693dac3cd506b3": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "4f74d56e555e4f5cee8aeca40dfb7a52320d9bdf1daf8f9a137690e20c6455aa",
+      "retrieved_at": "2027-01-02T10:20:03+00:00",
+      "source_url": "https://mcpgate.online/service/zkproofvault",
+      "subjects": {
+        "surface-zkproofvault": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-83c8c93fdf9a7e51": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "bf89ae8dbd4dc7c2bcf986c64f8120788f4b6193f4fea8c79dbef7038db9847e",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/clinical-trial-oversight-agents",
+      "subjects": {
+        "a75-034": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-84529a11cc16fe61": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-018-enterprise-agent-governance-review",
+      "subjects": {
+        "a75-018": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-86fa17afe875869f": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain42-action-receipt-core",
+      "subjects": {
+        "2027-c42-2027-07": {
+          "FIRST_PARTY_SUPPORT": "Related public repository metadata; not proof of deployment or delivery"
+        }
+      }
+    },
+    "ev-881d5da40012d77b": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "fb5268b4a446da4af9cd62d2fbd52db5f1e27ea07414349c5acb60fa3c6e5ffe",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/agent-debugger",
+      "subjects": {
+        "surface-agent-debugger": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-893e5d1f4f22b8e3": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-028-mobile-agent-action-review",
+      "subjects": {
+        "a75-028": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-8ae6fb17f9f60981": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0a33b8d7dc071ead4c2cabe711662c974b2bf0bdbed1dfee9595fc6527fe7945",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainpay",
+      "subjects": {
+        "surface-cainpay": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-8b08e20c2685fd13": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c5ca8d85868659edabc8567400c6b4132a5ae1394bc310958bbcb7432dcce29a",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/pii-redactor",
+      "subjects": {
+        "surface-pii-redactor": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-90b0d33efde76262": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ebf6d654748941cb51c80dc8162bf3c1785ee3200cf7634d35d3ba7557e60420",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/shopping-benchmarks-that-reward-refusal",
+      "subjects": {
+        "a75-057": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-9154813bab4ca737": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-056-benchmark-evidence-review",
+      "subjects": {
+        "a75-056": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-9173418e6fd64ece": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-034-regulated-workflow-evidence-review",
+      "subjects": {
+        "a75-034": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-91ee72676b555049": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-025-fleet-governance-design-review",
+      "subjects": {
+        "a75-025": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-922777803b63f092": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-075-delegation-measurement-review",
+      "subjects": {
+        "a75-075": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-926f59d9786662b2": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-033-clinical-tool-boundary-review",
+      "subjects": {
+        "a75-033": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-92e8c770fa3b9bea": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "8ccee68fcdc8474760abf4599f757850ea5340329d76f123f37e17259ff29ffd",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/taloslegal-caselaw",
+      "subjects": {
+        "surface-taloslegal-caselaw": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-933d19ed1e999aa4": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9feb01c23e9d9f365114eae110aab0344048a65f6b5ae438790274d786dbcbf1",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/structured-website-actions-webmcp",
+      "subjects": {
+        "a75-049": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-9344000b894591c5": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-062-local-agent-containment-review",
+      "subjects": {
+        "a75-062": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-937047ec12db6f82": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "434b5932bfccd966fb7806932bbb3bfebbbf7b4e96b1f1f1348866492a749aee",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/adversarial-fuzzer",
+      "subjects": {
+        "surface-adversarial-fuzzer": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-9386b915e2b8a655": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d7e020f247ed3d04ac4a1b499dd2207b4b9eede8bf6530a7edfce22b45be55ec",
+      "retrieved_at": "2027-01-02T10:19:47+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/agent-to-agent-advertising-execution",
+      "subjects": {
+        "a75-067": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-9413a389b0fd50c6": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "fe906dc8fc23d3f129a4ec15330553fc130d07eaa2414b66710ac07e38847a3c",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/deployment-driven-agent-benchmarks",
+      "subjects": {
+        "a75-054": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-9429f0c1e114fbe2": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d6af721294a8a0ed1fb2b5529a73953e60ae177246023d99fd5be066a2d9d236",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/continuous-creative-production-agents",
+      "subjects": {
+        "a75-042": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-95aee1bc23c89c14": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "87cbfe38ad36a1fb4d29b97b1c3b3188e7c5eba8cbb14749ea764898716e6a54",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/bring-your-own-agent-advertising",
+      "subjects": {
+        "a75-068": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-95b0cb1b4c9e4eb3": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "5e9a92dc09921bc986611326e27b02cde09ab2099f7ca1786b64e7c69f0ee7c3",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/hallucination-firewall",
+      "subjects": {
+        "surface-hallucination-firewall": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-966282ed20dd1ba9": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-058-framework-evaluation-review",
+      "subjects": {
+        "a75-058": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-9939423fb60c9710": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "de06da03b28361740474468f60faaf0abcf131e97a61825c23eeb3fde82aff22",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainschema",
+      "subjects": {
+        "surface-cainschema": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-9ae67d8a7b34758f": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain42-proofloop/releases/tag/v0.1.0",
+      "subjects": {
+        "proofloop": {
+          "FIRST_PARTY_SUPPORT": "Separate public open-core v0.1.0 release; hosted equivalence unproven"
+        },
+        "supplement-proofloop-open-core": {
+          "FIRST_PARTY_SUPPORT": "v0.1.0 published release under cainstudio/cain42-proofloop"
+        }
+      }
+    },
+    "ev-9e567125ba551466": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ab22342b099f42b62480faf32204b9e101f639d8d8d5e919ebafb6298a50ad87",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/nexusmind",
+      "subjects": {
+        "surface-nexusmind": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-9ee9611cf9445666": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-044-contract-evidence-review",
+      "subjects": {
+        "a75-044": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-9ef9efe5d1e06b10": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c9e2817f2aeed2da4237069f8cc580465b2f5379a0d28f251a8ffa97cefd7c9a",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/closed-loop-experimental-discovery",
+      "subjects": {
+        "a75-003": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a057471765d2705f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "04960a989697a2334e8fba442057b3f2748b25a036157da227c1e22822bdd7df",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/taloslogic-proof",
+      "subjects": {
+        "surface-taloslogic-proof": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a18737a0b7fd1483": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "41e0e8061689056a9621c09c81c316a63368d4284cf98e556a1cd9536794b61c",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/evidence-grounded-threat-investigation",
+      "subjects": {
+        "a75-036": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a1d9b81058f150d1": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ccced8a601b7efcecd4f493fc4cceb90e2d989c5aba63283168f2169d77e8ccb",
+      "retrieved_at": "2027-01-02T10:20:03+00:00",
+      "source_url": "https://mcpgate.online/service/visual-ide",
+      "subjects": {
+        "surface-visual-ide": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a35618905ccdb17e": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-071-proactive-agent-lease-review",
+      "subjects": {
+        "a75-071": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-a41c3d2562d1e8e8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "52d8238665e15b84ed6af9d95bf11a46b235fa99bee8dab4bb604cb8b2c0eb60",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainbudget",
+      "subjects": {
+        "surface-cainbudget": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a4be48a86cd698de": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "aa0d8c61e92e11ea0868f66ddbde098dc914d1850721c108bbe5e7da081b0554",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/os-enforced-agent-containment",
+      "subjects": {
+        "a75-020": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a4e474e29d6afec2": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0a2bebc9e0b1159b775c396652eabf0d28c242993b3e6fa3bde553708b45b02c",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/talosdata-quality",
+      "subjects": {
+        "surface-talosdata-quality": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a74b8e43ada65416": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9cc4db8b1cdd011d82859ac89a4d882a6d9e57f72ffbb318781fb64f6b44073b",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/latent-inspector",
+      "subjects": {
+        "surface-latent-inspector": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a8de22fcf673866d": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d1a64f3d6e9f2e5a09dca742bd514e9fe35cb386ba21916aba5a2646b61f145b",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/composable-web-research-toolchains",
+      "subjects": {
+        "a75-060": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-a96baebd15d05669": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "15c3a33e129138d101b59f46d8a9232b8c3791b503ba77f860c2efd66331ba46",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/content-provenance",
+      "subjects": {
+        "surface-content-provenance": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-aa24d303d90902db": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "58a0b1e5c2332497d62758978bab338ef1579a004b5a8d5a0d4f5b1ab13f5736",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/ten-thousand-concurrent-agents",
+      "subjects": {
+        "a75-025": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ab397a00405c612c": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "98753b050b8f083b4b04bcb299f31aa8e8f3d38ba7eae6dd640d0ddf2ccc24e2",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/model-compressor",
+      "subjects": {
+        "surface-model-compressor": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ad3b24c838c91b6f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "e91c687ce7b7086d4deacb961bc4f6afa4bf55de69aa2e108dee411fc3891a25",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/knowledge-graph",
+      "subjects": {
+        "surface-knowledge-graph": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ada0852a10759903": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0d781da1680f4b11ecbc161b0439a6d3b0604ca68c6c9a54d85d084e7b0973b0",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/caindrift",
+      "subjects": {
+        "surface-caindrift": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ade0d6227237eec4": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-aether33-memory",
+      "subjects": {
+        "store-aether33": {
+          "FIRST_PARTY_SUPPORT": "Related public repository metadata; not proof of deployment or delivery"
+        }
+      }
+    },
+    "ev-b14afc2cd82f5419": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-019-runtime-containment-audit",
+      "subjects": {
+        "a75-019": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-b24838c740cde167": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "2459699caaeb7005131b39f5e8fd03dc8b447df1def90b9fc48105ce7cdfb728",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainloan",
+      "subjects": {
+        "surface-cainloan": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-b26ea589b1c474bd": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c747ffffa3bd801f752923d7740a5a86399594582a110b71727cb7d22922fd44",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainwitness",
+      "subjects": {
+        "surface-cainwitness": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-b349537ec5b04fbf": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "cf41b32527c567c25b855ecdc576b132b9ac082d291ce1d1d89d135c6dcbf0a4",
+      "retrieved_at": "2027-01-02T10:19:59+00:00",
+      "source_url": "https://mcpgate.online/service/taloscode-migrate",
+      "subjects": {
+        "surface-taloscode-migrate": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-b47b61300d11407a": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "5f4a0a77e8a7e41c644d44aca6198d94c64a70a47bd42342b2e2819d4c5f171f",
+      "retrieved_at": "2027-01-02T10:19:47+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/agent-skills-portable-standard",
+      "subjects": {
+        "a75-017": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-b597b060d23b836e": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-037-enterprise-execution-governance",
+      "subjects": {
+        "a75-037": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-b61c6960ae40a46c": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-003-discovery-loop-evidence-review",
+      "subjects": {
+        "a75-003": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-b90888f37ba452ad": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-063-chat-approval-review",
+      "subjects": {
+        "a75-063": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-b94d41a928833b5c": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-agentic-75/blob/0206ae42e9f9e0a960453418467361685aa56d28/PRODUCT_REPOS.json",
+      "subjects": {
+        "a75-001": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-001; linked repository anonymous HEAD 200"
+        },
+        "a75-002": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-002; linked repository anonymous HEAD 200"
+        },
+        "a75-003": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-003; linked repository anonymous HEAD 200"
+        },
+        "a75-004": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-004; linked repository anonymous HEAD 200"
+        },
+        "a75-005": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-005; linked repository anonymous HEAD 200"
+        },
+        "a75-006": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-006; linked repository anonymous HEAD 200"
+        },
+        "a75-007": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-007; linked repository anonymous HEAD 200"
+        },
+        "a75-008": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-008; linked repository anonymous HEAD 200"
+        },
+        "a75-009": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-009; linked repository anonymous HEAD 200"
+        },
+        "a75-010": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-010; linked repository anonymous HEAD 200"
+        },
+        "a75-011": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-011; linked repository anonymous HEAD 200"
+        },
+        "a75-012": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-012; linked repository anonymous HEAD 200"
+        },
+        "a75-013": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-013; linked repository anonymous HEAD 200"
+        },
+        "a75-014": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-014; linked repository anonymous HEAD 200"
+        },
+        "a75-015": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-015; linked repository anonymous HEAD 200"
+        },
+        "a75-016": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-016; linked repository anonymous HEAD 200"
+        },
+        "a75-017": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-017; linked repository anonymous HEAD 200"
+        },
+        "a75-018": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-018; linked repository anonymous HEAD 200"
+        },
+        "a75-019": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-019; linked repository anonymous HEAD 200"
+        },
+        "a75-020": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-020; linked repository anonymous HEAD 200"
+        },
+        "a75-021": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-021; linked repository anonymous HEAD 200"
+        },
+        "a75-022": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-022; linked repository anonymous HEAD 200"
+        },
+        "a75-023": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-023; linked repository anonymous HEAD 200"
+        },
+        "a75-024": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-024; linked repository anonymous HEAD 200"
+        },
+        "a75-025": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-025; linked repository anonymous HEAD 200"
+        },
+        "a75-026": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-026; linked repository anonymous HEAD 200"
+        },
+        "a75-027": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-027; linked repository anonymous HEAD 200"
+        },
+        "a75-028": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-028; linked repository anonymous HEAD 200"
+        },
+        "a75-029": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-029; linked repository anonymous HEAD 200"
+        },
+        "a75-030": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-030; linked repository anonymous HEAD 200"
+        },
+        "a75-031": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-031; linked repository anonymous HEAD 200"
+        },
+        "a75-032": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-032; linked repository anonymous HEAD 200"
+        },
+        "a75-033": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-033; linked repository anonymous HEAD 200"
+        },
+        "a75-034": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-034; linked repository anonymous HEAD 200"
+        },
+        "a75-035": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-035; linked repository anonymous HEAD 200"
+        },
+        "a75-036": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-036; linked repository anonymous HEAD 200"
+        },
+        "a75-037": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-037; linked repository anonymous HEAD 200"
+        },
+        "a75-038": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-038; linked repository anonymous HEAD 200"
+        },
+        "a75-039": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-039; linked repository anonymous HEAD 200"
+        },
+        "a75-040": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-040; linked repository anonymous HEAD 200"
+        },
+        "a75-041": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-041; linked repository anonymous HEAD 200"
+        },
+        "a75-042": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-042; linked repository anonymous HEAD 200"
+        },
+        "a75-043": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-043; linked repository anonymous HEAD 200"
+        },
+        "a75-044": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-044; linked repository anonymous HEAD 200"
+        },
+        "a75-045": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-045; linked repository anonymous HEAD 200"
+        },
+        "a75-046": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-046; linked repository anonymous HEAD 200"
+        },
+        "a75-047": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-047; linked repository anonymous HEAD 200"
+        },
+        "a75-048": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-048; linked repository anonymous HEAD 200"
+        },
+        "a75-049": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-049; linked repository anonymous HEAD 200"
+        },
+        "a75-050": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-050; linked repository anonymous HEAD 200"
+        },
+        "a75-051": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-051; linked repository anonymous HEAD 200"
+        },
+        "a75-052": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-052; linked repository anonymous HEAD 200"
+        },
+        "a75-053": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-053; linked repository anonymous HEAD 200"
+        },
+        "a75-054": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-054; linked repository anonymous HEAD 200"
+        },
+        "a75-055": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-055; linked repository anonymous HEAD 200"
+        },
+        "a75-056": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-056; linked repository anonymous HEAD 200"
+        },
+        "a75-057": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-057; linked repository anonymous HEAD 200"
+        },
+        "a75-058": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-058; linked repository anonymous HEAD 200"
+        },
+        "a75-059": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-059; linked repository anonymous HEAD 200"
+        },
+        "a75-060": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-060; linked repository anonymous HEAD 200"
+        },
+        "a75-061": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-061; linked repository anonymous HEAD 200"
+        },
+        "a75-062": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-062; linked repository anonymous HEAD 200"
+        },
+        "a75-063": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-063; linked repository anonymous HEAD 200"
+        },
+        "a75-064": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-064; linked repository anonymous HEAD 200"
+        },
+        "a75-065": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-065; linked repository anonymous HEAD 200"
+        },
+        "a75-066": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-066; linked repository anonymous HEAD 200"
+        },
+        "a75-067": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-067; linked repository anonymous HEAD 200"
+        },
+        "a75-068": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-068; linked repository anonymous HEAD 200"
+        },
+        "a75-069": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-069; linked repository anonymous HEAD 200"
+        },
+        "a75-070": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-070; linked repository anonymous HEAD 200"
+        },
+        "a75-071": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-071; linked repository anonymous HEAD 200"
+        },
+        "a75-072": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-072; linked repository anonymous HEAD 200"
+        },
+        "a75-073": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-073; linked repository anonymous HEAD 200"
+        },
+        "a75-074": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-074; linked repository anonymous HEAD 200"
+        },
+        "a75-075": {
+          "FIRST_PARTY_SUPPORT": "sku=CAIN-A75-075; linked repository anonymous HEAD 200"
+        }
+      }
+    },
+    "ev-ba867fdf4aaaf891": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "2a5e9a283afd11e8c178d06e1b4a5ba87f7557bc1e16324367e06dbbdf175f57",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/decision-intelligence",
+      "subjects": {
+        "surface-decision-intelligence": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-bb9e730d498a5df9": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "3922f3ff1bd6b1b4c5ca0d586eeb7addf8cb79a8968bd20b43c2c9c708ebc0e7",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://cainstudio.online/eval",
+      "subjects": {
+        "cain-eval": {
+          "DESCRIPTION_PAGE": "Named public HTML page and heading"
+        }
+      }
+    },
+    "ev-bda21409742317d3": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-060-research-toolchain-review",
+      "subjects": {
+        "a75-060": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-be97d61b5fb9da8c": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "1b6a1770ed8b94acd9b387fca7b1c999e4a5840ce6da26c8cf4774e58842513d",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/taloscrypt-vault",
+      "subjects": {
+        "surface-taloscrypt-vault": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-beb51d1c69cb9c06": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "b7e03243c163e38439ddc0be4f5e549e02e0f27c7851ca3b28e9032f68b92b80",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/full-day-autonomous-software-engineering",
+      "subjects": {
+        "a75-001": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-bf33cc2fa1473477": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "7885396d06ab9c4e765e0cb67a44aab6e069e1d46a6f058f71bfbf1523a796ae",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/universal-commerce-protocol",
+      "subjects": {
+        "a75-047": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-bf7de36ba6b35f91": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "eae0262d7a1191abad92e35f0614c769599aa0025ac6ce897f222ddaaed557de",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/attestation",
+      "subjects": {
+        "surface-attestation": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c0d8a0c587894538": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9365eb16f4d386ed1ec15c4f94d0d4d1ba74665d86421ec10e070397e833a2a9",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/echoworkforce",
+      "subjects": {
+        "surface-echoworkforce": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c0f5877287105b60": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "343bbe00dcbbee51895cec6c602953be65c0cfd9173723cf7a0fd54f20aca895",
+      "retrieved_at": "2027-01-02T10:19:47+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/agentic-construction-scheduling",
+      "subjects": {
+        "a75-043": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c22f0a3a8b34992b": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "b363f61c45d197ee003b9e0d0d821b42a698dc3440969debbb3a07075ba71755",
+      "retrieved_at": "2027-01-02T10:19:58+00:00",
+      "source_url": "https://mcpgate.online/service/swarm-orchestrator",
+      "subjects": {
+        "surface-swarm-orchestrator": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c2af8b18c47af7c5": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-061-domain-model-authority-review",
+      "subjects": {
+        "a75-061": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-c359e078021b3500": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "ea316f349458d6aedb02fd51f91c7abc4c609e4e0d31709726d83a762dda2018",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/open-world-multi-agent-mathematics",
+      "subjects": {
+        "a75-005": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c4556f223d195063": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "eeac11852a7900b8e64734e6ab3e97f6479e2fc4b2ee3f7c093cfdb465d8f975",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/voice-agents-reasoning-while-listening",
+      "subjects": {
+        "a75-035": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c534c70f987b9ea7": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-038-parallel-agent-run-review",
+      "subjects": {
+        "a75-038": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-c5709d973b009ddc": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-047-commerce-protocol-authority-review",
+      "subjects": {
+        "a75-047": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-c624bc139e906b7f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "307931146b5947102c8ec98e6a795e13095a4a114d82526a6d2e371d8af859a1",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/bounded-agent-identities-and-wallets",
+      "subjects": {
+        "a75-022": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c631c5ba081c42ef": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "8ad3dcbd42f6057c986aca21f4f9d9d7f3b8a46201a9959311dee79243f2f1ee",
+      "retrieved_at": "2027-01-02T10:20:00+00:00",
+      "source_url": "https://mcpgate.online/service/taloscrypt-mesh",
+      "subjects": {
+        "surface-taloscrypt-mesh": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c9ac442458dcbc3f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0e93603d8639f226503e2a0b52ee70c6d2dab9e696da6bc63a691a9c0efdc858",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/know-your-agent-identity-intelligence",
+      "subjects": {
+        "a75-051": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-c9b8371734864013": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-045-approval-gated-remediation-review",
+      "subjects": {
+        "a75-045": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-c9d167122514a569": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "0b0f66f6068cf516a9503d77be199cbae0d65af1f7bca66503a372703e9387c5",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/faster-models-for-subagents",
+      "subjects": {
+        "a75-039": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ca5da55ebf3f27ca": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "eb5fa3c7fb1eaa76193b4c0a18ae07024d0ad960cb405d2888a2d7f87356d9a4",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/derivation-copilot",
+      "subjects": {
+        "surface-derivation-copilot": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-cb1f3b096ad39ac8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "20e93e09479903319939d1497d703627934a4f785bd008028d6ca4652686bb23",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/context-health",
+      "subjects": {
+        "surface-context-health": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-cba6ee966dc5ba95": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "e262bf8d6c22359e83f1982e76d94d48563c46819d0ea32ce11780f59afa92b4",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/multistep-creative-agents",
+      "subjects": {
+        "a75-041": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ccd9065cadf1331c": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-054-deployment-trace-evaluation",
+      "subjects": {
+        "a75-054": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-cd288a7d02050c3d": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "5f639e41a2638da98ff359c013be1dfb4f27075e2fba2fbdae6a32fb839fadaf",
+      "retrieved_at": "2027-01-02T10:19:59+00:00",
+      "source_url": "https://mcpgate.online/service/taloscode-review",
+      "subjects": {
+        "surface-taloscode-review": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-cd7dead214ab4464": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-005-research-provenance-review",
+      "subjects": {
+        "a75-005": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-cfc71a955d0d1b10": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-040-creative-tool-boundary-review",
+      "subjects": {
+        "a75-040": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-d093f1a25b6947c8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "7fedba7306d89d687ad8965009011fde4e0df9f9c79c64c7be7cda5e0f5352f9",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/retailer-controlled-agents-in-search",
+      "subjects": {
+        "a75-070": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d094d9e3bce41479": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "baa252839aa5924c6ed466007dafd21febe390a09fc8f48e86e52573174715d6",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/feedback-engine",
+      "subjects": {
+        "surface-feedback-engine": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d136a425fda5001c": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "a3d4e33e313172b6416ad1948c7b7fa01e1f852dd429ff6ec51d6e629b416761",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/service/actionproof",
+      "subjects": {
+        "surface-actionproof": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d29cd91913545e42": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "252050f3932526cee5e6b0cac2d85fbe6d8790842e9f390589a8232ddb809f40",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosdev-archdiff",
+      "subjects": {
+        "surface-talosdev-archdiff": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d2d810addb96deb4": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-066-browser-errand-review",
+      "subjects": {
+        "a75-066": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-d3167268bf427287": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9cef76a36f2feb196dcb1071ecaec09864a4e904ef82ad12eb64fbb0506357c2",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/retained-reasoning-context-compaction",
+      "subjects": {
+        "a75-015": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d405e450f1b4e232": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain42-proofloop/blob/3dee60963b30d61199fea3f2ab0249a883daeaa3/pyproject.toml",
+      "subjects": {
+        "supplement-proofloop-open-core": {
+          "FIRST_PARTY_SUPPORT": "Package name cain42-proofloop, version 0.1.0 and explicit Open Core scope"
+        }
+      }
+    },
+    "ev-d466b572cbfba3a4": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "7b8359d5ed7f70d7b004809e3713048766c6e68764fdf57cf0ae4898dfac8e39",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/creative-project-editing-through-mcp",
+      "subjects": {
+        "a75-040": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d64388174709ef5f": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "6f96340ac285b666893c3fe4b70b45bc605402d452a72f5b1b13d8c37f6a4ec5",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/business-ontologies-for-regulated-agents",
+      "subjects": {
+        "a75-046": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d92861d4f89a8346": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "fbabe8b7e028327d12c094618b8ea53be66f7e93bc25149873f98b1314152a95",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/rag-verifier",
+      "subjects": {
+        "surface-rag-verifier": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-d93f179cf05bcf78": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "78f301dabe860dc1c141d890a8976f5c5f7b98bc49c80c152cd2a62cedc2be58",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/digital-twins-for-physical-actions",
+      "subjects": {
+        "a75-007": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-db3ce5015f3a3ec8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "application/octet-stream",
+      "response_sha256": "413c7d8981c7557532a58d03cd65b41cc8624885183dea3b3e43f1634482e3bd",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://cainstudio.online/docs",
+      "subjects": {
+        "cain-studio": {
+          "DESCRIBED_CAPABILITY": "Developer documentation: three-site roles"
+        },
+        "mcp-gate": {
+          "DESCRIBED_CAPABILITY": "Developer documentation: three-site roles"
+        }
+      }
+    },
+    "ev-db81446f3319c703": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/clawx",
+      "subjects": {
+        "clawx": {
+          "FIRST_PARTY_SUPPORT": "Public repository identity"
+        }
+      }
+    },
+    "ev-dbce5e52742c7e34": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-016-memory-consolidation-review",
+      "subjects": {
+        "a75-016": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-dcbdf30cf3b92136": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "9dcee65ef8da73ca3a20e28b400de7b81d1e391f9d05571a3ec84914424674d1",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/observational-evidence-of-task-delegation",
+      "subjects": {
+        "a75-075": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-dcc35fd2f5dd8fca": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "4b382f58cd7889ae4aa24aa7d7baae5e17930fe5b57e3dab0ef99381110d786b",
+      "retrieved_at": "2027-01-02T10:19:48+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/coding-agents-in-xcode",
+      "subjects": {
+        "a75-024": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-dce4b31437087706": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "db6fd16698dd85f35e14859eadbdc5754a14284f6209573603b92bfba79569d9",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/failure-driven-agent-improvement",
+      "subjects": {
+        "a75-010": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ddf7d23a307d5a86": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "2ac0f17a5152b469e4455960d27fbcfa4990cedbc91b89fe2337a39c2412dfc0",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosguard-intel",
+      "subjects": {
+        "surface-talosguard-intel": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-df002c6180a54824": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "6461fbc8273be6b175d036144a1af1cf056aa21246407016fa149fc1a6dda5f2",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/memory-integrity",
+      "subjects": {
+        "surface-memory-integrity": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e0cd68603cabfcd9": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c653150d3eb15ef9d1bc8dfda2bceb957ab0684fb8eaf33600774056d1f145dd",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://cainstudio.online/context",
+      "subjects": {
+        "cain-context": {
+          "DESCRIPTION_PAGE": "Named public HTML page and heading"
+        }
+      }
+    },
+    "ev-e0d7dac58de33291": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "14271b5ec81c71ddec10ad35dd78a437e1cb032be1997a1fb9597f18cffa7d97",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosguard-logiq",
+      "subjects": {
+        "surface-talosguard-logiq": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e0eb2516d9610fa5": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "4f5705260588ef1d73b20a4f2668a13d7dc0f15b2909c714e9b9feb1f60dd202",
+      "retrieved_at": "2027-01-02T10:20:01+00:00",
+      "source_url": "https://mcpgate.online/service/talosfin-statarb",
+      "subjects": {
+        "surface-talosfin-statarb": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e202a0e41fb1457d": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "4c546de644c3457970c6ae4835288ad0a1b09bc6bf57ff5f73aa5758fbe9d795",
+      "retrieved_at": "2027-01-02T10:19:59+00:00",
+      "source_url": "https://mcpgate.online/service/talos-verify",
+      "subjects": {
+        "surface-talos-verify": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e22cb28a7e3321f7": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-030-business-system-connector-review",
+      "subjects": {
+        "a75-030": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-e2504b83ff1d1f0a": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "35c7b5bfa8a4137d8007a02a972cd329cdb0f2a29408666e682cecef9bd0d947",
+      "retrieved_at": "2027-01-02T10:19:47+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/always-on-workplace-teammates",
+      "subjects": {
+        "a75-027": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e3858ed0890dde77": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-059-browser-agent-control-review",
+      "subjects": {
+        "a75-059": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-e3f390c33d17cf5d": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-009-autonomous-r-d-change-review",
+      "subjects": {
+        "a75-009": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-e4540e20b3cdd4c5": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c1ef3f6d0ed0a5f553022c2781a0de2f18f39627da690a0ce5e66aef2fc005c6",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://mcpgate.online/",
+      "subjects": {
+        "mcp-gate": {
+          "PLATFORM_IDENTITY": "HTML title and public site identity"
+        }
+      }
+    },
+    "ev-e50afb4f3288c646": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "60ed08b05be4b73cb89116cdf6719a13fc7fe1b2f16e727af3cb7d421f5b3c60",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/training-sandbox",
+      "subjects": {
+        "surface-training-sandbox": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e5581dd669ed099a": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-068-third-party-agent-review",
+      "subjects": {
+        "a75-068": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-e657fc2531bebb4b": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-006-swarm-delegation-audit",
+      "subjects": {
+        "a75-006": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-e68f5a7925ccb757": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "2524ac844f7f49de903866d3c7bbd057165014c4a1d248ba3c773d41bcb0d2f1",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/enterprise-agent-execution-with-governance",
+      "subjects": {
+        "a75-037": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e7b719f5fff49555": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "de948def479bb0c0336c7d76653fb30094e777f98d177c46382b68ab8e4650e5",
+      "retrieved_at": "2027-01-02T10:19:49+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/enterprise-agent-inventory-and-cost",
+      "subjects": {
+        "a75-064": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e7da4b3bae36e796": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "8d901faa55a092686655214ddc3d267dda6a7a3742c4ab993e45ab8da5933f50",
+      "retrieved_at": "2027-01-02T10:19:55+00:00",
+      "source_url": "https://mcpgate.online/service/causal-network",
+      "subjects": {
+        "surface-causal-network": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e7e648adf3f1dfc8": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "87c3895df2276524b84c683c7764a3a1502304798e3fe7e7f78e82f04fd7254d",
+      "retrieved_at": "2027-01-02T10:19:57+00:00",
+      "source_url": "https://mcpgate.online/service/metacognitive-enhancer",
+      "subjects": {
+        "surface-metacognitive-enhancer": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e846ac56f05232ac": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "7fa83eee87f3107e7c9c801fb79cb095dca3eb735a5f938b463a6bdf66089af9",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/topological-data-analysis",
+      "subjects": {
+        "surface-topological-data-analysis": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-e84e044e2caa8d18": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "a6e7ed10c6406ac021ecfa26ca015414bd6d0ab347c815fed04d10a40c6908f9",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://cainstudio.online/academy.html",
+      "subjects": {
+        "cain-academy": {
+          "DESCRIPTION_PAGE": "Named public HTML page and heading"
+        }
+      }
+    },
+    "ev-ea8512abd820ad72": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "204eb07f469205aa8e1a09629bcd30ac579e6b1804db3ec03943a81d4897d3b2",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/pathology-agents-as-mcp-tools",
+      "subjects": {
+        "a75-033": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ea99f60b205ed79d": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-051-agent-identity-review",
+      "subjects": {
+        "a75-051": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-eb69ac5fa90e9a14": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain42-mcc",
+      "subjects": {
+        "2027-c42-2027-02": {
+          "FIRST_PARTY_SUPPORT": "Related public repository metadata; not proof of deployment or delivery"
+        }
+      }
+    },
+    "ev-ec81207ae10e6dda": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cainstudio",
+      "subjects": {
+        "cain-studio": {
+          "FIRST_PARTY_SUPPORT": "Public repository identity"
+        }
+      }
+    },
+    "ev-ed4220a015b8b17c": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-039-fast-path-authority-review",
+      "subjects": {
+        "a75-039": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-ede7151fd9bc9cfa": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "application/json",
+      "response_sha256": "8d7738be8171b698a4524cca2d2ea57dd4cea895554d271c5e68d362320d9d6a",
+      "retrieved_at": "2027-01-02T10:19:52+00:00",
+      "source_url": "https://mcpgate.online/sellable.json",
+      "subjects": {
+        "a75-001": {
+          "PUBLIC_LISTING": "products.rows[id=a75-001]"
+        },
+        "a75-002": {
+          "PUBLIC_LISTING": "products.rows[id=a75-002]"
+        },
+        "a75-003": {
+          "PUBLIC_LISTING": "products.rows[id=a75-003]"
+        },
+        "a75-004": {
+          "PUBLIC_LISTING": "products.rows[id=a75-004]"
+        },
+        "a75-005": {
+          "PUBLIC_LISTING": "products.rows[id=a75-005]"
+        },
+        "a75-006": {
+          "PUBLIC_LISTING": "products.rows[id=a75-006]"
+        },
+        "a75-007": {
+          "PUBLIC_LISTING": "products.rows[id=a75-007]"
+        },
+        "a75-008": {
+          "PUBLIC_LISTING": "products.rows[id=a75-008]"
+        },
+        "a75-009": {
+          "PUBLIC_LISTING": "products.rows[id=a75-009]"
+        },
+        "a75-010": {
+          "PUBLIC_LISTING": "products.rows[id=a75-010]"
+        },
+        "a75-011": {
+          "PUBLIC_LISTING": "products.rows[id=a75-011]"
+        },
+        "a75-012": {
+          "PUBLIC_LISTING": "products.rows[id=a75-012]"
+        },
+        "a75-013": {
+          "PUBLIC_LISTING": "products.rows[id=a75-013]"
+        },
+        "a75-014": {
+          "PUBLIC_LISTING": "products.rows[id=a75-014]"
+        },
+        "a75-015": {
+          "PUBLIC_LISTING": "products.rows[id=a75-015]"
+        },
+        "a75-016": {
+          "PUBLIC_LISTING": "products.rows[id=a75-016]"
+        },
+        "a75-017": {
+          "PUBLIC_LISTING": "products.rows[id=a75-017]"
+        },
+        "a75-018": {
+          "PUBLIC_LISTING": "products.rows[id=a75-018]"
+        },
+        "a75-019": {
+          "PUBLIC_LISTING": "products.rows[id=a75-019]"
+        },
+        "a75-020": {
+          "PUBLIC_LISTING": "products.rows[id=a75-020]"
+        },
+        "a75-021": {
+          "PUBLIC_LISTING": "products.rows[id=a75-021]"
+        },
+        "a75-022": {
+          "PUBLIC_LISTING": "products.rows[id=a75-022]"
+        },
+        "a75-023": {
+          "PUBLIC_LISTING": "products.rows[id=a75-023]"
+        },
+        "a75-024": {
+          "PUBLIC_LISTING": "products.rows[id=a75-024]"
+        },
+        "a75-025": {
+          "PUBLIC_LISTING": "products.rows[id=a75-025]"
+        },
+        "a75-026": {
+          "PUBLIC_LISTING": "products.rows[id=a75-026]"
+        },
+        "a75-027": {
+          "PUBLIC_LISTING": "products.rows[id=a75-027]"
+        },
+        "a75-028": {
+          "PUBLIC_LISTING": "products.rows[id=a75-028]"
+        },
+        "a75-029": {
+          "PUBLIC_LISTING": "products.rows[id=a75-029]"
+        },
+        "a75-030": {
+          "PUBLIC_LISTING": "products.rows[id=a75-030]"
+        },
+        "a75-031": {
+          "PUBLIC_LISTING": "products.rows[id=a75-031]"
+        },
+        "a75-032": {
+          "PUBLIC_LISTING": "products.rows[id=a75-032]"
+        },
+        "a75-033": {
+          "PUBLIC_LISTING": "products.rows[id=a75-033]"
+        },
+        "a75-034": {
+          "PUBLIC_LISTING": "products.rows[id=a75-034]"
+        },
+        "a75-035": {
+          "PUBLIC_LISTING": "products.rows[id=a75-035]"
+        },
+        "a75-036": {
+          "PUBLIC_LISTING": "products.rows[id=a75-036]"
+        },
+        "a75-037": {
+          "PUBLIC_LISTING": "products.rows[id=a75-037]"
+        },
+        "a75-038": {
+          "PUBLIC_LISTING": "products.rows[id=a75-038]"
+        },
+        "a75-039": {
+          "PUBLIC_LISTING": "products.rows[id=a75-039]"
+        },
+        "a75-040": {
+          "PUBLIC_LISTING": "products.rows[id=a75-040]"
+        },
+        "a75-041": {
+          "PUBLIC_LISTING": "products.rows[id=a75-041]"
+        },
+        "a75-042": {
+          "PUBLIC_LISTING": "products.rows[id=a75-042]"
+        },
+        "a75-043": {
+          "PUBLIC_LISTING": "products.rows[id=a75-043]"
+        },
+        "a75-044": {
+          "PUBLIC_LISTING": "products.rows[id=a75-044]"
+        },
+        "a75-045": {
+          "PUBLIC_LISTING": "products.rows[id=a75-045]"
+        },
+        "a75-046": {
+          "PUBLIC_LISTING": "products.rows[id=a75-046]"
+        },
+        "a75-047": {
+          "PUBLIC_LISTING": "products.rows[id=a75-047]"
+        },
+        "a75-048": {
+          "PUBLIC_LISTING": "products.rows[id=a75-048]"
+        },
+        "a75-049": {
+          "PUBLIC_LISTING": "products.rows[id=a75-049]"
+        },
+        "a75-050": {
+          "PUBLIC_LISTING": "products.rows[id=a75-050]"
+        },
+        "a75-051": {
+          "PUBLIC_LISTING": "products.rows[id=a75-051]"
+        },
+        "a75-052": {
+          "PUBLIC_LISTING": "products.rows[id=a75-052]"
+        },
+        "a75-053": {
+          "PUBLIC_LISTING": "products.rows[id=a75-053]"
+        },
+        "a75-054": {
+          "PUBLIC_LISTING": "products.rows[id=a75-054]"
+        },
+        "a75-055": {
+          "PUBLIC_LISTING": "products.rows[id=a75-055]"
+        },
+        "a75-056": {
+          "PUBLIC_LISTING": "products.rows[id=a75-056]"
+        },
+        "a75-057": {
+          "PUBLIC_LISTING": "products.rows[id=a75-057]"
+        },
+        "a75-058": {
+          "PUBLIC_LISTING": "products.rows[id=a75-058]"
+        },
+        "a75-059": {
+          "PUBLIC_LISTING": "products.rows[id=a75-059]"
+        },
+        "a75-060": {
+          "PUBLIC_LISTING": "products.rows[id=a75-060]"
+        },
+        "a75-061": {
+          "PUBLIC_LISTING": "products.rows[id=a75-061]"
+        },
+        "a75-062": {
+          "PUBLIC_LISTING": "products.rows[id=a75-062]"
+        },
+        "a75-063": {
+          "PUBLIC_LISTING": "products.rows[id=a75-063]"
+        },
+        "a75-064": {
+          "PUBLIC_LISTING": "products.rows[id=a75-064]"
+        },
+        "a75-065": {
+          "PUBLIC_LISTING": "products.rows[id=a75-065]"
+        },
+        "a75-066": {
+          "PUBLIC_LISTING": "products.rows[id=a75-066]"
+        },
+        "a75-067": {
+          "PUBLIC_LISTING": "products.rows[id=a75-067]"
+        },
+        "a75-068": {
+          "PUBLIC_LISTING": "products.rows[id=a75-068]"
+        },
+        "a75-069": {
+          "PUBLIC_LISTING": "products.rows[id=a75-069]"
+        },
+        "a75-070": {
+          "PUBLIC_LISTING": "products.rows[id=a75-070]"
+        },
+        "a75-071": {
+          "PUBLIC_LISTING": "products.rows[id=a75-071]"
+        },
+        "a75-072": {
+          "PUBLIC_LISTING": "products.rows[id=a75-072]"
+        },
+        "a75-073": {
+          "PUBLIC_LISTING": "products.rows[id=a75-073]"
+        },
+        "a75-074": {
+          "PUBLIC_LISTING": "products.rows[id=a75-074]"
+        },
+        "a75-075": {
+          "PUBLIC_LISTING": "products.rows[id=a75-075]"
+        },
+        "mcp-gate": {
+          "PUBLIC_LISTING": "services.rows listing"
+        },
+        "proofloop": {
+          "PUBLIC_LISTING": "Top-level proofloop listing with buy and amount fields"
+        },
+        "store-aether33": {
+          "PUBLIC_LISTING": "products.rows[id=aether33]"
+        },
+        "store-agent-ci": {
+          "PUBLIC_LISTING": "products.rows[id=agent-ci]"
+        },
+        "store-agent-identity": {
+          "PUBLIC_LISTING": "products.rows[id=agent-identity]"
+        },
+        "store-argus": {
+          "PUBLIC_LISTING": "products.rows[id=argus]"
+        },
+        "store-black-box": {
+          "PUBLIC_LISTING": "products.rows[id=black-box]"
+        },
+        "store-codeguard": {
+          "PUBLIC_LISTING": "products.rows[id=codeguard]"
+        },
+        "store-evidence-pack": {
+          "PUBLIC_LISTING": "products.rows[id=evidence-pack]"
+        },
+        "store-fabrication-audit": {
+          "PUBLIC_LISTING": "products.rows[id=fabrication-audit]"
+        },
+        "store-fix-prove": {
+          "PUBLIC_LISTING": "products.rows[id=fix-prove]"
+        },
+        "store-fleet-passport": {
+          "PUBLIC_LISTING": "products.rows[id=fleet-passport]"
+        },
+        "store-guarded-metering": {
+          "PUBLIC_LISTING": "products.rows[id=guarded-metering]"
+        },
+        "store-insurability-brief": {
+          "PUBLIC_LISTING": "products.rows[id=insurability-brief]"
+        },
+        "store-keystone-ci": {
+          "PUBLIC_LISTING": "products.rows[id=keystone-ci]"
+        },
+        "store-longrun-attestation": {
+          "PUBLIC_LISTING": "products.rows[id=longrun-attestation]"
+        },
+        "store-mcp-security-review": {
+          "PUBLIC_LISTING": "products.rows[id=mcp-security-review]"
+        },
+        "store-mcpgate-appliance": {
+          "PUBLIC_LISTING": "products.rows[id=mcpgate-appliance]"
+        },
+        "store-memguard": {
+          "PUBLIC_LISTING": "products.rows[id=memguard]"
+        },
+        "store-nullius": {
+          "PUBLIC_LISTING": "products.rows[id=nullius]"
+        },
+        "store-policy-redteam": {
+          "PUBLIC_LISTING": "products.rows[id=policy-redteam]"
+        },
+        "store-quorum-qaas": {
+          "PUBLIC_LISTING": "products.rows[id=quorum-qaas]"
+        },
+        "store-trust-desk": {
+          "PUBLIC_LISTING": "products.rows[id=trust-desk]"
+        },
+        "store-vericoding": {
+          "PUBLIC_LISTING": "products.rows[id=vericoding]"
+        },
+        "store-wallet-mandates": {
+          "PUBLIC_LISTING": "products.rows[id=wallet-mandates]"
+        },
+        "store-workforce-aos": {
+          "PUBLIC_LISTING": "products.rows[id=workforce-aos]"
+        },
+        "surface-a2a-guard": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=a2a-guard]: live and sell_ready labels"
+        },
+        "surface-action-firewall": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=action-firewall]: live and sell_ready labels"
+        },
+        "surface-actionproof": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=actionproof]: live and sell_ready labels"
+        },
+        "surface-adversarial-fuzzer": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=adversarial-fuzzer]: live and sell_ready labels"
+        },
+        "surface-agent-debugger": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=agent-debugger]: live and sell_ready labels"
+        },
+        "surface-agent-id": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=agent-id]: live and sell_ready labels"
+        },
+        "surface-agent-marketplace": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=agent-marketplace]: live and sell_ready labels"
+        },
+        "surface-arbitrage": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=arbitrage]: live and sell_ready labels"
+        },
+        "surface-attestation": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=attestation]: live and sell_ready labels"
+        },
+        "surface-autonomous-task-engine": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=autonomous-task-engine]: live and sell_ready labels"
+        },
+        "surface-bias-detector": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=bias-detector]: live and sell_ready labels"
+        },
+        "surface-blizzard-governance": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=blizzard-governance]: live and sell_ready labels"
+        },
+        "surface-cainaccounts": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainaccounts]: live and sell_ready labels"
+        },
+        "surface-cainbench": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainbench]: live and sell_ready labels"
+        },
+        "surface-cainbudget": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainbudget]: live and sell_ready labels"
+        },
+        "surface-caindrift": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=caindrift]: live and sell_ready labels"
+        },
+        "surface-caingovern": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=caingovern]: live and sell_ready labels"
+        },
+        "surface-caingrid": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=caingrid]: live and sell_ready labels"
+        },
+        "surface-cainloan": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainloan]: live and sell_ready labels"
+        },
+        "surface-cainpay": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainpay]: live and sell_ready labels"
+        },
+        "surface-cainroute": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainroute]: live and sell_ready labels"
+        },
+        "surface-cainschema": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainschema]: live and sell_ready labels"
+        },
+        "surface-cainwitness": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=cainwitness]: live and sell_ready labels"
+        },
+        "surface-causal-intelligence": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=causal-intelligence]: live and sell_ready labels"
+        },
+        "surface-causal-network": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=causal-network]: live and sell_ready labels"
+        },
+        "surface-compliance-engine": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=compliance-engine]: live and sell_ready labels"
+        },
+        "surface-contamination-scanner": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=contamination-scanner]: live and sell_ready labels"
+        },
+        "surface-content-provenance": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=content-provenance]: live and sell_ready labels"
+        },
+        "surface-context-health": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=context-health]: live and sell_ready labels"
+        },
+        "surface-counterfactual-intelligence": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=counterfactual-intelligence]: live and sell_ready labels"
+        },
+        "surface-crucible": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=crucible]: live and sell_ready labels"
+        },
+        "surface-decision-intelligence": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=decision-intelligence]: live and sell_ready labels"
+        },
+        "surface-derivation-copilot": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=derivation-copilot]: live and sell_ready labels"
+        },
+        "surface-echoworkforce": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=echoworkforce]: live and sell_ready labels"
+        },
+        "surface-edge-optimizer": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=edge-optimizer]: live and sell_ready labels"
+        },
+        "surface-experimentation-notebook": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=experimentation-notebook]: live and sell_ready labels"
+        },
+        "surface-feedback-engine": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=feedback-engine]: live and sell_ready labels"
+        },
+        "surface-guardian-scorecard": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=guardian-scorecard]: live and sell_ready labels"
+        },
+        "surface-hallucination-firewall": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=hallucination-firewall]: live and sell_ready labels"
+        },
+        "surface-human-in-loop": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=human-in-loop]: live and sell_ready labels"
+        },
+        "surface-knowledge-graph": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=knowledge-graph]: live and sell_ready labels"
+        },
+        "surface-latent-inspector": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=latent-inspector]: live and sell_ready labels"
+        },
+        "surface-legal-auditor": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=legal-auditor]: live and sell_ready labels"
+        },
+        "surface-lexisguardian": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=lexisguardian]: live and sell_ready labels"
+        },
+        "surface-mcts-engine": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=mcts-engine]: live and sell_ready labels"
+        },
+        "surface-memory-integrity": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=memory-integrity]: live and sell_ready labels"
+        },
+        "surface-memorymesh": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=memorymesh]: live and sell_ready labels"
+        },
+        "surface-metacognitive-enhancer": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=metacognitive-enhancer]: live and sell_ready labels"
+        },
+        "surface-model-compressor": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=model-compressor]: live and sell_ready labels"
+        },
+        "surface-multi-agent-failure-tracer": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=multi-agent-failure-tracer]: live and sell_ready labels"
+        },
+        "surface-nexusmind": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=nexusmind]: live and sell_ready labels"
+        },
+        "surface-observability": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=observability]: live and sell_ready labels"
+        },
+        "surface-omegarouter": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=omegarouter]: live and sell_ready labels"
+        },
+        "surface-pii-redactor": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=pii-redactor]: live and sell_ready labels"
+        },
+        "surface-quorum-i18n": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=quorum-i18n]: live and sell_ready labels"
+        },
+        "surface-quorum-oaas": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=quorum-oaas]: live and sell_ready labels"
+        },
+        "surface-rag-verifier": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=rag-verifier]: live and sell_ready labels"
+        },
+        "surface-secops-patcher": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=secops-patcher]: live and sell_ready labels"
+        },
+        "surface-sentinel": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=sentinel]: live and sell_ready labels"
+        },
+        "surface-shadow-agent-scanner": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=shadow-agent-scanner]: live and sell_ready labels"
+        },
+        "surface-sparselogic-compiler": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=sparselogic-compiler]: live and sell_ready labels"
+        },
+        "surface-spatial-synthesizer": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=spatial-synthesizer]: live and sell_ready labels"
+        },
+        "surface-stcn": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=stcn]: live and sell_ready labels"
+        },
+        "surface-swarm-orchestrator": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=swarm-orchestrator]: live and sell_ready labels"
+        },
+        "surface-synthetic-fine-tuner": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=synthetic-fine-tuner]: live and sell_ready labels"
+        },
+        "surface-talos-coder": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talos-coder]: live and sell_ready labels"
+        },
+        "surface-talos-evolve": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talos-evolve]: live and sell_ready labels"
+        },
+        "surface-talos-rag": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talos-rag]: live and sell_ready labels"
+        },
+        "surface-talos-redteam": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talos-redteam]: live and sell_ready labels"
+        },
+        "surface-talos-shield": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talos-shield]: live and sell_ready labels"
+        },
+        "surface-talos-vectorsearch": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talos-vectorsearch]: live and sell_ready labels"
+        },
+        "surface-talos-verify": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talos-verify]: live and sell_ready labels"
+        },
+        "surface-talosai-quantize": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosai-quantize]: live and sell_ready labels"
+        },
+        "surface-taloscode-migrate": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscode-migrate]: live and sell_ready labels"
+        },
+        "surface-taloscode-review": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscode-review]: live and sell_ready labels"
+        },
+        "surface-taloscode-security": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscode-security]: live and sell_ready labels"
+        },
+        "surface-taloscrypt-audit": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscrypt-audit]: live and sell_ready labels"
+        },
+        "surface-taloscrypt-keymgmt": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscrypt-keymgmt]: live and sell_ready labels"
+        },
+        "surface-taloscrypt-mesh": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscrypt-mesh]: live and sell_ready labels"
+        },
+        "surface-taloscrypt-pqc": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscrypt-pqc]: live and sell_ready labels"
+        },
+        "surface-taloscrypt-store": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscrypt-store]: live and sell_ready labels"
+        },
+        "surface-taloscrypt-vault": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloscrypt-vault]: live and sell_ready labels"
+        },
+        "surface-talosdata-quality": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosdata-quality]: live and sell_ready labels"
+        },
+        "surface-talosdev-archdiff": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosdev-archdiff]: live and sell_ready labels"
+        },
+        "surface-talosdev-refactor": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosdev-refactor]: live and sell_ready labels"
+        },
+        "surface-talosdoc-contract": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosdoc-contract]: live and sell_ready labels"
+        },
+        "surface-talosfin-earningsai": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosfin-earningsai]: live and sell_ready labels"
+        },
+        "surface-talosfin-statarb": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosfin-statarb]: live and sell_ready labels"
+        },
+        "surface-talosguard-intel": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosguard-intel]: live and sell_ready labels"
+        },
+        "surface-talosguard-logiq": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosguard-logiq]: live and sell_ready labels"
+        },
+        "surface-talosguard-siem": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosguard-siem]: live and sell_ready labels"
+        },
+        "surface-taloslegal-caselaw": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloslegal-caselaw]: live and sell_ready labels"
+        },
+        "surface-taloslogic-proof": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=taloslogic-proof]: live and sell_ready labels"
+        },
+        "surface-talosops-governance": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosops-governance]: live and sell_ready labels"
+        },
+        "surface-talosops-selfheal": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=talosops-selfheal]: live and sell_ready labels"
+        },
+        "surface-tee-verifier": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=tee-verifier]: live and sell_ready labels"
+        },
+        "surface-topological-data-analysis": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=topological-data-analysis]: live and sell_ready labels"
+        },
+        "surface-training-sandbox": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=training-sandbox]: live and sell_ready labels"
+        },
+        "surface-trajectorygate": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=trajectorygate]: live and sell_ready labels"
+        },
+        "surface-trust-state-engine": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=trust-state-engine]: live and sell_ready labels"
+        },
+        "surface-vericoding-gate": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=vericoding-gate]: live and sell_ready labels"
+        },
+        "surface-veritasengine": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=veritasengine]: live and sell_ready labels"
+        },
+        "surface-visual-ide": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=visual-ide]: live and sell_ready labels"
+        },
+        "surface-weight-alchemist": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=weight-alchemist]: live and sell_ready labels"
+        },
+        "surface-zkproofvault": {
+          "OPERATOR_ROUTE_CLAIM": "services.rows[service=zkproofvault]: live and sell_ready labels"
+        }
+      }
+    },
+    "ev-eee2f25af9cb410c": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "96fedf4ace9de1f7f42a91c8c6505c8ddad3191b1d711ad242db6daafa40739e",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/local-ai-coding-on-personal-computers",
+      "subjects": {
+        "a75-062": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-ef137b53dfbe572d": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-022-agent-wallet-mandate-review",
+      "subjects": {
+        "a75-022": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-f0287c54c8551fed": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "99b60cfec0b11b8e1b23d7fadb9324499f0770bef70525511c3ebeaab843490b",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/trust-state-engine",
+      "subjects": {
+        "surface-trust-state-engine": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-f27803befbf70c25": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "142d254f680172f448f004f80cd65a08c99751f02653a532cf1e11f45454b7c2",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/guardian-scorecard",
+      "subjects": {
+        "surface-guardian-scorecard": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-f3565fb0de8a5af6": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-053-consumer-agent-authority-review",
+      "subjects": {
+        "a75-053": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-f395df8be682be78": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "d2f3c9340c88e515c342d5537343e1d9bc997d8f318bb154ef5a8c6c05980b1c",
+      "retrieved_at": "2027-01-02T10:20:02+00:00",
+      "source_url": "https://mcpgate.online/service/trajectorygate",
+      "subjects": {
+        "surface-trajectorygate": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-f5a9cf3f7397bfe6": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "c332166ee67c4ab256a156041c2a288d409464c89f3b0287546d32a4503e11db",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/cainroute",
+      "subjects": {
+        "surface-cainroute": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-f5ef9e4e8614e378": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "866f2ab7b7f9b6401db7948d5167af4ac9982004154c81b96a0c57a57066037a",
+      "retrieved_at": "2027-01-02T10:19:50+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/finished-knowledge-work-deliverables",
+      "subjects": {
+        "a75-026": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-f736c6e6957fe169": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "847316d1b0cd05c5c9af676c01d64ca55aaf7f0dfd358ca352595a167e3f481a",
+      "retrieved_at": "2027-01-02T10:19:46+00:00",
+      "source_url": "https://cainstudio.online/",
+      "subjects": {
+        "cain-42": {
+          "RESEARCH_IDENTITY": "HTML title and public site identity"
+        },
+        "cain-studio": {
+          "PLATFORM_IDENTITY": "HTML title and public site identity"
+        }
+      }
+    },
+    "ev-fb708c48b4384e27": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "6142a1d22c228720f4dbd4623706196aa857f8a18420b1a77f0c2accd93af58a",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/reusable-user-defined-workflow-skills",
+      "subjects": {
+        "a75-072": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    },
+    "ev-fcc6410da141d771": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "8bb2a3c5513f7209e1e357e99424ae2cb2dd6934b012e1a34dbfce2147869f09",
+      "retrieved_at": "2027-01-02T10:19:53+00:00",
+      "source_url": "https://mcpgate.online/service/agent-id",
+      "subjects": {
+        "surface-agent-id": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-fdc7f0d21d795899": {
+      "evidence_tier": 2,
+      "evidence_type": "PUBLIC_REPOSITORY_METADATA",
+      "http_status": 200,
+      "retrieved_at": "2027-01-02",
+      "source_url": "https://github.com/cainstudio/cain-42-a75-043-physical-schedule-assurance-review",
+      "subjects": {
+        "a75-043": {
+          "FIRST_PARTY_SUPPORT": "Linked public repository responded to anonymous HEAD; no code fetched"
+        }
+      }
+    },
+    "ev-fe534b2e709ced42": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "da234111ec1421faedc4ecb6fca11fe1f32a78f2b07e71fd31e420a37e8cf851",
+      "retrieved_at": "2027-01-02T10:19:56+00:00",
+      "source_url": "https://mcpgate.online/service/mcts-engine",
+      "subjects": {
+        "surface-mcts-engine": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-fea9f4e31ebaaadd": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "24fa858cccfcc63871fe2296e83c5766c65b2ac4dba96c03612890a3515bcd2b",
+      "retrieved_at": "2027-01-02T10:19:54+00:00",
+      "source_url": "https://mcpgate.online/service/causal-intelligence",
+      "subjects": {
+        "surface-causal-intelligence": {
+          "ROUTE_DOCUMENTATION": "Distinct public service-detail HTML; page heading"
+        }
+      }
+    },
+    "ev-fed8918ae348624a": {
+      "evidence_tier": 1,
+      "evidence_type": "HTTP_GET",
+      "http_status": 200,
+      "media_type": "text/html",
+      "response_sha256": "f2eafe98dbe58c7d872139162263f506e24390b27289c122d7bff3f90776c102",
+      "retrieved_at": "2027-01-02T10:19:51+00:00",
+      "source_url": "https://mcpgate.online/agentic-75/proactive-personal-assistants",
+      "subjects": {
+        "a75-071": {
+          "DESCRIPTION_PAGE": "Public detail HTML; page heading"
+        }
+      }
+    }
+  },
+  "schema_version": 1
+}

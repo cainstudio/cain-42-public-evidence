@@ -1,0 +1,47 @@
+{
+  "additional_route_offer_gap": {
+    "assessment": "KNOWN_FALSE_ACCEPT",
+    "diagnostic": "Predecessor accepts an existing but unrelated offering ID after rehash.",
+    "exit": 0
+  },
+  "altered_redaction": {
+    "diagnostic": "FAIL: unexplained disclosure exclusion",
+    "exit": 1
+  },
+  "duplicate_record": {
+    "diagnostic": "FAIL: duplicate or invalid inventory ID",
+    "exit": 1
+  },
+  "incorrect_record_count": {
+    "diagnostic": "FAIL: missing inventory records",
+    "exit": 1
+  },
+  "malformed_url": {
+    "diagnostic": "FAIL: unsafe or inconsistent public URL",
+    "exit": 1
+  },
+  "missing_evidence_reference": {
+    "diagnostic": "FAIL: broken external evidence reference",
+    "exit": 1
+  },
+  "missing_file": {
+    "diagnostic": "FAIL: unexpected or missing package file",
+    "exit": 1
+  },
+  "modified_manifest": {
+    "diagnostic": "FAIL: checksum mismatch",
+    "exit": 1
+  },
+  "modified_record": {
+    "diagnostic": "FAIL: checksum mismatch",
+    "exit": 1
+  },
+  "unexpected_file": {
+    "diagnostic": "FAIL: unexpected or missing package file",
+    "exit": 1
+  },
+  "wrong_domain": {
+    "diagnostic": "FAIL: unsafe or inconsistent public URL",
+    "exit": 1
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "asset_publication_decisions": {
+    "LINK_ONLY": 54,
+    "REDACTED_RECORD": 92
+  },
+  "assets_cleared": 0,
+  "canonical_references": 13,
+  "classification_transitions": {
+    "cainstudio.online: UNCLASSIFIED -> DOCUMENTATION": 1,
+    "cainstudio.online: UNCLASSIFIED -> UNAVAILABLE": 13
+  },
+  "commit": "ad0c5e36375b28b56baf34659e9e722239cf0df8",
+  "coverage_boundary": "PUBLISHED_PROJECTION_ONLY_SEALED_RAW_INPUTS_NOT_RETRIEVED",
+  "domains": {
+    "cainstudio.online": {
+      "classified": 13711,
+      "duplicate_classification": 2,
+      "duplicate_classification_with_canonical_target": 2,
+      "duplicate_public_urls": 0,
+      "exact_urls": 3171,
+      "excluded_pattern_flagged_captures": 2,
+      "missing_date_or_http_status": 16621,
+      "missing_http_status": 1022,
+      "missing_observed_date": 16621,
+      "original_records_represented": 16676,
+      "pr125_exact": 3176,
+      "pr125_only_exact": 5,
+      "pr125_pr126_exact_intersection": 3171,
+      "pr126_only_exact": 0,
+      "published_rollup_discrepancies": [],
+      "redacted_exact_urls": 13505,
+      "redaction_reasons": {
+        "EXACT_URL_NOT_IN_DISCLOSURE_ALLOWLIST": 9724,
+        "PRESERVED_SECURITY_EXCLUSION": 2,
+        "PRIOR_DISCLOSURE_WITHHOLDING": 21,
+        "RESEARCH_PATH_NOT_CLEARED": 2067,
+        "RESTRICTED_OR_SENSITIVE_ROUTE": 1691
+      },
+      "unresolved": 2965
+    },
+    "clawx.click": {
+      "classified": 44098,
+      "duplicate_classification": 21,
+      "duplicate_classification_with_canonical_target": 1,
+      "duplicate_public_urls": 0,
+      "exact_urls": 2900,
+      "excluded_pattern_flagged_captures": 0,
+      "missing_date_or_http_status": 47677,
+      "missing_http_status": 229,
+      "missing_observed_date": 47677,
+      "original_records_represented": 47714,
+      "pr125_exact": 2901,
+      "pr125_only_exact": 1,
+      "pr125_pr126_exact_intersection": 2900,
+      "pr126_only_exact": 0,
+      "published_rollup_discrepancies": [],
+      "redacted_exact_urls": 44814,
+      "redaction_reasons": {
+        "EXACT_URL_NOT_IN_DISCLOSURE_ALLOWLIST": 682,
+        "PRIOR_DISCLOSURE_WITHHOLDING": 40,
+        "RESEARCH_PATH_NOT_CLEARED": 42028,
+        "RESTRICTED_OR_SENSITIVE_ROUTE": 2064
+      },
+      "unresolved": 3616
+    },
+    "mcpgate.online": {
+      "classified": 13948,
+      "duplicate_classification": 90,
+      "duplicate_classification_with_canonical_target": 0,
+      "duplicate_public_urls": 0,
+      "exact_urls": 629,
+      "excluded_pattern_flagged_captures": 3,
+      "missing_date_or_http_status": 16996,
+      "missing_http_status": 194,
+      "missing_observed_date": 16995,
+      "original_records_represented": 17051,
+      "pr125_exact": 517,
+      "pr125_only_exact": 3,
+      "pr125_pr126_exact_intersection": 514,
+      "pr126_only_exact": 115,
+      "published_rollup_discrepancies": [],
+      "redacted_exact_urls": 16422,
+      "redaction_reasons": {
+        "EXACT_URL_NOT_IN_DISCLOSURE_ALLOWLIST": 10927,
+        "PRESERVED_SECURITY_EXCLUSION": 3,
+        "PRIOR_DISCLOSURE_WITHHOLDING": 7,
+        "RESEARCH_PATH_NOT_CLEARED": 4366,
+        "RESTRICTED_OR_SENSITIVE_ROUTE": 1119
+      },
+      "unresolved": 3103
+    }
+  },
+  "linked_host_scope_decisions": {
+    "OUT_OF_SCOPE_NO_FETCH": 7,
+    "RELATED_METADATA_ONLY": 5
+  },
+  "manifest_entries": 42,
+  "manifest_sha256": "612883607c96fa3fad12f716aeb9a78c5cf519ea7719bf11efda3652b0ed9abc",
+  "named_rates": 11,
+  "original_offering_statuses": {
+    "HUMAN_REVIEW_REQUIRED": 11,
+    "UNVERIFIED": 216,
+    "VERIFIED_PUBLIC_PLATFORM_IDENTITY": 4
+  },
+  "route_discrepancies": [
+    {
+      "finding": "ROUTE_URL_RECORD_NOT_CITED_BY_OFFER",
+      "original_catalog_id": "surface-training-sandbox",
+      "route_id": "training-sandbox"
+    }
+  ],
+  "routes": 105,
+  "security_pattern_review": {
+    "pattern_counts_by_file": {
+      "test_verify_archive.py": {
+        "contact_like": 1
+      },
+      "verify_archive.py": {
+        "infrastructure_like": 6
+      }
+    },
+    "text_files_by_extension": {
+      "(none)": 1,
+      ".json": 10,
+      ".jsonl": 5,
+      ".md": 25,
+      ".py": 2
+    }
+  },
+  "totals": {
+    "classified": 71757,
+    "duplicate_classification": 113,
+    "duplicate_classification_with_canonical_target": 3,
+    "duplicate_public_urls": 0,
+    "exact_urls": 6700,
+    "excluded_pattern_flagged_captures": 5,
+    "missing_date_or_http_status": 81294,
+    "missing_http_status": 1445,
+    "missing_observed_date": 81293,
+    "original_records_represented": 81441,
+    "pr125_exact": 6594,
+    "pr125_only_exact": 9,
+    "pr125_pr126_exact_intersection": 6585,
+    "pr126_only_exact": 115,
+    "redacted_exact_urls": 74741,
+    "unresolved": 9684
+  }
+}
