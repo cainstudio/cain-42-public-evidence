@@ -1,0 +1,148 @@
+[
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "buy.stripe.com",
+    "inspection": "NOT_FETCHED",
+    "linked_url_count": 8,
+    "relationship": "payment processor",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "OUT_OF_SCOPE_NO_FETCH"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "cainstudio.online",
+    "inspection": "STATIC_NAVIGATION_REVIEW",
+    "linked_url_count": 10626,
+    "relationship": "cross-domain navigation",
+    "safe_referrer_roots": [
+      "https://clawx.click/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "RELATED_METADATA_ONLY"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "clawx.click",
+    "inspection": "STATIC_NAVIGATION_REVIEW",
+    "linked_url_count": 238,
+    "relationship": "cross-domain navigation",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "RELATED_METADATA_ONLY"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "discord.gg",
+    "inspection": "NOT_FETCHED",
+    "linked_url_count": 1,
+    "relationship": "external reference",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://clawx.click/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "OUT_OF_SCOPE_NO_FETCH"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "github.com",
+    "inspection": "REPRESENTATIVE_REPOSITORY_METADATA",
+    "linked_url_count": 36,
+    "relationship": "repository or research hosting",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://clawx.click/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "RELATED_METADATA_ONLY"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "huggingface.co",
+    "inspection": "ROBOTS_ONLY",
+    "linked_url_count": 4,
+    "relationship": "repository or research hosting",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://clawx.click/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "RELATED_METADATA_ONLY"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "mcpgate.online",
+    "inspection": "STATIC_NAVIGATION_REVIEW",
+    "linked_url_count": 2,
+    "relationship": "cross-domain navigation",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://clawx.click/"
+    ],
+    "scope_decision": "RELATED_METADATA_ONLY"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "news.ycombinator.com",
+    "inspection": "NOT_FETCHED",
+    "linked_url_count": 1,
+    "relationship": "external reference",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/"
+    ],
+    "scope_decision": "OUT_OF_SCOPE_NO_FETCH"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "twitter.com",
+    "inspection": "NOT_FETCHED",
+    "linked_url_count": 1,
+    "relationship": "external reference",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/"
+    ],
+    "scope_decision": "OUT_OF_SCOPE_NO_FETCH"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "www.facebook.com",
+    "inspection": "NOT_FETCHED",
+    "linked_url_count": 1,
+    "relationship": "external reference",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://clawx.click/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "OUT_OF_SCOPE_NO_FETCH"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "www.linkedin.com",
+    "inspection": "NOT_FETCHED",
+    "linked_url_count": 1,
+    "relationship": "external reference",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/"
+    ],
+    "scope_decision": "OUT_OF_SCOPE_NO_FETCH"
+  },
+  {
+    "exclusion": "Account, checkout, private repository and unreviewed external paths are not exported.",
+    "hostname": "x.com",
+    "inspection": "NOT_FETCHED",
+    "linked_url_count": 1,
+    "relationship": "external reference",
+    "safe_referrer_roots": [
+      "https://cainstudio.online/",
+      "https://clawx.click/",
+      "https://mcpgate.online/"
+    ],
+    "scope_decision": "OUT_OF_SCOPE_NO_FETCH"
+  }
+]

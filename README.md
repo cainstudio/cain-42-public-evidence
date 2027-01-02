@@ -1,5 +1,7 @@
 # FIRME AI RSI 2027: public evidence of CAIN-42 RSI-X
 
+[Three-domain public portfolio and evidence archive](three-domain-portfolio/README.md): platform profiles, offering and service-route records, URL accounting, exclusions, and offline verification. This inventory is not a website mirror or proof of commercial availability.
+
 ## Current technical status — January 1, 2027
 
 CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.

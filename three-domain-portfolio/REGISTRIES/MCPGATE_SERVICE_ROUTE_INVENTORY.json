@@ -1,0 +1,3124 @@
+[
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks A2A agent cards for signatures, reuse, and changes to stated capabilities.",
+    "documented_functionality": "Checks A2A agent cards for signatures, reuse, and changes to stated capabilities.",
+    "evidence": [
+      "service-a2a-guard",
+      "mcpgate-listing"
+    ],
+    "name": "A2A Guard",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "A2A Guard \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-a2a-guard",
+    "route_id": "a2a-guard",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/a2a-guard",
+    "url_record_id": "url-0a75a09216bedac7195146f6a84e750451b0d8e1fbb4b4541a41a601065e95f8"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Uses policy rules to evaluate proposed sequences of desktop actions before approval.",
+    "documented_functionality": "Uses policy rules to evaluate proposed sequences of desktop actions before approval.",
+    "evidence": [
+      "service-action-firewall",
+      "mcpgate-listing"
+    ],
+    "name": "Action Firewall",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Action Firewall \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-action-firewall",
+    "route_id": "action-firewall",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/action-firewall",
+    "url_record_id": "url-7dd8bfd22cc2d18d5c0b3182d74be6eeb9d105f0f1bede9acc75c056b066c271"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks a proposed agent plan against formal constraints before execution.",
+    "documented_functionality": "Checks a proposed agent plan against formal constraints before execution.",
+    "evidence": [
+      "service-actionproof",
+      "mcpgate-listing"
+    ],
+    "name": "Actionproof",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Actionproof \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-actionproof",
+    "route_id": "actionproof",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/actionproof",
+    "url_record_id": "url-d136a425fda5001ca3dd42517da320d60711bc24d5da8f6bc6d56a419818ed2a"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes robustness testing of a model using variations on test prompts.",
+    "documented_functionality": "Describes robustness testing of a model using variations on test prompts.",
+    "evidence": [
+      "service-adversarial-fuzzer",
+      "mcpgate-listing"
+    ],
+    "name": "Adversarial Fuzzer",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Adversarial Fuzzer \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-adversarial-fuzzer",
+    "route_id": "adversarial-fuzzer",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/adversarial-fuzzer",
+    "url_record_id": "url-937047ec12db6f82d39391babf5c935349f4176d8b69bf50c3715b74688cadc7"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Helps developers inspect agent activity traces to understand behavior.",
+    "documented_functionality": "Helps developers inspect agent activity traces to understand behavior.",
+    "evidence": [
+      "service-agent-debugger",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Agent Debugger",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Agent Debugger \u00b7 CAIN-42",
+    "rate": {
+      "amount": 2.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-agent-debugger",
+    "route_id": "agent-debugger",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/agent-debugger",
+    "url_record_id": "url-881d5da40012d77b27d02376cad86e6ef05833a40dd0c3f5527f5894ca44f04a"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Represents delegated agent authority using signed and time-limited identity assertions.",
+    "documented_functionality": "Represents delegated agent authority using signed and time-limited identity assertions.",
+    "evidence": [
+      "service-agent-id",
+      "mcpgate-listing"
+    ],
+    "name": "Agent Id",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Agent Id \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-agent-id",
+    "route_id": "agent-id",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/agent-id",
+    "url_record_id": "url-fcc6410da141d771047e5d64a49dfae9651fa6663c323d97dacd794b05bc91e0"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Lists agent discovery, publication, and compliance review functions.",
+    "documented_functionality": "Lists agent discovery, publication, and compliance review functions.",
+    "evidence": [
+      "service-agent-marketplace",
+      "mcpgate-listing"
+    ],
+    "name": "Agent Marketplace",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Agent Marketplace \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-agent-marketplace",
+    "route_id": "agent-marketplace",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/agent-marketplace",
+    "url_record_id": "url-5b5b47ad4b62d79df56d8b7109850a2084e88a537f6740420241cad415d55d96"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Looks for price differences across markets; no trading performance was evaluated.",
+    "documented_functionality": "Looks for price differences across markets; no trading performance was evaluated.",
+    "evidence": [
+      "service-arbitrage",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Arbitrage",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Arbitrage \u00b7 CAIN-42",
+    "rate": {
+      "amount": 10.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-arbitrage",
+    "route_id": "arbitrage",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/arbitrage",
+    "url_record_id": "url-21372cfdb05565f2b45dcf4997fbcb5173fddaefda0a15a46d40d94b6f7044e9"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Provides proofs associated with recorded decisions and describes how to check them.",
+    "documented_functionality": "Provides proofs associated with recorded decisions and describes how to check them.",
+    "evidence": [
+      "service-attestation",
+      "mcpgate-listing"
+    ],
+    "name": "Attestation",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Attestation \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-attestation",
+    "route_id": "attestation",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/attestation",
+    "url_record_id": "url-bf7de36ba6b35f919cbea8a73206887cb092c54f09564e9a01aa0ba8f168b5b0"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Coordinates tasks with multiple steps and handles retries.",
+    "documented_functionality": "Coordinates tasks with multiple steps and handles retries.",
+    "evidence": [
+      "service-autonomous-task-engine",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Autonomous Task Engine",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Autonomous Task Engine \u00b7 CAIN-42",
+    "rate": {
+      "amount": 3.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-autonomous-task-engine",
+    "route_id": "autonomous-task-engine",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/autonomous-task-engine",
+    "url_record_id": "url-5c4f22865a86b5bd9f9c519dbfc7f40167823de12246a9de5c5d5930fde919ee"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Uses statistical comparisons to examine fairness in evaluation data.",
+    "documented_functionality": "Uses statistical comparisons to examine fairness in evaluation data.",
+    "evidence": [
+      "service-bias-detector",
+      "mcpgate-listing"
+    ],
+    "name": "Bias Detector",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Bias Detector \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-bias-detector",
+    "route_id": "bias-detector",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/bias-detector",
+    "url_record_id": "url-237f8d0d874dad7834047b7ae7db70374a63902cc726ed8cee03dfaf2de97774"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Supports weighted votes on proposals and keeps records for later review.",
+    "documented_functionality": "Supports weighted votes on proposals and keeps records for later review.",
+    "evidence": [
+      "service-blizzard-governance",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Blizzard Governance",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Blizzard Governance \u00b7 CAIN-42",
+    "rate": {
+      "amount": 1.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-blizzard-governance",
+    "route_id": "blizzard-governance",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/blizzard-governance",
+    "url_record_id": "url-20bc5383c29097b70cb5471d0c9813012b21083ceef5aace6d92f506f4b444e8"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes account registration, profiles, and messaging.",
+    "documented_functionality": "Describes account registration, profiles, and messaging.",
+    "evidence": [
+      "service-cainaccounts",
+      "mcpgate-listing"
+    ],
+    "name": "Cainaccounts",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainaccounts \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainaccounts",
+    "route_id": "cainaccounts",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainaccounts",
+    "url_record_id": "url-52276d4e3b2456dc4a673b965a43bec096682f62fe08d0d0f55325b7497acaaa"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Compares runs of a fixed agent task suite to look for regressions.",
+    "documented_functionality": "Compares runs of a fixed agent task suite to look for regressions.",
+    "evidence": [
+      "service-cainbench",
+      "mcpgate-listing"
+    ],
+    "name": "Cainbench",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainbench \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainbench",
+    "route_id": "cainbench",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainbench",
+    "url_record_id": "url-16b36bb4d93b0ecb8660c2dea33c5dc13787fe67b110cdeff5b12b87900ae847"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Applies spending limits and records decisions on spending reservations.",
+    "documented_functionality": "Applies spending limits and records decisions on spending reservations.",
+    "evidence": [
+      "service-cainbudget",
+      "mcpgate-listing"
+    ],
+    "name": "Cainbudget",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainbudget \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainbudget",
+    "route_id": "cainbudget",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainbudget",
+    "url_record_id": "url-a41c3d2562d1e8e8c31734ba5c240e1ae9490da70bfd31dc0673df2a3f141554"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Compares agent, model, and policy state against a baseline to surface changes.",
+    "documented_functionality": "Compares agent, model, and policy state against a baseline to surface changes.",
+    "evidence": [
+      "service-caindrift",
+      "mcpgate-listing"
+    ],
+    "name": "Caindrift",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Caindrift \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-caindrift",
+    "route_id": "caindrift",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/caindrift",
+    "url_record_id": "url-ada0852a10759903b06d56a076ffcf3dddc5392a119d48e9ece595ef5ef2307d"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes authorization policy evaluation, rollout modes, and health monitoring.",
+    "documented_functionality": "Describes authorization policy evaluation, rollout modes, and health monitoring.",
+    "evidence": [
+      "service-caingovern",
+      "mcpgate-listing"
+    ],
+    "name": "Caingovern",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Caingovern \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-caingovern",
+    "route_id": "caingovern",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/caingovern",
+    "url_record_id": "url-4b5ca3fd851c4cba427b3925bf1bf46060dc9e23b6a7d37e110dac83efec20ac"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Models energy balancing, forecasting, and battery storage decisions.",
+    "documented_functionality": "Models energy balancing, forecasting, and battery storage decisions.",
+    "evidence": [
+      "service-caingrid",
+      "mcpgate-listing"
+    ],
+    "name": "Caingrid",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Caingrid \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-caingrid",
+    "route_id": "caingrid",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/caingrid",
+    "url_record_id": "url-6bf2ddeff6b440ad96bf94e57313a2257f189aa0260e16909428e7ce58f8ccfa"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Collects and organizes loan applications for review; does not establish lending availability.",
+    "documented_functionality": "Collects and organizes loan applications for review; does not establish lending availability.",
+    "evidence": [
+      "service-cainloan",
+      "mcpgate-listing"
+    ],
+    "name": "Cainloan",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainloan \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainloan",
+    "route_id": "cainloan",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainloan",
+    "url_record_id": "url-b24838c740cde16747648f6a403e66be265117ae6967aec0a580b5a5f5dc389c"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes merchant restrictions, spending caps, and approvals for agent purchases.",
+    "documented_functionality": "Describes merchant restrictions, spending caps, and approvals for agent purchases.",
+    "evidence": [
+      "service-cainpay",
+      "mcpgate-listing"
+    ],
+    "name": "Cainpay",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainpay \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainpay",
+    "route_id": "cainpay",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainpay",
+    "url_record_id": "url-8ae6fb17f9f6098118b6949665c4599f3c8c997763cf4af7beaa3705d7ba133a"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Uses route planning and estimates possible inventory shortages.",
+    "documented_functionality": "Uses route planning and estimates possible inventory shortages.",
+    "evidence": [
+      "service-cainroute",
+      "mcpgate-listing"
+    ],
+    "name": "Cainroute",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainroute \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainroute",
+    "route_id": "cainroute",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainroute",
+    "url_record_id": "url-f5a9cf3f7397bfe680ef263b26a572e691107caca2318e32c8dcd1733578d0fd"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks structured model output against a schema and reports discrepancies.",
+    "documented_functionality": "Checks structured model output against a schema and reports discrepancies.",
+    "evidence": [
+      "service-cainschema",
+      "mcpgate-listing"
+    ],
+    "name": "Cainschema",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainschema \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainschema",
+    "route_id": "cainschema",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainschema",
+    "url_record_id": "url-9939423fb60c9710631fbc53060619c7c491e7dbfd60bb56e136180af3172672"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes static and comparative checks for unsupported agent output.",
+    "documented_functionality": "Describes static and comparative checks for unsupported agent output.",
+    "evidence": [
+      "service-cainwitness",
+      "mcpgate-listing"
+    ],
+    "name": "Cainwitness",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Cainwitness \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-cainwitness",
+    "route_id": "cainwitness",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/cainwitness",
+    "url_record_id": "url-b26ea589b1c474bdef15dbfe74dc5b93d458009dfe745b6115b0ceb86bcf63f0"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Traces recorded decisions and policy conditions associated with an observed outcome.",
+    "documented_functionality": "Traces recorded decisions and policy conditions associated with an observed outcome.",
+    "evidence": [
+      "service-causal-intelligence",
+      "mcpgate-listing"
+    ],
+    "name": "Causal Intelligence",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Causal Intelligence \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-causal-intelligence",
+    "route_id": "causal-intelligence",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/causal-intelligence",
+    "url_record_id": "url-fea9f4e31ebaaadd21a98ce4531da8006dbe3acb6f15d45a8741ee4fcb9cac09"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Lists statistical and structural methods for modeling relationships and testing counterfactuals.",
+    "documented_functionality": "Lists statistical and structural methods for modeling relationships and testing counterfactuals.",
+    "evidence": [
+      "service-causal-network",
+      "mcpgate-listing"
+    ],
+    "name": "Causal Network",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Causal Network \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-causal-network",
+    "route_id": "causal-network",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/causal-network",
+    "url_record_id": "url-e7da4b3bae36e796bed9d7fa9bf924e639ef61bfd6acb133f0e6788f3ccff0e8"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes automated checks against compliance criteria; it is not a certification.",
+    "documented_functionality": "Describes automated checks against compliance criteria; it is not a certification.",
+    "evidence": [
+      "service-compliance-engine",
+      "mcpgate-listing"
+    ],
+    "name": "Compliance Engine",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Compliance Engine \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-compliance-engine",
+    "route_id": "compliance-engine",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/compliance-engine",
+    "url_record_id": "url-225145bca1cf3032f1f928f47884fa7a396c719b9249c4be13d72674b56773fc"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Looks for signs that evaluation material can be recalled by a model.",
+    "documented_functionality": "Looks for signs that evaluation material can be recalled by a model.",
+    "evidence": [
+      "service-contamination-scanner",
+      "mcpgate-listing"
+    ],
+    "name": "Contamination Scanner",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Contamination Scanner \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-contamination-scanner",
+    "route_id": "contamination-scanner",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/contamination-scanner",
+    "url_record_id": "url-607a758a29420be209ea69ef382f2505c9d2e93c6675edbc4ca3afc8c8609a0f"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Issues and checks disclosure labels for content; does not identify all unlabeled AI output.",
+    "documented_functionality": "Issues and checks disclosure labels for content; does not identify all unlabeled AI output.",
+    "evidence": [
+      "service-content-provenance",
+      "mcpgate-listing"
+    ],
+    "name": "Content Provenance",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Content Provenance \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-content-provenance",
+    "route_id": "content-provenance",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/content-provenance",
+    "url_record_id": "url-a96baebd15d056699ad0a19a2bbf29e2382ddec1f92143b669e0c414617cc90a"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Looks for missing, stale, or repeated information in an agent context.",
+    "documented_functionality": "Looks for missing, stale, or repeated information in an agent context.",
+    "evidence": [
+      "service-context-health",
+      "mcpgate-listing"
+    ],
+    "name": "Context Health",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Context Health \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-context-health",
+    "route_id": "context-health",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/context-health",
+    "url_record_id": "url-cb1f3b096ad39ac86b98c335f1daab69a9945f8657e4aef2993250cc2788825c"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Explores how a different decision could change a recorded causal sequence.",
+    "documented_functionality": "Explores how a different decision could change a recorded causal sequence.",
+    "evidence": [
+      "service-counterfactual-intelligence",
+      "mcpgate-listing"
+    ],
+    "name": "Counterfactual Intelligence",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Counterfactual Intelligence \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-counterfactual-intelligence",
+    "route_id": "counterfactual-intelligence",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/counterfactual-intelligence",
+    "url_record_id": "url-7fbc71d1290228be77c7ff51b03c541123a4727e129f658c32bf8b33eee5689f"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Compares predictions against recorded reference data and checks fairness for a deployment decision.",
+    "documented_functionality": "Compares predictions against recorded reference data and checks fairness for a deployment decision.",
+    "evidence": [
+      "service-crucible",
+      "mcpgate-listing"
+    ],
+    "name": "Crucible",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Crucible \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-crucible",
+    "route_id": "crucible",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/crucible",
+    "url_record_id": "url-7a8afa358d777e26fc1374c82fd22be7b3f2c4a8d37f2e33caa53c327f7fdf70"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Reviews recorded decisions and their observed outcomes.",
+    "documented_functionality": "Reviews recorded decisions and their observed outcomes.",
+    "evidence": [
+      "service-decision-intelligence",
+      "mcpgate-listing"
+    ],
+    "name": "Decision Intelligence",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Decision Intelligence \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-decision-intelligence",
+    "route_id": "decision-intelligence",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/decision-intelligence",
+    "url_record_id": "url-ba867fdf4aaaf891492c791ce8d8fb8aaba7bde09fd2d3b80f76e1ed93ae6c51"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks mathematical steps separately from the system that generated the answer.",
+    "documented_functionality": "Checks mathematical steps separately from the system that generated the answer.",
+    "evidence": [
+      "service-derivation-copilot",
+      "mcpgate-listing"
+    ],
+    "name": "Derivation Copilot",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Derivation Copilot \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-derivation-copilot",
+    "route_id": "derivation-copilot",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/derivation-copilot",
+    "url_record_id": "url-ca5da55ebf3f27caf22dc663704db4cd3b3a8d479f0da9481cd9fd572175e7c6"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes voice call handling by agents and the retention of call records.",
+    "documented_functionality": "Describes voice call handling by agents and the retention of call records.",
+    "evidence": [
+      "service-echoworkforce",
+      "mcpgate-listing"
+    ],
+    "name": "Echoworkforce",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Echoworkforce \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-echoworkforce",
+    "route_id": "echoworkforce",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/echoworkforce",
+    "url_record_id": "url-c0d8a0c5878945386bb7531730db0ca09c53a882e85ccab42e03d95b88786055"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Targets model deployment on resource-constrained or edge systems.",
+    "documented_functionality": "Targets model deployment on resource-constrained or edge systems.",
+    "evidence": [
+      "service-edge-optimizer",
+      "mcpgate-listing"
+    ],
+    "name": "Edge Optimizer",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Edge Optimizer \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-edge-optimizer",
+    "route_id": "edge-optimizer",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/edge-optimizer",
+    "url_record_id": "url-7c8de403aba78967bbf578b463dde590d87e186f83e5f5c80c67923b4a4a55e9"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Provides statistical analysis for controlled comparisons such as A/B tests.",
+    "documented_functionality": "Provides statistical analysis for controlled comparisons such as A/B tests.",
+    "evidence": [
+      "service-experimentation-notebook",
+      "mcpgate-listing"
+    ],
+    "name": "Experimentation Notebook",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Experimentation Notebook \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-experimentation-notebook",
+    "route_id": "experimentation-notebook",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/experimentation-notebook",
+    "url_record_id": "url-3986d8d732b658f77c252ca22b42edee6374a5a631c4c6a0e021e848bcf975af"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Filters and organizes failure reports for later training or review.",
+    "documented_functionality": "Filters and organizes failure reports for later training or review.",
+    "evidence": [
+      "service-feedback-engine",
+      "mcpgate-listing"
+    ],
+    "name": "Feedback Engine",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Feedback Engine \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-feedback-engine",
+    "route_id": "feedback-engine",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/feedback-engine",
+    "url_record_id": "url-d094d9e3bce414799a524294d3c4ee4b7db942900e28aa515555187d2168e111"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Scores stated governance and enforcement capabilities against a published framework.",
+    "documented_functionality": "Scores stated governance and enforcement capabilities against a published framework.",
+    "evidence": [
+      "service-guardian-scorecard",
+      "mcpgate-listing"
+    ],
+    "name": "Guardian Scorecard",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Guardian Scorecard \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-guardian-scorecard",
+    "route_id": "guardian-scorecard",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/guardian-scorecard",
+    "url_record_id": "url-f27803befbf70c25df1028b6b7a94070f51a28da31f8be5db8a7154c5bca41d7"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Uses disagreement across outputs as a warning signal for weak grounding.",
+    "documented_functionality": "Uses disagreement across outputs as a warning signal for weak grounding.",
+    "evidence": [
+      "service-hallucination-firewall",
+      "mcpgate-listing"
+    ],
+    "name": "Hallucination Firewall",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Hallucination Firewall \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-hallucination-firewall",
+    "route_id": "hallucination-firewall",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/hallucination-firewall",
+    "url_record_id": "url-95b0cb1b4c9e4eb338940f0f6078aadb4280a138eac21dbf233c72b2111236c5"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Queues decisions for human review and escalation.",
+    "documented_functionality": "Queues decisions for human review and escalation.",
+    "evidence": [
+      "service-human-in-loop",
+      "mcpgate-listing"
+    ],
+    "name": "Human In Loop",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Human In Loop \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-human-in-loop",
+    "route_id": "human-in-loop",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/human-in-loop",
+    "url_record_id": "url-7fe1578e25cb2b6a2790ef52c737760aed6efee6333df0b46599ff66bb733386"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Stores connected facts for retrieval and reasoning.",
+    "documented_functionality": "Stores connected facts for retrieval and reasoning.",
+    "evidence": [
+      "service-knowledge-graph",
+      "mcpgate-listing"
+    ],
+    "name": "Knowledge Graph",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Knowledge Graph \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-knowledge-graph",
+    "route_id": "knowledge-graph",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/knowledge-graph",
+    "url_record_id": "url-ad3b24c838c91b6ffbdc1acbff5f326ad90ac4c326d2afe046c09d0ab7c1ebcc"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Visualizes embeddings by reducing them to a two-dimensional projection.",
+    "documented_functionality": "Visualizes embeddings by reducing them to a two-dimensional projection.",
+    "evidence": [
+      "service-latent-inspector",
+      "mcpgate-listing"
+    ],
+    "name": "Latent Inspector",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Latent Inspector \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-latent-inspector",
+    "route_id": "latent-inspector",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/latent-inspector",
+    "url_record_id": "url-a74b8e43ada6541664e4bebb1fb2a0e7275e51691497a773bc9a80b9866cdbd5"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Flags document and privacy-related conditions; does not replace legal advice.",
+    "documented_functionality": "Flags document and privacy-related conditions; does not replace legal advice.",
+    "evidence": [
+      "service-legal-auditor",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Legal Auditor",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Legal Auditor \u00b7 CAIN-42",
+    "rate": {
+      "amount": 5.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-legal-auditor",
+    "route_id": "legal-auditor",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/legal-auditor",
+    "url_record_id": "url-756722f1550aa8030446d110ddb420ba060222cface77e5de7c48c216ab5ffa6"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Records authority, voting rules, and dissent for organizational decisions.",
+    "documented_functionality": "Records authority, voting rules, and dissent for organizational decisions.",
+    "evidence": [
+      "service-lexisguardian",
+      "mcpgate-listing"
+    ],
+    "name": "Lexisguardian",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Lexisguardian \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-lexisguardian",
+    "route_id": "lexisguardian",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/lexisguardian",
+    "url_record_id": "url-40bf973b52bb5628861cac27142e5f660e3c47c7ae001ba49be967dcbeb42117"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Lists search and decision methods for agent planning.",
+    "documented_functionality": "Lists search and decision methods for agent planning.",
+    "evidence": [
+      "service-mcts-engine",
+      "mcpgate-listing"
+    ],
+    "name": "Mcts Engine",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Mcts Engine \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-mcts-engine",
+    "route_id": "mcts-engine",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/mcts-engine",
+    "url_record_id": "url-fe534b2e709ced4284f216ce9b7e3008d386b2c75ab3836657b0b69ba4043f42"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Scores memory updates for provenance and contradictions.",
+    "documented_functionality": "Scores memory updates for provenance and contradictions.",
+    "evidence": [
+      "service-memory-integrity",
+      "mcpgate-listing"
+    ],
+    "name": "Memory Integrity",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Memory Integrity \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-memory-integrity",
+    "route_id": "memory-integrity",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/memory-integrity",
+    "url_record_id": "url-df002c6180a548245f6c63c6129c7fefb633d02646d14569739cccc269b39741"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Stores agent memory and describes retrieval and handling of suspect instructions.",
+    "documented_functionality": "Stores agent memory and describes retrieval and handling of suspect instructions.",
+    "evidence": [
+      "service-memorymesh",
+      "mcpgate-listing"
+    ],
+    "name": "Memorymesh",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Memorymesh \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-memorymesh",
+    "route_id": "memorymesh",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/memorymesh",
+    "url_record_id": "url-2bdad1aa0efcddc72255e57fc56716d87eed2ae3f52edf82f9d8dc2f3d7046c5"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Reviews model reasoning for selected biases and quality issues.",
+    "documented_functionality": "Reviews model reasoning for selected biases and quality issues.",
+    "evidence": [
+      "service-metacognitive-enhancer",
+      "mcpgate-listing"
+    ],
+    "name": "Metacognitive Enhancer",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Metacognitive Enhancer \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-metacognitive-enhancer",
+    "route_id": "metacognitive-enhancer",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/metacognitive-enhancer",
+    "url_record_id": "url-e7e648adf3f1dfc85cec6cf572407848669b4b315d35f69f5a70a0d7ee1699a6"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Reduces model precision and prepares models for edge execution.",
+    "documented_functionality": "Reduces model precision and prepares models for edge execution.",
+    "evidence": [
+      "service-model-compressor",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Model Compressor",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Model Compressor \u00b7 CAIN-42",
+    "rate": {
+      "amount": 6.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-model-compressor",
+    "route_id": "model-compressor",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/model-compressor",
+    "url_record_id": "url-ab397a00405c612c2b3132ee9f6d287ad7b26519130109b9ddcbc62e748061aa"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Uses recorded steps to investigate which action contributed to a failed multi-agent task.",
+    "documented_functionality": "Uses recorded steps to investigate which action contributed to a failed multi-agent task.",
+    "evidence": [
+      "service-multi-agent-failure-tracer",
+      "mcpgate-listing"
+    ],
+    "name": "Multi Agent Failure Tracer",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Multi Agent Failure Tracer \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-multi-agent-failure-tracer",
+    "route_id": "multi-agent-failure-tracer",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/multi-agent-failure-tracer",
+    "url_record_id": "url-22c029df2982d8e3d208d36f700db60e36100fccbb39d8379fc1570816c43ecb"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Provides a shared graph of sourced facts and checks for conflicts.",
+    "documented_functionality": "Provides a shared graph of sourced facts and checks for conflicts.",
+    "evidence": [
+      "service-nexusmind",
+      "mcpgate-listing"
+    ],
+    "name": "Nexusmind",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Nexusmind \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-nexusmind",
+    "route_id": "nexusmind",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/nexusmind",
+    "url_record_id": "url-9e567125ba5514667077c42e616f8c43593db66f384815b8f0e0ced547ff7c57"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Collects metrics, traces, and logs for monitoring.",
+    "documented_functionality": "Collects metrics, traces, and logs for monitoring.",
+    "evidence": [
+      "service-observability",
+      "mcpgate-listing"
+    ],
+    "name": "Observability",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Observability \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-observability",
+    "route_id": "observability",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/observability",
+    "url_record_id": "url-6a202e76e703bb1497d5b02f4a9697bd3b5fd6707fd44b2f573163c79bf03016"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Selects models under user-supplied cost, latency, and capability constraints.",
+    "documented_functionality": "Selects models under user-supplied cost, latency, and capability constraints.",
+    "evidence": [
+      "service-omegarouter",
+      "mcpgate-listing"
+    ],
+    "name": "Omegarouter",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Omegarouter \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-omegarouter",
+    "route_id": "omegarouter",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/omegarouter",
+    "url_record_id": "url-3693829a8b8b7b16fd5bdb7d1c96bdece89483c48e69cc8dba1bf5620302c3a9"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes filtering sensitive text from operational data and logs.",
+    "documented_functionality": "Describes filtering sensitive text from operational data and logs.",
+    "evidence": [
+      "service-pii-redactor",
+      "mcpgate-listing"
+    ],
+    "name": "Pii Redactor",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Pii Redactor \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-pii-redactor",
+    "route_id": "pii-redactor",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/pii-redactor",
+    "url_record_id": "url-8b08e20c2685fd1353ef4f59114a2b2160f3c91f3c6a088ba29f5bd1ee12ccd8"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Lists localization, regional pricing, and data protection considerations.",
+    "documented_functionality": "Lists localization, regional pricing, and data protection considerations.",
+    "evidence": [
+      "service-quorum-i18n",
+      "mcpgate-listing"
+    ],
+    "name": "Quorum I18N",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Quorum I18N \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-quorum-i18n",
+    "route_id": "quorum-i18n",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/quorum-i18n",
+    "url_record_id": "url-6865f237b17521ad6b9153ee62e269e2c69b5fb9ff6aed6232adff06f2304a83"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes outcome-based billing for QUORUM.",
+    "documented_functionality": "Describes outcome-based billing for QUORUM.",
+    "evidence": [
+      "service-quorum-oaas",
+      "mcpgate-listing"
+    ],
+    "name": "Quorum Oaas",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Quorum Oaas \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-quorum-oaas",
+    "route_id": "quorum-oaas",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/quorum-oaas",
+    "url_record_id": "url-00ae777b4a7a2612a56a12ee1fa377c534c60e0ddd6c577cb0d55d0d08aafe6d"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks sources and citations used by retrieval-augmented systems.",
+    "documented_functionality": "Checks sources and citations used by retrieval-augmented systems.",
+    "evidence": [
+      "service-rag-verifier",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Rag Verifier",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Rag Verifier \u00b7 CAIN-42",
+    "rate": {
+      "amount": 3.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-rag-verifier",
+    "route_id": "rag-verifier",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/rag-verifier",
+    "url_record_id": "url-d92861d4f89a834601f32a72436e1f541c140ab5384f4464e51523cb0d069ee6"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes security finding triage and patching support.",
+    "documented_functionality": "Describes security finding triage and patching support.",
+    "evidence": [
+      "service-secops-patcher",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Secops Patcher",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Secops Patcher \u00b7 CAIN-42",
+    "rate": {
+      "amount": 8.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-secops-patcher",
+    "route_id": "secops-patcher",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/secops-patcher",
+    "url_record_id": "url-11630f2c122b9984836caff469bee71c32aca2af71682796fa521359c968be26"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Tracks changing metric baselines to flag unusual behavior across agent deployments.",
+    "documented_functionality": "Tracks changing metric baselines to flag unusual behavior across agent deployments.",
+    "evidence": [
+      "service-sentinel",
+      "mcpgate-listing"
+    ],
+    "name": "Sentinel",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Sentinel \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-sentinel",
+    "route_id": "sentinel",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/sentinel",
+    "url_record_id": "url-10745e431211afb81b23ff1337b94a7d679dfb655bf6c2103f17427a3da1c43d"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Inventories agent-related code and checks it for security findings in CI.",
+    "documented_functionality": "Inventories agent-related code and checks it for security findings in CI.",
+    "evidence": [
+      "service-shadow-agent-scanner",
+      "mcpgate-listing"
+    ],
+    "name": "Shadow Agent Scanner",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Shadow Agent Scanner \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-shadow-agent-scanner",
+    "route_id": "shadow-agent-scanner",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/shadow-agent-scanner",
+    "url_record_id": "url-224613d7240c7fd6d9e8fe274190b9e2d0c723b4b9a7b7e0e1dc8abeefb597d5"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Generates SparseLogic kernels for listed hardware targets.",
+    "documented_functionality": "Generates SparseLogic kernels for listed hardware targets.",
+    "evidence": [
+      "service-sparselogic-compiler",
+      "mcpgate-listing"
+    ],
+    "name": "Sparselogic Compiler",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Sparselogic Compiler \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-sparselogic-compiler",
+    "route_id": "sparselogic-compiler",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/sparselogic-compiler",
+    "url_record_id": "url-43df9b2c3f34b5bab588a377129375014301821a24f7b4567f65f209474ea74c"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes generation of three-dimensional scenes.",
+    "documented_functionality": "Describes generation of three-dimensional scenes.",
+    "evidence": [
+      "service-spatial-synthesizer",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Spatial Synthesizer",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Spatial Synthesizer \u00b7 CAIN-42",
+    "rate": {
+      "amount": 4.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-spatial-synthesizer",
+    "route_id": "spatial-synthesizer",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/spatial-synthesizer",
+    "url_record_id": "url-4813c9bc2a9354736fa5b0544c9464387122bcd3d103ed8c1c5d6058c379d96b"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes research tooling for analyzing and simulating causal structure over space and time.",
+    "documented_functionality": "Describes research tooling for analyzing and simulating causal structure over space and time.",
+    "evidence": [
+      "service-stcn",
+      "mcpgate-listing"
+    ],
+    "name": "Stcn",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Stcn \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-stcn",
+    "route_id": "stcn",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/stcn",
+    "url_record_id": "url-6a1692ca0c6f5a05e1b6b699d3ba155e26258fd27ead9fd15b25fa614b05ce76"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes mapping agent communication relationships to network segmentation policies.",
+    "documented_functionality": "Describes mapping agent communication relationships to network segmentation policies.",
+    "evidence": [
+      "service-swarm-orchestrator",
+      "mcpgate-listing"
+    ],
+    "name": "Swarm Orchestrator",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Swarm Orchestrator \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-swarm-orchestrator",
+    "route_id": "swarm-orchestrator",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/swarm-orchestrator",
+    "url_record_id": "url-c22f0a3a8b34992b244b37a2ab8c6e05a1d1ff775a8b660fd125be53fb88bbc6"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Generates synthetic data for training or fine-tuning.",
+    "documented_functionality": "Generates synthetic data for training or fine-tuning.",
+    "evidence": [
+      "service-synthetic-fine-tuner",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Synthetic Fine Tuner",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Synthetic Fine Tuner \u00b7 CAIN-42",
+    "rate": {
+      "amount": 4.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-synthetic-fine-tuner",
+    "route_id": "synthetic-fine-tuner",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/synthetic-fine-tuner",
+    "url_record_id": "url-6ec11504fe9fedc647ce33be86241ffdec9e1f9643236d6974f7ace52ea81f73"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes an agent for coding tasks that uses tools and iterates on changes.",
+    "documented_functionality": "Describes an agent for coding tasks that uses tools and iterates on changes.",
+    "evidence": [
+      "service-talos-coder",
+      "mcpgate-listing"
+    ],
+    "name": "Talos Coder",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talos Coder \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talos-coder",
+    "route_id": "talos-coder",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talos-coder",
+    "url_record_id": "url-209bba05df8922297257597d31fd110140671ab4df464656d70ddb08c7fe0be2"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Iterates on code and checks syntax, without establishing behavioral correctness.",
+    "documented_functionality": "Iterates on code and checks syntax, without establishing behavioral correctness.",
+    "evidence": [
+      "service-talos-evolve",
+      "mcpgate-listing"
+    ],
+    "name": "Talos Evolve",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talos Evolve \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talos-evolve",
+    "route_id": "talos-evolve",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talos-evolve",
+    "url_record_id": "url-3696ca0d4123c922a5c7dc4312ed9b102a95f847ba0b3f72fc439a7c8d0809df"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Manages document collections and retrieval for language-model workflows.",
+    "documented_functionality": "Manages document collections and retrieval for language-model workflows.",
+    "evidence": [
+      "service-talos-rag",
+      "mcpgate-listing"
+    ],
+    "name": "Talos Rag",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talos Rag \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talos-rag",
+    "route_id": "talos-rag",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talos-rag",
+    "url_record_id": "url-3f0cd72ba7f06361a7010925bb4c0e9a7618766f7f13e434a69cab750962875b"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes management and tracking of model security evaluation jobs.",
+    "documented_functionality": "Describes management and tracking of model security evaluation jobs.",
+    "evidence": [
+      "service-talos-redteam",
+      "mcpgate-listing"
+    ],
+    "name": "Talos Redteam",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talos Redteam \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talos-redteam",
+    "route_id": "talos-redteam",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talos-redteam",
+    "url_record_id": "url-04395887a2148ea8163f740fb3f0f7e3b0b6499637c5111eaaa163687f807109"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Uses heuristics to flag suspicious inputs to an agent or model.",
+    "documented_functionality": "Uses heuristics to flag suspicious inputs to an agent or model.",
+    "evidence": [
+      "service-talos-shield",
+      "mcpgate-listing"
+    ],
+    "name": "Talos Shield",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talos Shield \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talos-shield",
+    "route_id": "talos-shield",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talos-shield",
+    "url_record_id": "url-766416a68f2b2725edd7dce8e61f7d0a08d1ace99640f69cd404351f34c6e665"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Supports approximate search over collections of vectors.",
+    "documented_functionality": "Supports approximate search over collections of vectors.",
+    "evidence": [
+      "service-talos-vectorsearch",
+      "mcpgate-listing"
+    ],
+    "name": "Talos Vectorsearch",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talos Vectorsearch \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talos-vectorsearch",
+    "route_id": "talos-vectorsearch",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talos-vectorsearch",
+    "url_record_id": "url-12921bfe6c71c6e381426286162a370bfabfbdfb305d949a56b561dc7cc9c619"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Applies formal checks to selected properties of hardware kernels.",
+    "documented_functionality": "Applies formal checks to selected properties of hardware kernels.",
+    "evidence": [
+      "service-talos-verify",
+      "mcpgate-listing"
+    ],
+    "name": "Talos Verify",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talos Verify \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talos-verify",
+    "route_id": "talos-verify",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talos-verify",
+    "url_record_id": "url-e202a0e41fb1457de37bdd9035ec14a49e38d4bf38b53341122ff95b8ca7dfd2"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Reduces model-weight precision and describes calibration and pruning metrics.",
+    "documented_functionality": "Reduces model-weight precision and describes calibration and pruning metrics.",
+    "evidence": [
+      "service-talosai-quantize",
+      "mcpgate-listing"
+    ],
+    "name": "Talosai Quantize",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosai Quantize \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosai-quantize",
+    "route_id": "talosai-quantize",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosai-quantize",
+    "url_record_id": "url-1f56ad654d9e13f10ed0bed6e55c02e115cc734a0f9f4cf723bfba3b299926c8"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Assists migration by analyzing dependencies and producing migration reports.",
+    "documented_functionality": "Assists migration by analyzing dependencies and producing migration reports.",
+    "evidence": [
+      "service-taloscode-migrate",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscode Migrate",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscode Migrate \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscode-migrate",
+    "route_id": "taloscode-migrate",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscode-migrate",
+    "url_record_id": "url-b349537ec5b04fbf61a65f1f719211ba6ef37fa6cb2a473fd15bd52672526181"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Reports code complexity, quality measures, and detected issues.",
+    "documented_functionality": "Reports code complexity, quality measures, and detected issues.",
+    "evidence": [
+      "service-taloscode-review",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscode Review",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscode Review \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscode-review",
+    "route_id": "taloscode-review",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscode-review",
+    "url_record_id": "url-cd288a7d02050c3d4663effa8b3dd9987cf7853a72f05d25fa1b457357fb2d68"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Examines Python code for categories of unsafe patterns.",
+    "documented_functionality": "Examines Python code for categories of unsafe patterns.",
+    "evidence": [
+      "service-taloscode-security",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscode Security",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscode Security \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscode-security",
+    "route_id": "taloscode-security",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscode-security",
+    "url_record_id": "url-4e8eeee42b4ed8e851d1a4529d085ee1f65eb8511784596374a8b09ccf408603"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Reviews source code for misuse of cryptographic functions.",
+    "documented_functionality": "Reviews source code for misuse of cryptographic functions.",
+    "evidence": [
+      "service-taloscrypt-audit",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscrypt Audit",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscrypt Audit \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscrypt-audit",
+    "route_id": "taloscrypt-audit",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscrypt-audit",
+    "url_record_id": "url-352a542f0c264b90ebc0c9f5db6ea582689b0579e5af9cc79bacc7a97ea38d77"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes key creation, rotation, revocation, and audit records.",
+    "documented_functionality": "Describes key creation, rotation, revocation, and audit records.",
+    "evidence": [
+      "service-taloscrypt-keymgmt",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscrypt Keymgmt",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscrypt Keymgmt \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscrypt-keymgmt",
+    "route_id": "taloscrypt-keymgmt",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscrypt-keymgmt",
+    "url_record_id": "url-030296674785c49c26d2ef5755777e24e881b88a44c68965e2c9e6d47025ebdb"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes node identity and protected communication between nodes.",
+    "documented_functionality": "Describes node identity and protected communication between nodes.",
+    "evidence": [
+      "service-taloscrypt-mesh",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscrypt Mesh",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscrypt Mesh \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscrypt-mesh",
+    "route_id": "taloscrypt-mesh",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscrypt-mesh",
+    "url_record_id": "url-c631c5ba081c42efb61a6d058a138e30e921cee7e1f931c203006094e28fa90a"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Lists post-quantum cryptography experiments and estimates; it is not a certification.",
+    "documented_functionality": "Lists post-quantum cryptography experiments and estimates; it is not a certification.",
+    "evidence": [
+      "service-taloscrypt-pqc",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscrypt Pqc",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscrypt Pqc \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscrypt-pqc",
+    "route_id": "taloscrypt-pqc",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscrypt-pqc",
+    "url_record_id": "url-5ea2f004a5017e53b0636587f335e9d3f1f781bad68e00b94d209745f42ba9ad"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes encrypted storage organized by tenant.",
+    "documented_functionality": "Describes encrypted storage organized by tenant.",
+    "evidence": [
+      "service-taloscrypt-store",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscrypt Store",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscrypt Store \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscrypt-store",
+    "route_id": "taloscrypt-store",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscrypt-store",
+    "url_record_id": "url-0d6124d77aed30b90430b1d06880b043f69085d1f8d34510d4cfe93310e27dc6"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Lists key generation and encryption operations.",
+    "documented_functionality": "Lists key generation and encryption operations.",
+    "evidence": [
+      "service-taloscrypt-vault",
+      "mcpgate-listing"
+    ],
+    "name": "Taloscrypt Vault",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloscrypt Vault \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloscrypt-vault",
+    "route_id": "taloscrypt-vault",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloscrypt-vault",
+    "url_record_id": "url-be97d61b5fb9da8c3cc7ab7a9afe133227a4f82df7d45783f6a32d50b402a946"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Measures data quality at the column and dataset levels.",
+    "documented_functionality": "Measures data quality at the column and dataset levels.",
+    "evidence": [
+      "service-talosdata-quality",
+      "mcpgate-listing"
+    ],
+    "name": "Talosdata Quality",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosdata Quality \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosdata-quality",
+    "route_id": "talosdata-quality",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosdata-quality",
+    "url_record_id": "url-a4e474e29d6afec2594c46784dbfc92dfd03595acdddae25867113c8c888c02b"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Compares codebase snapshots for dependency and complexity changes.",
+    "documented_functionality": "Compares codebase snapshots for dependency and complexity changes.",
+    "evidence": [
+      "service-talosdev-archdiff",
+      "mcpgate-listing"
+    ],
+    "name": "Talosdev Archdiff",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosdev Archdiff \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosdev-archdiff",
+    "route_id": "talosdev-archdiff",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosdev-archdiff",
+    "url_record_id": "url-d29cd91913545e42f5f8718e3e11bb5f720106b2d229276942a8a034101902fd"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Identifies refactoring opportunities and describes supported transforms.",
+    "documented_functionality": "Identifies refactoring opportunities and describes supported transforms.",
+    "evidence": [
+      "service-talosdev-refactor",
+      "mcpgate-listing"
+    ],
+    "name": "Talosdev Refactor",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosdev Refactor \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosdev-refactor",
+    "route_id": "talosdev-refactor",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosdev-refactor",
+    "url_record_id": "url-55e1c7c78f21843f43d89c97a8364a6d0c23ec89f7561991b59d19075d1f8a05"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Organizes contract terms, obligations, and possible risks for review.",
+    "documented_functionality": "Organizes contract terms, obligations, and possible risks for review.",
+    "evidence": [
+      "service-talosdoc-contract",
+      "mcpgate-listing"
+    ],
+    "name": "Talosdoc Contract",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosdoc Contract \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosdoc-contract",
+    "route_id": "talosdoc-contract",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosdoc-contract",
+    "url_record_id": "url-38db8eaae6941595d081eaa451caf515ebba6cbadacc33feab38b18ae526389e"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Analyzes company filings and earnings call materials.",
+    "documented_functionality": "Analyzes company filings and earnings call materials.",
+    "evidence": [
+      "service-talosfin-earningsai",
+      "mcpgate-listing"
+    ],
+    "name": "Talosfin Earningsai",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosfin Earningsai \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosfin-earningsai",
+    "route_id": "talosfin-earningsai",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosfin-earningsai",
+    "url_record_id": "url-5de3b438a2926bc50d7bc708a8c66d6df7b76c47e34f876fc63182816b307a69"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes statistical screening for pairs strategies; no investment performance was checked.",
+    "documented_functionality": "Describes statistical screening for pairs strategies; no investment performance was checked.",
+    "evidence": [
+      "service-talosfin-statarb",
+      "mcpgate-listing"
+    ],
+    "name": "Talosfin Statarb",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosfin Statarb \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosfin-statarb",
+    "route_id": "talosfin-statarb",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosfin-statarb",
+    "url_record_id": "url-e0eb2516d9610fa57d26e7de9fb039ec5800237f00d5a335cb6d23d21c08eeb3"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Organizes threat indicators and supporting feed data.",
+    "documented_functionality": "Organizes threat indicators and supporting feed data.",
+    "evidence": [
+      "service-talosguard-intel",
+      "mcpgate-listing"
+    ],
+    "name": "Talosguard Intel",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosguard Intel \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosguard-intel",
+    "route_id": "talosguard-intel",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosguard-intel",
+    "url_record_id": "url-ddf7d23a307d5a86adfcbb4c6d5e8a98a37bec678b3e983bc0b065f86e6c0cc0"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Analyzes logs to group events and surface anomalies.",
+    "documented_functionality": "Analyzes logs to group events and surface anomalies.",
+    "evidence": [
+      "service-talosguard-logiq",
+      "mcpgate-listing"
+    ],
+    "name": "Talosguard Logiq",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosguard Logiq \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosguard-logiq",
+    "route_id": "talosguard-logiq",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosguard-logiq",
+    "url_record_id": "url-e0d7dac58de33291823204ea610e3c457c4ae4f1091fb407366c5e969e597865"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Correlates events using rules and time windows.",
+    "documented_functionality": "Correlates events using rules and time windows.",
+    "evidence": [
+      "service-talosguard-siem",
+      "mcpgate-listing"
+    ],
+    "name": "Talosguard Siem",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosguard Siem \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosguard-siem",
+    "route_id": "talosguard-siem",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosguard-siem",
+    "url_record_id": "url-30b6948d60dce8b00f78c98664daf3e0c0171b230bd115758d8710cae2562aea"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes case-law search, citation relationships, and text analysis.",
+    "documented_functionality": "Describes case-law search, citation relationships, and text analysis.",
+    "evidence": [
+      "service-taloslegal-caselaw",
+      "mcpgate-listing"
+    ],
+    "name": "Taloslegal Caselaw",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloslegal Caselaw \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloslegal-caselaw",
+    "route_id": "taloslegal-caselaw",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloslegal-caselaw",
+    "url_record_id": "url-92e8c770fa3b9beae6337c73c4728af34847481e675ee88be603c5027959e230"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks propositional logic through truth tables and proof methods.",
+    "documented_functionality": "Checks propositional logic through truth tables and proof methods.",
+    "evidence": [
+      "service-taloslogic-proof",
+      "mcpgate-listing"
+    ],
+    "name": "Taloslogic Proof",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Taloslogic Proof \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-taloslogic-proof",
+    "route_id": "taloslogic-proof",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/taloslogic-proof",
+    "url_record_id": "url-a057471765d2705faa4b811384bec1a8c4e0872f991b4d1fde1341a5264e275f"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Lists voting and delegation methods for multiple participants.",
+    "documented_functionality": "Lists voting and delegation methods for multiple participants.",
+    "evidence": [
+      "service-talosops-governance",
+      "mcpgate-listing"
+    ],
+    "name": "Talosops Governance",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosops Governance \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosops-governance",
+    "route_id": "talosops-governance",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosops-governance",
+    "url_record_id": "url-24edf7c0e7b4984db456a03cff0a702ee9df312b012eeb6df85d9a384e14b0bf"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes infrastructure diagnostics and recovery guidance.",
+    "documented_functionality": "Describes infrastructure diagnostics and recovery guidance.",
+    "evidence": [
+      "service-talosops-selfheal",
+      "mcpgate-listing"
+    ],
+    "name": "Talosops Selfheal",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Talosops Selfheal \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-talosops-selfheal",
+    "route_id": "talosops-selfheal",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/talosops-selfheal",
+    "url_record_id": "url-71333de620b28e39a4042b3bf95faedb97f5c8c24bfa49f24807e9d2463eb759"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks hardware attestation evidence for selected trusted execution environments.",
+    "documented_functionality": "Checks hardware attestation evidence for selected trusted execution environments.",
+    "evidence": [
+      "service-tee-verifier",
+      "mcpgate-listing"
+    ],
+    "name": "Tee Verifier",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Tee Verifier \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-tee-verifier",
+    "route_id": "tee-verifier",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/tee-verifier",
+    "url_record_id": "url-7f59d2532a2655785ad7145ae3e95082300168f58539e36de668d677013319f7"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Uses persistent homology to describe structural features in data.",
+    "documented_functionality": "Uses persistent homology to describe structural features in data.",
+    "evidence": [
+      "service-topological-data-analysis",
+      "mcpgate-listing"
+    ],
+    "name": "Topological Data Analysis",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Topological Data Analysis \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-topological-data-analysis",
+    "route_id": "topological-data-analysis",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/topological-data-analysis",
+    "url_record_id": "url-e846ac56f05232acbfb96a2744bb4a161e09c2390f7f62f2be132a5abd18e86f"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes isolated environments for agent training; no session was started.",
+    "documented_functionality": "Describes isolated environments for agent training; no session was started.",
+    "evidence": [
+      "service-training-sandbox",
+      "mcpgate-listing"
+    ],
+    "name": "Training Sandbox",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Training Sandbox \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-training-sandbox",
+    "route_id": "training-sandbox",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/training-sandbox",
+    "url_record_id": "url-e50afb4f3288c6464c9ea1874582da2796b936a43ae41047266312ef31fc8da7"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Scores recorded agent steps for redundancy, risk, and wasted work.",
+    "documented_functionality": "Scores recorded agent steps for redundancy, risk, and wasted work.",
+    "evidence": [
+      "service-trajectorygate",
+      "mcpgate-listing"
+    ],
+    "name": "Trajectorygate",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Trajectorygate \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-trajectorygate",
+    "route_id": "trajectorygate",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/trajectorygate",
+    "url_record_id": "url-f395df8be682be788745da66e28454b489abcb8611660d17f0328113bdb8ca4d"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Updates trust or risk assessments using recorded evidence.",
+    "documented_functionality": "Updates trust or risk assessments using recorded evidence.",
+    "evidence": [
+      "service-trust-state-engine",
+      "mcpgate-listing"
+    ],
+    "name": "Trust State Engine",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Trust State Engine \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-trust-state-engine",
+    "route_id": "trust-state-engine",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/trust-state-engine",
+    "url_record_id": "url-f0287c54c8551fede15ff44f0c20155a2f1141fe2059220ca65443e16f8b97a3"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks code changes against formal equivalence or contract conditions.",
+    "documented_functionality": "Checks code changes against formal equivalence or contract conditions.",
+    "evidence": [
+      "service-vericoding-gate",
+      "mcpgate-listing"
+    ],
+    "name": "Vericoding Gate",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Vericoding Gate \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-vericoding-gate",
+    "route_id": "vericoding-gate",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/vericoding-gate",
+    "url_record_id": "url-6fa9cf4d7ccf3a9e03a23dec22c6ba28c88137826898c32c4fd03951aef8afe2"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Checks stated output properties such as syntax, arithmetic, and integrity.",
+    "documented_functionality": "Checks stated output properties such as syntax, arithmetic, and integrity.",
+    "evidence": [
+      "service-veritasengine",
+      "mcpgate-listing"
+    ],
+    "name": "Veritasengine",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Veritasengine \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-veritasengine",
+    "route_id": "veritasengine",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/veritasengine",
+    "url_record_id": "url-397e8d8f6c69435f9a952277a315efd66ba01dea54e4530f63003547157150b5"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NAMED_RATE_OBSERVED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes a visual workspace for development.",
+    "documented_functionality": "Describes a visual workspace for development.",
+    "evidence": [
+      "service-visual-ide",
+      "mcpgate-listing",
+      "mcpgate-pricing"
+    ],
+    "name": "Visual Ide",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Visual Ide \u00b7 CAIN-42",
+    "rate": {
+      "amount": 2.0,
+      "conditions": "Public meter observation only; no transaction, current quote or SLA established.",
+      "currency": "USD",
+      "source": "https://mcpgate.online/pricing",
+      "unit": "1000 calls"
+    },
+    "review_id": "surface-visual-ide",
+    "route_id": "visual-ide",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/visual-ide",
+    "url_record_id": "url-a1d9b81058f150d12c26a53b0469f6ecca8a7eaab006cb1b0db2fd4e7beae8ee"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Combines model checkpoint weights using a weighted average.",
+    "documented_functionality": "Combines model checkpoint weights using a weighted average.",
+    "evidence": [
+      "service-weight-alchemist",
+      "mcpgate-listing"
+    ],
+    "name": "Weight Alchemist",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Weight Alchemist \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-weight-alchemist",
+    "route_id": "weight-alchemist",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/weight-alchemist",
+    "url_record_id": "url-0e6c8e9228750eeae348a4fa7050bc29df4da99add26c85a7bedb7ea2b476bbe"
+  },
+  {
+    "COMMERCIAL_AVAILABILITY_STATUS": "UNVERIFIED",
+    "DOCUMENTATION_STATUS": "PUBLIC_DETAIL_PARSED",
+    "OPERATIONAL_ACCESS_STATUS": "UNVERIFIED",
+    "PRICING_STATUS": "NO_NAMED_RATE_VERIFIED",
+    "TERMS_STATUS": "GENERAL_SITE_TERMS_LINK_ONLY",
+    "access_requirements": null,
+    "confidence": {
+      "commercial_availability": "LOW",
+      "documentation": "HIGH",
+      "operational_access": "LOW"
+    },
+    "description": "Describes cryptographic commitments for later audit of agent actions.",
+    "documented_functionality": "Describes cryptographic commitments for later audit of agent actions.",
+    "evidence": [
+      "service-zkproofvault",
+      "mcpgate-listing"
+    ],
+    "name": "Zkproofvault",
+    "observed_behavior": "HTTP 200 public detail and static worked-example markup; no runtime execution.",
+    "page_title": "Zkproofvault \u00b7 CAIN-42",
+    "rate": null,
+    "review_id": "surface-zkproofvault",
+    "route_id": "zkproofvault",
+    "terms_url": "https://mcpgate.online/terms",
+    "unresolved_requirements": "Verify public runtime access, applicable terms, support and delivery.",
+    "url": "https://mcpgate.online/service/zkproofvault",
+    "url_record_id": "url-82693dac3cd506b3f63ec6d947b676c1a12216b3634fb6b91e3c348b595085be"
+  }
+]
